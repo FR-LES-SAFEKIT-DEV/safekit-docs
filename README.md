@@ -65,6 +65,11 @@ The `image` front matter field sets the page's JSON-LD image. Prefer a
 representative image visible on the page; the SafeKit icon is used where no
 suitable image was found and may be ignored by Google.
 
+For JSON-LD `hasPart`, `topics` and `hashpart` must have matching entries
+separated by comma and space. For Arabic, Japanese, and Simplified Chinese,
+localized `topics` separators (`،` or `、`) are also accepted when there are
+multiple anchors and no comma-space separator.
+
 The HTML head and language sitemaps advertise the same available, indexable
 translations using `hreflang`. English is also the `x-default` where available.
 Pages excluded from the sitemap, marked `noindex`, or redirected are excluded

@@ -53,6 +53,17 @@
     {{ with .Params.hashpart }}
     {{ $topics := split ($.Params.topics | default "") ", " }}
     {{ $hashparts := split . ", " }}
+    {{ if and (eq (len $topics) 1) (gt (len $hashparts) 1) }}
+    {{ $separator := "" }}
+    {{ if eq $.Lang "ar" }}{{ $separator = "،" }}{{ end }}
+    {{ if in (slice "ja" "zh-hans") $.Lang }}{{ $separator = "、" }}{{ end }}
+    {{ if $separator }}
+    {{ $topics = slice }}
+    {{ range split ($.Params.topics | default "") $separator }}
+    {{ $topics = $topics | append (strings.TrimSpace .) }}
+    {{ end }}
+    {{ end }}
+    {{ end }}
     {{ if ne (len $topics) (len $hashparts) }}
     {{ errorf "topics/hashpart count mismatch for %s: %d topics, %d anchors" $pageURL (len $topics) (len $hashparts) }}
     {{ else }}
