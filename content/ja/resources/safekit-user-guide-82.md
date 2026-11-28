@@ -5,16 +5,20 @@ description: "SafeKit 8.2 ユーザーガイド：Windows と Linux クラスタ
 category: "resources"
 lang: "ja"
 layout: userguide
+schemaType: "TechArticle"
+topics: "技術概要、インストール、SafeKit Web コンソール、テスト、mirror モジュールの管理、farm モジュールの管理、トラブルシューティング、SafeKit サポート、コマンドラインインターフェース、高度な管理と設定、SafeKit Web サービスのセキュリティ保護、SafeKit クラスター構成用の cluster.xml、アプリケーションモジュール構成用の userconfig.xml、アプリケーションモジュール構成用のスクリプト、アプリケーションモジュールの構成例、クラウドの SafeKit クラスター、サードパーティソフトウェア"
+hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
 image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
-schemaType: "WebPage"
 ---
+
+# SafeKit 8.2 ユーザーガイド {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">
-    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"> </iframe>
+    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"></iframe>
   </div>
   <div class="doc-container">
-    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"> </iframe>
+    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"></iframe>
   </div>
 </div>
 

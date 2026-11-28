@@ -5,16 +5,20 @@ description: "Release notes van SafeKit 8.2: belangrijkste wijzigingen, beperkin
 category: "resources"
 lang: "nl"
 layout: userguide
+schemaType: "TechArticle"
+topics: "Overzicht, Voordat u begint, Belangrijke wijzigingen, Beperkingen en bekende problemen, Migratie-instructies"
+hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
-schemaType: "WebPage"
 ---
+
+# Release notes van SafeKit 8.2 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">
-    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekitreleasenoteshtml-github/releasenotes/indexsafekitreleasenotes.htm"> </iframe>
+    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekitreleasenoteshtml-github/releasenotes/indexsafekitreleasenotes.htm"></iframe>
   </div>
   <div class="doc-container">
-    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekitreleasenoteshtml-github/releasenotes/safekitreleasenotes.htm"> </iframe>
+    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekitreleasenoteshtml-github/releasenotes/safekitreleasenotes.htm"></iframe>
   </div>
 </div>
 

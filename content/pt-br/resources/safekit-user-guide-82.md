@@ -5,16 +5,20 @@ description: "Guia do usuário do SafeKit 8.2: arquiteturas, instalação, teste
 category: "resources"
 lang: "pt-br"
 layout: userguide
+schemaType: "TechArticle"
+topics: "Visão geral técnica, Instalação, O console web do SafeKit, Testes, Administração do módulo mirror, Administração do módulo farm, Solução de problemas, Suporte do SafeKit, Interface de linha de comando, Administração e configuração avançadas, Proteção do serviço web do SafeKit, Cluster.xml para a configuração do cluster SafeKit, Userconfig.xml para a configuração de um módulo de aplicação, Scripts para a configuração de um módulo de aplicação, Exemplos de configurações de módulos de aplicação, Cluster SafeKit na nuvem, Software de terceiros"
+hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
 image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
-schemaType: "WebPage"
 ---
+
+# Guia do usuário do SafeKit 8.2 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">
-    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"> </iframe>
+    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"></iframe>
   </div>
   <div class="doc-container">
-    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"> </iframe>
+    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"></iframe>
   </div>
 </div>
 

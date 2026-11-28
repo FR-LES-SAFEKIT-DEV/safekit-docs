@@ -5,9 +5,13 @@ description: "SafeKit 8.2 user guide: architectures, installation, tests, admini
 category: "resources"
 lang: "en"
 layout: userguide
+schemaType: "TechArticle"
+topics: "Technical overview, Installation, The SafeKit web console, Tests, Mirror module administration, Farm module administration, Troubleshooting, SafeKit support, Command line interface, Advanced administration and setup, Securing the SafeKit web service, Cluster.xml for the SafeKit cluster configuration, Userconfig.xml for an application module configuration, Scripts for an application module configuration, Examples of application module configurations, SafeKit cluster in the cloud, Third-party software"
+hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
 image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
-schemaType: "WebPage"
 ---
+
+# SafeKit 8.2 user guide {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

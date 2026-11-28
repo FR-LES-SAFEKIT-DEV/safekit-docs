@@ -32,10 +32,10 @@ the SafeKit hub and four-buttons shortcodes.
 
 Documentation is stored in `content/` and organized by language and topic.
 
-Social sharing metadata uses the default `params.socialImage` from `config.toml`.
-Set `socialImage` in a page's front matter to override it with an absolute URL
-or a site-root-relative image path. The default image is a square SafeKit icon,
-so Twitter cards use the `summary` layout.
+Social sharing metadata uses a page's `socialImage` front matter field if set,
+then its `image` field, then the default `params.socialImage` from `config.toml`.
+Image values can be absolute URLs or site-root-relative paths. Twitter cards
+use the `summary` layout.
 The home and product pages also describe SafeKit with `SoftwareApplication`
 structured data in every language.
 
@@ -61,9 +61,9 @@ synchronized with the content. `schemaTrial` and
 `schemaDownloads` describe the free trial and its visible download links.
 Section `ItemList` entries and quick-install module downloads are derived from
 links visible in the page content.
-The `image` front matter field sets the page's JSON-LD image independently of
-`socialImage`. Prefer a representative image visible on the page; the SafeKit
-icon is used where no suitable image was found and may be ignored by Google.
+The `image` front matter field sets the page's JSON-LD image. Prefer a
+representative image visible on the page; the SafeKit icon is used where no
+suitable image was found and may be ignored by Google.
 
 The HTML head and language sitemaps advertise the same available, indexable
 translations using `hreflang`. English is also the `x-default` where available.

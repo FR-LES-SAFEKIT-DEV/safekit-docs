@@ -5,16 +5,20 @@ description: "دليل مستخدم SafeKit 8.2: البنيات، والتثبي
 category: "resources"
 lang: "ar"
 layout: userguide
+schemaType: "TechArticle"
+topics: "نظرة عامة تقنية، التثبيت، وحدة تحكم الويب في SafeKit، الاختبارات، إدارة وحدة mirror، إدارة وحدة farm، استكشاف الأخطاء وإصلاحها، دعم SafeKit، واجهة سطر الأوامر، الإدارة والإعداد المتقدمان، تأمين خدمة الويب في SafeKit، ملف Cluster.xml لتكوين مجموعة SafeKit، ملف Userconfig.xml لتكوين وحدة تطبيق، البرامج النصية لتكوين وحدة تطبيق، أمثلة على تكوينات وحدات التطبيقات، مجموعة SafeKit في السحابة، برامج الجهات الخارجية"
+hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
 image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
-schemaType: "WebPage"
 ---
+
+# دليل مستخدم SafeKit 8.2 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">
-    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"> </iframe>
+    <iframe id="index-frame" name="index" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/indexsafekituserguideen.htm"></iframe>
   </div>
   <div class="doc-container">
-    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"> </iframe>
+    <iframe id="doc-frame" name="doc" src="/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm"></iframe>
   </div>
 </div>
 
