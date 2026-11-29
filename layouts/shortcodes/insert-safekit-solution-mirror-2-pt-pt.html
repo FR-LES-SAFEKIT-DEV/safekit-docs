@@ -1,110 +1,101 @@
-{{/* translation: translate_md 2026-11-06.1 | glossaire 2026-11-06.1 | Translation LLM | 13 expressions */}}
-{{/* Shortcode: insert-safekit-solution-mirror-2-en — 13 instances in 13 files */}}
+{{/* Shortcode: insert-safekit-solution-mirror-2-pt-pt — 13 instances in 13 files */}}
 {{/* Parameters: app, guide, img */}}
 {{/* Source: content\architectures\file-replication-byte-level-with-failover-mirror-cluster.md */}}
 
+![Cluster mirror SafeKit para {{ .Get "app" }}: IP virtual, failover automático, failback automático e replicação em tempo real]({{ .Get "img" }} "w:512")
 
+**Cluster mirror SafeKit para {{ .Get "app" }}**
 
-## Como o SANless SafeKit cluster mirror funciona com {{ .Get "app" }} {#safekit-hyperv-tco}
+## Alta disponibilidade SafeKit para {{ .Get "app" }}: principais vantagens {#safekit-mirror-ha-overview}
 
-**SafeKit para {{ .Get "app" }}** oferece **alta disponibilidade** sem interrupções, reduzindo significativamente o Custo Total de Propriedade (TCO). Ao eliminar o hardware e os custos operacionais do clustering tradicional, o SafeKit oferece uma alternativa de alta disponibilidade (HA) simplificada, com 2 nós, em vez de soluções de clustering complexas.
+**SafeKit para {{ .Get "app" }}** oferece alta disponibilidade com dois servidores. É uma solução somente de software: não precisa de armazenamento partilhado, de um terceiro servidor nem de Active Directory. Isto reduz o custo total de propriedade (TCO).
 
-  * **Continuidade de Negócios Tudo-em-Um:** Uma solução completa que oferece **IP Virtual**, **Failover Automático**, **failback automático** e **Replicação em Tempo Real** num único pacote integrado.
-  * **Replicação Síncrona (Perda de Dados Zero):** Garanta a integridade absoluta dos dados para aplicações transacionais com replicação síncrona, assegurando 0 perda de dados em caso de falha.
-  * **Proteção flexível ao nível de ficheiros:** O SafeKit executa a replicação baseada no anfitrião ao nível de ficheiros, o que é completamente transparente para a aplicação. Protege não só as bases de dados, mas também todas as pastas e dados associados. Pode replicar as pastas existentes exatamente onde estão instaladas, mesmo no **disco do sistema**.
-  * **Implementação Simplificada (Sem AD/LDAP):** Ao contrário dos clusters tradicionais, **não é necessária a configuração do diretório AD/LDAP**, eliminando requisitos de instalação complexos e dependências de infraestrutura.
-  * **Investimento SAN nulo para HA:** Alcance redundância total usando arquitetura sem partilha de recursos. Funciona com discos locais padrão, eliminando a necessidade de hardware SAN dispendioso, switches de canal de fibra e manutenção especializada de armazenamento.
-  * **Verdadeira Eficiência de 2 Nós:** Enquanto a maioria das soluções requer um terceiro nó "testemunha" para evitar a divisão do cluster, o SafeKit oferece um **cluster robusto de 2 nós**, poupando 33% em hardware, energia e espaço em rack.
-  * **Redundância independente de hardware:** Evite a dependência de um único fornecedor. Crie o seu cluster de alta disponibilidade utilizando qualquer marca de servidor ou tipo de armazenamento interno, prolongando o ciclo de vida do hardware existente e reduzindo os custos de substituição.
-  * **Licenciamento com Custo Previsível:** O SafeKit oferece Alta Disponibilidade através de uma licença perpétua de pagamento único, garantindo um orçamento previsível e eliminando o risco de aumentos anuais de preços.
+  * **Solução tudo-em-um:** IP virtual, failover automático, failback automático e replicação em tempo real num único produto.
+  * **Zero perda de dados:** a replicação é síncrona. Se um servidor falhar, nenhum dado se perde (RPO = 0).
+  * **Replicação ao nível de ficheiros:** o SafeKit replica as pastas da aplicação onde estão instaladas, mesmo no disco do sistema. A aplicação não precisa de nenhuma alteração.
+  * **Sem armazenamento partilhado:** o SafeKit usa os discos locais de cada servidor. Não precisa de SAN nem de switches Fibre Channel.
+  * **Apenas dois servidores:** não precisa de servidor testemunha, disco testemunha nem partilha de ficheiros para o quórum.
+  * **Sem AD/LDAP:** o cluster não depende de um diretório Active Directory ou LDAP.
+  * **Qualquer hardware:** pode usar servidores de qualquer marca, com qualquer tipo de armazenamento interno.
+  * **Licença perpétua:** paga uma única vez. Não há subscrição obrigatória.
 
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guia de instalação rápida de um cluster mirror para {{ .Get "app" }} ></a>
 
-Ao consolidar **a Alta Disponibilidade** numa camada de software leve, o SafeKit oferece **redundância de nível empresarial e continuidade de negócios para {{ .Get "app" }} ,** por uma fração do custo das suítes de clustering tradicionais.
-
-
-![Arquitetura de Cluster {{ .Get "app" }} de Alta Disponibilidade SafeKit, que oferece IP Virtual, Failover Automático, failback automático e Replicação em Tempo Real.]({{ .Get "img" }} "w:512")
-
-**Cluster mirror de Alta Disponibilidade SafeKit para {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guia de instalação rápida cluster mirror para {{ .Get "app" }} ></a>
 ## Índice {#toc}
 
-  * [Como o software SafeKit implementa de forma simples um cluster de alta disponibilidade {{ .Get "app" }} sem SAN?](#safekit-mirror-ha-cluster)
-  * [Como funciona o cluster mirror do SafeKit com {{ .Get "app" }} ?](#safekit-mirror-cluster)
-  * [Limitações de Alta Disponibilidade do SafeKit](#safekit-ha-limitations)
-  * [Comparação: SafeKit para {{ .Get "app" }} vs. Outras Soluções de Agrupamento](#safekit-mirror-ha-comparison)
-  * [Guia em Vídeo: Configuração de um cluster HA Mirror SafeKit](#videoguide-safekit-mirror-cluster)
-  * [🔍 Centro de Navegação de Alta Disponibilidade SafeKit](#hub)
+  * [Como implementa o SafeKit um cluster de alta disponibilidade para {{ .Get "app" }} sem SAN?](#safekit-mirror-ha-cluster)
+  * [Como funciona o cluster mirror SafeKit com {{ .Get "app" }}?](#safekit-mirror-cluster)
+  * [Limitações da alta disponibilidade SafeKit](#safekit-ha-limitations)
+  * [Comparação: SafeKit para {{ .Get "app" }} vs. outras soluções de clustering](#safekit-mirror-ha-comparison)
+  * [Guia em vídeo: configurar um cluster mirror SafeKit](#videoguide-safekit-mirror-cluster)
+  * [🔍 Centro de navegação de alta disponibilidade do SafeKit](#hub)
 
+## Como implementa o SafeKit um cluster de alta disponibilidade para {{ .Get "app" }} sem SAN? {#safekit-mirror-ha-cluster}
 
-## Como o software SafeKit implementa de forma simples um cluster de alta disponibilidade {{ .Get "app" }} sem SAN? {#safekit-mirror-ha-cluster}
+### O que é a solução mirror SafeKit para {{ .Get "app" }}? {#safekit-mirror-ha-solution}
 
-### O que é a solução SafeKit Mirror HA para {{ .Get "app" }} ? {#safekit-mirror-ha-solution}
+O SafeKit oferece alta disponibilidade para {{ .Get "app" }} em dois servidores de qualquer marca. Não precisa de armazenamento partilhado nem de conhecimentos específicos de clustering.
 
-O SafeKit oferece alta disponibilidade para {{ .Get "app" }} entre dois servidores de qualquer marca.
+O utilizador define:
 
-Este artigo explica como implementar rapidamente um cluster {{ .Get "app" }} sem armazenamento partilhado numa SAN e sem conhecimentos específicos.
+  * as pastas que contêm os dados de **{{ .Get "app" }}**,
+  * os serviços de {{ .Get "app" }},
+  * um endereço IP virtual,
+  * os checkers que monitorizam a aplicação.
 
-O princípio da solução é definir as pastas onde residem os dados **da aplicação {{ .Get "app" }}**, os seus serviços, um IP virtual e os verificadores.
+Em seguida, o SafeKit assegura **replicação em tempo real** e **failover automático**. O serviço continua disponível.
 
-O SafeKit implementa, então, **replicação em tempo real** e **failover automático** para garantir a disponibilidade contínua do serviço.
+### Por que escolher uma solução HA tudo-em-um em vez de várias ferramentas? {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
 
-### Por que escolher uma solução unificada de alta disponibilidade (HA) "tudo-em-um" em vez de ferramentas fragmentadas? {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
+Algumas soluções combinam produtos separados para replicação e clustering. O **SafeKit** inclui **IP virtual, failover automático, failback automático e replicação de ficheiros em tempo real** num único produto. As vantagens são:
 
-Ao contrário das soluções "plug-and-play" que combinam produtos separados para replicação e clustering, **o SafeKit** integra **IP Virtual, Failover Automático, failback automático e Replicação de Ficheiros em Tempo Real** num único motor.
+  * Uma atualização do sistema operativo não pode quebrar as ligações entre ferramentas separadas.
+  * Um único fornecedor suporta toda a solução HA.
+  * Uma única consola gere a alta disponibilidade de {{ .Get "app" }}. Isto reduz os erros humanos.
 
-Isto elimina o risco de "castelo de cartas", onde as atualizações do sistema operativo quebram ligações frágeis entre ferramentas díspares, fornece um único ponto de responsabilidade para toda a pilha de HA e reduz o erro humano ao fornecer uma única interface para a HA {{ .Get "app" }}.
+### Alta disponibilidade ao nível da aplicação ou da VM: qual escolher? {#application-vs-vm-high-availability}
 
-### Devo escolher alta disponibilidade ao nível da aplicação ou ao nível da máquina virtual (VM)? {#application-vs-vm-high-availability}
+O SafeKit suporta os dois modelos:
 
-Com o SafeKit, tem a flexibilidade de escolher o modelo de redundância que melhor se adapta às suas necessidades.
+  * **Alta disponibilidade ao nível da VM** (Hyper-V ou KVM): o SafeKit replica a máquina virtual inteira. É a opção mais simples, porque não precisa de conhecer a aplicação.
+  * **Alta disponibilidade ao nível da aplicação:** o SafeKit replica apenas as pastas de dados da aplicação. Em caso de failover, reinicia apenas os serviços da aplicação, não o sistema operativo inteiro. Esta opção funciona com servidores físicos, máquinas virtuais e na cloud, com qualquer hipervisor.
 
-**A redundância ao nível da máquina virtual** (para Hyper-V ou KVM) é a mais simples de implementar, pois replica a máquina virtual inteira, não exigindo qualquer conhecimento da aplicação interna.
+### Quais são as vantagens do SafeKit em comparação com outras soluções de alta disponibilidade para {{ .Get "app" }}? {#safekit-mirror-ha-advantages}
 
-Alternativamente, **a redundância ao nível da aplicação** é mais granular; apenas replica pastas de dados específicas e reinicia os serviços da aplicação, em vez de todo o sistema operativo.
+Muitas soluções precisam de uma SAN ou de uma configuração de replicação complexa. O SafeKit usa uma **arquitetura sem partilha** e é simples de implementar:
 
-Embora a alta disponibilidade ao nível da máquina virtual seja mais fácil de configurar, a alta disponibilidade ao nível da aplicação é independente do hipervisor e pode ser executada em ambientes físicos, virtuais ou na nuvem.
+  * **Replicação síncrona sem perda de dados:** se um servidor falhar, nenhum dado se perde (**RPO = 0**). O SafeKit replica os bases de dados de {{ .Get "app" }} e **qualquer outra pasta** (logs, ficheiros de configuração etc.).
+  * **Apenas dois servidores:** outros clusters frequentemente precisam de uma testemunha (um terceiro servidor, um disco ou um partilha de ficheiros) para o quórum. O SafeKit precisa de apenas dois servidores. Isto reduz os custos e a complexidade.  
+[Saiba mais sobre o mecanismo de heartbeat e quórum do SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
+  * **Uma única consola:** a consola web do SafeKit gere o failover, a replicação e a monitorização de {{ .Get "app" }}. Não precisa de um especialista em clustering.
+  * **Checkers:** o SafeKit monitoriza os processos de {{ .Get "app" }}. Pode adicionar checkers personalizados para o seu ambiente.
 
-### Quais são as vantagens distintivas da alta disponibilidade {{ .Get "app" }} SafeKit em comparação com os concorrentes? {#safekit-mirror-ha-advantages}
+### Como reduz o SafeKit o TCO de {{ .Get "app" }} em comparação com um cluster padrão? {#safekit-mirror-ha-tco}
 
-O SafeKit diferencia-se dos clusters {{ .Get "app" }} tradicionais através da sua **arquitetura sem partilha de recursos** e da sua implementação simplificada. Enquanto a maioria das soluções empresariais requer uma implementação de replicação complexa ou um armazenamento SAN dispendioso, o SafeKit oferece:
+O SafeKit precisa de uma infraestrutura mínima, sem reduzir a fiabilidade. Em comparação com um cluster de failover tradicional, poupa em:
 
-  * **Replicação Síncrona com Perda Zero de Dados:** O SafeKit implementa replicação 100% síncrona, garantindo total integridade de dados para aplicações transacionais. Em caso de falha, **não há perda de dados (RPO=0)**. Além disso, o SafeKit é capaz de replicar não só as bases de dados {{ .Get "app" }}, mas **também quaisquer outras pastas de dados** (logs, ficheiros de configuração, etc.), garantindo que todo o ambiente é espelhado.
-  * **Agrupamento Simplificado de 2 Nós:** Ao contrário dos agrupamentos padrão que frequentemente requerem uma "testemunha" (um terceiro nó, disco, partilha de ficheiros) para manter um quórum, o SafeKit oferece alta disponibilidade total com apenas dois servidores redundantes, reduzindo os custos e a complexidade da infraestrutura.  
-[Saiba mais sobre o nosso mecanismo de pulsação e quórum](/pt-pt/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
-  * **Gestão Unificada:** Os administradores podem gerir a redundância {{ .Get "app" }}, a replicação de dados e a monitorização através de uma única consola SafeKit. Isto torna a alta disponibilidade acessível a equipas sem conhecimentos especializados em "administração de clusters".
-  * **Verificadores Personalizados:** O SafeKit vai além da monitorização básica de serviços; **oferece verificadores** para monitorizar a integridade do processo da {{ .Get "app" }}. O sistema é altamente extensível, permitindo a adição de verificadores personalizados, adaptados ao seu ambiente.
+  * **Armazenamento:** o SafeKit usa discos locais. Não precisa de SAN, rede iSCSI nem vSAN.
+  * **Edições:** a replicação nativa de algumas aplicações exige uma edição Enterprise. O SafeKit **não precisa da edição Enterprise**. Funciona com a edição Standard e até com a **edição gratuita**.
+  * **Subscrições:** o SafeKit tem uma **licença perpétua**. O software é seu. Não há subscrição obrigatória nem aumentos de preço anuais inesperados.
+  * **Custos operacionais (OPEX):** não precisa de formação específico nem de consultores externos para a manutenção.
+  * **Número de CPUs:** o preço não depende do número de CPUs ou núcleos. Duas licenças protegem {{ .Get "app" }} em dois servidores.
 
+### É possível configurar um cluster mirror para {{ .Get "app" }} sem conhecimentos de clustering? {#mirror-cluster-without-clustering-skills}
 
-### Como é que o SafeKit reduz o Custo Total de Propriedade (TCO) de {{ .Get "app" }} em comparação com o clustering padrão? {#safekit-mirror-ha-tco}
+Sim. O [guia de instalação rápida]({{ .Get "guide" }}) explica como configurar um cluster mirror para {{ .Get "app" }}. Não precisa de conhecimentos de SAN ou de clustering. O SafeKit fornece scripts prontos para uso que reiniciam **{{ .Get "app" }}** em caso de failover. Esta solução é mais simples de implementar e manter do que um cluster tradicional.
 
-Ao contrário das soluções tradicionais de alta disponibilidade, o SafeKit foi concebido para operar com o **mínimo absoluto de sobrecarga de infraestrutura**, sem comprometer a fiabilidade. As principais poupanças em comparação com os clusters de failover tradicionais incluem:
+### Que outras aplicações pode o SafeKit proteger? {#supported-applications-and-environments}
 
-  * **Custos de armazenamento nulos:** O SafeKit utiliza uma arquitetura sem partilha de recursos que funciona com discos locais. Isto elimina a necessidade de hardware SAN dispendioso, redes iSCSI ou configurações vSAN complexas.
-  * **Não é necessária a Enterprise Edition:** Embora o mecanismo de replicação nativo possa exigir licenças Enterprise dispendiosas, o SafeKit **não necessita da Enterprise Edition**. Funciona perfeitamente com a edição padrão e até mesmo com a **edição gratuita**, proporcionando alta disponibilidade a uma fração do custo.
-  * **Verdadeira Eficiência de 2 Nós:** Ao contrário dos clusters padrão que frequentemente requerem uma "testemunha" (um 3º nó, disco ou partilha de ficheiros) para manter um quórum, o SafeKit oferece alta disponibilidade total com apenas **dois servidores redundantes**.
-  * **Sem subscrições forçadas:** O SafeKit oferece uma **licença perpétua**. O software é seu, evitando a "armadilha da subscrição" e os aumentos de preço anuais imprevisíveis, comuns nos modelos modernos baseados apenas na nuvem ou em subscrição.
-  * **Baixas Despesas Operacionais (OPEX):** Como uma solução plug-and-play, não requer formação especializada ou consultoria externa dispendiosa para manutenção, ao contrário das complexas ferramentas de clustering de código aberto.
-  * **Preços independentes da CPU:** O licenciamento é independente do número de CPUs ou núcleos. Com apenas duas licenças para dois nós, pode proteger {{ .Get "app" }} contra falhas.
+O SafeKit funciona **no Windows e no Linux**. Oferece **replicação síncrona em tempo real** e failover automático para:
 
+  * **Máquinas virtuais:** máquinas virtuais Hyper-V ou KVM completas.
+  * **Contentores:** Docker, Podman e K3s (Kubernetes).
+  * **Dados e serviços:** pastas, serviços e bases de dados.
+  * **Cloud:** aplicações executadas na cloud.
 
-### É possível configurar um cluster mirror {{ .Get "app" }} sem conhecimentos de clustering? {#mirror-cluster-without-clustering-skills}
+O SafeKit também oferece **clusters farm** com **balanceamento de carga e failover** para aplicações sem estado, como servidores web.
 
-Sim. Este artigo explica como [implementar rapidamente um cluster mirror {{ .Get "app" }}]({{ .Get "guide" }}) sem a necessidade de gestão especializada de SAN ou de competências complexas de clustering de alta disponibilidade. Ao utilizar **os scripts de failover automatizados** do SafeKit para gerir a replicação e o reinício da **{{ .Get "app" }}**, obtém uma solução de redundância robusta que é significativamente mais simples de implementar e manter do que as soluções de clustering tradicionais.
-
-### Além {{ .Get "app" }}, que aplicações e ambientes o SafeKit pode proteger? {#supported-applications-and-environments}
-
-O SafeKit é uma solução versátil de alta disponibilidade **para Windows e Linux**. Permite **a replicação síncrona em tempo real** e o failover automático para uma vasta gama de cargas de trabalho críticas, incluindo:
-
-  * **Ambientes Virtuais e Físicos:** Máquinas virtuais Hyper-V ou KVM completas.
-  * **Orquestração de contentores:** ambientes Docker, Podman e K3s (Kubernetes).
-  * **Dados e Serviços:** Diretórios de ficheiros individuais, serviços e várias bases de dados.
-  * **Infraestrutura em Nuvem:** Alta disponibilidade para aplicações em nuvem.
-
-
-O SafeKit também oferece aos **clusters farm** **balanceamento de carga de rede nativo e failover** para aplicações sem estado, como **servidores web**.
-
-💡 [Explore a lista completa de soluções de alta disponibilidade suportadas aqui.](/pt-pt/solutions/)
+💡 [Consulte a lista completa de soluções de alta disponibilidade SafeKit](/solutions/)
 
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-mirror-pt-pt app=%q  %%}}" (.Get "app")) }}
@@ -112,23 +103,21 @@ O SafeKit também oferece aos **clusters farm** **balanceamento de carga de rede
 {{ $.Page.RenderString "{{%  insert-safekit-usage-pt-pt  %}}" }}
 
 
-## Comparação: SafeKit para {{ .Get "app" }} vs. Outras Soluções de Agrupamento {#safekit-mirror-ha-comparison}
+## Comparação: SafeKit para {{ .Get "app" }} vs. outras soluções de clustering {#safekit-mirror-ha-comparison}
 
-Funcionalidade | SafeKit para {{ .Get "app" }} | Agrupamento de Failover de Armazenamento Partilhado | Replicação de Base de Dados  
----|---|---|---  
-Arquitetura | SANless (Sem Partilha de Recursos) | Armazenamento Partilhado (SAN/NAS) | Sem Partilha  
-Reconfiguração da Aplicação | Nenhum (Executa no local) | Obrigatório (Mover dados para disco partilhado) | Nenhum  
-Âmbito da Replicação | Aplicação Completa (Base de Dados + Configuração + Registos) | Dados do Disco Partilhado | Apenas dados da base de dados  
-Tipo de Replicação | Síncrono (RPO zero) | Síncrono (via SAN) | Depende das Edições (Frequentemente Assíncrono)  
-Lógica de Failover/Failback | Totalmente Automático | Totalmente Automático | Frequentemente manual ou complexo  
-Dependência do AD/LDAP | Independente (Não é necessário AD) | Obrigatório no Windows (Active Directory) | Independente  
-Complexidade da Implementação | Baixo (< 30 minutos) | Elevado (AD, Armazenamento, Quorum) | Médio (Apenas Replicação, Sem Redundância)  
+| Recurso | SafeKit para {{ .Get "app" }} | Cluster de failover com armazenamento partilhado | Replicação de base de dados |
+|---|---|---|---|
+| Arquitetura | Sem partilha (sem SAN) | Armazenamento partilhado (SAN ou NAS) | Sem partilha |
+| Alterações na aplicação | Nenhuma (a aplicação permanece onde está instalada) | Necessárias (dados movidos para o disco partilhado) | Nenhuma |
+| Dados replicados | Aplicação inteira (base de dados, configuração, logs) | Dados no disco partilhado | Somente o base de dados |
+| Tipo de replicação | Síncrona (RPO = 0) | Síncrona (através da SAN) | Depende da edição (frequentemente assíncrona) |
+| Failover e failback | Automáticos | Automáticos | Geralmente manuais ou complexos |
+| Dependência de AD/LDAP | Nenhuma | Active Directory obrigatório no Windows | Nenhuma |
+| Implementação | Simples (menos de 30 minutos) | Complexa (AD, armazenamento, quórum) | Média (somente replicação, sem failover) |
 
-**Em resumo**, ao eliminar a necessidade de uma SAN e simplificar a implementação — removendo dependências como o **Active Directory** e configurações especializadas **do Quorum** — o SafeKit oferece uma alternativa de alta disponibilidade (HA) enxuta e independente de hardware. Isto resulta num Custo Total de Propriedade (TCO) significativamente mais baixo, ao mesmo tempo que garante que o seu ambiente {{ .Get "app" }} permanece resiliente, com perda de dados zero e recuperação automatizada.
+**Em resumo:** o SafeKit não precisa de SAN, de Active Directory nem de uma configuração de quórum específica. É uma solução de alta disponibilidade simples que funciona em qualquer hardware. O TCO é menor, e {{ .Get "app" }} continua disponível, sem perda de dados e com recuperação automática.
 
-## Guia em Vídeo: Configuração de um cluster mirror HA do SafeKit {#videoguide-safekit-mirror-cluster}
+## Guia em vídeo: configurar um cluster mirror SafeKit {#videoguide-safekit-mirror-cluster}
 
 
 {{ $.Page.RenderString "{{%  insert-safekit-mirror-video-pt-pt  %}}" }}
-
-
