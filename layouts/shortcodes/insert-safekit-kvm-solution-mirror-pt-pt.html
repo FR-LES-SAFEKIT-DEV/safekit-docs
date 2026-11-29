@@ -1,221 +1,183 @@
-{{/* translation: translate_md 2026-11-07.17 | glossaire 2026-11-07.21 | Translation LLM | 17 expressions */}}
-{{/* Shortcode: insert-safekit-kvm-solution-mirror-en — 1 instance in 1 file */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-kvm-solution-mirror-pt-pt — 1 instance in 1 file */}}
+{{/* Parameters: app (optional; omitted or "KVM" = generic text) */}}
 {{/* Source: content\solutions\linux-kvm-high-availability-replication-automatic-failover-load-balancing.md */}}
+{{- $app := .Get "app" -}}
+{{- if or (not $app) (eq $app "KVM") -}}{{- $app = "aplicações críticas" -}}{{- end -}}
 
+![Cluster de alta disponibilidade KVM do SafeKit para {{ $app }}: replicação de VMs em tempo real e failover automático](/wp-content/uploads/2026/01/safekit-kvm-repli-720-720.jpg "w:512")
 
+**Cluster KVM do SafeKit para {{ $app }}**
 
-## SafeKit para {{ .Get "app" }}: Cluster {{ .Get "app" }} SANless de 2 Nós {#safekit-kvm-tco}
+## SafeKit para {{ $app }}: cluster KVM de 2 nós sem SAN {#safekit-kvm-tco}
 
-**SafeKit para {{ .Get "app" }}** oferece **alta disponibilidade** sem interrupções, ao mesmo tempo que reduz significativamente o Custo Total de Propriedade (TCO). Ao eliminar o hardware e os custos operacionais do clustering tradicional, SafeKit oferece uma alternativa de alta disponibilidade (HA) simplificada, com 2 nós, para pilhas de virtualização complexas.
+**SafeKit para {{ $app }}** oferece alta disponibilidade com dois servidores Linux KVM. É uma solução apenas de software: não precisa de armazenamento partilhado nem de um terceiro servidor. Isto reduz o custo total de propriedade (TCO).
 
-  * **Investimento SAN Zero para HA:** Obtenha redundância total usando arquitetura sem partilha de recursos. Funciona com discos locais padrão, eliminando a necessidade de hardware SAN dispendioso, switches de canal de fibra e manutenção especializada de armazenamento, geralmente necessários para Alta Disponibilidade.
-  * **Redundância independente de hardware:** Evite a dependência de um único fornecedor. Crie o seu cluster de alta disponibilidade utilizando qualquer marca de servidor ou tipo de armazenamento interno, prolongando o ciclo de vida do hardware existente e reduzindo os custos de substituição.
-  * **Operações de HA Simplificadas:** Não é necessário um "especialista em clustering" para manter o tempo de atividade. Os módulos plug-and-play do SafeKit e a consola web unificada reduzem as horas de trabalho necessárias para a implementação de HA e monitorização diária.
-  * **Licenciamento com Custo Previsível:** Ao contrário dos modelos baseados em subscrição, SafeKit oferece Alta Disponibilidade através de uma licença perpétua de pagamento único. Isto garante um orçamento previsível e elimina o risco de aumentos anuais de preços para infraestruturas críticas.
-  * **Verdadeira Eficiência de Alta Disponibilidade em 2 Nós:** A maioria das soluções de Alta Disponibilidade requer um terceiro nó "testemunha" para evitar a divisão do sistema. SafeKit oferece um cluster robusto de 2 nós, poupando 33% em hardware, energia e espaço em rack desde o primeiro dia.
+  * **Sem SAN:** o SafeKit utiliza os discos locais de cada servidor. Não precisa de SAN, de switches Fibre Channel nem de manutenção do armazenamento.
+  * **Qualquer hardware:** pode utilizar servidores de qualquer marca, com qualquer tipo de armazenamento interno. Também pode reutilizar os seus servidores existentes.
+  * **Operação simples:** não precisa de um especialista em clustering. Módulos prontos a utilizar e uma única consola web reduzem o tempo de implementação e de monitorização diária.
+  * **Licença perpétua:** paga uma única vez. Não há subscrição obrigatória nem aumento de preço anual inesperado.
+  * **Apenas dois servidores:** a maioria dos clusters precisa de um terceiro servidor testemunha para evitar o split-brain. O SafeKit precisa apenas de dois servidores. Poupa em hardware, energia e espaço em rack.
 
+O SafeKit é uma camada de software leve. Oferece alta disponibilidade de nível empresarial por uma fração do custo dos pacotes de virtualização tradicionais.
 
-Ao consolidar **a Alta Disponibilidade** numa camada de software leve, SafeKit oferece redundância de nível empresarial e continuidade de negócios por uma fração do custo das suítes de virtualização tradicionais.
+<a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-kvm/">⚡ Guia de instalação rápida de um cluster HA KVM ></a>
 
-
-![Arquitetura de Cluster {{ .Get "app" }} de Alta Disponibilidade SafeKit](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
-
-**Cluster HA SafeKit para {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="/pt-pt/quick-install/safekit-quick-installation-guide-with-kvm/">⚡ Guia de instalação rápida do cluster HA {{ .Get "app" }} ></a>
 ## Índice {#toc}
 
-  * [Como é que o software SafeKit implementa de forma simples um cluster de alta disponibilidade {{ .Get "app" }} sem armazenamento partilhado numa SAN?](#safekit-kvm-ha-cluster)
-  * [Como funciona o cluster {{ .Get "app" }} SafeKit ?](#safekit-kvm-ha-how-it-works)
-  * [Limitações de Alta Disponibilidade SafeKit](#safekit-ha-limitations)
-  * [Comparação: SafeKit para {{ .Get "app" }} vs. Agrupamento Tradicional](#safekit-kvm-ha-comparison)
-  * [Guia em vídeo SafeKit para {{ .Get "app" }}](#videoguide-safekit-kvm-cluster)
+  * [Como implementa o SafeKit um cluster de alta disponibilidade para {{ $app }} sem SAN?](#safekit-kvm-ha-cluster)
+  * [Como funciona o cluster KVM do SafeKit?](#safekit-kvm-ha-how-it-works)
+  * [Limitações da alta disponibilidade SafeKit](#safekit-ha-limitations)
+  * [Comparação: SafeKit para {{ $app }} e o clustering tradicional](#safekit-kvm-ha-comparison)
+  * [Guia em vídeo: configurar um cluster KVM do SafeKit](#videoguide-safekit-kvm-cluster)
   * [🔍 Centro de navegação de alta disponibilidade do SafeKit](#hub)
 
+## Como implementa o SafeKit um cluster de alta disponibilidade para {{ $app }} sem SAN? {#safekit-kvm-ha-cluster}
 
-## Como é que o software SafeKit implementa de forma simples um cluster de alta disponibilidade {{ .Get "app" }} sem armazenamento partilhado numa SAN? {#safekit-kvm-ha-cluster}
+### O que é a solução KVM do SafeKit para {{ $app }}? {#safekit-kvm-ha-solution}
 
-### Qual é a solução de alta disponibilidade SafeKit para {{ .Get "app" }} ? {#what-is-the-safekit-ha-solution-for--get-app-}
+O SafeKit oferece alta disponibilidade para {{ $app }} em dois servidores de qualquer marca. Não precisa de armazenamento partilhado nem de conhecimentos específicos de clustering.
 
-SafeKit oferece alta disponibilidade para {{ .Get "app" }} entre dois servidores de qualquer marca.
+O princípio é simples:
 
-Este artigo explica como implementar rapidamente um cluster {{ .Get "app" }} sem armazenamento partilhado numa SAN e sem conhecimentos específicos.
+  * A aplicação é executada numa máquina virtual (VM) no KVM.
+  * O SafeKit assegura a **replicação em tempo real** e o **failover automático** da VM.
 
-O princípio da solução é colocar a aplicação crítica numa máquina virtual sob {{ .Get "app" }}. SafeKit implementa **a replicação em tempo real e o failover automático da máquina virtual**.
+O KVM é o hipervisor gratuito incluído em todas as versões do Linux.
 
-Tenha em atenção que o {{ .Get "app" }} é o hipervisor gratuito incluído em todas as versões Linux.
+### Posso executar várias aplicações no mesmo cluster? {#safekit-kvm-multiple-vms}
 
-### Como posso executar várias aplicações num cluster {{ .Get "app" }} de alta disponibilidade sem uma SAN? {#how-can-i-run-multiple-applications-in-a-high-availability--get-app--cluster-without-a-san}
+Sim. Pode colocar várias aplicações em **várias VMs**. O SafeKit replica e reinicia cada VM de forma independente. Com a consola do SafeKit, pode mover cada VM de um servidor para o outro. Isto distribui a carga num **cluster ativo-ativo**.
 
-Várias aplicações podem ser instaladas em **várias máquinas virtuais replicadas e reiniciadas pelo SafeKit**. Tem a possibilidade de migrar cada máquina virtual entre os dois servidores com a consola SafeKit e, assim, equilibrar a carga num **cluster ativo-ativo**.
+### Alta disponibilidade ao nível da aplicação ou da VM: qual escolher? {#application-vs-vm-high-availability}
 
-### Devo escolher alta disponibilidade ao nível da aplicação ou ao nível da máquina virtual (VM)? {#should-i-choose-high-availability-at-the-application-level-or-the-virtual-machine-vm-level}
+O SafeKit suporta os dois modelos:
 
-Com SafeKit, tem a flexibilidade de escolher o modelo de redundância que melhor se adapta às suas necessidades.
+  * **Alta disponibilidade ao nível da VM** (Hyper-V ou KVM): o SafeKit replica a máquina virtual inteira. É a opção mais simples, porque não precisa de conhecer a aplicação.
+  * **Alta disponibilidade ao nível da aplicação:** o SafeKit replica apenas as pastas de dados da aplicação. Em caso de failover, reinicia apenas os serviços da aplicação, não o sistema operativo inteiro. Esta opção funciona com servidores físicos, máquinas virtuais e na cloud, com qualquer hipervisor.
 
-**A redundância ao nível da máquina virtual** (para {{ .Get "app" }} ou Hyper-V) é a mais simples de implementar, pois replica a máquina virtual inteira, não exigindo qualquer conhecimento da aplicação interna.
+### Quais são as vantagens do SafeKit em relação a outras soluções de alta disponibilidade para KVM? {#safekit-kvm-ha-advantages}
 
-Alternativamente, **a redundância ao nível da aplicação** é mais granular; apenas replica pastas de dados específicas e reinicia os serviços da aplicação, em vez de todo o sistema operativo.
+A maioria dos clusters KVM precisa de um sistema de ficheiros distribuído (como o Ceph) ou de uma SAN para o failover das VMs. O SafeKit utiliza uma **arquitetura sem partilha** e é simples de gerir:
 
-Embora a alta disponibilidade ao nível da máquina virtual seja mais fácil de configurar, a alta disponibilidade ao nível da aplicação é independente do hipervisor e pode ser executada em ambientes físicos, virtuais ou na nuvem.
+  * **Replicação em tempo real integrada:** o SafeKit replica as VMs de forma síncrona. Não precisa de gerir uma camada de armazenamento separada.
+  * **Apenas dois servidores:** outros clusters precisam frequentemente de um terceiro servidor testemunha para o quórum. O SafeKit precisa apenas de dois servidores.  
+[Saiba mais sobre o mecanismo de heartbeat e quórum do SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
+  * **Uma única consola:** a consola web do SafeKit gere o failover das VMs, a replicação e o balanceamento de carga. Não precisa de um especialista em clustering.
+  * **Checkers:** o SafeKit deteta quando uma VM falha. Em seguida, reinicia a VM localmente ou faz o failover para o outro servidor. Pode adicionar checkers personalizados para o seu ambiente.
 
-### Quais são as vantagens distintivas do SafeKit para alta disponibilidade {{ .Get "app" }} em comparação com os concorrentes? {#what-are-the-distinctive-advantages-of-safekit-for--get-app--high-availability-compared-to-competitors}
+### Como é que o SafeKit reduz o TCO em relação a soluções do tipo VMware? {#safekit-kvm-ha-tco}
 
-SafeKit diferencia-se das soluções tradicionais de clustering {{ .Get "app" }} através da sua **arquitetura sem partilha de recursos** e gestão simplificada. Enquanto a maioria dos concorrentes exige sistemas de ficheiros distribuídos complexos (como o Ceph) ou uma SAN central para gerir a migração de máquinas virtuais em caso de falha, SafeKit oferece:
+O SafeKit precisa de uma infraestrutura mínima, sem reduzir a fiabilidade. Em relação ao VMware ou a soluções open source complexas, poupa em:
 
-  * **Replicação integrada em tempo real: A** sincronização de dados está integrada diretamente na solução, garantindo que as máquinas virtuais {{ .Get "app" }} são espelhadas de forma síncrona, sem a sobrecarga de gerir uma camada de armazenamento separada.
-  * **Agrupamento Simplificado de 2 Nós:** Ao contrário das pilhas empresariais que recomendam um quórum de "testemunha" de 3 nós, SafeKit oferece alta disponibilidade total com apenas dois servidores redundantes. [Saiba mais sobre o nosso mecanismo de pulsação e quórum](/pt-pt/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
-  * **Gestão Unificada:** Os administradores podem gerir a migração de máquinas virtuais, a replicação e o balanceamento de carga através de uma única consola SafeKit, tornando-a acessível a equipas sem conhecimentos especializados em clustering.
-  * **Verificadores Personalizados:** SafeKit vai além da monitorização de hardware; utiliza **verificadores personalizados** para detetar se uma VM falhou, acionando automaticamente um reinício local ou um failover para o nó redundante. O sistema também é altamente extensível, permitindo a fácil integração de novos verificadores personalizados, definidos pelo utilizador, adaptados ao seu ambiente específico.
+  * **Servidores:** outras soluções precisam frequentemente de três servidores para o quórum. O SafeKit precisa apenas de **dois servidores**.
+  * **Armazenamento:** o SafeKit utiliza discos locais. Não precisa de SAN, de vSAN nem de uma rede de armazenamento dedicada.
+  * **Subscrições:** o SafeKit tem uma **licença perpétua**. O software é seu. Não há subscrição obrigatória nem aumentos de preço anuais inesperados.
+  * **Custos operacionais (OPEX):** não precisa de formação específica nem de consultores externos para a manutenção.
+  * **Número de CPUs:** o preço não depende do número de CPUs ou de núcleos. Duas licenças para dois servidores protegem várias VMs KVM.
 
+### Posso configurar um cluster KVM para {{ $app }} sem SAN nem competências de clustering? {#kvm-cluster-without-clustering-skills}
 
-### Como é que SafeKit reduz o Custo Total de Propriedade (TCO) em comparação com soluções do tipo VMware? {#how-does-safekit-reduce-the-tco-total-cost-of-ownership-compared-to-vmware-type-solutions}
+Sim. O [guia de instalação rápida](/quick-install/safekit-quick-installation-guide-with-kvm/) explica como configurar um cluster KVM. Não precisa de competências de SAN ou de clustering. O SafeKit fornece scripts prontos a utilizar que replicam e reiniciam as VMs em caso de failover. Esta solução é mais simples de implementar e manter do que os pacotes de virtualização tradicionais.
 
-Ao contrário da maioria das soluções de alta disponibilidade no mercado, SafeKit foi concebido para operar com o **mínimo absoluto de recursos de hardware**, sem comprometer a segurança ou a fiabilidade. As principais poupanças em comparação com o VMware ou alternativas complexas de código aberto incluem:
+### Que outras aplicações pode o SafeKit proteger? {#supported-applications-and-environments}
 
-  * **Verdadeira Eficiência de 2 Nós:** Enquanto a maioria das pilhas empresariais ou soluções de código aberto requer um quórum de "testemunha" de 3 nós para evitar a divisão do sistema, SafeKit oferece alta disponibilidade total com apenas **dois servidores redundantes**.
-  * **Custos de armazenamento nulos:** SafeKit utiliza uma arquitetura sem partilha de recursos que funciona com discos locais, eliminando a necessidade de hardware SAN ou vSAN dispendioso e de redes de armazenamento especializadas.
-  * **Sem subscrições forçadas:** Ao contrário dos modelos modernos de subscrição, SafeKit oferece uma **licença perpétua**. O software é seu, evitando a "armadilha da subscrição" e os aumentos anuais imprevisíveis de preços.
-  * **Baixas Despesas Operacionais (OPEX):** Como uma solução plug-and-play, não requer formação especializada ou consultoria externa dispendiosa para manutenção, ao contrário das complexas ferramentas de clustering de código aberto.
-  * **Preços independentes da CPU:** O licenciamento é independente do número de CPUs ou núcleos. Com apenas duas licenças para dois nós, pode proteger várias máquinas virtuais {{ .Get "app" }}.
+O SafeKit funciona **no Windows e no Linux**. Oferece **replicação síncrona em tempo real** e failover automático para:
 
+  * **Máquinas virtuais:** máquinas virtuais Hyper-V ou KVM completas.
+  * **Contentores:** Docker, Podman e K3s (Kubernetes).
+  * **Dados e serviços:** pastas, serviços e bases de dados.
+  * **Cloud:** aplicações executadas na cloud.
 
-### É possível configurar um cluster {{ .Get "app" }} sem SAN ou conhecimentos complexos de clustering? {#is-it-possible-to-set-up-a--get-app--cluster-without-san-or-complex-clustering-skills}
+O SafeKit também oferece **clusters farm** com **balanceamento de carga e failover** para aplicações sem estado, como servidores web.
 
-Sim. Este artigo explica como [implementar rapidamente um cluster {{ .Get "app" }}](/pt-pt/quick-install/safekit-quick-installation-guide-with-kvm/) sem a necessidade de gestão especializada de SAN ou de competências complexas de clustering de alta disponibilidade. Ao utilizar **os scripts de failover automatizados** do SafeKit para gerir a replicação e o reinício das máquinas virtuais **{{ .Get "app" }}**, obtém uma solução de redundância robusta que é significativamente mais simples de implementar e manter do que as pilhas de virtualização empresariais tradicionais.
+💡 [Consulte a lista completa de soluções de alta disponibilidade SafeKit](/solutions/)
 
-### Além {{ .Get "app" }}, que aplicações e ambientes SafeKit pode proteger? {#beyond--get-app--which-applications-and-environments-can-safekit-protect}
+## Como funciona o cluster KVM do SafeKit? {#safekit-kvm-ha-how-it-works}
 
-SafeKit é uma solução versátil de alta disponibilidade que vai muito além da simples comutação por falha de máquinas virtuais. Permite **a replicação síncrona em tempo real** e a comutação por falha automática para uma vasta gama de cargas de trabalho críticas, incluindo:
+Os passos seguintes descrevem uma VM num módulo mirror. Cada VM replicada é executada no seu próprio módulo mirror (até 32 VMs). O servidor primário de cada módulo pode ser o servidor KVM 1 ou o servidor KVM 2.
 
-  * **Ambientes Virtuais e Físicos:** Máquinas virtuais Hyper-V ou {{ .Get "app" }} V completas.
-  * **Orquestração de contentores:** ambientes Docker, Podman e K3s (Kubernetes).
-  * **Dados e Serviços:** Diretórios de ficheiros individuais, serviços e várias bases de dados.
-  * **Infraestrutura em Nuvem:** Alta disponibilidade para aplicações em nuvem.
+### 1. Como funciona a replicação em tempo real? {#safekit-kvm-step1-replication}
 
+O servidor 1 (PRIM) executa a VM. O SafeKit replica os ficheiros da VM (disco rígido virtual e configuração da VM) em tempo real. Apenas as alterações nos ficheiros são enviadas pela rede.
 
-SafeKit também oferece aos **clusters farm** **balanceamento de carga de rede nativo e failover** para aplicações sem estado, como **servidores web**.
+![Replicação ao nível do byte dos ficheiros da VM num cluster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
-💡 [Explore a lista completa de soluções de alta disponibilidade suportadas aqui.](/pt-pt/solutions/)
+A replicação é [síncrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). Ao contrário da replicação assíncrona, nenhum dado é perdido em caso de falha.
 
-## Como funciona o cluster {{ .Get "app" }} SafeKit ? {#safekit-kvm-ha-how-it-works}
+Basta configurar a pasta da VM no SafeKit. Não há pré-requisitos quanto à organização dos discos. A pasta pode estar no disco do sistema.
 
-Os passos seguintes são descritos para uma máquina virtual {{ .Get "app" }} dentro de um módulo mirror. Cada máquina virtual replicada é executada num módulo mirror independente (com um máximo de 32 máquinas virtuais) com um servidor primário que pode ser o servidor {{ .Get "app" }} 1 ou o servidor {{ .Get "app" }} 2.
+### 2. O que acontece durante um failover automático? {#safekit-kvm-step2-failover}
 
-### 1. Como funciona a replicação em tempo real para {{ .Get "app" }} ? {#1-how-does-real-time-replication-work-for--get-app-}
+Quando o servidor 1 falha, o servidor 2 assume. O SafeKit reinicia a VM no servidor 2. O KVM encontra no servidor 2 ficheiros da VM atualizados, porque o SafeKit os replicou.
 
-O Servidor 1 (PRIM) executa a VM {{ .Get "app" }} (máquina virtual). SafeKit replica em tempo real os ficheiros da VM (disco rígido virtual, configuração da VM). Apenas as alterações feitas nos ficheiros são replicadas através da rede.
+A VM é executada no servidor 2 e atualiza os seus ficheiros locais. Estas atualizações deixam de ser replicadas para o servidor 1.
 
+![Failover da VM num cluster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
-![Replicação de ficheiros ao nível de byte num cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+O tempo de failover é o tempo de deteção da falha (30 segundos por predefinição) mais o tempo de reinício da VM.
 
+### 3. Como são ressincronizados os dados após uma falha? {#safekit-kvm-step3-failback}
 
-A replicação é [síncrona](/pt-pt/best-practises/synchronous-replication-vs-asynchronous-replication/), sem perda de dados em caso de falha, ao contrário da replicação assíncrona.
+O failback consiste em reiniciar o servidor 1 depois de corrigir o problema. O SafeKit ressincroniza automaticamente os ficheiros da VM.
 
-Basta configurar o nome do diretório da VM no SafeKit. Não existem pré-requisitos quanto à organização do disco. O diretório pode estar localizado no disco do sistema.
+![Failback num cluster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
-### 2. O que acontece durante uma falha automática {{ .Get "app" }} ? {#2-what-happens-during-an-automatic--get-app--failover}
+O failback não para a VM. A VM continua a ser executada no servidor 2.
 
-Quando o Servidor 1 falha, o Servidor 2 assume o controlo. SafeKit reinicia a VM {{ .Get "app" }} no Servidor 2. {{ .Get "app" }} encontra os ficheiros replicados pelo SafeKit atualizados no Servidor 2.  
-A máquina virtual continua a ser executada no Servidor 2, modificando localmente os seus ficheiros, que deixam de ser replicados para o Servidor 1.
+### 4. Como volta o cluster ao funcionamento normal? {#safekit-kvm-step4-normal}
 
+Após a ressincronização, os ficheiros da VM voltam a estar em modo espelho, como no passo 1. O cluster volta ao modo de alta disponibilidade. A VM é executada no servidor 2, e o SafeKit replica as atualizações dos ficheiros para o servidor 1.
 
-![Failover da {{ .Get "app" }} num cluster mirror](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Regresso ao funcionamento normal num cluster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
+Para voltar a executar a VM no servidor 1, pode comutá-la manualmente na consola web num momento adequado. Também pode configurar uma comutação automática.
 
-O tempo de failover é igual ao tempo de deteção de falhas (definido como 30 segundos por predefinição) mais o tempo de reinicialização da VM.
+### Como configurar um cluster KVM do SafeKit para {{ $app }}? {#safekit-mirror-cluster-configure}
 
-### 3. Como são os dados sincronizados após uma falha {{ .Get "app" }} ? {#3-how-is-data-synchronized-after-a--get-app--failure}
+![Consola web do SafeKit: configuração de um cluster KVM de 2 nós para {{ $app }}, com replicação de VMs e failover automático](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
 
-A recuperação de falhas envolve reiniciar o Servidor 1 após a resolução do problema que causou a falha. SafeKit resincroniza automaticamente os ficheiros da VM.
+A **consola web do SafeKit** simplifica a configuração. Em poucos passos, configura um **cluster SafeKit para {{ $app }}**:
 
+  * Em `VM_PATH`, introduza o caminho raiz da pasta replicada onde estão os ficheiros da VM (`/var/lib/libvirt/images`).
+  * Em `VM_NAME`, introduza o nome da VM (`VM1`).
 
-![Recuperação de falhas num cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+O cluster inclui um [checker de split-brain que trata o isolamento de rede](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Detalhes técnicos sobre o heartbeat e a prevenção de split-brain"). Não precisa de um terceiro servidor testemunha nem de uma rede de heartbeat adicional.
 
+### Como monitorizar um cluster KVM do SafeKit para {{ $app }}? {#safekit-mirror-cluster-monitoring}
 
-A recuperação de falhas ocorre sem perturbar a máquina virtual {{ .Get "app" }}, que pode continuar a ser executada no Servidor 2.
+![Consola web do SafeKit: monitorização de um cluster mirror de 2 nós para {{ $app }}, com os estados PRIM e SECOND e a replicação em tempo real](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
 
-### 4. Como é restaurado o funcionamento normal {{ .Get "app" }} ? {#4-how-is-normal--get-app--operation-restored}
+A **consola web do SafeKit** mostra em tempo real o estado do cluster e o progresso da sincronização dos dados.
 
-Após a reintegração, os ficheiros da VM voltam a estar em modo mirror, como no passo 1. O sistema volta a estar em modo de alta disponibilidade, com a VM {{ .Get "app" }} a ser executada no Servidor 2 e SafeKit a replicar as atualizações de ficheiros para o Servidor 1.
+Para um cluster de 2 nós, a consola mostra a função de cada servidor:
 
+  * **PRIM (primário):** o servidor ativo. Executa a VM, escreve os ficheiros da VM no seu disco local e replica-os em tempo real para o servidor secundário.
+  * **SECOND (secundário):** o servidor de reserva. Recebe as atualizações de forma síncrona e está pronto para assumir se o servidor primário falhar.
+  * **ALONE:** o cluster funciona apenas num servidor (por exemplo, durante uma manutenção ou após uma falha). A redundância perde-se temporariamente.
+  * **Ressincronização:** quando um servidor que falhou reinicia, o seu estado fica laranja enquanto os dados são ressincronizados em segundo plano. A VM continua disponível.
 
-![Regresso ao funcionamento normal num cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+Com **um clique**, também pode mover a função primária para o outro servidor, por exemplo para uma manutenção planeada. Os utilizadores podem continuar a trabalhar.
 
-
-Se o administrador desejar que a máquina virtual seja executada no Servidor 1, isso pode ser feito manualmente através da consola web num momento apropriado, ou automaticamente através da configuração.
-
-### Como configurar um cluster {{ .Get "app" }} SafeKit ? {#safekit-mirror-cluster-configure}
-
-
-![Consola Web SafeKit: Painel de controlo de cluster {{ .Get "app" }} de 2 nós para replicação de máquinas virtuais e failover automático.](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
-
-
-A **consola web SafeKit** oferece uma interface intuitiva para configurar a alta disponibilidade das suas aplicações críticas. Em apenas alguns passos, pode configurar um **cluster {{ .Get "app" }} SafeKit** para garantir a continuidade do negócio:
-
-  * Introduza em `VM_PATH` o caminho raiz do diretório replicado (/var/lib/libvirt/images) onde os ficheiros da VM {{ .Get "app" }} residem.
-  * Introduza em `VM_NAME` o nome da máquina virtual (VM1) {{ .Get "app" }}.
-
-
-O cluster SafeKit inclui um [verificador dedicado de "split-brain" para resolver problemas de isolamento de rede](</pt-pt/best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Detalhes técnicos sobre o heartbeat e a prevenção de split-brain") sem a necessidade de uma terceira máquina testemunha ou de uma rede adicional de "heartbeat".
-
-### Como monitorizar um cluster {{ .Get "app" }} SafeKit ? {#safekit-mirror-cluster-monitoring}
-
-
-![Consola Web SafeKit: Monitorização em tempo real de um cluster {{ .Get "app" }} mirror de 2 nós, mostrando os estados PRIM e SECOND com replicação de dados ativa.](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
-
-
-A **consola de gestão SafeKit** oferece uma visão unificada da sua infraestrutura de alta disponibilidade. Permite aos administradores monitorizar o **estado operacional** do cluster e acompanhar a sincronização de dados em tempo real.
-
-Para um cluster {{ .Get "app" }} com 2 nós, a consola exibe claramente as funções de cada servidor:
-
-  * **PRIM (Primário):** O nó ativo que executa atualmente a aplicação e gere o IP Virtual. Executa escritas no armazenamento local e replicação em tempo real para o nó secundário.
-  * **SECOND:** O nó de reserva recebe atualizações síncronas ao nível de byte. Está pronto para assumir o controlo instantaneamente se o Primário falhar.
-  * **ALONE Estado:** Alerta visualmente quando o cluster está a ser executado num único nó (por exemplo, durante a manutenção ou após uma falha), indicando que a redundância foi temporariamente perdida.
-  * **Progresso da Ressincronização:** Quando um nó que falhou recupera, o seu estado fica laranja durante a reintegração de dados em segundo plano, garantindo que não haja tempo de inatividade durante a fase de "regresso ao normal".
-
-
-Além de simples ícones de estado, a interface oferece **orquestração de failover com um clique**, permitindo reatribuir manualmente a função primária para manutenção planeada, garantindo simultaneamente a disponibilidade contínua para a atividade do utilizador.
-
-Tenha em atenção que, se implementar várias máquinas virtuais para replicação e failover, terá vários widgets PRIM/SECOND. Isto permite o failover independente para cada máquina virtual e a capacidade de distribuir a carga pelos servidores.
-
+Se replicar várias VMs, a consola mostra um widget PRIM/SECOND para cada VM. Cada VM faz o failover de forma independente, e pode distribuir a carga entre os dois servidores.
 
 {{ $.Page.RenderString "{{%  insert-safekit-usage-pt-pt  %}}" }}
 
+## Comparação: SafeKit para {{ $app }} e o clustering tradicional {#safekit-kvm-ha-comparison}
 
-## Comparação: SafeKit para {{ .Get "app" }} vs. Agrupamento Tradicional {#safekit-kvm-ha-comparison}
+| Funcionalidade | SafeKit para {{ $app }} | Solução empresarial (ex.: VMware) | KVM open source padrão |
+|---|---|---|---|
+| Arquitetura | Sem partilha (sem SAN) | Armazenamento partilhado (SAN ou vSAN) | Complexa (Ceph ou DRBD) |
+| Alta disponibilidade | Espelho síncrono em 2 servidores | No mínimo 3 servidores (testemunha vSAN) | Manual, ou quórum com 3 servidores |
+| Replicação | Ao nível do byte, nos ficheiros | Ao nível do bloco, nos discos (vSAN) | Variável (ficheiro ou bloco) |
+| Failover | Automático | Automático (vSphere HA) | Scripts complexos |
+| TCO | Baixo (licença perpétua) | Alto (subscrições anuais) | OPEX elevado (manutenção) |
+| Competências necessárias | Generalista de TI | Certificação específica | Especialista em Linux |
+| Implementação | Menos de 30 minutos | De horas a dias | Vários dias de configuração |
 
-Funcionalidade | SafeKit para {{ .Get "app" }} | Empresarial (por exemplo, VMware) | {{ .Get "app" }} Padrão de Código Aberto  
----|---|---|---  
-Arquitetura | SANless (Sem Partilha de Recursos) | Armazenamento Partilhado (SAN/vSAN) | Complexo (Ceph/DRBD)  
-Alta Disponibilidade | Mirror Síncrono de 2 Nós | Mínimo de 3 nós (vSAN Witness) | Quórum Manual ou de 3 Nós  
-Replicação | Ficheiro ao nível de byte | Nível de bloco de disco (vSAN) | Variável (Ficheiro/Bloco)  
-Lógica de contingência | Totalmente Automático | Automático (vSphere HA) | Escritas Complexas  
-Custo Total de Propriedade (CTP) | Baixo (Licença Perpétua) | Elevado (Assinaturas Anuais) | Elevados custos operacionais (manutenção)  
-É necessária experiência | Técnico de Informática Geral | Certificação Especializada | Engenheiro Especialista Linux  
-Tempo de Implementação | < 30 minutos | De Horas a Dias | Dias de Configuração  
+**Em resumo:** o SafeKit não precisa de SAN nem de um terceiro servidor testemunha. É a forma mais simples de obter alta disponibilidade para {{ $app }}. O TCO é muito inferior ao das soluções empresariais ou das soluções open source manuais.
 
-**Em resumo**, SafeKit para {{ .Get "app" }} oferece o caminho mais simples para a **Alta Disponibilidade**, eliminando a necessidade de uma SAN e de um terceiro nó "testemunha", reduzindo drasticamente o **Custo Total de Propriedade (TCO)** em comparação com soluções empresariais ou de código aberto manuais.
+## Guia em vídeo: configurar um cluster KVM do SafeKit {#videoguide-safekit-kvm-cluster}
 
-## Guia em Vídeo: Configuração de um cluster HA SafeKit para {{ .Get "app" }} {#videoguide-safekit-kvm-cluster}
+A configuração de um cluster KVM é muito semelhante à de um cluster Hyper-V. O vídeo abaixo mostra o Hyper-V. Dá-lhe uma ideia clara de como configurar o KVM com o SafeKit.
 
-A configuração de alta disponibilidade para {{ .Get "app" }} é muito semelhante à configuração do Hyper-V. Ao assistir a este vídeo sobre Hyper-V, terá uma ideia clara de como configurar **{{ .Get "app" }}** com a arquitetura "shared-nothing" do SafeKit.
-
-### Vídeo SafeKit: Agrupamento de Máquinas Virtuais com Hyper-V (5:15) {#demo-hyperv}
-
-Neste vídeo, descubra como SafeKit implementa **alta disponibilidade para Hyper-V** sem a complexidade de uma SAN. Aprenda a configurar **a replicação de máquinas virtuais** entre dois nós para garantir uma comutação de falha perfeita para as suas cargas de trabalho virtualizadas críticas.
-
-### Destaques do Vídeo {#video-highlights}
-
-  1. 🎬 [Visão geral da arquitetura: 2 nós Hyper-V e 2 máquinas virtuais](https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s) (0:49)
-  2. 🎬 [Configuração do cluster e dos módulos hyperv.safe](https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s) (1:59)
-  3. 🎬 [Teste em direto: replicação de máquinas virtuais, migração e comutação automática em caso de falha](https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s) (2:26)
-
-
-### Implementação Passo a Passo: {#step-by-step-implementation}
-
-  * 🛠️ [Inicie o seu período de avaliação gratuito e siga o guia de instalação rápida Hyper-V](/pt-pt/quick-install/safekit-quick-installation-guide-with-hyper-v/)
-
-
-
+{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-pt-pt  %}}" }}
