@@ -65,7 +65,7 @@ O SafeKit suporta os dois modelos:
 Muitas soluções precisam de uma SAN ou de uma configuração de replicação complexa. O SafeKit usa uma **arquitetura sem partilha** e é simples de implementar:
 
   * **Replicação síncrona sem perda de dados:** se um servidor falhar, nenhum dado se perde (**RPO = 0**). O SafeKit replica os bases de dados de {{ .Get "app" }} e **qualquer outra pasta** (logs, ficheiros de configuração etc.).
-  * **Apenas dois servidores:** outros clusters frequentemente precisam de uma testemunha (um terceiro servidor, um disco ou um partilha de ficheiros) para o quórum. O SafeKit precisa de apenas dois servidores. Isto reduz os custos e a complexidade.  
+  * **Apenas dois servidores:** outros clusters frequentemente precisam de uma testemunha (um terceiro servidor, um disco ou uma partilha de ficheiros) para o quórum. O SafeKit precisa de apenas dois servidores. Isto reduz os custos e a complexidade.  
 [Saiba mais sobre o mecanismo de heartbeat e quórum do SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Uma única consola:** a consola web do SafeKit gere o failover, a replicação e a monitorização de {{ .Get "app" }}. Não precisa de um especialista em clustering.
   * **Checkers:** o SafeKit monitoriza os processos de {{ .Get "app" }}. Pode adicionar checkers personalizados para o seu ambiente.
@@ -77,7 +77,7 @@ O SafeKit precisa de uma infraestrutura mínima, sem reduzir a fiabilidade. Em c
   * **Armazenamento:** o SafeKit usa discos locais. Não precisa de SAN, rede iSCSI nem vSAN.
   * **Edições:** a replicação nativa de algumas aplicações exige uma edição Enterprise. O SafeKit **não precisa da edição Enterprise**. Funciona com a edição Standard e até com a **edição gratuita**.
   * **Subscrições:** o SafeKit tem uma **licença perpétua**. O software é seu. Não há subscrição obrigatória nem aumentos de preço anuais inesperados.
-  * **Custos operacionais (OPEX):** não precisa de formação específico nem de consultores externos para a manutenção.
+  * **Custos operacionais (OPEX):** não precisa de formação específica nem de consultores externos para a manutenção.
   * **Número de CPUs:** o preço não depende do número de CPUs ou núcleos. Duas licenças protegem {{ .Get "app" }} em dois servidores.
 
 ### É possível configurar um cluster mirror para {{ .Get "app" }} sem conhecimentos de clustering? {#mirror-cluster-without-clustering-skills}
@@ -109,7 +109,7 @@ O SafeKit também oferece **clusters farm** com **balanceamento de carga e failo
 |---|---|---|---|
 | Arquitetura | Sem partilha (sem SAN) | Armazenamento partilhado (SAN ou NAS) | Sem partilha |
 | Alterações na aplicação | Nenhuma (a aplicação permanece onde está instalada) | Necessárias (dados movidos para o disco partilhado) | Nenhuma |
-| Dados replicados | Aplicação inteira (base de dados, configuração, logs) | Dados no disco partilhado | Somente o base de dados |
+| Dados replicados | Aplicação inteira (base de dados, configuração, logs) | Dados no disco partilhado | Apenas a base de dados |
 | Tipo de replicação | Síncrona (RPO = 0) | Síncrona (através da SAN) | Depende da edição (frequentemente assíncrona) |
 | Failover e failback | Automáticos | Automáticos | Geralmente manuais ou complexos |
 | Dependência de AD/LDAP | Nenhuma | Active Directory obrigatório no Windows | Nenhuma |
