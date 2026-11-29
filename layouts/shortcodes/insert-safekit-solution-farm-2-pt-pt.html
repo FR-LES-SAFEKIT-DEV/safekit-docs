@@ -1,108 +1,98 @@
-{{/* translation: translate_md 2026-11-07.16 | glossaire 2026-11-07.18 | Translation LLM | 16 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-2-en — 6 instances in 6 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-2-pt-pt — 6 instances in 6 files */}}
+{{/* Parameters: app (optional; omitted = generic text), guide, img */}}
 {{/* Source: content\architectures\network-load-balancing-cluster.md */}}
+{{- $app := .Get "app" | default "aplicações críticas" -}}
 
+![Cluster farm SafeKit para {{ $app }}: IP virtual, balanceamento de carga de rede, failover automático e failback automático]({{ .Get "img" }} "w:512")
 
+**Cluster NLB <span class="notranslate farm-term" translate="no">Farm</span> SafeKit para {{ $app }}**
 
-## O cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit: Balanceador de Carga de Software e Failover Automático para {{ .Get "app" }} {#safekit-farm-cluster-overview}
+## Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit: balanceamento de carga por software e failover automático para {{ $app }} {#safekit-farm-cluster-overview}
 
-Um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ .Get "app" }} é uma solução de Balanceamento de Carga de Rede (NLB) definida por software, concebida para ambientes de aplicações escaláveis. Fornece **balanceamento de carga e redundância integrados diretamente nos servidores de aplicações**, eliminando a necessidade de balanceadores de carga de hardware dedicados, servidores proxy ou configurações multicast complexas.
+Um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit oferece balanceamento de carga de rede (NLB) e failover automático para {{ $app }}. É uma solução apenas de software: o SafeKit é executado diretamente nos servidores aplicacionais. Não precisa de um balanceador de carga de hardware, de um servidor proxy nem de uma configuração multicast.
 
-### Quais são as vantagens de um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ .Get "app" }} ? {#safekit-farm-cluster-advantages}
+### Quais são as vantagens de um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }}? {#safekit-farm-cluster-advantages}
 
-  * **Software tudo-em-um:** Combina IP virtual, balanceamento de carga e failover/failback automático num único pacote de software.
-  * **Sem Hardware Especial:** Substitui os dispendiosos balanceadores de carga de hardware por uma solução puramente de software para Windows ou Linux, que pode ser gerida por administradores de sistemas em vez de engenheiros de rede.
-  * **Monitorização Profunda e Autocorreção:** Utiliza "verificadores" ao nível da aplicação para monitorizar processos específicos da aplicação, detetando falhas mesmo que o servidor ainda esteja em funcionamento; em seguida, aciona um reinício automático do serviço ou uma comutação de contingência, se necessário.
-  * **Capacidade Híbrida <span class="notranslate farm-term" translate="no">Farm</span> e Mirror:** Permite, de forma única, misturar um cluster <span class="notranslate farm-term" translate="no">farm</span> (para balanceamento de carga de front-ends) com um cluster mirror (para replicação de dados síncrona de back-ends).
-  * **Alta Disponibilidade OEM:** Permite que os fornecedores de software incorporem o clustering nativo nas suas aplicações, fornecendo um produto "pronto para cluster" e apenas de software, sem infraestrutura adicional.
+  * **Software tudo-em-um:** IP virtual, balanceamento de carga, failover automático e failback automático num só produto.
+  * **Sem hardware especial:** uma solução de software para Windows e Linux substitui os dispendiosos balanceadores de carga de hardware. Os administradores de sistemas podem geri-la. Não precisa de um engenheiro de redes.
+  * **Monitorização das aplicações:** os checkers monitorizam os processos da aplicação. O SafeKit deteta uma falha do software, mesmo que o servidor continue a funcionar. Em seguida, reinicia o serviço ou faz o failover para outro servidor.
+  * **Clusters <span class="notranslate farm-term" translate="no">Farm</span> e mirror combinados:** pode combinar um cluster <span class="notranslate farm-term" translate="no">farm</span> para os servidores front-end (balanceamento de carga) com um cluster mirror para os servidores back-end (replicação síncrona).
+  * **Alta disponibilidade para fabricantes de software (OEM):** os fabricantes podem integrar o SafeKit na sua aplicação. Entregam um produto pronto para cluster, apenas de software, sem infraestrutura adicional.
 
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guia de instalação rápida: cluster <span class="notranslate farm-term" translate="no">farm</span> para {{ $app }} ></a>
 
-![Arquitetura de Cluster {{ .Get "app" }} de Alta Disponibilidade SafeKit que oferece IP Virtual, Failover Automático, failback automático e Balanceamento de Carga de Rede]({{ .Get "img" }} "w:512")
-
-**Cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guia rápido de instalação de cluster para {{ .Get "app" }} ></a>
 ## Índice {#toc}
 
-  * [Como o software SafeKit implementa de forma simples um cluster de balanceamento de carga de rede {{ .Get "app" }} (NLB)?](#safekit-farm-ha-cluster)
-  * [Como funciona o cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit com {{ .Get "app" }} ?](#safekit-farm-cluster)
-  * [Comparação: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ .Get "app" }} vs. Outras Soluções de Agrupamento NLB](#safekit-farm-ha-comparison)
-  * [Guia em Vídeo: Configuração de um cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit](#videoguide-safekit-farm-cluster)
+  * [Como implementa o SafeKit o balanceamento de carga de rede para {{ $app }}?](#safekit-farm-ha-cluster)
+  * [Como funciona o cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }}?](#safekit-farm-cluster)
+  * [Comparação: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }} e balanceadores de carga de hardware](#safekit-farm-ha-comparison)
+  * [Guia em vídeo: configurar um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit](#videoguide-safekit-farm-cluster)
   * [🔍 Centro de navegação de alta disponibilidade do SafeKit](#hub)
 
+## Como implementa o SafeKit o balanceamento de carga de rede para {{ $app }}? {#safekit-farm-ha-cluster}
 
-## Como o software SafeKit implementa de forma simples um cluster de balanceamento de carga de rede {{ .Get "app" }} (NLB)? {#safekit-farm-ha-cluster}
+### O que é a solução <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }}? {#safekit-farm-nlb-solution}
 
-### Qual é a solução SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB para {{ .Get "app" }} ? {#safekit-farm-nlb-solution}
+O SafeKit oferece balanceamento de carga de rede e alta disponibilidade para {{ $app }} em dois ou mais servidores. Não precisa de um balanceador de carga de hardware nem de competências de rede específicas.
 
-SafeKit oferece balanceamento de carga de rede e alta disponibilidade para {{ .Get "app" }} em dois ou mais servidores.
+O utilizador define:
 
-Este artigo explica como implementar rapidamente um cluster {{ .Get "app" }} sem balanceadores de carga de hardware ou conhecimentos especializados em redes.
+  * um endereço IP virtual com regras de balanceamento de carga,
+  * os nomes dos serviços da aplicação,
+  * os checkers que monitorizam a aplicação.
 
-A solução funciona através da definição de um IP virtual com regras de balanceamento de carga, os nomes dos serviços {{ .Get "app" }} e os verificadores de estado.
+Em seguida, o SafeKit oferece **balanceamento de carga de rede** e **failover automático**. O serviço escala e continua disponível.
 
-SafeKit permite, então, **o balanceamento de carga da rede** e **a comutação automática de falhas** para garantir a escalabilidade e a disponibilidade contínua do serviço.
+### Como simplifica o SafeKit o balanceamento de carga em comparação com as soluções de hardware? {#software-load-balancing-vs-hardware}
 
-### Como é que SafeKit simplifica o balanceamento de carga em comparação com as soluções de hardware? {#software-load-balancing-vs-hardware}
+O SafeKit substitui o hardware de balanceamento de carga por uma **solução apenas de software**. Não precisa de um appliance dedicado: o SafeKit é executado diretamente nos seus servidores aplicacionais **Windows ou Linux**.
 
-SafeKit simplifica a gestão, substituindo o hardware tradicional de balanceamento de carga (NLB) por uma **solução puramente de software**.
+Os fabricantes de software também podem oferecer **alta disponibilidade OEM**: integram o **SafeKit** na sua aplicação. Entregam uma **solução pronta para cluster e apenas de software**, com balanceamento de carga e failover integrados.
 
-Em vez de exigir um dispositivo físico dedicado, SafeKit é executado diretamente em servidores de aplicações padrão **Windows ou Linux**.
+### Quais são as vantagens do balanceamento de carga por software para {{ $app }}? {#software-load-balancing-benefits}
 
-Os fornecedores de software podem oferecer **Alta Disponibilidade OEM** integrando **SafeKit** diretamente na sua pilha de aplicações. Esta parceria permite aos fornecedores entregar uma **solução autónoma, "pronta para cluster" e apenas de software**, que inclui balanceamento de carga nativo e capacidades de failover.
+O SafeKit substitui um hardware dispendioso por software. As vantagens são:
 
-### Quais são os benefícios do balanceamento de carga baseado em software do SafeKit para {{ .Get "app" }} ? {#software-load-balancing-benefits}
+  * **Elevado desempenho:** o SafeKit gere o tráfego e o IP virtual (VIP) no kernel do sistema operativo. Não precisa de equipamento de rede adicional.
+  * **Exploração simples:** os administradores de sistemas gerem o cluster com uma única consola web. Não precisam de certificação de redes.
+  * **TCO mais baixo:** não compra nem mantém balanceadores de carga de hardware. Isto reduz o investimento (CAPEX) e os custos de manutenção.
 
-SafeKit substitui o hardware dispendioso por uma abordagem de software simplificada que oferece:
+### Em que difere a monitorização do SafeKit das verificações de estado NLB padrão? {#application-monitoring-vs-nlb-health-checks}
 
-  * **Alto Desempenho:** Gerencia o tráfego e o IP Virtual (VIP) ao nível do kernel do sistema operativo, garantindo velocidade sem necessidade de equipamento de rede adicional.
-  * **Simplicidade Operacional:** Permite que os administradores de sistemas gerenciem clusters através de uma interface unificada, sem a necessidade de certificações de rede especializadas.
-  * **Custo total de propriedade (TCO) mais baixo:** Reduz os custos de capital (CAPEX) e de manutenção ao eliminar a necessidade de balanceadores de carga de hardware dedicados.
+Os balanceadores de carga padrão utilizam simples **pings** e verificações de porta. Só verificam se o servidor está a funcionar. O SafeKit inclui **checkers aplicacionais**: verificam os processos da aplicação.
 
+Assim, o SafeKit pode detetar uma aplicação com falha num servidor que está a funcionar. Em seguida, **reinicia o serviço automaticamente** ou envia o tráfego para outro servidor. As soluções NLB padrão não o permitem.
 
-### Em que é que a monitorização de aplicações SafeKit difere das verificações de estado padrão do NLB? {#application-monitoring-vs-nlb-health-checks}
+### Posso configurar um cluster <span class="notranslate farm-term" translate="no">farm</span> para {{ $app }} sem competências de clustering? {#farm-cluster-without-clustering-skills}
 
-Ao contrário do hardware NLB padrão, que se baseia em **pings** simples e verificações de portas, SafeKit possui **verificadores integrados ao nível da aplicação**. Enquanto um balanceador tradicional apenas confirma se um servidor está "ativo", SafeKit monitoriza a saúde real de processos {{ .Get "app" }} específicas.
+Sim. O [guia de instalação rápida]({{ .Get "guide" }}) explica como configurar um cluster <span class="notranslate farm-term" translate="no">farm</span>. Não precisa de competências de rede ou de clustering. O **IP virtual** do SafeKit faz o balanceamento de carga. Esta solução é mais simples de implementar e manter do que as soluções NLB tradicionais.
 
-Este monitoramento profundo permite que o sistema detete estados "zombie" — onde o servidor está ativo, mas o software falhou — acionando **reinicializações automáticas do serviço** ou redirecionamento de tráfego que as soluções NLB padrão não conseguem executar.
+### Que outras aplicações pode o SafeKit proteger? {#supported-applications-and-environments}
 
-### É possível configurar um cluster <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }} Farm sem ter conhecimentos de clustering? {#farm-cluster-without-clustering-skills}
+O SafeKit funciona **no Windows e no Linux**. Com os clusters mirror, oferece também **replicação síncrona em tempo real** e failover automático para:
 
-Sim. Este artigo explica como [implementar rapidamente um cluster <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }} Farm]({{ .Get "guide" }}) sem a necessidade de conhecimentos especializados e complexos de rede. Ao utilizar **o IP virtual** do SafeKit para gerir o balanceamento de carga da rede da **{{ .Get "app" }}**, obtém uma solução robusta e escalável que é significativamente mais simples de implementar e manter do que as soluções tradicionais de NLB.
+  * **Máquinas virtuais:** máquinas virtuais Hyper-V ou KVM completas.
+  * **Contentores:** Docker, Podman e K3s (Kubernetes).
+  * **Dados e serviços:** pastas, serviços e bases de dados.
+  * **Cloud:** aplicações executadas na cloud.
 
-### Além {{ .Get "app" }}, que aplicações e ambientes SafeKit pode proteger? {#supported-applications-and-environments}
-
-SafeKit é uma solução versátil de alta disponibilidade **para Windows e Linux**. Permite a criação clusters mirror com **replicação síncrona em tempo real** e failover automático para uma vasta gama de cargas de trabalho críticas, incluindo:
-
-  * **Ambientes Virtuais e Físicos:** Máquinas virtuais Hyper-V ou KVM completas.
-  * **Orquestração de contentores:** ambientes Docker, Podman e K3s (Kubernetes).
-  * **Dados e Serviços:** Diretórios de ficheiros individuais, serviços e várias bases de dados.
-  * **Infraestrutura em Nuvem:** Alta disponibilidade para aplicações em nuvem.
-
-
-💡 [Explore a lista completa de soluções de alta disponibilidade suportadas aqui.](/pt-pt/solutions/)
-
+💡 [Consulte a lista completa de soluções de alta disponibilidade SafeKit](/solutions/)
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-pt-pt app=%q  %%}}" (.Get "app")) }}
 
+## Comparação: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }} e balanceadores de carga de hardware {#safekit-farm-ha-comparison}
 
-## Comparação: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ .Get "app" }} vs. Outras Soluções de Agrupamento NLB {#safekit-farm-ha-comparison}
+| Funcionalidade | Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (software) | Balanceadores de carga de hardware |
+|---|---|---|
+| Arquitetura | Software no kernel do Windows e do Linux | Appliances proprietários dedicados |
+| Gestão | Administradores de sistemas, com uma consola web simples | Engenheiros de redes, com competências e certificações específicas |
+| Monitorização | Checkers aplicacionais que monitorizam processos ou serviços web | Apenas ping ou verificação de porta |
+| Autorrecuperação | Reinício local automático dos serviços com falha | Sem reinício: o tráfego deixa de ser enviado para o servidor com falha |
+| Infraestrutura | Servidores físicos, máquinas virtuais (VMware, Hyper-V) ou cloud | Cablagem específica e espaço em rack |
+| Custo (TCO) | Baixo: utiliza os servidores existentes, sem hardware para manter | Elevado: compra, licenças, manutenção e energia |
 
-Funcionalidade | Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (Software) | Balanceadores de Carga de Hardware  
----|---|---  
-Arquitetura | Software de nível de kernel: Integração nativa nos sistemas operativos Windows e Linux. | Hardware proprietário: Dispositivos físicos dedicados.  
-Gestão | Administradores de sistema: Gerido através de uma simples consola web; não é necessário ter formação em redes. | Engenheiros de Redes: Requerem competências especializadas e certificações CLI.  
-Monitorização da Saúde | Verificadores de Aplicações: Monitorização aprofundada de processos específicos ou serviços web. | Ping de Rede: Verificação básica para saber se o servidor ou a porta são acessíveis.  
-Autocura | Inteligência de Reinicialização Integrada: Reinicia automaticamente os serviços que falharam localmente. | Failover Passivo: Simplesmente para de enviar tráfego para o nó com falha.  
-Infraestrutura | Agnóstico: Funciona em instâncias físicas, virtuais (VMware, Hyper-V) ou na nuvem. | Rígido: Requer cablagem física específica e espaço para o rack de rede.  
-Custo (Custo Total de Propriedade) | Baixo CAPEX/OPEX: Utiliza os recursos de servidor existentes; sem manutenção de hardware dispendiosa. | Elevado Investimento: Custos iniciais elevados, acrescidos de despesas recorrentes com licenciamento e energia.  
+**Em resumo:** o cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit substitui o hardware de balanceamento de carga por software. O balanceamento de carga e o reinício automático são executados diretamente nos servidores aplicacionais. Poupa o custo e a complexidade de um hardware externo.
 
-**Em resumo**, o **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** representa uma evolução estratégica da tradicional rede pesada em hardware para um modelo moderno **de alta disponibilidade definido por software**. Ao integrar o balanceamento de carga e a inteligência de autorreparação diretamente nos servidores de aplicações, SafeKit elimina o custo e a complexidade do hardware externo de "intermediação".
-
-## Guia em Vídeo: Configuração de um cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#videoguide-safekit-farm-cluster}
-
+## Guia em vídeo: configurar um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-pt-pt  %}}" }}
-
-

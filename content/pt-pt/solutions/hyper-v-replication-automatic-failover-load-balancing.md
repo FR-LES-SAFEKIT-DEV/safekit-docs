@@ -15,7 +15,7 @@ schemaApplications: ["Hyper-V"]
 # Cluster de failover Hyper-V sem disco partilhado {#hyper-v-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-hyperv-solution-mirror-pt-pt app="Hyper-V"  %}}
+{{%  insert-safekit-hyperv-solution-mirror-pt-pt app=""  %}}
 
 {{%  insert-safekit-hub-pt-pt  %}}
 

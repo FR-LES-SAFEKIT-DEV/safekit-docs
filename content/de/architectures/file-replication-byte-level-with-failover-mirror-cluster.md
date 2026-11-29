@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # SafeKit-Mirror-Cluster: Echtzeitreplikation und Failover {#safekit-mirror-cluster-real-time-replication-and-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-de app="Windows oder Linux" guide="/de/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-de app="" guide="/de/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-de  %}}
 

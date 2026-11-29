@@ -15,7 +15,7 @@ schemaApplications: ["Hyper-V"]
 # 공유 스토리지 없는 Hyper-V 장애 조치 클러스터 {#hyper-v-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-hyperv-solution-mirror-ko app="Hyper-V"  %}}
+{{%  insert-safekit-hyperv-solution-mirror-ko app=""  %}}
 
 {{%  insert-safekit-hub-ko  %}}
 

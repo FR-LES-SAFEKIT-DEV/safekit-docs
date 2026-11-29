@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # SafeKit mirror 클러스터: 실시간 복제 및 장애 조치 {#safekit-mirror-cluster-real-time-replication-and-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-ko app="Windows 또는 Linux" guide="/ko/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ko app="" guide="/ko/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ko  %}}
 

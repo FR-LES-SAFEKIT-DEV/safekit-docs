@@ -1,108 +1,98 @@
-{{/* translation: translate_md 2026-11-07.16 | glossaire 2026-11-07.18 | Translation LLM | 29 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-2-en — 6 instances in 6 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-2-zh-hans — 6 instances in 6 files */}}
+{{/* Parameters: app (optional; omitted = generic text), guide, img */}}
 {{/* Source: content\architectures\network-load-balancing-cluster.md */}}
+{{- $app := .Get "app" | default "关键应用程序" -}}
 
+![适用于 {{ $app }} 的 SafeKit farm 集群：虚拟 IP、网络负载均衡、自动故障切换和自动故障恢复]({{ .Get "img" }} "w:512")
 
+**适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群**
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：仅软件的 NLB 和 {{ .Get "app" }} 的自动故障转移 {#safekit-farm-cluster-overview}
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：适用于 {{ $app }} 的软件负载均衡和自动故障切换 {#safekit-farm-cluster-overview}
 
-SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（适用于 {{ .Get "app" }}） 是一种软件定义网络负载均衡(NLB) 解决方案，专为可扩展的应用程序环境而设计。它**直接在应用程序服务器上提供集成负载均衡和故障转移**，无需专用硬件负载均衡器、代理服务器或复杂的多播配置。
+SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为 {{ $app }} 提供网络负载均衡（NLB）和自动故障切换。这是一种纯软件解决方案：SafeKit 直接在应用服务器上运行。无需硬件负载均衡器、代理服务器或组播配置。
 
-### SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为 {{ .Get "app" }} 带来的优势是什么？ {#safekit-farm-cluster-advantages}
+### 适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群有哪些优势？ {#safekit-farm-cluster-advantages}
 
-  * **一体化软件：** 将虚拟 IP、负载均衡和自动故障转移/故障恢复功能整合到单个软件包中。
-  * **无需专用硬件：** 使用纯软件解决方案取代昂贵的硬件负载均衡器，适用于 Windows 或 Linux，可由系统管理员而非网络工程师进行管理。
-  * **深度监控和自我修复：** 使用应用程序级别的“检查器”来监控特定的应用程序进程，即使服务器仍在运行，也能检测到崩溃；然后，它会在必要时触发自动服务重启或故障转移。
-  * **混合 <span class="notranslate farm-term" translate="no">Farm</span> 和 Mirror 功能：** 独特地允许 <span class="notranslate farm-term" translate="no">farm</span> 集群（用于前端的负载平衡）与 mirror 集群（用于后端的数据同步复制）混合使用。
-  * **OEM 高可用性：** 使软件供应商能够将原生集群嵌入到其应用程序中，提供“集群就绪”的纯软件产品，而无需额外的基础设施。
+  * **一体化软件：** 在一个产品中提供虚拟 IP、负载均衡、自动故障切换和自动故障恢复。
+  * **无需专用硬件：** 适用于 Windows 和 Linux 的软件解决方案取代昂贵的硬件负载均衡器。系统管理员即可管理，无需网络工程师。
+  * **应用监控：** 检查器监控应用进程。即使服务器仍在运行，SafeKit 也能检测到软件崩溃，然后重启服务或故障切换到另一台服务器。
+  * **<span class="notranslate farm-term" translate="no">Farm</span> 集群与镜像集群结合：** 可以将用于前端服务器的 <span class="notranslate farm-term" translate="no">farm</span> 集群（负载均衡）与用于后端服务器的镜像集群（同步复制）结合使用。
+  * **面向软件厂商的高可用性（OEM）：** 厂商可以将 SafeKit 嵌入其应用中，交付支持集群的纯软件产品，无需额外基础设施。
 
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ 快速安装指南：适用于 {{ $app }} 的 <span class="notranslate farm-term" translate="no">farm</span> 集群 ></a>
 
-![SafeKit 高可用性 {{ .Get "app" }} 集群架构提供虚拟 IP、自动故障转移、自动回切和网络负载均衡]({{ .Get "img" }} "w:512")
-
-**适用于 {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ .Get "app" }} 集群快速安装指南 ></a>
 ## 目录 {#toc}
 
-  * [SafeKit 软件如何简单地实现 {{ .Get "app" }}网络负载均衡(NLB) 集群？](#safekit-farm-ha-cluster)
-  * [SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群如何与 {{ .Get "app" }} 配合使用？](#safekit-farm-cluster)
-  * [比较：适用于 {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与其它 NLB 集群解决方案](#safekit-farm-ha-comparison)
-  * [视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群](#videoguide-safekit-farm-cluster)
+  * [SafeKit 如何为 {{ $app }} 实现网络负载均衡？](#safekit-farm-ha-cluster)
+  * [适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群如何工作？](#safekit-farm-cluster)
+  * [比较：适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与硬件负载均衡器](#safekit-farm-ha-comparison)
+  * [视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群](#videoguide-safekit-farm-cluster)
   * [🔍 SafeKit 高可用性导航中心](#hub)
 
+## SafeKit 如何为 {{ $app }} 实现网络负载均衡？ {#safekit-farm-ha-cluster}
 
-## SafeKit 软件如何简单地实现 {{ .Get "app" }}网络负载均衡(NLB) 集群？ {#safekit-farm-ha-cluster}
+### 什么是适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 解决方案？ {#safekit-farm-nlb-solution}
 
-### SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB {{ .Get "app" }} 解决方案是什么？ {#safekit-farm-nlb-solution}
+SafeKit 在两台或更多服务器上为 {{ $app }} 提供网络负载均衡和高可用性。无需硬件负载均衡器，也无需专门的网络技能。
 
-SafeKit 为跨两台或多台服务器的 {{ .Get "app" }} 提供网络负载均衡和高可用性。
+您需要定义：
 
-本文介绍了如何在没有硬件负载均衡器或专业网络技能的情况下快速实施 {{ .Get "app" }} 集群。
+  * 带有负载均衡规则的虚拟 IP 地址，
+  * 应用服务的名称，
+  * 监控应用程序的检测器。
 
-该解决方案通过定义具有负载均衡规则、{{ .Get "app" }} 服务名称和运行状况检查器的虚拟 IP 来工作。
-
-SafeKit 随后启用**网络负载均衡**和**自动故障转移**，以确保可扩展性和服务的持续可用性。
+然后，SafeKit 提供**网络负载均衡**和**自动故障切换**。服务可以扩展并保持可用。
 
 ### 与硬件解决方案相比，SafeKit 如何简化负载均衡？ {#software-load-balancing-vs-hardware}
 
-SafeKit 通过用**纯软件解决方案**取代传统的“中间人”NLB 硬件来简化管理。
+SafeKit 用**纯软件解决方案**取代负载均衡硬件。无需专用设备：SafeKit 直接在您的 **Windows 或 Linux** 应用服务器上运行。
 
-SafeKit 无需专用物理设备，可直接在标准 **Windows 或 Linux** 应用服务器上运行。
+软件厂商还可以提供 **OEM 高可用性**：将 **SafeKit** 集成到其应用中，交付内置负载均衡和故障切换的**支持集群的纯软件解决方案**。
 
-软件供应商可以通过将 **SafeKit** 直接集成到其应用程序堆栈中，提供 **OEM 高可用性**。这种合作关系使供应商能够提供一个独立的 **“集群就绪”的纯软件解决方案**，其中包括原生负载平衡和故障转移功能。
+### 软件负载均衡为 {{ $app }} 带来哪些优势？ {#software-load-balancing-benefits}
 
-### SafeKit 的软件负载均衡技术为 {{ .Get "app" }} 带来了哪些优势？ {#software-load-balancing-benefits}
+SafeKit 用软件取代昂贵的硬件。优势如下：
 
-SafeKit 以简化的软件方法取代了昂贵的硬件，提供：
+  * **高性能：** SafeKit 在操作系统内核中管理流量和虚拟 IP（VIP）。无需额外的网络设备。
+  * **操作简单：** 系统管理员通过一个 Web 控制台管理集群，无需网络认证。
+  * **更低的 TCO：** 无需购买或维护硬件负载均衡器。这降低了投资（CAPEX）和维护成本。
 
-  * **高性能：** 在操作系统内核级别管理流量和虚拟 IP (VIP)，确保速度，无需额外的网络设备。
-  * **操作简便：** 允许系统管理员通过统一界面管理集群，而无需专业的网络认证。
-  * **降低总拥有成本：** 无需专用硬件负载均衡器，从而减少资本支出和维护成本。
+### SafeKit 的监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
 
+标准负载均衡器使用简单的 **ping** 和端口检查，只检查服务器是否在运行。SafeKit 包含**应用检查器**：它们检查应用进程。
 
-### SafeKit 应用程序监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
+因此，SafeKit 能够检测到运行中的服务器上已故障的应用，然后**自动重启服务**或将流量发送到另一台服务器。标准 NLB 解决方案无法做到这一点。
 
-与依赖简单 **ping** 和端口检查的标准 NLB 硬件不同，SafeKit 具有**集成的应用程序级检查器**。传统负载均衡器仅确认服务器是否“存活”，而 SafeKit 监控特定 {{ .Get "app" }} 进程的实际运行状况。
+### 没有集群技能，能否为 {{ $app }} 搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#farm-cluster-without-clustering-skills}
 
-这种深度监控使系统能够检测到“僵尸”状态（即服务器正常运行但软件崩溃），从而触发**自动服务重启**或流量重定向，而标准 NLB 解决方案无法执行这些操作。
+可以。[快速安装指南]({{ .Get "guide" }})介绍了如何搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群。无需网络或集群技能。SafeKit 的**虚拟 IP** 负责负载均衡。与传统 NLB 解决方案相比，该解决方案更易于部署和维护。
 
-### 是否可以在没有集群技能的情况下建立 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#farm-cluster-without-clustering-skills}
+### SafeKit 还可以保护哪些其他应用程序？ {#supported-applications-and-environments}
 
-是的。本文介绍了如何在不需要专业和复杂网络技能的情况下[快速实现 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 集群]({{ .Get "guide" }})。通过使用 SafeKit 的**虚拟 IP** 来处理 **{{ .Get "app" }}** 的网络负载均衡，您可以获得一个强大且可扩展的解决方案，其部署和维护比传统的 NLB 解决方案简单得多。
+SafeKit 可在 **Windows 和 Linux** 上运行。借助镜像集群，它还为以下对象提供**同步实时复制**和自动故障切换：
 
-### 除了 {{ .Get "app" }}，SafeKit 还能保护哪些应用和环境？ {#supported-applications-and-environments}
+  * **虚拟机：** 完整的 Hyper-V 或 KVM 虚拟机。
+  * **容器：** Docker、Podman 和 K3s（Kubernetes）。
+  * **数据和服务：** 文件夹、服务和数据库。
+  * **云：** 在云中运行的应用程序。
 
-SafeKit 是一款**适用于 Windows 和 Linux** 多功能高可用性解决方案。**它支持 mirror 集群，具有同步实时复制**和自动故障转移功能，适用于各种关键工作负载，包括：
-
-  * **虚拟和物理环境：** 完整的 Hyper-V 或 KVM 虚拟机。
-  * **容器编排：** Docker、Podman 和 K3s (Kubernetes) 环境。
-  * **数据与服务：** 单个文件目录、服务和各种数据库。
-  * **云基础设施：** 为云应用程序提供高可用性。
-
-
-💡 [在此处查看支持的 HA 解决方案的完整列表。](/zh-hans/solutions/)
-
+💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-zh-hans app=%q  %%}}" (.Get "app")) }}
 
+## 比较：适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与硬件负载均衡器 {#safekit-farm-ha-comparison}
 
-## 比较：适用于 {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与其它 NLB 集群解决方案 {#safekit-farm-ha-comparison}
+| 功能 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（软件） | 硬件负载均衡器 |
+|---|---|---|
+| 架构 | Windows 和 Linux 内核中的软件 | 专用的专有设备 |
+| 管理 | 系统管理员，使用简单的 Web 控制台 | 网络工程师，需要专门技能和认证 |
+| 监控 | 监控进程或 Web 服务的应用检查器 | 仅 ping 或端口检查 |
+| 自我修复 | 在本地自动重启故障服务 | 不重启：只是不再向故障服务器发送流量 |
+| 基础设施 | 物理服务器、虚拟机（VMware、Hyper-V）或云 | 需要专用布线和机架空间 |
+| 成本（TCO） | 低：使用现有服务器，无需维护硬件 | 高：采购、许可证、维护和电力 |
 
-特色 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（软件） | 硬件负载均衡器  
----|---|---  
-架构 | 内核级软件：与 Windows 和 Linux 操作系统原生集成。 | 专有硬件：专用物理设备。  
-管理 | 系统管理员：通过简单的 Web 控制台进行管理；无需网络学位。 | 网络工程师：需要专业技能和 CLI 认证。  
-健康监测 | 应用程序检查器：对特定进程或 Web 服务进行深度监控。 | 网络 Ping：基本检查，用于查看服务器或端口是否可访问。  
-自我修复 | 内置重启智能：自动在本地重启失败的服务。 | 被动故障转移：简单地停止向故障节点发送流量。  
-基础设施 | Agnostic：适用于物理、虚拟（VMware、Hyper-V）或云实例。 | 固定式：需要特定的物理布线和网络机架空间。  
-成本（TCO） | 低资本支出/运营支出：利用现有服务器资源；无需昂贵的硬件维护。 | 投资高：前期成本高，且有持续的许可费和电力费用。  
+**总结：** SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群用软件取代负载均衡硬件。负载均衡和自动重启直接在应用服务器上运行。您可以节省外部硬件的成本并降低复杂性。
 
-**总而言之**，**SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群**代表着从传统、硬件密集型网络到现代、**软件定义的高可用性**模型的战略演进。通过将负载平衡和自我修复智能直接集成到应用程序服务器中，SafeKit 消除了外部“中间人”硬件的成本和复杂性。
-
-## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群 {#videoguide-safekit-farm-cluster}
-
+## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群 {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-zh-hans  %}}" }}
-
-

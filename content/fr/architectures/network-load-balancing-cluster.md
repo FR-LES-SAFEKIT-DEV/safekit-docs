@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit : équilibrage de charge et basculement {#safekit-farm-cluster-network-load-balancing-and-failover}
 
 
-{{%  insert-safekit-solution-farm-2-fr app="Windows/Linux" guide="/fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/wp-content/uploads/2026/02/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-fr app="" guide="/fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/wp-content/uploads/2026/02/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-fr  %}}
 

@@ -15,7 +15,7 @@ schemaApplications: ["Hyper-V"]
 # مجموعة تجاوز الفشل لـ Hyper-V بدون تخزين مشترك {#hyper-v-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-hyperv-solution-mirror-ar app="Hyper-V"  %}}
+{{%  insert-safekit-hyperv-solution-mirror-ar app=""  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

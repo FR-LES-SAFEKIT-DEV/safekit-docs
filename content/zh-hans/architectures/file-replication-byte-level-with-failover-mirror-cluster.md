@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # SafeKit mirror 集群：实时复制与故障转移 {#safekit-mirror-cluster-real-time-replication-and-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-zh-hans app="Windows 或 Linux" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-zh-hans app="" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

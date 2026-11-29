@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # SafeKit mirror クラスター：リアルタイムレプリケーションとフェイルオーバー {#safekit-mirror-cluster-real-time-replication-and-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-ja app="Windows または Linux" guide="/ja/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ja app="" guide="/ja/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 

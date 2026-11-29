@@ -15,7 +15,7 @@ schemaApplications: ["Hyper-V"]
 # 共有ストレージ不要の Hyper-V フェイルオーバークラスター {#hyper-v-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-hyperv-solution-mirror-ja app="Hyper-V"  %}}
+{{%  insert-safekit-hyperv-solution-mirror-ja app=""  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 

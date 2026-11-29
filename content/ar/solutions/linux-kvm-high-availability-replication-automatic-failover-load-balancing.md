@@ -15,7 +15,7 @@ schemaApplications: ["KVM"]
 # مجموعة تجاوز الفشل لـ Linux KVM بدون تخزين مشترك {#linux-kvm-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-kvm-solution-mirror-ar app="KVM"  %}}
+{{%  insert-safekit-kvm-solution-mirror-ar app=""  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

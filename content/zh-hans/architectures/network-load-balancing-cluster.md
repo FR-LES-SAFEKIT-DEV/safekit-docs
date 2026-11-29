@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：网络负载均衡与故障转移 {#safekit-farm-cluster-network-load-balancing-and-failover}
 
 
-{{%  insert-safekit-solution-farm-2-zh-hans app="Windows/Linux" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/wp-content/uploads/2026/02/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-zh-hans app="" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/wp-content/uploads/2026/02/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

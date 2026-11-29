@@ -1,14 +1,15 @@
 {{/* Shortcode: insert-safekit-solution-mirror-2-ja — 13 instances in 13 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Parameters: app (optional; omitted or "" = generic text), guide, img */}}
+{{- $app := .Get "app" | default "重要なアプリケーション" -}}
 {{/* Source: content\architectures\file-replication-byte-level-with-failover-mirror-cluster.md */}}
 
-![{{ .Get "app" }} 向け SafeKit mirror クラスター：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション]({{ .Get "img" }} "w:512")
+![{{ $app }} 向け SafeKit mirror クラスター：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション]({{ .Get "img" }} "w:512")
 
-**{{ .Get "app" }} 向け SafeKit mirror クラスター**
+**{{ $app }} 向け SafeKit mirror クラスター**
 
-## {{ .Get "app" }} 向け SafeKit 高可用性：主なメリット {#safekit-mirror-ha-overview}
+## {{ $app }} 向け SafeKit 高可用性：主なメリット {#safekit-mirror-ha-overview}
 
-**{{ .Get "app" }} 向け SafeKit** は、2 台のサーバーで高可用性を実現します。ソフトウェアのみのソリューションです。共有ストレージ、3 台目のサーバー、Active Directory は必要ありません。これにより、総所有コスト（TCO）を削減できます。
+**{{ $app }} 向け SafeKit** は、2 台のサーバーで高可用性を実現します。ソフトウェアのみのソリューションです。共有ストレージ、3 台目のサーバー、Active Directory は必要ありません。これにより、総所有コスト（TCO）を削減できます。
 
   * **オールインワンソリューション：** 仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーションを 1 つの製品で提供します。
   * **データ損失ゼロ：** レプリケーションは同期型です。サーバーに障害が発生しても、データは失われません（RPO = 0）。
@@ -19,27 +20,27 @@
   * **あらゆるハードウェアに対応：** あらゆるブランドのサーバーと、あらゆる種類の内蔵ストレージを使用できます。
   * **永久ライセンス：** 支払いは 1 回だけです。サブスクリプションの契約は必須ではありません。
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ .Get "app" }} 向け mirror クラスターのクイックインストールガイド ></a>
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ $app }} 向け mirror クラスターのクイックインストールガイド ></a>
 
 ## 目次 {#toc}
 
-  * [SafeKit は SAN なしで {{ .Get "app" }} の高可用性クラスターをどのように実装しますか？](#safekit-mirror-ha-cluster)
-  * [SafeKit mirror クラスターは {{ .Get "app" }} でどのように動作しますか？](#safekit-mirror-cluster)
+  * [SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？](#safekit-mirror-ha-cluster)
+  * [SafeKit mirror クラスターは {{ $app }} でどのように動作しますか？](#safekit-mirror-cluster)
   * [SafeKit 高可用性の制限事項](#safekit-ha-limitations)
-  * [比較：{{ .Get "app" }} 向け SafeKit とほかのクラスタリングソリューション](#safekit-mirror-ha-comparison)
+  * [比較：{{ $app }} 向け SafeKit とほかのクラスタリングソリューション](#safekit-mirror-ha-comparison)
   * [ビデオガイド：SafeKit mirror クラスターの構成](#videoguide-safekit-mirror-cluster)
   * [🔍 SafeKit 高可用性ナビゲーションハブ](#hub)
 
-## SafeKit は SAN なしで {{ .Get "app" }} の高可用性クラスターをどのように実装しますか？ {#safekit-mirror-ha-cluster}
+## SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？ {#safekit-mirror-ha-cluster}
 
-### {{ .Get "app" }} 向け SafeKit mirror ソリューションとは？ {#safekit-mirror-ha-solution}
+### {{ $app }} 向け SafeKit mirror ソリューションとは？ {#safekit-mirror-ha-solution}
 
-SafeKit は、あらゆるブランドの 2 台のサーバーで {{ .Get "app" }} の高可用性を実現します。共有ストレージやクラスタリングの専門スキルは必要ありません。
+SafeKit は、あらゆるブランドの 2 台のサーバーで {{ $app }} の高可用性を実現します。共有ストレージやクラスタリングの専門スキルは必要ありません。
 
 定義するのは次の項目です：
 
-  * **{{ .Get "app" }}** のデータを含むフォルダー
-  * {{ .Get "app" }} のサービス
+  * **{{ $app }}** のデータを含むフォルダー
+  * {{ $app }} のサービス
   * 仮想 IP アドレス
   * アプリケーションを監視するチェッカー
 
@@ -51,7 +52,7 @@ SafeKit は、あらゆるブランドの 2 台のサーバーで {{ .Get "app" 
 
   * OS を更新しても、別々のツール間の連携が壊れることはありません。
   * 1 社のベンダーが HA ソリューション全体をサポートします。
-  * 1 つのコンソールで {{ .Get "app" }} の高可用性を管理します。これにより、人為的ミスが減ります。
+  * 1 つのコンソールで {{ $app }} の高可用性を管理します。これにより、人為的ミスが減ります。
 
 ### アプリケーションレベルと VM レベルの高可用性：どちらを選ぶべきですか？ {#application-vs-vm-high-availability}
 
@@ -60,17 +61,17 @@ SafeKit は両方のモデルをサポートしています：
   * **VM レベルの高可用性**（Hyper-V または KVM）：SafeKit は仮想マシン全体をレプリケートします。アプリケーションを理解する必要がないため、最も簡単な方法です。
   * **アプリケーションレベルの高可用性：** SafeKit はアプリケーションのデータフォルダーのみをレプリケートします。フェイルオーバー時には、OS 全体ではなく、アプリケーションのサービスのみを再起動します。この方法は、物理サーバー、仮想マシン、クラウドで、あらゆるハイパーバイザーとともに動作します。
 
-### {{ .Get "app" }} 向けのほかの高可用性ソリューションと比べた SafeKit のメリットは？ {#safekit-mirror-ha-advantages}
+### {{ $app }} 向けのほかの高可用性ソリューションと比べた SafeKit のメリットは？ {#safekit-mirror-ha-advantages}
 
 多くのソリューションでは、SAN や複雑なレプリケーション設定が必要です。SafeKit は**シェアードナッシングアーキテクチャ**を採用しており、簡単に導入できます：
 
-  * **データ損失ゼロの同期レプリケーション：** サーバーに障害が発生しても、データは失われません（**RPO = 0**）。SafeKit は {{ .Get "app" }} のデータベースと**その他のあらゆるフォルダー**（ログ、構成ファイルなど）をレプリケートします。
+  * **データ損失ゼロの同期レプリケーション：** サーバーに障害が発生しても、データは失われません（**RPO = 0**）。SafeKit は {{ $app }} のデータベースと**その他のあらゆるフォルダー**（ログ、構成ファイルなど）をレプリケートします。
   * **サーバー 2 台のみ：** ほかのクラスターでは、クォーラムのために監視（3 台目のサーバー、ディスク、またはファイル共有）が必要になることがよくあります。SafeKit に必要なサーバーは 2 台だけです。これにより、コストと複雑さが軽減されます。  
 [SafeKit のハートビートとクォーラムの仕組みの詳細](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
-  * **1 つのコンソール：** SafeKit Web コンソールで、{{ .Get "app" }} のフェイルオーバー、レプリケーション、監視を管理します。クラスタリングの専門家は必要ありません。
-  * **チェッカー：** SafeKit は {{ .Get "app" }} のプロセスを監視します。環境に合わせてカスタムチェッカーを追加できます。
+  * **1 つのコンソール：** SafeKit Web コンソールで、{{ $app }} のフェイルオーバー、レプリケーション、監視を管理します。クラスタリングの専門家は必要ありません。
+  * **チェッカー：** SafeKit は {{ $app }} のプロセスを監視します。環境に合わせてカスタムチェッカーを追加できます。
 
-### 標準的なクラスターと比べて、SafeKit は {{ .Get "app" }} の TCO をどのように削減しますか？ {#safekit-mirror-ha-tco}
+### 標準的なクラスターと比べて、SafeKit は {{ $app }} の TCO をどのように削減しますか？ {#safekit-mirror-ha-tco}
 
 SafeKit に必要なインフラストラクチャは最小限で、信頼性は低下しません。従来のフェイルオーバークラスターと比べて、次の点でコストを削減できます：
 
@@ -78,11 +79,11 @@ SafeKit に必要なインフラストラクチャは最小限で、信頼性は
   * **エディション：** 一部のアプリケーションのネイティブレプリケーションには Enterprise エディションが必要です。SafeKit は **Enterprise エディションを必要としません**。Standard エディションでも、**無償エディション**でも動作します。
   * **サブスクリプション：** SafeKit は**永久ライセンス**です。ソフトウェアはお客様の所有となります。必須のサブスクリプションや、予期しない年間の値上げはありません。
   * **運用コスト（OPEX）：** 保守のための特別なトレーニングや外部コンサルタントは必要ありません。
-  * **CPU 数：** 価格は CPU やコアの数に依存しません。2 つのライセンスで、2 台のサーバー上の {{ .Get "app" }} を保護できます。
+  * **CPU 数：** 価格は CPU やコアの数に依存しません。2 つのライセンスで、2 台のサーバー上の {{ $app }} を保護できます。
 
-### クラスタリングのスキルがなくても {{ .Get "app" }} の mirror クラスターを構築できますか？ {#mirror-cluster-without-clustering-skills}
+### クラスタリングのスキルがなくても {{ $app }} の mirror クラスターを構築できますか？ {#mirror-cluster-without-clustering-skills}
 
-はい。[クイックインストールガイド]({{ .Get "guide" }})で、{{ .Get "app" }} の mirror クラスターを構築する方法を説明しています。SAN やクラスタリングのスキルは必要ありません。SafeKit には、フェイルオーバー時に **{{ .Get "app" }}** を再起動する、すぐに使えるスクリプトが用意されています。このソリューションは、従来のクラスターよりも導入と保守が簡単です。
+はい。[クイックインストールガイド]({{ .Get "guide" }})で、{{ $app }} の mirror クラスターを構築する方法を説明しています。SAN やクラスタリングのスキルは必要ありません。SafeKit には、フェイルオーバー時に **{{ $app }}** を再起動する、すぐに使えるスクリプトが用意されています。このソリューションは、従来のクラスターよりも導入と保守が簡単です。
 
 ### SafeKit はほかにどのようなアプリケーションを保護できますか？ {#supported-applications-and-environments}
 
@@ -103,9 +104,9 @@ SafeKit は、Web サーバーなどのステートレスアプリケーショ�
 {{ $.Page.RenderString "{{%  insert-safekit-usage-ja  %}}" }}
 
 
-## 比較：{{ .Get "app" }} 向け SafeKit とほかのクラスタリングソリューション {#safekit-mirror-ha-comparison}
+## 比較：{{ $app }} 向け SafeKit とほかのクラスタリングソリューション {#safekit-mirror-ha-comparison}
 
-| 機能 | {{ .Get "app" }} 向け SafeKit | 共有ストレージを使用するフェイルオーバークラスター | データベースレプリケーション |
+| 機能 | {{ $app }} 向け SafeKit | 共有ストレージを使用するフェイルオーバークラスター | データベースレプリケーション |
 |---|---|---|---|
 | アーキテクチャ | シェアードナッシング（SAN 不要） | 共有ストレージ（SAN または NAS） | シェアードナッシング |
 | アプリケーションの変更 | 不要（アプリケーションはインストールされた場所のまま） | 必要（データを共有ディスクに移動） | 不要 |
@@ -115,7 +116,7 @@ SafeKit は、Web サーバーなどのステートレスアプリケーショ�
 | AD/LDAP への依存 | なし | Windows では Active Directory が必要 | なし |
 | 導入 | 簡単（30 分未満） | 複雑（AD、ストレージ、クォーラム） | 中程度（レプリケーションのみ、フェイルオーバーなし） |
 
-**まとめ：** SafeKit には、SAN、Active Directory、特別なクォーラム設定は必要ありません。あらゆるハードウェアで動作するシンプルな高可用性ソリューションです。TCO が低く、{{ .Get "app" }} はデータ損失なしで、自動復旧により利用可能な状態を保ちます。
+**まとめ：** SafeKit には、SAN、Active Directory、特別なクォーラム設定は必要ありません。あらゆるハードウェアで動作するシンプルな高可用性ソリューションです。TCO が低く、SafeKit はデータ損失なしの自動復旧により {{ $app }} の可用性を維持します。
 
 ## ビデオガイド：SafeKit mirror クラスターの構成 {#videoguide-safekit-mirror-cluster}
 

@@ -14,7 +14,7 @@ schemaType: "TechArticle"
 # مجموعة SafeKit mirror: نسخ متماثل فوري وتجاوز الفشل {#safekit-mirror-cluster-real-time-replication-and-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-ar app="Windows أو Linux" guide="/ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ar app="" guide="/ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-mirror-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

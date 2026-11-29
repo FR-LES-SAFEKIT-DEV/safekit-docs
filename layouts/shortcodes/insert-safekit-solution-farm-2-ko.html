@@ -1,108 +1,98 @@
-{{/* translation: translate_md 2026-11-07.16 | glossaire 2026-11-07.18 | Translation LLM | 29 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-2-en — 6 instances in 6 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-2-ko — 6 instances in 6 files */}}
+{{/* Parameters: app (optional; omitted = generic text), guide, img */}}
 {{/* Source: content\architectures\network-load-balancing-cluster.md */}}
+{{- $app := .Get "app" | default "중요 애플리케이션" -}}
 
+![{{ $app }}용 SafeKit farm 클러스터: 가상 IP, 네트워크 부하 분산, 자동 페일오버 및 자동 페일백]({{ .Get "img" }} "w:512")
 
+**{{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 클러스터**
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터: 소프트웨어 전용 NLB 및 {{ .Get "app" }} 자동 장애 조치 {#safekit-farm-cluster-overview}
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터: {{ $app }}용 소프트웨어 부하 분산 및 자동 페일오버 {#safekit-farm-cluster-overview}
 
-SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터({{ .Get "app" }}용) 확장 가능한 애플리케이션 환경을 위해 설계된 소프트웨어 정의 네트워크 부하 분산 (NLB) 솔루션입니다. 전용 하드웨어 부하 분산 장치, 프록시 서버 또는 복잡한 멀티캐스트 구성이 필요 없이 **애플리케이션 서버에서 직접 통합 부하 분산 및 장애 조치**를 제공합니다.
+SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터는 {{ $app }}용 네트워크 부하 분산(NLB)과 자동 페일오버를 제공합니다. 소프트웨어만으로 구성된 솔루션입니다. SafeKit은 애플리케이션 서버에서 직접 실행됩니다. 하드웨어 로드 밸런서, 프록시 서버, 멀티캐스트 구성이 필요하지 않습니다.
 
-### {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터의 장점은 무엇인가요? {#safekit-farm-cluster-advantages}
+### {{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터의 장점은 무엇입니까? {#safekit-farm-cluster-advantages}
 
-  * **올인원 소프트웨어:** 가상 IP, 로드 밸런싱, 자동 장애 조치/장애 복구를 단일 소프트웨어 패키지로 통합합니다.
-  * **특수 하드웨어 불필요:** 고가의 하드웨어 로드 밸런서를 Windows 또는 Linux용 순수 소프트웨어 솔루션으로 대체하여 네트워크 엔지니어가 아닌 시스템 관리자가 관리할 수 있습니다.
-  * **심층 모니터링 및 자동 복구:** 애플리케이션 수준의 "체커"를 사용하여 특정 애플리케이션 프로세스를 모니터링하고 서버가 계속 실행 중인 경우에도 충돌을 감지합니다. 그런 다음 필요한 경우 자동 서비스 재시작 또는 장애 조치를 트리거합니다.
-  * **하이브리드 <span class="notranslate farm-term" translate="no">Farm</span> 및 Mirror 기능:** <span class="notranslate farm-term" translate="no">farm</span> 클러스터 (프런트엔드 로드 밸런싱용)와 mirror 클러스터 (백엔드 동기식 데이터 복제용)를 고유하게 혼합할 수 있습니다.
-  * **OEM 고가용성:** 소프트웨어 공급업체가 기본 클러스터링을 애플리케이션에 내장하여 추가 인프라 없이 "클러스터 준비"가 완료된 소프트웨어 전용 제품을 제공할 수 있도록 합니다.
+  * **올인원 소프트웨어:** 가상 IP, 부하 분산, 자동 페일오버, 자동 페일백을 하나의 제품으로 제공합니다.
+  * **특수 하드웨어 불필요:** Windows 및 Linux용 소프트웨어 솔루션이 고가의 하드웨어 로드 밸런서를 대체합니다. 시스템 관리자가 관리할 수 있습니다. 네트워크 엔지니어가 필요하지 않습니다.
+  * **애플리케이션 모니터링:** 체커가 애플리케이션 프로세스를 모니터링합니다. SafeKit은 서버가 계속 실행 중이어도 소프트웨어 충돌을 감지합니다. 그런 다음 서비스를 다시 시작하거나 다른 서버로 페일오버합니다.
+  * **<span class="notranslate farm-term" translate="no">Farm</span> 클러스터와 미러 클러스터 결합:** 프런트엔드 서버용 <span class="notranslate farm-term" translate="no">farm</span> 클러스터(부하 분산)와 백엔드 서버용 미러 클러스터(동기식 복제)를 결합할 수 있습니다.
+  * **소프트웨어 공급업체를 위한 고가용성(OEM):** 공급업체는 SafeKit을 자사 애플리케이션에 내장할 수 있습니다. 추가 인프라 없이 클러스터를 지원하는 소프트웨어 전용 제품을 제공합니다.
 
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ 빠른 설치 가이드: {{ $app }}용 <span class="notranslate farm-term" translate="no">farm</span> 클러스터 ></a>
 
-![가상 IP, 자동 장애 조치, 자동 페일백 및 네트워크 부하 분산을 제공하는 SafeKit 고가용성 {{ .Get "app" }} 클러스터 아키텍처]({{ .Get "img" }} "w:512")
-
-**{{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 클러스터**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ .Get "app" }} 클러스터 빠른 설치 가이드 ></a>
 ## 목차 {#toc}
 
-  * [SafeKit 소프트웨어는 {{ .Get "app" }} 네트워크 부하 분산 (NLB) 클러스터를 어떻게 간단하게 구현하나요?](#safekit-farm-ha-cluster)
-  * [SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 {{ .Get "app" }} 과 어떻게 연동되나요?](#safekit-farm-cluster)
-  * [비교: {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 vs. 기타 NLB 클러스터링 솔루션](#safekit-farm-ha-comparison)
-  * [비디오 가이드: SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 클러스터 구성](#videoguide-safekit-farm-cluster)
+  * [SafeKit은 {{ $app }}용 네트워크 부하 분산을 어떻게 구현합니까?](#safekit-farm-ha-cluster)
+  * [{{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터는 어떻게 작동합니까?](#safekit-farm-cluster)
+  * [비교: {{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터와 하드웨어 로드 밸런서](#safekit-farm-ha-comparison)
+  * [비디오 가이드: SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 구성](#videoguide-safekit-farm-cluster)
   * [🔍 SafeKit 고가용성 내비게이션 허브](#hub)
 
+## SafeKit은 {{ $app }}용 네트워크 부하 분산을 어떻게 구현합니까? {#safekit-farm-ha-cluster}
 
-## SafeKit 소프트웨어는 {{ .Get "app" }} 네트워크 부하 분산 (NLB) 클러스터를 어떻게 간단하게 구현하나요? {#safekit-farm-ha-cluster}
+### {{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 솔루션이란 무엇입니까? {#safekit-farm-nlb-solution}
 
-### {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 솔루션이란 무엇인가요? {#safekit-farm-nlb-solution}
+SafeKit은 두 대 이상의 서버에서 {{ $app }}용 네트워크 부하 분산과 고가용성을 제공합니다. 하드웨어 로드 밸런서나 특별한 네트워크 기술이 필요하지 않습니다.
 
-SafeKit 두 개 이상의 서버에서 {{ .Get "app" }} 에 대한 네트워크 부하 분산 및 고가용성을 제공합니다.
+사용자는 다음을 정의합니다.
 
-이 글에서는 하드웨어 로드 밸런서나 전문적인 네트워킹 기술 없이도 {{ .Get "app" }} 클러스터를 빠르게 구현하는 방법을 설명합니다.
+  * 부하 분산 규칙이 있는 가상 IP 주소
+  * 애플리케이션 서비스 이름
+  * 애플리케이션을 모니터링하는 체커
 
-이 솔루션은 로드 밸런싱 규칙, {{ .Get "app" }} 서비스 이름 및 상태 확인 기능으로 가상 IP를 정의하여 작동합니다.
+그런 다음 SafeKit이 **네트워크 부하 분산**과 **자동 페일오버**를 제공합니다. 서비스가 확장되고 계속 사용 가능한 상태로 유지됩니다.
 
-SafeKit **네트워크 부하 분산** 및 **자동 장애 조치**를 지원하여 확장성과 지속적인 서비스 가용성을 보장합니다.
+### SafeKit은 하드웨어 솔루션에 비해 부하 분산을 어떻게 간소화합니까? {#software-load-balancing-vs-hardware}
 
-### SafeKit 하드웨어 솔루션과 비교하여 로드 밸런싱을 어떻게 간소화하나요? {#software-load-balancing-vs-hardware}
+SafeKit은 부하 분산 하드웨어를 **소프트웨어 전용 솔루션**으로 대체합니다. 전용 어플라이언스가 필요하지 않습니다. SafeKit은 **Windows 또는 Linux** 애플리케이션 서버에서 직접 실행됩니다.
 
-SafeKit 기존의 "중개자" NLB 하드웨어를 **순수 소프트웨어 솔루션**으로 대체하여 관리를 간소화합니다.
+소프트웨어 공급업체는 **OEM 고가용성**도 제공할 수 있습니다. **SafeKit**을 자사 애플리케이션에 통합하여 부하 분산과 페일오버가 내장된 **클러스터 지원 소프트웨어 전용 솔루션**을 제공합니다.
 
-SafeKit 전용 물리적 어플라이언스를 필요로 하지 않고 표준 **Windows 또는 Linux** 애플리케이션 서버에서 직접 실행됩니다.
+### {{ $app }}용 소프트웨어 부하 분산의 장점은 무엇입니까? {#software-load-balancing-benefits}
 
-소프트웨어 공급업체는 **SafeKit** 애플리케이션 스택에 직접 통합하여 **OEM 고가용성**을 제공할 수 있습니다. 이 파트너십을 통해 공급업체는 네이티브 로드 밸런싱 및 장애 조치 기능을 포함하는 독립형의 **"클러스터 준비 완료" 소프트웨어 전용 솔루션**을 제공할 수 있습니다.
+SafeKit은 고가의 하드웨어를 소프트웨어로 대체합니다. 장점은 다음과 같습니다.
 
-### SafeKit의 소프트웨어 기반 {{ .Get "app" }} 로드 밸런싱의 이점은 무엇인가요? {#software-load-balancing-benefits}
+  * **높은 성능:** SafeKit은 운영 체제 커널에서 트래픽과 가상 IP(VIP)를 관리합니다. 추가 네트워크 장비가 필요하지 않습니다.
+  * **간단한 운영:** 시스템 관리자는 하나의 웹 콘솔로 클러스터를 관리합니다. 네트워크 인증이 필요하지 않습니다.
+  * **TCO 절감:** 하드웨어 로드 밸런서를 구매하거나 유지 관리할 필요가 없습니다. 이를 통해 투자 비용(CAPEX)과 유지 관리 비용이 줄어듭니다.
 
-SafeKit 고가의 하드웨어를 간소화된 소프트웨어 방식으로 대체하여 다음을 제공합니다
+### SafeKit 모니터링은 표준 NLB 상태 검사와 어떻게 다릅니까? {#application-monitoring-vs-nlb-health-checks}
 
-  * **고성능:** OS 커널 수준에서 트래픽과 가상 IP(VIP)를 관리하여 추가 네트워크 장비 없이도 속도를 보장합니다.
-  * **운영 간편성:** 시스템 관리자가 전문적인 네트워킹 자격증 없이도 통합 인터페이스를 통해 클러스터를 관리할 수 있습니다.
-  * **낮은 총소유비용(TCO):** 전용 하드웨어 로드 밸런서가 필요 없어 자본 지출(CAPEX) 및 유지보수 비용을 절감합니다.
+표준 로드 밸런서는 단순한 **ping**과 포트 검사를 사용합니다. 서버가 실행 중인지만 확인합니다. SafeKit에는 **애플리케이션 체커**가 포함되어 있으며, 애플리케이션 프로세스를 확인합니다.
 
+따라서 SafeKit은 실행 중인 서버에서 장애가 발생한 애플리케이션을 감지할 수 있습니다. 그런 다음 **서비스를 자동으로 다시 시작**하거나 트래픽을 다른 서버로 보냅니다. 표준 NLB 솔루션은 이렇게 할 수 없습니다.
 
-### SafeKit 애플리케이션 모니터링은 표준 NLB 상태 확인과 어떻게 다른가요? {#application-monitoring-vs-nlb-health-checks}
+### 클러스터링 기술 없이 {{ $app }}용 <span class="notranslate farm-term" translate="no">farm</span> 클러스터를 구성할 수 있습니까? {#farm-cluster-without-clustering-skills}
 
-단순한 **핑**과 포트 확인에 의존하는 표준 NLB 하드웨어와 달리 SafeKit **통합된 애플리케이션 수준의 검사기**를 특징으로 합니다. 기존의 밸런서가 서버가 "살아 있는지"만 확인하는 반면, SafeKit 특정 {{ .Get "app" }} 프로세스의 실제 상태를 모니터링합니다.
+예. [빠른 설치 가이드]({{ .Get "guide" }})에서 <span class="notranslate farm-term" translate="no">farm</span> 클러스터를 구성하는 방법을 설명합니다. 네트워크나 클러스터링 기술이 필요하지 않습니다. SafeKit의 **가상 IP**가 부하 분산을 처리합니다. 이 솔루션은 기존 NLB 솔루션보다 배포와 유지 관리가 간단합니다.
 
-이러한 심층 모니터링을 통해 시스템은 서버는 작동하지만 소프트웨어가 충돌한 "좀비" 상태를 감지하여 표준 NLB 솔루션으로는 수행할 수 없는 **자동 서비스 재시작** 또는 트래픽 리디렉션을 트리거할 수 있습니다.
+### SafeKit은 그 밖에 어떤 애플리케이션을 보호할 수 있습니까? {#supported-applications-and-environments}
 
-### 클러스터링 기술 없이 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 클러스터 구축하는 것이 가능한가요? {#farm-cluster-without-clustering-skills}
+SafeKit은 **Windows와 Linux**에서 실행됩니다. 미러 클러스터를 사용하면 다음 대상에 **동기식 실시간 복제**와 자동 페일오버도 제공합니다.
 
-네. 이 문서는 전문적이고 복잡한 네트워킹 기술 없이도 [{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 클러스터 신속하게 구현하는]({{ .Get "guide" }}) 방법을 설명합니다. SafeKit의 **가상 IP**를 사용하여 **{{ .Get "app" }}**의 네트워크 부하 분산 처리하면 기존 NLB 솔루션보다 배포 및 유지 관리가 훨씬 간단한 강력하고 확장 가능한 솔루션을 얻을 수 있습니다.
+  * **가상 머신:** Hyper-V 또는 KVM 가상 머신 전체.
+  * **컨테이너:** Docker, Podman, K3s(Kubernetes).
+  * **데이터 및 서비스:** 폴더, 서비스, 데이터베이스.
+  * **클라우드:** 클라우드에서 실행되는 애플리케이션.
 
-### SafeKit {{ .Get "app" }} 외에 어떤 애플리케이션과 환경을 보호할 수 있나요? {#supported-applications-and-environments}
-
-SafeKit은 **Windows 및 Linux 모두 지원하**는 다목적 고가용성 솔루션입니다. 이 솔루션은 **동기식 실시간 복제** 및 자동 장애 조치를 통해 다음과 같은 광범위한 중요 워크로드를 위한 mirror 클러스터를 지원합니다
-
-  * **가상 및 물리적 환경:** 완전한 Hyper-V 또는 KVM 가상 머신.
-  * **컨테이너 오케스트레이션:** Docker, Podman 및 K3s(Kubernetes) 환경.
-  * **데이터 및 서비스:** 개별 파일 디렉터리, 서비스 및 다양한 데이터베이스.
-  * **클라우드 인프라:** 클라우드 애플리케이션을 위한 고가용성.
-
-
-💡 [지원되는 HA 솔루션의 전체 목록은 여기에서 확인하세요.](/ko/solutions/)
-
+💡 [SafeKit 고가용성 솔루션 전체 목록 보기](/solutions/)
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-ko app=%q  %%}}" (.Get "app")) }}
 
+## 비교: {{ $app }}용 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터와 하드웨어 로드 밸런서 {#safekit-farm-ha-comparison}
 
-## 비교: {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 vs. 기타 NLB 클러스터링 솔루션 {#safekit-farm-ha-comparison}
+| 기능 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터(소프트웨어) | 하드웨어 로드 밸런서 |
+|---|---|---|
+| 아키텍처 | Windows 및 Linux 커널의 소프트웨어 | 전용 독점 어플라이언스 |
+| 관리 | 시스템 관리자, 간단한 웹 콘솔 사용 | 네트워크 엔지니어, 전문 기술 및 인증 필요 |
+| 모니터링 | 프로세스나 웹 서비스를 모니터링하는 애플리케이션 체커 | ping 또는 포트 검사만 |
+| 자가 복구 | 장애가 발생한 서비스를 로컬에서 자동 재시작 | 재시작 없음: 장애 서버로 트래픽을 보내지 않을 뿐임 |
+| 인프라 | 물리 서버, 가상 머신(VMware, Hyper-V) 또는 클라우드 | 전용 케이블링 및 랙 공간 필요 |
+| 비용(TCO) | 낮음: 기존 서버 사용, 유지 관리할 하드웨어 없음 | 높음: 구매, 라이선스, 유지 관리 및 전력 |
 
-특징 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 (소프트웨어) | 하드웨어 로드 밸런서  
----|---|---  
-아키텍처 | 커널 수준 소프트웨어: Windows 및 Linux OS에 기본적으로 통합됩니다. | 독점 하드웨어: 전용 물리적 어플라이언스.  
-경영 | 시스템 관리자: 간단한 웹 콘솔을 통해 관리하며, 네트워킹 관련 학위가 필요하지 않습니다. | 네트워크 엔지니어: 전문 기술 및 CLI 자격증이 필요합니다.  
-건강 모니터링 | 애플리케이션 검사기: 특정 프로세스 또는 웹 서비스에 대한 심층 모니터링. | 네트워크 핑: 서버 또는 포트에 연결할 수 있는지 확인하는 기본 점검입니다.  
-자가 치유 | 내장된 재시작 인텔리전스: 실패한 서비스를 로컬에서 자동으로 재부팅합니다. | 수동 장애 조치: 장애가 발생한 노드로의 트래픽 전송을 중단합니다.  
-인프라 | Agnostic: 물리적, 가상(VMware, Hyper-V) 또는 클라우드 인스턴스에서 작동합니다. | 고정형: 특정 물리적 케이블링 및 네트워크 랙 공간이 필요합니다.  
-총소유비용(TCO) | 낮은 자본 지출/운영 지출: 기존 서버 리소스를 사용하므로 값비싼 하드웨어 유지보수가 필요 없습니다. | 높은 투자 비용: 높은 초기 비용과 반복적인 라이선스 및 전력 비용.  
+**요약:** SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터는 부하 분산 하드웨어를 소프트웨어로 대체합니다. 부하 분산과 자동 재시작이 애플리케이션 서버에서 직접 실행됩니다. 외부 하드웨어의 비용과 복잡성을 줄일 수 있습니다.
 
-**요약하자면**, **SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터**는 기존의 하드웨어 중심 네트워킹에서 현대적인 **소프트웨어 정의 고가용성** 모델로의 전략적 진화를 나타냅니다. SafeKit 로드 밸런싱 및 자가 복구 인텔리전스를 애플리케이션 서버에 직접 통합함으로써 외부 "중개자" 하드웨어의 비용과 복잡성을 제거합니다.
-
-## 비디오 가이드: SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 클러스터 구성 {#videoguide-safekit-farm-cluster}
-
+## 비디오 가이드: SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 구성 {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-ko  %}}" }}
-
-

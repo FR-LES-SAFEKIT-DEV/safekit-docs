@@ -14,7 +14,7 @@ schemaApplications: ["KVM"]
 # Linux KVM failover cluster without shared storage {#linux-kvm-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-kvm-solution-mirror-en app="KVM"  %}}
+{{%  insert-safekit-kvm-solution-mirror-en app=""  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

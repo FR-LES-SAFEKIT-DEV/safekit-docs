@@ -15,7 +15,7 @@ schemaApplications: ["Hyper-V"]
 # 无共享存储的 Hyper-V 故障转移集群 {#hyper-v-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-hyperv-solution-mirror-zh-hans app="Hyper-V"  %}}
+{{%  insert-safekit-hyperv-solution-mirror-zh-hans app=""  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

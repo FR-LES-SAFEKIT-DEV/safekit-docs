@@ -1,108 +1,98 @@
-{{/* translation: translate_md 2026-11-07.16 | glossaire 2026-11-07.18 | Translation LLM | 25 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-2-en — 6 instances in 6 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-2-nl — 6 instances in 6 files */}}
+{{/* Parameters: app (optional; omitted = generic text), guide, img */}}
 {{/* Source: content\architectures\network-load-balancing-cluster.md */}}
+{{- $app := .Get "app" | default "uw kritieke applicaties" -}}
 
+![SafeKit-farmcluster voor {{ $app }}: virtueel IP, netwerktaakverdeling, automatische failover en automatische failback]({{ .Get "img" }} "w:512")
 
+**SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-NLB-cluster voor {{ $app }}**
 
-## De SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster: software-only NLB en automatische failover voor {{ .Get "app" }} {#safekit-farm-cluster-overview}
+## SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster: softwarematige taakverdeling en automatische failover voor {{ $app }} {#safekit-farm-cluster-overview}
 
-Een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster voor {{ .Get "app" }} is een softwaregedefinieerde Network Load Balancing (NLB)-oplossing die is ontworpen voor schaalbare applicatieomgevingen. Het biedt geïntegreerde **load balancing en failover rechtstreeks op applicatieservers**, waardoor er geen speciale hardware load balancers, proxyservers of complexe multicastconfiguraties nodig zijn.
+Een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster biedt netwerktaakverdeling (NLB) en automatische failover voor {{ $app }}. Het is een oplossing die alleen uit software bestaat: SafeKit draait rechtstreeks op de applicatieservers. U hebt geen hardware-loadbalancer, geen proxyserver en geen multicastconfiguratie nodig.
 
-### Wat zijn de voordelen van een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster voor {{ .Get "app" }} ? {#safekit-farm-cluster-advantages}
+### Wat zijn de voordelen van een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }}? {#safekit-farm-cluster-advantages}
 
-  * **Alles-in-éénsoftware:** combineert virtueel IP, taakverdeling en automatische failover/failback in één softwarepakket.
-  * **Geen speciale hardware:** vervangt dure hardware load balancers door een pure softwareoplossing voor Windows of Linux, die beheerd kan worden door systeembeheerders in plaats van netwerkingenieurs.
-  * **Diepgaande monitoring en zelfherstel:** maakt gebruik van "checkers" op applicatieniveau om specifieke applicatieprocessen te monitoren, waarbij crashes worden gedetecteerd, zelfs als de server nog steeds actief is; vervolgens wordt een automatische serviceherstart of een failover geactiveerd indien nodig.
-  * **Hybride <span class="notranslate farm-term" translate="no">Farm</span> en Mirror mogelijkheid:** Maakt het uniek mogelijk om een <span class="notranslate farm-term" translate="no">farm</span>-cluster (voor taakverdeling van front-ends) te combineren met een mirror-cluster (voor synchrone gegevensreplicatie van back-ends).
-  * **OEM Hoge beschikbaarheid:** Stelt softwareleveranciers in staat om native clustering in hun applicaties in te bouwen, waardoor een "cluster-ready" en software-only product wordt geleverd zonder extra infrastructuur.
+  * **Alles-in-één-software:** virtueel IP, taakverdeling, automatische failover en automatische failback in één product.
+  * **Geen speciale hardware:** een softwareoplossing voor Windows en Linux vervangt dure hardware-loadbalancers. Systeembeheerders kunnen de oplossing beheren. U hebt geen netwerkengineer nodig.
+  * **Applicatiebewaking:** checkers bewaken de processen van de applicatie. SafeKit detecteert een softwarecrash, ook als de server nog draait. Daarna herstart SafeKit de service of voert het een failover naar een andere server uit.
+  * **<span class="notranslate farm-term" translate="no">Farm</span>- en mirrorclusters gecombineerd:** u kunt een <span class="notranslate farm-term" translate="no">Farm</span>-cluster voor de front-endservers (taakverdeling) combineren met een mirrorcluster voor de back-endservers (synchrone replicatie).
+  * **Hoge beschikbaarheid voor softwareleveranciers (OEM):** leveranciers kunnen SafeKit in hun applicatie integreren. Ze leveren een clusterklaar product dat alleen uit software bestaat, zonder extra infrastructuur.
 
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiegids: <span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }} ></a>
 
-![SafeKit High Availability {{ .Get "app" }} Cluster-architectuur met virtueel IP-adres, automatische failover, automatische failback en netwerktaakverdeling]({{ .Get "img" }} "w:512")
-
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span>-NLB-cluster voor {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiegids voor clusters voor {{ .Get "app" }} ></a>
 ## Inhoudsopgave {#toc}
 
-  * [Hoe implementeert de SafeKit-software eenvoudig een {{ .Get "app" }} Network Load Balancing (NLB)-cluster?](#safekit-farm-ha-cluster)
-  * [Hoe werkt het SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster met {{ .Get "app" }} ?](#safekit-farm-cluster)
-  * [Vergelijking: SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster voor {{ .Get "app" }} versus andere NLB-clusteroplossingen](#safekit-farm-ha-comparison)
-  * [Videohandleiding: Een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-NLB-cluster configureren](#videoguide-safekit-farm-cluster)
+  * [Hoe implementeert SafeKit netwerktaakverdeling voor {{ $app }}?](#safekit-farm-ha-cluster)
+  * [Hoe werkt het SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }}?](#safekit-farm-cluster)
+  * [Vergelijking: SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }} en hardware-loadbalancers](#safekit-farm-ha-comparison)
+  * [Videogids: een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster configureren](#videoguide-safekit-farm-cluster)
   * [🔍 SafeKit-navigatiehub voor hoge beschikbaarheid](#hub)
 
+## Hoe implementeert SafeKit netwerktaakverdeling voor {{ $app }}? {#safekit-farm-ha-cluster}
 
-## Hoe implementeert de SafeKit-software eenvoudig een {{ .Get "app" }} Network Load Balancing (NLB)-cluster? {#safekit-farm-ha-cluster}
+### Wat is de SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-oplossing voor {{ $app }}? {#safekit-farm-nlb-solution}
 
-### Wat is de SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB-oplossing voor {{ .Get "app" }} ? {#safekit-farm-nlb-solution}
+SafeKit biedt netwerktaakverdeling en hoge beschikbaarheid voor {{ $app }} op twee of meer servers. U hebt geen hardware-loadbalancer of specifieke netwerkkennis nodig.
 
-SafeKit biedt netwerktaakverdeling en hoge beschikbaarheid voor {{ .Get "app" }} op twee of meer servers.
+U definieert:
 
-Dit artikel legt uit hoe u snel een {{ .Get "app" }} cluster kunt implementeren zonder hardware load balancers of gespecialiseerde netwerkkennis.
+  * een virtueel IP-adres met regels voor taakverdeling,
+  * de namen van de services van de applicatie,
+  * de checkers die de applicatie bewaken.
 
-De oplossing werkt door een virtueel IP-adres te definiëren met regels voor taakverdeling, de namen van de {{ .Get "app" }} services en statuscontroles.
+SafeKit zorgt vervolgens voor **netwerktaakverdeling** en **automatische failover**. De service schaalt mee en blijft beschikbaar.
 
-SafeKit maakt vervolgens **netwerktaakverdeling** en **automatische failover** mogelijk om schaalbaarheid en continue beschikbaarheid van de service te garanderen.
+### Hoe vereenvoudigt SafeKit de taakverdeling ten opzichte van hardwareoplossingen? {#software-load-balancing-vs-hardware}
 
-### Hoe vereenvoudigt SafeKit load balancing in vergelijking met hardwareoplossingen? {#software-load-balancing-vs-hardware}
+SafeKit vervangt de hardware voor taakverdeling door een **oplossing die alleen uit software bestaat**. U hebt geen speciale appliance nodig: SafeKit draait rechtstreeks op uw **Windows- of Linux**-applicatieservers.
 
-SafeKit vereenvoudigt het beheer door traditionele NLB-hardware van 'tussenpersonen' te vervangen door een **pure softwareoplossing**.
+Softwareleveranciers kunnen ook **OEM-hoge beschikbaarheid** bieden: ze integreren **SafeKit** in hun applicatie. Ze leveren een **clusterklare oplossing die alleen uit software bestaat**, met ingebouwde taakverdeling en failover.
 
-In plaats van een speciale fysieke appliance vereist te zijn, draait SafeKit rechtstreeks op standaard **Windows of Linux** applicatieservers.
+### Wat zijn de voordelen van softwarematige taakverdeling voor {{ $app }}? {#software-load-balancing-benefits}
 
-Softwareleveranciers kunnen **OEM High Availability** leveren door **SafeKit** rechtstreeks in hun applicatiestack te integreren. Deze samenwerking stelt leveranciers in staat om een zelfstandige, **'clusterklare' en uitsluitend softwarematige oplossing** te leveren die native load balancing en failovermogelijkheden omvat.
+SafeKit vervangt dure hardware door software. De voordelen zijn:
 
-### Wat zijn de voordelen van de softwarematige load balancing van SafeKit voor {{ .Get "app" }} ? {#software-load-balancing-benefits}
+  * **Hoge prestaties:** SafeKit beheert het verkeer en het virtuele IP (VIP) in de kernel van het besturingssysteem. U hebt geen extra netwerkapparatuur nodig.
+  * **Eenvoudig beheer:** systeembeheerders beheren het cluster met één webconsole. Ze hebben geen netwerkcertificering nodig.
+  * **Lagere TCO:** u koopt en onderhoudt geen hardware-loadbalancers. Dit verlaagt de investeringen (CAPEX) en de onderhoudskosten.
 
-SafeKit vervangt dure hardware door een gestroomlijnde softwarebenadering die het volgende biedt:
+### Hoe verschilt de bewaking van SafeKit van standaard NLB-statuscontroles? {#application-monitoring-vs-nlb-health-checks}
 
-  * **Hoge prestaties:** beheert verkeer en virtuele IP-adressen (VIP) op het niveau van de OS-kernel, wat zorgt voor snelheid zonder extra netwerkapparatuur.
-  * **Operationele eenvoud:** stelt systeembeheerders in staat clusters te beheren via een uniforme interface zonder dat gespecialiseerde netwerkcertificeringen nodig zijn.
-  * **Lagere TCO:** Vermindert CAPEX- en onderhoudskosten door de noodzaak van speciale hardware load balancers te elimineren.
+Standaard loadbalancers gebruiken eenvoudige **pings** en poortcontroles. Ze controleren alleen of de server draait. SafeKit bevat **applicatiecheckers**: ze controleren de processen van de applicatie.
 
+SafeKit kan dus een uitgevallen applicatie op een draaiende server detecteren. Daarna **herstart SafeKit de service automatisch** of stuurt het het verkeer naar een andere server. Standaard NLB-oplossingen kunnen dit niet.
 
-### Waarin verschilt de applicatiemonitoring van SafeKit van de standaard NLB-gezondheidscontroles? {#application-monitoring-vs-nlb-health-checks}
+### Kan ik een <span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }} opzetten zonder clusteringkennis? {#farm-cluster-without-clustering-skills}
 
-In tegenstelling tot standaard NLB-hardware die afhankelijk is van eenvoudige **pings** en poortcontroles, beschikt SafeKit over **geïntegreerde checkers op applicatieniveau**. Terwijl een traditionele balancer alleen bevestigt of een server "alive" is, bewaakt SafeKit de werkelijke status van specifieke {{ .Get "app" }} processen.
+Ja. De [snelle installatiegids]({{ .Get "guide" }}) legt uit hoe u een <span class="notranslate farm-term" translate="no">Farm</span>-cluster opzet. U hebt geen netwerk- of clusteringkennis nodig. Het **virtuele IP** van SafeKit regelt de taakverdeling. Deze oplossing is eenvoudiger te implementeren en te onderhouden dan traditionele NLB-oplossingen.
 
-Deze diepgaande monitoring stelt het systeem in staat om 'zombie'-statussen te detecteren – waarbij de server weliswaar actief is, maar de software is vastgelopen – wat **automatische serviceherstarts** of omleiding van verkeer teweegbrengt die standaard NLB-oplossingen niet kunnen uitvoeren.
+### Welke andere applicaties kan SafeKit beschermen? {#supported-applications-and-environments}
 
-### Is het mogelijk om een {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>-cluster op te zetten zonder clusteringvaardigheden? {#farm-cluster-without-clustering-skills}
+SafeKit werkt **op Windows en Linux**. Met mirrorclusters biedt het ook **synchrone realtime replicatie** en automatische failover voor:
 
-Ja. Dit artikel legt uit hoe u [snel een {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>-cluster kunt implementeren]({{ .Get "guide" }}) zonder gespecialiseerde en complexe netwerkkennis. Door gebruik te maken van SafeKit 's **virtuele IP** voor de netwerkbelastingverdeling van **{{ .Get "app" }}**, krijgt u een robuuste, schaalbare oplossing die aanzienlijk eenvoudiger te implementeren en te onderhouden is dan traditionele NLB-oplossingen.
+  * **Virtuele machines:** volledige virtuele Hyper-V- of KVM-machines.
+  * **Containers:** Docker, Podman en K3s (Kubernetes).
+  * **Gegevens en services:** mappen, services en databases.
+  * **Cloud:** applicaties die in de cloud draaien.
 
-### Welke applicaties en omgevingen kan SafeKit beschermen, naast {{ .Get "app" }} ? {#supported-applications-and-environments}
-
-SafeKit is een veelzijdige high-availability-oplossing **voor zowel Windows als Linux**. Het maakt mirror-clusters mogelijk met **synchrone real-time replicatie** en automatische failover voor een breed scala aan kritieke workloads, waaronder:
-
-  * **Virtuele en fysieke omgevingen:** complete Hyper-V of KVM virtuele machines.
-  * **Containerorkestratie:** Docker, Podman en K3s-omgevingen (Kubernetes).
-  * **Gegevens en diensten:** Individuele bestandsmappen, diensten en diverse databases.
-  * **Cloudinfrastructuur:** hoge beschikbaarheid voor cloudtoepassingen.
-
-
-💡 [Bekijk hier de volledige lijst met ondersteunde HA-oplossingen.](/nl/solutions/)
-
+💡 [Bekijk de volledige lijst met SafeKit-oplossingen voor hoge beschikbaarheid](/solutions/)
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-nl app=%q  %%}}" (.Get "app")) }}
 
+## Vergelijking: SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }} en hardware-loadbalancers {#safekit-farm-ha-comparison}
 
-## Vergelijking: SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster voor {{ .Get "app" }} versus andere NLB-clusteroplossingen {#safekit-farm-ha-comparison}
+| Kenmerk | SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster (software) | Hardware-loadbalancers |
+|---|---|---|
+| Architectuur | Software in de Windows- en Linux-kernel | Speciale propriëtaire appliances |
+| Beheer | Systeembeheerders, met een eenvoudige webconsole | Netwerkengineers, met specifieke kennis en certificeringen |
+| Bewaking | Applicatiecheckers die processen of webservices bewaken | Alleen ping of poortcontrole |
+| Zelfherstel | Automatische lokale herstart van uitgevallen services | Geen herstart: het verkeer wordt niet meer naar de uitgevallen server gestuurd |
+| Infrastructuur | Fysieke servers, virtuele machines (VMware, Hyper-V) of cloud | Specifieke bekabeling en rackruimte |
+| Kosten (TCO) | Laag: gebruikt bestaande servers, geen hardware om te onderhouden | Hoog: aankoop, licenties, onderhoud en stroom |
 
-Functie | SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster (software) | Hardware load balancers  
----|---|---  
-Architectuur | Software op kernniveau: Natieve integratie in Windows en Linux besturingssystemen. | Eigen hardware: Toegewijde fysieke apparaten.  
-Management | Systeembeheerders: Beheer via een eenvoudige webconsole; geen netwerkdiploma vereist. | Netwerkingenieurs: Vereist gespecialiseerde vaardigheden en CLI-certificeringen.  
-Gezondheidsmonitoring | Applicatiecheckers: Diepgaande monitoring van specifieke processen of webservices. | Netwerkping: een basistest om te controleren of de server of poort bereikbaar is.  
-Zelfherstel | Ingebouwde herstartintelligentie: start mislukte services automatisch lokaal opnieuw op. | Passieve failover: stopt eenvoudigweg met het verzenden van verkeer naar de defecte node.  
-Infrastructuur | Agnostic: Werkt op fysieke, virtuele (VMware, Hyper-V) of cloudinstanties. | Rigide: Vereist specifieke fysieke bekabeling en netwerkrackruimte.  
-Kosten (TCO) | Lage CAPEX/OPEX: maakt gebruik van bestaande serverbronnen; geen dure hardwareonderhoud. | Hoge investering: Hoge initiële kosten plus terugkerende licentie- en stroomkosten.  
+**Samengevat:** het SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster vervangt de hardware voor taakverdeling door software. Taakverdeling en automatische herstart draaien rechtstreeks op de applicatieservers. U bespaart de kosten en de complexiteit van externe hardware.
 
-**Kortom**, de **SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster** vertegenwoordigt een strategische evolutie van traditionele, hardware-intensieve netwerken naar een modern, **softwaregedefinieerd model met hoge beschikbaarheid**. Door load balancing en zelfherstellende intelligentie rechtstreeks in de applicatieservers te integreren, elimineert SafeKit de kosten en complexiteit van externe "tussenpersoon"-hardware.
-
-## Videohandleiding: Een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-NLB-cluster configureren {#videoguide-safekit-farm-cluster}
-
+## Videogids: een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster configureren {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-nl  %}}" }}
-
-

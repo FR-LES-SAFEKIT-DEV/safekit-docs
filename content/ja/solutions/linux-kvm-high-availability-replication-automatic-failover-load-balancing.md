@@ -15,7 +15,7 @@ schemaApplications: ["KVM"]
 # 共有ストレージ不要の Linux KVM フェイルオーバークラスター {#linux-kvm-failover-cluster-without-shared-storage}
 
 
-{{%  insert-safekit-kvm-solution-mirror-ja app="KVM"  %}}
+{{%  insert-safekit-kvm-solution-mirror-ja app=""  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 
