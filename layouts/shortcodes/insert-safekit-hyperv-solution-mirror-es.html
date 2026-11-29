@@ -1,14 +1,16 @@
 {{/* Shortcode: insert-safekit-hyperv-solution-mirror-es — 12 instances in 12 files */}}
-{{/* Parameters: app */}}
+{{/* Parameters: app (optional; omitted or "Hyper-V" = generic text) */}}
 {{/* Source: content\solutions\siemens-desigo-cc-redundancy-high-availability-cluster-active-active.md */}}
+{{- $app := .Get "app" -}}
+{{- if or (not $app) (eq $app "Hyper-V") -}}{{- $app = "sus aplicaciones críticas" -}}{{- end -}}
 
-![Clúster de alta disponibilidad Hyper-V de SafeKit para {{ .Get "app" }}: replicación de VM en tiempo real y failover automático](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
+![Clúster de alta disponibilidad Hyper-V de SafeKit para {{ $app }}: replicación de VM en tiempo real y failover automático](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
 
-**Clúster Hyper-V de SafeKit para {{ .Get "app" }}**
+**Clúster Hyper-V de SafeKit para {{ $app }}**
 
-## SafeKit para {{ .Get "app" }}: clúster Hyper-V de 2 nodos sin SAN {#safekit-hyperv-tco}
+## SafeKit para {{ $app }}: clúster Hyper-V de 2 nodos sin SAN {#safekit-hyperv-tco}
 
-**SafeKit para {{ .Get "app" }}** proporciona alta disponibilidad con dos servidores Hyper-V. Es una solución solo de software: no necesita almacenamiento compartido, un tercer servidor ni Active Directory. Esto reduce el coste total de propiedad (TCO).
+**SafeKit para {{ $app }}** proporciona alta disponibilidad con dos servidores Hyper-V. Es una solución solo de software: no necesita almacenamiento compartido, un tercer servidor ni Active Directory. Esto reduce el coste total de propiedad (TCO).
 
   * **Sin SAN:** SafeKit utiliza los discos locales de cada servidor. No necesita una SAN, switches Fibre Channel ni mantenimiento del almacenamiento.
   * **Cualquier hardware:** puede utilizar servidores de cualquier marca, con cualquier tipo de almacenamiento interno. También puede reutilizar sus servidores existentes.
@@ -22,22 +24,22 @@ SafeKit es una capa de software ligera. Ofrece alta disponibilidad de nivel empr
 
 ## Índice {#toc}
 
-  * [¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ .Get "app" }} sin SAN?](#safekit-hyperv-ha-cluster)
-  * [¿Cómo funciona el clúster SafeKit para {{ .Get "app" }}?](#safekit-hyperv-ha-how-it-works)
+  * [¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ $app }} sin SAN?](#safekit-hyperv-ha-cluster)
+  * [¿Cómo funciona el clúster Hyper-V de SafeKit?](#safekit-hyperv-ha-how-it-works)
   * [Limitaciones de la alta disponibilidad SafeKit](#safekit-ha-limitations)
-  * [Comparación: SafeKit para {{ .Get "app" }} frente al clustering nativo de Hyper-V](#safekit-hyperv-ha-comparison)
+  * [Comparación: SafeKit para {{ $app }} frente al clustering nativo de Hyper-V](#safekit-hyperv-ha-comparison)
   * [Guía en vídeo: configurar un clúster Hyper-V de SafeKit](#videoguide-safekit-hyperv-cluster)
   * [🔍 Centro de navegación de alta disponibilidad de SafeKit](#hub)
 
-## ¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ .Get "app" }} sin SAN? {#safekit-hyperv-ha-cluster}
+## ¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ $app }} sin SAN? {#safekit-hyperv-ha-cluster}
 
-### ¿Qué es la solución Hyper-V de SafeKit para {{ .Get "app" }}? {#safekit-hyperv-ha-solution}
+### ¿Qué es la solución Hyper-V de SafeKit para {{ $app }}? {#safekit-hyperv-ha-solution}
 
-SafeKit proporciona alta disponibilidad para {{ .Get "app" }} en dos servidores de cualquier marca. No necesita almacenamiento compartido ni conocimientos específicos de clustering.
+SafeKit proporciona alta disponibilidad para {{ $app }} en dos servidores de cualquier marca. No necesita almacenamiento compartido ni conocimientos específicos de clustering.
 
 El principio es sencillo:
 
-  * {{ .Get "app" }} se ejecuta en una máquina virtual (VM) en Hyper-V.
+  * La aplicación se ejecuta en una máquina virtual (VM) en Hyper-V.
   * SafeKit proporciona la **replicación en tiempo real** y el **failover automático** de la VM.
 
 Hyper-V es el hipervisor gratuito incluido en todas las versiones de Windows, incluso en Windows para PC.
@@ -57,7 +59,7 @@ SafeKit admite ambos modelos:
 
 La mayoría de los clústeres Hyper-V necesitan una SAN o un vSAN para el failover de las VM. SafeKit utiliza una **arquitectura sin recursos compartidos** y es sencillo de gestionar:
 
-  * **Replicación en tiempo real integrada:** SafeKit replica las VM de {{ .Get "app" }} de forma síncrona. No necesita gestionar una capa de almacenamiento separada.
+  * **Replicación en tiempo real integrada:** SafeKit replica las VM de forma síncrona. No necesita gestionar una capa de almacenamiento separada.
   * **Solo dos servidores:** otros clústeres suelen necesitar un tercer servidor testigo para el quórum. SafeKit solo necesita dos servidores.  
 [Más información sobre el mecanismo de heartbeat y quórum de SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Una sola consola:** la consola web de SafeKit gestiona el failover de las VM, la replicación y el balanceo de carga. No necesita un experto en clustering.
@@ -73,9 +75,9 @@ SafeKit necesita una infraestructura mínima, sin reducir la fiabilidad. Frente 
   * **Costes operativos (OPEX):** no necesita formación específica ni consultores externos para el mantenimiento.
   * **Número de CPU:** el precio no depende del número de CPU ni de núcleos. Dos licencias para dos servidores protegen varias VM Hyper-V.
 
-### ¿Puedo configurar un clúster de {{ .Get "app" }} sin SAN ni conocimientos de clustering? {#hyperv-cluster-without-clustering-skills}
+### ¿Puedo configurar un clúster Hyper-V para {{ $app }} sin SAN ni conocimientos de clustering? {#hyperv-cluster-without-clustering-skills}
 
-Sí. La [guía de instalación rápida](/quick-install/safekit-quick-installation-guide-with-hyper-v/) explica cómo configurar un clúster Hyper-V. No necesita conocimientos de SAN ni de clustering. SafeKit proporciona scripts listos para usar que replican y reinician las VM de **{{ .Get "app" }}** en caso de failover. Esta solución es más sencilla de implementar y mantener que las suites de virtualización tradicionales.
+Sí. La [guía de instalación rápida](/quick-install/safekit-quick-installation-guide-with-hyper-v/) explica cómo configurar un clúster Hyper-V. No necesita conocimientos de SAN ni de clustering. SafeKit proporciona scripts listos para usar que replican y reinician las VM en caso de failover. Esta solución es más sencilla de implementar y mantener que las suites de virtualización tradicionales.
 
 ### ¿Qué otras aplicaciones puede proteger SafeKit? {#supported-applications-and-environments}
 
@@ -90,15 +92,15 @@ SafeKit también ofrece **clústeres farm** con **balanceo de carga y failover**
 
 💡 [Ver la lista completa de soluciones de alta disponibilidad SafeKit](/solutions/)
 
-## ¿Cómo funciona el clúster SafeKit para {{ .Get "app" }}? {#safekit-hyperv-ha-how-it-works}
+## ¿Cómo funciona el clúster Hyper-V de SafeKit? {#safekit-hyperv-ha-how-it-works}
 
-Los pasos siguientes describen una VM de {{ .Get "app" }} en un módulo mirror. Cada VM replicada se ejecuta en su propio módulo mirror (hasta 32 VM). El servidor primario de cada módulo puede ser el servidor Hyper-V 1 o el servidor Hyper-V 2.
+Los pasos siguientes describen una VM en un módulo mirror. Cada VM replicada se ejecuta en su propio módulo mirror (hasta 32 VM). El servidor primario de cada módulo puede ser el servidor Hyper-V 1 o el servidor Hyper-V 2.
 
 ### 1. ¿Cómo funciona la replicación en tiempo real? {#safekit-hyperv-step1-replication}
 
-El servidor 1 (PRIM) ejecuta la VM de {{ .Get "app" }}. SafeKit replica los archivos de la VM (disco duro virtual y configuración de la VM) en tiempo real. Solo se envían por la red los cambios de los archivos.
+El servidor 1 (PRIM) ejecuta la VM. SafeKit replica los archivos de la VM (disco duro virtual y configuración de la VM) en tiempo real. Solo se envían por la red los cambios de los archivos.
 
-![Replicación de archivos a nivel de byte en un clúster mirror de {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicación a nivel de byte de los archivos de la VM en un clúster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
 La replicación es [síncrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). A diferencia de la replicación asíncrona, no se pierden datos en caso de fallo.
 
@@ -106,11 +108,11 @@ Solo necesita configurar la carpeta de la VM en SafeKit. No hay requisitos previ
 
 ### 2. ¿Qué ocurre durante un failover automático? {#safekit-hyperv-step2-failover}
 
-Cuando el servidor 1 falla, el servidor 2 toma el relevo. SafeKit reinicia la VM de {{ .Get "app" }} en el servidor 2. Hyper-V encuentra en el servidor 2 archivos de VM actualizados, porque SafeKit los ha replicado.
+Cuando el servidor 1 falla, el servidor 2 toma el relevo. SafeKit reinicia la VM en el servidor 2. Hyper-V encuentra en el servidor 2 archivos de VM actualizados, porque SafeKit los ha replicado.
 
 La VM se ejecuta en el servidor 2 y actualiza sus archivos locales. Estas actualizaciones ya no se replican en el servidor 1.
 
-![Failover de {{ .Get "app" }} en un clúster mirror](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover de la VM en un clúster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
 El tiempo de failover es el tiempo de detección del fallo (30 segundos por defecto) más el tiempo de reinicio de la VM.
 
@@ -118,38 +120,38 @@ El tiempo de failover es el tiempo de detección del fallo (30 segundos por defe
 
 El failback consiste en reiniciar el servidor 1 después de corregir el problema. SafeKit resincroniza automáticamente los archivos de la VM.
 
-![Failback en un clúster mirror de {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback en un clúster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
-El failback no detiene la VM de {{ .Get "app" }}. La VM sigue ejecutándose en el servidor 2.
+El failback no detiene la VM. La VM sigue ejecutándose en el servidor 2.
 
 ### 4. ¿Cómo vuelve el clúster al funcionamiento normal? {#safekit-hyperv-step4-normal}
 
-Después de la resincronización, los archivos de la VM vuelven a estar en modo espejo, como en el paso 1. El clúster vuelve al modo de alta disponibilidad. La VM de {{ .Get "app" }} se ejecuta en el servidor 2, y SafeKit replica las actualizaciones de los archivos en el servidor 1.
+Después de la resincronización, los archivos de la VM vuelven a estar en modo espejo, como en el paso 1. El clúster vuelve al modo de alta disponibilidad. La VM se ejecuta en el servidor 2, y SafeKit replica las actualizaciones de los archivos en el servidor 1.
 
-![Vuelta al funcionamiento normal en un clúster mirror de {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Vuelta al funcionamiento normal en un clúster SafeKit para {{ $app }}](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
 Para volver a ejecutar la VM en el servidor 1, puede conmutarla manualmente en la consola web en un momento adecuado. También puede configurar una conmutación automática.
 
-### ¿Cómo configurar un clúster SafeKit para {{ .Get "app" }}? {#safekit-mirror-cluster-configure}
+### ¿Cómo configurar un clúster Hyper-V de SafeKit para {{ $app }}? {#safekit-mirror-cluster-configure}
 
-![Consola web de SafeKit: configuración de un clúster de {{ .Get "app" }} de 2 nodos para la replicación de VM y el failover automático](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+![Consola web de SafeKit: configuración de un clúster Hyper-V de 2 nodos para {{ $app }}, con replicación de VM y failover automático](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
 
-La **consola web de SafeKit** simplifica la configuración. En pocos pasos, configura un **clúster SafeKit para {{ .Get "app" }}**:
+La **consola web de SafeKit** simplifica la configuración. En pocos pasos, configura un **clúster SafeKit para {{ $app }}**:
 
-  * En `VM_PATH`, introduzca la ruta raíz de la carpeta replicada donde están los archivos de la VM de {{ .Get "app" }} (`D:/Repli-Hyper-V`).
-  * En `VM_NAME`, introduzca el nombre de la VM de {{ .Get "app" }} (`VM1`).
+  * En `VM_PATH`, introduzca la ruta raíz de la carpeta replicada donde están los archivos de la VM (`D:/Repli-Hyper-V`).
+  * En `VM_NAME`, introduzca el nombre de la VM (`VM1`).
 
 Ejemplo: con `VM1`, SafeKit replica `D:/Repli-Hyper-V/VM1/` y reinicia VM1 automáticamente con comandos de Hyper-V.
 
 El clúster incluye un [checker de split-brain que gestiona el aislamiento de red](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Detalles técnicos sobre el heartbeat y la prevención del split-brain"). No necesita un tercer servidor testigo ni una red de heartbeat adicional.
 
-### ¿Cómo supervisar un clúster SafeKit para {{ .Get "app" }}? {#safekit-mirror-cluster-monitoring}
+### ¿Cómo supervisar un clúster Hyper-V de SafeKit para {{ $app }}? {#safekit-mirror-cluster-monitoring}
 
-![Consola web de SafeKit: supervisión de un clúster mirror de {{ .Get "app" }} de 2 nodos con los estados PRIM y SECOND y la replicación en tiempo real](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![Consola web de SafeKit: supervisión de un clúster mirror de 2 nodos para {{ $app }}, con los estados PRIM y SECOND y la replicación en tiempo real](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
 
 La **consola web de SafeKit** muestra en tiempo real el estado del clúster y el progreso de la sincronización de datos.
 
-Para un clúster de {{ .Get "app" }} de 2 nodos, la consola muestra el rol de cada servidor:
+Para un clúster de 2 nodos, la consola muestra el rol de cada servidor:
 
   * **PRIM (primario):** el servidor activo. Ejecuta la VM, escribe los archivos de la VM en su disco local y los replica en tiempo real en el servidor secundario.
   * **SECOND (secundario):** el servidor en espera. Recibe las actualizaciones de forma síncrona y está listo para tomar el relevo si el servidor primario falla.
@@ -162,9 +164,9 @@ Si replica varias VM, la consola muestra un widget PRIM/SECOND para cada VM. Cad
 
 {{ $.Page.RenderString "{{%  insert-safekit-usage-es  %}}" }}
 
-## Comparación: SafeKit para {{ .Get "app" }} frente al clustering nativo de Hyper-V {#safekit-hyperv-ha-comparison}
+## Comparación: SafeKit para {{ $app }} frente al clustering nativo de Hyper-V {#safekit-hyperv-ha-comparison}
 
-| Característica | SafeKit para {{ .Get "app" }} | Clúster de failover de Microsoft | Hyper-V Replica |
+| Característica | SafeKit para {{ $app }} | Clúster de failover de Microsoft | Hyper-V Replica |
 |---|---|---|---|
 | Arquitectura | Sin recursos compartidos (sin SAN) | Almacenamiento compartido (SAN o S2D) | Sin recursos compartidos |
 | Failover | Automático | Automático | Manual (no es una solución de alta disponibilidad) |
@@ -173,7 +175,7 @@ Si replica varias VM, la consola muestra un widget PRIM/SECOND para cada VM. Cad
 | Active Directory | No necesario | Obligatorio | No necesario |
 | Implementación | Sencilla (menos de 30 minutos) | Compleja (AD, almacenamiento, quórum) | Media |
 
-**En resumen:** SafeKit no necesita SAN, Active Directory ni una configuración de quórum específica. Es una solución de alta disponibilidad sencilla que funciona en cualquier hardware. El TCO es menor, y {{ .Get "app" }} sigue disponible, sin pérdida de datos y con recuperación automática.
+**En resumen:** SafeKit no necesita SAN, Active Directory ni una configuración de quórum específica. Es una solución de alta disponibilidad sencilla que funciona en cualquier hardware. El TCO es menor, y SafeKit garantiza la disponibilidad de {{ $app }}, sin pérdida de datos y con recuperación automática.
 
 ## Guía en vídeo: configurar un clúster Hyper-V de SafeKit {#videoguide-safekit-hyperv-cluster}
 

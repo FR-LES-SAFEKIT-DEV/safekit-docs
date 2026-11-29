@@ -1,14 +1,16 @@
 {{/* Shortcode: insert-safekit-hyperv-solution-mirror-zh-hans — 12 instances in 12 files */}}
-{{/* Parameters: app */}}
+{{/* Parameters: app (optional; omitted or "Hyper-V" = generic text) */}}
 {{/* Source: content\solutions\siemens-desigo-cc-redundancy-high-availability-cluster-active-active.md */}}
+{{- $app := .Get "app" -}}
+{{- if or (not $app) (eq $app "Hyper-V") -}}{{- $app = "关键应用程序" -}}{{- end -}}
 
-![适用于 {{ .Get "app" }} 的 SafeKit Hyper-V 高可用性集群：虚拟机实时复制和自动故障切换](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
+![适用于 {{ $app }} 的 SafeKit Hyper-V 高可用性集群：虚拟机实时复制和自动故障切换](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
 
-**适用于 {{ .Get "app" }} 的 SafeKit Hyper-V 集群**
+**适用于 {{ $app }} 的 SafeKit Hyper-V 集群**
 
-## 适用于 {{ .Get "app" }} 的 SafeKit：无需 SAN 的双节点 Hyper-V 集群 {#safekit-hyperv-tco}
+## 适用于 {{ $app }} 的 SafeKit：无需 SAN 的双节点 Hyper-V 集群 {#safekit-hyperv-tco}
 
-**适用于 {{ .Get "app" }} 的 SafeKit** 只需两台 Hyper-V 服务器即可实现高可用性。这是一种纯软件解决方案：无需共享存储、第三台服务器或 Active Directory。这降低了总拥有成本（TCO）。
+**适用于 {{ $app }} 的 SafeKit** 只需两台 Hyper-V 服务器即可实现高可用性。这是一种纯软件解决方案：无需共享存储、第三台服务器或 Active Directory。这降低了总拥有成本（TCO）。
 
   * **无需 SAN：** SafeKit 使用每台服务器的本地磁盘。无需 SAN、光纤通道交换机或存储维护。
   * **任意硬件：** 可以使用任意品牌的服务器和任意类型的内部存储。也可以继续使用现有服务器。
@@ -22,22 +24,22 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 ## 目录 {#toc}
 
-  * [SafeKit 如何在没有 SAN 的情况下实现 {{ .Get "app" }} 高可用性集群？](#safekit-hyperv-ha-cluster)
-  * [适用于 {{ .Get "app" }} 的 SafeKit 集群如何工作？](#safekit-hyperv-ha-how-it-works)
+  * [SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？](#safekit-hyperv-ha-cluster)
+  * [SafeKit Hyper-V 集群如何工作？](#safekit-hyperv-ha-how-it-works)
   * [SafeKit 高可用性的限制](#safekit-ha-limitations)
-  * [比较：适用于 {{ .Get "app" }} 的 SafeKit 与原生 Hyper-V 集群](#safekit-hyperv-ha-comparison)
+  * [比较：适用于 {{ $app }} 的 SafeKit 与原生 Hyper-V 集群](#safekit-hyperv-ha-comparison)
   * [视频指南：配置 SafeKit Hyper-V 集群](#videoguide-safekit-hyperv-cluster)
   * [🔍 SafeKit 高可用性导航中心](#hub)
 
-## SafeKit 如何在没有 SAN 的情况下实现 {{ .Get "app" }} 高可用性集群？ {#safekit-hyperv-ha-cluster}
+## SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？ {#safekit-hyperv-ha-cluster}
 
-### 适用于 {{ .Get "app" }} 的 SafeKit Hyper-V 解决方案是什么？ {#safekit-hyperv-ha-solution}
+### 适用于 {{ $app }} 的 SafeKit Hyper-V 解决方案是什么？ {#safekit-hyperv-ha-solution}
 
-SafeKit 在任何品牌的两台服务器上为 {{ .Get "app" }} 提供高可用性。无需共享存储，也无需专门的集群技能。
+SafeKit 在任何品牌的两台服务器上为 {{ $app }} 提供高可用性。无需共享存储，也无需专门的集群技能。
 
 原理很简单：
 
-  * {{ .Get "app" }} 在 Hyper-V 下的虚拟机（VM）中运行。
+  * 应用程序在 Hyper-V 下的虚拟机（VM）中运行。
   * SafeKit 为虚拟机提供**实时复制**和**自动故障切换**。
 
 Hyper-V 是所有 Windows 版本（甚至 PC 版 Windows）都包含的免费虚拟机管理程序。
@@ -57,7 +59,7 @@ SafeKit 支持这两种模式：
 
 大多数 Hyper-V 集群需要 SAN 或 vSAN 来实现虚拟机故障切换。SafeKit 采用**无共享架构**，管理简单：
 
-  * **内置实时复制：** SafeKit 同步复制 {{ .Get "app" }} 虚拟机。无需管理单独的存储层。
+  * **内置实时复制：** SafeKit 同步复制虚拟机。无需管理单独的存储层。
   * **仅需两台服务器：** 其他集群通常需要第三台见证服务器来实现仲裁。SafeKit 只需要两台服务器。  
 [详细了解 SafeKit 心跳和仲裁机制](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **一个控制台：** SafeKit Web 控制台管理虚拟机故障切换、复制和负载均衡。无需集群专家。
@@ -73,9 +75,9 @@ SafeKit 只需最少的基础设施，且不降低可靠性。与 VMware 或复�
   * **运营成本（OPEX）：** 维护无需专门培训或外部顾问。
   * **CPU 数量：** 价格与 CPU 或核心数量无关。两台服务器的两个许可证即可保护多个 Hyper-V 虚拟机。
 
-### 没有 SAN 或集群技能，能否搭建 {{ .Get "app" }} 集群？ {#hyperv-cluster-without-clustering-skills}
+### 没有 SAN 或集群技能，能否为 {{ $app }} 搭建 Hyper-V 集群？ {#hyperv-cluster-without-clustering-skills}
 
-可以。[快速安装指南](/quick-install/safekit-quick-installation-guide-with-hyper-v/)介绍了如何搭建 Hyper-V 集群。无需 SAN 或集群技能。SafeKit 提供即用型脚本，可在故障切换时复制和重启 **{{ .Get "app" }}** 虚拟机。与传统虚拟化套件相比，此解决方案的部署和维护更简单。
+可以。[快速安装指南](/quick-install/safekit-quick-installation-guide-with-hyper-v/)介绍了如何搭建 Hyper-V 集群。无需 SAN 或集群技能。SafeKit 提供即用型脚本，可在故障切换时复制和重启虚拟机。与传统虚拟化套件相比，此解决方案的部署和维护更简单。
 
 ### SafeKit 还可以保护哪些其他应用程序？ {#supported-applications-and-environments}
 
@@ -90,15 +92,15 @@ SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡�
 
 💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)
 
-## 适用于 {{ .Get "app" }} 的 SafeKit 集群如何工作？ {#safekit-hyperv-ha-how-it-works}
+## SafeKit Hyper-V 集群如何工作？ {#safekit-hyperv-ha-how-it-works}
 
-以下步骤描述一个 mirror 模块中的一个 {{ .Get "app" }} 虚拟机。每个复制的虚拟机都在自己的 mirror 模块中运行（最多 32 个虚拟机）。每个模块的主服务器可以是 Hyper-V 服务器 1，也可以是 Hyper-V 服务器 2。
+以下步骤描述一个 mirror 模块中的一个虚拟机。每个复制的虚拟机都在自己的 mirror 模块中运行（最多 32 个虚拟机）。每个模块的主服务器可以是 Hyper-V 服务器 1，也可以是 Hyper-V 服务器 2。
 
 ### 1. 实时复制如何工作？ {#safekit-hyperv-step1-replication}
 
-服务器 1（PRIM）运行 {{ .Get "app" }} 虚拟机。SafeKit 实时复制虚拟机文件（虚拟硬盘和虚拟机配置）。只有文件中的更改才会通过网络发送。
+服务器 1（PRIM）运行虚拟机。SafeKit 实时复制虚拟机文件（虚拟硬盘和虚拟机配置）。只有文件中的更改才会通过网络发送。
 
-![{{ .Get "app" }} mirror 集群中的字节级文件复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![适用于 {{ $app }} 的 SafeKit 集群中虚拟机文件的字节级复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
 复制是[同步](/best-practises/synchronous-replication-vs-asynchronous-replication/)的。与异步复制不同，发生故障时不会丢失数据。
 
@@ -106,11 +108,11 @@ SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡�
 
 ### 2. 自动故障切换期间会发生什么？ {#safekit-hyperv-step2-failover}
 
-服务器 1 发生故障时，服务器 2 接管。SafeKit 在服务器 2 上重启 {{ .Get "app" }} 虚拟机。由于 SafeKit 已复制这些文件，Hyper-V 在服务器 2 上找到的是最新的虚拟机文件。
+服务器 1 发生故障时，服务器 2 接管。SafeKit 在服务器 2 上重启虚拟机。由于 SafeKit 已复制这些文件，Hyper-V 在服务器 2 上找到的是最新的虚拟机文件。
 
 虚拟机在服务器 2 上运行，并更新其本地文件。这些更新不再复制到服务器 1。
 
-![mirror 集群中 {{ .Get "app" }} 的故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![适用于 {{ $app }} 的 SafeKit 集群中的虚拟机故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
 故障切换时间等于故障检测时间（默认 30 秒）加上虚拟机重启时间。
 
@@ -118,38 +120,38 @@ SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡�
 
 故障恢复是指在修复问题后重启服务器 1。SafeKit 自动重新同步虚拟机文件。
 
-![{{ .Get "app" }} mirror 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![适用于 {{ $app }} 的 SafeKit 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
-故障恢复不会停止 {{ .Get "app" }} 虚拟机。虚拟机继续在服务器 2 上运行。
+故障恢复不会停止虚拟机。虚拟机继续在服务器 2 上运行。
 
 ### 4. 集群如何恢复正常运行？ {#safekit-hyperv-step4-normal}
 
-重新同步后，虚拟机文件再次处于镜像模式，与步骤 1 相同。集群恢复到高可用性模式。{{ .Get "app" }} 虚拟机在服务器 2 上运行，SafeKit 将文件更新复制到服务器 1。
+重新同步后，虚拟机文件再次处于镜像模式，与步骤 1 相同。集群恢复到高可用性模式。虚拟机在服务器 2 上运行，SafeKit 将文件更新复制到服务器 1。
 
-![{{ .Get "app" }} mirror 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![适用于 {{ $app }} 的 SafeKit 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
 要让虚拟机再次在服务器 1 上运行，可以在合适的时间通过 Web 控制台手动切换。也可以配置自动切换。
 
-### 如何配置适用于 {{ .Get "app" }} 的 SafeKit 集群？ {#safekit-mirror-cluster-configure}
+### 如何配置适用于 {{ $app }} 的 SafeKit Hyper-V 集群？ {#safekit-mirror-cluster-configure}
 
-![SafeKit Web 控制台：配置用于虚拟机复制和自动故障切换的双节点 {{ .Get "app" }} 集群](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+![SafeKit Web 控制台：配置适用于 {{ $app }} 的双节点 Hyper-V 集群，支持虚拟机复制和自动故障切换](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
 
-**SafeKit Web 控制台**让配置变得简单。只需几个步骤，即可搭建**适用于 {{ .Get "app" }} 的 SafeKit 集群**：
+**SafeKit Web 控制台**让配置变得简单。只需几个步骤，即可搭建**适用于 {{ $app }} 的 SafeKit 集群**：
 
-  * 在 `VM_PATH` 中，输入 {{ .Get "app" }} 虚拟机文件所在的复制文件夹的根路径（`D:/Repli-Hyper-V`）。
-  * 在 `VM_NAME` 中，输入 {{ .Get "app" }} 虚拟机的名称（`VM1`）。
+  * 在 `VM_PATH` 中，输入虚拟机文件所在的复制文件夹的根路径（`D:/Repli-Hyper-V`）。
+  * 在 `VM_NAME` 中，输入虚拟机的名称（`VM1`）。
 
 示例：输入 `VM1` 后，SafeKit 会复制 `D:/Repli-Hyper-V/VM1/`，并通过 Hyper-V 命令自动重启 VM1。
 
 集群包含一个[处理网络隔离的脑裂检测器](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "有关心跳和防止脑裂的技术详情")。无需第三台见证服务器或额外的心跳网络。
 
-### 如何监控适用于 {{ .Get "app" }} 的 SafeKit 集群？ {#safekit-mirror-cluster-monitoring}
+### 如何监控适用于 {{ $app }} 的 SafeKit Hyper-V 集群？ {#safekit-mirror-cluster-monitoring}
 
-![SafeKit Web 控制台：监控双节点 {{ .Get "app" }} mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![SafeKit Web 控制台：监控适用于 {{ $app }} 的双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
 
 **SafeKit Web 控制台**实时显示集群状态和数据同步进度。
 
-对于双节点 {{ .Get "app" }} 集群，控制台显示每台服务器的角色：
+对于双节点集群，控制台显示每台服务器的角色：
 
   * **PRIM（主）：** 活动服务器。它运行虚拟机，将虚拟机文件写入本地磁盘，并实时复制到备用服务器。
   * **SECOND（备）：** 待机服务器。它同步接收更新，并在主服务器发生故障时随时准备接管。
@@ -162,9 +164,9 @@ SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡�
 
 {{ $.Page.RenderString "{{%  insert-safekit-usage-zh-hans  %}}" }}
 
-## 比较：适用于 {{ .Get "app" }} 的 SafeKit 与原生 Hyper-V 集群 {#safekit-hyperv-ha-comparison}
+## 比较：适用于 {{ $app }} 的 SafeKit 与原生 Hyper-V 集群 {#safekit-hyperv-ha-comparison}
 
-| 功能 | 适用于 {{ .Get "app" }} 的 SafeKit | Microsoft 故障转移群集 | Hyper-V 副本 |
+| 功能 | 适用于 {{ $app }} 的 SafeKit | Microsoft 故障转移群集 | Hyper-V 副本 |
 |---|---|---|---|
 | 架构 | 无共享（无需 SAN） | 共享存储（SAN 或 S2D） | 无共享 |
 | 故障切换 | 自动 | 自动 | 手动（不是高可用性解决方案） |
@@ -173,7 +175,7 @@ SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡�
 | Active Directory | 不需要 | 必需 | 不需要 |
 | 部署 | 简单（不到 30 分钟） | 复杂（AD、存储、仲裁） | 中等 |
 
-**总结：** SafeKit 无需 SAN、Active Directory 或专门的仲裁配置。它是一种简单的高可用性解决方案，可在任何硬件上运行。TCO 更低，{{ .Get "app" }} 始终保持可用，零数据丢失并可自动恢复。
+**总结：** SafeKit 无需 SAN、Active Directory 或专门的仲裁配置。它是一种简单的高可用性解决方案，可在任何硬件上运行。TCO 更低，SafeKit 确保 {{ $app }} 始终可用，零数据丢失并可自动恢复。
 
 ## 视频指南：配置 SafeKit Hyper-V 集群 {#videoguide-safekit-hyperv-cluster}
 
