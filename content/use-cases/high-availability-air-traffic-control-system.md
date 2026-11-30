@@ -6,14 +6,14 @@ category: "use-cases"
 lang: "en"
 topics: "Air Traffic Control Systems, Why is air traffic control critical?, How SafeKit protects air traffic control, Real-world implementation at ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
-image: "/wp-content/uploads/2026/05/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc-512-512.jpg"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # High availability for air traffic control systems {#high-availability-for-air-traffic-control-systems}
 
-![High Availability for Air Traffic Control Systems](/wp-content/uploads/2026/05/safekit-atc-512-512.jpg)
+![High Availability for Air Traffic Control Systems](/images/en/safekit-atc-512-512.jpg)
 
 ## Air Traffic Control Systems {#air-traffic-control-systems}
 

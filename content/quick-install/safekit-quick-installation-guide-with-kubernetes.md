@@ -6,7 +6,7 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Kubernetes, SafeKit High Availability Limitations, Overview of the SafeKit / Kubernetes solution, Installation and configuration of the SafeKit / Kubernetes solution on Linux (k3s.safe), What are the different scenarios in case of network isolation in a cluster?, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -120,7 +120,7 @@ The reply should be similar to the image.
   * Check with Linux command lines that K3S is started on both nodes (started in `start_prim` and `start_second`) and that MariaDB is started on the primary node (started in `start_prim`).
 
 
-![Kubernetes cluster started in the SafeKit web console](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Kubernetes cluster started in the SafeKit web console](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. Testing {#7-testing}
@@ -130,30 +130,30 @@ The reply should be similar to the image.
   * And with command lines on Linux, check the failover of services (stopped on node 1 in the `stop_prim` script and started on node 2 in the `start_prim` script). MariaDB and K3S should run on node2.
 
 
-![Warning](/wp-content/uploads/2022/07/warning-small.png)
+![Warning](/images/en/warning-small.png)
 
 
 If ALONE (green) is not reached on node2, analyze why with the module log of node 2.
 
   * click on `node2` to display the module log.
-  * [example of a SQL Server module log](</wp-content/uploads/2024/03/24-module-log-script.png>) where the service name in `start_prim` is invalid. The sqlserver.exe process is monitored but as it is not started, at the end the module stops.
+  * [example of a SQL Server module log](</images/en/24-module-log-script.png>) where the service name in `start_prim` is invalid. The sqlserver.exe process is monitored but as it is not started, at the end the module stops.
 
 
-![Warning](/wp-content/uploads/2022/07/warning-small.png)
+![Warning](/images/en/warning-small.png)
 
 
 If everything is okay, initiate a start on node1, which will resynchronize the replicated directories from node2.
 
-If things go wrong, stop node2 and [force the start as primary](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>) of node1, which will restart with its locally healthy data at the time of the stop.
+If things go wrong, stop node2 and [force the start as primary](</images/en/10-monitoring-mirror-stop-stop-prim.png>) of node1, which will restart with its locally healthy data at the time of the stop.
 
 
-![Note](/wp-content/uploads/2022/07/note.png)
+![Note](/images/en/note.png)
 
 
 🛠️ [More information on tests in the User's Guide.](</resources/safekit-user-guide-82/#tests>)
 
 
-![Stop the  module on the PRIM server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stop the  module on the PRIM server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. Try the cluster with a Kubernetes application like WordPress {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -207,13 +207,13 @@ The previous helm command should download the WordPress image from `registry-1.d
   * For getting support, take 2 SafeKit `Snapshots` (2 .zip files), one for each node.
 
 
-![Note](/wp-content/uploads/2022/07/note.png)
+![Note](/images/en/note.png)
 
 
 🛠️ [Troubleshooting in the User's Guide.](</resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![Take the  snaphots for support](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Take the  snaphots for support](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. If necessary, configure a splitbrain checker {#10-if-necessary-configure-a-splitbrain-checker}
@@ -240,7 +240,7 @@ The previous helm command should download the WordPress image from `registry-1.d
   * `arg="witness IP"` is an argument for the ping. Change this value with the IP of the witness (a robust element, typically a router).
 
 
-![Enter the  parameters](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![Enter the  parameters](/images/en/05-module-mirror-edit-config.png)
 
 
 

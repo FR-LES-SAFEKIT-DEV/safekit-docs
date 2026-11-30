@@ -7,7 +7,7 @@ lang: "ar"
 topics: "ما هي معماريات التوافر العالي المختلفة ومجموعات البرامج المختلفة مع SafeKit؟, كيفية بناء مجموعات عالية التوافر باستخدام SafeKit؟"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 17 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### مجموعة mirror {#mirror-cluster}
 
 
-![مجموعة mirror](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![مجموعة mirror](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [مزيد من المعلومات](</ar/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### مجموعة <span class="notranslate farm-term" translate="no">farm</span> {#farm-cluster}
 
 
-![مجموعة farm SafeKit](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![مجموعة farm SafeKit](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [مزيد من المعلومات](</ar/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> + مجموعة mirror {#farmmirror-cluster}
 
 
-![مجموعة SafeKit farm + مجموعة mirror](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![مجموعة SafeKit farm + مجموعة mirror](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [مزيد من المعلومات](</ar/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### مجموعة نشطة/نشطة {#activeactive-cluster}
 
 
-![مجموعة SafeKit النشطة النشطة مع النسخ المتماثل في الوقت الفعلي](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![مجموعة SafeKit النشطة النشطة مع النسخ المتماثل في الوقت الفعلي](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [مزيد من المعلومات](</ar/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### مجموعة N-1 {#n-1-cluster}
 
 
-![مجموعة التكرار SafeKit N-1](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![مجموعة التكرار SafeKit N-1](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [مزيد من المعلومات](</ar/architectures/n-1-redundancy/>)

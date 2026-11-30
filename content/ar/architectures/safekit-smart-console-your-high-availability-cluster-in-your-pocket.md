@@ -7,7 +7,7 @@ lang: "ar"
 topics: "Smart Console: سهولة الاستخدام وتوافر عالٍ خالٍ من الأخطاء على أجهزة الكمبيوتر المكتبية والهواتف المحمولة, جدول المحتويات, كيف تعمل مجموعة mirror SafeKit مع وحدة التحكم بالويب؟, كيف تعمل مجموعة SafeKit farm مع وحدة التحكم بالويب؟, كيفية مراقبة وحدات نمطية متعددة ومجموعات متعددة عبر وحدة التحكم على الويب؟, كيفية مراقبة التنبيهات في وحدة التحكم وإدارة إشعارات البريد الإلكتروني؟"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ### كيفية تهيئة مجموعة mirror SafeKit؟ {#safekit-mirror-cluster-configure}
 
 
-![وحدة تحكم SafeKit على الويب: لوحة معلومات تكوين التوافر العالي التي تعرض شبكات نبضة heartbeat، وإعداد عنوان IP الظاهري، ومزامنة الدليل في الوقت الفعلي مجموعة mirror.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![وحدة تحكم SafeKit على الويب: لوحة معلومات تكوين التوافر العالي التي تعرض شبكات نبضة heartbeat، وإعداد عنوان IP الظاهري، ومزامنة الدليل في الوقت الفعلي مجموعة mirror.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 توفر **وحدة التحكم الويب SafeKit** واجهة سهلة الاستخدام لتنسيق التوافر العالي لتطبيقاتك الهامة. في بضع خطوات فقط، يمكنك تكوين **مجموعة mirror SafeKit** لضمان استمرارية الأعمال:
@@ -49,7 +49,7 @@ schemaType: "TechArticle"
 ### كيفية مراقبة مجموعة mirror SafeKit؟ {#safekit-mirror-cluster-monitoring}
 
 
-![وحدة تحكم SafeKit على الويب: مراقبة في الوقت الفعلي مجموعة mirror من عقدتين تعرض حالتي PRIM و SECOND مع نسخ البيانات النشط.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![وحدة تحكم SafeKit على الويب: مراقبة في الوقت الفعلي مجموعة mirror من عقدتين تعرض حالتي PRIM و SECOND مع نسخ البيانات النشط.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 توفر **وحدة تحكم إدارة SafeKit** عرضًا موحدًا للبنية التحتية عالية التوافر لديك. وتسمح للمسؤولين بمراقبة **الحالة التشغيلية** للمجموعة وتتبع مزامنة البيانات في الوقت الفعلي.
@@ -69,7 +69,7 @@ schemaType: "TechArticle"
 ### كيفية تكوين مجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span>؟ {#safekit-farm-cluster-configuration}
 
 
-![وحدة تحكم SafeKit على الويب: تكوين مجموعة farm لتحقيق التوازن في تحميل الشبكة وإدارة عناوين IP الظاهرية.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![وحدة تحكم SafeKit على الويب: تكوين مجموعة farm لتحقيق التوازن في تحميل الشبكة وإدارة عناوين IP الظاهرية.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 صُممت **مجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span>** لتوفير توافر عالٍ وقابلية للتوسع للخدمات. تركز عملية التكوين على توزيع حركة المرور الواردة عبر كلا العقدتين في وقت واحد:
@@ -84,7 +84,7 @@ schemaType: "TechArticle"
 ### كيفية مراقبة مجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span>؟ {#safekit-farm-cluster-monitoring}
 
 
-![وحدة تحكم SafeKit: مراقبة مجموعة farm مكونة من عقدتين، مع إظهار كلتا العقدتين في حالة UP مع موازنة تحميل نشطة.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![وحدة تحكم SafeKit: مراقبة مجموعة farm مكونة من عقدتين، مع إظهار كلتا العقدتين في حالة UP مع موازنة تحميل نشطة.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 يوفر رصد مجموعة <span class="notranslate farm-term" translate="no">farm</span> رؤية لطبيعة البنية التحتية **النشطة-النشطة**، حيث تساهم جميع العُقد في أداء التطبيق (يظهر عُقدتان في هذا المثال؛ قابل للتوسع إلى عُقد إضافية):
@@ -102,7 +102,7 @@ schemaType: "TechArticle"
 ### عرض مرئي متعدد الوحدات ضمن مجموعة واحدة {#safekit-multi-module}
 
 
-![وحدة تحكم SafeKit على الويب: 4 وحدات نمطية Hyper-V موزعة على نفس المجموعة المكونة من عقدتين.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![وحدة تحكم SafeKit على الويب: 4 وحدات نمطية Hyper-V موزعة على نفس المجموعة المكونة من عقدتين.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 عند نشر **وحدات متعددة** على مجموعة واحدة مكونة من عقدتين، توفر وحدة تحكم SafeKit على الويب **أدوات مراقبة فردية** لكل وحدة. وهذا ذو قيمة خاصة لحلول **SafeKit Hyper-V**. 
@@ -121,7 +121,7 @@ schemaType: "TechArticle"
 ### تصور المجموعات المتعددة {#safekit-multi-cluster}
 
 
-![وحدة تحكم الويب SafeKit: 4 مجموعات موزعة على 8 خوادم.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![وحدة تحكم الويب SafeKit: 4 مجموعات موزعة على 8 خوادم.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 عند نشر **مجموعات متعددة** عبر عدة خوادم، يمكنك إما استخدام علامات تبويب متعددة للمتصفح للاتصال بكل مجموعة أو استخدام ميزة تطبيق الويب التقدمي (PWA) الخاصة بوحدة التحكم. باستخدام تطبيق الويب التقدمي، يمكنك إزالة قوائم التنقل الخاصة بالمتصفح، مما يوفر مساحة على الشاشة لتنظيم أفضل لمراقبة المجموعات على سطح المكتب الخاص بك. 

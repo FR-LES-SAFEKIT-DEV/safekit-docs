@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Le défi de la haute disponibilité en périphérie, Pourquoi SafeKit est la solution naturelle pour l’edge computing, Adéquation au déploiement en périphérie et distribué, Pourquoi les environnements OT en périphérie sont différents, Cas d’utilisation idéaux en périphérie, Haute disponibilité en périphérie vs. en centre de données : les principales différences, Systèmes d’exploitation et plateformes pris en charge"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 58 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ Les solutions traditionnelles de haute disponibilité, telles que Microsoft Fail
 SafeKit a été conçu pour combler précisément cette lacune. Il assure le fonctionnement des applications en périphérie dans les usines, les plateformes pétrolières, les navires, la sécurité des bâtiments, le contrôle du trafic aérien, les réseaux 5G, les soins de santé, le commerce de détail, et bien plus encore. Il ne nécessite que deux serveurs standard connectés par un LAN.
 
 
-![SafeKit pour l’edge computing](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit pour l’edge computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Pourquoi SafeKit est la solution naturelle pour l’edge computing {#what-makes-safekit-the-natural-fit-for-edge}

@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit：SAN 不要の 2 ノード KVM クラスター, SafeKit KVM クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit と従来のクラスタリング, ビデオガイド：SafeKit KVM クラスターの構成, SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg"
+image: "/images/en/safekit-vm-repli-720-720.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---

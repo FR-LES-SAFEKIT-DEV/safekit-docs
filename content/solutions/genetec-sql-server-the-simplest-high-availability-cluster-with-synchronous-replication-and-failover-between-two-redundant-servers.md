@@ -6,7 +6,7 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?, SafeKit a recognized solution on the security market"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
-image: "/wp-content/uploads/2026/02/safekit-genetec-sql-1024.jpg"
+image: "/images/en/safekit-genetec-sql-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Genetec SQL"]
 ---
@@ -14,7 +14,7 @@ schemaApplications: ["Genetec SQL"]
 # Genetec SQL Server high availability with zero data loss {#genetec-sql-server-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-en app="Genetec SQL" guide="/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/wp-content/uploads/2026/02/safekit-genetec-sql-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-en app="Genetec SQL" guide="/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/en/safekit-genetec-sql-1024.jpg"  %}}
 
 {{%  insert-safekit-security-case-en  %}}
 

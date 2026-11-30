@@ -24,7 +24,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
 ℹ️ Pour sécuriser la console web, consultez 🛠️ [11. Sécuriser le service web SafeKit](/fr/resources/safekit-user-guide-82/#https) dans le Guide de l’utilisateur.
 
 
-![Console web SafeKit pour le cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Console web SafeKit pour le cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. Configurer les adresses des nœuds {#2-configure-node-addresses}
@@ -41,7 +41,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
 ℹ️ Cliquez sur `Advanced configuration` pour afficher le fichier `cluster.xml`. La console remplit ce fichier et le déploie sur les deux nœuds.
 
 
-![Adresses des nœuds pour le cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Adresses des nœuds pour le cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. Sélectionnez un module {#3-select-a-module}
@@ -54,7 +54,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
 ℹ️ Si vous avez ajouté un fichier de module `xxx.safe` pendant l’installation, la console le recherche dans le répertoire `Application_Modules/generic/` sur `node1`.
 
 
-![Choisissez le module pour {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choisissez le module pour {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configurer le module {#4-configure-the-module}
@@ -79,7 +79,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
 ℹ️ Lorsque vous appliquez la configuration, SafeKit définit le type de démarrage du service Windows sur `Manual`. Les services démarrent avec le module, et non au démarrage du système. SafeKit empêche également ces services de démarrer au démarrage du système sous Linux.
 
 
-![Paramètres du module pour la <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }}](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Paramètres du module pour la <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }}](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Modifier les scripts (facultatif) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
   * Le script `start_both.ps1` vérifie également chaque service. Il arrête le module si un service ne parvient pas à démarrer.
 
 
-![Redémarrer les scripts pour le module {{ .Get "app" }}](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Redémarrer les scripts pour le module {{ .Get "app" }}](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Chiffrement des communications (facultatif) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
   * Maintenez le chiffrement des communications activé entre les nœuds.
 
 
-![Chiffrement des communications pour le module {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Chiffrement des communications pour le module {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Enregistrer et appliquer {#7-save-and-apply}
@@ -107,7 +107,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
   * Cliquez sur `Save and apply` pour déployer la configuration et les scripts sur les deux nœuds.
 
 
-![Déploiement de la configuration pour le module {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Déploiement de la configuration pour le module {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. Vérifier le résultat de la configuration {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
   * Si un nœud affiche ❌ `Failure`, développez son panneau ▼ et lisez les messages. Utilisez l’IA SafeKit 🤖 si vous avez besoin d’aide.
 
 
-![Résultat de la configuration pour le module {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Résultat de la configuration pour le module {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Démarrez le cluster <span class="notranslate farm-term" translate="no">farm</span> sur le nœud 1 et le nœud 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@ Vous pouvez également ouvrir la console à partir d’un poste de travail situ�
   * Ouvrez le menu ⋯ et sélectionnez `Start` sur les deux nœuds, comme indiqué sur l’image.
 
 
-![Démarrez le cluster {{ .Get "app" }} sur les deux nœuds](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Démarrez le cluster {{ .Get "app" }} sur les deux nœuds](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Attendez que les deux nœuds soient `UP` (verts) {#10-wait-until-both-nodes-are-up-green}
 
 <p>Les deux nœuds doivent atteindre l’état <code>UP</code> (vert). Cela signifie que le script <code>start_both</code> a été exécuté sur les deux nœuds.</p>
 
-<p> ⚠️ Si un nœud n’atteint pas l’état <code>UP</code> (vert), ou si l’application ne démarre pas, vérifiez son journal de module <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">🖼️</a>. </p>
+<p> ⚠️ Si un nœud n’atteint pas l’état <code>UP</code> (vert), ou si l’application ne démarre pas, vérifiez son journal de module <a href="/images/en/37-module-log-farm-script.png">🖼️</a>. </p>
 
   * Cliquez sur l’icône 🔍 pour `node1` ou `node2` afin d’ouvrir le journal du module. Recherchez les erreurs, telles qu’une vérification qui a arrêté le module.
   * Dans le journal, cliquez sur `start_both`. La sortie du script apparaît à droite. Vérifiez la présence d’erreurs de démarrage du service.
   * Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-ℹ️ Utilisez la chronologie 🕒 **[🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** pour comprendre la séquence des événements dans le cluster.
+ℹ️ Utilisez la chronologie 🕒 **[🖼️](/images/en/safekit-console-timeline.png)** pour comprendre la séquence des événements dans le cluster.
 
 
-![Les deux nœuds du cluster {{ .Get "app" }} sont en cours d’exécution](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Les deux nœuds du cluster {{ .Get "app" }} sont en cours d’exécution](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Tests {#11-testing}
 
 SafeKit inclut un test en mosaïque intégré. Voir [Test de l’adresse IP virtuelle d’équilibrage de charge dans un cluster farm SafeKit](/fr/best-practises/test-load-balancing-vip-farm/).
 
-![Testez l’adresse IP virtuelle de {{ .Get "app" }} avec la mosaïque](/wp-content/uploads/2024/03/appli-19.png)
+![Testez l’adresse IP virtuelle de {{ .Get "app" }} avec la mosaïque](/images/en/appli-19-2024.png)
 
 ℹ️ Consultez la [formation en ligne SafeKit](/fr/resources/safekit-on-line-training/) pour plus de détails et de vidéos.
 
@@ -161,4 +161,4 @@ SafeKit inclut un test en mosaïque intégré. Voir [Test de l’adresse IP virt
 ℹ️ Consultez [l’assistance SafeKit](/fr/resources/safekit-support/) pour plus d’informations.
 
 
-![Prise en charge des instantanés pour le cluster {{ .Get "app" }}](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Prise en charge des instantanés pour le cluster {{ .Get "app" }}](/images/en/32-snapshots-network-load-balancing-cluster.png)

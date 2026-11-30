@@ -7,7 +7,7 @@ lang: "ar"
 topics: "بديل لـ Always On SQL Server لإصدارات Express و Standard, كيف تعمل مجموعة mirror من SafeKit لـ {{ $app }}؟, دليل الفيديو: تهيئة مجموعة mirror (HA) SafeKit SQL Server"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 

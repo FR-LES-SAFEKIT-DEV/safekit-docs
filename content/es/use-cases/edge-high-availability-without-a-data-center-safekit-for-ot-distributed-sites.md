@@ -7,7 +7,7 @@ lang: "es"
 topics: "El desafío de la alta disponibilidad en el edge, Por qué SafeKit es la solución natural para la computación perimetral, Idoneidad para la implementación en el borde y distribuida, Por qué los entornos OT perimetrales son diferentes, Casos de uso ideales en el edge, Alta disponibilidad en el edge frente a los centros de datos: diferencias clave, Sistemas operativos y plataformas compatibles"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ Las soluciones tradicionales de alta disponibilidad, como Microsoft Failover Clu
 SafeKit fue creado precisamente para cubrir esta necesidad. Mantiene las aplicaciones perimetrales en funcionamiento en fábricas, plataformas petrolíferas, barcos, seguridad de edificios, control del tráfico aéreo, redes 5G, sanidad, comercio minorista y mucho más. Solo necesita dos servidores estándar conectados por una LAN.
 
 
-![SafeKit para la computación perimetral](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit para la computación perimetral](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Por qué SafeKit es la solución natural para la computación perimetral {#what-makes-safekit-the-natural-fit-for-edge}

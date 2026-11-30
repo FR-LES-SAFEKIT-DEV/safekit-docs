@@ -8,7 +8,7 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Descripción técnica, Instalación, La consola web de SafeKit, Pruebas, Administración del módulo mirror, Administración del módulo farm, Resolución de problemas, Soporte de SafeKit, Interfaz de línea de comandos, Administración y configuración avanzadas, Protección del servicio web de SafeKit, Cluster.xml para la configuración del clúster SafeKit, Userconfig.xml para la configuración de un módulo de aplicación, Scripts para la configuración de un módulo de aplicación, Ejemplos de configuraciones de módulos de aplicación, Clúster SafeKit en la nube, Software de terceros"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 ---
 
 # Guía del usuario de SafeKit 8.2 {#safekit-82-user-guide}

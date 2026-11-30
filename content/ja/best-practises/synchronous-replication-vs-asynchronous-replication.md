@@ -7,7 +7,7 @@ lang: "ja"
 topics: "同期または非同期レプリケーションでアプリケーションのフェイルオーバー時にデータが失われることはありますか？, 目次, 非同期レプリケーションの仕組み, 同期レプリケーションの仕組み, 準同期レプリケーションの仕組み, 最終結論：高可用性のための適切なレプリケーションの選択, 比較表：同期、非同期、準同期, ビデオガイド：同期リアルタイムレプリケーションと高可用性の設定, よくある質問：高可用性クラスターにおけるレプリケーション戦略"
 hashpart: "data-loss-risk-synchronous-vs-asynchronous-failover, table-of-contents, how-asynchronous-replication-works, how-synchronous-replication-works, how-semi-synchronous-replication-works, best-practices-synchronous-vs-asynchronous-replication, comparison-synchronous-asynchronous-replication, videoguide-synchronous-real-time-replication-ha, faq-replication-high-availability"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.17 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/synchronous-asynchronous-replication-3-1024.jpg"
+image: "/images/en/synchronous-asynchronous-replication-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit は、ファイルが変更されるたびに、ネットワーク経由でファイルを丸ごと送信しますか？", "answer": "**いいえ**。SafeKit **バイトレベルのレプリケーション**を利用します。ファイル内の特定の I/O 変更を傍受し、変更されたバイトのみを複製することで、ネットワークトラフィックを最小限に抑えます。"}, {"question": "アプリケーションがファイルを書き込むたびに、レプリケーションはトリガーされますか？", "answer": "**いいえ**。レプリケーションは、アプリケーションがローカルディスクへの **I/O コミット**を要求した場合にのみ発生します。SafeKit は、書き込みを完了する前に、このデータがセカンダリサーバーによって認識されることを保証します。"}, {"question": "同期レプリケーションはアプリケーションの速度を低下させますか？", "answer": "レイテンシは、**ネットワークの往復時間（RTT）** に関連しています。LAN 上では、その影響はごくわずかです（NAS/SAN ストレージと同様）。高遅延の WAN では、パフォーマンスのボトルネックを回避するために非同期モードが推奨されることが多く、バックアップソリューション（SafeKit 以外）が必要です。"}, {"question": "同期レプリケーションと非同期レプリケーションのどちらを選択すべきですか？", "answer": "高可用性（自動フェイルオーバー、データ損失ゼロ）の場合は、**同期**を選択します。距離が原因でリアルタイムの同期が不可能で、自動フェイルオーバーが不要なバックアップ/DR の場合は、**非同期**を選択します。"}, {"question": "SafeKit は非同期レプリケーションに対応していますか？", "answer": "**いいえ**。SafeKit は**自動フェイルオーバー**時にデータ損失を一切発生させない HA ソリューションです。純粋に非同期のニーズには、バックアップソリューションをご検討ください。"}, {"question": "高可用性があれば、バックアップソリューションは不要になりますか？", "answer": "**いいえ、高可用性によって包括的なバックアップソリューションの必要性がなくなるわけではありません**。\r\n\r\nSafeKit のようなリアルタイムレプリケーションソリューションは、事業継続性を保証します。ただし、バックアップとは異なる目的を果たします。リアルタイムレプリケーションは、ハードウェア障害やサーバーのダウンタイムから保護するように設計されていますが、ランサムウェアが両方のノードを同時に暗号化するようなサイバー脅威からは保護できません。この問題を解決できるのは、保持ポリシーを備えたバックアップソリューションのみです。"}, {"question": "同期レプリケーションと非同期レプリケーションを組み合わせるにはどうすればよいですか？", "answer": "**3 ノードのハイブリッドアーキテクチャ**を使用できます。HA 用の同期レプリケーションを備えた 2 ノードのローカルクラスターと、ディザスタリカバリ用の非同期レプリケーションを備えたバックアップソリューションによる 3 番目のリモートコピーです。\r\n\r\n**詳細については**、[SafeKit 高可用性および災害復旧 (HADR)](</ja/best-practises/high-availability-disaster-recovery-hadr/>)を参照してください"}]
 ---
@@ -28,7 +28,7 @@ schemaFaq: [{"question": "SafeKit は、ファイルが変更されるたびに�
 お客様のニーズに最適なアーキテクチャを選択できるよう、この記事では、技術的なメカニズムと、それがアプリケーションのフェイルオーバーに与える影響について説明します。
 
 
-![フェイルオーバー時のデータ損失リスクを示す、同期レプリケーションと非同期レプリケーションの比較図](/wp-content/uploads/2026/01/synchronous-asynchronous-replication-3-1024.jpg "w:512")
+![フェイルオーバー時のデータ損失リスクを示す、同期レプリケーションと非同期レプリケーションの比較図](/images/en/synchronous-asynchronous-replication-3-1024.jpg "w:512")
 
 **アプリケーションのフェイルオーバー時のデータ損失に対する、同期レプリケーションと非同期レプリケーションの影響の比較**。
 

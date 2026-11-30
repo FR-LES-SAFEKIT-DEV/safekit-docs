@@ -6,7 +6,7 @@ category: "use-cases"
 lang: "en"
 topics: "Best use cases, SafeKit High Availability Limitations"
 hashpart: "best-use-cases, safekit-ha-limitations"
-image: "/wp-content/uploads/2023/02/application-clustering-software-3.png"
+image: "/images/en/application-clustering-software-3.png"
 schemaType: "Article"
 ---
 
@@ -19,7 +19,7 @@ schemaType: "Article"
 A software vendor uses SafeKit as OEM software for the high availability of its application. Read more about the [OEM use case](</use-cases/application-clustering-software/>).
 
 
-![Application clustering software for a software vendor](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:300")
+![Application clustering software for a software vendor](/images/en/application-clustering-software-3.png "w:300")
 
 
 ### Distributed Enterprise {#distributed-enterprise}
@@ -27,7 +27,7 @@ A software vendor uses SafeKit as OEM software for the high availability of its 
 A distributed enterprise deploys SafeKit in many branches without specific IT skills. Read more about the [distributed enterprise use case](</use-cases/business-continuity-software/>).
 
 
-![High availability software in a distributed enterprise](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![High availability software in a distributed enterprise](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Remote Sites {#remote-sites}
@@ -35,7 +35,7 @@ A distributed enterprise deploys SafeKit in many branches without specific IT sk
 SafeKit is deployed on two remote sites. It does not need disk arrays replicated through a SAN. Read more about [high availability and disaster recovery](</best-practises/high-availability-disaster-recovery-hadr/>).
 
 
-![Business continuity and disaster recovery without a replicated SAN](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Business continuity and disaster recovery without a replicated SAN](/images/en/remote-datacenters.png "w:300")
 
 
 

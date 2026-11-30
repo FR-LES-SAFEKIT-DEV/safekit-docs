@@ -46,7 +46,7 @@ Se tutti i file di VM1 non si trovano nella stessa cartella, utilizzare Gestione
 ℹ️ Per proteggere la console web, consultare 🛠️ [11. Protezione del servizio web SafeKit](/it/resources/safekit-user-guide-82/#https) nella Guida per l’utente.
 
 
-![Avviare la console web SafeKit per configurare il cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Avviare la console web SafeKit per configurare il cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. Configurare gli indirizzi dei nodi {#3-configure-node-addresses}
@@ -62,7 +62,7 @@ Se tutti i file di VM1 non si trovano nella stessa cartella, utilizzare Gestione
 ℹ️ Se si fa clic su `Advanced configuration`, viene visualizzato il file `cluster.xml`. Questo file viene popolato automaticamente dalla console e distribuito sui nodi.
 
 
-![Inserisci i nodi del cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Inserisci i nodi del cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. Seleziona un modulo {#4-select-a-module}
@@ -75,7 +75,7 @@ Se tutti i file di VM1 non si trovano nella stessa cartella, utilizzare Gestione
 ℹ️ La console cerca `xxx.safe` nella directory `Application_Modules/generic/` sul nodo di connessione (`node1`) se hai inserito un modulo lì durante l’installazione.
 
 
-![Scegli il modulo per {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Scegli il modulo per {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configurare il modulo {#5-configure-the-module}
@@ -104,7 +104,7 @@ Questo sarà il caso, ad esempio, quando si passa da un ruolo primario a uno sec
 ℹ️ Quando si applica la configurazione SafeKit, l’ `Automatic Start Action` della macchina virtuale è impostata su `Nothing` in {{ .Get "app" }}. Ciò garantisce che la VM non si avvii automaticamente all’avvio dell’host Hyper-V, ma venga avviata solo quando il modulo stesso viene avviato.
 
 
-![Inserisci i parametri {{ .Get "app" }}](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![Inserisci i parametri {{ .Get "app" }}](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. Controllo personalizzato per rilevare il malfunzionamento della VM {#vm-checker}
@@ -119,14 +119,14 @@ Se il servizio {{ .Get "app" }} heartbeat non risponde al messaggio (VM bloccata
   * Se si imposta `stopstart` in `Action`, si verifica un failover diretto sull’altro nodo {{ .Get "app" }} non appena la VM non risponde agli heartbeat.
 
 
-ℹ️ Per la manutenzione, se si desidera arrestare la macchina virtuale, il checker personalizzato la riavvierà automaticamente. Per evitare ciò, è possibile [sospendere temporaneamente il checker 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Oppure è possibile rimuoverlo eliminando la riga di configurazione nella console.
+ℹ️ Per la manutenzione, se si desidera arrestare la macchina virtuale, il checker personalizzato la riavvierà automaticamente. Per evitare ciò, è possibile [sospendere temporaneamente il checker 🖼️](/images/en/safekit-disable-checkers.png). Oppure è possibile rimuoverlo eliminando la riga di configurazione nella console.
 
-ℹ️ Lo stesso vale quando si desidera ripristinare un checkpoint. {{ .Get "app" }} interromperà la VM per eseguire l’operazione e il checker della VM potrebbe reagire negativamente riavviando automaticamente la VM. Per evitare ciò, [sospendi il checker 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png) prima di procedere con l’operazione.
+ℹ️ Lo stesso vale quando si desidera ripristinare un checkpoint. {{ .Get "app" }} interromperà la VM per eseguire l’operazione e il checker della VM potrebbe reagire negativamente riavviando automaticamente la VM. Per evitare ciò, [sospendi il checker 🖼️](/images/en/safekit-disable-checkers.png) prima di procedere con l’operazione.
 
 ℹ️ Per impostazione predefinita, il controllo personalizzato concede 50 secondi all’avvio della VM prima di considerarla non disponibile. Se la VM {{ .Get "app" }} richiede più tempo per l’avvio, è possibile aumentare questo ritardo aggiungendo -InitialGrace al controllo personalizzato vmcheck.ps1 in userconfig.xml. Il valore è espresso in incrementi di 5 secondi. Ad esempio, -InitialGrace 20 concede un periodo di tolleranza di 100 secondi: `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![Inserisci i parametri del checker personalizzato {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![Inserisci i parametri del checker personalizzato {{ .Get "app" }}](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. Modifica gli script (facoltativo) {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@ Se il servizio {{ .Get "app" }} heartbeat non risponde al messaggio (VM bloccata
   * Mantenere la crittografia della comunicazione tra i nodi.
 
 
-![Crittografia della comunicazione del modulo {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Crittografia della comunicazione del modulo {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. Salva e applica {#9-save-and-apply}
@@ -147,7 +147,7 @@ Se il servizio {{ .Get "app" }} heartbeat non risponde al messaggio (VM bloccata
   * `Save and apply` la configurazione e gli script su entrambi i nodi.
 
 
-![Salva e applica la configurazione del modulo {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![Salva e applica la configurazione del modulo {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. Verificare la corretta configurazione {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@ Se il servizio {{ .Get "app" }} heartbeat non risponde al messaggio (VM bloccata
   * Se si verifica un `Failure` di configurazione ❌ su un nodo, aprire il ▼ fisco di quel nodo e rivedere i messaggi. Si noti che è possibile utilizzare SafeKit AI 🤖 per assistenza.
 
 
-![Verifica l’esito della configurazione del modulo {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Verifica l’esito della configurazione del modulo {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. Avviare il nodo con i dati aggiornati {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@ Quando il nodo 2 viene avviato, tutti i dati verranno copiati dal nodo 1 al nodo
 ⚠️ Utilizzare `Start` per gli avvii successivi: SafeKit mantiene il server più aggiornato. L’avvio `As primary` è un avvio speciale la prima volta o durante operazioni eccezionali.
 
 
-![Avviare come primario il nodo {{ .Get "app" }} con i dati aggiornati](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Avviare come primario il nodo {{ .Get "app" }} con i dati aggiornati](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Attendere la transizione a ALONE (verde) {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@ Quando il nodo 2 viene avviato, tutti i dati verranno copiati dal nodo 1 al nodo
   * Il nodo 1 dovrebbe raggiungere lo stato ALONE (verde), il che significa che lo script `start_prim` è stato eseguito sul nodo 1.
 
 
-⚠️ Se ALONE (verde) non viene raggiunto o se VM1 non viene avviato, analizzare il motivo con il [registro del modulo 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) del nodo 1.
+⚠️ Se ALONE (verde) non viene raggiunto o se VM1 non viene avviato, analizzare il motivo con il [registro del modulo 🖼️](/images/en/24-module-log-script.png) del nodo 1.
 
   * Fare clic sull’icona **del log** 🔍 del `node1` per aprire il log del modulo e cercare messaggi di errore, ad esempio un checker che rileva un errore e arresta il modulo.
   * Fare clic su `start_prim` nel log: i messaggi di output dello script vengono visualizzati a destra ed è possibile rilevare errori, ad esempio se VM1 non si è avviata correttamente.
   * Usa SafeKit AI 🤖 per ricevere assistenza con i messaggi di log.
 
 
-⚠️ Se il cluster è in stato `WAIT (red) not uptodate, STOP (red) not uptodate`, arrestare il nodo WAIT e [forzarne l’avvio come primario 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Se il cluster è in stato `WAIT (red) not uptodate, STOP (red) not uptodate`, arrestare il nodo WAIT e [forzarne l’avvio come primario 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Il primo nodo {{ .Get "app" }} si avvia come primario e diventa ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Il primo nodo {{ .Get "app" }} si avvia come primario e diventa ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Avviare il nodo 2 {#13-start-node-2}
@@ -203,13 +203,13 @@ Quando il nodo 2 viene avviato, tutti i dati verranno copiati dal nodo 1 al nodo
 ℹ️ Il nodo 2 rimane nel SECOND stato (arancione) durante la risincronizzazione delle directory replicate (copia dal nodo 1 al nodo 2).
 
   * Questa operazione potrebbe richiedere del tempo, a seconda delle dimensioni dei file da risincronizzare nelle directory replicate e della larghezza di banda della rete.
-  * Per visualizzare l’avanzamento della copia, consultare il [registro del modulo 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) e le [risorse di replica 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) del nodo 2. Utilizzare SafeKit AI 🤖 per assistenza con i messaggi di registro.
+  * Per visualizzare l’avanzamento della copia, consultare il [registro del modulo 🖼️](/images/en/27-module-log-reintegration.png) e le [risorse di replica 🖼️](/images/en/26-replication-resources-reintegration.png) del nodo 2. Utilizzare SafeKit AI 🤖 per assistenza con i messaggi di registro.
 
 
 ℹ️ Quando si utilizzano i dischi differenziali {{ .Get "app" }}, solo il disco differenziale deve essere risincronizzato dopo la sincronizzazione iniziale, risparmiando tempo per i dischi rigidi virtuali di grandi dimensioni.
 
 
-![Avviare il nodo 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Avviare il nodo 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Verificare che il cluster sia operativo {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@ Quando il nodo 2 viene avviato, tutti i dati verranno copiati dal nodo 1 al nodo
 In questo stato, solo le modifiche all’interno dei file vengono replicate in tempo reale.
 
 
-![Il nodo {{ .Get "app" }} 2 è SECOND (verde)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Il nodo {{ .Get "app" }} 2 è SECOND (verde)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Test {#15-testing}
@@ -230,7 +230,7 @@ In questo stato, solo le modifiche all’interno dei file vengono replicate in t
   * Verificare con il gestore {{ .Get "app" }} che `VM1` sia in esecuzione sul nodo 2.
 
 
-⚠️ Se ALONE (verde) non viene raggiunto sul node2 o se VM1 non è avviata, analizzare il motivo con il [log del modulo 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) del nodo 2.
+⚠️ Se ALONE (verde) non viene raggiunto sul node2 o se VM1 non è avviata, analizzare il motivo con il [log del modulo 🖼️](/images/en/38-module-log-script-second.png) del nodo 2.
 
   * Fare clic sull’icona **del registro** 🔍 del `node2` per aprire il registro del modulo e cercare messaggi di errore, ad esempio un checker che rileva un errore e arresta il modulo.
   * Fare clic su `start_prim` nel log: i messaggi di output dello script vengono visualizzati a destra ed è possibile rilevare errori, ad esempio se VM1 non si è avviata correttamente.
@@ -241,12 +241,12 @@ In questo stato, solo le modifiche all’interno dei file vengono replicate in t
 
 ⚠️ Se tutto è a posto, avviare node1. Node1 risincronizzerà quindi le directory replicate da node2.
 
-Se le cose vanno male, arrestare node2 e [forzare node 1 ad avviarsi come primario 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), che si riavvierà con i suoi dati localmente integri al momento dell’arresto.
+Se le cose vanno male, arrestare node2 e [forzare node 1 ad avviarsi come primario 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), che si riavvierà con i suoi dati localmente integri al momento dell’arresto.
 
-ℹ️ Tieni presente che hai una 🕒 **[cronologia 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** che può essere utile per capire cosa succede nel cluster.
+ℹ️ Tieni presente che hai una 🕒 **[cronologia 🖼️](/images/en/safekit-console-timeline.png)** che può essere utile per capire cosa succede nel cluster.
 
 
-![Arrestare il modulo {{ .Get "app" }} sul server PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Arrestare il modulo {{ .Get "app" }} sul server PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Se necessario, configurare un checker split-brain {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@ Se le cose vanno male, arrestare node2 e [forzare node 1 ad avviarsi come primar
   * Nota: è possibile impostare più IP separati da spazi bianchi. Assicurarsi che gli indirizzi IP siano accessibili da un nodo ma non dall’altro in caso di isolamento della rete.
 
 
-![Inserisci i parametri di splitbrain {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Inserisci i parametri di splitbrain {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Riavvio automatico in caso di errore di un servizio critico all’interno della VM {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@ Naturalmente, è possibile implementare un ripristino più graduale con i propri
 Per testare la funzionalità, utilizzare Task Manager e terminare il processo (Termina attività) associato al servizio critico. Un’interruzione pulita del servizio tramite Gestione servizi o il comando "net stop" non attiva l’azione di ripristino all’interno di Gestione servizi Windows.
 
 
-![Failover della VM {{ .Get "app" }} in caso di errore di un servizio critico](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![Failover della VM {{ .Get "app" }} in caso di errore di un servizio critico](/images/en/hyperv-critical-service.png)
 
 
 ### 18. Supporto {#18-support}
@@ -292,6 +292,6 @@ Per testare la funzionalità, utilizzare Task Manager e terminare il processo (T
 ℹ️ [Maggiori informazioni sul supporto qui](/it/resources/safekit-support/).
 
 
-![Scatta istantanee {{ .Get "app" }} per il supporto](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Scatta istantanee {{ .Get "app" }} per il supporto](/images/en/30-snapshots-mirror.png)
 
 

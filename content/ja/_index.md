@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit の機能, 保護レベルの選択, アプリケーション向けの既製モジュール, 顧客のユースケース, シンプルで分かりやすい料金体系, 考慮すべき制限事項, SafeKit ビデオライブラリ"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ SafeKit は、Windows と Linux 上で、単一の Web コンソールまたは�
 | **自動フェイルバック** | 修復されたサーバーは、アプリケーションが実行され続けている間にバックグラウンドで再同期します。 |
 | **負荷分散** | ネットワーク負荷分散は、外部のロードバランサーやプロキシを使用せずに、サーバー内で実行されます。 |
 
-![Windows および Linux 用の 2 ノード mirror クラスターを監視する SafeKit ウェブコンソール。PRIM、SECOND サーバー、およびアクティブなデータレプリケーションを備えています](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![Windows および Linux 用の 2 ノード mirror クラスターを監視する SafeKit ウェブコンソール。PRIM、SECOND サーバー、およびアクティブなデータレプリケーションを備えています](/images/en/mirror-monitoring-prim-second.png)
 
 SAN、クォーラムディスク、Active Directory、またはオペレーティングシステムやデータベースのエンタープライズエディションは必要ありません。
 

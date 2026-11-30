@@ -7,7 +7,7 @@ lang: "es"
 topics: "Replicación de archivos a nivel de byte frente a replicación de discos a nivel de bloque en un clúster de alta disponibilidad, Ventajas y desventajas de la replicación de archivos a nivel de byte frente a la replicación de discos a nivel de bloque"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Este artículo compara las ventajas y desventajas de la replicación de archivos a nivel de byte y la replicación de discos a nivel de bloque en un clúster de alta disponibilidad. Se analizan cuatro criterios: el volumen de datos replicados, el impacto en la organización de los datos de la aplicación, el tiempo de recuperación y la simplicidad de la implementación.
 
 
-![Replicación de archivos a nivel de byte frente a replicación de discos a nivel de bloque](/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png "w:200")
+![Replicación de archivos a nivel de byte frente a replicación de discos a nivel de bloque](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 La siguiente tabla comparativa explica en detalle la replicación de archivos a nivel de byte implementada por SafeKit. SafeKit es un producto de software de alta disponibilidad.

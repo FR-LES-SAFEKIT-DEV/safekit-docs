@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "具有实时复制功能的双活集群如何工作？"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 两台服务器运行应用程序并相互备份。这称为相互故障转移：每台服务器都是另一台服务器的备份。每个应用程序都使用自己的复制文件目录。
 
 
-![SafeKit 双活集群，支持实时复制](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit 双活集群，支持实时复制](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 如果一个双活集群中的一台服务器发生故障，所有应用程序都将在剩余的服务器上运行。当发生故障的服务器重新启动时，每个应用程序将返回其默认的主服务器。

@@ -7,7 +7,7 @@ lang: "de"
 topics: "1. Grundprinzipien, 2. Voraussetzung: Konfiguration der virtuellen IP (VIP), 3. Test 1 – Virtuelle IP-Adresse (VIP) die vom primären Server gehalten wird, 4. Test 2 – Manuelle Fehlerübernahme (Stoppen des Primärsystems), 5. Test 3 – Überprüfung der MAC-Umleitung mit arp -a, 6. Test 4 – End-to-End-Prüfung mit Wireshark (Windows) oder tcpdump (Linux), 7. Von welchen Arbeitsplätzen aus testen?, 8. Zusammenfassung der erwarteten Ergebnisse, 9. Fehlerbehebung"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 17 expressions"
-image: "/wp-content/uploads/2024/03/appli-20.png"
+image: "/images/en/appli-20.png"
 schemaType: "TechArticle"
 ---
 
@@ -62,7 +62,7 @@ Was Sie daher testen müssen:
 4. Überprüfen Sie den Zugriff über die virtuelle IP (VIP) mit SafeKit-Mosaik: Verbinden Sie sich von einem Browser auf dem **externen** Client mit `http://<VIP>:9010/safekit/mosaic.html` (oder verwenden Sie Port 9453, wenn der SafeKit-Webserver und die Konsole auf HTTPS umgestellt wurden), geben Sie dann den **Namen des Spiegelmoduls** mirror und führen Sie den Test aus.
    → **Erwartetes Ergebnis:** Alle Zellen des Mosaik Displays zeigen den Namen des **primären Servers** in einer einzigen Farbe an: Alle TCP-Verbindungen zur virtuellen IP (VIP) werden vom primären Server bedient.
 
-![Testen Sie die virtuelle IP-Adresse eines SafeKit mirror mit dem Mosaik](/wp-content/uploads/2024/03/appli-20.png)
+![Testen Sie die virtuelle IP-Adresse eines SafeKit mirror mit dem Mosaik](/images/en/appli-20.png)
 
 ## 4. Test 2 – Manuelle Fehlerübernahme (Stoppen des Primärsystems) {#4-test-2--manual-failover-stop-of-the-primary}
 

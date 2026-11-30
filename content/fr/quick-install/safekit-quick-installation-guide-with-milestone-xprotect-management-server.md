@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Milestone XProtect, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Milestone XProtect, Installation de la solution SafeKit/Milestone XProtect sous Windows (milestone.safe), Configuration pas à pas de la solution SafeKit/Milestone XProtect, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ Et pour le groupe d’événements, à l’étape 4 lors de la configuration pas
   * Supprimer de la macro SERVICES : MSSQLServer, Milestone XProtect Management Server, Milestone XProtect Log Server,
   * supprimer la réplication des dossiers de données et de journaux SQL,
   * Supprimez le vérificateur de processus sur sqlservr.exe
-  * pendant la configuration pas à pas, [enregistrez](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) le serveur d’événements avec l’adresse IP virtuelle du **cluster de gestion** (ou installez le serveur d’événements à partir du gestionnaire de téléchargement et définissez l’adresse IP virtuelle du **cluster de gestion** pendant l’installation),
-  * Dans le client de gestion Milestone, configurez le serveur d’événements avec l’adresse IP virtuelle du **cluster d’événements** dans les [services enregistrés](</wp-content/uploads/2022/07/milestone-url-vip.png>).
+  * pendant la configuration pas à pas, [enregistrez](</images/en/milestone-management-server-register-2020.png>) le serveur d’événements avec l’adresse IP virtuelle du **cluster de gestion** (ou installez le serveur d’événements à partir du gestionnaire de téléchargement et définissez l’adresse IP virtuelle du **cluster de gestion** pendant l’installation),
+  * Dans le client de gestion Milestone, configurez le serveur d’événements avec l’adresse IP virtuelle du **cluster d’événements** dans les [services enregistrés](</images/en/milestone-url-vip.png>).
 
 
 ### ℹ️ Redondance de l’enregistreur {#ℹ-recorder-redundancy}

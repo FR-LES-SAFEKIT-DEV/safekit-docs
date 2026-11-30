@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Apresentação rápida de 30 segundos do SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Article"
 ---
 
 # Software de alta disponibilidade Windows e Linux {#high-availability-software-for-windows-and-linux}
 
-![Software de Alta Disponibilidade: Agrupamento de Servidores Windows e Linux com SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png)
+![Software de Alta Disponibilidade: Agrupamento de Servidores Windows e Linux com SafeKit](/images/en/safekit-icon-512x512-1.png)
 
 ## Apresentação rápida de 30 segundos do SafeKit {#30-seconds-elevator-pitch-for-safekit}
 

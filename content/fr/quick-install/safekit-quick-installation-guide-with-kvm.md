@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour KVM, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/KVM, Installation de la solution SafeKit/KVM sous Linux (kvm.safe), Configuration pas à pas de la solution SafeKit/KVM, Démonstration d’une solution de haute disponibilité au niveau des machines virtuelles"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 

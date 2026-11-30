@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Stockage partagé SAN ou NAS : lequel est le plus simple pour un cluster de basculement ?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  Stockage partagé SAN ou stockage partagé NAS iSCSI pour un cluster de basculement {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![Stockage partagé SAN ou stockage partagé NAS iSCSI pour un cluster de basculement](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![Stockage partagé SAN ou stockage partagé NAS iSCSI pour un cluster de basculement](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Plusieurs éléments rendent cette architecture complexe à mettre en œuvre :
@@ -32,7 +32,7 @@ Plusieurs éléments rendent cette architecture complexe à mettre en œuvre :
 ###  Stockage partagé SMB NAS ou stockage partagé NFS NAS pour un cluster de basculement {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![Stockage partagé SMB NAS ou stockage partagé NFS NAS pour un cluster de basculement](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![Stockage partagé SMB NAS ou stockage partagé NFS NAS pour un cluster de basculement](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Plusieurs éléments rendent cette architecture simple à mettre en œuvre :
@@ -46,7 +46,7 @@ Plusieurs éléments rendent cette architecture simple à mettre en œuvre :
 ###  Réplication et basculement en temps réel avec Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Réplication et basculement en temps réel avec SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Réplication et basculement en temps réel avec SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit ne présente pas ces problèmes. Avec SafeKit, la réplication et le basculement ne nécessitent pas de stockage partagé.

@@ -7,7 +7,7 @@ lang: "ja"
 topics: "N 台のサーバーから 1 台へのデータレプリケーションとアプリケーションフェイルオーバーによる高可用性"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-300-3.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### N-1 冗長化 {#n-1-redundancy}
 
 
-![SafeKit による N-1 冗長化クラスター](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit による N-1 冗長化クラスター](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 ### N-1 冗長化の仕組みとは？ {#how-the-n-1-redundancy-works}

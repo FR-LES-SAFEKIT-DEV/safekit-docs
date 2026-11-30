@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "高可用性集群中的字节级文件复制与块级磁盘复制, 字节级文件复制与块级磁盘复制的优缺点"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 本文比较了高可用性集群中字节级文件复制和块级磁盘复制的优缺点。它考察了四个标准：复制数据的数量、对应用程序数据组织的影响、恢复时间和实施的简易性。
 
 
-![字节级文件复制与块级磁盘复制](/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png "w:200")
+![字节级文件复制与块级磁盘复制](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 下表解释了 SafeKit 实现的字节级文件复制。SafeKit 是一款高可用性软件产品。

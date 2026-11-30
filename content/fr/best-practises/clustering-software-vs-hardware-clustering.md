@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Quelle est la différence entre le clustering logiciel et le clustering matériel ?, Clustering logiciel ou clustering matériel : avantages et inconvénients"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Cet article compare les avantages et les inconvénients du clustering logiciel et du clustering matériel. Il examine la réplication des données, les disques partagés, l’équilibrage de charge, les prérequis matériels et logiciels, ainsi que les compétences nécessaires pour configurer le cluster.
 
 
-![clustering logiciel ou clustering matériel](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![clustering logiciel ou clustering matériel](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 Le tableau comparatif ci-dessous explique en détail la différence entre le clustering matériel et SafeKit, un produit de clustering logiciel.

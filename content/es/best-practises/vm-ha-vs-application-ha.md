@@ -7,7 +7,7 @@ lang: "es"
 topics: "Cómo elegir su estrategia de alta disponibilidad: HA de VM frente a HA de aplicación"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/02/vm-ha-4.png"
+image: "/images/en/vm-ha-4.png"
 schemaType: "TechArticle"
 ---
 

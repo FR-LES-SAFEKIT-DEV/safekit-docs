@@ -7,14 +7,14 @@ lang: "ar"
 topics: "ما هو نظام SCADA؟, لماذا يُعد برنامج SCADA بالغ الأهمية؟, أهم بائعي برامج SCADA, توفر SafeKit حلّين لتحقيق التكرار والتوافر العالي لبرامج SCADA, SafeKit، حل معترف به في سوق أنظمة SCADA"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada-512-512.jpg"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # التوافر العالي لـ SCADA و ICS {#high-availability-for-scada-and-ics}
 
-![التوافر العالي والتكرار لأنظمة SCADA والتحكم الصناعي (ICS)](/wp-content/uploads/2026/05/safekit-scada-512-512.jpg)
+![التوافر العالي والتكرار لأنظمة SCADA والتحكم الصناعي (ICS)](/images/en/safekit-scada-512-512.jpg)
 
 ##  ما هو نظام SCADA؟ {#what-is-a-scada-system}
 

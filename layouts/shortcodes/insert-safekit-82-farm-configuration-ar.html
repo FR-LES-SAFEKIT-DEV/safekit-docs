@@ -24,7 +24,7 @@
 ℹ️ لتأمين وحدة التحكم بالويب، راجع 🛠️ [11. تأمين خدمة الويب SafeKit](/ar/resources/safekit-user-guide-82/#https) في دليل المستخدم.
 
 
-![وحدة تحكم الويب SafeKit لمجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![وحدة تحكم الويب SafeKit لمجموعة {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. تكوين عناوين العقد {#2-configure-node-addresses}
@@ -41,7 +41,7 @@
 ℹ️ انقر على `Advanced configuration` لعرض ملف `cluster.xml`. تملأ وحدة التحكم هذا الملف وتنشرها على كلا العقدتين.
 
 
-![عناوين العُقد لمجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![عناوين العُقد لمجموعة {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. حدد وحدة نمطية {#3-select-a-module}
@@ -54,7 +54,7 @@
 ℹ️ إذا أضفت ملف وحدة `xxx.safe` أثناء التثبيت، فستبحث وحدة التحكم عنه في الدليل `Application_Modules/generic/` على `node1`.
 
 
-![اختر وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![اختر وحدة {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. تكوين الوحدة {#4-configure-the-module}
@@ -79,7 +79,7 @@
 ℹ️ عند تطبيق التكوين، يضبط SafeKit نوع بدء تشغيل خدمة Windows على `Manual`. تبدأ الخدمات مع الوحدة النمطية، وليس عند بدء تشغيل النظام. يمنع SafeKit أيضًا بدء تشغيل هذه الخدمات عند بدء تشغيل النظام على Linux.
 
 
-![إعدادات الوحدة النمطية <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }}](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![إعدادات الوحدة النمطية <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }}](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. تعديل البرامج النصية (اختياري) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@
   * يتحقق البرنامج النصي `start_both.ps1` أيضًا من كل خدمة. ويوقف الوحدة النمطية إذا فشلت الخدمة في البدء.
 
 
-![إعادة تشغيل البرامج النصية لوحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![إعادة تشغيل البرامج النصية لوحدة {{ .Get "app" }}](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. تشفير الاتصالات (اختياري) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@
   * أبقِ تشفير الاتصال ممكّنًا بين العُقد.
 
 
-![تشفير الاتصالات لوحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![تشفير الاتصالات لوحدة {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. حفظ وتطبيق {#7-save-and-apply}
@@ -107,7 +107,7 @@
   * انقر على `Save and apply` لنشر التكوين والبرامج النصية على كلتا العقدتين.
 
 
-![نشر التكوين لوحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![نشر التكوين لوحدة {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. التحقق من نتيجة التكوين {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@
   * إذا عرضت عقدة ❌ `Failure`، فقم بتوسيع لوحة ▼ الخاصة بها واقرأ الرسائل. استخدم SafeKit AI 🤖 إذا كنت بحاجة إلى مساعدة.
 
 
-![نتيجة تهيئة وحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![نتيجة تهيئة وحدة {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. ابدأ تشغيل مجموعة <span class="notranslate farm-term" translate="no">farm</span> على العقدة 1 والعقدة 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@
   * افتح قائمة ⋯ وحدد `Start` على كلتا العقدتين، كما هو موضح في الصورة.
 
 
-![ابدأ مجموعة {{ .Get "app" }} على كلا العقدتين](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![ابدأ مجموعة {{ .Get "app" }} على كلا العقدتين](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. انتظر حتى يصبح كلا العقدتين `UP` (باللون الأخضر) {#10-wait-until-both-nodes-are-up-green}
 
 <p>يجب أن يصل كلا العقدتين إلى الحالة <code>UP</code> (باللون الأخضر). وهذا يعني أن البرنامج النصي <code>start_both</code> قد تم تشغيله على كلتا العقدتين.</p>
 
-<p> ⚠️ إذا لم تصل العقدة <code>UP</code> (باللون الأخضر)، أو إذا لم يبدأ التطبيق، فتحقق من سجل الوحدة النمطية <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">🖼️</a> </p>
+<p> ⚠️ إذا لم تصل العقدة <code>UP</code> (باللون الأخضر)، أو إذا لم يبدأ التطبيق، فتحقق من سجل الوحدة النمطية <a href="/images/en/37-module-log-farm-script.png">🖼️</a> </p>
 
   * انقر فوق أيقونة 🔍 الخاصة `node1` أو `node2` لفتح سجل الوحدة. ابحث عن الأخطاء، مثل فحص أوقف الوحدة.
   * في السجل، انقر على `start_both`. يظهر ناتج البرنامج النصي على اليمين. تحقق من وجود أخطاء في بدء تشغيل الخدمة.
   * استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-ℹ️ استخدم 🕒 **[المخطط الزمني 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** لفهم تسلسل الأحداث في المجموعة.
+ℹ️ استخدم 🕒 **[المخطط الزمني 🖼️](/images/en/safekit-console-timeline.png)** لفهم تسلسل الأحداث في المجموعة.
 
 
-![يعمل كل من عُقدة مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![يعمل كل من عُقدة مجموعة {{ .Get "app" }}](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. الاختبار {#11-testing}
 
 يتضمن SafeKit اختبار الفسيفساء (mosaic) مدمجًا. راجع [اختبار عنوان IP الظاهري لموازنة التحميل في مجموعة SafeKit farm](/ar/best-practises/test-load-balancing-vip-farm/).
 
-![اختبر عنوان IP الظاهري {{ .Get "app" }} باستخدام الفسيفساء (mosaic)](/wp-content/uploads/2024/03/appli-19.png)
+![اختبر عنوان IP الظاهري {{ .Get "app" }} باستخدام الفسيفساء (mosaic)](/images/en/appli-19-2024.png)
 
 ℹ️ اطلع على [التدريب عبر الإنترنت SafeKit](/ar/resources/safekit-on-line-training/) لمزيد من التفاصيل ومقاطع الفيديو.
 
@@ -161,4 +161,4 @@
 ℹ️ راجع [دعم SafeKit](/ar/resources/safekit-support/) للحصول على مزيد من المعلومات.
 
 
-![دعم اللقطات لمجموعة {{ .Get "app" }}](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![دعم اللقطات لمجموعة {{ .Get "app" }}](/images/en/32-snapshots-network-load-balancing-cluster.png)

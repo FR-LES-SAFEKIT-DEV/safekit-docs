@@ -7,7 +7,7 @@ lang: "it"
 topics: "1. Principi chiave, 2. Prerequisito: configurazione dell’IP virtuale (VIP), 3. Test 1 – IP virtuale (VIP) gestito dal server primario, 4. Test 2 – Failover manuale (arresto del primario), 5. Test 3 – Verifica del reindirizzamento MAC con arp -a, 6. Test 4 – Controllo end-to-end con Wireshark (Windows) o tcpdump (Linux), 7. Da quali postazioni eseguire i test, 8. Riepilogo dei risultati attesi, 9. Risoluzione dei problemi"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 12 expressions"
-image: "/wp-content/uploads/2024/03/appli-20.png"
+image: "/images/en/appli-20.png"
 schemaType: "TechArticle"
 ---
 
@@ -62,7 +62,7 @@ Cosa devi quindi testare:
 4. Controllare l’accesso tramite l’IP virtuale (VIP) con il mosaico SafeKit: da un browser sul client **esterno**, connettersi a `http://<VIP>:9010/safekit/mosaic.html` (o utilizzare la porta 9453 se il server web e la console SafeKit sono stati commutati su HTTPS), quindi inserire il **nome del modulo** mirror ed eseguire il test.
    → **Risultato atteso:** tutte le celle del mosaico visualizzano il nome del **server primario**, in un unico colore: tutte le connessioni TCP all’IP virtuale (VIP) sono servite dal primario.
 
-![Testare l’indirizzo IP virtuale di uno mirror SafeKit con il mosaico](/wp-content/uploads/2024/03/appli-20.png)
+![Testare l’indirizzo IP virtuale di uno mirror SafeKit con il mosaico](/images/en/appli-20.png)
 
 ## 4. Test 2 – Failover manuale (arresto del primario) {#4-test-2--manual-failover-stop-of-the-primary}
 

@@ -7,7 +7,7 @@ lang: "de"
 topics: "Beste Anwendungsfälle, Einschränkungen SafeKit Hochverfügbarkeit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2023/02/application-clustering-software-3.png"
+image: "/images/en/application-clustering-software-3.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Ein Softwareanbieter nutzt SafeKit als OEM-Software für die Hochverfügbarkeit seiner Anwendung. Lesen Sie mehr über den [OEM-Anwendungsfall](</de/use-cases/application-clustering-software/>).
 
 
-![Anwendungscluster-Software für einen Softwareanbieter](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:300")
+![Anwendungscluster-Software für einen Softwareanbieter](/images/en/application-clustering-software-3.png "w:300")
 
 
 ### Verteiltes Unternehmen {#distributed-enterprise}
@@ -28,7 +28,7 @@ Ein Softwareanbieter nutzt SafeKit als OEM-Software für die Hochverfügbarkeit 
 Ein verteiltes Unternehmen kann SafeKit in vielen Niederlassungen ohne spezielle IT-Kenntnisse einsetzen. Lesen Sie mehr über den [Anwendungsfall „Verteiltes Unternehmen“](</de/use-cases/business-continuity-software/>).
 
 
-![Hochverfügbarkeitssoftware in einem verteilten Unternehmen](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![Hochverfügbarkeitssoftware in einem verteilten Unternehmen](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Entfernte Standorte {#remote-sites}
@@ -36,7 +36,7 @@ Ein verteiltes Unternehmen kann SafeKit in vielen Niederlassungen ohne spezielle
 SafeKit wird an zwei entfernten Standorten eingesetzt. Es benötigt keine über ein SAN replizierten Disk-Arrays. Lesen Sie mehr über [Hochverfügbarkeit und Disaster Recovery](</de/best-practises/high-availability-disaster-recovery-hadr/>).
 
 
-![Geschäftskontinuität und Notfallwiederherstellung ohne repliziertes SAN](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Geschäftskontinuität und Notfallwiederherstellung ohne repliziertes SAN](/images/en/remote-datacenters.png "w:300")
 
 
 

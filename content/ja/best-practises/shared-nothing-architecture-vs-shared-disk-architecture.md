@@ -7,7 +7,7 @@ lang: "ja"
 topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 この記事では高可用性クラスターの 2 つのアーキテクチャ、すなわちシェアードナッシングアーキテクチャと共有ディスクアーキテクチャを比較します。それぞれの長所と短所を説明し、ハードウェアの制約、アプリケーションデータの構成への影響、リカバリ時間、実装の簡素化について解説します。
 
 
-![シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 以下の比較表は共有ディスクアーキテクチャと SafeKit の違いを詳しく説明しています。このソフトウェアクラスタリング製品はシェアードナッシングアーキテクチャを実装しています。

@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Resumo rápido: RPO vs. RTO, Índice, Como calculo RPO e RTO para uma solução de alta disponibilidade e continuidade de negócios?, Como determinar RPO e RTO para uma solução de backup e recuperação de desastres?, Como um cluster mirror SafeKit consegue atingir RPO zero e RTO baixo?, Quais são os parâmetros RTO para um cluster farm SafeKit com balanceamento de carga?, Tabelas comparativas: RTO vs. RPO, Alta Disponibilidade em Ação: Demonstrações em Tempo Real de Perda de Dados Zero e Tempo de Inatividade Próximo de Zero, Perguntas Frequentes: Otimizando RPO e RTO para a Continuidade dos Negócios"
 hashpart: "article-summary, table-of-contents, calculate-rpo-rto-high-availability, calculate-rpo-rto-backup-solution, rpo-rto-safekit-mirror-cluster, rpo-rto-safekit-farm-cluster, rpo-vs-rto-comparison, safekit-rpo-rto-video-demos, faq-rpo-rto"
 translation: "translate_md 2026-11-20.9 | glossaire 2026-11-20.24 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg"
+image: "/images/en/rto-rpo-5-1024-en-2.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "RPO e RTO podem ser zero?", "answer": "**Sim.** Atingir um **RPO zero** significa não ter perda de dados, o que é possível através do espelhamento de dados síncrono. Um **RTO próximo de zero** é alcançado através de software de failover automatizado como SafeKit, que detecta falhas e reinicia aplicações em um nó secundário em segundos ou minutos."}, {"question": "O que é mais importante: RPO ou RTO?", "answer": "Nenhum deles é inerentemente mais importante; eles desempenham papéis diferentes. **RPO (Recovery Point Objective)** se concentra na perda de dados — quantos dados você pode perder. **RTO (Recovery Time Objective)** se concentra no tempo de inatividade — com que rapidez você deve voltar a ficar online. Para aplicativos de missão crítica, ambos devem ser minimizados."}, {"question": "Como RPO e RTO diferem entre a HA em nível de aplicativo e a HA em nível de VM com SafeKit?", "answer": "Embora ambos garantam um **RPO de 0** por meio de replicação síncrona, eles diferem no tempo de recuperação:\r\n\r\n  * **Nível de aplicativo:** RTO mais rápido (aprox. 1 min) porque apenas os serviços de aplicativo são reiniciados em um SO já em execução. Ele também detecta falhas específicas de software/processo.\r\n  * **Nível de VM:** RTO mais alto porque toda a Máquina Virtual deve ser reiniciada no host secundário. Embora seja independente de aplicativo, ele não possui monitoramento granular dos próprios processos do aplicativo."}, {"question": "Qual a diferença entre as soluções de alta disponibilidade (HA) e de backup em termos de RTO?", "answer": "A alta disponibilidade (HA) normalmente oferece um RTO muito menor (segundos a minutos) porque lida com falhas locais automaticamente. A recuperação de desastres (DR) com soluções de backup geralmente tem um RTO mais alto (horas a dias) porque envolve a recuperação de dados e serviços em um local geograficamente distante após uma grande catástrofe."}, {"question": "Como consigo o melhor RPO e RTO entre sites remotos?", "answer": "Atingir um **RPO zero** e **RTO próximo de zero** em locais remotos requer uma combinação de **replicação síncrona** e uma **LAN estendida (VLAN estendida)**:\r\n\r\n  * **LAN estendida/VLAN estendida:** ao estender a mesma sub-rede (Camada 2) em dois data centers, você pode mover um aplicativo do Site A para o Site B sem alterar seu endereço IP, evitando atualizações complexas de DNS.\r\n  * **A solução SafeKit:** SafeKit aproveita isso fornecendo um **IP virtual (VIP) definido por software** que flutua entre os sites. Ele redireciona instantaneamente o tráfego para o site secundário usando o ARP gratuito (GARP).\r\n\r\n\r\nIsso proporciona um **RPO = 0** (espelhamento em tempo real) e um **RTO mínimo** (failover em aproximadamente 1 minuto) sem intervenção humana."}, {"question": "Por que a combinação de alta disponibilidade e backup é essencial para otimizar RPO e RTO?", "answer": "A combinação de alta disponibilidade (HA) com uma solução de backup é a única maneira de alcançar uma estratégia de recuperação que ofereça o melhor dos dois mundos. Embora sejam frequentemente discutidos em conjunto, eles resolvem partes diferentes da equação RPO/RTO:\r\n\r\n  * **Alta Disponibilidade (via SafeKit):** Oferece um RTO próximo de zero e um RPO de zero durante falhas de hardware ou software. Ao usar a replicação síncrona em tempo real, o servidor secundário está sempre atualizado. Se o servidor primário falhar, o serviço é reiniciado no secundário imediatamente, sem perda de dados.\r\n  * **Soluções de backup:** os backups protegem contra problemas de integridade dos dados (como ransomware ou exclusão acidental). Como o HA replica as alterações instantaneamente, ele replicará \"fielmente\" um vírus ou um registro de banco de dados excluído para o servidor em espera. Um backup permite que você \"volte no tempo\" para um ponto anterior à ocorrência da corrupção.\r\n  * **A abordagem híbrida:** para obter a máxima resiliência, as organizações usam uma **arquitetura híbrida de 3 nós**. Isso inclui um cluster local de 2 nós com replicação síncrona para HA imediata e uma terceira cópia remota (assíncrona) para recuperação de desastres. Essa defesa em camadas garante que você tenha uma cópia \"ao vivo\" para recuperação instantânea e uma cópia \"histórica\" para segurança dos dados."}]
 ---
@@ -22,7 +22,7 @@ schemaFaq: [{"question": "RPO e RTO podem ser zero?", "answer": "**Sim.** Atingi
   * **SafeKit:** Oferece um **RPO de 0** (sem perda de dados) e um **RTO baixo** (reinicialização rápida) por meio de replicação síncrona e failover automático.
 
 
-![Uma tabela comparativa de RPO (Recovery Point Objective) e RTO (Recovery Time Objective), ilustrando como SafeKit alcança a perda zero de dados e a reinicialização rápida de aplicativos.](/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg "w:512")
+![Uma tabela comparativa de RPO (Recovery Point Objective) e RTO (Recovery Time Objective), ilustrando como SafeKit alcança a perda zero de dados e a reinicialização rápida de aplicativos.](/images/en/rto-rpo-5-1024-en-2.jpg "w:512")
 
 **RPO vs. RTO: Comparando a Perda de Dados e o Tempo de Recuperação no SafeKit**
 
@@ -49,7 +49,7 @@ schemaFaq: [{"question": "RPO e RTO podem ser zero?", "answer": "**Sim.** Atingi
 **A Alta Disponibilidade (HA)** é uma arquitetura técnica projetada para garantir que um sistema permaneça operacional e acessível por uma porcentagem de tempo especificada (por exemplo, 99,99%).
 
 
-![Logotipo do software de alta disponibilidade SafeKit, representando replicação síncrona e failover](/wp-content/uploads/2026/01/safekit-icon-512x512-1.png "w:128")
+![Logotipo do software de alta disponibilidade SafeKit, representando replicação síncrona e failover](/images/en/safekit-icon-512x512-1.png "w:128")
 
 
 Para atingir as metas RPO e RTO definidas em um **Plano de Continuidade de Negócios**, a alta disponibilidade é normalmente implementada por meio de duas arquiteturas principais:
@@ -85,7 +85,7 @@ Para atingir um RTO baixo, uma solução de alta disponibilidade utiliza **failo
 Uma **solução de backup** é uma estratégia de proteção de dados projetada para criar cópias periódicas de dados em um dispositivo de armazenamento secundário ou na nuvem. Ao contrário da alta disponibilidade, o backup se concentra na **retenção de dados a longo prazo** e na recuperação de dados corrompidos ou desastres em todo o site.
 
 
-![Ícone de solução de backup que representa uma arquitetura de backup para retenção de dados a longo prazo](/wp-content/uploads/2026/01/backup-icon.png "w:128")
+![Ícone de solução de backup que representa uma arquitetura de backup para retenção de dados a longo prazo](/images/en/backup-icon.png "w:128")
 
 
 Para atingir as metas RPO e RTO definidas em um **Plano de Recuperação de Desastres**, o backup é normalmente implementado por meio de dois métodos principais:
@@ -121,7 +121,7 @@ Para uma solução de backup, o RTO pode variar de **várias horas a vários dia
 O **cluster mirror SafeKit** é uma solução de alta disponibilidade baseada em software que implementa uma arquitetura sem compartilhamento. Ao contrário dos clusters tradicionais que exigem uma SAN cara, SafeKit usa os recursos locais de dois servidores padrão para criar um ambiente altamente resiliente.
 
 
-![Arquitetura de cluster mirror SafeKit, mostrando a replicação de arquivos em nível de byte em tempo real entre os nós primário e secundário](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Arquitetura de cluster mirror SafeKit, mostrando a replicação de arquivos em nível de byte em tempo real entre os nós primário e secundário](/images/en/safekit-prim-second-300.png "w:300")
 
 
 Para garantir o máximo de tempo de atividade e proteção de dados no seu **Plano de Continuidade de Negócios**, o cluster mirror SafeKit opera através de dois mecanismos integrados:
@@ -160,7 +160,7 @@ Ao utilizar **alta disponibilidade em nível de aplicativo**, SafeKit elimina a 
 O **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** é uma solução de alta disponibilidade baseada em software, projetada para aplicações sem estado (como servidores web) que exigem **escalabilidade** e **redundância**. Ao contrário de um cluster mirror, que se concentra na replicação de dados, um cluster <span class="notranslate farm-term" translate="no">farm</span> distribui o tráfego de entrada por vários nós ativos.
 
 
-![Arquitetura de cluster farm SafeKit demonstrando balanceamento de carga de rede e failover para aplicações sem estado](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![Arquitetura de cluster farm SafeKit demonstrando balanceamento de carga de rede e failover para aplicações sem estado](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 Para manter **a continuidade dos negócios** em ambientes de alto tráfego, o cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit opera por meio de dois mecanismos principais:

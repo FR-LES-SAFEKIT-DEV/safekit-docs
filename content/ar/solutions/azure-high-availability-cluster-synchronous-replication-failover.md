@@ -7,14 +7,14 @@ lang: "ar"
 topics: "توافر عالٍ بدون مشاركة لـ {{ $app }}: بدون قرص مشترك ودون فقدان البيانات, كيف تعمل مجموعة mirror من SafeKit لـ {{ $app }}؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول HA/DR السحابية الأصلية, دليل الفيديو: تكوين مجموعة SafeKit mirror HA, الأسئلة الشائعة: كيف ينفذ SafeKit مجموعة توافر عالٍ بدون مشاركة لـ {{ $app }}؟"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/wp-content/uploads/2026/02/safekit-azure-app-1024.jpg"
+image: "/images/en/safekit-azure-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # التوافر العالي لـ Azure دون فقدان البيانات {#azure-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-cloud-ar app="Azure" guide="/ar/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-azure-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-cloud-ar app="Azure" guide="/ar/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover/" img="/images/en/safekit-azure-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

@@ -7,14 +7,14 @@ lang: "ar"
 topics: "ما هو برنامج إدارة الفيديو (VMS)؟, لماذا يُعد برنامج VMS بالغ الأهمية؟, أهم موردي VMS, توفر SafeKit حلّين لتحقيق التكرار والتوافر العالي لبرامج VMS, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # التوافر العالي لإدارة الفيديو (VMS) {#high-availability-for-video-management-vms}
 
-![التوافر العالي والتكرار لبرامج إدارة الفيديو (VMS)](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![التوافر العالي والتكرار لبرامج إدارة الفيديو (VMS)](/images/en/safekit-vms-512-512.jpg)
 
 ##  ما هو برنامج إدارة الفيديو (VMS)؟ {#what-is-video-management-software-vms}
 

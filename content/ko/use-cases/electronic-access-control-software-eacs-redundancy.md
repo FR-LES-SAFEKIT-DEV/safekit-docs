@@ -7,14 +7,14 @@ lang: "ko"
 topics: "전자식 출입 통제 시스템(EACS)이란 무엇인가요?, EACS 소프트웨어가 중요한 이유는 무엇입니까?, 주요 EACS 공급업체, SafeKit은 EACS 소프트웨어의 이중화 및 고가용성을 위한 두 가지 솔루션을 제공합니다, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # 출입 통제(EACS)의 고가용성 {#high-availability-for-access-control-eacs}
 
-![전자 출입 통제 소프트웨어(EACS)의 고가용성 및 이중화](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![전자 출입 통제 소프트웨어(EACS)의 고가용성 및 이중화](/images/en/safekit-eacs-512-512.jpg)
 
 ##  전자식 출입 통제 시스템(EACS)이란 무엇인가요? {#what-is-an-electronic-access-control-system-eacs}
 

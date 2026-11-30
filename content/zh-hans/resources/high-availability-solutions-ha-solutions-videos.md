@@ -6,7 +6,7 @@ category: "resources"
 lang: "zh-hans"
 topics: "SafeKit 视频库, SafeKit 技术故障转移教程与演示"
 hashpart: "safekit-video-library, safekit-failover-tutorials"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

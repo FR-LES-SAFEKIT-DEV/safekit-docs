@@ -6,14 +6,14 @@ category: "use-cases"
 lang: "en"
 topics: "Public Transport Control Rooms, Why is the control room critical?, SafeKit high availability for public transport, Real-world implementation at RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
-image: "/wp-content/uploads/2026/05/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ-512-512.jpg"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # High availability for transport control rooms {#high-availability-for-transport-control-rooms}
 
-![High Availability for Public Transport: Centralized Control Room](/wp-content/uploads/2026/05/safekit-occ-512-512.jpg)
+![High Availability for Public Transport: Centralized Control Room](/images/en/safekit-occ-512-512.jpg)
 
 ## Public Transport Control Rooms {#public-transport-control-rooms}
 

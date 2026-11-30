@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "Kubernetes 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Kubernetes 解决方案概述, 在 Linux 上安装和配置 SafeKit/Kubernetes 解决方案 (k3s.safe), 集群中网络隔离的不同场景有哪些？, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ schemaType: "TechArticle"
   * 使用 Linux 命令行检查 K3S 是否已在两个节点上启动（在 `start_prim` 和 `start_second` 中启动），以及 MariaDB 是否已在主节点上启动（在 `start_prim` 中启动）。
 
 
-![Kubernetes 集群已在 SafeKit Web 控制台中启动](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Kubernetes 集群已在 SafeKit Web 控制台中启动](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. 测试 {#7-testing}
@@ -131,30 +131,30 @@ schemaType: "TechArticle"
   * 在 Linux 上使用命令行，检查服务的故障转移（在 `stop_prim` 脚本中停止节点 1 上的服务，并在 `start_prim` 脚本中启动节点 2 上的）。MariaDB 和 K3S 应该在 node2 上运行。
 
 
-![警告](/wp-content/uploads/2022/07/warning-small.png)
+![警告](/images/en/warning-small.png)
 
 
 如果 node2 未达到 ALONE（绿色）状态，请使用节点 2 的模块日志分析原因。
 
   * 点击 `node2` 以显示模块日志。
-  * [SQL Server 模块日志示例，](</wp-content/uploads/2024/03/24-module-log-script.png>)其中 `start_prim` 中的服务名称无效 sqlserver.exe 进程受到监控，但由于它未启动，因此模块最终会停止。
+  * [SQL Server 模块日志示例，](</images/en/24-module-log-script.png>)其中 `start_prim` 中的服务名称无效 sqlserver.exe 进程受到监控，但由于它未启动，因此模块最终会停止。
 
 
-![警告](/wp-content/uploads/2022/07/warning-small.png)
+![警告](/images/en/warning-small.png)
 
 
 如果一切正常，请在 node1 上启动，这将从 node2 重新同步复制的目录。
 
-如果出现问题，请停止 node2 并强制 node1[作为主节点启动](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>)，它将使用停止时本地健康的数据重新启动。
+如果出现问题，请停止 node2 并强制 node1[作为主节点启动](</images/en/10-monitoring-mirror-stop-stop-prim.png>)，它将使用停止时本地健康的数据重新启动。
 
 
-![注意](/wp-content/uploads/2022/07/note.png)
+![注意](/images/en/note.png)
 
 
 🛠️ [有关测试的更多信息，请参阅《用户指南》。](</zh-hans/resources/safekit-user-guide-82/#tests>)
 
 
-![停止 PRIM 服务器上的模块](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![停止 PRIM 服务器上的模块](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. 使用 WordPress 等 Kubernetes 应用程序试用集群 {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ WordPress 自动实现高可用性：
   * 如需获取支持，请为每个节点拍摄 2 个 SafeKit `Snapshots`（2 个 .zip 文件）。
 
 
-![注意](/wp-content/uploads/2022/07/note.png)
+![注意](/images/en/note.png)
 
 
 🛠️ [用户指南中的故障排除。](</zh-hans/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![截屏以获取支持](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![截屏以获取支持](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. 如有必要，请配置脑裂检测器 {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ WordPress 自动实现高可用性：
   * `arg="witness IP"` 是 ping 的参数。将此值更改为见证者的 IP（一个可靠的元素，通常是路由器）。
 
 
-![输入参数](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![输入参数](/images/en/05-module-mirror-edit-config.png)
 
 
 

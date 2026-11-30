@@ -7,7 +7,7 @@ lang: "ko"
 topics: "HA를 위한 동기식 SafeKit 복제와 DR을 위한 비동기식 백업 복제, 목차, 동기식 HADR: 고속 네트워크(LAN/VLAN)를 통한 제로 데이터 손실, 비동기 HADR: 느린 네트워크(WAN)를 통한 재해 복구, HADR과 백업을 결합하여 완벽한 시스템 복원력을 확보하는 방법, HADR 아키텍처 비교: 고속 네트워크 vs. 저속 네트워크, 동영상 가이드: SafeKit을 사용하여 HADR을 구현하는 방법"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ SafeKit은 고가의 공유 스토리지가 필요 없는 유연한 소프트웨
 결과적으로, SafeKit 통해 하드웨어 또는 소프트웨어 장애로부터 환경을 보호하고, 백업 솔루션을 통해 논리적 오류 및 랜섬웨어와 같은 사이버 위협으로부터 환경을 안전하게 보호합니다.
 
 
-![고가용성(SafeKit)과 백업이 상호 보완적인 이유를 보여주는 기술 다이어그램: SafeKit의 동기 복제를 통해 하드웨어/소프트웨어 장애 조치를 처리하는 반면, 비동기 백업은 랜섬웨어 및 논리적 오류로부터 보호합니다.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![고가용성(SafeKit)과 백업이 상호 보완적인 이유를 보여주는 기술 다이어그램: SafeKit의 동기 복제를 통해 하드웨어/소프트웨어 장애 조치를 처리하는 반면, 비동기 백업은 랜섬웨어 및 논리적 오류로부터 보호합니다.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **SafeKit을 통한 고가용성 및 백업을 통한 재해 복구**
 
@@ -45,7 +45,7 @@ SafeKit은 고가의 공유 스토리지가 필요 없는 유연한 소프트웨
 ### 고속 네트워크에서 HADR을 구현하는 방법은 무엇입니까? {#hadr-fast-network-architecture}
 
 
-![공유 디스크 없이 고가용성 및 재해 복구(HADR)를 결합한 아키텍처](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![공유 디스크 없이 고가용성 및 재해 복구(HADR)를 결합한 아키텍처](/images/en/remote-datacenters.png "w:256")
 
 
 고속 네트워크에서 HADR을 구현하려면 원격 사이트에 두 개의 노드를 배포하여 고가용성 및 재해 복구를 동시에 제공하십시오. 이 설정은 공유 스토리지 인프라의 복잡성 없이 전체 사이트가 실패하더라도 애플리케이션을 계속 사용할 수 있도록 보장합니다.
@@ -68,7 +68,7 @@ SafeKit과 같은 SANless 솔루션은 공유 디스크 없이 두 노드 간에
 ### 느린 네트워크 환경에서 HADR을 구현하는 방법은 무엇입니까? {#hadr-slow-network-architecture}
 
 
-![고가용성과 재해 복구를 분리하는 HADR 아키텍처](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![고가용성과 재해 복구를 분리하는 HADR 아키텍처](/images/en/hadr-slow-network-1.png "w:256")
 
 
 느린 네트워크(WAN)에서 HADR을 구현하기 위해 아키텍처 는 일반적으로 **고가용성과** **재해 복구**를 분리합니다. 이 시나리오에서는 로컬 이중화를 위해 기본 사이트에 두 개의 노드를 배포하고, 별도의 백업 또는 비동기 복제 전략을 사용하여 원격 사이트의 데이터를 보호합니다.
@@ -91,11 +91,11 @@ SafeKit과 같은 SANless 솔루션은 공유 디스크 없이 두 노드 간에
 ### 고가용성과 데이터 백업 비교 {#ha-vs-backup-comparison}
 
 
-![SafeKit 고가용성 소프트웨어 로고](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![SafeKit 고가용성 소프트웨어 로고](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![데이터 백업 전략 아이콘](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![데이터 백업 전략 아이콘](/images/en/backup-icon.png "w:64")
 
 
 두 가지 모두 데이터 보호에 중요하지만, **고가용성(HA)**과 **백업 솔루션**은 서로 다른 위험을 목표로 합니다. SafeKit으로 구동되는 **고가용성**은 서버 중단 또는 하드웨어 장애 발생 시에도 애플리케이션에 계속 접근할 수 있도록 "실시간" 장애 조치 메커니즘을 제공합니다. 반대로 **백업 솔루션**은 "과거" 기록 보관소 역할을 합니다. 고가용성이 실시간 데이터 복제를 통해 99.99%의 시스템 가용성을 보장하는 반면, 백업은 데이터 무결성에 중점을 두어 논리적 오류, 실수로 인한 삭제 또는 랜섬웨어 공격으로부터 복구하는 데 필요한 복원 지점을 제공합니다.

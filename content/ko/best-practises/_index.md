@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SafeKit 클러스터링 모범 사례: HA 아키텍처 복제 및 이중화, 아키텍처 및 디자인 패턴, 고가용성 및 재해 복구, 복제 전략, 클러스터링 및 장애 조치, 스토리지 및 인프라, 구현 및 마이그레이션"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ja"
 topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携、Podman 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SAN 不要の SafeKit クラスターと従来の Podman HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Podman 高可用性のまとめ、FAQ：SafeKit は Podman の高可用性をどのように実装しますか？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
+image: "/images/en/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # データ損失ゼロの Podman 高可用性 {#podman-high-availability-with-zero-data-loss}
 
-![Podman 向け SafeKit 高可用性クラスターのアーキテクチャ：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+![Podman 向け SafeKit 高可用性クラスターのアーキテクチャ：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション](/images/en/safekit-podman-5-1024.jpg "w:512")
 
 **SafeKit の SAN 不要アーキテクチャによる Podman コンテナの高可用性。**
 

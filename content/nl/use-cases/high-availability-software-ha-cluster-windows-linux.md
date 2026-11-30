@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Elevatorpitch van 30 seconden voor SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Article"
 ---
 
 # Software voor hoge beschikbaarheid: Windows en Linux {#high-availability-software-for-windows-and-linux}
 
-![Software voor hoge beschikbaarheid: Windows- en Linux-clustering met SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png)
+![Software voor hoge beschikbaarheid: Windows- en Linux-clustering met SafeKit](/images/en/safekit-icon-512x512-1.png)
 
 ## Elevatorpitch van 30 seconden voor SafeKit {#30-seconds-elevator-pitch-for-safekit}
 

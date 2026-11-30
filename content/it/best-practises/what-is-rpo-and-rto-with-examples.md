@@ -7,7 +7,7 @@ lang: "it"
 topics: "Riepilogo rapido: RPO vs. RTO, Indice, Come si calcolano RPO e RTO per una soluzione di alta disponibilità e continuità aziendale?, Come si determinano RPO e RTO per una soluzione di backup e disaster recovery?, In che modo un cluster mirror SafeKit raggiunge RPO pari a zero e RTO basso?, Quali sono i parametri di riferimento RTO per un cluster farm SafeKit con bilanciamento del carico?, Tabelle di confronto: RTO vs RPO, Alta disponibilità in azione: dimostrazioni in tempo reale di perdita di dati pari a zero e tempi di inattività prossimi allo zero, FAQ: Ottimizzazione di RPO e RTO per la continuità aziendale"
 hashpart: "article-summary, table-of-contents, calculate-rpo-rto-high-availability, calculate-rpo-rto-backup-solution, rpo-rto-safekit-mirror-cluster, rpo-rto-safekit-farm-cluster, rpo-vs-rto-comparison, safekit-rpo-rto-video-demos, faq-rpo-rto"
 translation: "translate_md 2026-11-20.9 | glossaire 2026-11-20.24 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg"
+image: "/images/en/rto-rpo-5-1024-en-2.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "RPO e RTO possono essere pari a zero?", "answer": "**Sì.** Raggiungere un **RPO pari a zero** significa nessuna perdita di dati, il che è possibile tramite il mirroring sincrono dei dati. Un **RTO quasi pari a zero** si ottiene tramite un software di failover automatizzato come SafeKit, che rileva i guasti e riavvia le applicazioni su un nodo secondario in pochi secondi o minuti."}, {"question": "Cosa è più importante: RPO o RTO?", "answer": "Nessuno dei due è intrinsecamente più importante; svolgono ruoli diversi. **RPO (Recovery Point Objective)** si concentra sulla perdita di dati, ovvero quanti dati ci si può permettere di perdere. **RTO (Recovery Time Objective)** si concentra sui tempi di inattività, ovvero quanto velocemente è necessario tornare online. Per le applicazioni mission-critical, entrambi devono essere ridotti al minimo."}, {"question": "In che modo RPO e RTO differiscono tra HA a livello di applicazione e HA a livello di VM con SafeKit?", "answer": "Sebbene entrambi garantiscano un **RPO di 0** tramite replica sincrona, differiscono nel tempo di ripristino:\r\n\r\n  * **Livello applicazione:** RTO più rapido (circa 1 minuto) perché solo i servizi dell’applicazione si riavviano su un sistema operativo già in esecuzione. Rileva anche arresti anomali specifici di software/processi.\r\n  * **Livello VM:** RTO più elevato perché l’intera macchina virtuale deve essere riavviata sull’host secondario. Sebbene sia indipendente dall’applicazione, manca di un monitoraggio granulare dei processi dell’applicazione stessa."}, {"question": "Qual è la differenza tra le soluzioni HA e quelle di backup in termini di RTO?", "answer": "L’alta disponibilità (HA) in genere offre un RTO molto più basso (da secondi a minuti) perché gestisce automaticamente i guasti locali. Il disaster recovery (DR) con soluzioni di backup di solito ha un RTO più elevato (da ore a giorni) perché comporta il recupero di dati e servizi in un sito geograficamente distante dopo una grave catastrofe."}, {"question": "Come posso ottenere i migliori valori RPO e RTO tra siti remoti?", "answer": "Il raggiungimento di un **RPO pari a zero** e **RTO quasi pari a zero** in siti remoti richiede una combinazione di **replica sincrona** e una **LAN estesa (VLAN estesa)**:\r\n\r\n  * **LAN estesa/VLAN estesa:** estendendo la stessa subnet (Layer 2) su due data center, è possibile spostare un’applicazione dal sito A al sito B senza modificarne l’indirizzo IP, evitando complessi aggiornamenti DNS.\r\n  * **La soluzione SafeKit:** SafeKit sfrutta questo aspetto fornendo un **IP virtuale (VIP) definito dal software** che si sposta tra i siti. Reindirizza istantaneamente il traffico al sito secondario utilizzando ARP gratuito (GARP).\r\n\r\n\r\nCiò garantisce un **RPO = 0** (mirroring in tempo reale) e un **RTO minimo** (failover in circa 1 minuto) senza intervento umano."}, {"question": "Perché la combinazione di alta disponibilità e backup è essenziale per ottimizzare RPO e RTO?", "answer": "La combinazione di alta disponibilità (HA) con una soluzione di backup è l’unico modo per ottenere una strategia di ripristino che offra il meglio di entrambi i mondi. Sebbene vengano spesso discussi insieme, risolvono parti diverse dell’equazione RPO/RTO:\r\n\r\n  * **Alta disponibilità (tramite SafeKit):** offre un RTO quasi nullo e un RPO pari a zero in caso di guasti hardware o software. Grazie alla replica sincrona in tempo reale, il server secondario è sempre aggiornato. Se il server primario si guasta, il servizio si riavvia immediatamente sul server secondario senza perdita di dati.\r\n  * **Soluzioni di backup:** i backup proteggono da problemi di integrità dei dati (come ransomware o eliminazione accidentale). Poiché l’HA replica le modifiche istantaneamente, replicherà \"fedelmente\" un virus o un record di database eliminato sul server di standby. Un backup consente di \"tornare indietro nel tempo\" a un punto precedente al verificarsi del danno.\r\n  * **L’approccio ibrido:** per la massima resilienza, le organizzazioni utilizzano **un’architettura ibrida a 3 nodi**. Questa include un cluster locale a 2 nodi con replica sincrona per HA immediata e una terza copia remota (asincrona) per il ripristino di emergenza. Questa difesa a più livelli garantisce una copia \"live\" per il ripristino istantaneo e una copia \"storica\" per la sicurezza dei dati."}]
 ---
@@ -22,7 +22,7 @@ schemaFaq: [{"question": "RPO e RTO possono essere pari a zero?", "answer": "**S
   * **SafeKit:** offre un **RPO di 0** (nessuna perdita di dati) e un **RTO basso** (riavvio rapido) attraverso la replica sincrona e il failover automatico.
 
 
-![Una tabella comparativa di RPO (Recovery Point Objective) e RTO (Recovery Time Objective), che illustra come SafeKit raggiunge l’azzeramento della perdita di dati e il rapido riavvio dell’applicazione.](/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg "w:512")
+![Una tabella comparativa di RPO (Recovery Point Objective) e RTO (Recovery Time Objective), che illustra come SafeKit raggiunge l’azzeramento della perdita di dati e il rapido riavvio dell’applicazione.](/images/en/rto-rpo-5-1024-en-2.jpg "w:512")
 
 **RPO vs. RTO: confronto tra perdita di dati e tempo di ripristino in SafeKit**
 
@@ -49,7 +49,7 @@ schemaFaq: [{"question": "RPO e RTO possono essere pari a zero?", "answer": "**S
 **L’alta disponibilità (HA)** è un’architettura tecnica progettata per garantire che un sistema rimanga operativo e accessibile per una percentuale di tempo specificata (ad esempio, il 99,99%).
 
 
-![Logo del software di alta disponibilità SafeKit che rappresenta la replica sincrona e il failover](/wp-content/uploads/2026/01/safekit-icon-512x512-1.png "w:128")
+![Logo del software di alta disponibilità SafeKit che rappresenta la replica sincrona e il failover](/images/en/safekit-icon-512x512-1.png "w:128")
 
 
 Per raggiungere gli obiettivi RPO e RTO definiti in un **piano di continuità operativa**, l’alta disponibilità viene in genere implementata attraverso due architetture principali:
@@ -85,7 +85,7 @@ Per ottenere un RTO basso, una soluzione ad alta disponibilità utilizza **il fa
 Una **soluzione di backup** è una strategia di protezione dei dati progettata per creare copie periodiche dei dati su un dispositivo di archiviazione secondario o sul cloud. A differenza dell’alta disponibilità, il backup si concentra sulla **conservazione dei dati a lungo termine** e sul ripristino in caso di danneggiamento dei dati o disastri a livello di sito.
 
 
-![Icona della soluzione di backup che rappresenta un’architettura di backup per la conservazione dei dati a lungo termine](/wp-content/uploads/2026/01/backup-icon.png "w:128")
+![Icona della soluzione di backup che rappresenta un’architettura di backup per la conservazione dei dati a lungo termine](/images/en/backup-icon.png "w:128")
 
 
 Per soddisfare gli obiettivi RPO e RTO definiti in un **piano di disaster recovery**, il backup viene in genere implementato attraverso due metodi principali:
@@ -121,7 +121,7 @@ Per una soluzione di backup, l’RTO può variare da **diverse ore a diversi gio
 Il **cluster mirror SafeKit** è una soluzione di alta disponibilità basata su software che implementa un’architettura shared-nothing. A differenza dei cluster tradizionali che richiedono una costosa SAN, SafeKit utilizza le risorse locali di due server standard per creare un ambiente altamente resiliente.
 
 
-![Architettura di cluster mirror SafeKit che mostra la replica di file a livello di byte in tempo reale tra i nodi primario e secondario](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Architettura di cluster mirror SafeKit che mostra la replica di file a livello di byte in tempo reale tra i nodi primario e secondario](/images/en/safekit-prim-second-300.png "w:300")
 
 
 Per garantire la massima operatività e la protezione dei dati all’interno del **piano di continuità aziendale**, il cluster mirror SafeKit funziona attraverso due meccanismi integrati:
@@ -160,7 +160,7 @@ Utilizzando **l’alta disponibilità a livello di applicazione**, SafeKit elimi
 Il **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** è una soluzione di alta disponibilità basata su software, progettata per applicazioni senza stato (come i server web) che richiedono **scalabilità** e **ridondanza**. A differenza di un cluster mirror, che si concentra sulla replica dei dati, un cluster <span class="notranslate farm-term" translate="no">farm</span> distribuisce il traffico in entrata su più nodi attivi.
 
 
-![Architettura di cluster farm SafeKit che dimostra il bilanciamento del carico di rete e il failover per le applicazioni senza stato](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![Architettura di cluster farm SafeKit che dimostra il bilanciamento del carico di rete e il failover per le applicazioni senza stato](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 Per mantenere **la continuità operativa** in ambienti ad alto traffico, il cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit opera attraverso due meccanismi principali:

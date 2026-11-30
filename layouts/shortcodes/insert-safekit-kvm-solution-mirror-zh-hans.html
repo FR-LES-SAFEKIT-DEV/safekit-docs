@@ -4,7 +4,7 @@
 {{- $app := .Get "app" -}}
 {{- if or (not $app) (eq $app "KVM") -}}{{- $app = "关键应用程序" -}}{{- end -}}
 
-![适用于 {{ $app }} 的 SafeKit KVM 高可用性集群：虚拟机实时复制和自动故障切换](/wp-content/uploads/2026/01/safekit-kvm-repli-720-720.jpg "w:512")
+![适用于 {{ $app }} 的 SafeKit KVM 高可用性集群：虚拟机实时复制和自动故障切换](/images/en/safekit-kvm-repli-720-720.jpg "w:512")
 
 **适用于 {{ $app }} 的 SafeKit KVM 集群**
 
@@ -30,7 +30,7 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 服务器 1（PRIM）运行虚拟机。SafeKit 实时复制虚拟机文件（虚拟硬盘和虚拟机配置）。只有文件中的更改才会通过网络发送。
 
-![SafeKit 集群中虚拟机文件的字节级复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit 集群中虚拟机文件的字节级复制](/images/en/safekit-prim-second-300.png "w:300")
 
 复制是[同步](/best-practises/synchronous-replication-vs-asynchronous-replication/)的。与异步复制不同，发生故障时不会丢失数据。
 
@@ -42,7 +42,7 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 虚拟机在服务器 2 上运行，并更新其本地文件。这些更新不再复制到服务器 1。
 
-![SafeKit 集群中的虚拟机故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![SafeKit 集群中的虚拟机故障切换](/images/en/safekit-stop-alone-300.png "w:300")
 
 故障切换时间等于故障检测时间（默认 30 秒）加上虚拟机重启时间。
 
@@ -50,7 +50,7 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 故障恢复是指在修复问题后重启服务器 1。SafeKit 自动重新同步虚拟机文件。
 
-![SafeKit 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![SafeKit 集群中的故障恢复](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 故障恢复不会停止虚拟机。虚拟机继续在服务器 2 上运行。
 
@@ -58,13 +58,13 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 重新同步后，虚拟机文件再次处于镜像模式，与步骤 1 相同。集群恢复到高可用性模式。虚拟机在服务器 2 上运行，SafeKit 将文件更新复制到服务器 1。
 
-![SafeKit 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![SafeKit 集群恢复正常运行](/images/en/safekit-second-prim-300.png "w:300")
 
 要让虚拟机再次在服务器 1 上运行，可以在合适的时间通过 Web 控制台手动切换。也可以配置自动切换。
 
 ### 如何配置SafeKit KVM 集群？ {#safekit-mirror-cluster-configure}
 
-![SafeKit Web 控制台：配置双节点 KVM 集群，支持虚拟机复制和自动故障切换](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
+![SafeKit Web 控制台：配置双节点 KVM 集群，支持虚拟机复制和自动故障切换](/images/en/21-module-kvm-edit-config-1.png "w:694")
 
 **SafeKit Web 控制台**让配置变得简单。只需几个步骤，即可搭建**SafeKit 集群**：
 
@@ -75,7 +75,7 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 ### 如何监控SafeKit KVM 集群？ {#safekit-mirror-cluster-monitoring}
 
-![SafeKit Web 控制台：监控双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![SafeKit Web 控制台：监控双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/images/en/14-monitoring-prim-second.png "w:604")
 
 **SafeKit Web 控制台**实时显示集群状态和数据同步进度。
 

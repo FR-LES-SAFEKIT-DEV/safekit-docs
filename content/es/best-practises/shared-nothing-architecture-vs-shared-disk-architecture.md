@@ -7,7 +7,7 @@ lang: "es"
 topics: "Arquitectura sin recursos compartidos frente a arquitectura de disco compartido para clústeres de alta disponibilidad, Arquitectura sin recursos compartidos frente a arquitectura de disco compartido: ventajas y desventajas"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Este artículo compara dos arquitecturas para clústeres de alta disponibilidad: la arquitectura sin recursos compartidos y la arquitectura de disco compartido. Explica sus ventajas y desventajas. Cubre las limitaciones del hardware, el impacto en la organización de los datos de la aplicación, el tiempo de recuperación y la simplicidad de la implementación.
 
 
-![arquitectura sin recursos compartidos frente a arquitectura de disco compartido](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![arquitectura sin recursos compartidos frente a arquitectura de disco compartido](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 Las tablas comparativas que se muestran a continuación detallan las diferencias entre una arquitectura de disco compartido y SafeKit. Este producto de clustering de software implementa una arquitectura sin recursos compartidos.

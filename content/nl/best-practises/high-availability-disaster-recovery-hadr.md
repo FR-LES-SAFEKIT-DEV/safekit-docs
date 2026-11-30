@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Synchrone SafeKit replicatie voor HA versus asynchrone back-upreplicatie voor DR, Inhoudsopgave, Synchrone HADR: nul gegevensverlies via snelle netwerken (LAN/VLAN), Asynchrone HADR: herstel na noodgevallen via trage netwerken (WAN), HADR en back-up combineren voor totale systeemveerkracht, Vergelijking van HADR-architecturen: snelle versus trage netwerken, Videogids: HADR implementeren met SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ Om de beperkingen van WAN's met een lagere bandbreedte aan te pakken, is SafeKit
 Daardoor wordt de omgeving via SafeKit beschermd tegen hardware- of softwarefouten en beveiligd tegen logische fouten en cyberdreigingen zoals ransomware via de back-upoplossing.
 
 
-![Een technisch diagram dat laat zien waarom hoge beschikbaarheid (SafeKit) en back-ups elkaar aanvullen: SafeKit beheert hardware-/software-failover via synchrone replicatie, terwijl asynchrone back-up beschermt tegen ransomware en logische fouten.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Een technisch diagram dat laat zien waarom hoge beschikbaarheid (SafeKit) en back-ups elkaar aanvullen: SafeKit beheert hardware-/software-failover via synchrone replicatie, terwijl asynchrone back-up beschermt tegen ransomware en logische fouten.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **Hoge beschikbaarheid met SafeKit en herstel na noodgevallen met back-ups**
 
@@ -45,7 +45,7 @@ Daardoor wordt de omgeving via SafeKit beschermd tegen hardware- of softwarefout
 ### Hoe HADR implementeren via een snel netwerk? {#hadr-fast-network-architecture}
 
 
-![Architectuur die hoge beschikbaarheid en noodherstel (HADR) combineert zonder gedeelde schijven](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![Architectuur die hoge beschikbaarheid en noodherstel (HADR) combineert zonder gedeelde schijven](/images/en/remote-datacenters.png "w:256")
 
 
 Om HADR over een snel netwerk te implementeren, implementeert u twee knooppunten op externe locaties om tegelijkertijd hoge beschikbaarheid en noodherstel te bieden. Deze configuratie zorgt ervoor dat uw toepassing beschikbaar blijft, zelfs als een hele locatie uitvalt, zonder de complexiteit van een gedeelde opslaginfrastructuur.
@@ -68,7 +68,7 @@ Synchrone HADR vereist een uitgebreid LAN of een stretched VLAN om drie cruciale
 ### Hoe HADR implementeren over een traag netwerk? {#hadr-slow-network-architecture}
 
 
-![HADR-architectuur die hoge beschikbaarheid scheidt van herstel na noodgevallen](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![HADR-architectuur die hoge beschikbaarheid scheidt van herstel na noodgevallen](/images/en/hadr-slow-network-1.png "w:256")
 
 
 Om HADR over een traag netwerk (WAN) te implementeren, scheidt de architectuur doorgaans **hoge beschikbaarheid** van **herstel na noodgevallen**. In dit scenario worden twee knooppunten op de primaire locatie geïmplementeerd voor lokale redundantie, terwijl een afzonderlijke back-up- of asynchrone replicatiestrategie wordt gebruikt om gegevens op een externe locatie te beschermen.
@@ -91,11 +91,11 @@ Omdat asynchrone replicatie via een traag netwerk mogelijk gegevensverlies met z
 ### Vergelijking van hoge beschikbaarheid en gegevensback-up {#ha-vs-backup-comparison}
 
 
-![Logo van SafeKit-software voor hoge beschikbaarheid](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![Logo van SafeKit-software voor hoge beschikbaarheid](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![Icoon voor back-upstrategie](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![Icoon voor back-upstrategie](/images/en/backup-icon.png "w:64")
 
 
 Hoewel beide cruciaal zijn voor gegevensbescherming, **richten hoge beschikbaarheid (HA)** en **back-upoplossingen** zich op verschillende risico's. **Hoge beschikbaarheid**, mogelijk gemaakt door SafeKit, biedt een 'live' failovermechanisme om applicaties toegankelijk te houden tijdens serverstoringen of hardwarefouten. Een **back-upoplossing** daarentegen fungeert als een 'historisch' archief. Terwijl HA 99,99% systeemtoegankelijkheid garandeert door gegevens in realtime te repliceren, richt back-up zich op gegevensintegriteit en biedt het de nodige herstelpunten om te herstellen van logische fouten, onbedoelde verwijderingen of ransomware-aanvallen.

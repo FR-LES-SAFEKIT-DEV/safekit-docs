@@ -7,7 +7,7 @@ lang: "ko"
 topics: "데이터 복제 기술은 데이터베이스 수준 디스크 수준 또는 파일 수준 중 어떤 것인가요?, 데이터 복제 기술 비교표"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 이 글에서는 고가용성 클러스터에서 데이터베이스 수준, 디스크 수준, 파일 수준의 데이터 복제 기술의 장단점을 비교합니다. 장애 조치, 페일백, 구현의 단순성이라는 세 가지 기준을 살펴봅니다.
 
 
-![데이터 복제 기술](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![데이터 복제 기술](/images/en/data-replication-techniques.png "w:128")
 
 
 아래 비교표는 고가용성 소프트웨어 제품인 SafeKit에 구현된 데이터 복제 기술에 대해 자세히 설명합니다.

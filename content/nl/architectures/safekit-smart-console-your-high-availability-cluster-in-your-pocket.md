@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Smart Console: intuïtieve en foutloze hoge beschikbaarheid op desktop en mobiel, Inhoudsopgave, Hoe werkt een SafeKit mirror-cluster met de webconsole?, Hoe werkt een SafeKit farm-cluster met de webconsole?, Hoe kan ik meerdere modules en clusters via de webconsole monitoren?, Hoe kunt u waarschuwingen in de console controleren en e-mailmeldingen beheren?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ Of u nu achter uw bureau zit of onderweg bent, het smartphone-compatibele dashbo
 ### Hoe configureer je een SafeKit mirror-cluster? {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web Console: dashboard voor hoge beschikbaarheid met heartbeat netwerken, virtuele IP-instellingen en realtime directoryreplicatie voor een mirror-cluster.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web Console: dashboard voor hoge beschikbaarheid met heartbeat netwerken, virtuele IP-instellingen en realtime directoryreplicatie voor een mirror-cluster.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 De **SafeKit webconsole** biedt een intuïtieve interface om hoge beschikbaarheid voor uw bedrijfskritische applicaties te orkestreren. In slechts een paar stappen kunt u een **SafeKit mirror-cluster** configureren om bedrijfscontinuïteit te garanderen:
@@ -49,7 +49,7 @@ Het SafeKit-cluster bevat een speciale split-brain-checker om netwerkisolatiepro
 ### Hoe kan ik een SafeKit mirror-cluster monitoren? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web Console: real-time monitoring van een mirror-cluster met 2 nodes, met weergave PRIM en SECOND statussen en actieve datareplicatie.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web Console: real-time monitoring van een mirror-cluster met 2 nodes, met weergave PRIM en SECOND statussen en actieve datareplicatie.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 De **SafeKit beheerconsole** biedt een uniform overzicht van uw hoge beschikbaarheidsinfrastructuur. Hiermee kunnen beheerders de **operationele status** van het cluster controleren en de gegevenssynchronisatie in realtime volgen.
@@ -69,7 +69,7 @@ Naast eenvoudige statuspictogrammen biedt de interface **failover-orkestratie me
 ### Hoe configureer ik een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster? {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console: configuratie farm-cluster voor netwerktaakverdeling en virtueel IP-beheer.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console: configuratie farm-cluster voor netwerktaakverdeling en virtueel IP-beheer.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 Het **SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster** is ontworpen voor hoge beschikbaarheid en schaalbaarheid van services. De configuratie richt zich op het gelijktijdig verdelen van inkomend verkeer over beide nodes:
@@ -84,7 +84,7 @@ Het **SafeKit <span class="notranslate farm-term" translate="no">farm</span>-clu
 ### Hoe kan ik een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster monitoren? {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit Console: Monitoring van een farm-cluster met 2 nodes, waarbij beide nodes in UP status staan met actieve taakverdeling.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit Console: Monitoring van een farm-cluster met 2 nodes, waarbij beide nodes in UP status staan met actieve taakverdeling.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 Het monitoren van een <span class="notranslate farm-term" translate="no">farm</span>-cluster biedt inzicht in de **actieve-actieve** aard van de infrastructuur, waarbij alle nodes bijdragen aan de prestaties van de toepassing (in dit voorbeeld worden 2 nodes weergegeven; schaalbaar naar extra nodes):
@@ -102,7 +102,7 @@ Naast eenvoudige statuspictogrammen biedt de interface beheer van nodes met éé
 ### Multimodulevisualisatie binnen één cluster {#safekit-multi-module}
 
 
-![SafeKit Web Console: 4 Hyper-V modules geïmplementeerd op hetzelfde 2-node-cluster.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web Console: 4 Hyper-V modules geïmplementeerd op hetzelfde 2-node-cluster.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 Bij het implementeren van **meerdere modules** op een cluster met twee nodes, biedt de SafeKit Web Console **individuele monitoringwidgets** voor elke module. Dit is met name waardevol voor **SafeKit Hyper-V** oplossingen. 
@@ -121,7 +121,7 @@ Deze gedetailleerde zichtbaarheid zorgt ervoor dat u zelfs in omgevingen met een
 ### Visualisatie van meerdere clusters {#safekit-multi-cluster}
 
 
-![SafeKit Web Console: 4 clusters geïmplementeerd op 8 servers.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit Web Console: 4 clusters geïmplementeerd op 8 servers.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 Wanneer u **meerdere clusters** op verschillende servers implementeert, kunt u ofwel meerdere browsertabbladen gebruiken om verbinding te maken met elk cluster, ofwel de PWA-functie (Progressive Web App) van de console gebruiken. Door de PWA te gebruiken, verwijdert u de navigatiemenu's van de browser, waardoor u schermruimte bespaart om de clusterbewaking op uw bureaublad beter te organiseren. 

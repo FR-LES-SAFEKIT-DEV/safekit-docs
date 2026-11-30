@@ -6,7 +6,7 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM cluster work?, SafeKit High Availability Limitations, Comparison: SafeKit vs. traditional clustering, Video guide: configuring a SafeKit KVM cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
-image: "/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg"
+image: "/images/en/safekit-vm-repli-720-720.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---

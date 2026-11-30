@@ -7,7 +7,7 @@ lang: "ja"
 topics: "分散型エンタープライズにおける事業継続性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 分散型エンタープライズでは、同じ重要なアプリケーションを多数の支店で実行します。SafeKit を使用すると、数十の同一クラスターを簡単に展開できます。
 
 
-![分散型エンタープライズにおける事業継続ソフトウェア](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![分散型エンタープライズにおける事業継続ソフトウェア](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### 特別な IT スキルがなくても事業継続ソフトウェアを導入するには？ {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

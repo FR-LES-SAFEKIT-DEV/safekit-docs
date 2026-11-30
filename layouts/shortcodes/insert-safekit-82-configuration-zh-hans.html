@@ -26,7 +26,7 @@
 ℹ️ 要保护 Web 控制台，请参阅用户指南中的 🛠️ [11. 保护 SafeKit Web 服务](/zh-hans/resources/safekit-user-guide-82/#https)。
 
 
-![启动 SafeKit Web 控制台以配置 {{ .Get "app" }} 集群](/wp-content/uploads/2024/03/01-login-large.png)
+![启动 SafeKit Web 控制台以配置 {{ .Get "app" }} 集群](/images/en/01-login-large.png)
 
 
 ### 2. 配置节点地址 {#2-configure-node-addresses}
@@ -42,7 +42,7 @@
 ℹ️ 如果您单击 `Advanced configuration`，则会显示 `cluster.xml` 文件。此文件由控制台自动填充并部署到节点上。
 
 
-![输入 {{ .Get "app" }} 集群的节点](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![输入 {{ .Get "app" }} 集群的节点](/images/en/02-cluster-edit.png)
 
 
 ### 3. 选择模块 {#3-select-a-module}
@@ -55,13 +55,13 @@
 ℹ️ 如果您在安装期间将模块放置在连接节点（`node1`）上的 `Application_Modules/generic/` 目录中，则控制台会在该目录中搜索 `xxx.safe`
 
 
-![选择 {{ .Get "app" }} 模块](/wp-content/uploads/2024/03/04-module-new.png)
+![选择 {{ .Get "app" }} 模块](/images/en/04-module-new.png)
 
 
 ### 4. 配置模块 {#4-configure-the-module}
 
   * 在 `Module startup at boot` 中，选择在启动时自动启动模块，无需延迟。
-  * 在 `Macros`/`SERVICES` 中，按启动顺序输入应用程序的服务名称，并用逗号分隔。有关[Milestone XProtect 服务的直观示例，请参阅此屏幕截图 🖼️](/wp-content/uploads/2025/05/milestone-services.png)。
+  * 在 `Macros`/`SERVICES` 中，按启动顺序输入应用程序的服务名称，并用逗号分隔。有关[Milestone XProtect 服务的直观示例，请参阅此屏幕截图 🖼️](/images/en/milestone-services.png)。
   * 在 `Heartbeat networks` 中，您应该有一个用于进行复制的单一心跳网络。如果您在步骤 2 中添加了专用 LAN，那么您可以在专用 LAN 上配置两个带有复制流的心跳。
   * 在 `Virtual IP addresses` 中，输入虚拟 IP 地址。虚拟 IP 地址是与两个节点的 IP 地址位于同一 IP 网络（同一子网）中的标准 IP 地址。  
 必须使用虚拟 IP 地址（或与虚拟 IP 地址关联的 DNS 名称）配置应用程序客户端。  
@@ -69,7 +69,7 @@
   * 在 `Replicated directories` 中，设置要复制的目录路径。检查它们是否存在于两个节点上并包含应用程序数据。  
 数据和日志复制对于数据库至关重要。  
 您可以根据需要创建其他复制目录。  
-请参阅此屏幕截图，了解[Milestone XProtect SQL 复制的可视化示例 🖼️](/wp-content/uploads/2025/05/milestone-replication.png)。
+请参阅此屏幕截图，了解[Milestone XProtect SQL 复制的可视化示例 🖼️](/images/en/milestone-replication.png)。
   * 在 `Checkers` 中，您可以根据需要配置检查器，例如进程监控、自定义检查器、TCP、ping 或裂脑检查器。  
 例如，如果进程名称显示在 `Monitored processes/services` 中，则在发生故障时，它将通过重启操作进行监控。配置错误的进程名称将导致模块在启动后立即停止。
 
@@ -81,7 +81,7 @@
 ℹ️ 应用 SafeKit 配置时，Windows 服务中的服务 `startup type` 会自动设置为 `Manual`。这可确保服务在系统启动时不会自动启动，而是在模块本身启动时才启动（Linux 上也适用）。
 
 
-![进入 {{ .Get "app" }} 模块设置](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![进入 {{ .Get "app" }} 模块设置](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. 编辑脚本（可选） {#5-edit-scripts-optional}
@@ -92,7 +92,7 @@
   * 此外，`start_prim.ps1` 会检查每个服务的启动情况，如果任何服务未能正确启动，则会停止该模块。
 
 
-![进入 {{ .Get "app" }} 模块设置](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![进入 {{ .Get "app" }} 模块设置](/images/en/28-module-edit-script.png)
 
 
 ### 6. 通信加密（可选） {#6-communication-encryption-optional}
@@ -100,7 +100,7 @@
   * 保持节点间通信的加密。
 
 
-![{{ .Get "app" }} 模块的通信加密](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![{{ .Get "app" }} 模块的通信加密](/images/en/07-module-encryption-1.png)
 
 
 ### 7. 保存并应用 {#7-save-and-apply}
@@ -108,7 +108,7 @@
   * 在两个节点上 `Save and apply` 配置和脚本。
 
 
-![保存并应用 {{ .Get "app" }} 模块配置](/wp-content/uploads/2025/05/08-module-save-1.png)
+![保存并应用 {{ .Get "app" }} 模块配置](/images/en/08-module-save-1.png)
 
 
 ### 8. 验证配置是否成功 {#8-verify-successful-configuration}
@@ -120,7 +120,7 @@
 ⚠️ 在 Linux 上，如果复制的目录是挂载点，您可能会在此步骤中收到错误。🛠️ [请参阅 SK-0030 来解决此问题](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf)。
 
 
-![检查 {{ .Get "app" }} 模块配置是否成功](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![检查 {{ .Get "app" }} 模块配置是否成功](/images/en/09-module-save-check-1.png)
 
 
 ### 9. 使用最新数据启动节点 {#9-start-the-node-with-up-to-date-data}
@@ -137,7 +137,7 @@
 ⚠️ 首次启动后，请使用 `Start`：SafeKit 会保留最新的服务器。首次启动或在特殊操作期间，请使用“启动 `As primary`。
 
 
-![将包含最新数据的 {{ .Get "app" }} 节点启动为主要节点](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![将包含最新数据的 {{ .Get "app" }} 节点启动为主要节点](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. 等待过渡到 ALONE ”（绿色） {#10-wait-for-the-transition-to-alone-green}
@@ -145,17 +145,17 @@
   * 节点 1 应达到 ALONE（绿色）状态，这意味着虚拟 IP 已设置，并且 `start_prim` 脚本已在节点 1 上执行。
 
 
-⚠️ 如果未达到 ALONE（绿色）或未启动应用程序，请使用节点 1 的[模块日志 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png)分析原因。
+⚠️ 如果未达到 ALONE（绿色）或未启动应用程序，请使用节点 1 的[模块日志 🖼️](/images/en/24-module-log-script.png)分析原因。
 
   * 单击 `node1` 的 🔍**日志**图标，打开模块日志，查找错误消息，例如检查器检测到错误并停止模块。
   * 点击日志中的 `start_prim`：脚本的输出消息显示在右侧，可以检测到错误，例如服务启动不正确。
   * 使用 SafeKit AI 🤖 获取日志消息方面的帮助。
 
 
-⚠️ 如果集群处于 `WAIT (red) not uptodate, STOP (red) not uptodate` 状态，请停止 WAIT 节点并[强制将其启动为主节点 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。
+⚠️ 如果集群处于 `WAIT (red) not uptodate, STOP (red) not uptodate` 状态，请停止 WAIT 节点并[强制将其启动为主节点 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。
 
 
-![第一个 {{ .Get "app" }} 节点以主节点身份启动，并成为 ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![第一个 {{ .Get "app" }} 节点以主节点身份启动，并成为 ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. 启动节点 2 {#11-start-node-2}
@@ -167,10 +167,10 @@
 ℹ️ 节点 2 在重新同步复制目录（从节点 1 复制到节点 2）时保持 SECOND（橙色）状态。
 
   * 这可能需要一段时间，具体取决于复制目录中要重新同步的文件大小和网络带宽。
-  * 要查看复制进度，请参阅节点 2 的[模块日志 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png)和[复制资源 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png)使用 SafeKit AI 🤖 协助处理日志消息。
+  * 要查看复制进度，请参阅节点 2 的[模块日志 🖼️](/images/en/27-module-log-reintegration.png)和[复制资源 🖼️](/images/en/26-replication-resources-reintegration.png)使用 SafeKit AI 🤖 协助处理日志消息。
 
 
-![启动 {{ .Get "app" }} 节点 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![启动 {{ .Get "app" }} 节点 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 12. 验证集群是否正常运行 {#12-verify-that-the-cluster-is-operational}
@@ -183,7 +183,7 @@
 ⚠️ 作为 {{ .Get "app" }} 服务客户端的组件必须配置虚拟 IP 地址。配置可以使用 DNS 名称（如果已创建 DNS 名称并将其与虚拟 IP 地址相关联）。
 
 
-![{{ .Get "app" }} 节点 2 为 SECOND（绿色）](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![{{ .Get "app" }} 节点 2 为 SECOND（绿色）](/images/en/14-monitoring-prim-second.png)
 
 
 ### 13. 测试 {#13-testing}
@@ -193,7 +193,7 @@
   * 在 Windows 上使用 Microsoft 管理控制台 (MMC)，或在 Linux 上使用命令行，检查 {{ .Get "app" }} 服务的故障转移（在 `stop_prim` 脚本中停止节点 1 上的服务，并在 `start_prim` 脚本中启动节点 2 上的服务）。
 
 
-⚠️ 如果 node2 未达到 ALONE（绿色）状态或应用程序未启动，请使用节点 2 的[模块日志 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png)分析原因。
+⚠️ 如果 node2 未达到 ALONE（绿色）状态或应用程序未启动，请使用节点 2 的[模块日志 🖼️](/images/en/38-module-log-script-second.png)分析原因。
 
   * 单击 `node2` 的 🔍**日志**图标以打开模块日志，并查找错误消息，例如检测器检测到错误并停止模块。
   * 点击日志中的 `start_prim`：脚本的输出消息显示在右侧，可以检测到错误，例如服务启动不正确。
@@ -203,13 +203,13 @@
 ⚠️ 
 
   * 如果一切正常，请在 node1 上启动，这将从 node2 重新同步复制的目录。
-  * 如果出现问题，请停止 node2 并[强制节点 1 启动为主节点 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)，它将使用停止时本地健康的数据重新启动。
+  * 如果出现问题，请停止 node2 并[强制节点 1 启动为主节点 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)，它将使用停止时本地健康的数据重新启动。
 
 
 ℹ️ 在[SafeKit 在线培训](/zh-hans/resources/safekit-on-line-training/)中查找更多详细信息和视频。
 
 
-![停止 PRIM 服务器上的 {{ .Get "app" }} 模块](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![停止 PRIM 服务器上的 {{ .Get "app" }} 模块](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 14. 支持 {#14-support}
@@ -220,6 +220,6 @@
 ℹ️ [有关支持的更多信息，请点击此处](/zh-hans/resources/safekit-support/)。
 
 
-![截取 {{ .Get "app" }} 快照以获得支持](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![截取 {{ .Get "app" }} 快照以获得支持](/images/en/30-snapshots-mirror.png)
 
 

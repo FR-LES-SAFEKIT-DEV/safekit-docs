@@ -7,7 +7,7 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Milestone XProtect, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Milestone XProtect-Lösung, Installation der SafeKit/Milestone XProtect Lösung unter Windows (milestone.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Milestone XProtect-Lösung, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ Und für das Ereignis-Cluster, in Schritt 4 während der Schritt-für-Schritt-Ko
   * Aus dem Dienst-Makro entfernen: MSSQLServer, Milestone XProtect Management Server, Milestone XProtect Log Server,
   * die Replikation der SQL-Daten- und Protokollordner entfernen,
   * Entfernen Sie die Prozessprüfung für sqlservr.exe
-  * [Registrieren Sie](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) während der schrittweisen Konfiguration den Event-Server mit der virtuellen IP-Adresse des **Management-Clusters** (oder installieren Sie den Event-Server über den Download-Manager und legen Sie die virtuelle IP-Adresse des **Management-Clusters** während der Installation fest)
-  * Legen Sie im Milestone Management Client den Ereignisserver mit der virtuellen IP-Adresse des **Ereignisclusters** in den [registrierten Diensten](</wp-content/uploads/2022/07/milestone-url-vip.png>) fest.
+  * [Registrieren Sie](</images/en/milestone-management-server-register-2020.png>) während der schrittweisen Konfiguration den Event-Server mit der virtuellen IP-Adresse des **Management-Clusters** (oder installieren Sie den Event-Server über den Download-Manager und legen Sie die virtuelle IP-Adresse des **Management-Clusters** während der Installation fest)
+  * Legen Sie im Milestone Management Client den Ereignisserver mit der virtuellen IP-Adresse des **Ereignisclusters** in den [registrierten Diensten](</images/en/milestone-url-vip.png>) fest.
 
 
 ### ℹ️ Redundanz des Rekorders {#ℹ-recorder-redundancy}

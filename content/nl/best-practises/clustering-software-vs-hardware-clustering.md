@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat is het verschil tussen softwareclustering en hardwareclustering?, Softwareclustering versus hardwareclustering: voor- en nadelen"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dit artikel vergelijkt de voor- en nadelen van softwareclustering en hardwareclustering. Het gaat in op gegevensreplicatie, gedeelde schijven, taakverdeling, hardware- en softwarevereisten en de vaardigheden die nodig zijn om het cluster te configureren.
 
 
-![Softwareclustering versus hardwareclustering](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![Softwareclustering versus hardwareclustering](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 De onderstaande vergelijkingstabel legt het verschil uit tussen hardwareclustering en SafeKit, een softwareclusterproduct.

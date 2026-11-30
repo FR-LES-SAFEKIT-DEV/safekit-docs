@@ -41,12 +41,12 @@ VM1 仮想マシンイメージは、ファイル `/var/lib/libvirt/images/vm1.q
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * クラッシュ時のデータ整合性のために、同じファイルで[キャッシュオプションを「なし」に](/wp-content/uploads/2022/07/kvm-2.png)設定します 
+  * クラッシュ時のデータ整合性のために、同じファイルで[キャッシュオプションを「なし」に](/images/en/kvm-2.png)設定します 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * vm1 設定ファイルを閉じます
-  * [vm1 の自動起動](/wp-content/uploads/2022/07/kvm-3.png)を無効にする： 
+  * [vm1 の自動起動](/images/en/kvm-3.png)を無効にする： 
 
         virsh autostart vm1 --disable
 
@@ -84,7 +84,7 @@ VM1 仮想マシンイメージは、ファイル `/var/lib/libvirt/images/vm1.q
 ℹ️ Web コンソールを保護するには、ユーザーガイドの 🛠️ [11. SafeKit Web サービスの保護を](/ja/resources/safekit-user-guide-82/#https)参照してください。
 
 
-![SafeKit ウェブコンソールを起動して、{{ .Get "app" }} クラスターを設定します](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit ウェブコンソールを起動して、{{ .Get "app" }} クラスターを設定します](/images/en/01-login-large.png)
 
 
 ### 3. ノードアドレスの設定 {#3-configure-node-addresses}
@@ -100,7 +100,7 @@ VM1 仮想マシンイメージは、ファイル `/var/lib/libvirt/images/vm1.q
 ℹ️ `Advanced configuration` をクリックすると、`cluster.xml` ファイルが表示されます。このファイルはコンソールによって自動的に作成され、ノードにデプロイされます。
 
 
-![{{ .Get "app" }} クラスターのノードを入力します](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![{{ .Get "app" }} クラスターのノードを入力します](/images/en/02-cluster-edit.png)
 
 
 ### 4. モジュールを選択します {#4-select-a-module}
@@ -113,7 +113,7 @@ VM1 仮想マシンイメージは、ファイル `/var/lib/libvirt/images/vm1.q
 ℹ️ インストール時にモジュールを配置した場合、コンソールは接続ノード (`node1`) の `Application_Modules/generic/` ディレクトリで `xxx.safe` を検索します。
 
 
-![{{ .Get "app" }} のモジュールを選択してください](/wp-content/uploads/2024/03/04-module-new.png)
+![{{ .Get "app" }} のモジュールを選択してください](/images/en/04-module-new.png)
 
 
 ### 5. モジュールの設定 {#5-configure-the-module}
@@ -129,7 +129,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
 ℹ️ 仮想 IP アドレスを設定する必要はありません。VM1 は、セカンダリ {{ .Get "app" }} で物理 IP アドレスを使用して再起動され、この IP アドレスは再ルーティングされます。
 
 
-![{{ .Get "app" }} パラメータを入力してください](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![{{ .Get "app" }} パラメータを入力してください](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. VM の誤動作を検出するカスタムチェッカー {#6-custom-checker-to-detect-vm-malfunction}
@@ -142,10 +142,10 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * `Action` で `stopstart` を設定すると、VM が実行されていない場合に、もう一方の {{ .Get "app" }} ノードに直接フェイルオーバーされます。
 
 
-ℹ️ メンテナンスのために仮想マシンを停止したい場合、カスタムチェッカーが自動的に再起動します。これを避けるには、[チェッカーを一時的に一時停止してください 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)。または、コンソールで設定行を削除して削除することもできます。
+ℹ️ メンテナンスのために仮想マシンを停止したい場合、カスタムチェッカーが自動的に再起動します。これを避けるには、[チェッカーを一時的に一時停止してください 🖼️](/images/en/safekit-disable-checkers.png)。または、コンソールで設定行を削除して削除することもできます。
 
 
-![{{ .Get "app" }} カスタムチェッカーのパラメーターを入力します](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![{{ .Get "app" }} カスタムチェッカーのパラメーターを入力します](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. スクリプトを編集する（任意） {#7-edit-scripts-optional}
@@ -158,7 +158,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * ノード間の通信の暗号化を維持します。
 
 
-![{{ .Get "app" }} モジュールの通信暗号化](/wp-content/uploads/2024/03/07-module-encryption.png)
+![{{ .Get "app" }} モジュールの通信暗号化](/images/en/07-module-encryption.png)
 
 
 ### 9. 保存して適用 {#9-save-and-apply}
@@ -166,7 +166,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * 両方のノードで設定とスクリプト `Save and apply`。
 
 
-![{{ .Get "app" }} モジュールの構成を保存して適用します](/wp-content/uploads/2024/03/08-module-save.png)
+![{{ .Get "app" }} モジュールの構成を保存して適用します](/images/en/08-module-save.png)
 
 
 ### 10. 設定が正常に完了したことを確認する {#10-verify-successful-configuration}
@@ -175,7 +175,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * あるノードで構成の `Failure` ❌ が発生した場合は、そのノードの▼アコーディオンを開いてメッセージを確認してください。AI 🤖 SafeKit を使用して支援を受けることができます。
 
 
-![{{ .Get "app" }} モジュールの設定が成功したことを確認します](/wp-content/uploads/2024/03/09-module-save-check.png)
+![{{ .Get "app" }} モジュールの設定が成功したことを確認します](/images/en/09-module-save-check.png)
 
 
 ### 11. 最新のデータでノードを起動する {#11-start-the-node-with-up-to-date-data}
@@ -192,7 +192,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
 ⚠️ 2 回目以降の起動には `Start` 使用してください。SafeKit は最新のサーバーを保持します。「Starting `As primary` は、初回起動時または例外的な操作時に使用する特別な起動方法です。
 
 
-![最新のデータを持つ {{ .Get "app" }} ノードをプライマリとして起動します](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![最新のデータを持つ {{ .Get "app" }} ノードをプライマリとして起動します](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. ALONE（緑）に切り替わるまで待ちます {#12-wait-for-the-transition-to-alone-green}
@@ -200,17 +200,17 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * ノード 1 は ALONE（緑）状態に達する必要があります。これは、`start_prim` スクリプトがノード 1 で実行されたことを意味します。
 
 
-⚠️ ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 1 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png)で原因を分析してください。
+⚠️ ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 1 の[モジュールログ 🖼️](/images/en/24-module-log-script.png)で原因を分析してください。
 
   * `node1` の 🔍**ログ**アイコンをクリックしてモジュールログを開き、チェッカーがエラーを検出してモジュールを停止するなどのエラーメッセージを探します。
   * ログの `start_prim` をクリックします。スクリプトの出力メッセージが右側に表示され、VM1 正しく起動していないなどのエラーを検出できます。
   * ログメッセージについては、SafeKit AI 🤖 をご利用ください。
 
 
-⚠️ クラスターが `WAIT (red) not uptodate, STOP (red) not uptodate` 状態の場合は、WAIT ノードを停止し、[プライマリとして強制的に起動してください 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。
+⚠️ クラスターが `WAIT (red) not uptodate, STOP (red) not uptodate` 状態の場合は、WAIT ノードを停止し、[プライマリとして強制的に起動してください 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。
 
 
-![最初の {{ .Get "app" }} ノードはプライマリとして起動し、ALONE になります](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![最初の {{ .Get "app" }} ノードはプライマリとして起動し、ALONE になります](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. ノード 2 を起動する {#13-start-node-2}
@@ -223,10 +223,10 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
 
   * ノード 2 は、レプリケートされたディレクトリを再同期している間（ノード 1 からノード 2 にコピー）、SECOND（オレンジ）の状態を維持します。
   * レプリケートされたディレクトリで再同期するファイルのサイズやネットワーク帯域幅によっては、これに時間がかかる場合があります。
-  * コピーの進捗状況を確認するには、ノード 2 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png)と[レプリケーションリソース 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png)を参照してください。ログメッセージのサポートには SafeKit AI 🤖 を使用してください。
+  * コピーの進捗状況を確認するには、ノード 2 の[モジュールログ 🖼️](/images/en/27-module-log-reintegration.png)と[レプリケーションリソース 🖼️](/images/en/26-replication-resources-reintegration.png)を参照してください。ログメッセージのサポートには SafeKit AI 🤖 を使用してください。
 
 
-![{{ .Get "app" }} ノード 2 を起動します](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![{{ .Get "app" }} ノード 2 を起動します](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. クラスターが動作していることを確認します {#14-verify-that-the-cluster-is-operational}
@@ -237,7 +237,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
 この状態では、ファイル内の変更のみがリアルタイムで複製されます。
 
 
-![{{ .Get "app" }} ノード 2 は SECOND（緑色）です](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![{{ .Get "app" }} ノード 2 は SECOND（緑色）です](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. テスト {#15-testing}
@@ -247,7 +247,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * {{ .Get "app" }} tools で、`VM1` ノード 2 で実行されていることを確認します。
 
 
-⚠️ node2 で ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 2 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png)で原因を分析してください。
+⚠️ node2 で ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 2 の[モジュールログ 🖼️](/images/en/38-module-log-script-second.png)で原因を分析してください。
 
   * `node2` の 🔍**ログ**アイコンをクリックしてモジュールログを開き、チェッカーがエラーを検出してモジュールを停止するなどのエラーメッセージを探します。
   * ログの `start_prim` をクリックします。スクリプトの出力メッセージが右側に表示され、VM1 正しく起動していないなどのエラーを検出できます。
@@ -257,13 +257,13 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
 ⚠️
 
   * すべて問題なければ、node1 で開始すると、node2 からレプリケートされたディレクトリが再同期されます。
-  * 問題が発生した場合は、node2 を停止し、[node1 をプライマリとして強制的に起動します 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。これにより、停止時のローカルに正常なデータで再起動します。
+  * 問題が発生した場合は、node2 を停止し、[node1 をプライマリとして強制的に起動します 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。これにより、停止時のローカルに正常なデータで再起動します。
 
 
-ℹ️ クラスターで何が起こっているかを理解するのに役立つ 🕒**[タイムライン 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** があることに注意してください。
+ℹ️ クラスターで何が起こっているかを理解するのに役立つ 🕒**[タイムライン 🖼️](/images/en/safekit-console-timeline.png)** があることに注意してください。
 
 
-![PRIM サーバーで {{ .Get "app" }} モジュールを停止します](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![PRIM サーバーで {{ .Get "app" }} モジュールを停止します](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. 必要に応じて、スプリットブレインチェッカーを設定します {#16-if-necessary-configure-a-splitbrain-checker}
@@ -280,7 +280,7 @@ VM1 ファイルは `/var/lib/libvirt/images/vm1/` にあると仮定します�
   * 注：複数の IP アドレスをスペースで区切って設定できます。ネットワークが分離されている場合、IP アドレスは 1 つのノードからはアクセス可能で、もう一方のノードからはアクセスできないようにしてください。
 
 
-![{{ .Get "app" }} スプリットブレインパラメータを入力します](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![{{ .Get "app" }} スプリットブレインパラメータを入力します](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. スナップショットの複製 {#17-replicating-snapshots}
@@ -320,7 +320,7 @@ PRIM ノードで作成されたスナップショットは、フェイルオー
         virsh snapshot-list vm1
 
 
-![{{ .Get "app" }} パラメータを入力してください](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![{{ .Get "app" }} パラメータを入力してください](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. サポート {#18-support}
@@ -331,6 +331,6 @@ PRIM ノードで作成されたスナップショットは、フェイルオー
 ℹ️ [サポートに関する詳細はこちら](/ja/resources/safekit-support/)。
 
 
-![サポートのために {{ .Get "app" }} スナップショットを撮る](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![サポートのために {{ .Get "app" }} スナップショットを撮る](/images/en/30-snapshots-mirror.png)
 
 

@@ -7,14 +7,14 @@ lang: "pt-br"
 topics: "O que é um sistema de gestão predial (BMS)?, Por que o software BMS é fundamental?, Principais fornecedores de BMS, SafeKit oferece duas soluções para redundância e alta disponibilidade de um software BMS, SafeKit uma solução reconhecida no mercado de segurança"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Alta disponibilidade para gestão predial (BMS) {#high-availability-for-building-management-bms}
 
-![Alta Disponibilidade e Redundância para Sistemas de Gerenciamento Predial (BMS)](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![Alta Disponibilidade e Redundância para Sistemas de Gerenciamento Predial (BMS)](/images/en/safekit-bms-512-512.jpg)
 
 ##  O que é um sistema de gestão predial (BMS)? {#what-is-a-building-management-system-bms}
 

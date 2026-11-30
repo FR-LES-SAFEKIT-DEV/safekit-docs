@@ -6,7 +6,7 @@ category: "solutions"
 lang: "it"
 topics: "Alta disponibilità K3s semplice: perché scegliere SafeKit invece di MetalLB e Longhorn?, Come funziona il cluster mirror SafeKit con Kubernetes K3s?, Limiti dell’alta disponibilità SafeKit, Confronto: SafeKit e lo stack K3s standard (MetalLB e Longhorn), Guida video: configurare un cluster HA mirror SafeKit, FAQ: come implementa SafeKit un cluster ad alta disponibilità Kubernetes K3s?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Alta disponibilità per Kubernetes K3s con solo due nodi {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![Architettura SafeKit per l’alta disponibilità di K3s a 2 nodi: IP virtuale, replica in tempo reale e failover automatico](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
+![Architettura SafeKit per l’alta disponibilità di K3s a 2 nodi: IP virtuale, replica in tempo reale e failover automatico](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
 
 **Alta disponibilità (HA) shared-nothing per cluster K3s a 2 nodi**
 
@@ -54,7 +54,7 @@ Database di configurazione |  • Ospita l’IP virtuale e la porta MariaDB<br>�
 Questo passo mostra l’architettura di alta disponibilità tra il **server 1 (PRIM)** e il **server 2 (SECOND)**. Entrambi i server eseguono i componenti master e agent di K3s, come indicato nella [tabella dell’architettura](#safekit-k3s-architecture-table).
 
 
-![Replica dei file a livello di byte in un cluster mirror Kubernetes K3s](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replica dei file a livello di byte in un cluster mirror Kubernetes K3s](/images/en/safekit-prim-second-300.png "w:300")
 
 
 L’**IP virtuale (VIP)**, lo **storage persistente NFS** e **MariaDB** sono attivi solo sul server 1 (PRIM). I master K3s di entrambi i nodi leggono lo stato del cluster tramite l’IP virtuale e la porta MariaDB. SafeKit fornisce la [replica sincrona](</it/best-practises/synchronous-replication-vs-asynchronous-replication/>) di MariaDB e dei file NFS persistenti: **nessun dato va perso (RPO=0)** dopo un guasto.
@@ -66,7 +66,7 @@ I master K3s distribuiscono il carico di lavoro su entrambi i nodi (o più) dial
 Quando il **server 1 (PRIM)** si guasta, il **server 2 (SECOND)** subentra automaticamente nella gestione del cluster.
 
 
-![Failover in un cluster mirror Kubernetes K3s](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover in un cluster mirror Kubernetes K3s](/images/en/safekit-stop-alone-300.png "w:300")
 
 
 SafeKit rileva il guasto e sposta immediatamente l’**indirizzo IP virtuale** del cluster sul server 2. Poi avvia i **servizi MariaDB** e **NFS** locali. Grazie alla replica sincrona del passo 1, tutti i database MariaDB e i file dei volumi persistenti (PV) NFS sono già aggiornati sul server 2: nessun dato va perso.
@@ -80,7 +80,7 @@ Mentre il server 1 è fermo, MariaDB e NFS continuano a funzionare sul server 2 
 Il **failback** avviene quando il server 1 si riavvia dopo la risoluzione del problema. SafeKit risincronizza automaticamente i file MariaDB e NFS, e copia solo i dati modificati sul server 2 durante l’interruzione. La reintegrazione **non interrompe il servizio**: il master e l’agent K3s continuano a funzionare sul server 2.
 
 
-![Risincronizzazione automatica e failback in un cluster mirror K3s](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Risincronizzazione automatica e failback in un cluster mirror K3s](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 
 SafeKit adatta il tempo di ripristino al modo in cui il server è stato arrestato:
@@ -94,7 +94,7 @@ SafeKit adatta il tempo di ripristino al modo in cui il server è stato arrestat
 Dopo la reintegrazione, il cluster è di nuovo in **modalità mirror completa**, come al passo 1. L’alta disponibilità è ripristinata: **MariaDB** e **NFS** restano attivi sul server 2, e SafeKit replica in tempo reale tutte le modifiche dei file sul server 1.
 
 
-![Ritorno al funzionamento normale in un cluster mirror Kubernetes K3s](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Ritorno al funzionamento normale in un cluster mirror Kubernetes K3s](/images/en/safekit-second-prim-300.png "w:300")
 
 
 Il **master K3s** e l’**agent K3s** si riavviano automaticamente sul server 1. Lo scheduler di Kubernetes vede di nuovo il server 1 come un nodo sano e può spostarvi dei pod per distribuire il carico su entrambi i server.
@@ -104,7 +104,7 @@ Se l’amministratore vuole che MariaDB e NFS tornino sul server 1 (il suo ruolo
 ### Come configurare un cluster mirror SafeKit? {#safekit-mirror-cluster-configure}
 
 
-![Console web SafeKit: configurazione di un cluster mirror, con reti di heartbeat, IP virtuale e replica delle cartelle in tempo reale](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Console web SafeKit: configurazione di un cluster mirror, con reti di heartbeat, IP virtuale e replica delle cartelle in tempo reale](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 La **console web SafeKit** permette di configurare l’alta disponibilità per le vostre applicazioni critiche. In pochi passaggi si configura un **cluster mirror SafeKit**:
@@ -121,7 +121,7 @@ Il cluster SafeKit include un checker split-brain che gestisce l’isolamento di
 ### Come monitorare un cluster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
 
 
-![Console web SafeKit: monitoraggio in tempo reale di un cluster mirror a 2 nodi negli stati PRIM e SECOND, con replica attiva](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![Console web SafeKit: monitoraggio in tempo reale di un cluster mirror a 2 nodi negli stati PRIM e SECOND, con replica attiva](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 La **console SafeKit** offre una vista unica dell’infrastruttura di alta disponibilità. Gli amministratori vedono lo **stato** del cluster e seguono la sincronizzazione dei dati in tempo reale.

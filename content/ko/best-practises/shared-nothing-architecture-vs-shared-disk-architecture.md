@@ -7,7 +7,7 @@ lang: "ko"
 topics: "고가용성 클러스터를 위한 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처, 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처: 장단점"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 이 글에서는 고가용성 클러스터를 위한 두 가지 아키텍처인 비공유(shared-nothing) 아키텍처와 공유 디스크 아키텍처를 비교하고, 각 아키텍처의 장단점을 설명합니다. 또한 하드웨어 제약 사항, 애플리케이션 데이터 구성에 미치는 영향, 복구 시간 및 구현의 단순성에 대해 다룹니다.
 
 
-![비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 아래 비교표는 공유 디스크 아키텍처와 SafeKit의 차이점을 자세히 설명합니다. 이 소프트웨어 클러스터링 제품은 비공유(shared-nothing) 아키텍처를 구현합니다.

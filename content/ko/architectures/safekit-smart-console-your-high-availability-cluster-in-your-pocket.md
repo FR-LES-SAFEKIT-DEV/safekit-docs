@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Smart Console: 데스크톱 및 모바일에서 직관적이고 오류 없는 고가용성 제공, 목차, SafeKit mirror 클러스터가 웹 콘솔과 어떻게 연동되나요?, SafeKit farm 클러스터가 웹 콘솔과 어떻게 연동되나요?, 웹 콘솔을 통해 여러 모듈과 여러 클러스터를 모니터링하는 방법은 무엇인가요?, 콘솔에서 경고를 모니터링하고 이메일 알림을 관리하는 방법"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ### SafeKit mirror 클러스터를 구성하는 방법은 무엇입니까? {#safekit-mirror-cluster-configure}
 
 
-![SafeKit 웹 콘솔: mirror 클러스터 하트비트 네트워크, 가상 IP 설정 및 실시간 디렉터리 복제를 보여주는 고가용성 구성 대시보드입니다.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit 웹 콘솔: mirror 클러스터 하트비트 네트워크, 가상 IP 설정 및 실시간 디렉터리 복제를 보여주는 고가용성 구성 대시보드입니다.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit 웹 콘솔**은 중요한 애플리케이션의 고가용성을 조율하기 위한 직관적인 인터페이스를 제공합니다. 몇 단계만으로 **SafeKit mirror 클러스터**를 구성하여 비즈니스 연속성을 보장할 수 있습니다:
@@ -49,7 +49,7 @@ SafeKit 클러스터에는 전용 스플릿 브레인 체커 포함되어 있어
 ### SafeKit mirror 클러스터를 모니터링하는 방법은 무엇입니까? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit 웹 콘솔: 2노드 mirror 클러스터의 실시간 모니터링 화면으로, PRIM 및 SECOND 상태와 활성 데이터 복제를 보여줍니다.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit 웹 콘솔: 2노드 mirror 클러스터의 실시간 모니터링 화면으로, PRIM 및 SECOND 상태와 활성 데이터 복제를 보여줍니다.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit 관리 콘솔**은 고가용성 인프라에 대한 통합된 보기를 제공합니다. 관리자는 이를 통해 클러스터의 **운영 상태**를 모니터링하고 데이터 동기화를 실시간으로 추적할 수 있습니다.
@@ -69,7 +69,7 @@ SafeKit 클러스터에는 전용 스플릿 브레인 체커 포함되어 있어
 ### SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터를 구성하는 방법은 무엇입니까? {#safekit-farm-cluster-configuration}
 
 
-![SafeKit 웹 콘솔: 네트워크 부하 분산 및 가상 IP 관리를 위한 farm 클러스터를 구성.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit 웹 콘솔: 네트워크 부하 분산 및 가상 IP 관리를 위한 farm 클러스터를 구성.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 **SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터**는 서비스의 고가용성 및 확장성을 위해 설계되었습니다. 구성은 수신 트래픽을 두 노드에 동시에 분산하는 데 중점을 둡니다:
@@ -84,7 +84,7 @@ SafeKit 클러스터에는 전용 스플릿 브레인 체커 포함되어 있어
 ### SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 모니터링하는 방법은 무엇입니까? {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit 콘솔: 두 노드 모두 UP 상태이며 활성 부하 분산이 적용된 2노드 farm 클러스터 모니터링.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit 콘솔: 두 노드 모두 UP 상태이며 활성 부하 분산이 적용된 2노드 farm 클러스터 모니터링.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 <span class="notranslate farm-term" translate="no">Farm</span> 클러스터를 모니터링하면 인프라의 **액티브-액티브** 특성을 파악할 수 있습니다. 이 특성에서는 모든 노드가 애플리케이션 성능에 기여합니다(이 예시에서는 2개의 노드를 보여주며, 추가 노드로 확장 가능):
@@ -102,7 +102,7 @@ SafeKit 클러스터에는 전용 스플릿 브레인 체커 포함되어 있어
 ### 단일 클러스터 내 다중 모듈 시각화 {#safekit-multi-module}
 
 
-![SafeKit 웹 콘솔: 동일한 2노드 클러스터에 배포된 4개의 Hyper-V 모듈.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit 웹 콘솔: 동일한 2노드 클러스터에 배포된 4개의 Hyper-V 모듈.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 단일 2노드 클러스터에 **여러 모듈**을 배포할 때 SafeKit 웹 콘솔은 각 모듈에 대한 **개별 모니터링 위젯**을 제공합니다. 이는 **SafeKit Hyper-V** 솔루션에 특히 유용합니다. 
@@ -121,7 +121,7 @@ SafeKit 클러스터에는 전용 스플릿 브레인 체커 포함되어 있어
 ### 다중 클러스터 시각화 {#safekit-multi-cluster}
 
 
-![SafeKit 웹 콘솔: 8개 서버에 4개 클러스터를 배포.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit 웹 콘솔: 8개 서버에 4개 클러스터를 배포.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 여러 서버에 걸쳐 **여러 클러스터**를 배포할 때, 여러 브라우저 탭을 사용하여 각 클러스터에 연결하거나 콘솔의 PWA(Progressive Web App) 기능을 활용할 수 있습니다. PWA를 사용하면 브라우저의 탐색 메뉴가 제거되어 화면 공간을 절약하고 데스크톱에서 클러스터 모니터링을 더 잘 정리할 수 있습니다. 

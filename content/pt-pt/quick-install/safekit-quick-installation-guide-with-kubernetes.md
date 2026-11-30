@@ -7,7 +7,7 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Kubernetes, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/Kubernetes, Instalação e configuração da solução SafeKit/Kubernetes em Linux (k3s.safe), Quais são os diferentes cenários em caso de isolamento de rede num cluster?, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ A resposta deve ser semelhante à imagem.
   * Verifique, através das linhas de comando Linux, se K3S está iniciado em ambos os nós (iniciado em `start_prim` e `start_second`) e se MariaDB está iniciado no nó primário (iniciado em `start_prim`).
 
 
-![O cluster Kubernetes foi iniciado na consola web SafeKit](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![O cluster Kubernetes foi iniciado na consola web SafeKit](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. Testes {#7-testing}
@@ -131,30 +131,30 @@ A resposta deve ser semelhante à imagem.
   * E com as linhas de comando no Linux, verifique a redundância dos serviços (parados no nó 1 no script `stop_prim` e iniciados no nó 2 no script `start_prim`). MariaDB e K3S devem ser executados no node2.
 
 
-![Aviso](/wp-content/uploads/2022/07/warning-small.png)
+![Aviso](/images/en/warning-small.png)
 
 
 Se ALONE (verde) não for atingido no node2, analise o motivo com o registo do módulo do nó 2.
 
   * clique no `node2` para exibir o registo do módulo.
-  * [Exemplo de um registo de módulo SQL Server](</wp-content/uploads/2024/03/24-module-log-script.png>) onde o nome do serviço em `start_prim` é inválido. O processo sqlserver.exe é monitorizado, mas como não é iniciado, no final o módulo para.
+  * [Exemplo de um registo de módulo SQL Server](</images/en/24-module-log-script.png>) onde o nome do serviço em `start_prim` é inválido. O processo sqlserver.exe é monitorizado, mas como não é iniciado, no final o módulo para.
 
 
-![Aviso](/wp-content/uploads/2022/07/warning-small.png)
+![Aviso](/images/en/warning-small.png)
 
 
 Se tudo estiver bem, inicie o node1, que irá ressincronizar os diretórios replicados do node2.
 
-Se as coisas correrem mal, pare node2 e [force o arranque](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>) do node1 como primário, que será reiniciado com os seus dados localmente íntegros no momento da paragem.
+Se as coisas correrem mal, pare node2 e [force o arranque](</images/en/10-monitoring-mirror-stop-stop-prim.png>) do node1 como primário, que será reiniciado com os seus dados localmente íntegros no momento da paragem.
 
 
-![Nota](/wp-content/uploads/2022/07/note.png)
+![Nota](/images/en/note.png)
 
 
 🛠️ [Mais informações sobre os testes no Guia do Utilizador.](</pt-pt/resources/safekit-user-guide-82/#tests>)
 
 
-![Parar o módulo no servidor PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Parar o módulo no servidor PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. Experimente o cluster com uma aplicação Kubernetes, como o WordPress {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ O comando anterior do Helm deverá descarregar a imagem do WordPress do `registr
   * Para obter suporte, faça 2 `Snapshots` SafeKit (2 ficheiros .zip), uma para cada nó.
 
 
-![Nota](/wp-content/uploads/2022/07/note.png)
+![Nota](/images/en/note.png)
 
 
 🛠️ [Resolução de problemas no Guia do Utilizador.](</pt-pt/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![Tire as capturas de ecrã para obter suporte](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Tire as capturas de ecrã para obter suporte](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. Se necessário, configure um checker split-brain {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ O comando anterior do Helm deverá descarregar a imagem do WordPress do `registr
   * `arg="witness IP"` é um argumento para o ping. Altere este valor para o IP da testemunha (um elemento robusto, normalmente um router).
 
 
-![Introduza os parâmetros](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![Introduza os parâmetros](/images/en/05-module-mirror-edit-config.png)
 
 
 

@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Bedrijfscontinuïteit in een gedistribueerde onderneming"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Een gedistribueerde onderneming draait dezelfde bedrijfskritische applicaties in vele vestigingen. Met SafeKit is het implementeren van tientallen identieke clusters eenvoudig.
 
 
-![bedrijfscontinuïteitssoftware in een gedistribueerde onderneming](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![bedrijfscontinuïteitssoftware in een gedistribueerde onderneming](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Hoe implementeer je bedrijfscontinuïteitssoftware zonder specifieke IT-vaardigheden? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

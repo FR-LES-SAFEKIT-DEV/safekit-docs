@@ -7,7 +7,7 @@ lang: "it"
 topics: "Quali sono le architetture ad alta disponibilità e le best practice?, Tabelle comparative sulle architetture ad alta disponibilità e sulle best practice"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Questo articolo esplora le diverse architetture ad alta disponibilità e le best practice, illustrando i pro e i contro di ciascuna architettura.
 
 
-![Architetture ad alta disponibilità e best practice](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![Architetture ad alta disponibilità e best practice](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 Le seguenti tabelle comparative illustrano in dettaglio l’architettura e le best practice di SafeKit, un software ad alta disponibilità.

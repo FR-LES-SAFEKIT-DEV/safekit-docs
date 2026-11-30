@@ -6,7 +6,7 @@ category: "architectures"
 lang: "en"
 topics: "High availability and scalability of critical web and database applications with the SafeKit clustering software"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -17,7 +17,7 @@ schemaType: "TechArticle"
 ### Load balancing, mirroring and failover {#load-balancing-mirroring-and-failover}
 
 
-![SafeKit clustering with load balancing and mirroring](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit clustering with load balancing and mirroring](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### Example with the SafeKit clustering software {#example-with-the-safekit-clustering-software}

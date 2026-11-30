@@ -6,7 +6,7 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity in a distributed enterprise"
 hashpart: "business-continuity-in-a-distributed-enterprise"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -19,7 +19,7 @@ schemaType: "Article"
 A distributed enterprise runs the same critical applications in many branch offices. With SafeKit, deploying dozens of identical clusters is simple.
 
 
-![business continuity software in a distributed enterprise](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![business continuity software in a distributed enterprise](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### How to deploy business continuity software without specific IT skills? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

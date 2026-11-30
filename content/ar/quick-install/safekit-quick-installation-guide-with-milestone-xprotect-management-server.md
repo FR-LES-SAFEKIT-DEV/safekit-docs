@@ -7,7 +7,7 @@ lang: "ar"
 topics: "دليل التثبيت السريع Milestone XProtect عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Milestone XProtect, تثبيت حل SafeKit/Milestone XProtect على Windows (milestone.safe), إعداد حل SafeKit/Milestone XProtect خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ schemaType: "TechArticle"
   * إزالة من ماكرو الخدمات: MSSQLServer، وخادم إدارة Milestone XProtect، وخادم سجل Milestone XProtect،
   * إزالة تكرار مجلدات بيانات SQL وسجلاتها،
   * إزالة مدقق العمليات على sqlservr.exe،
-  * أثناء التكوين خطوة بخطوة، [سجّل](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) خادم الأحداث بعنوان IP الظاهري **لمجموعة الإدارة** (أو قم بتثبيت خادم الأحداث من مدير التنزيل وقم بتعيين عنوان IP الظاهري **لمجموعة الإدارة** أثناء التثبيت)،
-  * في عميل إدارة Milestone، قم بتعيين خادم الأحداث باستخدام عنوان IP الظاهري **لمجموعة الأحداث** في [الخدمات المسجلة](</wp-content/uploads/2022/07/milestone-url-vip.png>).
+  * أثناء التكوين خطوة بخطوة، [سجّل](</images/en/milestone-management-server-register-2020.png>) خادم الأحداث بعنوان IP الظاهري **لمجموعة الإدارة** (أو قم بتثبيت خادم الأحداث من مدير التنزيل وقم بتعيين عنوان IP الظاهري **لمجموعة الإدارة** أثناء التثبيت)،
+  * في عميل إدارة Milestone، قم بتعيين خادم الأحداث باستخدام عنوان IP الظاهري **لمجموعة الأحداث** في [الخدمات المسجلة](</images/en/milestone-url-vip.png>).
 
 
 ### ℹ️ تكرار المسجل {#ℹ-recorder-redundancy}

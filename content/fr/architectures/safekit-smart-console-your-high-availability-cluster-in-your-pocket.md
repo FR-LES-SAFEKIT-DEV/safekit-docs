@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Smart Console : haute disponibilité intuitive et sans erreur sur ordinateur et mobile, Table des matières, Comment un cluster mirror SafeKit fonctionne-t-il avec la console web ?, Comment fonctionne un cluster farm SafeKit avec la console web ?, Comment surveiller plusieurs modules et plusieurs clusters via la console web ?, Comment surveiller les alertes dans la console et gérer les notifications par e-mail ?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ Que vous soyez à votre bureau ou en déplacement, le tableau de bord compatible
 ### Comment configurer un cluster mirror SafeKit ? {#safekit-mirror-cluster-configure}
 
 
-![Console Web SafeKit : tableau de bord de configuration de la haute disponibilité affichant les réseaux heartbeat, la configuration de l’IP virtuelle et la réplication du répertoire en temps réel pour un cluster mirror.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Console Web SafeKit : tableau de bord de configuration de la haute disponibilité affichant les réseaux heartbeat, la configuration de l’IP virtuelle et la réplication du répertoire en temps réel pour un cluster mirror.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 La **console Web SafeKit** fournit une interface intuitive pour orchestrer la haute disponibilité de vos applications critiques. En quelques étapes seulement, vous pouvez configurer un **cluster mirror SafeKit** pour assurer la continuité d’activité :
@@ -49,7 +49,7 @@ Le cluster SafeKit inclut un checker split-brain dédié pour résoudre les prob
 ### Comment surveiller un cluster mirror SafeKit ? {#safekit-mirror-cluster-monitoring}
 
 
-![Console Web SafeKit : surveillance en temps réel d’un cluster mirror 2 nœuds affichant les états PRIM et SECOND avec réplication active des données.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![Console Web SafeKit : surveillance en temps réel d’un cluster mirror 2 nœuds affichant les états PRIM et SECOND avec réplication active des données.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 La **console de gestion SafeKit** offre une vue unifiée de votre infrastructure de haute disponibilité. Elle permet aux administrateurs de surveiller l’**état opérationnel** du cluster et de suivre la synchronisation des données en temps réel.
@@ -69,7 +69,7 @@ Au-delà des simples icônes d’état, l’interface fournit **une orchestratio
 ### Comment configurer un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit ? {#safekit-farm-cluster-configuration}
 
 
-![Console Web SafeKit : configuration cluster farm pour l’équilibrage de charge réseau et la gestion des adresses IP virtuelles.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![Console Web SafeKit : configuration cluster farm pour l’équilibrage de charge réseau et la gestion des adresses IP virtuelles.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 Le **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** est conçu pour une haute disponibilité et une grande évolutivité des services. La configuration est axée sur la distribution du trafic entrant sur les deux nœuds simultanément :
@@ -84,7 +84,7 @@ Le **cluster <span class="notranslate farm-term" translate="no">farm</span> Safe
 ### Comment surveiller un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit ? {#safekit-farm-cluster-monitoring}
 
 
-![Console SafeKit : Surveillance d’un cluster farm à 2 nœuds montrant les deux nœuds à l’état UP avec un équilibrage de charge actif.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![Console SafeKit : Surveillance d’un cluster farm à 2 nœuds montrant les deux nœuds à l’état UP avec un équilibrage de charge actif.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 La surveillance d’un cluster <span class="notranslate farm-term" translate="no">farm</span> fournit une visibilité sur la nature **active-active** de l’infrastructure, où tous les nœuds contribuent aux performances de l’application (2 nœuds dans cet exemple ; évolutif vers des nœuds supplémentaires) :
@@ -102,7 +102,7 @@ Au-delà des simples icônes d’état, l’interface fournit une gestion des n�
 ### Visualisation multi-module au sein d’un même cluster {#safekit-multi-module}
 
 
-![Console Web SafeKit : 4 modules Hyper-V déployés sur le même cluster à 2 nœuds.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![Console Web SafeKit : 4 modules Hyper-V déployés sur le même cluster à 2 nœuds.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 Lors du déploiement de **plusieurs modules** sur un seul cluster à 2 nœuds, la console Web SafeKit fournit **des widgets de surveillance individuels** pour chaque module. Ceci est particulièrement utile pour les solutions **SafeKit Hyper-V**. 
@@ -121,7 +121,7 @@ Cette visibilité granulaire vous assure de conserver un contrôle total et une 
 ### Visualisation multi-cluster {#safekit-multi-cluster}
 
 
-![Console Web SafeKit : 4 clusters déployés sur 8 serveurs.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![Console Web SafeKit : 4 clusters déployés sur 8 serveurs.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 Lorsque vous déployez **plusieurs clusters** sur plusieurs serveurs, vous pouvez soit utiliser plusieurs onglets de navigateur pour vous connecter à chaque cluster, soit utiliser la fonctionnalité PWA (Progressive Web App) de la console. En utilisant la PWA, vous supprimez les menus de navigation du navigateur, ce qui permet de gagner de l’espace à l’écran pour mieux organiser la surveillance des clusters sur votre bureau. 

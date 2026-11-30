@@ -6,14 +6,14 @@ category: "use-cases"
 lang: "en"
 topics: "What is an electronic access control system (EACS)?, Why is EACS software critical?, Main EACS vendors, SafeKit brings two solutions for redundancy and high availability of a EACS software, SafeKit a recognized solution on the security market"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # High availability for access control (EACS) {#high-availability-for-access-control-eacs}
 
-![High Availability and Redundancy for Electronic Access Control Software (EACS)](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![High Availability and Redundancy for Electronic Access Control Software (EACS)](/images/en/safekit-eacs-512-512.jpg)
 
 ##  What is an electronic access control system (EACS)? {#what-is-an-electronic-access-control-system-eacs}
 

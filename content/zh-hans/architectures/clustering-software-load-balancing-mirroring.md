@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "使用 SafeKit 集群软件，实现关键 Web 和数据库应用程序的高可用性和可扩展性"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### 负载均衡、镜像和故障转移 {#load-balancing-mirroring-and-failover}
 
 
-![SafeKit 集群，支持负载均衡和镜像](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit 集群，支持负载均衡和镜像](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### SafeKit 集群软件示例 {#example-with-the-safekit-clustering-software}

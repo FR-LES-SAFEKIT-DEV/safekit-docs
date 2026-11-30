@@ -7,13 +7,13 @@ lang: "nl"
 topics: "De OEM-usecase voor hoge beschikbaarheid"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM-hoge beschikbaarheid: integreer SafeKit in uw software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM Hoge beschikbaarheid: SafeKit Clustering in uw software integreren](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![OEM Hoge beschikbaarheid: SafeKit Clustering in uw software integreren](/images/en/safekit-for-oem-512-512.jpg)
 
 ## De OEM-usecase voor hoge beschikbaarheid {#the-oem-high-availability-use-case}
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 SafeKit is niet afhankelijk van specifieke hardware. Het werkt met elke fysieke of virtuele server.
 
 
-![Applicatieclusteringsoftware met SafeKit](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![Applicatieclusteringsoftware met SafeKit](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### Eenvoudige en kosteneffectieve software voor applicatieclustering voor softwareleveranciers {#simple-and-economical-application-clustering-software-for-a-software-publisher}

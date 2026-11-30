@@ -24,7 +24,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
 ℹ️ Um die Webkonsole zu sichern, siehe 🛠️ [11. Sichern des SafeKit Webdienstes](/de/resources/safekit-user-guide-82/#https) im Benutzerhandbuch.
 
 
-![SafeKit Webkonsole für den {{ .Get "app" }} Cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit Webkonsole für den {{ .Get "app" }} Cluster](/images/en/01-login-large.png)
 
 
 ### 2. Knotenadressen konfigurieren {#2-configure-node-addresses}
@@ -41,7 +41,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
 ℹ️ Klicken Sie auf `Advanced configuration`, um die Datei `cluster.xml` anzuzeigen. Die Konsole füllt diese Datei aus und stellt sie auf beiden Knoten bereit.
 
 
-![Knotenadressen für den {{ .Get "app" }} Cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Knotenadressen für den {{ .Get "app" }} Cluster](/images/en/02-cluster-edit.png)
 
 
 ### 3. Modul auswählen {#3-select-a-module}
@@ -54,7 +54,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
 ℹ️ Wenn Sie während der Installation eine Moduldatei `xxx.safe` hinzugefügt haben, sucht die Konsole im Verzeichnis `Application_Modules/generic/` auf `node1` danach.
 
 
-![Modul für die {{ .Get "app" }} auswählen](/wp-content/uploads/2024/03/04-module-new.png)
+![Modul für die {{ .Get "app" }} auswählen](/images/en/04-module-new.png)
 
 
 ### 4. Modul konfigurieren {#4-configure-the-module}
@@ -79,7 +79,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
 ℹ️ Wenn Sie die Konfiguration anwenden, setzt SafeKit den Starttyp Windows Dienstes auf `Manual`. Dienste werden mit dem Modul gestartet, nicht beim Systemstart. SafeKit verhindert auch, dass diese Dienste beim Systemstart unter Linux gestartet werden.
 
 
-![Moduleinstellungen für die {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Moduleinstellungen für die {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Skripte bearbeiten (optional) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
   * Das Skript `start_both.ps1` überprüft auch jeden Dienst. Es stoppt das Modul, wenn ein Dienst nicht gestartet werden kann.
 
 
-![Skripte für das {{ .Get "app" }} Modul neu starten](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Skripte für das {{ .Get "app" }} Modul neu starten](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Kommunikationsverschlüsselung (optional) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
   * Lassen Sie die Kommunikationsverschlüsselung zwischen den Knoten aktiviert.
 
 
-![Kommunikationsverschlüsselung für das {{ .Get "app" }} Modul](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Kommunikationsverschlüsselung für das {{ .Get "app" }} Modul](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Speichern und anwenden {#7-save-and-apply}
@@ -107,7 +107,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
   * Klicken Sie auf `Save and apply`, um die Konfiguration und die Skripte auf beiden Knoten bereitzustellen.
 
 
-![Konfigurationsbereitstellung für das {{ .Get "app" }} Modul](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Konfigurationsbereitstellung für das {{ .Get "app" }} Modul](/images/en/08-module-save-1.png)
 
 
 ### 8. Konfigurationsergebnis prüfen {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
   * Wenn ein Knoten ❌ `Failure` anzeigt, erweitern Sie sein ▼ Panel und lesen Sie die Nachrichten. Verwenden Sie die SafeKit AI 🤖 wenn Sie Hilfe benötigen.
 
 
-![Konfigurationsergebnis für das {{ .Get "app" }} Modul](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Konfigurationsergebnis für das {{ .Get "app" }} Modul](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Starten Sie den <span class="notranslate farm-term" translate="no">Farm</span>-Cluster auf Knoten 1 und Knoten 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@ Sie können die Konsole auch von einer Workstation außerhalb des Clusters aus �
   * Öffnen Sie das ⋯-Menü und wählen Sie `Start` auf beiden Knoten aus, wie in der Abbildung gezeigt.
 
 
-![Starten Sie den {{ .Get "app" }} Cluster auf beiden Knoten](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Starten Sie den {{ .Get "app" }} Cluster auf beiden Knoten](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Warten Sie, bis beide Knoten `UP` (grün) sind {#10-wait-until-both-nodes-are-up-green}
 
 <p>Beide Knoten müssen den Status <code>UP</code> (grün) erreichen. Das bedeutet, dass das Skript <code>start_both</code> auf beiden Knoten ausgeführt wurde.</p>
 
-<p> ⚠️ Wenn ein Knoten nicht <code>UP</code> (grün) erreicht oder wenn die Anwendung nicht startet, überprüfen Sie das <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">Modulprotokoll 🖼️</a>. </p>
+<p> ⚠️ Wenn ein Knoten nicht <code>UP</code> (grün) erreicht oder wenn die Anwendung nicht startet, überprüfen Sie das <a href="/images/en/37-module-log-farm-script.png">Modulprotokoll 🖼️</a>. </p>
 
   * Klicken Sie auf das 🔍 Symbol für `node1` oder `node2`, um das Modulprotokoll zu öffnen. Suchen Sie nach Fehlern, z. B. einer Prüfung, die das Modul gestoppt hat.
   * Klicken Sie im Protokoll auf `start_both`. Die Skriptausgabe wird rechts angezeigt. Suchen Sie nach Fehlern beim Starten des Dienstes.
   * Nutzen Sie die SafeKit AI 🤖 für Hilfe bei Protokollnachrichten.
 
 
-ℹ️ Verwenden Sie die 🕒 **[Zeitleiste 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** um die Abfolge der Ereignisse im Cluster zu verstehen.
+ℹ️ Verwenden Sie die 🕒 **[Zeitleiste 🖼️](/images/en/safekit-console-timeline.png)** um die Abfolge der Ereignisse im Cluster zu verstehen.
 
 
-![Beide Knoten des {{ .Get "app" }} Clusters werden ausgeführt](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Beide Knoten des {{ .Get "app" }} Clusters werden ausgeführt](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Tests {#11-testing}
 
 SafeKit enthält einen integrierten Mosaik. Siehe [Testen der virtuellen IP-Adresse für Lastausgleich in einem SafeKit-Farm-Cluster](/de/best-practises/test-load-balancing-vip-farm/).
 
-![Testen Sie die virtuelle IP-Adresse der {{ .Get "app" }} mit dem Mosaik](/wp-content/uploads/2024/03/appli-19.png)
+![Testen Sie die virtuelle IP-Adresse der {{ .Get "app" }} mit dem Mosaik](/images/en/appli-19-2024.png)
 
 ℹ️ Weitere Informationen und Videos finden Sie im [SafeKit Online-Training](/de/resources/safekit-on-line-training/).
 
@@ -161,4 +161,4 @@ SafeKit enthält einen integrierten Mosaik. Siehe [Testen der virtuellen IP-Adre
 ℹ️ Weitere Informationen finden Sie [im SafeKit-Support](/de/resources/safekit-support/).
 
 
-![Unterstützung von Snapshots für den {{ .Get "app" }} Cluster](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Unterstützung von Snapshots für den {{ .Get "app" }} Cluster](/images/en/32-snapshots-network-load-balancing-cluster.png)

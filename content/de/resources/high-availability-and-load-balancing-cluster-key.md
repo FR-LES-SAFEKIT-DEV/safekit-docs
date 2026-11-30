@@ -6,7 +6,7 @@ category: "resources"
 lang: "de"
 topics: "Erhalten Sie per E-Mail einen kostenlosen SafeKit-Lizenzschlüssel für einen Monat unter Windows oder Linux"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 

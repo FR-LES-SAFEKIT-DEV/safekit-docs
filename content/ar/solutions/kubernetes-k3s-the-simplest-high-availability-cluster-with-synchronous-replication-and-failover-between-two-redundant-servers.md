@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ar"
 topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, حدود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # التوافر العالي لـ Kubernetes K3s بعقدتين فقط {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![بنية SafeKit للتوافر العالي لـ K3s بعقدتين: IP افتراضي، نسخ في الوقت الفعلي وتجاوز فشل تلقائي](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
+![بنية SafeKit للتوافر العالي لـ K3s بعقدتين: IP افتراضي، نسخ في الوقت الفعلي وتجاوز فشل تلقائي](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
 
 **توافر عالٍ (HA) بدون مشاركة لمجموعات K3s من عقدتين**
 
@@ -54,7 +54,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 توضح هذه الخطوة بنية التوافر العالي بين **الخادم 1 (PRIM)** و**الخادم 2 (SECOND)**. يشغّل الخادمان مكونات K3s master وagent، كما هو موضح في [جدول البنية](#safekit-k3s-architecture-table).
 
 
-![نسخ الملفات على مستوى البايت في مجموعة mirror لـ Kubernetes K3s](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![نسخ الملفات على مستوى البايت في مجموعة mirror لـ Kubernetes K3s](/images/en/safekit-prim-second-300.png "w:300")
 
 
 يكون **IP الافتراضي (VIP)** و**التخزين الدائم NFS** و**MariaDB** نشطة فقط على الخادم 1 (PRIM). تقرأ K3s master على العقدتين حالة المجموعة عبر IP الافتراضي ومنفذ MariaDB. يوفر SafeKit [النسخ المتزامن](</ar/best-practises/synchronous-replication-vs-asynchronous-replication/>) لـ MariaDB ولملفات NFS الدائمة: **لا تُفقد أي بيانات (RPO=0)** بعد حدوث عطل.
@@ -66,7 +66,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 عندما يتعطل **الخادم 1 (PRIM)**، يتولى **الخادم 2 (SECOND)** إدارة المجموعة تلقائيًا.
 
 
-![تجاوز الفشل في مجموعة mirror لـ Kubernetes K3s](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![تجاوز الفشل في مجموعة mirror لـ Kubernetes K3s](/images/en/safekit-stop-alone-300.png "w:300")
 
 
 يكتشف SafeKit العطل وينقل فورًا **عنوان IP الافتراضي** للمجموعة إلى الخادم 2. ثم يبدأ **MariaDB** و**خدمات NFS** المحلية. وبفضل النسخ المتزامن في الخطوة 1، تكون جميع قواعد بيانات MariaDB وملفات وحدات التخزين الدائمة (PV) في NFS محدّثة بالفعل على الخادم 2: لا تُفقد أي بيانات.
@@ -80,7 +80,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 يحدث **الاسترجاع (failback)** عندما يُعاد تشغيل الخادم 1 بعد إصلاح المشكلة. يعيد SafeKit تلقائيًا مزامنة ملفات MariaDB وNFS، وينسخ فقط البيانات التي تغيرت على الخادم 2 أثناء التوقف. لا تؤدي إعادة الدمج إلى **انقطاع الخدمة**: يستمر K3s master وagent في العمل على الخادم 2.
 
 
-![إعادة المزامنة التلقائية والاسترجاع في مجموعة mirror لـ K3s](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![إعادة المزامنة التلقائية والاسترجاع في مجموعة mirror لـ K3s](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 
 يكيّف SafeKit وقت الاستعادة حسب طريقة توقف الخادم:
@@ -94,7 +94,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 بعد إعادة الدمج، تعود المجموعة إلى **وضع النسخ المتطابق الكامل**، كما في الخطوة 1. ويُستعاد التوافر العالي: يبقى **MariaDB** و**NFS** نشطين على الخادم 2، وينسخ SafeKit جميع تغييرات الملفات إلى الخادم 1 في الوقت الفعلي.
 
 
-![العودة إلى التشغيل العادي في مجموعة mirror لـ Kubernetes K3s](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![العودة إلى التشغيل العادي في مجموعة mirror لـ Kubernetes K3s](/images/en/safekit-second-prim-300.png "w:300")
 
 
 يُعاد تشغيل **K3s master** و**K3s agent** تلقائيًا على الخادم 1. يرى مجدول Kubernetes الخادم 1 عقدة سليمة من جديد، ويمكنه إعادة نقل pods لتوزيع الحمل على الخادمين.
@@ -104,7 +104,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ### كيف تُعدّ مجموعة mirror من SafeKit؟ {#safekit-mirror-cluster-configure}
 
 
-![وحدة تحكم الويب في SafeKit: إعداد مجموعة mirror مع شبكات نبضات heartbeat وIP الافتراضي ونسخ المجلدات في الوقت الفعلي](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![وحدة تحكم الويب في SafeKit: إعداد مجموعة mirror مع شبكات نبضات heartbeat وIP الافتراضي ونسخ المجلدات في الوقت الفعلي](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 تتيح لك **وحدة تحكم الويب في SafeKit** إعداد التوافر العالي لتطبيقاتك الحرجة. في بضع خطوات، تُعدّ **مجموعة mirror من SafeKit**:
@@ -121,7 +121,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ### كيف تراقب مجموعة mirror من SafeKit؟ {#safekit-mirror-cluster-monitoring}
 
 
-![وحدة تحكم الويب في SafeKit: مراقبة مجموعة mirror من عقدتين في الوقت الفعلي، بحالتي PRIM وSECOND مع نسخ نشط](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![وحدة تحكم الويب في SafeKit: مراقبة مجموعة mirror من عقدتين في الوقت الفعلي، بحالتي PRIM وSECOND مع نسخ نشط](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 توفر **وحدة تحكم SafeKit** عرضًا موحدًا للبنية التحتية للتوافر العالي. يرى المسؤولون **حالة** المجموعة ويتابعون مزامنة البيانات في الوقت الفعلي.

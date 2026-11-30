@@ -7,13 +7,13 @@ lang: "it"
 topics: "Elevator pitch di 30 secondi per SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Article"
 ---
 
 # Software di alta disponibilità per Windows e Linux {#high-availability-software-for-windows-and-linux}
 
-![Software per l’alta disponibilità: clustering Windows e Linux con SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png)
+![Software per l’alta disponibilità: clustering Windows e Linux con SafeKit](/images/en/safekit-icon-512x512-1.png)
 
 ## Elevator pitch di 30 secondi per SafeKit {#30-seconds-elevator-pitch-for-safekit}
 

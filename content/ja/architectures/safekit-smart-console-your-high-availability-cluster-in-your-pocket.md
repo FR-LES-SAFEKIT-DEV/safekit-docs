@@ -7,7 +7,7 @@ lang: "ja"
 topics: "Smart Console：デスクトップとモバイルで直感的かつエラーのない高可用性を実現, 目次, SafeKit mirror クラスターはウェブコンソールとどのように連携しますか？, SafeKit farm クラスターは、ウェブコンソールとどのように連携しますか？, Web コンソールで複数のモジュールと複数のクラスターを監視するにはどうすればよいですか？, コンソールでアラートを監視し、メール通知を管理する方法"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ### SafeKit mirror クラスターを構成する方法 {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web Console:ハートビートネットワーク、仮想 IP 設定、mirror クラスターのリアルタイムディレクトリレプリケーションを表示する高可用性構成ダッシュボード。](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web Console:ハートビートネットワーク、仮想 IP 設定、mirror クラスターのリアルタイムディレクトリレプリケーションを表示する高可用性構成ダッシュボード。](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit ウェブコンソールは**、重要なアプリケーションの高可用性をオーケストレーションするための直感的なインターフェースを提供します。数ステップで **SafeKit mirror クラスター**を構成し、事業継続性を確保できます：
@@ -49,7 +49,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### SafeKit mirror クラスターを監視する方法 {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web Console: 2 ノード mirror クラスターのリアルタイム監視。PRIM および SECOND 状態とアクティブデータレプリケーションが表示されます。](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web Console: 2 ノード mirror クラスターのリアルタイム監視。PRIM および SECOND 状態とアクティブデータレプリケーションが表示されます。](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit 管理コンソールは**、高可用性インフラストラクチャの統合ビューを提供します。これにより、管理者はクラスターの**動作状態**を監視し、データ同期をリアルタイムで追跡できます。
@@ -69,7 +69,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを構成する方法 {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console:ネットワーク負荷分散と仮想 IP 管理のための farm クラスター構成。](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console:ネットワーク負荷分散と仮想 IP 管理のための farm クラスター構成。](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 **SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター**は、サービスの高可用性とスケーラビリティを考慮して設計されています。この構成では、両方のノードに同時に着信トラフィックを分散することに重点を置いています：
@@ -84,7 +84,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを監視する方法 {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit Console: 2 ノード farm クラスターを監視。両方のノードが UP 状態で、アクティブな負荷分散が行われていることを示しています。](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit Console: 2 ノード farm クラスターを監視。両方のノードが UP 状態で、アクティブな負荷分散が行われていることを示しています。](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 <span class="notranslate farm-term" translate="no">Farm</span> クラスターを監視すると、インフラストラクチャの**アクティブ/アクティブな**性質を可視化できます。この性質では、すべてのノードがアプリケーションのパフォーマンスに貢献します（この例では 2 つのノードを示していますが、追加のノードに拡張可能です）：
@@ -102,7 +102,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### 単一クラスター内でのマルチモジュール可視化 {#safekit-multi-module}
 
 
-![SafeKit Web Console: 同じ 2 ノードクラスターに 4 つの Hyper-V モジュールをデプロイ。](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web Console: 同じ 2 ノードクラスターに 4 つの Hyper-V モジュールをデプロイ。](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 単一の 2 ノードクラスターに**複数のモジュールを**デプロイする場合、SafeKit Web コンソールは各モジュールに**個別の監視ウィジェット**を提供します。これは、**SafeKit Hyper-V** ソリューションにとって特に価値があります。 
@@ -121,7 +121,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### マルチクラスターの可視化 {#safekit-multi-cluster}
 
 
-![SafeKit Web Console: 8 台のサーバーに 4 つのクラスターをデプロイ。](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit Web Console: 8 台のサーバーに 4 つのクラスターをデプロイ。](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 複数のサーバーに**複数のクラスターを**デプロイする場合、複数のブラウザータブを使用して各クラスターに接続するか、コンソールの PWA（プログレッシブ Web アプリ）機能を利用できます。PWA を使用すると、ブラウザのナビゲーションメニューが削除され、画面スペースが節約され、デスクトップ上のクラスター監視をより適切に整理できます。 

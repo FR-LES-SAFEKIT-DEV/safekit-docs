@@ -7,7 +7,7 @@ lang: "ko"
 topics: "분산형 기업의 비즈니스 연속성"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 분산 기업은 여러 지사에서 동일한 중요 애플리케이션을 실행합니다. SafeKit을 사용하면 수십 개의 동일한 클러스터를 간단하게 배포할 수 있습니다.
 
 
-![분산된 기업 환경에서의 비즈니스 연속성 소프트웨어](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![분산된 기업 환경에서의 비즈니스 연속성 소프트웨어](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### 특별한 IT 기술 없이 비즈니스 연속성 소프트웨어를 배포하는 방법은 무엇인가요? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

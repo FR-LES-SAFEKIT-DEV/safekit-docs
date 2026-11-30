@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "快速总结：RPO 与 RTO, 目录, 如何计算高可用性和业务连续性解决方案的 RPO 和 RTO？, 如何确定备份和灾难恢复解决方案的 RPO 和 RTO？, SafeKit mirror 集群如何实现零 RPO 和低 RTO？, 对于带有负载均衡的 SafeKit farm 集群 RTO 基准是什么？, 对比表：RTO 与 RPO, 高可用性实践：零数据丢失和近乎零停机的实时演示, 常见问题：优化业务连续性的 RPO 和 RTO"
 hashpart: "article-summary, table-of-contents, calculate-rpo-rto-high-availability, calculate-rpo-rto-backup-solution, rpo-rto-safekit-mirror-cluster, rpo-rto-safekit-farm-cluster, rpo-vs-rto-comparison, safekit-rpo-rto-video-demos, faq-rpo-rto"
 translation: "translate_md 2026-11-20.9 | glossaire 2026-11-20.24 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg"
+image: "/images/en/rto-rpo-5-1024-en-2.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**。实现**零 RPO** 意味着没有数据丢失，这可以通过同步数据镜像来实现。通过 SafeKit 等自动化故障转移软件可以实现**近乎零的 RTO**，该软件可在几秒或几分钟内检测到故障并在辅助节点上重新启动应用程序。"}, {"question": "RPO 和 RTO 哪个更重要？", "answer": "两者没有哪个更重要，它们扮演着不同的角色。**RPO（恢复点目标）** 侧重于数据丢失——您可以承受的数据丢失量。**恢复时间目标 (RTO)** 关注停机时间，即您必须多快恢复在线。对于任务关键型应用，两者都必须最小化。"}, {"question": "使用 SafeKit 时，应用级高可用性和虚拟机级高可用性在 RPO 和 RTO 方面有何不同？", "answer": "虽然两者都通过同步复制确保 **RPO 为 0**，但它们的恢复时间不同：\r\n\r\n  * **应用程序级别：** 更快的 RTO（约 1 分钟），因为只需在已运行的操作系统上重新启动应用程序服务。它还可以检测到特定的软件/进程崩溃。\r\n  * **VM 级别：** RTO 较高，因为整个虚拟机必须在辅助主机上重新启动。虽然与应用程序无关，但它缺乏对应用程序进程本身的精细监控。"}, {"question": "就 RTO 而言，高可用性（HA）和备份解决方案之间有什么区别？", "answer": "高可用性 (HA) 通常提供更低的 RTO（几秒到几分钟），因为它会自动处理本地故障。使用备份解决方案的灾难恢复 (DR) 通常具有更高的 RTO（几小时到几天），因为它涉及在重大灾难后恢复地理位置遥远的数据和服务的站点。"}, {"question": "如何在远程站点之间实现最佳 RPO 和 RTO？", "answer": "要在远程站点实现**零 RPO** 和**近零 RTO**，需要**同步复制**和**扩展 LAN（扩展 VLAN）** 的组合：\r\n\r\n  * **扩展 LAN/扩展 VLAN：** 通过将同一子网（第 2 层）扩展到两个数据中心，您可以将应用程序从站点 A 移动到站点 B，而无需更改其 IP 地址，从而避免复杂的 DNS 更新。\r\n  * **SafeKit 解决方案：** SafeKit 通过提供在站点之间浮动**的软件定义虚拟 IP (VIP)** 来利用这一点。它使用免费 ARP (GARP) 将流量即时重定向到辅助站点。\r\n\r\n\r\n这可实现 **RPO = 0**（实时镜像）和**最小 RTO**（在大约 1 分钟内故障转移），无需人工干预。"}, {"question": "为什么将高可用性和备份结合起来对于优化 RPO 和 RTO 至关重要？", "answer": "将高可用性 (HA) 与备份解决方案相结合是实现兼顾两者的恢复策略的唯一方法。虽然它们经常一起讨论，但它们解决了 RPO/RTO 等式中的不同部分：\r\n\r\n  * **高可用性（通过 SafeKit）：** 在硬件或软件故障期间，实现近乎零的 RTO 和零 RPO。通过使用实时同步复制，辅助服务器始终保持最新状态。如果主服务器发生故障，服务将立即在辅助服务器上重新启动，且不会丢失数据。\r\n  * **备份解决方案：** 备份可防止数据完整性问题（如勒索软件或意外删除）。由于 HA 会即时复制更改，因此它会“忠实地”将病毒或已删除的数据库记录复制到备用服务器。备份允许您“回到”损坏发生之前的时间点。\r\n  * **混合方法：** 为了实现最大的弹性，组织使用 **3 节点混合架构**。这包括一个具有同步复制的 2 节点本地集群，用于即时高可用性，以及用于灾难恢复的第三个远程副本（异步）。这种分层防御可确保您拥有一个用于即时恢复的“实时”副本和一个用于数据安全的“历史”副本。"}]
 ---
@@ -22,7 +22,7 @@ schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**
   * **SafeKit：** 通过同步复制和自动故障转移，提供 **0 的 RPO**（无数据丢失）和**低的 RTO**（快速重启）。
 
 
-![RPO（恢复点目标）和 RTO（恢复时间目标）的比较图表，说明 SafeKit 如何实现零数据丢失和快速应用程序重启。](/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg "w:512")
+![RPO（恢复点目标）和 RTO（恢复时间目标）的比较图表，说明 SafeKit 如何实现零数据丢失和快速应用程序重启。](/images/en/rto-rpo-5-1024-en-2.jpg "w:512")
 
 **RPO 与 RTO：比较 SafeKit 中的数据丢失和恢复时间**
 
@@ -49,7 +49,7 @@ schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**
 **高可用性 (HA)** 是一种技术架构，旨在确保系统在指定的时间百分比（例如 99.99%）内保持运行和可访问。
 
 
-![SafeKit 高可用性软件徽标，代表同步复制和故障转移](/wp-content/uploads/2026/01/safekit-icon-512x512-1.png "w:128")
+![SafeKit 高可用性软件徽标，代表同步复制和故障转移](/images/en/safekit-icon-512x512-1.png "w:128")
 
 
 为实现**业务连续性计划**中定义的 RPO 和 RTO 目标，高可用性通常通过两种主要架构来实现：
@@ -85,7 +85,7 @@ schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**
 **备份解决方案**是一种数据保护策略，旨在将数据的周期性副本创建到辅助存储设备或云端。与高可用性不同，备份侧重于**长期数据保留**以及从数据损坏或站点范围的灾难中恢复。
 
 
-![备份解决方案图标，代表用于长期数据保留的备份架构](/wp-content/uploads/2026/01/backup-icon.png "w:128")
+![备份解决方案图标，代表用于长期数据保留的备份架构](/images/en/backup-icon.png "w:128")
 
 
 为满足**灾难恢复计划**中定义的 RPO 和 RTO 目标，备份通常通过两种主要方法实现：
@@ -121,7 +121,7 @@ schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**
 **SafeKit mirror 集群**是一种基于软件的高可用性解决方案，它实现了无共享架构。与需要昂贵 SAN 的传统集群不同，SafeKit 使用两台标准服务器的本地资源来创建高度弹性的环境。
 
 
-![SafeKit mirror 集群架构显示主节点和辅助节点之间实时字节级文件复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror 集群架构显示主节点和辅助节点之间实时字节级文件复制](/images/en/safekit-prim-second-300.png "w:300")
 
 
 为确保您的**业务连续性计划**中的正常运行时间和数据保护达到最大值，SafeKit mirror 集群通过两种集成机制运行：
@@ -160,7 +160,7 @@ schemaFaq: [{"question": "RPO 和 RTO 可以为零吗？", "answer": "**是的**
 **SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群**是一种基于软件的高可用性解决方案，专为需要**可扩展性**和**冗余**的无状态应用程序（如 Web 服务器）而设计。与专注于数据复制的 mirror 集群不同，<span class="notranslate farm-term" translate="no">farm</span> 集群将传入流量分配到多个活动节点。
 
 
-![SafeKit farm 集群架构演示无状态应用程序的网络负载均衡和故障转移](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit farm 集群架构演示无状态应用程序的网络负载均衡和故障转移](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 为了在高流量环境下保持**业务连续性**，SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群通过两种核心机制运行：

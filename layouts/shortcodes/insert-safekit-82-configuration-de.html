@@ -26,7 +26,7 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Um die Webkonsole zu sichern, siehe 🛠️ [11. Sichern des SafeKit Webdienstes](/de/resources/safekit-user-guide-82/#https) im Benutzerhandbuch.
 
 
-![Starten Sie die SafeKit Webkonsole, um den {{ .Get "app" }} Cluster zu konfigurieren](/wp-content/uploads/2024/03/01-login-large.png)
+![Starten Sie die SafeKit Webkonsole, um den {{ .Get "app" }} Cluster zu konfigurieren](/images/en/01-login-large.png)
 
 
 ### 2. Knotenadressen konfigurieren {#2-configure-node-addresses}
@@ -42,7 +42,7 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Wenn Sie auf `Advanced configuration` klicken, wird die Datei `cluster.xml` angezeigt. Diese Datei wird automatisch von der Konsole ausgefüllt und auf den Knoten bereitgestellt.
 
 
-![Geben Sie die Knoten des {{ .Get "app" }} Clusters ein](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Geben Sie die Knoten des {{ .Get "app" }} Clusters ein](/images/en/02-cluster-edit.png)
 
 
 ### 3. Modul auswählen {#3-select-a-module}
@@ -55,13 +55,13 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Die Konsole sucht nach `xxx.safe` im Verzeichnis `Application_Modules/generic/` auf dem Verbindungsknoten (`node1`), wenn Sie dort während der Installation ein Modul platziert haben.
 
 
-![Modul für die {{ .Get "app" }} auswählen](/wp-content/uploads/2024/03/04-module-new.png)
+![Modul für die {{ .Get "app" }} auswählen](/images/en/04-module-new.png)
 
 
 ### 4. Modul konfigurieren {#4-configure-the-module}
 
   * Wählen Sie unter `Module startup at boot` einen automatischen Start des Moduls beim Booten ohne Verzögerung.
-  * Geben Sie unter `Macros`/`SERVICES` die Dienstnamen Ihrer Anwendung in der Startreihenfolge durch Kommas getrennt ein. Siehe diesen Screenshot für ein visuelles Beispiel der [Milestone XProtect-Dienste 🖼️](/wp-content/uploads/2025/05/milestone-services.png).
+  * Geben Sie unter `Macros`/`SERVICES` die Dienstnamen Ihrer Anwendung in der Startreihenfolge durch Kommas getrennt ein. Siehe diesen Screenshot für ein visuelles Beispiel der [Milestone XProtect-Dienste 🖼️](/images/en/milestone-services.png).
   * In `Heartbeat networks` sollten Sie ein einzelnes Heartbeat-Netzwerk haben, auf dem die Replikation durchgeführt wird. Wenn Sie in Schritt 2 ein privates LAN hinzugefügt haben, können Sie zwei Heartbeats mit dem Replikationsfluss im privaten LAN konfigurieren.
   * Geben Sie unter `Virtual IP addresses` eine virtuelle IP-Adresse ein. Eine virtuelle IP-Adresse ist eine Standard-IP-Adresse im selben IP-Netzwerk (dasselbe Subnetz) wie die IP-Adressen beider Knoten.  
 Anwendungsklienten müssen mit der virtuellen IP-Adresse (oder dem mit der virtuellen IP-Adresse verknüpften DNS-Namen) konfiguriert werden.  
@@ -69,7 +69,7 @@ Die virtuelle IP-Adresse wird im Fehlerfall automatisch umgeschaltet.
   * Legen Sie unter `Replicated directories` die Pfade der zu replizierenden Verzeichnisse fest. Stellen Sie sicher, dass sie auf beiden Knoten vorhanden sind und die Anwendungsdaten enthalten.  
 Daten- und Protokollreplikation sind für eine Datenbank unerlässlich.  
 Sie können bei Bedarf zusätzliche replizierte Verzeichnisse erstellen.  
-Sehen Sie sich diesen Screenshot für ein visuelles Beispiel der [Milestone XProtect SQL-Replikation an 🖼️](/wp-content/uploads/2025/05/milestone-replication.png).
+Sehen Sie sich diesen Screenshot für ein visuelles Beispiel der [Milestone XProtect SQL-Replikation an 🖼️](/images/en/milestone-replication.png).
   * In `Checkers` können Sie bei Bedarf Checkers konfigurieren, z. B. Prozessüberwachung, benutzerdefinierte Checkers, TCP, Ping oder Split-Brain-Checkers.  
 Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezeigt wird, wird er im Fehlerfall mit einer Neustartaktion überwacht. Die Konfiguration eines falschen Prozessnamens führt dazu, dass das Modul direkt nach dem Start beendet wird.
 
@@ -81,7 +81,7 @@ Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezei
 ℹ️ Wenn Sie die SafeKit-Konfiguration anwenden, wird der `startup type` der Dienste in Windows-Diensten automatisch auf `Manual` gesetzt. Dies stellt sicher, dass die Dienste nicht automatisch starten, wenn das System hochfährt, sondern erst gestartet werden, wenn das Modul selbst gestartet wird (dasselbe gilt unter Linux).
 
 
-![{{ .Get "app" }} Modul-Einstellungen aufrufen](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![{{ .Get "app" }} Modul-Einstellungen aufrufen](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. Skripte bearbeiten (optional) {#5-edit-scripts-optional}
@@ -92,7 +92,7 @@ Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezei
   * Zusätzlich überprüft `start_prim.ps1` den Start jedes Dienstes und stoppt das Modul, wenn ein Dienst nicht korrekt gestartet werden kann.
 
 
-![{{ .Get "app" }} Modul-Einstellungen aufrufen](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![{{ .Get "app" }} Modul-Einstellungen aufrufen](/images/en/28-module-edit-script.png)
 
 
 ### 6. Kommunikationsverschlüsselung (optional) {#6-communication-encryption-optional}
@@ -100,7 +100,7 @@ Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezei
   * Verschlüsselung der Kommunikation zwischen den Knoten beibehalten.
 
 
-![Kommunikationsverschlüsselung des {{ .Get "app" }} Moduls](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Kommunikationsverschlüsselung des {{ .Get "app" }} Moduls](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Speichern und anwenden {#7-save-and-apply}
@@ -108,7 +108,7 @@ Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezei
   * `Save and apply` die Konfiguration und die Skripte auf beiden Knoten an.
 
 
-![{{ .Get "app" }} Modulkonfiguration speichern und anwenden](/wp-content/uploads/2025/05/08-module-save-1.png)
+![{{ .Get "app" }} Modulkonfiguration speichern und anwenden](/images/en/08-module-save-1.png)
 
 
 ### 8. Erfolgreiche Konfiguration überprüfen {#8-verify-successful-configuration}
@@ -120,7 +120,7 @@ Wenn beispielsweise ein Prozessname unter `Monitored processes/services` angezei
 ⚠️ Unter Linux kann in diesem Schritt ein Fehler auftreten, wenn die replizierten Verzeichnisse Einhängepunkte sind. 🛠️ [Siehe SK-0030, um das Problem zu lösen](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf).
 
 
-![Überprüfen Sie den Erfolg der {{ .Get "app" }}-Modulkonfiguration](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Überprüfen Sie den Erfolg der {{ .Get "app" }}-Modulkonfiguration](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Starten Sie den Knoten mit aktuellen Daten {#9-start-the-node-with-up-to-date-data}
@@ -137,7 +137,7 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
 ⚠️ Verwenden Sie `Start` für nachfolgende Starts: SafeKit behält den aktuellsten Server bei. Starten `As primary` ist ein spezieller Startvorgang beim ersten Mal oder bei außergewöhnlichen Vorgängen.
 
 
-![Starten Sie den {{ .Get "app" }} Knoten mit den aktuellen Daten als primären Knoten](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Starten Sie den {{ .Get "app" }} Knoten mit den aktuellen Daten als primären Knoten](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. Warten Sie, bis der Übergang zu ALONE (grün) erfolgt {#10-wait-for-the-transition-to-alone-green}
@@ -145,17 +145,17 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
   * Knoten 1 sollte den ALONE Status (grün) erreichen, was bedeutet, dass die virtuelle IP-Adresse festgelegt wurde und das `start_prim` Skript auf Knoten 1 ausgeführt wurde.
 
 
-⚠️ Wenn ALONE (grün) nicht erreicht wird oder die Anwendung nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) von Knoten 1.
+⚠️ Wenn ALONE (grün) nicht erreicht wird oder die Anwendung nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/images/en/24-module-log-script.png) von Knoten 1.
 
   * Klicken Sie auf das 🔍 **Protokollsymbol** von `node1`, um das Modulprotokoll zu öffnen und nach Fehlermeldungen zu suchen, z. B. wenn ein Prüfer einen Fehler erkennt und das Modul stoppt.
   * Klicken Sie im Protokoll auf `start_prim`: Die Ausgabemeldungen des Skripts werden rechts angezeigt und Fehler können erkannt werden, z. B. wenn ein Dienst falsch gestartet wurde.
   * Nutzen Sie die SafeKit AI 🤖 für Unterstützung bei Protokollnachrichten.
 
 
-⚠️ Wenn sich der Cluster im Zustand `WAIT (red) not uptodate, STOP (red) not uptodate`, stoppen Sie den WAIT Knoten und [erzwingen Sie seinen Start als primär 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Wenn sich der Cluster im Zustand `WAIT (red) not uptodate, STOP (red) not uptodate`, stoppen Sie den WAIT Knoten und [erzwingen Sie seinen Start als primär 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Der erste {{ .Get "app" }} Knoten startet als primärer Knoten und wird ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Der erste {{ .Get "app" }} Knoten startet als primärer Knoten und wird ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. Startknoten 2 {#11-start-node-2}
@@ -167,10 +167,10 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
 ℹ️ Knoten 2 bleibt im SECOND (orangen) Zustand, während die replizierten Verzeichnisse resynchronisiert werden (Kopie von Knoten 1 auf Knoten 2).
 
   * Dies kann je nach Größe der in replizierten Verzeichnissen zu resynchronisierenden Dateien und der Netzwerkbandbreite einige Zeit dauern.
-  * Um den Fortschritt der Kopie zu sehen, siehe das [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) und die [Replikationsressourcen 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) von Knoten 2. Verwenden Sie SafeKit AI 🤖 für Unterstützung bei Protokollmeldungen.
+  * Um den Fortschritt der Kopie zu sehen, siehe das [Modulprotokoll 🖼️](/images/en/27-module-log-reintegration.png) und die [Replikationsressourcen 🖼️](/images/en/26-replication-resources-reintegration.png) von Knoten 2. Verwenden Sie SafeKit AI 🤖 für Unterstützung bei Protokollmeldungen.
 
 
-![Starten Sie den {{ .Get "app" }} Knoten 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Starten Sie den {{ .Get "app" }} Knoten 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 12. Überprüfen Sie, ob der Cluster betriebsbereit ist {#12-verify-that-the-cluster-is-operational}
@@ -183,7 +183,7 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
 ⚠️ Komponenten, die Clients von {{ .Get "app" }} Diensten sind, müssen mit der virtuellen IP-Adresse konfiguriert werden. Die Konfiguration kann mit einem DNS-Namen erfolgen (wenn ein DNS-Name erstellt und der virtuellen IP-Adresse zugeordnet wurde).
 
 
-![Der {{ .Get "app" }} Knoten 2 ist SECOND (grün)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Der {{ .Get "app" }} Knoten 2 ist SECOND (grün)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 13. Tests {#13-testing}
@@ -193,7 +193,7 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
   * Überprüfen Sie mit Microsoft Management Console (MMC) unter Windows oder mit Befehlszeilen unter Linux das Failover der {{ .Get "app" }}-Dienste (gestoppt auf Knoten 1 im `stop_prim`-Skript und gestartet auf Knoten 2 im `start_prim`-Skript).
 
 
-⚠️ Wenn ALONE (grün) auf node2 nicht erreicht wird oder die Anwendung nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) von Knoten 2.
+⚠️ Wenn ALONE (grün) auf node2 nicht erreicht wird oder die Anwendung nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/images/en/38-module-log-script-second.png) von Knoten 2.
 
   * Klicken Sie auf das 🔍 **Protokollsymbol** von `node2`, um das Modulprotokoll zu öffnen und nach Fehlermeldungen zu suchen, z. B. wenn ein Prüfer einen Fehler erkennt und das Modul stoppt.
   * Klicken Sie im Protokoll auf `start_prim`: Die Ausgabemeldungen des Skripts werden rechts angezeigt und Fehler können erkannt werden, z. B. wenn ein Dienst falsch gestartet wurde.
@@ -203,13 +203,13 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
 ⚠️ 
 
   * Wenn alles in Ordnung ist, starten Sie einen Start auf node1, wodurch die replizierten Verzeichnisse von node2 erneut synchronisiert werden.
-  * Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie, dass Knoten 1 als primärer Knoten startet 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png). Dieser wird dann mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet.
+  * Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie, dass Knoten 1 als primärer Knoten startet 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png). Dieser wird dann mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet.
 
 
 ℹ️ Weitere Details sowie Videos finden Sie im [SafeKit Online-Training](/de/resources/safekit-on-line-training/).
 
 
-![Stoppen Sie das {{ .Get "app" }} Modul auf dem PRIM-Server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stoppen Sie das {{ .Get "app" }} Modul auf dem PRIM-Server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 14. Unterstützung {#14-support}
@@ -220,6 +220,6 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
 ℹ️ [Weitere Informationen zum Support finden Sie hier](/de/resources/safekit-support/).
 
 
-![Machen Sie {{ .Get "app" }} Snapshots zur Unterstützung](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Machen Sie {{ .Get "app" }} Snapshots zur Unterstützung](/images/en/30-snapshots-mirror.png)
 
 

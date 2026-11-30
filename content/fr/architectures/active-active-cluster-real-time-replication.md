@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Comment fonctionne un cluster actif-actif avec réplication en temps réel ?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Deux serveurs exécutent des applications et se sauvegardent mutuellement. C’est ce qu’on appelle le basculement mutuel : chaque serveur est la sauvegarde de l’autre serveur. Chaque application utilise ses propres répertoires de fichiers répliqués.
 
 
-![Cluster actif-actif SafeKit avec réplication en temps réel](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![Cluster actif-actif SafeKit avec réplication en temps réel](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Si un serveur tombe en panne dans un cluster actif-actif, toutes les applications s’exécutent sur le serveur restant. Lorsque le serveur défaillant redémarre, chaque application retourne à son serveur principal par défaut.

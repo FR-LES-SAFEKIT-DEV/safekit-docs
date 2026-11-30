@@ -8,7 +8,7 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "기술 개요, 설치, SafeKit 웹 콘솔, 테스트, mirror 모듈 관리, farm 모듈 관리, 문제 해결, SafeKit 지원, 명령줄 인터페이스, 고급 관리 및 설정, SafeKit 웹 서비스 보안, SafeKit 클러스터 구성을 위한 cluster.xml, 애플리케이션 모듈 구성을 위한 userconfig.xml, 애플리케이션 모듈 구성을 위한 스크립트, 애플리케이션 모듈 구성 예제, 클라우드의 SafeKit 클러스터, 타사 소프트웨어"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 ---
 
 # SafeKit 8.2 사용자 가이드 {#safekit-82-user-guide}

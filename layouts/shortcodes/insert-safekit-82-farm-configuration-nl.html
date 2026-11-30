@@ -24,7 +24,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
 ℹ️ Raadpleeg 🛠️ [11. De SafeKit-webservice beveiligen](/nl/resources/safekit-user-guide-82/#https) in de gebruikershandleiding om de webconsole te beveiligen.
 
 
-![SafeKit webconsole voor het {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit webconsole voor het {{ .Get "app" }} cluster](/images/en/01-login-large.png)
 
 
 ### 2. Knoopp Adressen configureren {#2-configure-node-addresses}
@@ -41,7 +41,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
 ℹ️ Klik op `Advanced configuration` om het bestand `cluster.xml` te bekijken. De console vult dit bestand in en implementeert het op beide knooppunten.
 
 
-![Knooppuntadressen voor het {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Knooppuntadressen voor het {{ .Get "app" }} cluster](/images/en/02-cluster-edit.png)
 
 
 ### 3. Selecteer een module {#3-select-a-module}
@@ -54,7 +54,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
 ℹ️ Als u tijdens de installatie een modulebestand `xxx.safe` hebt toegevoegd, zoekt de console ernaar in de map `Application_Modules/generic/` op `node1`.
 
 
-![Kies de module voor {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Kies de module voor {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. De module configureren {#4-configure-the-module}
@@ -79,7 +79,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
 ℹ️ Wanneer u de configuratie toepast, stelt SafeKit het opstarttype van de Windows service in op `Manual`. Services starten met de module, niet bij het opstarten van het systeem. SafeKit voorkomt ook dat deze services bij het opstarten van het systeem op Linux starten.
 
 
-![Module-instellingen voor de {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Module-instellingen voor de {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Scripts bewerken (optioneel) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
   * Het script `start_both.ps1` controleert ook elke service. Het stopt de module als een service niet kan worden gestart.
 
 
-![Scripts opnieuw starten voor de {{ .Get "app" }} module](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Scripts opnieuw starten voor de {{ .Get "app" }} module](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Communicatieversleuteling (optioneel) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
   * Houd de communicatieversleuteling tussen knooppunten ingeschakeld.
 
 
-![Communicatieversleuteling voor de {{ .Get "app" }} module](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Communicatieversleuteling voor de {{ .Get "app" }} module](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Opslaan en toepassen {#7-save-and-apply}
@@ -107,7 +107,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
   * Klik op `Save and apply` om de configuratie en scripts op beide knooppunten te implementeren.
 
 
-![Configuratiedekking voor de {{ .Get "app" }} module](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Configuratiedekking voor de {{ .Get "app" }} module](/images/en/08-module-save-1.png)
 
 
 ### 8. Controleer het configuratieresultaat {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
   * Als een knooppunt ❌ `Failure` weergeeft, vouw dan het ▼ paneel uit en lees de berichten. Gebruik de SafeKit AI 🤖 als u hulp nodig heeft.
 
 
-![Configuratieresultaat voor de {{ .Get "app" }} module](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Configuratieresultaat voor de {{ .Get "app" }} module](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Start het <span class="notranslate farm-term" translate="no">farm</span>-cluster op knooppunt 1 en knooppunt 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@ U kunt de console ook openen vanaf een werkstation buiten het cluster.
   * Open het ⋯-menu en selecteer `Start` op beide knooppunten, zoals weergegeven in de afbeelding.
 
 
-![Start het {{ .Get "app" }} cluster op beide knooppunten](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Start het {{ .Get "app" }} cluster op beide knooppunten](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Wacht tot beide knooppunten `UP` (groen) zijn {#10-wait-until-both-nodes-are-up-green}
 
 <p>Beide knooppunten moeten de status <code>UP</code> (groen) bereiken. Dit betekent dat het script <code>start_both</code> op beide knooppunten is uitgevoerd.</p>
 
-<p> ⚠️ Als een node niet <code>UP</code> (groen) bereikt, of als de applicatie niet start, controleer dan het <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">modulelogboek 🖼️</a>. </p>
+<p> ⚠️ Als een node niet <code>UP</code> (groen) bereikt, of als de applicatie niet start, controleer dan het <a href="/images/en/37-module-log-farm-script.png">modulelogboek 🖼️</a>. </p>
 
   * Klik op het 🔍 pictogram voor `node1` of `node2` om het modullogboek te openen. Zoek naar fouten, zoals een controle die de module heeft gestopt.
   * Klik in het logboek `start_both`. De scriptuitvoer verschijnt aan de rechterkant. Controleer of er fouten zijn opgetreden bij het opstarten van de service.
   * Gebruik de SafeKit AI 🤖 voor hulp bij logberichten.
 
 
-ℹ️ Gebruik de 🕒 **[tijdlijn 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** om de volgorde van de gebeurtenissen in het cluster te begrijpen.
+ℹ️ Gebruik de 🕒 **[tijdlijn 🖼️](/images/en/safekit-console-timeline.png)** om de volgorde van de gebeurtenissen in het cluster te begrijpen.
 
 
-![Beide knooppunten van het {{ .Get "app" }} cluster worden uitgevoerd](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Beide knooppunten van het {{ .Get "app" }} cluster worden uitgevoerd](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Testen {#11-testing}
 
 SafeKit bevat een ingebouwde mozaïek. Zie [De virtuele IP-brug van de load balancing testen in een SafeKit farm-cluster](/nl/best-practises/test-load-balancing-vip-farm/).
 
-![Test het virtuele IP-adres van {{ .Get "app" }} met de mozaïek](/wp-content/uploads/2024/03/appli-19.png)
+![Test het virtuele IP-adres van {{ .Get "app" }} met de mozaïek](/images/en/appli-19-2024.png)
 
 ℹ️ Raadpleeg de [online training SafeKit](/nl/resources/safekit-on-line-training/) voor meer details en video's.
 
@@ -161,4 +161,4 @@ SafeKit bevat een ingebouwde mozaïek. Zie [De virtuele IP-brug van de load bala
 ℹ️ Zie [SafeKit Support](/nl/resources/safekit-support/) voor meer informatie.
 
 
-![Ondersteuning voor momentopnamen voor het {{ .Get "app" }} cluster](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Ondersteuning voor momentopnamen voor het {{ .Get "app" }} cluster](/images/en/32-snapshots-network-load-balancing-cluster.png)

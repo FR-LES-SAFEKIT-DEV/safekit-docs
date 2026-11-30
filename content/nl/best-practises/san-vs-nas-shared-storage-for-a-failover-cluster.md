@@ -7,7 +7,7 @@ lang: "nl"
 topics: "SAN- of NAS-gedeelde opslag: wat is eenvoudiger voor een failovercluster?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  SAN gedeelde opslag of NAS iSCSI-gedeelde opslag voor een failovercluster {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![SAN gedeelde opslag of NAS iSCSI-gedeelde opslag voor een failovercluster](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![SAN gedeelde opslag of NAS iSCSI-gedeelde opslag voor een failovercluster](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Verschillende elementen maken deze architectuur complex om te implementeren:
@@ -32,7 +32,7 @@ Verschillende elementen maken deze architectuur complex om te implementeren:
 ###  Gedeelde NAS SMB-opslag of gedeelde NAS NFS-opslag voor een failovercluster {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![Gedeelde NAS SMB-opslag of gedeelde NAS NFS-opslag voor een failovercluster](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![Gedeelde NAS SMB-opslag of gedeelde NAS NFS-opslag voor een failovercluster](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Verschillende elementen maken deze architectuur eenvoudig te implementeren:
@@ -46,7 +46,7 @@ Verschillende elementen maken deze architectuur eenvoudig te implementeren:
 ###  Realtime replicatie en failover met Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Realtime replicatie en failover met SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Realtime replicatie en failover met SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit heeft deze problemen niet. Met SafeKit is gedeelde opslag voor replicatie en failover niet vereist.

@@ -8,7 +8,7 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Panoramica, Prima di iniziare, Modifiche principali, Restrizioni e problemi noti, Istruzioni per la migrazione"
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 ---
 
 # Note di rilascio di SafeKit 8.2 {#safekit-82-release-notes}

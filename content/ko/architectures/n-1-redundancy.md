@@ -7,7 +7,7 @@ lang: "ko"
 topics: "N개 서버에서 1개 서버로의 데이터 복제 및 애플리케이션 장애 조치를 통한 고가용성"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-300-3.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### N-1 이중화 {#n-1-redundancy}
 
 
-![SafeKit을 사용한 N-1 이중화 클러스터](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit을 사용한 N-1 이중화 클러스터](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 ### N-1 이중화는 어떻게 작동하나요? {#how-the-n-1-redundancy-works}

@@ -6,7 +6,7 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity and disaster recovery software"
 hashpart: "business-continuity-and-disaster-recovery-software"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -17,7 +17,7 @@ schemaType: "Article"
 ### Reasons to choose the SafeKit software for business continuity and disaster recovery {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![Simple business continuity and disaster recovery software with SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Simple business continuity and disaster recovery software with SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 The configuration is the same whether you deploy a SafeKit cluster in one server room or across two remote server rooms. The only requirement is an extended LAN or a stretched VLAN between the remote sites.

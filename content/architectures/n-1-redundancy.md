@@ -6,7 +6,7 @@ category: "architectures"
 lang: "en"
 topics: "High availability with data replication and application failover from N servers to 1"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
-image: "/wp-content/uploads/2023/02/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-300-3.png"
 schemaType: "TechArticle"
 ---
 
@@ -17,7 +17,7 @@ schemaType: "TechArticle"
 ### N-1 redundancy {#n-1-redundancy}
 
 
-![N-1 redundancy cluster with SafeKit](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![N-1 redundancy cluster with SafeKit](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 ### How Does N-1 Redundancy Work? {#how-the-n-1-redundancy-works}

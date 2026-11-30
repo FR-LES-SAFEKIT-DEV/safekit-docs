@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ja"
 topics: "シンプルな K3s 高可用性：MetalLB と Longhorn ではなく SafeKit を選ぶ理由、Kubernetes K3s で SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SafeKit と標準の K3s スタック（MetalLB と Longhorn）、ビデオガイド：SafeKit mirror HA クラスターの構成、FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # わずか 2 ノードで実現する Kubernetes K3s の高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![2 ノード K3s 高可用性のための SafeKit アーキテクチャ：仮想 IP、リアルタイムレプリケーション、自動フェイルオーバー](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
+![2 ノード K3s 高可用性のための SafeKit アーキテクチャ：仮想 IP、リアルタイムレプリケーション、自動フェイルオーバー](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
 
 **2 ノード K3s クラスター向けのシェアードナッシング高可用性（HA）**
 
@@ -54,7 +54,7 @@ NFS ストレージと PV |  • 仮想 IP と NFS ポートをホスト<br>• 
 このステップは、**サーバー 1（PRIM）** と**サーバー 2（SECOND）** の間の高可用性アーキテクチャを示しています。[アーキテクチャの表](#safekit-k3s-architecture-table)のとおり、両方のサーバーで K3s のマスターとエージェントのコンポーネントが動作します。
 
 
-![Kubernetes K3s mirror クラスターにおけるバイトレベルのファイルレプリケーション](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Kubernetes K3s mirror クラスターにおけるバイトレベルのファイルレプリケーション](/images/en/safekit-prim-second-300.png "w:300")
 
 
 **仮想 IP（VIP）**、**NFS 永続ストレージ**、**MariaDB** は、サーバー 1（PRIM）でのみ稼働します。両方のノードの K3s マスターは、仮想 IP と MariaDB ポートを通じてクラスターの状態を読み取ります。SafeKit は、MariaDB と NFS 永続ファイルの[同期レプリケーション](</ja/best-practises/synchronous-replication-vs-asynchronous-replication/>)を行います。障害が発生しても**データは失われません（RPO=0）**。
@@ -66,7 +66,7 @@ K3s マスターは、K3s エージェントと直接通信して、ワークロ
 **サーバー 1（PRIM）** に障害が発生すると、**サーバー 2（SECOND）** が自動的にクラスターを引き継ぎます。
 
 
-![Kubernetes K3s mirror クラスターにおけるフェイルオーバー](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Kubernetes K3s mirror クラスターにおけるフェイルオーバー](/images/en/safekit-stop-alone-300.png "w:300")
 
 
 SafeKit は障害を検出し、クラスターの**仮想 IP アドレス**をすぐにサーバー 2 へ移動します。続いて、ローカルの **MariaDB** と **NFS サービス**を起動します。ステップ 1 の同期レプリケーションにより、すべての MariaDB データベースと NFS 永続ボリューム（PV）のファイルは、サーバー 2 上ですでに最新の状態です。データは失われません。
@@ -80,7 +80,7 @@ SafeKit は障害を検出し、クラスターの**仮想 IP アドレス**を�
 **フェイルバック**は、問題を解決した後にサーバー 1 が再起動すると行われます。SafeKit は MariaDB と NFS のファイルを自動的に再同期し、停止中にサーバー 2 で変更されたデータだけをコピーします。再統合の間も**サービスは中断されません**。K3s のマスターとエージェントはサーバー 2 で動作を続けます。
 
 
-![K3s mirror クラスターにおける自動再同期とフェイルバック](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![K3s mirror クラスターにおける自動再同期とフェイルバック](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 
 SafeKit は、サーバーの停止のしかたに応じて復旧時間を調整します。
@@ -94,7 +94,7 @@ SafeKit は、サーバーの停止のしかたに応じて復旧時間を調整
 再統合の後、クラスターはステップ 1 と同じように再び**完全なミラーモード**になります。高可用性が回復します。**MariaDB** と **NFS** はサーバー 2 で稼働を続け、SafeKit はすべてのファイルの変更をリアルタイムでサーバー 1 へレプリケートします。
 
 
-![Kubernetes K3s mirror クラスターにおける通常運用への復帰](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Kubernetes K3s mirror クラスターにおける通常運用への復帰](/images/en/safekit-second-prim-300.png "w:300")
 
 
 **K3s マスター**と **K3s エージェント**は、サーバー 1 で自動的に再起動します。Kubernetes スケジューラーはサーバー 1 を再び正常なノードと認識し、Pod を戻して両方のサーバーに負荷を分散できます。
@@ -104,7 +104,7 @@ MariaDB と NFS を再びサーバー 1（本来の PRIM の役割）で実行�
 ### SafeKit mirror クラスターを構成するには？ {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web コンソール：ハートビートネットワーク、仮想 IP、フォルダーのリアルタイムレプリケーションを備えた mirror クラスターの構成](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web コンソール：ハートビートネットワーク、仮想 IP、フォルダーのリアルタイムレプリケーションを備えた mirror クラスターの構成](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit Web コンソール**を使えば、重要なアプリケーションの高可用性を設定できます。わずかな手順で **SafeKit mirror クラスター**を構成できます。
@@ -121,7 +121,7 @@ SafeKit クラスターには、スプリットブレインチェッカーが含
 ### SafeKit mirror クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web コンソール：PRIM と SECOND の状態と、有効なレプリケーションを表示した 2 ノード mirror クラスターのリアルタイム監視](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web コンソール：PRIM と SECOND の状態と、有効なレプリケーションを表示した 2 ノード mirror クラスターのリアルタイム監視](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit コンソール**では、高可用性インフラストラクチャを 1 つの画面で確認できます。管理者は、クラスターの**状態**を確認し、データの同期をリアルタイムで追跡できます。

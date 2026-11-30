@@ -7,7 +7,7 @@ lang: "es"
 topics: "Smart Console: alta disponibilidad intuitiva y sin errores en ordenadores de sobremesa y dispositivos móviles, Índice, ¿Cómo funciona un clúster mirror SafeKit con la consola web?, ¿Cómo funciona un clúster farm SafeKit con la consola web?, ¿Cómo supervisar varios módulos y varios clústeres a través de la consola web?, ¿Cómo supervisar las alertas en la consola y gestionar las notificaciones por correo electrónico?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ Ya sea que esté en su escritorio o en movimiento, el panel de control compatibl
 ### ¿Cómo configurar un clúster mirror SafeKit? {#safekit-mirror-cluster-configure}
 
 
-![Consola web SafeKit: Panel de configuración de alta disponibilidad que muestra las redes heartbeat, la configuración de IP virtual y la replicación de directorios en tiempo real para un clúster mirror.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Consola web SafeKit: Panel de configuración de alta disponibilidad que muestra las redes heartbeat, la configuración de IP virtual y la replicación de directorios en tiempo real para un clúster mirror.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 La **consola web SafeKit** proporciona una interfaz intuitiva para organizar la alta disponibilidad de sus aplicaciones críticas. En solo unos pocos pasos, puede configurar un **clúster mirror SafeKit** para garantizar la continuidad del negocio:
@@ -49,7 +49,7 @@ El clúster SafeKit incluye un checker split-brain dedicado para resolver proble
 ### ¿Cómo supervisar un clúster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
 
 
-![Consola web SafeKit: supervisión en tiempo real de un clúster mirror de 2 nodos que muestra los estados PRIM y SECOND con replicación de datos activa.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![Consola web SafeKit: supervisión en tiempo real de un clúster mirror de 2 nodos que muestra los estados PRIM y SECOND con replicación de datos activa.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 La **consola de administración SafeKit** ofrece una vista unificada de su infraestructura de alta disponibilidad. Permite a los administradores supervisar el **estado operativo** del clúster y realizar un seguimiento de la sincronización de datos en tiempo real.
@@ -69,7 +69,7 @@ Más allá de los simples iconos de estado, la interfaz proporciona **una orques
 ### ¿Cómo configurar un clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit? {#safekit-farm-cluster-configuration}
 
 
-![Consola web SafeKit: configuración clúster farm para el equilibrio de carga de red y la gestión de IP virtuales.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![Consola web SafeKit: configuración clúster farm para el equilibrio de carga de red y la gestión de IP virtuales.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 El **clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** está diseñado para ofrecer alta disponibilidad y escalabilidad de los servicios. La configuración se centra en distribuir el tráfico entrante entre ambos nodos simultáneamente:
@@ -84,7 +84,7 @@ El **clúster <span class="notranslate farm-term" translate="no">farm</span> Saf
 ### ¿Cómo supervisar un clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit? {#safekit-farm-cluster-monitoring}
 
 
-![Consola SafeKit: Supervisión de un clúster farm de dos nodos que muestra ambos nodos en estado UP con equilibrio de carga activo.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![Consola SafeKit: Supervisión de un clúster farm de dos nodos que muestra ambos nodos en estado UP con equilibrio de carga activo.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 La supervisión de un clúster <span class="notranslate farm-term" translate="no">farm</span> proporciona visibilidad sobre la naturaleza **activa-activa** de la infraestructura, donde todos los nodos contribuyen al rendimiento de la aplicación (mostrando 2 nodos en este ejemplo; escalable a nodos adicionales):
@@ -102,7 +102,7 @@ Más allá de los simples iconos de estado, la interfaz proporciona la gestión 
 ### Visualización de varios módulos en un único clúster {#safekit-multi-module}
 
 
-![Consola web SafeKit: 4 módulos de Hyper-V implementados en el mismo clúster de 2 nodos.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![Consola web SafeKit: 4 módulos de Hyper-V implementados en el mismo clúster de 2 nodos.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 Al implementar **varios módulos** en un único clúster de 2 nodos, la consola web SafeKit proporciona **widgets de supervisión individuales** para cada módulo. Esto es especialmente valioso para las soluciones **SafeKit Hyper-V**. 
@@ -121,7 +121,7 @@ Esta visibilidad granular garantiza que, incluso en entornos de alta densidad, s
 ### Visualización de múltiples clústeres {#safekit-multi-cluster}
 
 
-![Consola web SafeKit: 4 clústeres implementados en 8 servidores.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![Consola web SafeKit: 4 clústeres implementados en 8 servidores.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 Al implementar **varios clústeres** en varios servidores, puede usar varias pestañas del navegador para conectarse a cada clúster o utilizar la función PWA (aplicación web progresiva) de la consola. Al usar la PWA, se eliminan los menús de navegación del navegador, lo que ahorra espacio en la pantalla para organizar mejor la supervisión del clúster en el escritorio. 

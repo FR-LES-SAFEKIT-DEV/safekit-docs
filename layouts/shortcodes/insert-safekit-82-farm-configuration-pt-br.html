@@ -24,7 +24,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
 ℹ️ Para proteger o console da web, consulte 🛠️ [11. Protegendo o serviço da web SafeKit](/pt-br/resources/safekit-user-guide-82/#https) no Guia do Usuário.
 
 
-![Console web SafeKit para o cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Console web SafeKit para o cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. Configurar endereços de nós {#2-configure-node-addresses}
@@ -41,7 +41,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
 ℹ️ Clique em `Advanced configuration` para visualizar o arquivo `cluster.xml`. O console preenche este arquivo e o implanta em ambos os nós.
 
 
-![Endereços dos nós para o cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Endereços dos nós para o cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. Selecione um módulo {#3-select-a-module}
@@ -54,7 +54,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
 ℹ️ Se você adicionou um arquivo de módulo `xxx.safe` durante a instalação, o console o procurará no diretório `Application_Modules/generic/` no `node1`.
 
 
-![Escolha o módulo para {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Escolha o módulo para {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configure o módulo {#4-configure-the-module}
@@ -79,7 +79,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
 ℹ️ Ao aplicar a configuração, SafeKit define o tipo de inicialização do serviço Windows como `Manual`. Os serviços são iniciados com o módulo, não na inicialização do sistema. SafeKit também impede que esses serviços sejam iniciados na inicialização do sistema no Linux.
 
 
-![Configurações do módulo para o {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Configurações do módulo para o {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Editar scripts (opcional) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
   * O script `start_both.ps1` também verifica cada serviço. Ele para o módulo se um serviço não conseguir iniciar.
 
 
-![Reinicie os scripts para o módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Reinicie os scripts para o módulo {{ .Get "app" }}](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Criptografia de comunicação (opcional) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
   * Mantenha a criptografia de comunicação ativada entre os nós.
 
 
-![Criptografia de comunicação para o módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Criptografia de comunicação para o módulo {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Salvar e aplicar {#7-save-and-apply}
@@ -107,7 +107,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
   * Clique em `Save and apply` para implantar a configuração e os scripts em ambos os nós.
 
 
-![Implantação da configuração para o módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Implantação da configuração para o módulo {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. Verifique o resultado da configuração {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
   * Se um nó exibir ❌ `Failure`, expanda seu painel ▼ e leia as mensagens. Use o SafeKit AI 🤖 se precisar de ajuda.
 
 
-![Resultado da configuração para o módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Resultado da configuração para o módulo {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Inicie o cluster <span class="notranslate farm-term" translate="no">farm</span> no nó 1 e no nó 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@ Você também pode abrir o console a partir de uma estação de trabalho externa
   * Abra o menu ⋯ e selecione `Start` em ambos os nós, conforme mostrado na imagem.
 
 
-![Inicie o cluster {{ .Get "app" }} em ambos os nós](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Inicie o cluster {{ .Get "app" }} em ambos os nós](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Aguarde até que ambos os nós estejam `UP` (verdes) {#10-wait-until-both-nodes-are-up-green}
 
 <p>Ambos os nós devem atingir o estado <code>UP</code> (verde). Isso significa que o script <code>start_both</code> foi executado em ambos os nós.</p>
 
-<p> ⚠️ Se um nó não atingir <code>UP</code> (verde), ou se o aplicativo não iniciar, verifique o log do seu <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">módulo 🖼️</a>. </p>
+<p> ⚠️ Se um nó não atingir <code>UP</code> (verde), ou se o aplicativo não iniciar, verifique o log do seu <a href="/images/en/37-module-log-farm-script.png">módulo 🖼️</a>. </p>
 
   * Clique no ícone 🔍 do `node1` ou `node2` para abrir o log do módulo. Procure por erros, como uma verificação que interrompeu o módulo.
   * No log, clique em `start_both`. A saída do script aparece à direita. Verifique se há erros de inicialização do serviço.
   * Use o SafeKit AI 🤖 para obter ajuda com as mensagens de log.
 
 
-ℹ️ Use a linha do tempo 🕒 **[🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** para entender a sequência de eventos no cluster.
+ℹ️ Use a linha do tempo 🕒 **[🖼️](/images/en/safekit-console-timeline.png)** para entender a sequência de eventos no cluster.
 
 
-![Ambos os nós do cluster {{ .Get "app" }} estão em execução](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Ambos os nós do cluster {{ .Get "app" }} estão em execução](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Testes {#11-testing}
 
 SafeKit inclui um teste mosaico integrado. Consulte [Testando o endereço IP virtual de balanceamento de carga em um cluster farm SafeKit](/pt-br/best-practises/test-load-balancing-vip-farm/).
 
-![Teste o endereço IP virtual do {{ .Get "app" }} com o mosaico](/wp-content/uploads/2024/03/appli-19.png)
+![Teste o endereço IP virtual do {{ .Get "app" }} com o mosaico](/images/en/appli-19-2024.png)
 
 ℹ️ Consulte o [Treinamento Online SafeKit](/pt-br/resources/safekit-on-line-training/) para obter mais detalhes e vídeos.
 
@@ -161,4 +161,4 @@ SafeKit inclui um teste mosaico integrado. Consulte [Testando o endereço IP vir
 ℹ️ Consulte [o Suporte SafeKit](/pt-br/resources/safekit-support/) para obter mais informações.
 
 
-![Suporte a snapshots para o cluster {{ .Get "app" }}](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Suporte a snapshots para o cluster {{ .Get "app" }}](/images/en/32-snapshots-network-load-balancing-cluster.png)

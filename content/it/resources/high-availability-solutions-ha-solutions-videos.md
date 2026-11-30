@@ -6,7 +6,7 @@ category: "resources"
 lang: "it"
 topics: "Videoteca SafeKit, Tutorial e demo sul failover tecnico di SafeKit"
 hashpart: "safekit-video-library, safekit-failover-tutorials"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

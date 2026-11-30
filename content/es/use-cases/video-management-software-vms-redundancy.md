@@ -7,14 +7,14 @@ lang: "es"
 topics: "¿Qué es el software de gestión de vídeo (VMS)?, ¿Por qué es fundamental el software VMS?, Principales proveedores VMS, SafeKit ofrece dos soluciones para la redundancia y la alta disponibilidad de un software VMS, SafeKit una solución reconocida en el mercado de la seguridad"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # Alta disponibilidad para gestión de vídeo (VMS) {#high-availability-for-video-management-vms}
 
-![Alta disponibilidad y redundancia para el software de gestión de vídeo (VMS)](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![Alta disponibilidad y redundancia para el software de gestión de vídeo (VMS)](/images/en/safekit-vms-512-512.jpg)
 
 ##  ¿Qué es el software de gestión de vídeo (VMS)? {#what-is-video-management-software-vms}
 

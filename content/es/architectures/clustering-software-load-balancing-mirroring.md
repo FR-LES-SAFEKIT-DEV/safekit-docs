@@ -7,7 +7,7 @@ lang: "es"
 topics: "Alta disponibilidad y escalabilidad de aplicaciones web y de bases de datos críticas con el software de clúster SafeKit"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### Equilibrio de carga, duplicación y conmutación por error {#load-balancing-mirroring-and-failover}
 
 
-![Clustering SafeKit con balanceo de carga y duplicación](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![Clustering SafeKit con balanceo de carga y duplicación](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### Ejemplo con el software de clúster SafeKit {#example-with-the-safekit-clustering-software}

@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit とは？, オールインワンの SAN レス高可用性製品が不可欠な理由とは？, 高可用性戦略の選択：VM HA とアプリケーション HA, SafeKit High Availability の制限事項, SafeKit ビデオライブラリ, SafeKit と従来の高可用性 (HA) クラスターの比較, SafeKit HA ソフトウェアパッケージ - バージョン 8.2, サポートされているオペレーティングシステムとプラットフォーム, SafeKit HA トライアルキー, HA クラスター向け SafeKit 設定ガイド, SafeKit サポート, SafeKit の無料トレーニングと認定, 製品マーケティング資料, SafeKit HA モジュールとクイックインストールガイド"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -26,7 +26,7 @@ SafeKit は、お客様のアプリケーションを以下から保護します
 * **ソフトウェア障害：** SafeKit は、クラッシュまたはフリーズしたクリティカルプロセスを検出し、自動的に再起動します。
 * **ヒューマンエラー：** シンプルな設定と単一のウェブコンソールで、ミスによるリスクを軽減します。
 
-![Evidian SafeKit ロゴ](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:128")
+![Evidian SafeKit ロゴ](/images/en/safekit-icon-512x512-1.png "w:128")
 
 {{%  insert-safekit-4-buttons-ja  %}}
 

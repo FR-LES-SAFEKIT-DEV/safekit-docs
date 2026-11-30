@@ -7,7 +7,7 @@ lang: "it"
 topics: "Continuità operativa in un’azienda distribuita"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Un’azienda distribuita esegue le stesse applicazioni critiche in molte filiali. Con SafeKit, distribuire decine di cluster identici è semplice.
 
 
-![Software di continuità operativa in un’azienda distribuita](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![Software di continuità operativa in un’azienda distribuita](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Come implementare un software di continuità operativa senza specifiche competenze informatiche? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

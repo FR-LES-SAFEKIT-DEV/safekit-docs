@@ -7,14 +7,14 @@ lang: "nl"
 topics: "Wat is een SCADA-systeem?, Waarom is SCADA-software cruciaal?, Belangrijkste leveranciers SCADA-software, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van SCADA-software, SafeKit een erkende oplossing op de SCADA-markt"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada-512-512.jpg"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # Hoge beschikbaarheid voor SCADA en ICS {#high-availability-for-scada-and-ics}
 
-![Hoge beschikbaarheid en redundantie voor SCADA en industriële controlesystemen (ICS)](/wp-content/uploads/2026/05/safekit-scada-512-512.jpg)
+![Hoge beschikbaarheid en redundantie voor SCADA en industriële controlesystemen (ICS)](/images/en/safekit-scada-512-512.jpg)
 
 ##  Wat is een SCADA-systeem? {#what-is-a-scada-system}
 

@@ -7,7 +7,7 @@ lang: "ja"
 topics: "HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較, 目次, 同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス, 非同期 HADR：低速ネットワーク（WAN）を介したディザスタリカバリ, HADR とバックアップを組み合わせて、システム全体の耐障害性を高める方法, HADR アーキテクチャの比較：高速ネットワークと低速ネットワーク, ビデオガイド：SafeKit で HADR を実装する方法"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ SafeKit は、高価な共有ストレージを不要にする、柔軟なソフ
 その結果、SafeKit によってハードウェアまたはソフトウェアの障害から環境が保護され、バックアップソリューションによって論理エラーやランサムウェアなどのサイバー脅威から保護されます。
 
 
-![高可用性（SafeKit）とバックアップが補完的な関係にある理由を示す技術図：SafeKit 同期レプリケーションによってハードウェア/ソフトウェアのフェイルオーバーを処理し、非同期バックアップはランサムウェアや論理エラーから保護します。](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![高可用性（SafeKit）とバックアップが補完的な関係にある理由を示す技術図：SafeKit 同期レプリケーションによってハードウェア/ソフトウェアのフェイルオーバーを処理し、非同期バックアップはランサムウェアや論理エラーから保護します。](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **SafeKit による高可用性とバックアップによるディザスタリカバリ**
 
@@ -45,7 +45,7 @@ SafeKit は、高価な共有ストレージを不要にする、柔軟なソフ
 ### 高速ネットワーク上で HADR を実装する方法 {#hadr-fast-network-architecture}
 
 
-![共有ディスクを使用しない高可用性とディザスタリカバリ（HADR）を組み合わせたアーキテクチャ](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![共有ディスクを使用しない高可用性とディザスタリカバリ（HADR）を組み合わせたアーキテクチャ](/images/en/remote-datacenters.png "w:256")
 
 
 高速ネットワーク上で HADR を実装するには、2 つのノードをリモートサイトに展開して、高可用性とディザスタリカバリを同時に提供します。この設定により、共有ストレージインフラストラクチャの複雑さなしに、サイト全体が障害を起こした場合でもアプリケーションが引き続き利用可能になります。
@@ -68,7 +68,7 @@ SafeKit のような SAN 不要のソリューションは、共有ディスク�
 ### 低速ネットワークで HADR を実装する方法 {#hadr-slow-network-architecture}
 
 
-![HADR アーキテクチャ高可用性と災害復旧の分離](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![HADR アーキテクチャ高可用性と災害復旧の分離](/images/en/hadr-slow-network-1.png "w:256")
 
 
 低速ネットワーク (WAN) 上で HADR を実装するには、アーキテクチャ通常、**高可用性**と**災害復旧を**分離します。このシナリオでは、ローカル冗長性のためにプライマリサイトに 2 つのノードがデプロイされ、別のバックアップまたは非同期レプリケーション戦略を使用して、遠隔地のサイトのデータを保護します。
@@ -91,11 +91,11 @@ SafeKit のような SAN 不要のソリューションは、共有ディスク�
 ### 高可用性とデータバックアップの比較 {#ha-vs-backup-comparison}
 
 
-![SafeKit 高可用性ソフトウェアのロゴ](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![SafeKit 高可用性ソフトウェアのロゴ](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![データバックアップ戦略のアイコン](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![データバックアップ戦略のアイコン](/images/en/backup-icon.png "w:64")
 
 
 どちらもデータ保護に不可欠ですが、**高可用性（HA）** と**バックアップソリューションは**異なるリスクを対象としています。**SafeKit は搭載した高可用性は**、サーバーの停止やハードウェアの故障時にアプリケーションへのアクセスを維持するための「ライブ」フェイルオーバーメカニズムを提供します。**対照的に、バックアップソリューションは**「履歴」アーカイブとして機能します。HA はリアルタイムでデータを複製することにより 99.99% のシステム可用性を保証する一方、バックアップはデータの整合性に重点を置き、論理エラー、偶発的な削除、またはランサムウェア攻撃から復旧するために必要な復元ポイントを提供します。

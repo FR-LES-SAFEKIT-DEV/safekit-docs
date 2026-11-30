@@ -7,7 +7,7 @@ lang: "de"
 topics: "Datenreplikationstechniken auf Datenbankebene Festplattenebene oder Dateiebene?, Vergleichstabellen zwischen Datenreplikationstechniken"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dieser Artikel vergleicht die Vor- und Nachteile von Datenreplikationstechniken auf Datenbank-, Festplatten- und Dateiebene in Hochverfügbarkeitsclustern. Dabei werden drei Kriterien betrachtet: Failover, Failback und Einfachheit der Implementierung.
 
 
-![Datenreplikationstechniken](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![Datenreplikationstechniken](/images/en/data-replication-techniques.png "w:128")
 
 
 Die folgenden Vergleichstabellen erläutern detailliert die von SafeKit, einem Softwareprodukt für Hochverfügbarkeit, implementierten Datenreplikationstechniken.

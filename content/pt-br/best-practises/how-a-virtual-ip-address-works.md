@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "O que é um endereço IP virtual em um cluster de alta disponibilidade?, Implementação de IP virtual no SafeKit, Como um IP virtual funciona na mesma sub-rede (cluster mirror), Como um IP virtual funciona em diferentes sub-redes com um balanceador de carga (cluster mirror), Como um IP virtual funciona em diferentes sub-redes com CLIs de provedores de nuvem (cluster mirror), Como um IP virtual funciona em diferentes sub-redes com BGP (cluster mirror), Como funciona o redirecionamento de DNS em diferentes sub-redes (cluster mirror), Como funciona o balanceamento de carga de IP virtual em um cluster farm na mesma sub-rede, Como um IP virtual com balanceamento de carga funciona em diferentes sub-redes (cluster farm), Comparação: implementação de IP virtual latência e transparência de aplicações, Perguntas frequentes sobre IP virtual"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 12 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "O que é um IP virtual e qual a diferença entre ele e um IP físico?", "answer": "Um **endereço IP físico** está vinculado a uma placa de rede. Um **IP virtual** não está vinculado ao hardware. Em um cluster SafeKit, os clientes sempre usam o IP virtual. Se o servidor principal falhar, o IP virtual se moverá automaticamente para um nó íntegro. Você não precisa alterar a configuração do cliente."}, {"question": "Preciso de um balanceador de carga de hardware para usar um IP virtual?", "answer": "Não. **O SafeKit** gerencia o IP virtual com software. Na mesma sub-rede, ele usa **alias de IP** e **ARP gratuito (GARP)** para redirecionar o tráfego. Você não precisa de um balanceador de carga externo ou de um servidor proxy."}, {"question": "O que é o ARP gratuito (GARP) e por que ele é usado?", "answer": "**O ARP gratuito (GARP)** é uma mensagem de rede enviada a todos os dispositivos. Ele atualiza as tabelas ARP de switches e roteadores. Em caso de falha, o novo servidor primário envia uma mensagem GARP. A mensagem informa que o **IP virtual** agora está vinculado ao endereço MAC do novo servidor primário. O tráfego é então redirecionado imediatamente."}, {"question": "Posso associar um nome DNS a um IP virtual?", "answer": "**Sim.** Crie um registro A padrão para o IP virtual. O redirecionamento é feito no **nível do IP virtual** (com ARP ou redirecionamento de rede), **não no nível do DNS**. Você não terá atrasos de DNS ou problemas de TTL, e o failover permanecerá **transparente para o aplicativo**."}, {"question": "Como funciona um IP virtual na nuvem (AWS, Azure, GCP)?", "answer": "Na nuvem, as mensagens GARP de camada 2 não estão disponíveis para redirecionar um IP virtual. O SafeKit funciona com **balanceadores de carga na nuvem** (AWS Elastic Load Balancing, Azure Load Balancer ou Google Cloud Load Balancing). O SafeKit fornece um **URL de verificação de integridade**. O balanceador de carga o lê e envia o tráfego para o nó ativo."}, {"question": "Uma VLAN estendida é melhor do que um balanceador de carga para recuperação de desastres?", "answer": "**Sim**. Entre data centers remotos, uma **VLAN estendida** geralmente é melhor porque o failover permanece **transparente para o aplicativo**. O **IP virtual não muda**, então o aplicativo e seus clientes continuam a usar o mesmo endereço após um failover entre data centers."}, {"question": "Quais são os limites do redirecionamento de DNS em comparação com um IP virtual?", "answer": "**O redirecionamento de DNS** depende do **TTL (Time to Live)** e do cache de DNS do cliente. A recuperação pode levar horas. Além disso, **os clientes que não fazem uma nova consulta de DNS** continuam usando o servidor com falha. Um **IP virtual** é redirecionado imediatamente com mensagens GARP na camada 2. O cache de DNS do cliente não tem efeito."}, {"question": "Por que um IP virtual local é importante para a transparência da aplicação?", "answer": "Com um **IP virtual** local, o aplicativo usa um endereço que não muda. O SafeKit faz o redirecionamento no **kernel**. O aplicativo não vê o failover. Com o DNAT, o endereço usado pelo aplicativo muda."}, {"question": "Um IP virtual mantém o endereço IP original do cliente?", "answer": "Sim. O SafeKit não usa NAT de origem (SNAT). O IP virtual é local no servidor ativo, então o aplicativo recebe o **IP original do cliente**. Isso é importante para auditorias de segurança, persistência de sessão e registros regulatórios."}]
 ---
@@ -39,7 +39,7 @@ Também neste artigo:
   * [Perguntas frequentes sobre IP virtual](#virtual-ip-faq)
   * [🔍 Explore o SafeKit](#hub)
 
-![Diagrama de comparação do comportamento do IP virtual no Eviden SafeKit: clusters mirror mostrando um IP flutuante no nó ativo vs. clusters farm mostrando o balanceamento de carga da rede em todos os nós.](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Diagrama de comparação do comportamento do IP virtual no Eviden SafeKit: clusters mirror mostrando um IP flutuante no nó ativo vs. clusters farm mostrando o balanceamento de carga da rede em todos os nós.](/images/en/vip-3-1024.jpg "w:512")
 
 **Implementação de IP virtual para clusters mirror e <span class="notranslate farm-term" translate="no">farm</span> no SafeKit.**
 
@@ -54,7 +54,7 @@ Em uma rede local, **o SafeKit** gerencia o IP virtual e o failover do aplicativ
 ### Cluster mirror local: failover de 2 nós no Windows ou Linux {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![Mecanismo de failover de IP virtual do SafeKit entre dois servidores na mesma sub-rede](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![Mecanismo de failover de IP virtual do SafeKit entre dois servidores na mesma sub-rede](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 Em um **cluster mirror do SafeKit**, os dois nós estão na mesma sub-rede. A alta disponibilidade usa um **IP virtual**. O SafeKit gerencia o IP virtual na pilha de rede do sistema operacional. Nenhum hardware especial é necessário. O IP virtual é adicionado aos endereços IP físicos do Servidor 1 e do Servidor 2 com **alias de IP**. Os clientes sempre se conectam ao IP virtual.
 
@@ -81,7 +81,7 @@ A **solução de mesma sub-rede descrita acima** também funciona para **recuper
 
 ### Balanceador de carga com verificações de integridade do SafeKit {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![Diagrama de um failover de IP virtual usando um balanceador de carga em duas sub-redes diferentes](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![Diagrama de um failover de IP virtual usando um balanceador de carga em duas sub-redes diferentes](/images/en/vip-mirror-different-subnet.png "w:256")
 
 Quando os nós estão em **sub-redes diferentes**, o ARP gratuito não pode mover o IP virtual. Nesse caso, o IP virtual está em um **balanceador de carga**. O balanceador de carga envia o tráfego para o servidor principal.
 
@@ -192,7 +192,7 @@ O script `stop_prim` não precisa fazer nada. Se o servidor primário antigo fal
 
 ### Exemplo: Resolução de DNS e clientes que mantêm o IP antigo {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![Diagrama que mostra a resolução de nome DNS para o IP físico 1 em um cluster de alta disponibilidade](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![Diagrama que mostra a resolução de nome DNS para o IP físico 1 em um cluster de alta disponibilidade](/images/en/dns-rerouting.png "w:256")
 
  Resolução de DNS: os clientes continuam conectados ao IP físico 1 em um cluster de alta disponibilidade
 
@@ -234,7 +234,7 @@ Quando há muito tráfego, o SafeKit pode compartilhar o trabalho entre vários 
 ### Arquitetura de cluster <span class="notranslate farm-term" translate="no">farm</span>: balanceamento de carga entre nós Windows ou Linux {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![Diagrama de um IP virtual com balanceamento de carga dentro da mesma sub-rede](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![Diagrama de um IP virtual com balanceamento de carga dentro da mesma sub-rede](/images/en/vip-farm-same-subnet.png "w:256")
 
 Em um **cluster <span class="notranslate farm-term" translate="no">farm</span> de balanceamento de carga**, os clientes se conectam a um IP virtual e as solicitações são compartilhadas entre vários servidores ao mesmo tempo. Este exemplo mostra dois nós. Você pode adicionar mais nós ao cluster. Na mesma sub-rede, o IP virtual é configurado com alias de IP na placa de rede de **cada servidor** no cluster.
 
@@ -266,7 +266,7 @@ Um cluster <span class="notranslate farm-term" translate="no">farm</span> pode c
 ### Clusters <span class="notranslate farm-term" translate="no">farm</span> em várias sub-redes: vários nós Windows ou Linux {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![Diagrama de um cluster farm com balanceamento de carga operando em duas sub-redes diferentes](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![Diagrama de um cluster farm com balanceamento de carga operando em duas sub-redes diferentes](/images/en/vip-farm-different-subnet.png "w:256")
 
 Quando os nós <span class="notranslate farm-term" translate="no">farm</span> estão em **sub-redes diferentes** (por exemplo, em várias zonas de disponibilidade da nuvem), o **IP virtual** está em um **balanceador de carga** externo. O balanceador de carga envia o tráfego para os endereços IP físicos dos servidores em cada sub-rede.
 

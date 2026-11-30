@@ -4,7 +4,7 @@
 {{- $app := .Get "app" -}}
 {{- if or (not $app) (eq $app "KVM") -}}{{- $app = "重要なアプリケーション" -}}{{- end -}}
 
-![{{ $app }} 向け SafeKit KVM 高可用性クラスター：VM のリアルタイムレプリケーションと自動フェイルオーバー](/wp-content/uploads/2026/01/safekit-kvm-repli-720-720.jpg "w:512")
+![{{ $app }} 向け SafeKit KVM 高可用性クラスター：VM のリアルタイムレプリケーションと自動フェイルオーバー](/images/en/safekit-kvm-repli-720-720.jpg "w:512")
 
 **{{ $app }} 向け SafeKit KVM クラスター**
 
@@ -30,7 +30,7 @@ SafeKit は軽量なソフトウェアレイヤーです。従来の仮想化ス
 
 サーバー 1（PRIM）が VM を実行します。SafeKit は VM のファイル（仮想ハードディスクと VM 構成）をリアルタイムでレプリケートします。ネットワーク経由で送信されるのは、ファイルの変更部分だけです。
 
-![SafeKit クラスターにおける VM ファイルのバイトレベルのレプリケーション](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit クラスターにおける VM ファイルのバイトレベルのレプリケーション](/images/en/safekit-prim-second-300.png "w:300")
 
 レプリケーションは[同期](/best-practises/synchronous-replication-vs-asynchronous-replication/)方式です。非同期レプリケーションとは異なり、障害時にデータは失われません。
 
@@ -42,7 +42,7 @@ SafeKit で VM のフォルダーを設定するだけです。ディスク構�
 
 VM はサーバー 2 で動作し、ローカルのファイルを更新します。これらの更新はサーバー 1 にはレプリケートされなくなります。
 
-![SafeKit クラスターにおける VM のフェイルオーバー](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![SafeKit クラスターにおける VM のフェイルオーバー](/images/en/safekit-stop-alone-300.png "w:300")
 
 フェイルオーバー時間は、障害検出時間（デフォルトで 30 秒）に VM の再起動時間を加えたものです。
 
@@ -50,7 +50,7 @@ VM はサーバー 2 で動作し、ローカルのファイルを更新しま�
 
 フェイルバックとは、問題を解決した後にサーバー 1 を再起動することです。SafeKit は VM のファイルを自動的に再同期します。
 
-![SafeKit クラスターにおけるフェイルバック](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![SafeKit クラスターにおけるフェイルバック](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 フェイルバック中も VM は停止しません。VM はサーバー 2 で動作し続けます。
 
@@ -58,13 +58,13 @@ VM はサーバー 2 で動作し、ローカルのファイルを更新しま�
 
 再同期の後、VM のファイルはステップ 1 と同じように再びミラーモードになります。クラスターは高可用性モードに戻ります。VM はサーバー 2 で動作し、SafeKit はファイルの更新をサーバー 1 にレプリケートします。
 
-![SafeKit クラスターにおける通常運用への復帰](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![SafeKit クラスターにおける通常運用への復帰](/images/en/safekit-second-prim-300.png "w:300")
 
 VM を再びサーバー 1 で実行するには、適切なタイミングで Web コンソールから手動で切り替えます。自動で切り替わるように構成することもできます。
 
 ### SafeKit KVM クラスターを構成するには？ {#safekit-mirror-cluster-configure}
 
-![SafeKit Web コンソール：VM レプリケーションと自動フェイルオーバーを備えた 2 ノード KVM クラスターの構成](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
+![SafeKit Web コンソール：VM レプリケーションと自動フェイルオーバーを備えた 2 ノード KVM クラスターの構成](/images/en/21-module-kvm-edit-config-1.png "w:694")
 
 **SafeKit Web コンソール**を使えば、構成は簡単です。わずかな手順で **SafeKit クラスター**を構築できます。
 
@@ -75,7 +75,7 @@ VM を再びサーバー 1 で実行するには、適切なタイミングで W
 
 ### SafeKit KVM クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
 
-![SafeKit Web コンソール：PRIM と SECOND の状態とリアルタイムレプリケーションを表示した 2 ノード mirror クラスターの監視](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![SafeKit Web コンソール：PRIM と SECOND の状態とリアルタイムレプリケーションを表示した 2 ノード mirror クラスターの監視](/images/en/14-monitoring-prim-second.png "w:604")
 
 **SafeKit Web コンソール**には、クラスターの状態とデータ同期の進行状況がリアルタイムで表示されます。
 

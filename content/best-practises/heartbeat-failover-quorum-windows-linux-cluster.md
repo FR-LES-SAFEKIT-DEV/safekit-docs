@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "What are the different scenarios in case of network isolation in a cluster?, How do heartbeats and failover work in a Windows or Linux cluster?, Split brain and quorum with servers in two remote computer rooms, Simple cluster quorum with the SafeKit split brain checker"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -43,7 +43,7 @@ Two heartbeat channels on two different networks are recommended, but not mandat
 ## Split brain and quorum with servers in two remote computer rooms {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![Heartbeat, failover and quorum in a Windows or Linux cluster](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![Heartbeat, failover and quorum in a Windows or Linux cluster](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### Two remote computer rooms {#remote-computer-rooms}

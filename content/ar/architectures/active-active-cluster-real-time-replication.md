@@ -7,7 +7,7 @@ lang: "ar"
 topics: "كيف تعمل مجموعة نشطة-نشطة ذات النسخ المتماثل في الوقت الفعلي؟"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 يقوم خادمان بتشغيل التطبيقات ويدعمان بعضهما البعض. ويُطلق على هذا الأمر اسم تجاوز الفشل المتبادل: حيث يكون كل خادم بمثابة نسخة احتياطية للخادم الآخر. ويستخدم كل تطبيق أدلة الملفات المكررة الخاصة به.
 
 
-![مجموعة SafeKit النشطة مع النسخ المتماثل في الوقت الفعلي](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![مجموعة SafeKit النشطة مع النسخ المتماثل في الوقت الفعلي](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 إذا تعطل أحد الخوادم في مجموعة نشطة-نشطة، فستعمل جميع التطبيقات على الخادم المتبقي. وعندما تتم إعادة تشغيل الخادم المتعطل، يعود كل تطبيق إلى خادمه الأساسي الافتراضي.

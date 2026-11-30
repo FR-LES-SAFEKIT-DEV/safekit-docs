@@ -7,7 +7,7 @@ lang: "ar"
 topics: "ماذا يفعل SafeKit؟, اختر مستوى الحماية الخاص بك, وحدات جاهزة لتطبيقاتك, حالات استخدام العملاء, أسعار بسيطة ويمكن التنبؤ بها, القيود التي يجب مراعاتها, مكتبة فيديوهات SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ schemaType: "WebPage"
 | **الاسترجاع التلقائي (failback)** | تتم إعادة مزامنة الخادم الذي تم إصلاحه في الخلفية بينما يستمر التطبيق في العمل. |
 | **موازنة الأحمال** | يعمل موازن تحميل الشبكة داخل الخوادم، دون الحاجة إلى موازن تحميل خارجي أو وكيل. |
 
-![وحدة تحكم الويب SafeKit لمراقبة مجموعة mirror ثنائية العقد لنظامي Windows و Linux، مع خوادم PRIM و SECOND ونسخ البيانات النشط](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![وحدة تحكم الويب SafeKit لمراقبة مجموعة mirror ثنائية العقد لنظامي Windows و Linux، مع خوادم PRIM و SECOND ونسخ البيانات النشط](/images/en/mirror-monitoring-prim-second.png)
 
 لا تحتاج إلى شبكة منطقة تخزين SAN، أو قرص نصاب، أو Active Directory، أو إصدارات مؤسسية من نظام التشغيل أو قاعدة البيانات.
 

@@ -46,7 +46,7 @@ Também é possível executar a consola num navegador, numa estação de trabalh
 ℹ️ Para proteger a consola web, consulte 🛠️ [11. Proteção do serviço web SafeKit](/pt-pt/resources/safekit-user-guide-82/#https) no Guia do Utilizador.
 
 
-![Inicie a consola web SafeKit para configurar o cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Inicie a consola web SafeKit para configurar o cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. Configurar os endereços dos nós {#3-configure-node-addresses}
@@ -62,7 +62,7 @@ Também é possível executar a consola num navegador, numa estação de trabalh
 ℹ️ Se clicar em `Advanced configuration`, o ficheiro `cluster.xml` é apresentado. Este ficheiro é preenchido automaticamente pela consola e implementado nos nós.
 
 
-![Introduza os nós do cluster da {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Introduza os nós do cluster da {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. Selecione um módulo {#4-select-a-module}
@@ -75,7 +75,7 @@ Também é possível executar a consola num navegador, numa estação de trabalh
 ℹ️ A consola procura por `xxx.safe` no diretório `Application_Modules/generic/` no nó de ligação (`node1`) se tiver colocado um módulo lá durante a instalação.
 
 
-![Escolha o módulo para {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Escolha o módulo para {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configure o módulo {#5-configure-the-module}
@@ -104,7 +104,7 @@ Este será o caso, por exemplo, ao alternar entre funções primárias e secund�
 ℹ️ Ao aplicar a configuração SafeKit, a `Automatic Start Action` da máquina virtual é definida como " `Nothing` na {{ .Get "app" }}. Isto garante que a máquina virtual não inicia automaticamente quando o anfitrião Hyper-V é iniciado, mas é iniciada apenas quando o próprio módulo é iniciado.
 
 
-![Introduza os parâmetros {{ .Get "app" }}](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![Introduza os parâmetros {{ .Get "app" }}](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. Verificador personalizado para detetar avarias na máquina virtual {#vm-checker}
@@ -119,14 +119,14 @@ Se o Serviço heartbeat {{ .Get "app" }} não responder à mensagem (VM bloquead
   * Se definir `stopstart` na `Action`, haverá uma comutação automática para o outro nó {{ .Get "app" }} assim que a VM deixar de responder aos heartbeats.
 
 
-ℹ️ Para manutenção, se quiser parar a máquina virtual, o verificador personalizado irá reiniciá-la automaticamente. Para evitar isso, pode [suspender temporariamente o verificador 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Ou pode removê-lo, eliminando a linha de configuração na consola.
+ℹ️ Para manutenção, se quiser parar a máquina virtual, o verificador personalizado irá reiniciá-la automaticamente. Para evitar isso, pode [suspender temporariamente o verificador 🖼️](/images/en/safekit-disable-checkers.png). Ou pode removê-lo, eliminando a linha de configuração na consola.
 
-ℹ️ O mesmo acontece quando se pretende restaurar um ponto de verificação. {{ .Get "app" }} irá parar a VM para executar a operação, e o verificador da VM poderá reagir negativamente reiniciando automaticamente a VM. Para evitar isso, [suspenda o verificador 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png) antes de prosseguir com a operação.
+ℹ️ O mesmo acontece quando se pretende restaurar um ponto de verificação. {{ .Get "app" }} irá parar a VM para executar a operação, e o verificador da VM poderá reagir negativamente reiniciando automaticamente a VM. Para evitar isso, [suspenda o verificador 🖼️](/images/en/safekit-disable-checkers.png) antes de prosseguir com a operação.
 
 ℹ️ Por predefinição, o verificador personalizado permite 50 segundos para a VM arrancar antes de a considerar indisponível. Se a sua VM {{ .Get "app" }} precisar de mais tempo para iniciar, pode aumentar este atraso adicionando -InitialGrace ao verificador personalizado vmcheck.ps1 em userconfig.xml. O valor é expresso em incrementos de 5 segundos. Por exemplo, -InitialGrace 20 permite um período de tolerância de 100 segundos: `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![Introduza os parâmetros do verificador personalizado {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![Introduza os parâmetros do verificador personalizado {{ .Get "app" }}](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. Editar os scripts (opcional) {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@ Se o Serviço heartbeat {{ .Get "app" }} não responder à mensagem (VM bloquead
   * Mantenha a encriptação da comunicação entre os nós.
 
 
-![Criptografia de comunicação do módulo {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Criptografia de comunicação do módulo {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. Guardar e aplicar {#9-save-and-apply}
@@ -147,7 +147,7 @@ Se o Serviço heartbeat {{ .Get "app" }} não responder à mensagem (VM bloquead
   * `Save and apply` a configuração e os scripts em ambos os nós.
 
 
-![Guarde e aplique a configuração do módulo {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![Guarde e aplique a configuração do módulo {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. Verifique se a configuração foi bem-sucedida {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@ Se o Serviço heartbeat {{ .Get "app" }} não responder à mensagem (VM bloquead
   * Se ocorrer uma `Failure` de configuração ❌ num nó, abra o acordeão ▼ desse nó e reveja as mensagens. Tenha em atenção que pode utilizar a IA SafeKit 🤖 para obter assistência.
 
 
-![Verifique o sucesso da configuração do módulo {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Verifique o sucesso da configuração do módulo {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. Inicie o nó com dados atualizados {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 ⚠️ Utilize `Start` para arranques subsequentes: SafeKit mantém o servidor mais atualizado. Iniciar `As primary` é um arranque especial na primeira vez ou durante operações excecionais.
 
 
-![Inicie como primário o nó {{ .Get "app" }} com os dados atualizados](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Inicie como primário o nó {{ .Get "app" }} com os dados atualizados](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Aguarde a transição para ALONE (verde) {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
   * O nó 1 deve atingir o estado ALONE (verde), o que significa que o script `start_prim` foi executado no nó 1.
 
 
-⚠️ Se ALONE (verde) não for atingido ou se VM1 não for iniciado, analise o motivo com o [registo do módulo 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) do nó 1.
+⚠️ Se ALONE (verde) não for atingido ou se VM1 não for iniciado, analise o motivo com o [registo do módulo 🖼️](/images/en/24-module-log-script.png) do nó 1.
 
   * Clique no ícone **de registo** 🔍 do `node1` para abrir o registo do módulo e procure mensagens de erro, como um verificador que deteta um erro e para o módulo.
   * Clique em `start_prim` no registo: as mensagens de saída do script são exibidas à direita e pode detetar erros, por exemplo, se VM1 não foi iniciada corretamente.
   * Utilize o SafeKit AI 🤖 para obter assistência com as mensagens de registo.
 
 
-⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu arranque como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu arranque como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Iniciar nó 2 {#13-start-node-2}
@@ -203,13 +203,13 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 ℹ️ O nó 2 permanece no SECOND estado (laranja) enquanto resincroniza os diretórios replicados (cópia do nó 1 para o nó 2).
 
   * Isto pode demorar algum tempo, dependendo do tamanho dos ficheiros a resincronizar nos diretórios replicados e da largura de banda da rede.
-  * Para ver o progresso da cópia, consulte o [registo do módulo 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) do nó 2. Utilize a IA SafeKit 🤖 para obter assistência com as mensagens de registo.
+  * Para ver o progresso da cópia, consulte o [registo do módulo 🖼️](/images/en/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/images/en/26-replication-resources-reintegration.png) do nó 2. Utilize a IA SafeKit 🤖 para obter assistência com as mensagens de registo.
 
 
 ℹ️ Ao utilizar discos de diferenciação {{ .Get "app" }}, apenas o disco de diferenciação precisa de ser resincronizado após a sincronização inicial, o que poupa tempo em discos rígidos virtuais de grande dimensão.
 
 
-![Inicie o nó 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Inicie o nó 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Verifique se o cluster está operacional {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 Apenas as alterações dentro dos ficheiros são replicadas em tempo real neste estado.
 
 
-![O nó {{ .Get "app" }} 2 é SECOND (verde)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![O nó {{ .Get "app" }} 2 é SECOND (verde)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Testes {#15-testing}
@@ -230,7 +230,7 @@ Apenas as alterações dentro dos ficheiros são replicadas em tempo real neste 
   * Verifique com o gestor {{ .Get "app" }} se `VM1` está a ser executada no nó 2.
 
 
-⚠️ Se ALONE (verde) não for atingido no node2 ou se VM1 não for iniciada, analise o motivo com o [registo do módulo 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) do nó 2.
+⚠️ Se ALONE (verde) não for atingido no node2 ou se VM1 não for iniciada, analise o motivo com o [registo do módulo 🖼️](/images/en/38-module-log-script-second.png) do nó 2.
 
   * Clique no ícone **de registo** 🔍 do `node2` para abrir o registo do módulo e procure mensagens de erro, como um verificador que deteta um erro e para o módulo.
   * Clique em `start_prim` no registo: as mensagens de saída do script são exibidas à direita e pode detetar erros, por exemplo, se VM1 não foi iniciada corretamente.
@@ -241,12 +241,12 @@ Apenas as alterações dentro dos ficheiros são replicadas em tempo real neste 
 
 ⚠️ Se tudo estiver bem, inicie node1. Node1 em seguida, resincroniza os diretórios replicados do node2.
 
-Se as coisas correrem mal, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com os seus dados localmente íntegros no momento da paragem.
+Se as coisas correrem mal, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com os seus dados localmente íntegros no momento da paragem.
 
-ℹ️ Tenha em atenção que tem uma **[linha do 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** 🕒 que pode ser útil para entender o que acontece no cluster.
+ℹ️ Tenha em atenção que tem uma **[linha do 🖼️](/images/en/safekit-console-timeline.png)** 🕒 que pode ser útil para entender o que acontece no cluster.
 
 
-![Parar o módulo {{ .Get "app" }} no servidor PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Parar o módulo {{ .Get "app" }} no servidor PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Se necessário, configure um checker split-brain {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@ Se as coisas correrem mal, pare node2 e [force o nó 1 a iniciar como primário 
   * Nota: pode definir vários IPs separados por espaços em branco. Certifique-se de que os endereços IP são acessíveis a partir de um nó, mas não do outro, em caso de isolamento de rede.
 
 
-![Introduza os parâmetros de divisão de rede {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Introduza os parâmetros de divisão de rede {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Reinicialização automática caso um serviço crítico falhe dentro da máquina virtual {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@ Claro que pode implementar uma recuperação mais subtil com os seus próprios s
 Para testar a funcionalidade, utilize o Gestor de Tarefas e encerre o processo (Terminar tarefa) associado ao serviço crítico. Uma paragem limpa do serviço através do Gestor de Serviços ou do comando "net stop" não aciona a ação de recuperação dentro do Gestor de Serviços Windows.
 
 
-![Recuperação de falhas da máquina virtual {{ .Get "app" }} quando um serviço crítico falha](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![Recuperação de falhas da máquina virtual {{ .Get "app" }} quando um serviço crítico falha](/images/en/hyperv-critical-service.png)
 
 
 ### 18. Apoio {#18-support}
@@ -292,6 +292,6 @@ Para testar a funcionalidade, utilize o Gestor de Tarefas e encerre o processo (
 ℹ️ [Mais informações sobre o apoio aqui](/pt-pt/resources/safekit-support/).
 
 
-![Tire capturas de ecrã da {{ .Get "app" }} para obter suporte](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Tire capturas de ecrã da {{ .Get "app" }} para obter suporte](/images/en/30-snapshots-mirror.png)
 
 

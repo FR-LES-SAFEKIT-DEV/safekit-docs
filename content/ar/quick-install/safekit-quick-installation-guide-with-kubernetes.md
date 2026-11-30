@@ -7,7 +7,7 @@ lang: "ar"
 topics: "دليل التثبيت السريع Kubernetes عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Kubernetes, تثبيت وتهيئة حل SafeKit/Kubernetes على Linux (k3s.safe), ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ schemaType: "TechArticle"
   * تحقق باستخدام أسطر أوامر Linux من أن K3S قد بدأ تشغيله على كلا العقدتين (بدأ في `start_prim` و `start_second`) وأن MariaDB قد بدأ تشغيله على العقدة الأساسية (بدأ في `start_prim`).
 
 
-![بدء تشغيل مجموعة Kubernetes في وحدة تحكم الويب SafeKit](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![بدء تشغيل مجموعة Kubernetes في وحدة تحكم الويب SafeKit](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. الاختبار {#7-testing}
@@ -131,30 +131,30 @@ schemaType: "TechArticle"
   * وباستخدام أسطر الأوامر في Linux، تحقق من تجاوز الفشل للخدمات (توقفت على العقدة 1 في البرنامج النصي `stop_prim` وبدأت على العقدة 2 في البرنامج النصي `start_prim`). يجب أن يعمل MariaDB و K3S على node2.
 
 
-![تحذير](/wp-content/uploads/2022/07/warning-small.png)
+![تحذير](/images/en/warning-small.png)
 
 
 إذا لم يتم الوصول إلى ALONE " (باللون الأخضر) على node2، فحلل السبب باستخدام سجل وحدة العقدة 2.
 
   * انقر على `node2` لعرض سجل الوحدة.
-  * [مثال على سجل وحدة SQL Server](</wp-content/uploads/2024/03/24-module-log-script.png>) حيث يكون اسم الخدمة في `start_prim` غير صالح. تتم مراقبة عملية sqlserver.exe ولكن نظرًا لعدم بدء تشغيلها، تتوقف الوحدة في النهاية.
+  * [مثال على سجل وحدة SQL Server](</images/en/24-module-log-script.png>) حيث يكون اسم الخدمة في `start_prim` غير صالح. تتم مراقبة عملية sqlserver.exe ولكن نظرًا لعدم بدء تشغيلها، تتوقف الوحدة في النهاية.
 
 
-![تحذير](/wp-content/uploads/2022/07/warning-small.png)
+![تحذير](/images/en/warning-small.png)
 
 
 إذا كان كل شيء على ما يرام، فابدأ التشغيل على node1، والتي ستعيد مزامنة الدلائل المكررة من node2.
 
-إذا ساءت الأمور، أوقف node2 [وافرض بدء تشغيل](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>) node1 أساسية، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا في وقت الإيقاف.
+إذا ساءت الأمور، أوقف node2 [وافرض بدء تشغيل](</images/en/10-monitoring-mirror-stop-stop-prim.png>) node1 أساسية، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا في وقت الإيقاف.
 
 
-![ملاحظة](/wp-content/uploads/2022/07/note.png)
+![ملاحظة](/images/en/note.png)
 
 
 🛠️ [مزيد من المعلومات حول الاختبارات في دليل المستخدم.](</ar/resources/safekit-user-guide-82/#tests>)
 
 
-![إيقاف الوحدة النمطية على خادم PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![إيقاف الوحدة النمطية على خادم PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. جرّب المجموعة باستخدام تطبيق Kubernetes مثل WordPress {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ schemaType: "TechArticle"
   * للحصول على الدعم، التقط `Snapshots` SafeKit (ملفان مضغوطان)، واحدة لكل عقدة.
 
 
-![ملاحظة](/wp-content/uploads/2022/07/note.png)
+![ملاحظة](/images/en/note.png)
 
 
 🛠️ [استكشاف الأخطاء وإصلاحها في دليل المستخدم.](</ar/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![التقط لقطات شاشة للدعم](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![التقط لقطات شاشة للدعم](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. إذا لزم الأمر، قم بتهيئة مدقق split-brain {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ schemaType: "TechArticle"
   * `arg="witness IP"` هي وسيطة لأمر ping. قم بتغيير هذه القيمة إلى عنوان IP الخاص بالشاهد (عنصر قوي، عادةً ما يكون جهاز توجيه).
 
 
-![أدخل المعلمات](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![أدخل المعلمات](/images/en/05-module-mirror-edit-config.png)
 
 
 

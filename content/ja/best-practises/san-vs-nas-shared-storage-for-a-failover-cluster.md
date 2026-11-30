@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SAN と NAS の共有ストレージ：フェイルオーバークラスターにはどちらがシンプルですか？"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  フェイルオーバークラスター用の SAN 共有ストレージまたは NAS iSCSI 共有ストレージ {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![フェイルオーバークラスター用の SAN 共有ストレージまたは NAS iSCSI 共有ストレージ](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![フェイルオーバークラスター用の SAN 共有ストレージまたは NAS iSCSI 共有ストレージ](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 このアーキテクチャを実装する上で、いくつかの要素が複雑さを増しています：
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ###  フェイルオーバークラスター用の NAS SMB 共有ストレージまたは NAS NFS 共有ストレージ {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![フェイルオーバークラスター用の NAS SMB 共有ストレージまたは NAS NFS 共有ストレージ](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![フェイルオーバークラスター用の NAS SMB 共有ストレージまたは NAS NFS 共有ストレージ](/images/en/nas-shared-storage-1.png "w:200")
 
 
 このアーキテクチャを実装しやすくする要素はいくつかあります：
@@ -46,7 +46,7 @@ schemaType: "TechArticle"
 ###  Eviden SafeKit によるリアルタイムレプリケーションとフェイルオーバー {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![SafeKit によるリアルタイムレプリケーションとフェイルオーバー](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![SafeKit によるリアルタイムレプリケーションとフェイルオーバー](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit にはこのような問題はありません。SafeKit では、レプリケーションとフェイルオーバーに共有ストレージは必要ありません。

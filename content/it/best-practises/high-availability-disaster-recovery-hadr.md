@@ -7,7 +7,7 @@ lang: "it"
 topics: "Replica sincrona SafeKit per HA vs. replica asincrona di backup per DR, Indice, HADR sincrono: perdita di dati pari a zero su reti veloci (LAN/VLAN), HADR asincrono: disaster recovery su reti lente (WAN), Come combinare HADR e backup per una resilienza totale del sistema, Confronto tra architetture HADR: reti veloci e lente, Guida video: come implementare HADR con SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ Per affrontare i vincoli delle WAN a larghezza di banda inferiore, SafeKit è pr
 Di conseguenza, l’ambiente è protetto da guasti hardware o software tramite SafeKit e protetto da errori logici e minacce informatiche come il ransomware attraverso la soluzione di backup.
 
 
-![Un diagramma tecnico che mostra perché l’alta disponibilità (SafeKit) e i backup sono complementari: SafeKit gestisce il failover hardware/software tramite replica sincrona, mentre il backup asincrono protegge da ransomware ed errori logici.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Un diagramma tecnico che mostra perché l’alta disponibilità (SafeKit) e i backup sono complementari: SafeKit gestisce il failover hardware/software tramite replica sincrona, mentre il backup asincrono protegge da ransomware ed errori logici.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **Elevata disponibilità con SafeKit e ripristino di emergenza con i backup**
 
@@ -45,7 +45,7 @@ Di conseguenza, l’ambiente è protetto da guasti hardware o software tramite S
 ### Come implementare HADR su una rete veloce? {#hadr-fast-network-architecture}
 
 
-![Architettura che combina alta disponibilità e ripristino di emergenza (HADR) senza dischi condivisi](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![Architettura che combina alta disponibilità e ripristino di emergenza (HADR) senza dischi condivisi](/images/en/remote-datacenters.png "w:256")
 
 
 Per implementare HADR su una rete veloce, distribuire due nodi in siti remoti per fornire contemporaneamente alta disponibilità e disaster recovery. Questa configurazione garantisce che l’applicazione rimanga disponibile anche in caso di guasto di un intero sito, senza la complessità di un’infrastruttura di archiviazione condivisa.
@@ -68,7 +68,7 @@ L’HADR sincrono richiede una LAN estesa o una VLAN estesa per tre motivi fonda
 ### Come implementare HADR su una rete lenta? {#hadr-slow-network-architecture}
 
 
-![Architettura HADR che separa l’alta disponibilità dal ripristino di emergenza](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![Architettura HADR che separa l’alta disponibilità dal ripristino di emergenza](/images/en/hadr-slow-network-1.png "w:256")
 
 
 Per implementare HADR su una rete lenta (WAN), l’architettura separa in genere **l’alta disponibilità** dal **ripristino di emergenza**. In questo scenario, due nodi vengono distribuiti nel sito primario per la ridondanza locale, mentre una strategia di backup o di replica asincrona separata viene utilizzata per proteggere i dati in un sito remoto distante.
@@ -91,11 +91,11 @@ Poiché la replica asincrona su una rete lenta comporta una potenziale perdita d
 ### Confronto tra alta disponibilità e backup dei dati {#ha-vs-backup-comparison}
 
 
-![Logo del software di alta disponibilità SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![Logo del software di alta disponibilità SafeKit](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![Icona della strategia di backup dei dati](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![Icona della strategia di backup dei dati](/images/en/backup-icon.png "w:64")
 
 
 Sebbene entrambi siano fondamentali per la protezione dei dati, **l’alta disponibilità (HA)** e **le soluzioni di backup** si rivolgono a rischi diversi. **L’alta disponibilità**, basata su SafeKit, fornisce un meccanismo di failover "live" per mantenere le applicazioni accessibili durante le interruzioni del server o i guasti hardware. Al contrario, una **soluzione di backup** funge da archivio "storico". Mentre l’HA garantisce una disponibilità del sistema del 99,99% replicando i dati in tempo reale, il backup si concentra sull’integrità dei dati, fornendo i punti di ripristino necessari per recuperare da errori logici, eliminazioni accidentali o attacchi ransomware.

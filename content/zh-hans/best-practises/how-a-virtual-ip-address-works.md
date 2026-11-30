@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "高可用性集群中的虚拟 IP 地址是什么？, SafeKit 中的虚拟 IP 实现, 虚拟 IP 在同一子网（mirror 集群）中的工作原理, 虚拟 IP 如何通过负载均衡器（mirror 集群）在不同子网之间工作, 虚拟 IP 如何通过云提供商 CLI（mirror 集群）在不同子网之间工作, BGP（mirror 集群）如何使虚拟 IP 跨不同子网工作, DNS 重定向如何在不同子网（mirror 集群）之间工作, 虚拟 IP 负载均衡器在同一子网上的 farm 集群中如何工作, 负载均衡虚拟 IP 如何在不同子网（farm 集群）之间工作, 比较：虚拟 IP 的实现、延迟和应用程序透明度, 虚拟 IP 常见问题"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "什么是虚拟 IP？它与物理 IP 有何不同？", "answer": "**物理 IP 地址**与网卡相关联 **。 虚拟 IP** 不与硬件相关联。在 SafeKit 集群中，客户端始终使用虚拟 IP。如果主服务器发生故障，虚拟 IP 会自动移动到健康的节点。您无需更改客户端配置。"}, {"question": "使用虚拟 IP 是否需要硬件负载均衡器？", "answer": "不需要。**SafeKit** 使用软件管理虚拟 IP **。在同一子网中，它使用 IP 别名**和**免费 ARP (GARP)** 来重定向流量。您不需要外部负载均衡器或代理服务器。"}, {"question": "什么是免费 ARP (GARP)？它有什么用？", "answer": "**免费 ARP (GARP)** 是一种发送给所有设备的网络消息 **。它会更新交换机和路由器的 ARP 表。在故障转移时，新的主服务器会发送 GARP 消息。该消息表示 虚拟 IP** 现在已链接到新主服务器的 MAC 地址。然后流量会立即重新路由。"}, {"question": "我可以将 DNS 名称与虚拟 IP 关联吗？", "answer": "**是的。** 为虚拟 IP 创建一个标准的 A 记录 **。重定向是在 虚拟 IP 级别**（使用 ARP 或网络重定向）完成的，**而不是在 DNS 级别**。您不会遇到 DNS 延迟或 TTL 问题，并且故障转移**对应用程序保持透明**。"}, {"question": "虚拟 IP 在云中（AWS、Azure、GCP）是如何工作的？", "answer": "在云中，第 2 层 GARP 消息不可用于重新路由虚拟 IP。SafeKit 可与**云负载均衡器**（AWS 弹性负载均衡、Azure Load Balancer 或 Google Cloud Load Balancing）配合使用 **。SafeKit 提供 健康检查 URL**。负载均衡器读取该 URL 并将流量发送到活动节点。"}, {"question": "对于灾难恢复而言，扩展 VLAN 比负载均衡器更好吗？", "answer": "**是的**。在远程数据中心之间，**扩展 VLAN** 通常更好，因为故障转移**对应用程序保持透明**。**虚拟 IP 不会改变**，因此在数据中心之间发生故障转移后，应用程序及其客户端将继续使用相同的地址。"}, {"question": "与虚拟 IP 相比，DNS 重定向的限制是什么？", "answer": "**DNS 重定向**取决于 **TTL（生存时间）** 和客户端 DNS 缓存 **。恢复可能需要数小时。此外， 未执行新的 DNS 查询的客户端**将继续使用失败的服务器 **。 虚拟 IP** 会立即通过第 2 层的 GARP 消息进行重路由。客户端 DNS 缓存没有影响。"}, {"question": "为什么本地虚拟 IP 对应用程序透明度很重要？", "answer": "使用本地**虚拟 IP** 时，应用程序使用不变的地址 **。SafeKit 在 内核**中进行重定向。应用程序看不到故障转移。使用 DNAT 时，应用程序使用的地址会发生变化。"}, {"question": "虚拟 IP 会保留原始客户端 IP 地址吗？", "answer": "是的。SafeKit 不使用源 NAT (SNAT)。虚拟 IP 位于活动服务器上，因此应用程序会收到**原始客户端 IP**。这对于安全审计、会话持久性和监管日志非常重要。"}]
 ---
@@ -39,7 +39,7 @@ schemaFaq: [{"question": "什么是虚拟 IP？它与物理 IP 有何不同？",
   * [虚拟 IP 常见问题](#virtual-ip-faq)
   * [🔍 探索 SafeKit](#hub)
 
-![Eviden SafeKit 中虚拟 IP 行为的比较图：mirror 集群在活动节点上显示浮动 IP，而 farm 集群在所有节点上显示网络负载均衡。](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Eviden SafeKit 中虚拟 IP 行为的比较图：mirror 集群在活动节点上显示浮动 IP，而 farm 集群在所有节点上显示网络负载均衡。](/images/en/vip-3-1024.jpg "w:512")
 
 **在 SafeKit 中为 mirror 和 <span class="notranslate farm-term" translate="no">farm</span> 集群实现虚拟 IP。**
 
@@ -54,7 +54,7 @@ schemaFaq: [{"question": "什么是虚拟 IP？它与物理 IP 有何不同？",
 ### 本地 mirror 集群：Windows 或 Linux 上的 2 节点故障转移 {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![SafeKit 在同一子网的两台服务器之间实现虚拟 IP 故障转移机制](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![SafeKit 在同一子网的两台服务器之间实现虚拟 IP 故障转移机制](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 在 **SafeKit mirror 集群**中，两个节点位于同一子网中 **。高可用性使用 虚拟 IP。SafeKit** 在操作系统的网络堆栈中管理虚拟 IP **。无需特殊硬件。虚拟 IP 通过 IP 别名**添加到服务器 1 和服务器 2 的物理 IP 地址中。客户端始终连接到虚拟 IP。
 
@@ -81,7 +81,7 @@ schemaFaq: [{"question": "什么是虚拟 IP？它与物理 IP 有何不同？",
 
 ### 带 SafeKit 健康检查的负载均衡器 {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![使用负载均衡器跨两个不同子网进行虚拟 IP 故障转移的示意图](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![使用负载均衡器跨两个不同子网进行虚拟 IP 故障转移的示意图](/images/en/vip-mirror-different-subnet.png "w:256")
 
 当节点位于**不同的子网**中时，免费 ARP 无法移动虚拟 IP **。在这种情况下，虚拟 IP 位于 负载均衡器**上。负载均衡器将流量发送到主服务器。
 
@@ -192,7 +192,7 @@ SafeKit 在每个节点上提供一个**健康检查 URL**：
 
 ### 示例：DNS 解析和保留旧 IP 的客户端 {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![显示高可用性集群中 DNS 名称解析到物理 IP 1 的图表](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![显示高可用性集群中 DNS 名称解析到物理 IP 1 的图表](/images/en/dns-rerouting.png "w:256")
 
  DNS 解析：客户端仍连接到高可用性集群中的物理 IP 1
 
@@ -234,7 +234,7 @@ DNS 重定向不是一个可靠的高可用性解决方案。仅当所有客户�
 ### <span class="notranslate farm-term" translate="no">Farm</span> 集群架构：在 Windows 或 Linux 节点之间进行负载平衡 {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![同一子网内负载均衡虚拟 IP 的示意图](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![同一子网内负载均衡虚拟 IP 的示意图](/images/en/vip-farm-same-subnet.png "w:256")
 
 在**负载均衡 <span class="notranslate farm-term" translate="no">farm</span> 集群**中，客户端连接到虚拟 IP，请求同时在多个服务器之间共享 **。此示例显示了两个节点。您可以向集群添加更多节点。在同一子网中，虚拟 IP 在集群中 每个服务器**的网络卡上配置为 IP 别名。
 
@@ -266,7 +266,7 @@ DNS 重定向不是一个可靠的高可用性解决方案。仅当所有客户�
 ### 跨子网的 <span class="notranslate farm-term" translate="no">farm</span> 集群：多个 Windows 或 Linux 节点 {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![跨两个不同子网运行的负载均衡 farm 集群的示意图](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![跨两个不同子网运行的负载均衡 farm 集群的示意图](/images/en/vip-farm-different-subnet.png "w:256")
 
 当 <span class="notranslate farm-term" translate="no">farm</span> 节点位于**不同的子网**中（例如，位于多个云可用区中）时，**虚拟 IP** 位于外部**负载均衡器**上。负载均衡器将流量发送到每个子网中服务器的物理 IP 地址。
 

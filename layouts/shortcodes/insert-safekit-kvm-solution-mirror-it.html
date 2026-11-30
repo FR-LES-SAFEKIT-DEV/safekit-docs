@@ -4,7 +4,7 @@
 {{- $app := .Get "app" -}}
 {{- if or (not $app) (eq $app "KVM") -}}{{- $app = "applicazioni critiche" -}}{{- end -}}
 
-![Cluster di alta disponibilità KVM SafeKit per {{ $app }}: replica delle VM in tempo reale e failover automatico](/wp-content/uploads/2026/01/safekit-kvm-repli-720-720.jpg "w:512")
+![Cluster di alta disponibilità KVM SafeKit per {{ $app }}: replica delle VM in tempo reale e failover automatico](/images/en/safekit-kvm-repli-720-720.jpg "w:512")
 
 **Cluster KVM SafeKit per {{ $app }}**
 
@@ -30,7 +30,7 @@ I passaggi seguenti descrivono una VM in un modulo mirror. Ogni VM replicata vie
 
 Il server 1 (PRIM) esegue la VM. SafeKit replica i file della VM (disco rigido virtuale e configurazione della VM) in tempo reale. Solo le modifiche ai file vengono inviate sulla rete.
 
-![Replica a livello di byte dei file della VM in un cluster SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replica a livello di byte dei file della VM in un cluster SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 La replica è [sincrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). A differenza della replica asincrona, nessun dato viene perso in caso di guasto.
 
@@ -42,7 +42,7 @@ Quando il server 1 si guasta, il server 2 subentra. SafeKit riavvia la VM sul se
 
 La VM viene eseguita sul server 2 e aggiorna i propri file locali. Questi aggiornamenti non vengono più replicati sul server 1.
 
-![Failover della VM in un cluster SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover della VM in un cluster SafeKit](/images/en/safekit-stop-alone-300.png "w:300")
 
 Il tempo di failover è il tempo di rilevamento del guasto (30 secondi per impostazione predefinita) più il tempo di riavvio della VM.
 
@@ -50,7 +50,7 @@ Il tempo di failover è il tempo di rilevamento del guasto (30 secondi per impos
 
 Il failback consiste nel riavviare il server 1 dopo aver risolto il problema. SafeKit risincronizza automaticamente i file della VM.
 
-![Failback in un cluster SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in un cluster SafeKit](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 Il failback non arresta la VM. La VM continua a funzionare sul server 2.
 
@@ -58,13 +58,13 @@ Il failback non arresta la VM. La VM continua a funzionare sul server 2.
 
 Dopo la risincronizzazione, i file della VM sono di nuovo in modalità mirror, come nel passaggio 1. Il cluster è di nuovo in modalità alta disponibilità. La VM viene eseguita sul server 2 e SafeKit replica gli aggiornamenti dei file sul server 1.
 
-![Ritorno al funzionamento normale in un cluster SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Ritorno al funzionamento normale in un cluster SafeKit](/images/en/safekit-second-prim-300.png "w:300")
 
 Per eseguire di nuovo la VM sul server 1, è possibile spostarla manualmente nella console web al momento opportuno. È anche possibile configurare uno spostamento automatico.
 
 ### Come configurare un cluster KVM SafeKit? {#safekit-mirror-cluster-configure}
 
-![Console web SafeKit: configurazione di un cluster KVM a 2 nodi, con replica delle VM e failover automatico](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
+![Console web SafeKit: configurazione di un cluster KVM a 2 nodi, con replica delle VM e failover automatico](/images/en/21-module-kvm-edit-config-1.png "w:694")
 
 La **console web SafeKit** rende la configurazione semplice. In pochi passaggi si configura un **cluster SafeKit**:
 
@@ -75,7 +75,7 @@ Il cluster include un [checker di split-brain che gestisce l’isolamento di ret
 
 ### Come monitorare un cluster KVM SafeKit? {#safekit-mirror-cluster-monitoring}
 
-![Console web SafeKit: monitoraggio di un cluster mirror a 2 nodi, con gli stati PRIM e SECOND e la replica in tempo reale](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![Console web SafeKit: monitoraggio di un cluster mirror a 2 nodi, con gli stati PRIM e SECOND e la replica in tempo reale](/images/en/14-monitoring-prim-second.png "w:604")
 
 La **console web SafeKit** mostra in tempo reale lo stato del cluster e l’avanzamento della sincronizzazione dei dati.
 

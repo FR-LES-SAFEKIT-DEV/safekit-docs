@@ -7,7 +7,7 @@ lang: "de"
 topics: "Dateireplikation auf Byte-Ebene vs. Festplattenreplikation auf Blockebene in einem Hochverfügbarkeitscluster, Vor- und Nachteile der Dateireplikation auf Byte-Ebene im Vergleich zur Festplattenreplikation auf Blockebene"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dieser Artikel vergleicht die Vor- und Nachteile der Dateireplikation auf Byte-Ebene und der Festplattenreplikation auf Blockebene in einem Hochverfügbarkeitscluster. Dabei werden vier Kriterien betrachtet: das Volumen der replizierten Daten, die Auswirkungen auf die Organisation von Anwendungsdaten, die Wiederherstellungszeit und die Einfachheit der Implementierung.
 
 
-![Dateireplikation auf Byte-Ebene vs. Festplattenreplikation auf Blockebene](/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png "w:200")
+![Dateireplikation auf Byte-Ebene vs. Festplattenreplikation auf Blockebene](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 Die folgende Vergleichstabelle erläutert detailliert die von SafeKit implementierte Dateireplikation auf Byte-Ebene. SafeKit ist ein Softwareprodukt für Hochverfügbarkeit.

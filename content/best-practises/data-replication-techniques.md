@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -19,7 +19,7 @@ schemaType: "TechArticle"
 This article compares the pros and cons of data replication techniques at database level, disk level and file level in high availability clusters. It looks at three criteria: failover, failback and simplicity of implementation.
 
 
-![Data replication techniques](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![Data replication techniques](/images/en/data-replication-techniques.png "w:128")
 
 
 The comparison tables below explain in detail the data replication techniques implemented by SafeKit, a high availability software product.

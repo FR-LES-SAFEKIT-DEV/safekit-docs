@@ -7,13 +7,13 @@ lang: "ar"
 topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Article"
 ---
 
 # برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}
 
-![برامج التوافر العالي: تجميع خوادم Windows و Linux باستخدام SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png)
+![برامج التوافر العالي: تجميع خوادم Windows و Linux باستخدام SafeKit](/images/en/safekit-icon-512x512-1.png)
 
 ## عرض تقديمي موجز لـ SafeKit في 30 ثانية {#30-seconds-elevator-pitch-for-safekit}
 

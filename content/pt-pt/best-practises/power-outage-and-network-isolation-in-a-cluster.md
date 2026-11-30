@@ -7,7 +7,7 @@ lang: "pt-pt"
 topics: "Quais são os diferentes cenários em caso de isolamento de rede num cluster?, Quais são os diferentes cenários em caso de falha de energia num cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 

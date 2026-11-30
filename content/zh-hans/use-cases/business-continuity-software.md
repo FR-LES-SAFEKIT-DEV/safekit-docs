@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "分布式企业中的业务连续性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 分布式企业在许多分支机构运行相同的关键应用程序。使用 SafeKit，部署数十个相同的集群非常简单。
 
 
-![分布式企业中的业务连续性软件](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![分布式企业中的业务连续性软件](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### 如何在没有特定 IT 技能的情况下部署业务连续性软件？ {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

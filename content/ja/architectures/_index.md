@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit にはどのような高可用性アーキテクチャとソフトウェアクラスターがありますか？, SafeKit で高可用性クラスターを構築する方法"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 27 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### Mirror クラスター {#mirror-cluster}
 
 
-![SafeKit mirror クラスター](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror クラスター](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [詳細情報](</ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> クラスター {#farm-cluster}
 
 
-![SafeKit farm クラスター](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit farm クラスター](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [詳細情報](</ja/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> ＋ mirror クラスター {#farmmirror-cluster}
 
 
-![SafeKit farm + mirror クラスター](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit farm + mirror クラスター](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [詳細情報](</ja/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### アクティブ/アクティブクラスター {#activeactive-cluster}
 
 
-![リアルタイムレプリケーション対応の SafeKit アクティブ・アクティブクラスター](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![リアルタイムレプリケーション対応の SafeKit アクティブ・アクティブクラスター](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [詳細情報](</ja/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### N-1 クラスター {#n-1-cluster}
 
 
-![SafeKit N-1 冗長化クラスター](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit N-1 冗長化クラスター](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [詳細情報](</ja/architectures/n-1-redundancy/>)

@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "通过数据复制和应用程序故障转移，实现从 N 台服务器到 1 台服务器的高可用性"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-300-3.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### N-1 冗余 {#n-1-redundancy}
 
 
-![使用 SafeKit 的 N-1 冗余集群](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![使用 SafeKit 的 N-1 冗余集群](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 ### N-1 冗余是如何工作的？ {#how-the-n-1-redundancy-works}

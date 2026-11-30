@@ -24,7 +24,7 @@
 ℹ️ Web コンソールを保護するには、ユーザーガイドの 🛠️ [11. SafeKit Web サービスの保護を](/ja/resources/safekit-user-guide-82/#https)参照してください。
 
 
-![{{ .Get "app" }} クラスター用 SafeKit ウェブコンソール](/wp-content/uploads/2024/03/01-login-large.png)
+![{{ .Get "app" }} クラスター用 SafeKit ウェブコンソール](/images/en/01-login-large.png)
 
 
 ### 2. ノードアドレスの設定 {#2-configure-node-addresses}
@@ -41,7 +41,7 @@
 ℹ️ `Advanced configuration` をクリックして、`cluster.xml`。ファイルを表示します。コンソールはこのファイルを埋めて、両方のノードにデプロイします。
 
 
-![{{ .Get "app" }} クラスターのノードアドレス](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![{{ .Get "app" }} クラスターのノードアドレス](/images/en/02-cluster-edit.png)
 
 
 ### 3. モジュールを選択します {#3-select-a-module}
@@ -54,7 +54,7 @@
 ℹ️ インストール中にモジュールファイル `xxx.safe` を追加した場合、コンソールは `node1` の `Application_Modules/generic/` ディレクトリでそれを検索します。
 
 
-![{{ .Get "app" }} のモジュールを選択してください](/wp-content/uploads/2024/03/04-module-new.png)
+![{{ .Get "app" }} のモジュールを選択してください](/images/en/04-module-new.png)
 
 
 ### 4. モジュールを構成する {#4-configure-the-module}
@@ -79,7 +79,7 @@
 ℹ️ 設定を適用すると、SafeKit Windows サービスの起動の種類を `Manual` に設定します。サービスはシステム起動時ではなく、モジュールと共に起動します。また、SafeKit Linux でこれらのサービスがシステム起動時に起動するのを防ぎます。
 
 
-![{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> のモジュール設定](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> のモジュール設定](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. スクリプトを編集する（任意） {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@
   * スクリプト `start_both.ps1` 各サービスもチェックします。サービスが起動に失敗した場合、モジュールを停止します。
 
 
-![{{ .Get "app" }} モジュールのスクリプトを再起動](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![{{ .Get "app" }} モジュールのスクリプトを再起動](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. 通信の暗号化（オプション） {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@
   * ノード間の通信暗号化を有効にしたままにしてください。
 
 
-![{{ .Get "app" }} モジュールの通信暗号化](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![{{ .Get "app" }} モジュールの通信暗号化](/images/en/07-module-encryption-1.png)
 
 
 ### 7. 保存して適用 {#7-save-and-apply}
@@ -107,7 +107,7 @@
   * `Save and apply` をクリックすると、両方のノードに構成とスクリプトがデプロイされます。
 
 
-![{{ .Get "app" }} モジュールの構成のデプロイ](/wp-content/uploads/2025/05/08-module-save-1.png)
+![{{ .Get "app" }} モジュールの構成のデプロイ](/images/en/08-module-save-1.png)
 
 
 ### 8. 設定結果を確認する {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@
   * ノードに ❌ `Failure` と表示されている場合は、▼パネルを展開してメッセージを読んでください。ヘルプが必要な場合は、SafeKit AI 🤖 を使用してください。
 
 
-![{{ .Get "app" }} モジュールの構成結果](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![{{ .Get "app" }} モジュールの構成結果](/images/en/09-module-save-check-1.png)
 
 
 ### 9. ノード 1 とノード 2 で <span class="notranslate farm-term" translate="no">farm</span> クラスターを起動します {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@
   * 画像のように、⋯メニューを開き、両方のノードで `Start` を選択します。
 
 
-![両方のノードで {{ .Get "app" }} クラスターを起動します](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![両方のノードで {{ .Get "app" }} クラスターを起動します](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. 両方のノードが `UP`（緑色）になるまで待ちます {#10-wait-until-both-nodes-are-up-green}
 
 <p>両方のノードが <code>UP</code>（緑）の状態に達している必要があります。これは、両方のノードで <code>start_both</code> スクリプトが実行されたことを意味します。</p>
 
-<p> ⚠️ ノードが <code>UP</code>（緑）に到達しない場合、またはアプリケーションが起動しない場合は、その <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">ログを確認してください 🖼️</a>。</p>
+<p> ⚠️ ノードが <code>UP</code>（緑）に到達しない場合、またはアプリケーションが起動しない場合は、その <a href="/images/en/37-module-log-farm-script.png">ログを確認してください 🖼️</a>。</p>
 
   * `node1` または `node2` の 🔍 アイコンをクリックして、モジュールログを開きます。モジュールを停止させたチェックなどのエラーを探します。
   * ログで `start_both` をクリックします。スクリプトの出力が右側に表示されます。サービス起動エラーがないか確認します。
   * ログメッセージについては、SafeKit AI 🤖 をご利用ください。
 
 
-ℹ️ 🕒**[タイムライン 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** を使用して、クラスター内のイベントの順序を理解します。
+ℹ️ 🕒**[タイムライン 🖼️](/images/en/safekit-console-timeline.png)** を使用して、クラスター内のイベントの順序を理解します。
 
 
-![{{ .Get "app" }} クラスターの両方のノードが稼働しています](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![{{ .Get "app" }} クラスターの両方のノードが稼働しています](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. テスト {#11-testing}
 
 SafeKit にはモザイクテストが組み込まれています。[SafeKit farm クラスターにおけるロードバランシング仮想 IP アドレスのテストを](/ja/best-practises/test-load-balancing-vip-farm/)参照してください。
 
-![モザイクで {{ .Get "app" }} の仮想 IP アドレスをテストする](/wp-content/uploads/2024/03/appli-19.png)
+![モザイクで {{ .Get "app" }} の仮想 IP アドレスをテストする](/images/en/appli-19-2024.png)
 
 ℹ️ 詳細と動画については、[SafeKit オンライン研修を](/ja/resources/safekit-on-line-training/)ご覧ください。
 
@@ -161,4 +161,4 @@ SafeKit にはモザイクテストが組み込まれています。[SafeKit far
 ℹ️ 詳細については、[SafeKit サポートを](/ja/resources/safekit-support/)ご覧ください。
 
 
-![{{ .Get "app" }} クラスターのスナップショットをサポート](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![{{ .Get "app" }} クラスターのスナップショットをサポート](/images/en/32-snapshots-network-load-balancing-cluster.png)

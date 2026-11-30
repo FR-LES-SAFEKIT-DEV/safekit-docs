@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit 功能, 选择您的保护级别, 适用于您应用程序的现成模块, 客户用例, 简单且可预测的定价, 需要考虑的局限性, SafeKit 视频库"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ SafeKit 将四种功能整合到单一产品中，可在 Windows 和 Linux 上�
 | **自动回切** | 修复后的服务器会在后台重新同步，同时应用程序会继续运行。 |
 | **负载均衡** | 网络负载均衡在服务器内部运行，无需外部负载均衡器或代理。 |
 
-![SafeKit Web 控制台监控适用于 Windows 和 Linux 的双节点 mirror 集群，包括 PRIM 和 SECOND 服务器以及主动数据复制](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![SafeKit Web 控制台监控适用于 Windows 和 Linux 的双节点 mirror 集群，包括 PRIM 和 SECOND 服务器以及主动数据复制](/images/en/mirror-monitoring-prim-second.png)
 
 您不需要 SAN、仲裁磁盘、Active Directory，也不需要企业版操作系统或数据库。
 

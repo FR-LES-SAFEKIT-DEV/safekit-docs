@@ -7,7 +7,7 @@ lang: "ko"
 topics: "고가용성 클러스터에서 가상 IP 주소란 무엇인가요?, SafeKit의 가상 IP 구현, 가상 IP가 동일한 서브넷(mirror 클러스터)에서 작동하는 방식, 로드 밸런서(mirror 클러스터)를 사용하여 서로 다른 서브넷에서 가상 IP가 작동하는 방식, 클라우드 제공업체 CLI를 사용하여 서로 다른 서브넷에서 가상 IP가 작동하는 방식(mirror 클러스터), BGP(mirror 클러스터)를 사용하여 서로 다른 서브넷에서 가상 IP가 작동하는 방식, DNS 리디렉션이 서로 다른 서브넷(mirror 클러스터)에서 작동하는 방식, 동일 서브넷의 farm 클러스터에서 가상 IP 로드 밸런싱이 작동하는 방식, 로드 밸런싱된 가상 IP가 서로 다른 서브넷(farm 클러스터)에서 작동하는 방식, 비교: 가상 IP 구현 지연 시간 및 애플리케이션 투명성, 가상 IP에 대한 자주 묻는 질문"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "가상 IP란 무엇이며, 물리적 IP와는 어떻게 다른가요?", "answer": "**물리적 IP 주소는** 하나의 네트워크 카드에 연결됩니다. **가상 IP**는 하드웨어에 연결되지 않습니다. SafeKit 클러스터에서 클라이언트는 항상 가상 IP를 사용합니다. 기본 서버 장애가 발생하면 가상 IP는 자동으로 정상 노드로 이동합니다. 클라이언트 구성을 변경할 필요가 없습니다."}, {"question": "가상 IP를 사용하려면 하드웨어 로드 밸런서가 필요한가요?", "answer": "아니요. **SafeKit은** 소프트웨어로 가상 IP를 관리합니다. 동일한 서브넷에서 **IP 별칭 지정** 및 **Gratuitous ARP (GARP)를** 사용하여 트래픽을 리디렉션합니다. 외부 로드 밸런서나 프록시 서버가 필요하지 않습니다."}, {"question": "Gratuitous ARP (GARP)란 무엇이며 왜 사용되나요?", "answer": "**GARP (Gratuitous ARP)**는 모든 장치에 전송되는 네트워크 메시지입니다. 이 메시지는 스위치와 라우터의 ARP 테이블을 업데이트합니다. 장애 조치 시 새 기본 서버 GARP 메시지를 보냅니다. 이 메시지는 **가상 IP가** 이제 새 기본 서버 의 MAC 주소에 연결되었음을 나타냅니다. 그러면 트래픽이 즉시 다시 라우팅됩니다."}, {"question": "가상 IP에 DNS 이름을 연결할 수 있나요?", "answer": "**예.** 가상 IP에 대한 표준 A 레코드를 만드세요. 리디렉션은 **DNS 수준이 아닌** **가상 IP 수준** (ARP 또는 네트워크 리디렉션 사용)에서 이루어집니다. DNS 지연이나 TTL 문제가 발생하지 않으며, 장애 조치는 **애플리케이션에 투명** 하게 유지됩니다."}, {"question": "클라우드(AWS, Azure, GCP)에서 가상 IP는 어떻게 작동하나요?", "answer": "클라우드에서는 가상 IP를 리디렉션하는 데 레이어 2 GARP 메시지를 사용할 수 없습니다. SafeKit은 **클라우드 로드 밸런서** (AWS Elastic Load Balancing, Azure Load Balancer 또는 Google Cloud Load Balancing)와 함께 작동합니다. SafeKit은 **상태 확인 URL을** 제공합니다. 로드 밸런서는 이 URL을 읽고 트래픽을 활성 노드로 보냅니다."}, {"question": "재해 복구를 위해 로드 밸런서보다 확장 VLAN 더 나은가요?", "answer": "**예**. 원격 데이터 센터 간에는 장애 조치가 **애플리케이션에 투명하게** 유지되므로 **확장 VLAN** 더 나은 경우가 많습니다. **가상 IP가 변경되지 않으므로** 데이터 센터 간 장애 조치 후에도 애플리케이션과 클라이언트는 동일한 주소를 계속 사용합니다."}, {"question": "가상 IP와 비교했을 때 DNS 리디렉션의 한계는 무엇인가요?", "answer": "**DNS 리디렉션은** **TTL(Time to Live)**과 클라이언트 DNS 캐시에 따라 달라집니다. 복구하는 데 몇 시간이 걸릴 수 있습니다. 또한, **새로운 DNS 조회를 수행하지 않는 클라이언트는** 계속해서 실패한 서버를 사용합니다. **가상 IP**는 레이어 2에서 GARP 메시지로 즉시 리디렉션됩니다. 클라이언트 DNS 캐시는 영향을 미치지 않습니다."}, {"question": "애플리케이션 투명성을 위해 로컬 가상 IP가 중요한 이유는 무엇입니까?", "answer": "로컬 **가상 IP를** 사용하면 애플리케이션은 변경되지 않는 주소를 사용합니다. SafeKit은 **커널**에서 리디렉션을 수행합니다. 애플리케이션은 장애 조치를 보지 못합니다. DNAT를 사용하면 애플리케이션에서 사용하는 주소가 변경됩니다."}, {"question": "가상 IP는 원래 클라이언트 IP 주소를 유지하나요?", "answer": "네. SafeKit은 SNAT(Source NAT)을 사용하지 않습니다. 가상 IP는 활성 서버에 로컬로 있으므로 애플리케이션은 **원래 클라이언트 IP를** 수신합니다. 이는 보안 감사, 세션 지속성 및 규제 로그에 중요합니다."}]
 ---
@@ -39,7 +39,7 @@ schemaFaq: [{"question": "가상 IP란 무엇이며, 물리적 IP와는 어떻�
   * [가상 IP에 대한 자주 묻는 질문](#virtual-ip-faq)
   * [🔍 SafeKit 살펴보기](#hub)
 
-![Eviden SafeKit의 가상 IP 동작 비교 다이어그램: 활성 노드에 플로팅 IP를 표시하는 mirror 클러스터와 모든 노드에 네트워크 부하 분산을 표시하는 farm 클러스터 .](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Eviden SafeKit의 가상 IP 동작 비교 다이어그램: 활성 노드에 플로팅 IP를 표시하는 mirror 클러스터와 모든 노드에 네트워크 부하 분산을 표시하는 farm 클러스터 .](/images/en/vip-3-1024.jpg "w:512")
 
 **SafeKit의 mirror 및 <span class="notranslate farm-term" translate="no">farm</span> 클러스터용 가상 IP 구현.**
 
@@ -54,7 +54,7 @@ schemaFaq: [{"question": "가상 IP란 무엇이며, 물리적 IP와는 어떻�
 ### 로컬 mirror 클러스터 : Windows 또는 Linux에서 2노드 장애 조치 {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![동일 서브넷 내 두 서버 간 SafeKit 가상 IP 장애 조치 메커니즘](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![동일 서브넷 내 두 서버 간 SafeKit 가상 IP 장애 조치 메커니즘](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 **SafeKit mirror 클러스터**에서 두 노드는 동일한 서브넷에 있습니다. 고가용성은 **가상 IP를** 사용합니다. SafeKit은 운영 체제 네트워크 스택에서 가상 IP를 관리합니다. 특별한 하드웨어는 필요하지 않습니다. 가상 IP는 **IP 별칭을** 사용하여 서버 1과 서버 2의 실제 IP 주소에 추가됩니다. 클라이언트는 항상 가상 IP에 연결합니다.
 
@@ -81,7 +81,7 @@ schemaFaq: [{"question": "가상 IP란 무엇이며, 물리적 IP와는 어떻�
 
 ### SafeKit 상태 확인 기능이 있는 로드 밸런서 {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![두 개의 서로 다른 서브넷에 걸쳐 로드 밸런서를 사용하여 가상 IP 장애 조치를 수행하는 다이어그램](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![두 개의 서로 다른 서브넷에 걸쳐 로드 밸런서를 사용하여 가상 IP 장애 조치를 수행하는 다이어그램](/images/en/vip-mirror-different-subnet.png "w:256")
 
 노드가 **서로 다른 서브넷**에 있는 경우, Gratuitous ARP 가상 IP를 이동할 수 없습니다. 이 경우 가상 IP는 **로드 밸런서**에 있습니다. 로드 밸런서는 트래픽을 기본 서버 로 보냅니다.
 
@@ -192,7 +192,7 @@ DNS 리디렉션을 사용하면 **단일 가상 IP가 없습니다**. 클라이
 
 ### 예시: DNS 확인 및 이전 IP를 유지하는 클라이언트 {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![고가용성 클러스터에서 물리적 IP 1로 DNS 이름 확인을 보여주는 다이어그램](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![고가용성 클러스터에서 물리적 IP 1로 DNS 이름 확인을 보여주는 다이어그램](/images/en/dns-rerouting.png "w:256")
 
  DNS 확인 : 클라이언트는 여전히 고가용성 클러스터의 물리적 IP 1에 연결되어 있습니다.
 
@@ -234,7 +234,7 @@ DNS 리디렉션은 안정적인 고가용성 솔루션이 아닙니다. 모든 
 ### <span class="notranslate farm-term" translate="no">Farm</span> 클러스터 아키텍처: Windows 또는 Linux 노드 간의 부하 분산 {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![동일 서브넷 내 로드 밸런싱 가상 IP 다이어그램](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![동일 서브넷 내 로드 밸런싱 가상 IP 다이어그램](/images/en/vip-farm-same-subnet.png "w:256")
 
 **로드 밸런싱 <span class="notranslate farm-term" translate="no">farm</span> 클러스터**에서 클라이언트는 가상 IP에 연결하고 요청은 여러 서버 간에 동시에 공유됩니다. 이 예시에서는 두 개의 노드를 보여줍니다. 클러스터에 노드를 더 추가할 수 있습니다. 동일한 서브넷에서 가상 IP는 클러스터의 **모든 서버** 네트워크 카드에 IP 별칭으로 구성됩니다.
 
@@ -266,7 +266,7 @@ DNS 리디렉션은 안정적인 고가용성 솔루션이 아닙니다. 모든 
 ### 교차 서브넷 <span class="notranslate farm-term" translate="no">farm</span> 클러스터 : 여러 Windows 또는 Linux 노드 {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![두 개의 서로 다른 서브넷에 걸쳐 작동하는 부하 분산 farm 클러스터의 다이어그램](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![두 개의 서로 다른 서브넷에 걸쳐 작동하는 부하 분산 farm 클러스터의 다이어그램](/images/en/vip-farm-different-subnet.png "w:256")
 
 <span class="notranslate farm-term" translate="no">farm</span> 노드가 **서로 다른 서브넷**에 있는 경우(예: 여러 클라우드 가용성 영역), **가상 IP**는 외부 **로드 밸런서**에 있습니다. 로드 밸런서는 트래픽을 각 서브넷에 있는 서버의 실제 IP 주소로 보냅니다.
 

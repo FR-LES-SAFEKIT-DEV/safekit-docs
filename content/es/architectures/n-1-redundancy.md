@@ -7,7 +7,7 @@ lang: "es"
 topics: "Alta disponibilidad con replicación de datos y conmutación por error de aplicaciones de N servidores a 1"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/02/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-300-3.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### Redundancia N-1 {#n-1-redundancy}
 
 
-![Clúster de redundancia N-1 con SafeKit](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![Clúster de redundancia N-1 con SafeKit](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 ### ¿Cómo funciona la redundancia N-1? {#how-the-n-1-redundancy-works}

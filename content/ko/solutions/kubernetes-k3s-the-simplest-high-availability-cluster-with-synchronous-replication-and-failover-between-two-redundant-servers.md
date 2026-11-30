@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ko"
 topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # 단 2개 노드로 구현하는 Kubernetes K3s 고가용성 {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![2노드 K3s 고가용성을 위한 SafeKit 아키텍처: 가상 IP, 실시간 복제, 자동 페일오버](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
+![2노드 K3s 고가용성을 위한 SafeKit 아키텍처: 가상 IP, 실시간 복제, 자동 페일오버](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
 
 **2노드 K3s 클러스터를 위한 비공유(shared-nothing) 고가용성(HA)**
 
@@ -54,7 +54,7 @@ NFS 스토리지 및 PV |  • 가상 IP와 NFS 포트 호스팅<br>• 활성 N
 이 단계는 **서버 1**(PRIM)과 **서버 2**(SECOND) 사이의 고가용성 아키텍처를 보여 줍니다. [아키텍처 표](#safekit-k3s-architecture-table)에 나와 있듯이 두 서버 모두 K3s 마스터 및 에이전트 구성 요소를 실행합니다.
 
 
-![Kubernetes K3s mirror 클러스터의 바이트 수준 파일 복제](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Kubernetes K3s mirror 클러스터의 바이트 수준 파일 복제](/images/en/safekit-prim-second-300.png "w:300")
 
 
 **가상 IP(VIP)**, **NFS 영구 스토리지**, **MariaDB**는 서버 1(PRIM)에서만 활성 상태입니다. 두 노드의 K3s 마스터는 가상 IP와 MariaDB 포트를 통해 클러스터 상태를 읽습니다. SafeKit은 MariaDB와 NFS 영구 파일의 [동기식 복제](</ko/best-practises/synchronous-replication-vs-asynchronous-replication/>)를 제공하므로, 장애가 발생해도 **데이터가 손실되지 않습니다(RPO=0)**.
@@ -66,7 +66,7 @@ K3s 마스터는 K3s 에이전트와 직접 통신하여 워크로드를 두 개
 **서버 1**(PRIM)에 장애가 발생하면 **서버 2**(SECOND)가 클러스터를 자동으로 넘겨받습니다.
 
 
-![Kubernetes K3s mirror 클러스터의 페일오버](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Kubernetes K3s mirror 클러스터의 페일오버](/images/en/safekit-stop-alone-300.png "w:300")
 
 
 SafeKit은 장애를 감지하고 클러스터의 **가상 IP 주소**를 즉시 서버 2로 이동합니다. 그런 다음 로컬 **MariaDB** 및 **NFS 서비스**를 시작합니다. 1단계의 동기식 복제 덕분에 모든 MariaDB 데이터베이스와 NFS 영구 볼륨(PV) 파일은 서버 2에서 이미 최신 상태이므로 데이터가 손실되지 않습니다.
@@ -80,7 +80,7 @@ SafeKit은 장애를 감지하고 클러스터의 **가상 IP 주소**를 즉시
 **페일백**은 문제를 해결한 후 서버 1이 다시 시작될 때 이루어집니다. SafeKit은 MariaDB와 NFS 파일을 자동으로 재동기화하며, 중단 기간 동안 서버 2에서 변경된 데이터만 복사합니다. 재통합 중에도 **서비스는 중단되지 않습니다**. K3s 마스터와 에이전트는 서버 2에서 계속 실행됩니다.
 
 
-![K3s mirror 클러스터의 자동 재동기화와 페일백](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![K3s mirror 클러스터의 자동 재동기화와 페일백](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 
 SafeKit은 서버가 중지된 방식에 따라 복구 시간을 조정합니다.
@@ -94,7 +94,7 @@ SafeKit은 서버가 중지된 방식에 따라 복구 시간을 조정합니다
 재통합 후 클러스터는 1단계와 같이 다시 **완전한 미러 모드**가 됩니다. 고가용성이 복원됩니다. **MariaDB**와 **NFS**는 서버 2에서 계속 활성 상태이며, SafeKit은 모든 파일 변경 내용을 서버 1로 실시간 복제합니다.
 
 
-![Kubernetes K3s mirror 클러스터의 정상 운영 복귀](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Kubernetes K3s mirror 클러스터의 정상 운영 복귀](/images/en/safekit-second-prim-300.png "w:300")
 
 
 **K3s 마스터**와 **K3s 에이전트**는 서버 1에서 자동으로 다시 시작됩니다. Kubernetes 스케줄러는 서버 1을 다시 정상 노드로 인식하고, Pod를 다시 옮겨 두 서버에 부하를 분산할 수 있습니다.
@@ -104,7 +104,7 @@ MariaDB와 NFS를 다시 서버 1(원래 PRIM 역할)에서 실행하려면, 관
 ### SafeKit mirror 클러스터를 구성하는 방법은 무엇입니까? {#safekit-mirror-cluster-configure}
 
 
-![SafeKit 웹 콘솔: 하트비트 네트워크, 가상 IP, 실시간 폴더 복제를 갖춘 mirror 클러스터 구성](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit 웹 콘솔: 하트비트 네트워크, 가상 IP, 실시간 폴더 복제를 갖춘 mirror 클러스터 구성](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit 웹 콘솔**을 사용하면 중요한 애플리케이션의 고가용성을 설정할 수 있습니다. 몇 단계만으로 **SafeKit mirror 클러스터**를 구성할 수 있습니다.
@@ -121,7 +121,7 @@ SafeKit 클러스터에는 스플릿 브레인 체커가 포함되어 있어, �
 ### SafeKit mirror 클러스터를 모니터링하는 방법은 무엇입니까? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit 웹 콘솔: PRIM 및 SECOND 상태와 활성 복제를 보여 주는 2노드 mirror 클러스터의 실시간 모니터링](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit 웹 콘솔: PRIM 및 SECOND 상태와 활성 복제를 보여 주는 2노드 mirror 클러스터의 실시간 모니터링](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit 콘솔**은 고가용성 인프라를 하나의 화면으로 보여 줍니다. 관리자는 클러스터의 **상태**를 확인하고 데이터 동기화를 실시간으로 추적할 수 있습니다.

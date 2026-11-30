@@ -23,7 +23,7 @@ You can also open the console from a workstation outside the cluster.
 ℹ️ To secure the web console, see 🛠️ [11\. Securing the SafeKit web service](/resources/safekit-user-guide-82/#https) in the User's Guide.
 
 
-![SafeKit web console for the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit web console for the {{ .Get "app" }} cluster](/images/en/01-login-large.png)
 
 
 ### 2. Configure node addresses
@@ -40,7 +40,7 @@ You can also open the console from a workstation outside the cluster.
 ℹ️ Click `Advanced configuration` to view the file `cluster.xml`. The console fills in this file and deploys it on both nodes.
 
 
-![Node addresses for the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Node addresses for the {{ .Get "app" }} cluster](/images/en/02-cluster-edit.png)
 
 
 ### 3. Select a module
@@ -53,7 +53,7 @@ You can also open the console from a workstation outside the cluster.
 ℹ️ If you added a module file `xxx.safe` during installation, the console looks for it in the directory `Application_Modules/generic/` on `node1`.
 
 
-![Choose the module for {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choose the module for {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configure the module
@@ -78,7 +78,7 @@ You can also open the console from a workstation outside the cluster.
 ℹ️ When you apply the configuration, SafeKit sets the Windows service startup type to `Manual`. Services start with the module, not at system boot. SafeKit also prevents these services from starting at system boot on Linux.
 
 
-![Module settings for the {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Module settings for the {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Edit scripts (optional)
@@ -90,7 +90,7 @@ You can also open the console from a workstation outside the cluster.
   * The script `start_both.ps1` also checks each service. It stops the module if a service fails to start.
 
 
-![Restart scripts for the {{ .Get "app" }} module](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Restart scripts for the {{ .Get "app" }} module](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Communication encryption (optional)
@@ -98,7 +98,7 @@ You can also open the console from a workstation outside the cluster.
   * Keep communication encryption enabled between nodes.
 
 
-![Communication encryption for the {{ .Get "app" }} module](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Communication encryption for the {{ .Get "app" }} module](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Save and apply
@@ -106,7 +106,7 @@ You can also open the console from a workstation outside the cluster.
   * Click `Save and apply` to deploy the configuration and scripts on both nodes.
 
 
-![Configuration deployment for the {{ .Get "app" }} module](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Configuration deployment for the {{ .Get "app" }} module](/images/en/08-module-save-1.png)
 
 
 ### 8. Check the configuration result
@@ -115,7 +115,7 @@ You can also open the console from a workstation outside the cluster.
   * If a node displays ❌ `Failure`, expand its ▼ panel and read the messages. Use the SafeKit AI 🤖 if you need help.
 
 
-![Configuration result for the {{ .Get "app" }} module](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Configuration result for the {{ .Get "app" }} module](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Start the <span class="notranslate farm-term" translate="no">farm</span> cluster on node 1 and node 2
@@ -123,31 +123,31 @@ You can also open the console from a workstation outside the cluster.
   * Open the ⋯ menu and select `Start` on both nodes, as shown in the image.
 
 
-![Start the {{ .Get "app" }} cluster on both nodes](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Start the {{ .Get "app" }} cluster on both nodes](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Wait until both nodes are `UP` (green)
 
 <p>Both nodes must reach the state <code>UP</code> (green). This means that the script <code>start_both</code> has run on both nodes.</p>
 
-<p>⚠️ If a node does not reach <code>UP</code> (green), or if the application does not start, check its <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">module log 🖼️</a>.</p>
+<p>⚠️ If a node does not reach <code>UP</code> (green), or if the application does not start, check its <a href="/images/en/37-module-log-farm-script.png">module log 🖼️</a>.</p>
 
   * Click the 🔍 icon for `node1` or `node2` to open the module log. Look for errors, such as a check that stopped the module.
   * In the log, click `start_both`. The script output appears on the right. Check for service startup errors.
   * Use the SafeKit AI 🤖 for help with log messages.
 
 
-ℹ️ Use the 🕒 **[timeline 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** to understand the sequence of events in the cluster.
+ℹ️ Use the 🕒 **[timeline 🖼️](/images/en/safekit-console-timeline.png)** to understand the sequence of events in the cluster.
 
 
-![Both nodes of the {{ .Get "app" }} cluster are running](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Both nodes of the {{ .Get "app" }} cluster are running](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Testing
 
 SafeKit includes a built-in mosaic test. See [Testing the load balancing virtual IP address in a SafeKit farm cluster](/best-practises/test-load-balancing-vip-farm/).
 
-![Test the virtual IP address of {{ .Get "app" }} with the mosaic](/wp-content/uploads/2024/03/appli-19.png)
+![Test the virtual IP address of {{ .Get "app" }} with the mosaic](/images/en/appli-19-2024.png)
 
 ℹ️ See the [SafeKit Online Training](/resources/safekit-on-line-training/) for more details and videos.
 
@@ -160,4 +160,4 @@ SafeKit includes a built-in mosaic test. See [Testing the load balancing virtual
 ℹ️ See [SafeKit Support](/resources/safekit-support/) for more information.
 
 
-![Support snapshots for the {{ .Get "app" }} cluster](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Support snapshots for the {{ .Get "app" }} cluster](/images/en/32-snapshots-network-load-balancing-cluster.png)

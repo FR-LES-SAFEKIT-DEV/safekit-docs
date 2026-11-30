@@ -7,14 +7,14 @@ lang: "de"
 topics: "Was ist ein elektronisches Zutrittskontrollsystem (EACS)?, Warum ist EACS-Software von entscheidender Bedeutung?, Wichtigste EACS-Anbieter, SafeKit bietet zwei Lösungen für Redundanz und Hochverfügbarkeit von EACS-Software, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # Hochverfügbarkeit für Zutrittskontrolle (EACS) {#high-availability-for-access-control-eacs}
 
-![Hochverfügbarkeit und Redundanz für elektronische Zutrittskontrollsoftware (EACS)](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![Hochverfügbarkeit und Redundanz für elektronische Zutrittskontrollsoftware (EACS)](/images/en/safekit-eacs-512-512.jpg)
 
 ##  Was ist ein elektronisches Zutrittskontrollsystem (EACS)? {#what-is-an-electronic-access-control-system-eacs}
 

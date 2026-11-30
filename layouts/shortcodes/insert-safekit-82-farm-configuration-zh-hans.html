@@ -24,7 +24,7 @@
 ℹ️ 要保护 Web 控制台，请参阅用户指南中的 🛠️ [11. 保护 SafeKit Web 服务](/zh-hans/resources/safekit-user-guide-82/#https)。
 
 
-![适用于 {{ .Get "app" }} 集群的 SafeKit Web 控制台](/wp-content/uploads/2024/03/01-login-large.png)
+![适用于 {{ .Get "app" }} 集群的 SafeKit Web 控制台](/images/en/01-login-large.png)
 
 
 ### 2. 配置节点地址 {#2-configure-node-addresses}
@@ -41,7 +41,7 @@
 ℹ️ 单击 `Advanced configuration` 以查看文件 `cluster.xml`。控制台会填充此文件，并将其部署到两个节点上。
 
 
-![{{ .Get "app" }} 集群的节点地址](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![{{ .Get "app" }} 集群的节点地址](/images/en/02-cluster-edit.png)
 
 
 ### 3. 选择模块 {#3-select-a-module}
@@ -54,7 +54,7 @@
 ℹ️ 如果您在安装期间添加了模块文件 `xxx.safe`，控制台会在 `node1` 上的 `Application_Modules/generic/` 目录中查找它。
 
 
-![选择 {{ .Get "app" }} 模块](/wp-content/uploads/2024/03/04-module-new.png)
+![选择 {{ .Get "app" }} 模块](/images/en/04-module-new.png)
 
 
 ### 4. 配置模块 {#4-configure-the-module}
@@ -79,7 +79,7 @@
 ℹ️ 应用配置时，SafeKit 会将 Windows 服务的启动类型设置为 `Manual`。服务随模块启动，而不是在系统启动时启动。还会 SafeKit 这些服务在 Linux 系统启动时启动。
 
 
-![{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 的模块设置](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 的模块设置](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. 编辑脚本（可选） {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@
   * 脚本 `start_both.ps1` 还会检查每个服务。如果某个服务无法启动，它会停止该模块。
 
 
-![重启 {{ .Get "app" }} 模块的脚本](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![重启 {{ .Get "app" }} 模块的脚本](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. 通信加密（可选） {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@
   * 保持节点间通信加密。
 
 
-![{{ .Get "app" }} 模块的通信加密](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![{{ .Get "app" }} 模块的通信加密](/images/en/07-module-encryption-1.png)
 
 
 ### 7. 保存并应用 {#7-save-and-apply}
@@ -107,7 +107,7 @@
   * 单击 `Save and apply` 以在两个节点上部署配置和脚本。
 
 
-![{{ .Get "app" }} 模块的配置部署](/wp-content/uploads/2025/05/08-module-save-1.png)
+![{{ .Get "app" }} 模块的配置部署](/images/en/08-module-save-1.png)
 
 
 ### 8. 检查配置结果 {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@
   * 如果节点显示 ❌ `Failure`，请展开其▼面板并阅读消息。如果您需要帮助，请使用 SafeKit AI 🤖。
 
 
-![{{ .Get "app" }} 模块的配置结果](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![{{ .Get "app" }} 模块的配置结果](/images/en/09-module-save-check-1.png)
 
 
 ### 9. 在节点 1 和节点 2 上启动 <span class="notranslate farm-term" translate="no">farm</span> 集群 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@
   * 打开⋯菜单，然后在两个节点上选择 `Start`，如图片所示。
 
 
-![在两个节点上启动 {{ .Get "app" }} 集群](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![在两个节点上启动 {{ .Get "app" }} 集群](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. 等待两个节点都处于 `UP`（绿色） {#10-wait-until-both-nodes-are-up-green}
 
 <p>两个节点都必须达到 <code>UP</code>（绿色）状态。这意味着 <code>start_both</code> 脚本已在两个节点上运行。</p>
 
-<p> ⚠️ 如果节点未达到 <code>UP</code>（绿色） </p>，或者应用程序未启动，请检查其 <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">模块日志 🖼️</a>
+<p> ⚠️ 如果节点未达到 <code>UP</code>（绿色） </p>，或者应用程序未启动，请检查其 <a href="/images/en/37-module-log-farm-script.png">模块日志 🖼️</a>
 
   * 单击 `node1` 或 `node2` 的 🔍 图标以打开模块日志。查找错误，例如导致模块停止的检查。
   * 在日志中，单击 `start_both`。脚本输出显示在右侧。检查是否有服务启动错误。
   * 使用 SafeKit AI 🤖 获取日志消息方面的帮助。
 
 
-ℹ️ 使用 🕒**[时间轴 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** 来了解集群中的事件顺序。
+ℹ️ 使用 🕒**[时间轴 🖼️](/images/en/safekit-console-timeline.png)** 来了解集群中的事件顺序。
 
 
-![{{ .Get "app" }} 集群的两个节点都在运行](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![{{ .Get "app" }} 集群的两个节点都在运行](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. 测试 {#11-testing}
 
 SafeKit 包含一个内置的马赛克测试。请参阅[在 SafeKit farm 集群中测试负载平衡虚拟 IP 地址](/zh-hans/best-practises/test-load-balancing-vip-farm/)。
 
-![使用马赛克测试 {{ .Get "app" }} 的虚拟 IP 地址](/wp-content/uploads/2024/03/appli-19.png)
+![使用马赛克测试 {{ .Get "app" }} 的虚拟 IP 地址](/images/en/appli-19-2024.png)
 
 ℹ️ 请参阅[SafeKit 在线培训](/zh-hans/resources/safekit-on-line-training/)，了解更多详情和视频。
 
@@ -161,4 +161,4 @@ SafeKit 包含一个内置的马赛克测试。请参阅[在 SafeKit farm 集群
 ℹ️ 有关更多信息，请参阅[SafeKit 支持](/zh-hans/resources/safekit-support/)。
 
 
-![支持 {{ .Get "app" }} 集群的快照](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![支持 {{ .Get "app" }} 集群的快照](/images/en/32-snapshots-network-load-balancing-cluster.png)

@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Kubernetes 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Kubernetes 솔루션 개요, Linux에 SafeKit/Kubernetes 솔루션 설치 및 구성(k3s.safe), 클러스터에서 네트워크가 고립될 경우 발생할 수 있는 다양한 시나리오는 무엇인가요?, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ schemaType: "TechArticle"
   * Linux 명령줄을 사용하여 두 노드 모두에서 K3S 시작되었는지(`start_prim` 및 `start_second`에서 시작됨) 기본 노드에서 MariaDB 시작되었는지(`start_prim`에서 시작됨) 확인합니다.
 
 
-![SafeKit 웹 콘솔에서 Kubernetes 클러스터가 시작되었습니다](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![SafeKit 웹 콘솔에서 Kubernetes 클러스터가 시작되었습니다](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. 테스트 {#7-testing}
@@ -131,30 +131,30 @@ schemaType: "TechArticle"
   * Linux의 명령줄을 사용하여 서비스의 장애 조치(`stop_prim` 스크립트에서 노드 1에서 중지되고 `start_prim` 스크립트에서 노드 2에서 시작됨)를 확인합니다. MariaDB와 K3S node2에서 실행되어야 합니다.
 
 
-![경고](/wp-content/uploads/2022/07/warning-small.png)
+![경고](/images/en/warning-small.png)
 
 
 node2에서 ALONE (녹색) 상태에 도달하지 못했다면 노드 2의 모듈 로그를 통해 원인을 분석하십시오.
 
   * 모듈 로그를 표시하려면 `node2` 클릭하세요.
-  * `start_prim`의 서비스 이름이 유효하지 않은 [SQL Server 모듈 로그의 예입니다](</wp-content/uploads/2024/03/24-module-log-script.png>). sqlserver.exe 프로세스는 모니터링되지만 시작되지 않으므로 모듈이 결국 중지됩니다.
+  * `start_prim`의 서비스 이름이 유효하지 않은 [SQL Server 모듈 로그의 예입니다](</images/en/24-module-log-script.png>). sqlserver.exe 프로세스는 모니터링되지만 시작되지 않으므로 모듈이 결국 중지됩니다.
 
 
-![경고](/wp-content/uploads/2022/07/warning-small.png)
+![경고](/images/en/warning-small.png)
 
 
 모든 것이 정상이라면 node1에서 시작을 실행하여 node2에서 복제된 디렉터리를 다시 동기화합니다.
 
-문제가 발생하면 node2를 중지하고 node1 [주 노드로 강제 시작합니다](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>). 그러면 중지 시점에 로컬에서 정상적인 데이터로 다시 시작됩니다.
+문제가 발생하면 node2를 중지하고 node1 [주 노드로 강제 시작합니다](</images/en/10-monitoring-mirror-stop-stop-prim.png>). 그러면 중지 시점에 로컬에서 정상적인 데이터로 다시 시작됩니다.
 
 
-![참고](/wp-content/uploads/2022/07/note.png)
+![참고](/images/en/note.png)
 
 
 🛠️ [테스트에 대한 자세한 내용은 사용 설명서를 참조하세요.](</ko/resources/safekit-user-guide-82/#tests>)
 
 
-![PRIM 서버에서 모듈을 중지합니다](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![PRIM 서버에서 모듈을 중지합니다](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. 워드프레스와 같은 Kubernetes 애플리케이션으로 클러스터를 사용해 보세요 {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ node2에서 ALONE (녹색) 상태에 도달하지 못했다면 노드 2의 모�
   * 지원을 받으려면 각 노드에 대해 SafeKit `Snapshots` 2개(.zip 파일 2개)를 찍으십시오.
 
 
-![참고](/wp-content/uploads/2022/07/note.png)
+![참고](/images/en/note.png)
 
 
 🛠️ [사용 설명서의 문제 해결.](</ko/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![지원 스냅샷을 찍으세요](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![지원 스냅샷을 찍으세요](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. 필요한 경우 스플릿 브레인 체커를 구성합니다 {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ node2에서 ALONE (녹색) 상태에 도달하지 못했다면 노드 2의 모�
   * `arg="witness IP"`는 ping에 대한 인수입니다. 이 값을 witness(일반적으로 라우터인 견고한 요소)의 IP로 변경하십시오.
 
 
-![매개변수를 입력하세요](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![매개변수를 입력하세요](/images/en/05-module-mirror-edit-config.png)
 
 
 

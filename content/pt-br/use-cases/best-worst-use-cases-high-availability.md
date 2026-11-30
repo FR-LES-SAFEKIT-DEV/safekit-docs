@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Melhores casos de uso, Limitações SafeKit de Alta Disponibilidade"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/application-clustering-software-3.png"
+image: "/images/en/application-clustering-software-3.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Um fornecedor de software utiliza SafeKit como software OEM para a alta disponibilidade de sua aplicação. Saiba mais sobre o [caso de uso OEM](</pt-br/use-cases/application-clustering-software/>).
 
 
-![Software de agrupamento de aplicações para um fornecedor de software](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:300")
+![Software de agrupamento de aplicações para um fornecedor de software](/images/en/application-clustering-software-3.png "w:300")
 
 
 ### Empresa Distribuída {#distributed-enterprise}
@@ -28,7 +28,7 @@ Um fornecedor de software utiliza SafeKit como software OEM para a alta disponib
 Uma empresa distribuída implementa SafeKit em muitas filiais sem a necessidade de conhecimentos específicos de TI. Leia mais sobre o [caso de uso de empresa distribuída](</pt-br/use-cases/business-continuity-software/>).
 
 
-![Software de alta disponibilidade em uma empresa distribuída](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![Software de alta disponibilidade em uma empresa distribuída](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Locais Remotos {#remote-sites}
@@ -36,7 +36,7 @@ Uma empresa distribuída implementa SafeKit em muitas filiais sem a necessidade 
 SafeKit é implantado em dois locais remotos. Ele não precisa de arrays de discos replicadas através de uma SAN. Leia mais sobre [alta disponibilidade e recuperação de desastres](</pt-br/best-practises/high-availability-disaster-recovery-hadr/>).
 
 
-![Continuidade de negócios e recuperação de desastres sem uma SAN replicada](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Continuidade de negócios e recuperação de desastres sem uma SAN replicada](/images/en/remote-datacenters.png "w:300")
 
 
 

@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Milestone XProtect 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Milestone XProtect 솔루션 개요, Windows에 SafeKit/Milestone XProtect 솔루션 설치 (milestone.safe), SafeKit/Milestone XProtect 솔루션의 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ schemaType: "TechArticle"
   * SERVICES 매크로에서 다음을 제거합니다. MSSQLServer, Milestone XProtect Management Server, Milestone XProtect Log Server
   * SQL 데이터 및 로그 폴더의 복제를 제거합니다
   * sqlservr.exe의 프로세스 검사기를 제거합니다
-  * 단계별 구성 중에 이벤트 서버를 **관리 클러스터**의 가상 IP 주소로 [등록하거나](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) (또는 다운로드 관리자에서 이벤트 서버를 설치하고 설치 중에 **관리 클러스터**의 가상 IP 주소를 설정)
-  * Milestone 관리 클라이언트의 [등록된 서비스](</wp-content/uploads/2022/07/milestone-url-vip.png>)에서 이벤트 서버를 **이벤트 클러스터**의 가상 IP 주소로 설정합니다.
+  * 단계별 구성 중에 이벤트 서버를 **관리 클러스터**의 가상 IP 주소로 [등록하거나](</images/en/milestone-management-server-register-2020.png>) (또는 다운로드 관리자에서 이벤트 서버를 설치하고 설치 중에 **관리 클러스터**의 가상 IP 주소를 설정)
+  * Milestone 관리 클라이언트의 [등록된 서비스](</images/en/milestone-url-vip.png>)에서 이벤트 서버를 **이벤트 클러스터**의 가상 IP 주소로 설정합니다.
 
 
 ### ℹ️ 레코더 이중화 {#ℹ-recorder-redundancy}

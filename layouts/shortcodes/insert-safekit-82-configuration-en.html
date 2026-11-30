@@ -25,7 +25,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ To secure the web console, see 🛠️ [11\. Securing the SafeKit web service](/resources/safekit-user-guide-82/#https) in the User's Guide.
 
 
-![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/images/en/01-login-large.png)
 
 
 ### 2. Configure node addresses
@@ -41,7 +41,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ If you click on `Advanced configuration`, the `cluster.xml` file is displayed. This file is automatically populated by the console and deployed on the nodes.
 
 
-![Enter the nodes of the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Enter the nodes of the {{ .Get "app" }} cluster](/images/en/02-cluster-edit.png)
 
 
 ### 3. Select a module
@@ -54,13 +54,13 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ The console looks for `xxx.safe` in the `Application_Modules/generic/` directory on the connection node (`node1`) if you placed a module there during installation.
 
 
-![Choose the module for {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choose the module for {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configure the module
 
   * In `Module startup at boot`, choose an automatic start of the module at boot without delay.
-  * In `Macros` / `SERVICES`, enter the service names of your application, in the startup order, separated by commas. See this screenshot for a visual example of [Milestone XProtect services 🖼️](/wp-content/uploads/2025/05/milestone-services.png).
+  * In `Macros` / `SERVICES`, enter the service names of your application, in the startup order, separated by commas. See this screenshot for a visual example of [Milestone XProtect services 🖼️](/images/en/milestone-services.png).
   * In `Heartbeat networks`, you should have a single heartbeat network on which the replication is made. If you have added a private LAN at step 2, then you can configure two heartbeats with the replication flow on the private LAN.
   * In `Virtual IP addresses`, enter a virtual IP address. A virtual IP address is a standard IP address in the same IP network (same subnet) as the IP addresses of both nodes.  
 Application clients must be configured with the virtual IP address (or the DNS name associated with the virtual IP address).  
@@ -68,7 +68,7 @@ The virtual IP address is automatically switched in the event of a failure.
   * In `Replicated directories`, set the paths of directories to replicate. Check that they exist on both nodes and contain the application data.  
 Data and log replication are essential for a database.  
 You can create additional replicated directories as required.  
-See this screenshot for a visual example of [Milestone XProtect SQL replication 🖼️](/wp-content/uploads/2025/05/milestone-replication.png).
+See this screenshot for a visual example of [Milestone XProtect SQL replication 🖼️](/images/en/milestone-replication.png).
   * In `Checkers`, you will be able to configure checkers if needed, such as process monitoring, custom checkers, TCP, ping, or split-brain checkers.  
 For example, if a process name is displayed in `Monitored processes/services`, it will be monitored with a restart action in case of failure. Configuring a wrong process name will cause the module to stop right after its start.
 
@@ -80,7 +80,7 @@ For example, if a process name is displayed in `Monitored processes/services`, i
 ℹ️ When you apply the SafeKit configuration, the `startup type` of services is automatically set to `Manual` in Windows services. This ensures that services do not start automatically when the system boots, but are instead started only when the module itself is started (the same applies on Linux).
 
 
-![Enter the {{ .Get "app" }} module settings](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![Enter the {{ .Get "app" }} module settings](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. Edit scripts (optional)
@@ -91,7 +91,7 @@ For example, if a process name is displayed in `Monitored processes/services`, i
   * Additionally, `start_prim.ps1` checks the startup of each service and stops the module if any service fails to start correctly.
 
 
-![Enter the {{ .Get "app" }} module settings](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![Enter the {{ .Get "app" }} module settings](/images/en/28-module-edit-script.png)
 
 
 ### 6. Communication encryption (optional)
@@ -99,7 +99,7 @@ For example, if a process name is displayed in `Monitored processes/services`, i
   * Keep encryption of communication between nodes.
 
 
-![Communication encryption of the {{ .Get "app" }} module](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Communication encryption of the {{ .Get "app" }} module](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Save and apply
@@ -107,7 +107,7 @@ For example, if a process name is displayed in `Monitored processes/services`, i
   * `Save and apply` the configuration and scripts on both nodes.
 
 
-![Save and apply the {{ .Get "app" }} module configuration](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Save and apply the {{ .Get "app" }} module configuration](/images/en/08-module-save-1.png)
 
 
 ### 8. Verify successful configuration
@@ -119,7 +119,7 @@ For example, if a process name is displayed in `Monitored processes/services`, i
 ⚠️ On Linux, you may get an error at this step if the replicated directories are mount points.🛠️ [See SK-0030 to solve the problem](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf).
 
 
-![Check the {{ .Get "app" }} module configuration success](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Check the {{ .Get "app" }} module configuration success](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Start the node with up-to-date data
@@ -136,7 +136,7 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
 ⚠️ Use `Start` for subsequent starts: SafeKit retains the most up-to-date server. Starting `As primary` is a special start-up the first time or during exceptional operations.
 
 
-![Start as primary the {{ .Get "app" }} node with the up-to-date data](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Start as primary the {{ .Get "app" }} node with the up-to-date data](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. Wait for the transition to ALONE (green)
@@ -144,17 +144,17 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
   * Node 1 should reach the ALONE (green) state, which means that the virtual IP is set and that the `start_prim` script has been executed on node 1.
 
 
-⚠️ If ALONE (green) is not reached or if the application is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) of node 1.
+⚠️ If ALONE (green) is not reached or if the application is not started, analyze why with the [module log 🖼️](/images/en/24-module-log-script.png) of node 1.
 
   * Click the 🔍 **log** icon of `node1` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right and errors can be detected such as a service incorrectly started.
   * Use the SafeKit AI 🤖 for assistance with log messages.
 
 
-⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. Start node 2
@@ -166,10 +166,10 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
 ℹ️ Node 2 stays in the SECOND (orange) state while resynchronizing the replicated directories (copy from node 1 to node 2).
 
   * This may take a while depending on the size of files to resynchronize in replicated directories and the network bandwidth.
-  * To see the progress of the copy, see the [module log 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) and the [replication resources 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
+  * To see the progress of the copy, see the [module log 🖼️](/images/en/27-module-log-reintegration.png) and the [replication resources 🖼️](/images/en/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
 
 
-![Start the {{ .Get "app" }} node 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Start the {{ .Get "app" }} node 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 12. Verify that the cluster is operational
@@ -182,7 +182,7 @@ Only changes inside files are replicated in real time in this state.
 ⚠️ Components that are clients of {{ .Get "app" }} services must be configured with the virtual IP address. The configuration can be done with a DNS name (if a DNS name has been created and associated with the virtual IP address).
 
 
-![The {{ .Get "app" }} node 2 is SECOND (green)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![The {{ .Get "app" }} node 2 is SECOND (green)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 13. Testing
@@ -192,7 +192,7 @@ Only changes inside files are replicated in real time in this state.
   * And with Microsoft Management Console (MMC) on Windows or with command lines on Linux, check the failover of {{ .Get "app" }} services (stopped on node 1 in the `stop_prim` script and started on node 2 in the `start_prim` script).
 
 
-⚠️ If ALONE (green) is not reached on node2 or if the application is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) of node 2.
+⚠️ If ALONE (green) is not reached on node2 or if the application is not started, analyze why with the [module log 🖼️](/images/en/38-module-log-script-second.png) of node 2.
 
   * Click the 🔍 **log** icon of `node2` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right and errors can be detected such as a service incorrectly started.
@@ -202,13 +202,13 @@ Only changes inside files are replicated in real time in this state.
 ⚠️ 
 
   * If everything is okay, initiate a start on node1, which will resynchronize the replicated directories from node2.
-  * If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
+  * If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
 
 
 ℹ️ Find more details, along with videos, in the [SafeKit Online Training](/resources/safekit-on-line-training/).
 
 
-![Stop the {{ .Get "app" }} module on the PRIM server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stop the {{ .Get "app" }} module on the PRIM server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 14. Support
@@ -219,6 +219,6 @@ Only changes inside files are replicated in real time in this state.
 ℹ️ [More information on the support here](/resources/safekit-support/).
 
 
-![Take the {{ .Get "app" }} snaphots for support](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Take the {{ .Get "app" }} snaphots for support](/images/en/30-snapshots-mirror.png)
 
 

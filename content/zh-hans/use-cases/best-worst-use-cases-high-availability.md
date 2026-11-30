@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "最佳用例, SafeKit 高可用性限制"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/application-clustering-software-3.png"
+image: "/images/en/application-clustering-software-3.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 某软件供应商将 SafeKit 作为 OEM 软件，用于其应用程序的高可用性。阅读更多关于[OEM 用例的信息](</zh-hans/use-cases/application-clustering-software/>)。
 
 
-![面向软件供应商的应用集群软件](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:300")
+![面向软件供应商的应用集群软件](/images/en/application-clustering-software-3.png "w:300")
 
 
 ### 分布式企业 {#distributed-enterprise}
@@ -28,7 +28,7 @@ schemaType: "Article"
 分布式企业无需特定的 IT 技能即可在多个分支机构部署 SafeKit。阅读更多关于[分布式企业用例的信息](</zh-hans/use-cases/business-continuity-software/>)。
 
 
-![分布式企业中的高可用性软件](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![分布式企业中的高可用性软件](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### 远程站点 {#remote-sites}
@@ -36,7 +36,7 @@ schemaType: "Article"
 SafeKit 部署在两个远程站点上。它不需要通过 SAN 复制磁盘阵列。阅读更多关于[高可用性和灾难恢复的信息](</zh-hans/best-practises/high-availability-disaster-recovery-hadr/>)。
 
 
-![在没有复制 SAN 情况下实现业务连续性和灾难恢复](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![在没有复制 SAN 情况下实现业务连续性和灾难恢复](/images/en/remote-datacenters.png "w:300")
 
 
 

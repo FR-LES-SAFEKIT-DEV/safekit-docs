@@ -7,7 +7,7 @@ lang: "it"
 topics: "Tecniche di replica dei dati a livello di database a livello di disco o a livello di file?, Tabelle comparative tra le tecniche di replica dei dati"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Questo articolo confronta i pro e i contro delle tecniche di replica dei dati a livello di database, a livello di disco e a livello di file in cluster ad alta disponibilità. Vengono esaminati tre criteri: failover, failback e semplicità di implementazione.
 
 
-![Tecniche di replica dei dati](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![Tecniche di replica dei dati](/images/en/data-replication-techniques.png "w:128")
 
 
 Le tabelle di confronto riportate di seguito illustrano in dettaglio le tecniche di replica dei dati implementate da SafeKit, un prodotto software ad alta disponibilità.

@@ -12,7 +12,7 @@
 Neste tipo de solução, apenas os dados da aplicação são replicados. E apenas a aplicação é reiniciada em caso de falha.
 
 
-![Redundância ao nível da aplicação para um software {{ .Get "app" }}](/wp-content/uploads/2023/02/application-ha-4.png "w:168")
+![Redundância ao nível da aplicação para um software {{ .Get "app" }}](/images/en/application-ha-4.png "w:168")
 
 
 Com esta solução, é necessário escrever scripts de reinicialização para reiniciar a aplicação. Esta solução é independente da plataforma e funciona com aplicações em máquinas físicas, máquinas virtuais e na nuvem. Qualquer hipervisor é suportado (VMware, Hyper-V ...).
@@ -25,7 +25,7 @@ Com esta solução, é necessário escrever scripts de reinicialização para re
 Neste tipo de solução, o software {{ .Get "app" }} é colocado dentro de uma máquina virtual. A máquina virtual (VM) completa é replicada e reiniciada (aplicação + sistema operativo).
 
 
-![Redundância ao nível da máquina virtual para uma {{ .Get "app" }} de software](/wp-content/uploads/2023/02/vm-ha-4.png "w:186")
+![Redundância ao nível da máquina virtual para uma {{ .Get "app" }} de software](/images/en/vm-ha-4.png "w:186")
 
 
 A vantagem desta solução é que não é necessário escrever scripts de reinício para cada aplicação. Esta solução é genérica para qualquer software {{ .Get "app" }}. Funciona com Windows/Hyper-V e Linux/KVM, mas não com VMware. Esta é uma solução ativa/ativa com várias máquinas virtuais replicadas e reiniciadas entre dois nós.

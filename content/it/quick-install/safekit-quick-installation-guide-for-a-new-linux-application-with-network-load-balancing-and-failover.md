@@ -7,7 +7,7 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Linux, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Linux, Installazione della soluzione SafeKit/Linux (farm.safe), Configurazione passo-passo della soluzione SafeKit/Linux, Dimostrazione della soluzione farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/wp-content/uploads/2024/03/15-monitoring-up-up.png"
+image: "/images/en/15-monitoring-up-up.png"
 schemaType: "TechArticle"
 ---
 

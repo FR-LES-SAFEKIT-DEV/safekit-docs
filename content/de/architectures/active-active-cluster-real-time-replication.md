@@ -7,7 +7,7 @@ lang: "de"
 topics: "Wie funktioniert ein Aktiv-Aktiv-Cluster mit Echtzeit-Replikation?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Zwei Server führen Anwendungen aus und sichern sich gegenseitig. Dies wird als gegenseitiges Failover bezeichnet: Jeder Server ist die Sicherung des anderen Servers. Jede Anwendung verwendet ihre eigenen replizierten Dateiverzeichnisse.
 
 
-![SafeKit-Aktiv-Aktiv-Cluster mit Echtzeit-Replikation](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit-Aktiv-Aktiv-Cluster mit Echtzeit-Replikation](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Wenn ein Server in einem Aktiv-Aktiv-Cluster ausfällt, werden alle Anwendungen auf dem verbleibenden Server ausgeführt. Wenn der ausgefallene Server neu gestartet wird, kehrt jede Anwendung zu ihrem primären Standardserver zurück.

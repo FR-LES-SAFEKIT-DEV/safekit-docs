@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit 有哪些不同的高可用性架构和软件集群？, 如何使用 SafeKit 构建高可用性集群？"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 27 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### Mirror 集群 {#mirror-cluster}
 
 
-![SafeKit mirror 集群](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror 集群](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [更多信息](</zh-hans/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> 集群 {#farm-cluster}
 
 
-![SafeKit farm 集群](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit farm 集群](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [更多信息](</zh-hans/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> + mirror 集群 {#farmmirror-cluster}
 
 
-![SafeKit farm + mirror 集群](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit farm + mirror 集群](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [更多信息](</zh-hans/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### 双活集群 {#activeactive-cluster}
 
 
-![SafeKit 主动-主动集群，支持实时复制](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit 主动-主动集群，支持实时复制](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [更多信息](</zh-hans/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### N-1 集群 {#n-1-cluster}
 
 
-![SafeKit N-1 冗余集群](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit N-1 冗余集群](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [更多信息](</zh-hans/architectures/n-1-redundancy/>)

@@ -7,13 +7,13 @@ lang: "ja"
 topics: "OEM 高可用性ユースケース"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM 高可用性：SafeKit を自社ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 高可用性：SafeKit クラスタリングをソフトウェアに組み込む](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![OEM 高可用性：SafeKit クラスタリングをソフトウェアに組み込む](/images/en/safekit-for-oem-512-512.jpg)
 
 ## OEM 高可用性ユースケース {#the-oem-high-availability-use-case}
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 SafeKit は特定のハードウェアに依存しません。あらゆる物理サーバーまたは仮想サーバーで動作します。
 
 
-![SafeKit によるアプリケーションクラスタリングソフトウェア](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![SafeKit によるアプリケーションクラスタリングソフトウェア](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### ソフトウェアベンダー向けのシンプルで費用対効果の高いアプリケーションクラスタリングソフトウェア {#simple-and-economical-application-clustering-software-for-a-software-publisher}

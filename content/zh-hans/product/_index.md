@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "什么是 SafeKit？, 为什么一体化无共享存储高可用性产品至关重要？, 选择高可用性策略：虚拟机级 HA 与应用级 HA, SafeKit 高可用性限制, SafeKit 视频库, SafeKit 与传统高可用性 (HA) 集群的比较, SafeKit HA 软件包 - 8.2 版, 支持的操作系统和平台, SafeKit HA 试用密钥, SafeKit 高可用性集群配置指南, SafeKit 支持, SafeKit 免费培训和认证, 产品营销文档, SafeKit HA 模块和快速安装指南"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -26,7 +26,7 @@ SafeKit 可保护您的应用程序免受以下威胁：
 * **软件故障：** SafeKit 会检测到崩溃或冻结的关键进程，并自动重新启动。
 * **人为错误：** 简单的配置和单一的 Web 控制台可降低出错风险。
 
-![Evidian SafeKit 徽标](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:128")
+![Evidian SafeKit 徽标](/images/en/safekit-icon-512x512-1.png "w:128")
 
 {{%  insert-safekit-4-buttons-zh-hans  %}}
 

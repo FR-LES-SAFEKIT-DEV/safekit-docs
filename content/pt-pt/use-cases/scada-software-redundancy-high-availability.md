@@ -7,14 +7,14 @@ lang: "pt-pt"
 topics: "O que é um sistema SCADA?, Por que o software SCADA é tão importante?, Principais fornecedores de software SCADA, SafeKit oferece duas soluções para redundância e alta disponibilidade de um software SCADA, SafeKit uma solução reconhecida no mercado SCADA"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada-512-512.jpg"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # Alta disponibilidade para SCADA e ICS {#high-availability-for-scada-and-ics}
 
-![Alta Disponibilidade e Redundância para Sistemas SCADA e de Controlo Industrial (ICS)](/wp-content/uploads/2026/05/safekit-scada-512-512.jpg)
+![Alta Disponibilidade e Redundância para Sistemas SCADA e de Controlo Industrial (ICS)](/images/en/safekit-scada-512-512.jpg)
 
 ##  O que é um sistema SCADA? {#what-is-a-scada-system}
 

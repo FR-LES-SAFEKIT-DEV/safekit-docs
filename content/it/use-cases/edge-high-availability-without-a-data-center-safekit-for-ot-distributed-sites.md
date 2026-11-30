@@ -7,7 +7,7 @@ lang: "it"
 topics: "La sfida dell’alta disponibilità all’edge, Perché SafeKit è la soluzione naturale per l’edge computing, Idoneità all’implementazione edge e distribuita, Perché gli ambienti OT perimetrali sono diversi, Casi d’uso ideali per l’edge, Edge vs. data center: le differenze chiave in termini di alta disponibilità, Sistemi operativi e piattaforme supportati"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ Le soluzioni tradizionali ad alta disponibilità, come Microsoft Failover Cluste
 SafeKit è stato creato proprio per colmare questa lacuna. Mantiene le applicazioni edge in funzione in fabbriche, piattaforme petrolifere, navi, sistemi di sicurezza degli edifici, controllo del traffico aereo, reti 5G, sanità, vendita al dettaglio e altro ancora. Richiede solo due server standard collegati da una LAN.
 
 
-![SafeKit per l’edge computing](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit per l’edge computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Perché SafeKit è la soluzione naturale per l’edge computing {#what-makes-safekit-the-natural-fit-for-edge}

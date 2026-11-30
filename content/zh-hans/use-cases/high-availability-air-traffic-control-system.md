@@ -7,14 +7,14 @@ lang: "zh-hans"
 topics: "空中交通管制系统, 为什么空中交通管制至关重要？, SafeKit 如何保护空中交通管制, ADB SafeGate 的实际应用"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2026/05/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc-512-512.jpg"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # 空中交通管制系统的高可用 {#high-availability-for-air-traffic-control-systems}
 
-![空中交通管制系统的高可用性](/wp-content/uploads/2026/05/safekit-atc-512-512.jpg)
+![空中交通管制系统的高可用性](/images/en/safekit-atc-512-512.jpg)
 
 ## 空中交通管制系统 {#air-traffic-control-systems}
 

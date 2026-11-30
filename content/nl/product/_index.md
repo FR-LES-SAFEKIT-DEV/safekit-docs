@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat is SafeKit?, Waarom is een alles-in-één SANless-product voor hoge beschikbaarheid essentieel?, Uw strategie voor hoge beschikbaarheid kiezen: VM-HA versus applicatie-HA, Beperkingen SafeKit High Availability, SafeKit-videobibliotheek, Vergelijking van SafeKit met traditionele high-availability (HA)-clusters, SafeKit HA-softwarepakketten - versie 8.2, Ondersteunde besturingssystemen en platforms, SafeKit-HA-proefsleutel, SafeKit-configuratiehandleidingen voor uw HA-cluster, SafeKit-ondersteuning, Gratis training en certificering voor SafeKit, Productmarketingdocumentatie, SafeKit HA-modules en snelinstallatiegidsen"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 53 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -26,7 +26,7 @@ SafeKit beschermt uw applicaties tegen:
 * **Softwarefouten:** SafeKit detecteert een kritiek proces dat crasht of vastloopt en start het automatisch opnieuw op.
 * **Menselijke fouten:** een eenvoudige configuratie en één enkele webconsole verminderen het risico op fouten.
 
-![Evidian SafeKit logo](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:128")
+![Evidian SafeKit logo](/images/en/safekit-icon-512x512-1.png "w:128")
 
 {{%  insert-safekit-4-buttons-nl  %}}
 

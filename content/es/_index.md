@@ -7,7 +7,7 @@ lang: "es"
 topics: "Qué hace SafeKit, Elija su nivel de protección, Módulos listos para usar con sus aplicaciones, Casos de uso de clientes, Precios sencillos y predecibles, Limitaciones a tener en cuenta, Videoteca de SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ SafeKit combina cuatro funciones en un solo producto, gestionado desde una conso
 | **Failback automático** | El servidor reparado se resincroniza en segundo plano mientras la aplicación sigue ejecutándose. |
 | **Equilibrio de carga** | El balanceo de carga de la red se ejecuta dentro de los servidores, sin necesidad de balanceador de carga o proxy externo. |
 
-![Consola web SafeKit que monitoriza un clúster mirror de 2 nodos para Windows y Linux, con los servidores PRIM y SECOND y replicación de datos activa](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![Consola web SafeKit que monitoriza un clúster mirror de 2 nodos para Windows y Linux, con los servidores PRIM y SECOND y replicación de datos activa](/images/en/mirror-monitoring-prim-second.png)
 
 No necesita una SAN, un disco de quórum, Active Directory ni ediciones empresariales de su sistema operativo o base de datos.
 

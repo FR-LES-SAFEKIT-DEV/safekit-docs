@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Milestone XProtect, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Milestone XProtect oplossing, Installatie van de SafeKit/Milestone XProtect oplossing op Windows (milestone.safe), Stapsgewijze configuratie van de SafeKit/Milestone XProtect oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ En voor de Event-cluster, in stap 4 tijdens de stapsgewijze configuratie van mil
   * Verwijder uit de macro SERVICES: MSSQLServer, Milestone XProtect Management Server, Milestone XProtect Log Server,
   * de replicatie van de SQL-gegevens- en logmappen verwijderen,
   * Verwijder de procescontrole op sqlservr.exe
-  * [registreer](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) tijdens de stapsgewijze configuratie de Event Server met het virtuele IP-adres van het **Management Cluster** (of installeer de Event Server vanuit de Download Manager en stel het virtuele IP-adres van het **Management Cluster** in tijdens de installatie),
-  * Stel in de Milestone-beheerclient de Event Server in met het virtuele IP-adres van het **Event-cluster** in de [geregistreerde services](</wp-content/uploads/2022/07/milestone-url-vip.png>).
+  * [registreer](</images/en/milestone-management-server-register-2020.png>) tijdens de stapsgewijze configuratie de Event Server met het virtuele IP-adres van het **Management Cluster** (of installeer de Event Server vanuit de Download Manager en stel het virtuele IP-adres van het **Management Cluster** in tijdens de installatie),
+  * Stel in de Milestone-beheerclient de Event Server in met het virtuele IP-adres van het **Event-cluster** in de [geregistreerde services](</images/en/milestone-url-vip.png>).
 
 
 ### ℹ️ Redundantie van de recorder {#ℹ-recorder-redundancy}

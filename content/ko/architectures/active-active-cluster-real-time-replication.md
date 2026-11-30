@@ -7,7 +7,7 @@ lang: "ko"
 topics: "실시간 복제를 사용하는 액티브-액티브 클러스터는 어떻게 작동하나요?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 두 서버는 애플리케이션을 실행하고 서로 백업합니다. 이를 상호 장애 조치라고 합니다. 즉, 각 서버는 다른 서버의 백업입니다. 각 애플리케이션은 자체 복제된 파일 디렉토리를 사용합니다.
 
 
-![실시간 복제를 지원하는 SafeKit 능동-능동 클러스터](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![실시간 복제를 지원하는 SafeKit 능동-능동 클러스터](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 액티브-액티브 클러스터에서 한 서버에 장애가 발생하면 모든 애플리케이션이 나머지 서버에서 실행됩니다. 장애가 발생한 서버가 다시 시작되면 각 애플리케이션은 기본 서버로 돌아갑니다.

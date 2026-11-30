@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Continuité d’activité dans une entreprise distribuée"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 58 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Une entreprise distribuée exécute les mêmes applications critiques dans de nombreuses succursales. Avec SafeKit, le déploiement de dizaines de clusters identiques est simple.
 
 
-![logiciel de continuité d’activité dans une entreprise distribuée](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![logiciel de continuité d’activité dans une entreprise distribuée](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Comment déployer un logiciel de continuité d’activité sans compétences informatiques spécifiques ? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

@@ -6,14 +6,14 @@ category: "use-cases"
 lang: "en"
 topics: "What is video management software (VMS)?, Why is VMS software critical?, Main VMS vendors, SafeKit brings two solutions for redundancy and high availability of a VMS software, SafeKit a recognized solution on the security market"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # High availability for video management (VMS) {#high-availability-for-video-management-vms}
 
-![High Availability and Redundancy for Video Management Software (VMS)](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![High Availability and Redundancy for Video Management Software (VMS)](/images/en/safekit-vms-512-512.jpg)
 
 ##  What is video management software (VMS)? {#what-is-video-management-software-vms}
 

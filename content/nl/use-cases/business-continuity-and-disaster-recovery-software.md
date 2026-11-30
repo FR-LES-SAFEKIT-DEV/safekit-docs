@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Software voor bedrijfscontinuïteit en noodherstel"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### Redenen om voor de SafeKit-software te kiezen voor bedrijfscontinuïteit en noodherstel {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 De configuratie is hetzelfde, of u nu een SafeKit-cluster in één serverruimte of in twee externe serverruimtes implementeert. De enige vereiste is een uitgebreid LAN of een stretched VLAN tussen de externe locaties.

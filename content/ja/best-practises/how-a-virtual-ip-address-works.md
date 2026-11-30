@@ -7,7 +7,7 @@ lang: "ja"
 topics: "高可用性クラスターにおける仮想 IP アドレスとは何ですか？, SafeKit における仮想 IP の実装, 同一サブネット内で仮想 IP が動作する仕組み（mirror クラスター）, ロードバランサー（mirror クラスター）を使用した仮想 IP の異なるサブネット間での動作方法, クラウドプロバイダーの CLI で仮想 IP を異なるサブネット間で機能させる方法（mirror クラスター）, BGP（mirror クラスター）で仮想 IP が異なるサブネット間でどのように機能するか, 異なるサブネット間での DNS リダイレクトの仕組み（mirror クラスター）, 同じサブネット上の farm クラスターで仮想 IP ロードバランシングがどのように機能するか, ロードバランシングされた仮想 IP が異なるサブネット（farm クラスター）間でどのように機能するか, 比較：仮想 IP の実装、レイテンシ、およびアプリケーションの透過性, 仮想 IP に関するよくある質問"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "仮想 IP とは何ですか？また、物理 IP とどう違うのですか？", "answer": "**物理 IP アドレス**は 1 つのネットワークカードにリンクされています **。 仮想 IP** はハードウェアにリンクされていません。SafeKit クラスターでは、クライアントは常に仮想 IP を使用します。プライマリサーバーに障害が発生した場合、仮想 IP は自動的に正常なノードに移動します。クライアントの構成を変更する必要はありません。"}, {"question": "仮想 IP を使用するには、ハードウェアロードバランサーが必要ですか？", "answer": "いいえ。SafeKit **は**ソフトウェアで仮想 IP を管理します **。同じサブネット内で、 IP エイリアシング**と **Gratuitous ARP（GARP）** を使用してトラフィックをリダイレクトします。外部ロードバランサーやプロキシサーバーは必要ありません。"}, {"question": "Gratuitous ARP（GARP）とは何か、またその使用目的は何か？", "answer": "**Gratuitous ARP (GARP)** は、すべてのデバイスに送信されるネットワークメッセージです **。スイッチとルーターの ARP テーブルを更新します。フェイルオーバー時に、新しいプライマリサーバーが GARP メッセージを送信します。このメッセージは、 仮想 IP が**新しいプライマリサーバーの MAC アドレスにリンクされていることを示します。その後、トラフィックはすぐに再ルーティングされます。"}, {"question": "仮想 IP に DNS 名を関連付けることはできますか？", "answer": "**はい。** 仮想 IP に標準の A レコードを作成します **。リダイレクトは DNS レベルではなく**、**仮想 IP レベル**（ARP またはネットワークリダイレクトを使用）で行われます **。DNS の遅延や TTL の問題はなく、フェイルオーバーは アプリケーションにとって透過的**です。"}, {"question": "クラウド（AWS、Azure、GCP）における仮想 IP の仕組みは？", "answer": "クラウドでは、レイヤー 2 の GARP メッセージは仮想 IP の再ルーティングには使用できません。SafeKit は、**クラウドロードバランサー**（AWS Elastic Load Balancing、Azure Load Balancer、Google Cloud Load Balancing）と連携します **。SafeKit は ヘルスチェック URL** を提供します。ロードバランサーはこれを読み取り、トラフィックをアクティブノードに送信します。"}, {"question": "ディザスタリカバリには、ストレッチ VLAN とロードバランサーのどちらが良いですか？", "answer": "**はい**。リモートデータセンター間では、フェイルオーバーが**アプリケーションにとって透過的で**あるため、**ストレッチ VLAN** 方が適していることがよくあります **。 仮想 IP は変更されない**ため、データセンター間のフェイルオーバー後もアプリケーションとそのクライアントは同じアドレスを使い続けます。"}, {"question": "仮想 IP と比較した場合、DNS リダイレクトの限界は何ですか？", "answer": "**DNS リダイレクトは、** **TTL（Time to Live）** とクライアントの DNS キャッシュに依存します **。復旧には数時間かかる場合があります。また、 新しい DNS 検索を行わないクライアントは**、引き続き障害が発生したサーバーを使用します **。 仮想 IP** は、レイヤー 2 の GARP メッセージで即座に再ルーティングされます。クライアントの DNS キャッシュは影響を受けません。"}, {"question": "アプリケーションの透過性にとって、ローカル仮想 IP が重要である理由は何ですか？", "answer": "ローカル**仮想 IP** を使用すると、アプリケーションは変更されないアドレスを使用します **。SafeKit は カーネル**内でリダイレクトを実行します。アプリケーションはフェイルオーバーを認識しません。DNAT を使用すると、アプリケーションが使用するアドレスが変更されます。"}, {"question": "仮想 IP は元のクライアント IP アドレスを保持しますか？", "answer": "はい。SafeKit はソース NAT（SNAT）を使用しません。仮想 IP はアクティブサーバー上のローカル IP であるため、アプリケーションは**元のクライアント IP** を受信します。これは、セキュリティ監査、セッションの永続性、および規制ログにとって重要です。"}]
 ---
@@ -39,7 +39,7 @@ schemaFaq: [{"question": "仮想 IP とは何ですか？また、物理 IP と�
   * [仮想 IP に関するよくある質問](#virtual-ip-faq)
   * [🔍 SafeKit を探索する](#hub)
 
-![Eviden SafeKit における仮想 IP の動作比較図：アクティブノードにフローティング IP を表示する mirror クラスターと、すべてのノードにネットワークロードバランシングを表示する farm クラスター。](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Eviden SafeKit における仮想 IP の動作比較図：アクティブノードにフローティング IP を表示する mirror クラスターと、すべてのノードにネットワークロードバランシングを表示する farm クラスター。](/images/en/vip-3-1024.jpg "w:512")
 
 **SafeKit における mirror クラスターと <span class="notranslate farm-term" translate="no">farm</span> クラスターの仮想 IP 実装。**
 
@@ -54,7 +54,7 @@ schemaFaq: [{"question": "仮想 IP とは何ですか？また、物理 IP と�
 ### ローカル mirror クラスター：Windows または Linux 上での 2 ノードフェイルオーバー {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![同一サブネット内の 2 台のサーバー間における SafeKit 仮想 IP フェイルオーバーメカニズム](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![同一サブネット内の 2 台のサーバー間における SafeKit 仮想 IP フェイルオーバーメカニズム](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 **SafeKit mirror クラスター**では、2 つのノードは同じサブネットにあります **。高可用性には 仮想 IP** を使用します **。SafeKit は、オペレーティングシステムのネットワークスタックで仮想 IP を管理します。特別なハードウェアは必要ありません。仮想 IP は、 IP エイリアシング**を使用してサーバー 1 とサーバー 2 の物理 IP アドレスに追加されます。クライアントは常に仮想 IP に接続します。
 
@@ -81,7 +81,7 @@ schemaFaq: [{"question": "仮想 IP とは何ですか？また、物理 IP と�
 
 ### SafeKit ヘルスチェック機能付きロードバランサー {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![2 つの異なるサブネットにまたがるロードバランサーを使用した仮想 IP フェイルオーバーの図](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![2 つの異なるサブネットにまたがるロードバランサーを使用した仮想 IP フェイルオーバーの図](/images/en/vip-mirror-different-subnet.png "w:256")
 
 ノードが**異なるサブネット**にある場合、Gratuitous ARP 仮想 IP を移動できません **。この場合、仮想 IP は ロードバランサー**上にあります。ロードバランサーはトラフィックをプライマリサーバーに送信します。
 
@@ -192,7 +192,7 @@ DNS リダイレクトでは、**単一の仮想 IP はありません**。ク�
 
 ### 例：DNS 名前解決と古い IP を保持するクライアント {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![高可用性クラスターにおける DNS 名解決から物理 IP1 への図](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![高可用性クラスターにおける DNS 名解決から物理 IP1 への図](/images/en/dns-rerouting.png "w:256")
 
  DNS 名前解決：クライアントは引き続き高可用性クラスター内の物理 IP1 に接続されています
 
@@ -234,7 +234,7 @@ DNS リダイレクトは、信頼性の高い高可用性ソリューション�
 ### <span class="notranslate farm-term" translate="no">Farm</span> クラスターアーキテクチャ：Windows または Linux ノード間の負荷分散 {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![同一サブネット内のロードバランシングされた仮想 IP の図](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![同一サブネット内のロードバランシングされた仮想 IP の図](/images/en/vip-farm-same-subnet.png "w:256")
 
 **ロードバランシング <span class="notranslate farm-term" translate="no">farm</span> クラスター**では、クライアントは仮想 IP に接続し、リクエストは同時に複数のサーバー間で共有されます **。この例では 2 つのノードを示しています。クラスターにノードを追加することもできます。同じサブネット内で、仮想 IP はクラスター内の すべてのサーバー**のネットワークカードで IP エイリアシングを使用して設定されます。
 
@@ -266,7 +266,7 @@ DNS リダイレクトは、信頼性の高い高可用性ソリューション�
 ### クロスサブネット <span class="notranslate farm-term" translate="no">farm</span> クラスター：複数の Windows または Linux ノード {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![2 つの異なるサブネットにまたがって動作する、負荷分散された farm クラスターの図](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![2 つの異なるサブネットにまたがって動作する、負荷分散された farm クラスターの図](/images/en/vip-farm-different-subnet.png "w:256")
 
 <span class="notranslate farm-term" translate="no">farm</span> ノードが**異なるサブネット**（たとえば、複数のクラウド可用性ゾーン）にある場合、**仮想 IP** は外部**ロードバランサー**上にあります。ロードバランサーは、トラフィックを各サブネット内のサーバーの物理 IP アドレスに送信します。
 

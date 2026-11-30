@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "O desafio da alta disponibilidade na borda, Por que SafeKit é a escolha natural para a computação de borda, Adequação para implantação em borda e distribuída, Por que os ambientes de OT de borda são diferentes, Casos de uso ideais na borda, Edge vs. data center: principais diferenças em alta disponibilidade, Sistemas operacionais e plataformas compatíveis"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ As soluções tradicionais de alta disponibilidade, como Microsoft Failover Clus
 SafeKit foi criado exatamente para preencher essa lacuna. Ele mantém os aplicativos de ponta funcionando em fábricas, plataformas de petróleo, navios, segurança predial, controle de tráfego aéreo, redes 5G, saúde, varejo e muito mais. Ele precisa apenas de dois servidores padrão conectados por uma LAN.
 
 
-![SafeKit para computação de borda](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit para computação de borda](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Por que SafeKit é a escolha natural para a computação de borda {#what-makes-safekit-the-natural-fit-for-edge}

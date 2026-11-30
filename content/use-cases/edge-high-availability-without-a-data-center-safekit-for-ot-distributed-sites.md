@@ -6,7 +6,7 @@ category: "use-cases"
 lang: "en"
 topics: "The high availability challenge at the edge, Why SafeKit is the natural fit for edge computing, Edge and distributed deployment suitability, Why edge OT environments are different, Ideal use cases at the edge, Edge vs. data center high availability: key differences, Supported operating systems and platforms"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -21,7 +21,7 @@ Traditional high availability solutions, such as Microsoft Failover Cluster (WSF
 SafeKit was built for exactly this gap. It keeps edge applications running in factories, oil platforms, ships, building security, air traffic control, 5G networks, healthcare, retail, and more. It needs only two standard servers connected by a LAN.
 
 
-![SafeKit for edge computing](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit for edge computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Why SafeKit is the natural fit for edge computing {#what-makes-safekit-the-natural-fit-for-edge}

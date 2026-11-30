@@ -6,7 +6,7 @@ category: "architectures"
 lang: "en"
 topics: "How Does an Active-Active Cluster with Real-Time Replication Work?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -19,7 +19,7 @@ schemaType: "TechArticle"
 Two servers run applications and back each other up. This is called mutual failover: each server is the backup of the other server. Each application uses its own replicated file directories.
 
 
-![SafeKit active active cluster with real-time replication](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit active active cluster with real-time replication](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 If one server fails in an active-active cluster, all applications run on the remaining server. When the failed server restarts, each application returns to its default primary server.

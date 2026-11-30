@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Techniques de réplication de données au niveau de la base de données du disque ou du fichier ?, Tableaux comparatifs des techniques de réplication de données"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Cet article compare les avantages et les inconvénients des techniques de réplication de données au niveau de la base de données, du disque et du fichier dans les clusters de haute disponibilité. Il examine trois critères : le basculement, le failback et la simplicité de mise en œuvre.
 
 
-![Techniques de réplication de données](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![Techniques de réplication de données](/images/en/data-replication-techniques.png "w:128")
 
 
 Les tableaux de comparaison ci-dessous expliquent en détail les techniques de réplication de données mises en œuvre par SafeKit, un logiciel de haute disponibilité.

@@ -6,7 +6,7 @@ category: "resources"
 lang: "es"
 topics: "Prueba gratuita documentación técnica e información del producto para SafeKit de alta disponibilidad"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

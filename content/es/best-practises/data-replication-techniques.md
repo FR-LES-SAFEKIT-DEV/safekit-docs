@@ -7,7 +7,7 @@ lang: "es"
 topics: "¿Técnicas de replicación de datos a nivel de base de datos a nivel de disco o a nivel de archivo?, Tablas comparativas entre técnicas de replicación de datos"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Este artículo compara las ventajas y desventajas de las técnicas de replicación de datos a nivel de base de datos, a nivel de disco y a nivel de archivo en clústeres de alta disponibilidad. Se centra en tres criterios: conmutación por error, failback y simplicidad de implementación.
 
 
-![Técnicas de replicación de datos](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![Técnicas de replicación de datos](/images/en/data-replication-techniques.png "w:128")
 
 
 Las tablas comparativas que se muestran a continuación explican en detalle las técnicas de replicación de datos implementadas por SafeKit, un producto de software de alta disponibilidad.

@@ -7,7 +7,7 @@ lang: "ko"
 topics: "1. 주요 원칙, 2. 사전 요구 사항: 가상 IP(VIP) 구성, 3. 테스트 1 – 기본 서버 가 보유한 가상 IP(VIP), 4. 테스트 2 – 수동 장애 조치(기본 서버 중지), 5. 테스트 3 – arp -a 사용하여 MAC 재라우팅 확인, 6. 테스트 4 – Wireshark(Windows) 또는 tcpdump(Linux)를 사용한 엔드투엔드 확인, 7. 테스트할 워크스테이션, 8. 예상 결과 요약, 9. 문제 해결"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2024/03/appli-20.png"
+image: "/images/en/appli-20.png"
 schemaType: "TechArticle"
 ---
 
@@ -62,7 +62,7 @@ schemaType: "TechArticle"
 4. SafeKit 모자이크 통해 가상 IP(VIP)로 액세스를 확인합니다. **외부** 클라이언트의 브라우저에서 `http://<VIP>:9010/safekit/mosaic.html` 에 연결한 다음(SafeKit 웹 서버 및 콘솔이 HTTPS로 전환된 경우 포트 9453 사용) mirror **모듈 이름을** 입력하고 테스트를 실행합니다.
    → **예상 결과:** 모자이크 의 모든 셀에 **기본 서버**의 이름이 단일 색상으로 표시됩니다. 가상 IP(VIP)에 대한 모든 TCP 연결은 기본 서버에서 처리됩니다.
 
-![모자이크 사용하여 SafeKit mirror 의 가상 IP 주소를 테스트합니다.](/wp-content/uploads/2024/03/appli-20.png)
+![모자이크 사용하여 SafeKit mirror 의 가상 IP 주소를 테스트합니다.](/images/en/appli-20.png)
 
 ## 4. 테스트 2 – 수동 장애 조치(기본 서버 중지) {#4-test-2--manual-failover-stop-of-the-primary}
 

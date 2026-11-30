@@ -41,12 +41,12 @@ von:
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * Stellen Sie in derselben Datei die [Cache-Option auf „keine“](/wp-content/uploads/2022/07/kvm-2.png), um die Datenintegrität im Falle eines Absturzes zu gewährleisten: 
+  * Stellen Sie in derselben Datei die [Cache-Option auf „keine“](/images/en/kvm-2.png), um die Datenintegrität im Falle eines Absturzes zu gewährleisten: 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * Schließen Sie die Konfigurationsdatei vm1
-  * [Automatischen Start vm1](/wp-content/uploads/2022/07/kvm-3.png) deaktivieren: 
+  * [Automatischen Start vm1](/images/en/kvm-3.png) deaktivieren: 
 
         virsh autostart vm1 --disable
 
@@ -84,7 +84,7 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Um die Webkonsole zu sichern, siehe 🛠️ [11. Sichern des SafeKit Webdienstes](/de/resources/safekit-user-guide-82/#https) im Benutzerhandbuch.
 
 
-![Starten Sie die SafeKit Webkonsole, um den {{ .Get "app" }} Cluster zu konfigurieren](/wp-content/uploads/2024/03/01-login-large.png)
+![Starten Sie die SafeKit Webkonsole, um den {{ .Get "app" }} Cluster zu konfigurieren](/images/en/01-login-large.png)
 
 
 ### 3. Knotenadressen konfigurieren {#3-configure-node-addresses}
@@ -100,7 +100,7 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Wenn Sie auf `Advanced configuration` klicken, wird die Datei `cluster.xml` angezeigt. Diese Datei wird automatisch von der Konsole ausgefüllt und auf den Knoten bereitgestellt.
 
 
-![Geben Sie die Knoten des {{ .Get "app" }} Clusters ein](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Geben Sie die Knoten des {{ .Get "app" }} Clusters ein](/images/en/02-cluster-edit.png)
 
 
 ### 4. Wählen Sie ein Modul aus {#4-select-a-module}
@@ -113,7 +113,7 @@ Sie können die Konsole auch in einem Browser auf einer Workstation außerhalb d
 ℹ️ Die Konsole sucht nach `xxx.safe` im Verzeichnis `Application_Modules/generic/` auf dem Verbindungsknoten (`node1`), wenn Sie dort während der Installation ein Modul platziert haben.
 
 
-![Modul für die {{ .Get "app" }} auswählen](/wp-content/uploads/2024/03/04-module-new.png)
+![Modul für die {{ .Get "app" }} auswählen](/images/en/04-module-new.png)
 
 
 ### 5. Modul konfigurieren {#5-configure-the-module}
@@ -129,7 +129,7 @@ Wir gehen davon aus, dass sich die VM1 Dateien in `/var/lib/libvirt/images/vm1/`
 ℹ️ Sie müssen keine virtuelle IP-Adresse konfigurieren. VM1 wird auf der sekundären {{ .Get "app" }} mit seiner physischen IP-Adresse neu gestartet, und diese IP-Adresse wird umgeleitet.
 
 
-![Geben Sie die {{ .Get "app" }} Parameter ein](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Geben Sie die {{ .Get "app" }} Parameter ein](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. Benutzerdefinierter Prüfer zur Erkennung von VM-Fehlfunktionen {#6-custom-checker-to-detect-vm-malfunction}
@@ -142,10 +142,10 @@ Der benutzerdefinierte Checker prüft, ob die VM läuft (mit dem Befehl ' virsh 
   * Wenn Sie `stopstart` in `Action` einstellen, erfolgt ein direkter Failover auf dem anderen {{ .Get "app" }} Knoten, sobald die VM nicht mehr läuft.
 
 
-ℹ️ Wenn Sie die virtuelle Maschine für Wartungszwecke anhalten möchten, startet der benutzerdefinierte Checker sie automatisch neu. Um dies zu vermeiden, können Sie [den Checker vorübergehend anhalten 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Oder Sie können ihn entfernen, indem Sie die Konfigurationszeile in der Konsole löschen.
+ℹ️ Wenn Sie die virtuelle Maschine für Wartungszwecke anhalten möchten, startet der benutzerdefinierte Checker sie automatisch neu. Um dies zu vermeiden, können Sie [den Checker vorübergehend anhalten 🖼️](/images/en/safekit-disable-checkers.png). Oder Sie können ihn entfernen, indem Sie die Konfigurationszeile in der Konsole löschen.
 
 
-![Geben Sie die Parameter für die benutzerdefinierte {{ .Get "app" }} Prüfung ein](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![Geben Sie die Parameter für die benutzerdefinierte {{ .Get "app" }} Prüfung ein](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. Skripte bearbeiten (optional) {#7-edit-scripts-optional}
@@ -158,7 +158,7 @@ Der benutzerdefinierte Checker prüft, ob die VM läuft (mit dem Befehl ' virsh 
   * Verschlüsselung der Kommunikation zwischen den Knoten beibehalten.
 
 
-![Kommunikationsverschlüsselung des {{ .Get "app" }} Moduls](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Kommunikationsverschlüsselung des {{ .Get "app" }} Moduls](/images/en/07-module-encryption.png)
 
 
 ### 9. Speichern und anwenden {#9-save-and-apply}
@@ -166,7 +166,7 @@ Der benutzerdefinierte Checker prüft, ob die VM läuft (mit dem Befehl ' virsh 
   * `Save and apply` die Konfiguration und die Skripte auf beiden Knoten an.
 
 
-![{{ .Get "app" }} Modulkonfiguration speichern und anwenden](/wp-content/uploads/2024/03/08-module-save.png)
+![{{ .Get "app" }} Modulkonfiguration speichern und anwenden](/images/en/08-module-save.png)
 
 
 ### 10. Erfolgreiche Konfiguration überprüfen {#10-verify-successful-configuration}
@@ -175,7 +175,7 @@ Der benutzerdefinierte Checker prüft, ob die VM läuft (mit dem Befehl ' virsh 
   * Wenn der `Failure` ❌ auf einem Knoten auftritt, öffnen Sie das ▼ Akkordeon für diesen Knoten und überprüfen Sie die Nachrichten. Beachten Sie, dass Sie die SafeKit AI 🤖 zur Unterstützung verwenden können.
 
 
-![Überprüfen Sie den Erfolg der {{ .Get "app" }}-Modulkonfiguration](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Überprüfen Sie den Erfolg der {{ .Get "app" }}-Modulkonfiguration](/images/en/09-module-save-check.png)
 
 
 ### 11. Starten Sie den Knoten mit aktuellen Daten {#11-start-the-node-with-up-to-date-data}
@@ -192,7 +192,7 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
 ⚠️ Verwenden Sie `Start` für nachfolgende Starts: SafeKit behält den aktuellsten Server bei. Starten `As primary` ist ein spezieller Startvorgang beim ersten Mal oder bei außergewöhnlichen Vorgängen.
 
 
-![Starten Sie den {{ .Get "app" }} Knoten mit den aktuellen Daten als primären Knoten](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Starten Sie den {{ .Get "app" }} Knoten mit den aktuellen Daten als primären Knoten](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Warten Sie, bis die Anzeige auf ALONE (grün) wechselt {#12-wait-for-the-transition-to-alone-green}
@@ -200,17 +200,17 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
   * Knoten 1 sollte den ALONE Zustand (grün) erreichen, was bedeutet, dass das `start_prim`-Skript auf Knoten 1 ausgeführt wurde.
 
 
-⚠️ Wenn ALONE (grün) nicht erreicht wird oder wenn VM1 nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) von Knoten 1.
+⚠️ Wenn ALONE (grün) nicht erreicht wird oder wenn VM1 nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/images/en/24-module-log-script.png) von Knoten 1.
 
   * Klicken Sie auf das 🔍 **Protokollsymbol** von `node1`, um das Modulprotokoll zu öffnen und nach Fehlermeldungen zu suchen, z. B. wenn ein Prüfer einen Fehler erkennt und das Modul stoppt.
   * Klicken Sie im Protokoll auf `start_prim`: Die Ausgabemeldungen des Skripts werden rechts angezeigt und Fehler wie z. B. VM1 die nicht korrekt gestartet wurde, können erkannt werden.
   * Nutzen Sie die SafeKit AI 🤖 für Unterstützung bei Protokollnachrichten.
 
 
-⚠️ Wenn sich der Cluster im Zustand `WAIT (red) not uptodate, STOP (red) not uptodate`, stoppen Sie den WAIT Knoten und [erzwingen Sie seinen Start als primär 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Wenn sich der Cluster im Zustand `WAIT (red) not uptodate, STOP (red) not uptodate`, stoppen Sie den WAIT Knoten und [erzwingen Sie seinen Start als primär 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Der erste {{ .Get "app" }} Knoten startet als primärer Knoten und wird ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Der erste {{ .Get "app" }} Knoten startet als primärer Knoten und wird ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Startknoten 2 {#13-start-node-2}
@@ -223,10 +223,10 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
 
   * Knoten 2 verbleibt im SECOND (orangen) Zustand, während die replizierten Verzeichnisse resynchronisiert werden (Kopie von Knoten 1 auf Knoten 2).
   * Dies kann je nach Größe der in replizierten Verzeichnissen zu resynchronisierenden Dateien und der Netzwerkbandbreite einige Zeit dauern.
-  * Um den Fortschritt der Kopie zu sehen, siehe das [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) und die [Replikationsressourcen 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) von Knoten 2. Verwenden Sie SafeKit AI 🤖 für Unterstützung bei Protokollmeldungen.
+  * Um den Fortschritt der Kopie zu sehen, siehe das [Modulprotokoll 🖼️](/images/en/27-module-log-reintegration.png) und die [Replikationsressourcen 🖼️](/images/en/26-replication-resources-reintegration.png) von Knoten 2. Verwenden Sie SafeKit AI 🤖 für Unterstützung bei Protokollmeldungen.
 
 
-![Starten Sie den {{ .Get "app" }} Knoten 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Starten Sie den {{ .Get "app" }} Knoten 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Überprüfen Sie, ob der Cluster betriebsbereit ist {#14-verify-that-the-cluster-is-operational}
@@ -237,7 +237,7 @@ Wenn Knoten 2 gestartet wird, werden alle Daten von Knoten 1 auf Knoten 2 kopier
 In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repliziert.
 
 
-![Der {{ .Get "app" }} Knoten 2 ist SECOND (grün)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Der {{ .Get "app" }} Knoten 2 ist SECOND (grün)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Tests {#15-testing}
@@ -247,7 +247,7 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
   * Überprüfen Sie mit {{ .Get "app" }} Tools, ob `VM1` auf Knoten 2 läuft.
 
 
-⚠️ Wenn ALONE (grün) auf node2 nicht erreicht wird oder wenn VM1 nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) von Knoten 2.
+⚠️ Wenn ALONE (grün) auf node2 nicht erreicht wird oder wenn VM1 nicht gestartet wird, analysieren Sie den Grund mit dem [Modulprotokoll 🖼️](/images/en/38-module-log-script-second.png) von Knoten 2.
 
   * Klicken Sie auf das 🔍 **Protokollsymbol** von `node2`, um das Modulprotokoll zu öffnen und nach Fehlermeldungen zu suchen, z. B. wenn ein Prüfer einen Fehler erkennt und das Modul stoppt.
   * Klicken Sie im Protokoll auf `start_prim`: Die Ausgabemeldungen des Skripts werden rechts angezeigt und Fehler wie z. B. VM1 die nicht korrekt gestartet wurde, können erkannt werden.
@@ -257,13 +257,13 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
 ⚠️
 
   * Wenn alles in Ordnung ist, starten Sie einen Start auf node1, wodurch die replizierten Verzeichnisse von node2 erneut synchronisiert werden.
-  * Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie, dass Knoten 1 als primärer Knoten startet 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png). Dieser wird dann mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet.
+  * Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie, dass Knoten 1 als primärer Knoten startet 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png). Dieser wird dann mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet.
 
 
-ℹ️ Beachten Sie, dass Sie eine 🕒 **[Zeitleiste 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** haben, die hilfreich sein kann, um zu verstehen, was im Cluster passiert.
+ℹ️ Beachten Sie, dass Sie eine 🕒 **[Zeitleiste 🖼️](/images/en/safekit-console-timeline.png)** haben, die hilfreich sein kann, um zu verstehen, was im Cluster passiert.
 
 
-![Stoppen Sie das {{ .Get "app" }} Modul auf dem PRIM-Server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stoppen Sie das {{ .Get "app" }} Modul auf dem PRIM-Server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Konfigurieren Sie bei Bedarf einen Splitbrain-Checker {#16-if-necessary-configure-a-splitbrain-checker}
@@ -280,7 +280,7 @@ In diesem Zustand werden nur Änderungen innerhalb von Dateien in Echtzeit repli
   * Hinweis: Sie können mehrere IPs durch Leerzeichen getrennt einstellen. Achten Sie darauf, dass die IP-Adressen von einem Knoten aus zugänglich sein müssen, aber nicht von dem anderen im Falle einer Netzwerktrennung.
 
 
-![Geben Sie die {{ .Get "app" }} Splitbrain-Parameter ein](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Geben Sie die {{ .Get "app" }} Splitbrain-Parameter ein](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Snapshots replizieren {#17-replicating-snapshots}
@@ -320,7 +320,7 @@ Auf dem PRIM Knoten erstellte Snapshots sind nach dem Failover auf Knoten 2 funk
         virsh snapshot-list vm1
 
 
-![Geben Sie die {{ .Get "app" }} Parameter ein](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Geben Sie die {{ .Get "app" }} Parameter ein](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. Unterstützung {#18-support}
@@ -331,6 +331,6 @@ Auf dem PRIM Knoten erstellte Snapshots sind nach dem Failover auf Knoten 2 funk
 ℹ️ [Weitere Informationen zum Support finden Sie hier](/de/resources/safekit-support/).
 
 
-![{{ .Get "app" }} Snapshots für Support erstellen](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![{{ .Get "app" }} Snapshots für Support erstellen](/images/en/30-snapshots-mirror.png)
 
 

@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Microsoft NLB-multicastmodus, Microsoft NLB unicast-modus, Alternatief met SafeKit, Hoe werkt het SafeKit-Farm-cluster voor {{ $app }}?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.5 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/01/safekit-farm-cluster-config.png"
+image: "/images/en/safekit-farm-cluster-config.png"
 schemaType: "TechArticle"
 ---
 

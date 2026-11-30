@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat zijn de verschillende scenario's in geval van netwerkisolatie in een cluster?, Wat zijn de verschillende scenario's in geval van een stroomstoring in een cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 

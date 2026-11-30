@@ -7,7 +7,7 @@ lang: "de"
 topics: "Software für Geschäftskontinuität und Notfallwiederherstellung"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### Gründe für die Wahl der SafeKit-Software für Geschäftskontinuität und Notfallwiederherstellung {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![Einfache Software für Geschäftskontinuität und Notfallwiederherstellung mit SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Einfache Software für Geschäftskontinuität und Notfallwiederherstellung mit SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 Die Konfiguration ist dieselbe, unabhängig davon, ob Sie einen SafeKit-Cluster in einem Serverraum oder in zwei entfernten Serverräumen bereitstellen. Die einzige Voraussetzung ist ein erweitertes LAN oder ein Stretched VLAN zwischen den entfernten Standorten.

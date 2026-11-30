@@ -145,10 +145,16 @@ disableKinds = ["taxonomy", "term"]
     [module.mounts.sites]
       [module.mounts.sites.matrix]
         languages = ["nl"]
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "assets/images/en"
+    target = "static/images/en"
 
 [params]
   sitemapBaseURL = "https://safekit.eviden.com/"
-  socialImage = "wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+  socialImage = "images/en/safekit-icon-512x512-1.png"
 
 [outputs]
   home = ["HTML"]

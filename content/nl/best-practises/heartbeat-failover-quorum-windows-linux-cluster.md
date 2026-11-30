@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat zijn de verschillende scenario's in geval van netwerkisolatie in een cluster?, Hoe werken heartbeats en failover in een Windows- of Linux-cluster?, Split brain en quorum met servers in twee externe computerruimtes, Eenvoudig clusterquorum met de SafeKit split-brain-checker"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -44,7 +44,7 @@ Twee heartbeatkanalen op twee verschillende netwerken worden aanbevolen, maar zi
 ## Split brain en quorum met servers in twee externe computerruimtes {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![Heartbeat, failover en quorum in een Windows- of Linux-cluster](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![Heartbeat, failover en quorum in een Windows- of Linux-cluster](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### Twee externe computerruimtes {#remote-computer-rooms}

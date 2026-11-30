@@ -7,14 +7,14 @@ lang: "pt-pt"
 topics: "O que é um sistema de gestão de edifícios (BMS)?, Por que é que o software BMS é tão importante?, Principais fornecedores de sistemas de gestão de edifícios, SafeKit oferece duas soluções para redundância e alta disponibilidade de um software BMS, SafeKit uma solução reconhecida no mercado da segurança"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Alta disponibilidade para gestão de edifícios (BMS) {#high-availability-for-building-management-bms}
 
-![Alta Disponibilidade e Redundância para Sistemas de Gestão de Edifícios (BMS)](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![Alta Disponibilidade e Redundância para Sistemas de Gestão de Edifícios (BMS)](/images/en/safekit-bms-512-512.jpg)
 
 ##  O que é um sistema de gestão de edifícios (BMS)? {#what-is-a-building-management-system-bms}
 

@@ -7,13 +7,13 @@ lang: "ja"
 topics: "SafeKit は、physical security ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します"
 hashpart: "safekit-security-solutions"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.8 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 ---
 
 # 物理セキュリティソフトウェアの高可用性 {#high-availability-for-physical-security-software}
 
-![物理セキュリティソフトウェアの高可用性と冗長性](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![物理セキュリティソフトウェアの高可用性と冗長性](/images/en/safekit-eacs-512-512.jpg)
 
 
 {{%  insert-safekit-security-solutions-ja app="physical security"  %}}

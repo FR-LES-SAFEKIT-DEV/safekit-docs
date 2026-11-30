@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "1. 主要原则, 2. 先决条件：虚拟 IP (VIP) 配置, 3. 测试 1 – 主服务器持有的虚拟 IP (VIP), 4. 测试 2 – 手动故障转移（停止主服务器）, 5. 测试 3 – 使用 arp -a 检查 MAC 重定向, 6. 测试 4 – 使用 Wireshark (Windows) 或 tcpdump (Linux) 进行端到端检查, 7. 从哪个工作站进行测试, 8. 预期成果总结, 9. 故障排除"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2024/03/appli-20.png"
+image: "/images/en/appli-20.png"
 schemaType: "TechArticle"
 ---
 
@@ -62,7 +62,7 @@ schemaType: "TechArticle"
 4. 通过虚拟 IP（VIP）使用 SafeKit 马赛克检查访问权限：从**外部**客户端的浏览器连接到 `http://<VIP>:9010/safekit/mosaic.html`（如果 SafeKit Web 服务器和控制台已切换到 HTTPS，则使用端口 9453），然后输入 mirror **模块名称**并运行测试。
    →**预期结果：** 马赛克的所有单元格都以单一颜色显示**主服务器**的名称：所有连接到虚拟 IP (VIP) 的 TCP 连接都由主服务器提供服务。
 
-![使用马赛克测试 SafeKit mirror 的虚拟 IP 地址](/wp-content/uploads/2024/03/appli-20.png)
+![使用马赛克测试 SafeKit mirror 的虚拟 IP 地址](/images/en/appli-20.png)
 
 ## 4. 测试 2 – 手动故障转移（停止主服务器） {#4-test-2--manual-failover-stop-of-the-primary}
 

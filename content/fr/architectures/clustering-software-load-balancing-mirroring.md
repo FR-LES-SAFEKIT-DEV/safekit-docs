@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Haute disponibilité et évolutivité des applications web et de bases de données critiques avec le logiciel de clustering SafeKit"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### Répartition de charge, mise en miroir et basculement {#load-balancing-mirroring-and-failover}
 
 
-![Clustering SafeKit avec répartition de charge et mise en miroir](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![Clustering SafeKit avec répartition de charge et mise en miroir](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### Exemple avec le logiciel de clustering SafeKit {#example-with-the-safekit-clustering-software}

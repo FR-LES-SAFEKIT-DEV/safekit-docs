@@ -9,7 +9,7 @@
 
 Server 1 (PRIM) voert de applicatie uit. Clients maken verbinding met een [virtueel IP-adres](/best-practises/how-a-virtual-ip-address-works/). SafeKit repliceert de wijzigingen in de bestanden in realtime via het netwerk.
 
-![Bestandsreplicatie op byteniveau voor {{ $app }} in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Bestandsreplicatie op byteniveau voor {{ $app }} in een SafeKit mirror-cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 De replicatie is [synchroon](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders dan bij asynchrone replicatie gaan er geen gegevens verloren als een server uitvalt.
 
@@ -21,7 +21,7 @@ Als server 1 uitvalt, neemt server 2 het over. SafeKit schakelt het virtuele IP-
 
 Op server 2 vindt de applicatie de door SafeKit gerepliceerde bestanden, up-to-date. De applicatie blijft draaien op server 2. Ze wijzigt haar bestanden lokaal, en deze wijzigingen worden niet meer naar server 1 gerepliceerd.
 
-![Failover van de applicatie in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover van de applicatie in een SafeKit mirror-cluster](/images/en/safekit-stop-alone-300.png "w:300")
 
 De failovertijd is de tijd om de storing te detecteren (standaard 30 seconden) plus de opstarttijd van de applicatie.
 
@@ -31,7 +31,7 @@ Voor de failback lost u het probleem op server 1 op en start u de server opnieuw
 
 SafeKit hersynchroniseert de bestanden automatisch. Het werkt alleen de bestanden bij die op server 2 zijn gewijzigd terwijl server 1 was gestopt.
 
-![Failback in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in een SafeKit mirror-cluster](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 De failback stoort de applicatie niet. Ze blijft draaien op server 2.
 
@@ -39,13 +39,13 @@ De failback stoort de applicatie niet. Ze blijft draaien op server 2.
 
 Na de hersynchronisatie staan de bestanden weer in spiegelmodus, zoals in stap 1. Het cluster is weer hoog beschikbaar: de applicatie draait op server 2, en SafeKit repliceert de bestandswijzigingen naar server 1.
 
-![Terugkeer naar de normale werking in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Terugkeer naar de normale werking in een SafeKit mirror-cluster](/images/en/safekit-second-prim-300.png "w:300")
 
 Als u de applicatie weer op server 1 wilt uitvoeren, kunt u haar op een geschikt moment handmatig omschakelen in de webconsole. U kunt ook een automatische omschakeling configureren.
 
 ### Hoe configureert u een SafeKit mirror-cluster? {#safekit-mirror-cluster-configure}
 
-![SafeKit-webconsole: configuratie van een mirror-cluster, met heartbeatnetwerken, virtueel IP-adres en realtime replicatie van mappen](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit-webconsole: configuratie van een mirror-cluster, met heartbeatnetwerken, virtueel IP-adres en realtime replicatie van mappen](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 Met de **SafeKit-webconsole** is hoge beschikbaarheid eenvoudig te configureren. In een paar stappen zet u een **SafeKit mirror-cluster** op:
 
@@ -59,7 +59,7 @@ Het SafeKit-cluster bevat een split-brain-checker. Die lost problemen met netwer
 
 ### Hoe bewaakt u een SafeKit mirror-cluster? {#safekit-mirror-cluster-monitoring}
 
-![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en actieve realtime replicatie](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en actieve realtime replicatie](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 De **SafeKit-webconsole** geeft één overzicht van uw infrastructuur voor hoge beschikbaarheid. Beheerders kunnen de **status** van het cluster bewaken en de gegevenssynchronisatie in realtime volgen.
 

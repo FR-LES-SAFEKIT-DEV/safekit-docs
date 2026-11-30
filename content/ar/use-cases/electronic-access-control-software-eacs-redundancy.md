@@ -7,14 +7,14 @@ lang: "ar"
 topics: "ما هو نظام التحكم الإلكتروني بالوصول (EACS)؟, لماذا يُعد برنامج EACS بالغ الأهمية؟, أبرز موردي EACS, توفر SafeKit حلّين لتحقيق التكرار والتوافر العالي لبرامج EACS, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # التوافر العالي للتحكم في الوصول (EACS) {#high-availability-for-access-control-eacs}
 
-![التوافر العالي والتكرار لبرنامج التحكم الإلكتروني في الوصول (EACS)](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![التوافر العالي والتكرار لبرنامج التحكم الإلكتروني في الوصول (EACS)](/images/en/safekit-eacs-512-512.jpg)
 
 ##  ما هو نظام التحكم الإلكتروني بالوصول (EACS)؟ {#what-is-an-electronic-access-control-system-eacs}
 

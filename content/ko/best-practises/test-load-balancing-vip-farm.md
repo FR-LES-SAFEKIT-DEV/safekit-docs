@@ -7,7 +7,7 @@ lang: "ko"
 topics: "1. 주요 원칙, 2. 필수 구성 요소: SafeKit 모자이크, 3. 테스트 1 – 연결 분포, 4. 테스트 2 – 디스패칭 서버 변경, 5. 테스트 3 – arp -a 사용하여 GARP 재라우팅 확인, 6. 테스트 4 – Wireshark(Windows) 또는 tcpdump(Linux)를 사용한 엔드투엔드 확인, 7. 테스트할 워크스테이션, 8. 예상 결과 요약, 9. 문제 해결, SafeKit farm 솔루션 시연"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2024/03/appli-19.png"
+image: "/images/en/appli-19-2024.png"
 schemaType: "TechArticle"
 ---
 
@@ -59,7 +59,7 @@ schemaType: "TechArticle"
 
    HTTPS의 경우, 포트 9453의 로드 밸런싱 규칙과 함께 `https://<VIP>:9453/safekit/mosaic.html` 사용하십시오.
 
-![모자이크 사용하여 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 의 가상 IP 주소를 테스트합니다.](/wp-content/uploads/2024/03/appli-19.png)
+![모자이크 사용하여 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 의 가상 IP 주소를 테스트합니다.](/images/en/appli-19-2024.png)
 
 " [SafeKit <span class="notranslate farm-term" translate="no">farm</span> 솔루션 시연](/ko/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/#demonstration-of-the-safekit-farm-solution) " 섹션에서 모자이크 테스트 비디오를 시청하세요.
 

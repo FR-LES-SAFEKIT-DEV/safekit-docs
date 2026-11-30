@@ -7,7 +7,7 @@ lang: "ja"
 topics: "リアルタイムレプリケーションを伴うアクティブ/アクティブクラスターはどのように機能しますか？"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 2 台のサーバーがアプリケーションを実行し、互いにバックアップします。これは相互フェイルオーバーと呼ばれ、各サーバーがもう一方のサーバーのバックアップとなります。各アプリケーションは、独自の複製ファイルディレクトリを使用します。
 
 
-![リアルタイムレプリケーション対応の SafeKit アクティブ/アクティブクラスター](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![リアルタイムレプリケーション対応の SafeKit アクティブ/アクティブクラスター](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 アクティブ/アクティブクラスターで 1 台のサーバーに障害が発生した場合、すべてのアプリケーションは残りのサーバーで実行されます。障害が発生したサーバーが再起動すると、各アプリケーションはデフォルトのプライマリサーバーに戻ります。

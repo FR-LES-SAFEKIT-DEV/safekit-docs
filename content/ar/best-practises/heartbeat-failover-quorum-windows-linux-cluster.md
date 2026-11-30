@@ -7,7 +7,7 @@ lang: "ar"
 topics: "ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, كيف تعمل نبضات heartbeat والتحويل التلقائي (failover) في مجموعة حواسيب تعمل بنظام Windows أو Linux؟, Split-brain والنصاب (quorum) مع الخوادم في غرفتي حاسوب منفصلتين, نظام نصاب بسيط للمجموعات باستخدام أداة SafeKit مدقق split-brain"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -44,7 +44,7 @@ schemaType: "TechArticle"
 ## Split-brain والنصاب (quorum) مع الخوادم في غرفتي حاسوب منفصلتين {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![نبضة heartbeat، وتجاوز الفشل، والنصاب في مجموعة Windows أو Linux](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![نبضة heartbeat، وتجاوز الفشل، والنصاب في مجموعة Windows أو Linux](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### غرفتا حاسوب عن بعد {#remote-computer-rooms}

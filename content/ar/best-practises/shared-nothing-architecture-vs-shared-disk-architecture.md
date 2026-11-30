@@ -7,7 +7,7 @@ lang: "ar"
 topics: "بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك لمجموعات التوافر العالي, بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك: الإيجابيات والسلبيات"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 تقارن هذه المقالة بين بنيتين للمجموعات عالية التوافر: بنية عدم المشاركة (shared-nothing) وبنية القرص المشترك. وتشرح إيجابيات وسلبيات كل منهما. وتغطي القيود المتعلقة بالأجهزة، وتأثير ذلك على تنظيم بيانات التطبيق، ووقت الاستعادة، وبساطة التنفيذ.
 
 
-![بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 توضح جداول المقارنة أدناه تفاصيل الاختلافات بين بنية القرص المشترك و SafeKit. ينفذ منتج تجميع البرامج هذا بنية عدم المشاركة (shared-nothing).

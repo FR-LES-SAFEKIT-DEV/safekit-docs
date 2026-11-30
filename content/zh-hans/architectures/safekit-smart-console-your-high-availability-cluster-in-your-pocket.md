@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "Smart Console：在台式机和移动设备上实现直观且无差错的高可用性, 目录, SafeKit mirror 集群如何与 Web 控制台配合使用？, SafeKit farm 集群如何与 Web 控制台配合使用？, 如何通过 Web 控制台监控多个模块和多个集群？, 如何在控制台中监控警报并管理电子邮件通知？"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ### 如何配置 SafeKit mirror 集群？ {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web 控制台：高可用性配置仪表板，显示心跳网络、虚拟 IP 设置以及 mirror 集群的实时目录复制。](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web 控制台：高可用性配置仪表板，显示心跳网络、虚拟 IP 设置以及 mirror 集群的实时目录复制。](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit Web 控制台**提供了一个直观的界面，用于为您的关键应用程序编排高可用性。只需几个步骤，您就可以配置 **SafeKit mirror 集群**以确保业务连续性：
@@ -49,7 +49,7 @@ SafeKit 集群包含一个专用的脑裂检测器用于解决网络隔离问题
 ### 如何监控 SafeKit mirror 集群？ {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web 控制台：实时监控一个显示 PRIM 和 SECOND 状态以及主动数据复制的 2 节点 mirror 集群。](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web 控制台：实时监控一个显示 PRIM 和 SECOND 状态以及主动数据复制的 2 节点 mirror 集群。](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit 管理控制台**提供高可用性基础设施的统一视图。它允许管理员监控集群的**运行状态**并实时跟踪数据同步。
@@ -69,7 +69,7 @@ SafeKit 集群包含一个专用的脑裂检测器用于解决网络隔离问题
 ### 如何配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console：用于网络负载均衡和虚拟 IP 管理的 farm 集群配置。](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console：用于网络负载均衡和虚拟 IP 管理的 farm 集群配置。](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 **SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群**旨在实现服务的高可用性和可扩展性。其配置侧重于同时在两个节点上分配传入流量：
@@ -84,7 +84,7 @@ SafeKit 集群包含一个专用的脑裂检测器用于解决网络隔离问题
 ### 如何监控 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit 控制台：监控一个双节点 farm 集群显示两个节点均处于 UP 状态，并处于主动负载均衡模式。](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit 控制台：监控一个双节点 farm 集群显示两个节点均处于 UP 状态，并处于主动负载均衡模式。](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 监控 <span class="notranslate farm-term" translate="no">farm</span> 集群可让您了解基础架构的**主动-主动**性质，其中所有节点都有助于提高应用程序的性能（此示例中显示 2 个节点；可扩展到其他节点）：
@@ -102,7 +102,7 @@ SafeKit 集群包含一个专用的脑裂检测器用于解决网络隔离问题
 ### 单个集群内的多模块可视化 {#safekit-multi-module}
 
 
-![SafeKit Web 控制台：在同一个双节点集群上部署了 4 个 Hyper-V 模块。](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web 控制台：在同一个双节点集群上部署了 4 个 Hyper-V 模块。](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 在单个 2 节点集群上部署**多个模块**时，SafeKit Web 控制台为每个模块提供**单独的监控小部件**。这对于 **SafeKit Hyper-V** 解决方案尤其有价值。 
@@ -121,7 +121,7 @@ SafeKit 集群包含一个专用的脑裂检测器用于解决网络隔离问题
 ### 多集群可视化 {#safekit-multi-cluster}
 
 
-![SafeKit Web 控制台：在 8 台服务器上部署了 4 个集群。](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit Web 控制台：在 8 台服务器上部署了 4 个集群。](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 在多个服务器上部署**多个集群**时，您可以使用多个浏览器标签页连接到每个集群，也可以利用控制台的 PWA（渐进式 Web 应用）功能。使用 PWA，您可以移除浏览器的导航菜单，从而节省屏幕空间，更好地在桌面上组织集群监控。 

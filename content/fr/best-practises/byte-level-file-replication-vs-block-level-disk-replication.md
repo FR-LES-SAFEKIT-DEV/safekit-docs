@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Réplication de fichiers au niveau de l’octet ou réplication de disque au niveau du bloc dans un cluster de haute disponibilité, Avantages et inconvénients de la réplication de fichiers au niveau de l’octet par rapport à la réplication de disque au niveau du bloc"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Cet article compare les avantages et les inconvénients de la réplication de fichiers au niveau de l’octet et de la réplication de disques au niveau du bloc dans un cluster de haute disponibilité. Il examine quatre critères : le volume de données répliquées, l’impact sur l’organisation des données de l’application, le temps de récupération et la simplicité de mise en œuvre.
 
 
-![Réplication de fichiers au niveau de l’octet ou réplication de disques au niveau du bloc](/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png "w:200")
+![Réplication de fichiers au niveau de l’octet ou réplication de disques au niveau du bloc](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 Le tableau comparatif ci-dessous explique en détail la réplication de fichiers au niveau de l’octet mise en œuvre par SafeKit. SafeKit est un logiciel de haute disponibilité.

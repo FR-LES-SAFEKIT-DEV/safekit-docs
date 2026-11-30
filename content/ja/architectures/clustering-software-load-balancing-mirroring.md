@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit クラスタリングソフトウェアによる、重要な Web アプリケーションとデータベースアプリケーションの可用性とスケーラビリティの向上"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### ロードバランシング、ミラーリング、フェイルオーバー {#load-balancing-mirroring-and-failover}
 
 
-![ロードバランシングとミラーリングによる SafeKit クラスタリング](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![ロードバランシングとミラーリングによる SafeKit クラスタリング](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### SafeKit クラスタリングソフトウェアの例 {#example-with-the-safekit-clustering-software}

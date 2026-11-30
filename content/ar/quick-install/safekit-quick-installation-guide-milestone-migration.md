@@ -7,7 +7,7 @@ lang: "ar"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
  
 
 
-![تحذير](/wp-content/uploads/2022/07/warning-small.png)
+![تحذير](/images/en/warning-small.png)
 
 
 توضح مقالة قاعدة المعارف هذه من Milestone الإجراء: [كيفية ترقية خادم إدارة XProtect عند تكوين مجموعة Safekit كاملة](<https://support.milestonesys.com/article/upgrade-XProtect-MS-when-full-Evidian-Safekit-cluster-is-configured-howto>).

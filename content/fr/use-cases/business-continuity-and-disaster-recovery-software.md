@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Logiciel de continuité d’activité et de reprise après sinistre"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 58 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### Raisons de choisir le logiciel SafeKit pour la continuité d’activité et la reprise après sinistre {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![Logiciel simple de continuité d’activité et de reprise après sinistre avec SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Logiciel simple de continuité d’activité et de reprise après sinistre avec SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 La configuration est la même, que vous déployiez un cluster SafeKit dans une salle de serveurs ou dans deux salles de serveurs distantes. La seule exigence est un LAN étendu ou un VLAN étendu entre les sites distants.

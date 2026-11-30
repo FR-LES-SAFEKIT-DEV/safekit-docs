@@ -9,7 +9,7 @@
 
 サーバー 1（PRIM）がアプリケーションを実行します。クライアントは[仮想 IP アドレス](/best-practises/how-a-virtual-ip-address-works/)に接続します。SafeKit は、ファイルに加えられた変更をネットワーク経由でリアルタイムにレプリケートします。
 
-![SafeKit mirror クラスターにおける {{ $app }} 向けのバイトレベルのファイルレプリケーション](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror クラスターにおける {{ $app }} 向けのバイトレベルのファイルレプリケーション](/images/en/safekit-prim-second-300.png "w:300")
 
 レプリケーションは[同期](/best-practises/synchronous-replication-vs-asynchronous-replication/)方式です。非同期レプリケーションとは異なり、サーバーに障害が発生してもデータは失われません。
 
@@ -21,7 +21,7 @@
 
 サーバー 2 では、SafeKit がレプリケートした最新のファイルをアプリケーションが使用できます。アプリケーションはサーバー 2 で動作を続けます。アプリケーションはファイルをローカルで変更し、その変更はサーバー 1 にはレプリケートされなくなります。
 
-![SafeKit mirror クラスターにおけるアプリケーションのフェイルオーバー](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![SafeKit mirror クラスターにおけるアプリケーションのフェイルオーバー](/images/en/safekit-stop-alone-300.png "w:300")
 
 フェイルオーバー時間は、障害の検出時間（デフォルトで 30 秒）とアプリケーションの起動時間の合計です。
 
@@ -31,7 +31,7 @@
 
 SafeKit はファイルを自動的に再同期します。サーバー 1 の停止中にサーバー 2 で変更されたファイルだけを更新します。
 
-![SafeKit mirror クラスターにおけるフェイルバック](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![SafeKit mirror クラスターにおけるフェイルバック](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 フェイルバックはアプリケーションに影響しません。アプリケーションはサーバー 2 で動作を続けます。
 
@@ -39,13 +39,13 @@ SafeKit はファイルを自動的に再同期します。サーバー 1 の停
 
 再同期の後、ファイルはステップ 1 と同じようにミラーモードに戻ります。クラスターは再び高可用性の状態になります。アプリケーションはサーバー 2 で動作し、SafeKit はファイルの変更をサーバー 1 にレプリケートします。
 
-![SafeKit mirror クラスターにおける通常運用への復帰](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![SafeKit mirror クラスターにおける通常運用への復帰](/images/en/safekit-second-prim-300.png "w:300")
 
 アプリケーションを再びサーバー 1 で実行するには、適切なタイミングで Web コンソールから手動で切り替えます。自動で切り替わるように構成することもできます。
 
 ### SafeKit mirror クラスターを構成するには？ {#safekit-mirror-cluster-configure}
 
-![SafeKit Web コンソール：ハートビートネットワーク、仮想 IP アドレス、フォルダーのリアルタイムレプリケーションを備えた mirror クラスターの構成](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web コンソール：ハートビートネットワーク、仮想 IP アドレス、フォルダーのリアルタイムレプリケーションを備えた mirror クラスターの構成](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 **SafeKit Web コンソール**を使えば、高可用性の構成は簡単です。わずかな手順で **SafeKit mirror クラスター**を構築できます。
 
@@ -59,7 +59,7 @@ SafeKit クラスターには、スプリットブレインチェッカーが含
 
 ### SafeKit mirror クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
 
-![SafeKit Web コンソール：PRIM と SECOND の状態と、有効なリアルタイムレプリケーションを表示した 2 ノード mirror クラスターの監視](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![SafeKit Web コンソール：PRIM と SECOND の状態と、有効なリアルタイムレプリケーションを表示した 2 ノード mirror クラスターの監視](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 **SafeKit Web コンソール**では、高可用性インフラストラクチャを 1 つの画面で確認できます。管理者は、クラスターの**状態**を監視し、データの同期をリアルタイムで追跡できます。
 

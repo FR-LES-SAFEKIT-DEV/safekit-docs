@@ -6,7 +6,7 @@ category: "architectures"
 lang: "en"
 topics: "Smart Console: intuitive and error-free high availability on desktop and mobile, Table of contents, How does a SafeKit mirror cluster work with the web console?, How does a SafeKit farm cluster work with the web console?, How to monitor multiple modules and multiple clusters via the web console?, How to monitor alerts in the console and manage email notifications?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -31,7 +31,7 @@ Whether you are at your desk or on the move, the smartphone-compatible dashboard
 ### How to configure a SafeKit mirror cluster? {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web Console: High Availability configuration dashboard showing heartbeat networks, virtual IP setup, and real-time directory replication for a mirror cluster.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web Console: High Availability configuration dashboard showing heartbeat networks, virtual IP setup, and real-time directory replication for a mirror cluster.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 The **SafeKit web console** provides an intuitive interface to orchestrate high availability for your critical applications. In just a few steps, you can configure a **SafeKit mirror cluster** to ensure business continuity:
@@ -48,7 +48,7 @@ The SafeKit cluster includes a dedicated split-brain checker to resolve network 
 ### How to monitor a SafeKit mirror cluster? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web Console: Real-time monitoring of a 2-node mirror cluster showing PRIM and SECOND states with active data replication.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web Console: Real-time monitoring of a 2-node mirror cluster showing PRIM and SECOND states with active data replication.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 The **SafeKit management console** offers a unified view of your high availability infrastructure. It allows administrators to monitor the **operational state** of the cluster and track data synchronization in real-time.
@@ -68,7 +68,7 @@ Beyond simple status icons, the interface provides **one-click failover orchestr
 ### How to configure a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster? {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console: farm cluster configuration for network load balancing and virtual IP management.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console: farm cluster configuration for network load balancing and virtual IP management.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 The **SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster** is designed for high availability and scalability of services. The configuration focuses on distributing incoming traffic across both nodes simultaneously:
@@ -83,7 +83,7 @@ The **SafeKit <span class="notranslate farm-term" translate="no">farm</span> clu
 ### How to monitor a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster? {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit Console: Monitoring a 2-node farm cluster showing both nodes in UP state with active load balancing.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit Console: Monitoring a 2-node farm cluster showing both nodes in UP state with active load balancing.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 Monitoring a <span class="notranslate farm-term" translate="no">farm</span> cluster provides visibility into the **active-active** nature of the infrastructure, where all nodes contribute to the application's performance (showing 2 nodes in this example; scalable to additional nodes):
@@ -101,7 +101,7 @@ Beyond simple status icons, the interface provides one-click node management via
 ### Multi-module visualization within a single cluster {#safekit-multi-module}
 
 
-![SafeKit Web Console: 4 Hyper-V modules deployed on the same 2-node cluster.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web Console: 4 Hyper-V modules deployed on the same 2-node cluster.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 When deploying **multiple modules** on a single 2-node cluster, the SafeKit Web Console provides **individual monitoring widgets** for each module. This is particularly valuable for **SafeKit Hyper-V** solutions. 
@@ -120,7 +120,7 @@ This granular visibility ensures that even in high-density environments, you mai
 ### Multi-cluster visualization {#safekit-multi-cluster}
 
 
-![SafeKit Web Console: 4 clusters deployed on 8 servers.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit Web Console: 4 clusters deployed on 8 servers.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 When deploying **multiple clusters** across several servers, you can either use multiple browser tabs to connect to each cluster or utilize the console's PWA (Progressive Web App) feature. By using the PWA, you remove the browser's navigation menus, saving screen space to better organize cluster monitoring on your desktop. 

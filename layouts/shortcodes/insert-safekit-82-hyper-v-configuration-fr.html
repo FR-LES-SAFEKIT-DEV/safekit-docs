@@ -46,7 +46,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Pour sécuriser la console web, consultez 🛠️ [11. Sécuriser le service web SafeKit](/fr/resources/safekit-user-guide-82/#https) dans le Guide de l’utilisateur.
 
 
-![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. Configurer les adresses des nœuds {#3-configure-node-addresses}
@@ -62,7 +62,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Si vous cliquez sur `Advanced configuration`, le fichier `cluster.xml` s’affiche. Ce fichier est automatiquement renseigné par la console et déployé sur les nœuds.
 
 
-![Saisissez les nœuds du cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Saisissez les nœuds du cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. Sélectionnez un module {#4-select-a-module}
@@ -75,7 +75,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ La console recherche `xxx.safe` dans le répertoire `Application_Modules/generic/` sur le nœud de connexion (`node1`) si vous y avez placé un module lors de l’installation.
 
 
-![Choisissez le module pour {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choisissez le module pour {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configurer le module {#5-configure-the-module}
@@ -104,7 +104,7 @@ Ce sera le cas, par exemple, lors du passage d’un rôle principal à un rôle 
 ℹ️ Lorsque vous appliquez la configuration SafeKit, l’ `Automatic Start Action` de la machine virtuelle est définie sur `Nothing` dans {{ .Get "app" }}. Cela garantit que la machine virtuelle ne démarre pas automatiquement lorsque l’hôte Hyper-V démarre, mais qu’elle ne démarre que lorsque le module lui-même est démarré.
 
 
-![Saisissez les paramètres {{ .Get "app" }}](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![Saisissez les paramètres {{ .Get "app" }}](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. Vérificateur personnalisé pour détecter les dysfonctionnements de la machine virtuelle {#vm-checker}
@@ -119,14 +119,14 @@ Si le service {{ .Get "app" }} heartbeat ne répond pas au message (VM bloquée,
   * Si vous définissez `stopstart` dans `Action`, il y a un basculement direct sur l’autre nœud {{ .Get "app" }} dès que la machine virtuelle ne répond pas aux heartbeats.
 
 
-ℹ️ Pour la maintenance, si vous souhaitez arrêter la machine virtuelle, le vérificateur personnalisé la redémarrera automatiquement. Pour éviter cela, vous pouvez [suspendre temporairement le vérificateur 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Ou vous pouvez le supprimer en supprimant la ligne de configuration dans la console.
+ℹ️ Pour la maintenance, si vous souhaitez arrêter la machine virtuelle, le vérificateur personnalisé la redémarrera automatiquement. Pour éviter cela, vous pouvez [suspendre temporairement le vérificateur 🖼️](/images/en/safekit-disable-checkers.png). Ou vous pouvez le supprimer en supprimant la ligne de configuration dans la console.
 
-ℹ️ Il en va de même lorsque vous souhaitez restaurer un point de contrôle. {{ .Get "app" }} arrêtera la VM pour effectuer l’opération, et le vérificateur de VM peut réagir négativement en redémarrant automatiquement la VM. Pour éviter cela, [suspendez le vérificateur 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png) avant de procéder à l’opération.
+ℹ️ Il en va de même lorsque vous souhaitez restaurer un point de contrôle. {{ .Get "app" }} arrêtera la VM pour effectuer l’opération, et le vérificateur de VM peut réagir négativement en redémarrant automatiquement la VM. Pour éviter cela, [suspendez le vérificateur 🖼️](/images/en/safekit-disable-checkers.png) avant de procéder à l’opération.
 
 ℹ️ Par défaut, le vérificateur personnalisé accorde 50 secondes à la machine virtuelle pour démarrer avant de la considérer comme indisponible. Si votre machine virtuelle {{ .Get "app" }} nécessite plus de temps pour démarrer, vous pouvez augmenter ce délai en ajoutant -InitialGrace au vérificateur personnalisé vmcheck.ps1 dans userconfig.xml. La valeur est exprimée par incréments de 5 secondes. Par exemple, -InitialGrace 20 accorde un délai de grâce de 100 secondes : `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![Saisissez les paramètres du vérificateur personnalisé {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![Saisissez les paramètres du vérificateur personnalisé {{ .Get "app" }}](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. Modifier les scripts (facultatif) {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@ Si le service {{ .Get "app" }} heartbeat ne répond pas au message (VM bloquée,
   * Conservez le chiffrement des communications entre les nœuds.
 
 
-![Chiffrement de la communication du module de l’{{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Chiffrement de la communication du module de l’{{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. Enregistrer et appliquer {#9-save-and-apply}
@@ -147,7 +147,7 @@ Si le service {{ .Get "app" }} heartbeat ne répond pas au message (VM bloquée,
   * `Save and apply` la configuration et les scripts sur les deux nœuds.
 
 
-![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. Vérifier la réussite de la configuration {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@ Si le service {{ .Get "app" }} heartbeat ne répond pas au message (VM bloquée,
   * Si l’ `Failure` de configuration ❌ se produit sur un nœud, ouvrez l’accordéon ▼ pour ce nœud et consultez les messages. Notez que vous pouvez utiliser l’IA SafeKit 🤖 pour obtenir de l’aide.
 
 
-![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. Démarrer le nœud avec des données à jour {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
 ⚠️ Utilisez `Start` pour les démarrages suivants : SafeKit conserve le serveur le plus à jour. Démarrer `As primary` est un démarrage spécial la première fois ou lors d’opérations exceptionnelles.
 
 
-![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Attendez la transition vers ALONE (vert) {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
   * Le nœud 1 doit atteindre l’état ALONE (vert), ce qui signifie que le script `start_prim` a été exécuté sur le nœud 1.
 
 
-⚠️ Si ALONE (vert) n’est pas atteint ou si VM1 n’est pas démarré, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) du nœud 1.
+⚠️ Si ALONE (vert) n’est pas atteint ou si VM1 n’est pas démarré, analysez la raison avec le [journal du module 🖼️](/images/en/24-module-log-script.png) du nœud 1.
 
   * Cliquez sur l’icône de **journal** 🔍 du `node1` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite, et vous pouvez détecter les erreurs, par exemple si VM1 n’a pas démarré correctement.
   * Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-⚠️ Si le cluster est dans l’état `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Si le cluster est dans l’état `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Démarrer le nœud 2 {#13-start-node-2}
@@ -203,13 +203,13 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
 ℹ️ Le nœud 2 reste dans le SECOND état (orange) pendant la resynchronisation des répertoires répliqués (copie du nœud 1 vers le nœud 2).
 
   * Cette opération peut prendre un certain temps en fonction de la taille des fichiers à resynchroniser dans les répertoires répliqués et de la bande passante du réseau.
-  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
+  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/images/en/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/images/en/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
 ℹ️ Lorsque vous utilisez des disques de différenciation {{ .Get "app" }}, seul le disque de différenciation doit être resynchronisé après la synchronisation initiale, ce qui permet de gagner du temps pour les disques durs virtuels volumineux.
 
 
-![Démarrez le nœud 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Démarrez le nœud 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Vérifiez que le cluster est opérationnel {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
 Dans cet état, seules les modifications apportées aux fichiers sont répliquées en temps réel.
 
 
-![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Tests {#15-testing}
@@ -230,7 +230,7 @@ Dans cet état, seules les modifications apportées aux fichiers sont répliqué
   * Vérifiez auprès du gestionnaire {{ .Get "app" }} que `VM1` s’exécute sur le nœud 2.
 
 
-⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si VM1 n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) du nœud 2.
+⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si VM1 n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/images/en/38-module-log-script-second.png) du nœud 2.
 
   * Cliquez sur l’icône de **journal** 🔍 du `node2` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite, et vous pouvez détecter les erreurs, par exemple si VM1 n’a pas démarré correctement.
@@ -241,12 +241,12 @@ Dans cet état, seules les modifications apportées aux fichiers sont répliqué
 
 ⚠️ Si tout est correct, démarrez node1. Node1 resynchronise alors les répertoires répliqués à partir de node2.
 
-Si les choses tournent mal, arrêtez node2 et [forcez le nœud 1 à démarrer en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), qui redémarrera avec ses données localement saines au moment de l’arrêt.
+Si les choses tournent mal, arrêtez node2 et [forcez le nœud 1 à démarrer en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), qui redémarrera avec ses données localement saines au moment de l’arrêt.
 
-ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
+ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/images/en/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
 
 
-![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Si nécessaire, configurez un checker split-brain {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@ Si les choses tournent mal, arrêtez node2 et [forcez le nœud 1 à démarrer en
   * Remarque : vous pouvez définir plusieurs adresses IP séparées par des espaces. Assurez-vous que les adresses IP sont accessibles à partir d’un nœud, mais pas de l’autre en cas d’isolement du réseau.
 
 
-![Saisissez les paramètres de la fonction de détection de cerveau divisé {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Saisissez les paramètres de la fonction de détection de cerveau divisé {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Redémarrage automatique en cas de défaillance d’un service critique dans la machine virtuelle {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@ Bien sûr, vous pouvez mettre en œuvre une récupération plus subtile avec vos
 Pour tester la fonctionnalité, utilisez le Gestionnaire des tâches et arrêtez le processus (Terminer la tâche) associé au service critique. Un arrêt propre du service via le Gestionnaire des services ou la commande « net stop » ne déclenche pas l’action de récupération dans le Gestionnaire des services Windows.
 
 
-![Basculement de la machine virtuelle {{ .Get "app" }} en cas de défaillance d’un service critique](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![Basculement de la machine virtuelle {{ .Get "app" }} en cas de défaillance d’un service critique](/images/en/hyperv-critical-service.png)
 
 
 ### 18. Soutien {#18-support}
@@ -292,6 +292,6 @@ Pour tester la fonctionnalité, utilisez le Gestionnaire des tâches et arrêtez
 ℹ️ [Plus d’informations sur l’assistance ici](/fr/resources/safekit-support/).
 
 
-![Prenez des captures d’écran {{ .Get "app" }} pour obtenir de l’aide](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Prenez des captures d’écran {{ .Get "app" }} pour obtenir de l’aide](/images/en/30-snapshots-mirror.png)
 
 

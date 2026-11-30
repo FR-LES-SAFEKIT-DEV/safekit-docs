@@ -7,7 +7,7 @@ lang: "ja"
 topics: "事業継続および災害復旧ソフトウェア"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### 事業継続および災害復旧に SafeKit ソフトウェアを選択する理由 {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/images/en/remote-datacenters.png "w:300")
 
 
 SafeKit クラスターを 1 つのサーバー室に展開する場合でも、2 つのリモートサーバー室にまたがって展開する場合でも、構成は同じです。唯一の要件はリモートサイト間の拡張 LAN またはストレッチ VLAN です。

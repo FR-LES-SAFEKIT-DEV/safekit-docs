@@ -7,7 +7,7 @@ lang: "ko"
 topics: "비즈니스 연속성 및 재해 복구 소프트웨어"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### 비즈니스 연속성 및 재해 복구를 위해 SafeKit 소프트웨어를 선택해야 하는 이유 {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![SafeKit을 이용한 간편한 비즈니스 연속성 및 재해 복구 소프트웨어](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![SafeKit을 이용한 간편한 비즈니스 연속성 및 재해 복구 소프트웨어](/images/en/remote-datacenters.png "w:300")
 
 
 SafeKit 클러스터를 하나의 서버실에 배포하든 두 개의 원격 서버실에 걸쳐 배포하든 구성은 동일합니다. 유일한 요구 사항은 원격 사이트 간의 확장 LAN 또는 확장 VLAN입니다.

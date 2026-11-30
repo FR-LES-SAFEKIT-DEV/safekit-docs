@@ -9,7 +9,7 @@
 
 O servidor 1 (PRIM) executa o aplicativo. Os clientes se conectam a um [endereço IP virtual](/best-practises/how-a-virtual-ip-address-works/). O SafeKit replica em tempo real, pela rede, as alterações feitas nos arquivos.
 
-![Replicação de arquivos em nível de byte para {{ $app }} em um cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicação de arquivos em nível de byte para {{ $app }} em um cluster mirror SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 A replicação é [síncrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). Ao contrário da replicação assíncrona, nenhum dado é perdido se um servidor falhar.
 
@@ -21,7 +21,7 @@ Quando o servidor 1 falha, o servidor 2 assume. O SafeKit transfere o endereço 
 
 No servidor 2, o aplicativo encontra atualizados os arquivos replicados pelo SafeKit. O aplicativo continua em execução no servidor 2. Ele modifica seus arquivos localmente, e essas alterações não são mais replicadas para o servidor 1.
 
-![Failover do aplicativo em um cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover do aplicativo em um cluster mirror SafeKit](/images/en/safekit-stop-alone-300.png "w:300")
 
 O tempo de failover é o tempo de detecção da falha (30 segundos por padrão) mais o tempo de inicialização do aplicativo.
 
@@ -31,7 +31,7 @@ Para o failback, você corrige o problema no servidor 1 e o reinicia.
 
 O SafeKit ressincroniza os arquivos automaticamente. Ele atualiza somente os arquivos modificados no servidor 2 enquanto o servidor 1 estava parado.
 
-![Failback em um cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback em um cluster mirror SafeKit](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 O failback não perturba o aplicativo, que continua em execução no servidor 2.
 
@@ -39,13 +39,13 @@ O failback não perturba o aplicativo, que continua em execução no servidor 2.
 
 Após a ressincronização, os arquivos voltam ao modo espelho, como na etapa 1. O cluster volta a ter alta disponibilidade: o aplicativo é executado no servidor 2, e o SafeKit replica as alterações dos arquivos para o servidor 1.
 
-![Volta à operação normal em um cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Volta à operação normal em um cluster mirror SafeKit](/images/en/safekit-second-prim-300.png "w:300")
 
 Para executar de novo o aplicativo no servidor 1, você pode transferi-lo manualmente no console web no momento adequado. Você também pode configurar uma transferência automática.
 
 ### Como configurar um cluster mirror SafeKit? {#safekit-mirror-cluster-configure}
 
-![Console web do SafeKit: configuração de um cluster mirror, com redes de heartbeat, endereço IP virtual e replicação de pastas em tempo real](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Console web do SafeKit: configuração de um cluster mirror, com redes de heartbeat, endereço IP virtual e replicação de pastas em tempo real](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 O **console web do SafeKit** simplifica a configuração da alta disponibilidade. Em poucas etapas, você configura um **cluster mirror SafeKit**:
 
@@ -59,7 +59,7 @@ O cluster SafeKit inclui um checker de split-brain. Ele resolve os problemas de 
 
 ### Como monitorar um cluster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
 
-![Console web do SafeKit: monitoramento de um cluster mirror de 2 nós, com os estados PRIM e SECOND e a replicação em tempo real ativa](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![Console web do SafeKit: monitoramento de um cluster mirror de 2 nós, com os estados PRIM e SECOND e a replicação em tempo real ativa](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 O **console web do SafeKit** oferece uma visão única da sua infraestrutura de alta disponibilidade. Os administradores podem monitorar o **estado** do cluster e acompanhar a sincronização dos dados em tempo real.
 

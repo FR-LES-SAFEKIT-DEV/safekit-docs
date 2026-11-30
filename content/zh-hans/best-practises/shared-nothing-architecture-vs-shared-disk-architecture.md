@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "无共享架构与共享磁盘架构在高可用性集群中的比较, 无共享架构与共享磁盘架构：优缺点"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 本文比较了两种高可用性集群架构：无共享架构和共享磁盘架构。它解释了它们的优缺点。它涵盖了硬件限制、对应用程序数据组织的影响、恢复时间和实施的简易性。
 
 
-![无共享架构与共享磁盘架构](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![无共享架构与共享磁盘架构](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 下表详细介绍了共享磁盘架构和 SafeKit 之间的区别。该软件集群产品实现了无共享架构。

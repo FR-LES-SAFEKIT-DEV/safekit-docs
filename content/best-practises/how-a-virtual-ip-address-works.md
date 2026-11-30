@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "What is a virtual IP address in a high availability cluster?, Virtual IP implementation in SafeKit, How a virtual IP works in the same subnet (mirror cluster), How a virtual IP works across different subnets with a load balancer (mirror cluster), How a virtual IP works across different subnets with cloud provider CLIs (mirror cluster), How a virtual IP works across different subnets with BGP (mirror cluster), How DNS redirection works across different subnets (mirror cluster), How virtual IP load balancing works in a farm cluster on the same subnet, How a load balanced virtual IP works across different subnets (farm cluster), Comparison: virtual IP implementation latency and application transparency, Frequently asked questions on virtual IP"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "What is a virtual IP and how is it different from a physical IP?", "answer": "A **physical IP address** is linked to one network card. A **virtual IP** is not linked to hardware. In a SafeKit cluster, clients always use the virtual IP. If the primary server fails, the virtual IP moves automatically to a healthy node. You do not need to change the client configuration."}, {"question": "Do I need a hardware load balancer to use a virtual IP?", "answer": "No. **SafeKit** manages the virtual IP with software. In the same subnet, it uses **IP aliasing** and **gratuitous ARP (GARP)** to redirect the traffic. You do not need an external load balancer or a proxy server."}, {"question": "What is gratuitous ARP (GARP) and why is it used?", "answer": "**Gratuitous ARP (GARP)** is a network message sent to all devices. It updates the ARP tables of switches and routers. On failover, the new primary server sends a GARP message. The message says that the **virtual IP** is now linked to the MAC address of the new primary server. The traffic is then rerouted immediately."}, {"question": "Can I associate a DNS name with a virtual IP?", "answer": "**Yes.** Create a standard A record for the virtual IP. Redirection is done at the **virtual IP level** (with ARP or network redirection), **not at the DNS level**. You do not have DNS delays or TTL problems, and the failover stays **transparent for the application**."}, {"question": "How does a virtual IP work in the cloud (AWS, Azure, GCP)?", "answer": "In the cloud, layer 2 GARP messages are not available for rerouting a virtual IP. SafeKit works with **cloud load balancers** (AWS Elastic Load Balancing, Azure Load Balancer or Google Cloud Load Balancing). SafeKit provides a **health check URL**. The load balancer reads it and sends the traffic to the active node."}, {"question": "Is a stretched VLAN better than a load balancer for disaster recovery?", "answer": "**Yes**. Between remote data centers, a **stretched VLAN** is often better because the failover stays **transparent for the application**. The **virtual IP does not change**, so the application and its clients continue to use the same address after a failover between data centers."}, {"question": "What are the limits of DNS redirection compared with a virtual IP?", "answer": "**DNS redirection** depends on the **TTL (Time to Live)** and on the client DNS cache. Recovery can take hours. Also, **clients that do not do a new DNS lookup** keep using the failed server. A **virtual IP** is rerouted immediately with GARP messages at layer 2. The client DNS cache has no effect."}, {"question": "Why is a local virtual IP important for application transparency?", "answer": "With a local **virtual IP**, the application uses an address that does not change. SafeKit does the redirection in the **kernel**. The application does not see the failover. With DNAT, the address used by the application changes."}, {"question": "Does a virtual IP keep the original client IP address?", "answer": "Yes. SafeKit does not use source NAT (SNAT). The virtual IP is local on the active server, so the application receives the **original client IP**. This is important for security audits, session persistence and regulatory logs."}]
 ---
@@ -38,7 +38,7 @@ Also in this article:
   * [Frequently asked questions on virtual IP](#virtual-ip-faq)
   * [🔍 Explore SafeKit](#hub)
 
-![Comparison diagram of virtual IP behavior in Eviden SafeKit: mirror clusters showing a floating IP on the active node vs. farm clusters showing network load balancing across all nodes.](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Comparison diagram of virtual IP behavior in Eviden SafeKit: mirror clusters showing a floating IP on the active node vs. farm clusters showing network load balancing across all nodes.](/images/en/vip-3-1024.jpg "w:512")
 
 **Virtual IP implementation for mirror and <span class="notranslate farm-term" translate="no">farm</span> clusters in SafeKit.**
 
@@ -53,7 +53,7 @@ In a local network, **SafeKit** manages the virtual IP and the application failo
 ### Local mirror cluster: 2-node failover on Windows or Linux {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![SafeKit virtual IP failover mechanism between two servers in the same subnet](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![SafeKit virtual IP failover mechanism between two servers in the same subnet](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 In a **SafeKit mirror cluster**, the two nodes are in the same subnet. High availability uses a **virtual IP**. SafeKit manages the virtual IP in the network stack of the operating system. No special hardware is required. The virtual IP is added to the physical IP addresses of Server 1 and Server 2 with **IP aliasing**. Clients always connect to the virtual IP. 
 
@@ -80,7 +80,7 @@ The **same-subnet solution described above** also works for **disaster recovery*
 
 ### Load balancer with SafeKit health checks {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![Diagram of a virtual IP failover using a load balancer across two different subnets](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![Diagram of a virtual IP failover using a load balancer across two different subnets](/images/en/vip-mirror-different-subnet.png "w:256")
 
 When the nodes are in **different subnets**, gratuitous ARP cannot move the virtual IP. In this case, the virtual IP is on a **load balancer**. The load balancer sends traffic to the primary server.
 
@@ -191,7 +191,7 @@ The `stop_prim` script does not need to do anything. If the old primary server c
 
 ### Example: DNS resolution and clients that keep the old IP {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![Diagram showing DNS name resolution to physical IP 1 in a high availability cluster](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![Diagram showing DNS name resolution to physical IP 1 in a high availability cluster](/images/en/dns-rerouting.png "w:256")
 
  DNS resolution: clients still connected to physical IP 1 in a high availability cluster
 
@@ -233,7 +233,7 @@ When there is a lot of traffic, SafeKit can share the work between several activ
 ### <span class="notranslate farm-term" translate="no">Farm</span> cluster architecture: load balancing between Windows or Linux nodes {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![Diagram of a load balanced virtual IP within the same subnet](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![Diagram of a load balanced virtual IP within the same subnet](/images/en/vip-farm-same-subnet.png "w:256")
 
 In a **load balancing <span class="notranslate farm-term" translate="no">farm</span> cluster**, clients connect to a virtual IP, and the requests are shared between several servers at the same time. This example shows two nodes. You can add more nodes to the cluster. In the same subnet, the virtual IP is configured with IP aliasing on the network card of **every server** in the cluster. 
 
@@ -265,7 +265,7 @@ A <span class="notranslate farm-term" translate="no">farm</span> cluster can sha
 ### Cross-subnet <span class="notranslate farm-term" translate="no">farm</span> clusters: several Windows or Linux nodes {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![Diagram of a load-balanced farm cluster operating across two different subnets](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![Diagram of a load-balanced farm cluster operating across two different subnets](/images/en/vip-farm-different-subnet.png "w:256")
 
 When the <span class="notranslate farm-term" translate="no">farm</span> nodes are in **different subnets** (for example, in several cloud availability zones), the **virtual IP** is on an external **load balancer**. The load balancer sends the traffic to the physical IP addresses of the servers in each subnet. 
 

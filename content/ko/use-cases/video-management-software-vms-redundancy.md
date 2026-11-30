@@ -7,14 +7,14 @@ lang: "ko"
 topics: "비디오 관리 소프트웨어(VMS)란 무엇인가요?, VMS 소프트웨어가 중요한 이유는 무엇일까요?, 주요 VMS 공급업체, SafeKit은 VMS 소프트웨어의 이중화 및 고가용성을 위한 두 가지 솔루션을 제공합니다, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # 비디오 관리(VMS)의 고가용성 {#high-availability-for-video-management-vms}
 
-![비디오 관리 소프트웨어(VMS)의 고가용성 및 이중화](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![비디오 관리 소프트웨어(VMS)의 고가용성 및 이중화](/images/en/safekit-vms-512-512.jpg)
 
 ##  비디오 관리 소프트웨어(VMS)란 무엇인가요? {#what-is-video-management-software-vms}
 

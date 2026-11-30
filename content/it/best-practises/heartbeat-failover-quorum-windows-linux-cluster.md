@@ -7,7 +7,7 @@ lang: "it"
 topics: "Quali sono i diversi scenari in caso di isolamento della rete in un cluster?, Come funzionano gli heartbeat e il failover in un cluster Windows o Linux?, Split brain e quorum con server in due sale server remote, Quorum di cluster semplice con il checker split-brain SafeKit"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -44,7 +44,7 @@ Si consiglia di utilizzare due canali heartbeat su due reti diverse, ma non è o
 ## Split brain e quorum con server in due sale server remote {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![Heartbeat, failover e quorum in un cluster Windows o Linux](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![Heartbeat, failover e quorum in un cluster Windows o Linux](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### Due sale computer remote {#remote-computer-rooms}

@@ -12,7 +12,7 @@
 En este tipo de solución, solo se replican los datos de la aplicación. Y solo se reinicia la aplicación en caso de error.
 
 
-![Redundancia a nivel de aplicación para un software {{ .Get "app" }}](/wp-content/uploads/2023/02/application-ha-4.png "w:168")
+![Redundancia a nivel de aplicación para un software {{ .Get "app" }}](/images/en/application-ha-4.png "w:168")
 
 
 Esta solución requiere un conocimiento técnico de la aplicación. Es necesario definir qué servicios reiniciar, especificar las carpetas de la aplicación que se van a replicar y configurar una dirección IP virtual para la conmutación por error. Pero esta solución es independiente de la plataforma y funciona con aplicaciones dentro de máquinas físicas, máquinas virtuales y en la nube. Se admite cualquier hipervisor (VMware, Hyper-V ...).
@@ -30,7 +30,7 @@ Esta solución requiere un conocimiento técnico de la aplicación. Es necesario
 En este tipo de solución, el software {{ .Get "app" }} se coloca dentro de una máquina virtual. La máquina virtual completa (VM) se replica y se reinicia (aplicación + sistema operativo).
 
 
-![Redundancia a nivel de máquina virtual para un software {{ .Get "app" }}](/wp-content/uploads/2023/02/vm-ha-4.png "w:184")
+![Redundancia a nivel de máquina virtual para un software {{ .Get "app" }}](/images/en/vm-ha-4.png "w:184")
 
 
 La ventaja de esta solución es que no requiere un conocimiento técnico de la aplicación; solo es necesario definir la ubicación de los archivos de la máquina virtual donde está instalada la aplicación. Esta solución es genérica para cualquier software {{ .Get "app" }}. Sin embargo, solo funciona con Windows/Hyper-V y Linux/KVM, pero no con VMware. Se trata de una solución activa/activa con varias máquinas virtuales replicadas y reiniciadas entre dos nodos.

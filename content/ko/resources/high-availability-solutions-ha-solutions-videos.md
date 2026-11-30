@@ -6,7 +6,7 @@ category: "resources"
 lang: "ko"
 topics: "세이프킷 비디오 라이브러리, SafeKit 기술 장애 조치 튜토리얼 및 데모"
 hashpart: "safekit-video-library, safekit-failover-tutorials"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

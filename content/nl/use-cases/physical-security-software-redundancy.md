@@ -7,13 +7,13 @@ lang: "nl"
 topics: "SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van physical security-software"
 hashpart: "safekit-security-solutions"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.8 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 ---
 
 # Hoge beschikbaarheid voor fysieke beveiligingssoftware {#high-availability-for-physical-security-software}
 
-![Hoge beschikbaarheid en redundantie voor fysieke beveiligingssoftware](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![Hoge beschikbaarheid en redundantie voor fysieke beveiligingssoftware](/images/en/safekit-eacs-512-512.jpg)
 
 
 {{%  insert-safekit-security-solutions-nl app="physical security"  %}}

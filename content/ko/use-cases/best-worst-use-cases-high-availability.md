@@ -7,7 +7,7 @@ lang: "ko"
 topics: "최고의 사용 사례, SafeKit 고가용성 제한 사항"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/application-clustering-software-3.png"
+image: "/images/en/application-clustering-software-3.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 소프트웨어 공급업체는 애플리케이션의 고가용성을 위해 SafeKit을 OEM 소프트웨어로 사용합니다. [OEM 사용 사례](</ko/use-cases/application-clustering-software/>)에 대해 자세히 알아보세요.
 
 
-![소프트웨어 공급업체를 위한 애플리케이션 클러스터링 소프트웨어](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:300")
+![소프트웨어 공급업체를 위한 애플리케이션 클러스터링 소프트웨어](/images/en/application-clustering-software-3.png "w:300")
 
 
 ### 분산형 엔터프라이즈 {#distributed-enterprise}
@@ -28,7 +28,7 @@ schemaType: "Article"
 분산 기업은 특별한 IT 기술 없이도 여러 지점에 SafeKit을 배포할 수 있습니다. [분산 기업 사용 사례](</ko/use-cases/business-continuity-software/>)에 대해 자세히 알아보세요.
 
 
-![분산 기업 환경에서의 고가용성 소프트웨어](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![분산 기업 환경에서의 고가용성 소프트웨어](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### 원격 사이트 {#remote-sites}
@@ -36,7 +36,7 @@ schemaType: "Article"
 SafeKit은 두 개의 원격 사이트에 배포됩니다. SAN을 통해 복제된 디스크 어레이가 필요하지 않습니다. [고가용성 및 재해 복구](</ko/best-practises/high-availability-disaster-recovery-hadr/>)에 대해 자세히 알아보세요.
 
 
-![복제된 SAN이 없는 비즈니스 연속성 및 재해 복구](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![복제된 SAN이 없는 비즈니스 연속성 및 재해 복구](/images/en/remote-datacenters.png "w:300")
 
 
 

@@ -9,7 +9,7 @@
 
 Server 1 (PRIM) runs the application. Clients connect to a [virtual IP address](/best-practises/how-a-virtual-ip-address-works/). SafeKit replicates the changes made in the files in real time, through the network.
 
-![Byte-level file replication for {{ $app }} in a SafeKit mirror cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Byte-level file replication for {{ $app }} in a SafeKit mirror cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 The replication is [synchronous](/best-practises/synchronous-replication-vs-asynchronous-replication/). Unlike asynchronous replication, no data is lost if a server fails.
 
@@ -21,7 +21,7 @@ When Server 1 fails, Server 2 takes over. SafeKit switches the virtual IP addres
 
 On Server 2, the application finds the files replicated by SafeKit, up to date. The application continues to run on Server 2. It modifies its files locally, and these changes are no longer replicated to Server 1.
 
-![Application failover in a SafeKit mirror cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Application failover in a SafeKit mirror cluster](/images/en/safekit-stop-alone-300.png "w:300")
 
 The failover time is the failure detection time (30 seconds by default) plus the application start time.
 
@@ -31,7 +31,7 @@ For failback, you fix the problem on Server 1 and restart it.
 
 SafeKit resynchronizes the files automatically. It updates only the files modified on Server 2 while Server 1 was stopped.
 
-![Failback in a SafeKit mirror cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in a SafeKit mirror cluster](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 Failback does not disturb the application, which continues to run on Server 2.
 
@@ -39,13 +39,13 @@ Failback does not disturb the application, which continues to run on Server 2.
 
 After the resynchronization, the files are in mirror mode again, as in step 1. The cluster is back in high availability mode: the application runs on Server 2, and SafeKit replicates the file changes to Server 1.
 
-![Return to normal operation in a SafeKit mirror cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Return to normal operation in a SafeKit mirror cluster](/images/en/safekit-second-prim-300.png "w:300")
 
 If you want the application to run on Server 1 again, you can switch it manually in the web console at a suitable time. You can also configure an automatic switch.
 
 ### How to configure a SafeKit mirror cluster? {#safekit-mirror-cluster-configure}
 
-![SafeKit web console: configuration of a mirror cluster, with heartbeat networks, virtual IP address and real-time folder replication](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit web console: configuration of a mirror cluster, with heartbeat networks, virtual IP address and real-time folder replication](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 The **SafeKit web console** makes high availability simple to configure. In a few steps, you set up a **SafeKit mirror cluster**:
 
@@ -59,7 +59,7 @@ The SafeKit cluster includes a split-brain checker. It solves network isolation 
 
 ### How to monitor a SafeKit mirror cluster? {#safekit-mirror-cluster-monitoring}
 
-![SafeKit web console: monitoring of a 2-node mirror cluster, with the PRIM and SECOND states and active real-time replication](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![SafeKit web console: monitoring of a 2-node mirror cluster, with the PRIM and SECOND states and active real-time replication](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 The **SafeKit web console** gives one view of your high availability infrastructure. Administrators can monitor the **state** of the cluster and follow data synchronization in real time.
 

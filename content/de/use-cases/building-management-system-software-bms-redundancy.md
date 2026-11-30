@@ -7,14 +7,14 @@ lang: "de"
 topics: "Was ist ein Gebäudemanagementsystem (BMS)?, Warum ist BMS-Software entscheidend?, Wichtige BMS-Anbieter, SafeKit bietet zwei Lösungen für Redundanz und Hochverfügbarkeit von BMS-Software, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Hochverfügbarkeit für Gebäudemanagement (BMS) {#high-availability-for-building-management-bms}
 
-![Hochverfügbarkeit und Redundanz für Gebäudemanagementsysteme (BMS)](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![Hochverfügbarkeit und Redundanz für Gebäudemanagementsysteme (BMS)](/images/en/safekit-bms-512-512.jpg)
 
 ##  Was ist ein Gebäudemanagementsystem (BMS)? {#what-is-a-building-management-system-bms}
 

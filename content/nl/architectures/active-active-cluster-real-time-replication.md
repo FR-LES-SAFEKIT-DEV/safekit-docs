@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Hoe werkt een actief-actief cluster met realtime replicatie?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Twee servers voeren applicaties uit en fungeren als back-up voor elkaar. Dit wordt wederzijdse failover genoemd: elke server is de back-up van de andere server. Elke applicatie gebruikt zijn eigen gerepliceerde bestandsmappen.
 
 
-![SafeKit actief-actiefcluster met realtime replicatie](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit actief-actiefcluster met realtime replicatie](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Als één server uitvalt in een actief-actief cluster, worden alle toepassingen uitgevoerd op de resterende server. Wanneer de uitgevallen server opnieuw wordt opgestart, keert elke toepassing terug naar de standaard primaire server.

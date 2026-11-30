@@ -7,7 +7,7 @@ lang: "ko"
 topics: "고가용성 아키텍처와 모범 사례는 무엇인가요?, 고가용성 아키텍처 및 모범 사례에 대한 비교표"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 이 글에서는 다양한 고가용성 아키텍처와 각 아키텍처의 장단점을 제시하여 모범 사례를 살펴봅니다.
 
 
-![고가용성 아키텍처 및 모범 사례](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![고가용성 아키텍처 및 모범 사례](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 다음 비교표는 고가용성 소프트웨어인 SafeKit의 아키텍처와 모범 사례를 자세히 설명합니다.

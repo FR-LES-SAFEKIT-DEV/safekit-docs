@@ -7,7 +7,7 @@ lang: "de"
 topics: "Kurzübersicht: RPO vs. RTO, Inhaltsverzeichnis, Wie berechne ich RPO und RTO für eine Hochverfügbarkeits- und Business-Continuity-Lösung?, Wie bestimme ich RPO und RTO für eine Backup- und Disaster-Recovery-Lösung?, Wie erreicht ein SafeKit-Mirror-Cluster RPO von null und einen niedrigen RTO?, Was sind die RTO-Benchmarks für einen SafeKit-Farm-Cluster mit Lastausgleich?, Vergleichstabellen: RTO vs. RPO, Hochverfügbarkeit in Aktion: Echtzeit-Demos für null Datenverlust und nahezu null Ausfallzeiten, FAQ: Optimierung von RPO und RTO für die Geschäftskontinuität"
 hashpart: "article-summary, table-of-contents, calculate-rpo-rto-high-availability, calculate-rpo-rto-backup-solution, rpo-rto-safekit-mirror-cluster, rpo-rto-safekit-farm-cluster, rpo-vs-rto-comparison, safekit-rpo-rto-video-demos, faq-rpo-rto"
 translation: "translate_md 2026-11-20.9 | glossaire 2026-11-20.24 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg"
+image: "/images/en/rto-rpo-5-1024-en-2.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Können RPO und RTO null sein?", "answer": "**Ja.** Ein **RPO von null** bedeutet keinen Datenverlust, was durch synchrone Datenspiegelung möglich ist. Eine **nahezu null betragende RTO** wird durch automatisierte Failover-Software wie SafeKit erreicht, die Fehler erkennt und Anwendungen innerhalb von Sekunden oder Minuten auf einem sekundären Knoten neu startet."}, {"question": "Was ist wichtiger: RPO oder RTO?", "answer": "Keines von beiden ist von Natur aus wichtiger; sie erfüllen unterschiedliche Rollen. **RPO (Recovery Point Objective)** konzentriert sich auf Datenverlust – wie viele Daten Sie sich leisten können zu verlieren. **RTO (Recovery Time Objective)** konzentriert sich auf Ausfallzeiten – wie schnell Sie wieder online sein müssen. Für geschäftskritische Anwendungen müssen beide minimiert werden."}, {"question": "Wie unterscheiden sich RPO und RTO bei HA auf Anwendungsebene und VM-Ebene mit SafeKit?", "answer": "Beide gewährleisten einen **RPO von 0** durch synchrone Replikation, unterscheiden sich jedoch in der Wiederherstellungszeit:\r\n\r\n  * **Anwendungsebene:** Schnellere RTO (ca. 1 Min.), da nur Anwendungsdienste auf einem bereits laufenden Betriebssystem neu gestartet werden. Außerdem werden spezifische Software-/Prozessabstürze erkannt.\r\n  * **VM-Ebene:** Höherer RTO, da die gesamte virtuelle Maschine auf dem sekundären Host neu gestartet werden muss. Obwohl anwendungsunabhängig, fehlt es an einer granularen Überwachung der Anwendungsprozesse selbst."}, {"question": "Was ist der Unterschied zwischen HA- und Backup-Lösungen in Bezug auf RTO?", "answer": "Hochverfügbarkeit (HA) bietet in der Regel eine viel niedrigere RTO (Sekunden bis Minuten), da sie lokale Ausfälle automatisch behandelt. Disaster Recovery (DR) mit Backup-Lösungen hat in der Regel eine höhere RTO (Stunden bis Tage), da es darum geht, Daten und Dienste an einem geografisch entfernten Standort nach einer großen Katastrophe wiederherzustellen."}, {"question": "Wie erreiche ich die besten RPO und RTO zwischen externen Standorten?", "answer": "Um einen **RPO von null** und **einen RTO nahe null** über Remote-Standorte hinweg zu erreichen, ist eine Kombination aus **synchroner Replikation** und einem **Extended LAN (Stretched VLAN)** erforderlich:\r\n\r\n  * **Erweitertes LAN/Stretched VLAN:** Durch die Erweiterung desselben Subnetzes (Layer 2) über zwei Rechenzentren hinweg können Sie eine Anwendung von Standort A nach Standort B verschieben, ohne ihre IP-Adresse zu ändern, wodurch komplexe DNS-Updates vermieden werden.\r\n  * **Die SafeKit-Lösung:** SafeKit nutzt dies, indem es eine **softwaredefinierte virtuelle IP (VIP)** bereitstellt, die zwischen den Standorten wechselt. Es leitet den Datenverkehr sofort an den sekundären Standort um, indem es Gratuitous ARP (GARP) verwendet.\r\n\r\n\r\nDies ermöglicht einen **RPO = 0** (Echtzeit-Spiegelung) und einen **minimalen RTO** (Failover in ca. 1 Minute) ohne menschliches Eingreifen."}, {"question": "Warum ist die Kombination von Hochverfügbarkeit und Backup für die Optimierung von RPO und RTO unerlässlich?", "answer": "Die Kombination von Hochverfügbarkeit (HA) mit einer Backup-Lösung ist der einzige Weg, um eine Wiederherstellungsstrategie zu erreichen, die das Beste aus beiden Welten bietet. Obwohl sie oft zusammen diskutiert werden, lösen sie unterschiedliche Teile der RPO/RTO-Gleichung:\r\n\r\n  * **Hochverfügbarkeit (über SafeKit):** Bietet eine nahezu Null-RTO und eine Null-RPO bei Hardware- oder Softwarefehlern. Durch die Verwendung der synchronen Echtzeitreplikation ist der sekundäre Server immer auf dem neuesten Stand. Wenn der primäre Server ausfällt, wird der Dienst auf dem sekundären Server sofort ohne Datenverlust neu gestartet.\r\n  * **Backup-Lösungen:** Backups schützen vor Problemen mit der Datenintegrität (z. B. Ransomware oder versehentliches Löschen). Da HA Änderungen sofort repliziert, repliziert es einen Virus oder einen gelöschten Datenbankeintrag „getreu“ auf den Standby-Server. Ein Backup ermöglicht es Ihnen, „in der Zeit zurückzugehen“ zu einem Zeitpunkt, bevor die Beschädigung aufgetreten ist.\r\n  * **Der hybride Ansatz:** Für maximale Ausfallsicherheit verwenden Unternehmen eine **hybride 3-Knoten-Architektur**. Diese umfasst einen lokalen 2-Knoten-Cluster mit synchroner Replikation für sofortige Hochverfügbarkeit und eine dritte Remote-Kopie (asynchron) für die Notfallwiederherstellung. Diese mehrschichtige Verteidigung stellt sicher, dass Sie über eine „Live“-Kopie für die sofortige Wiederherstellung und eine „historische“ Kopie für die Datensicherheit verfügen."}]
 ---
@@ -22,7 +22,7 @@ schemaFaq: [{"question": "Können RPO und RTO null sein?", "answer": "**Ja.** Ei
   * **SafeKit:** Bietet ein **RPO von 0** (kein Datenverlust) und ein **niedriges RTO** (schneller Neustart) durch synchrone Replikation und automatisches Failover.
 
 
-![Eine Vergleichstabelle von RPO (Recovery Point Objective) und RTO (Recovery Time Objective), die veranschaulicht, wie SafeKit Datenverlustfreiheit und einen schnellen Anwendungsneustart erreicht.](/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg "w:512")
+![Eine Vergleichstabelle von RPO (Recovery Point Objective) und RTO (Recovery Time Objective), die veranschaulicht, wie SafeKit Datenverlustfreiheit und einen schnellen Anwendungsneustart erreicht.](/images/en/rto-rpo-5-1024-en-2.jpg "w:512")
 
 **RPO vs. RTO: Vergleich von Datenverlust und Wiederherstellungszeit in SafeKit**
 
@@ -49,7 +49,7 @@ schemaFaq: [{"question": "Können RPO und RTO null sein?", "answer": "**Ja.** Ei
 **Hochverfügbarkeit (HA)** ist eine technische Architektur, die sicherstellt, dass ein System für einen bestimmten Prozentsatz der Zeit (z. B. 99,99 %) betriebsbereit und zugänglich bleibt.
 
 
-![Logo der Hochverfügbarkeitssoftware SafeKit das synchrone Replikation und Failover darstellt](/wp-content/uploads/2026/01/safekit-icon-512x512-1.png "w:128")
+![Logo der Hochverfügbarkeitssoftware SafeKit das synchrone Replikation und Failover darstellt](/images/en/safekit-icon-512x512-1.png "w:128")
 
 
 Um die in einem **Geschäftskontinuitätsplan** definierten RPO- und RTO-Ziele zu erreichen, wird Hochverfügbarkeit typischerweise durch zwei primäre Architekturen implementiert:
@@ -85,7 +85,7 @@ Um eine niedrige RTO zu erreichen, nutzt eine Hochverfügbarkeitslösung **ein a
 Eine **Backup-Lösung** ist eine Datenschutzstrategie, die darauf ausgelegt ist, periodische Kopien von Daten auf einem sekundären Speichergerät oder in der Cloud zu erstellen. Im Gegensatz zur Hochverfügbarkeit konzentriert sich das Backup auf **die langfristige Datenspeicherung** und die Wiederherstellung nach Datenbeschädigung oder standortweiten Katastrophen.
 
 
-![Symbol für eine Backup-Lösung, das eine Backup-Architektur für die langfristige Datenspeicherung darstellt](/wp-content/uploads/2026/01/backup-icon.png "w:128")
+![Symbol für eine Backup-Lösung, das eine Backup-Architektur für die langfristige Datenspeicherung darstellt](/images/en/backup-icon.png "w:128")
 
 
 Um die in einem **Notfallwiederherstellungsplan** definierten RPO- und RTO-Ziele zu erreichen, wird die Datensicherung typischerweise durch zwei primäre Methoden implementiert:
@@ -121,7 +121,7 @@ Bei einer Backup-Lösung kann der RTO je nach Datenmenge und Wiederherstellungsa
 Der **SafeKit-Mirror-Cluster** ist eine softwarebasierte Hochverfügbarkeitslösung, die eine Shared-Nothing-Architektur implementiert. Im Gegensatz zu herkömmlichen Clustern, die ein teures SAN erfordern, nutzt SafeKit die lokalen Ressourcen von zwei Standardservern, um eine hochgradig ausfallsichere Umgebung zu schaffen.
 
 
-![SafeKit-Mirror-Cluster-Architektur, die die Echtzeit-Dateireplikation auf Byte-Ebene zwischen primären und sekundären Knoten zeigt](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit-Mirror-Cluster-Architektur, die die Echtzeit-Dateireplikation auf Byte-Ebene zwischen primären und sekundären Knoten zeigt](/images/en/safekit-prim-second-300.png "w:300")
 
 
 Um maximale Betriebszeit und Datenschutz innerhalb Ihres **Geschäftskontinuitätsplans** zu gewährleisten, arbeitet der SafeKit-Mirror-Cluster über zwei integrierte Mechanismen:
@@ -160,7 +160,7 @@ Durch die Nutzung von **Hochverfügbarkeit auf Anwendungsebene** eliminiert Safe
 Der **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster** ist eine softwarebasierte Hochverfügbarkeitslösung für zustandslose Anwendungen (wie Webserver), die sowohl **Skalierbarkeit** als auch **Redundanz** erfordern. Im Gegensatz zu einem Mirror-Cluster, der sich auf die Datenreplikation konzentriert, verteilt ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster den eingehenden Datenverkehr auf mehrere aktive Knoten.
 
 
-![SafeKit-Farm-Cluster-Architektur, die Netzwerk-Lastausgleich und Failover für zustandslose Anwendungen demonstriert](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit-Farm-Cluster-Architektur, die Netzwerk-Lastausgleich und Failover für zustandslose Anwendungen demonstriert](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 Um **die Geschäftskontinuität** in Umgebungen mit hohem Datenverkehr aufrechtzuerhalten, arbeitet der SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster über zwei Kernmechanismen:

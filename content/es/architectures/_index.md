@@ -7,7 +7,7 @@ lang: "es"
 topics: "¿Cuáles son las diferentes arquitecturas de alta disponibilidad y los diferentes clústeres de software con SafeKit?, ¿Cómo crear clústeres de alta disponibilidad con SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 15 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### Clúster mirror {#mirror-cluster}
 
 
-![clúster mirror SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![clúster mirror SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [Más información](</es/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### Clúster <span class="notranslate farm-term" translate="no">farm</span> {#farm-cluster}
 
 
-![clúster farm SafeKit](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![clúster farm SafeKit](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [Más información](</es/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> + clúster mirror {#farmmirror-cluster}
 
 
-![Clúster farm y clúster mirror de SafeKit](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![Clúster farm y clúster mirror de SafeKit](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [Más información](</es/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### Clúster activo/activo {#activeactive-cluster}
 
 
-![Clúster activo-activo SafeKit con replicación en tiempo real](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![Clúster activo-activo SafeKit con replicación en tiempo real](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [Más información](</es/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### Clúster N-1 {#n-1-cluster}
 
 
-![Clúster de redundancia SafeKit N-1](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![Clúster de redundancia SafeKit N-1](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [Más información](</es/architectures/n-1-redundancy/>)

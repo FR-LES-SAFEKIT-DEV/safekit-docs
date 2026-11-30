@@ -9,7 +9,7 @@
 
 El servidor 1 (PRIM) ejecuta la aplicación. Los clientes se conectan a una [dirección IP virtual](/best-practises/how-a-virtual-ip-address-works/). SafeKit replica en tiempo real, a través de la red, los cambios realizados en los archivos.
 
-![Replicación de archivos a nivel de byte para {{ $app }} en un clúster mirror de SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicación de archivos a nivel de byte para {{ $app }} en un clúster mirror de SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 La replicación es [síncrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). A diferencia de la replicación asíncrona, no se pierde ningún dato si un servidor falla.
 
@@ -21,7 +21,7 @@ Cuando el servidor 1 falla, el servidor 2 toma el relevo. SafeKit cambia la dire
 
 En el servidor 2, la aplicación encuentra actualizados los archivos replicados por SafeKit. La aplicación sigue ejecutándose en el servidor 2. Modifica sus archivos localmente, y estos cambios ya no se replican al servidor 1.
 
-![Failover de la aplicación en un clúster mirror de SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover de la aplicación en un clúster mirror de SafeKit](/images/en/safekit-stop-alone-300.png "w:300")
 
 El tiempo de failover es el tiempo de detección del fallo (30 segundos por defecto) más el tiempo de inicio de la aplicación.
 
@@ -31,7 +31,7 @@ Para el failback, corrija el problema en el servidor 1 y reinícielo.
 
 SafeKit resincroniza los archivos automáticamente. Solo actualiza los archivos modificados en el servidor 2 mientras el servidor 1 estaba detenido.
 
-![Failback en un clúster mirror de SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback en un clúster mirror de SafeKit](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 El failback no afecta a la aplicación, que sigue ejecutándose en el servidor 2.
 
@@ -39,13 +39,13 @@ El failback no afecta a la aplicación, que sigue ejecutándose en el servidor 2
 
 Después de la resincronización, los archivos vuelven a estar en modo espejo, como en el paso 1. El clúster vuelve a estar en alta disponibilidad: la aplicación se ejecuta en el servidor 2, y SafeKit replica los cambios de los archivos al servidor 1.
 
-![Vuelta al funcionamiento normal en un clúster mirror de SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Vuelta al funcionamiento normal en un clúster mirror de SafeKit](/images/en/safekit-second-prim-300.png "w:300")
 
 Para ejecutar de nuevo la aplicación en el servidor 1, puede cambiarla manualmente en la consola web en el momento adecuado. También puede configurar un cambio automático.
 
 ### ¿Cómo configurar un clúster mirror de SafeKit? {#safekit-mirror-cluster-configure}
 
-![Consola web de SafeKit: configuración de un clúster mirror, con redes de heartbeat, dirección IP virtual y replicación de carpetas en tiempo real](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Consola web de SafeKit: configuración de un clúster mirror, con redes de heartbeat, dirección IP virtual y replicación de carpetas en tiempo real](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 La **consola web de SafeKit** simplifica la configuración de la alta disponibilidad. En pocos pasos, configura un **clúster mirror de SafeKit**:
 
@@ -59,7 +59,7 @@ El clúster SafeKit incluye un checker de split-brain. Resuelve los problemas de
 
 ### ¿Cómo supervisar un clúster mirror de SafeKit? {#safekit-mirror-cluster-monitoring}
 
-![Consola web de SafeKit: supervisión de un clúster mirror de 2 nodos, con los estados PRIM y SECOND y la replicación en tiempo real activa](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![Consola web de SafeKit: supervisión de un clúster mirror de 2 nodos, con los estados PRIM y SECOND y la replicación en tiempo real activa](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 La **consola web de SafeKit** ofrece una vista única de su infraestructura de alta disponibilidad. Los administradores pueden supervisar el **estado** del clúster y seguir la sincronización de datos en tiempo real.
 

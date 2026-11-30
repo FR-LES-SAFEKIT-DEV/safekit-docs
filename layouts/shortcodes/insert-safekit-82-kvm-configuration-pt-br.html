@@ -41,12 +41,12 @@ por:
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * Defina a [opção de cache como "nenhuma"](/wp-content/uploads/2022/07/kvm-2.png) no mesmo arquivo, para garantir a integridade dos dados em caso de falha: 
+  * Defina a [opção de cache como "nenhuma"](/images/en/kvm-2.png) no mesmo arquivo, para garantir a integridade dos dados em caso de falha: 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * Feche o arquivo de configuração vm1
-  * Desativar [o início automático da vm1](/wp-content/uploads/2022/07/kvm-3.png): 
+  * Desativar [o início automático da vm1](/images/en/kvm-3.png): 
 
         virsh autostart vm1 --disable
 
@@ -84,7 +84,7 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ Para proteger o console da web, consulte 🛠️ [11. Protegendo o serviço da web SafeKit](/pt-br/resources/safekit-user-guide-82/#https) no Guia do Usuário.
 
 
-![Inicie o console web SafeKit para configurar o cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Inicie o console web SafeKit para configurar o cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. Configurar endereços de nós {#3-configure-node-addresses}
@@ -100,7 +100,7 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ Se você clicar em `Advanced configuration`, o arquivo `cluster.xml` será exibido. Este arquivo é preenchido automaticamente pelo console e implantado nos nós.
 
 
-![Insira os nós do cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Insira os nós do cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. Selecione um módulo {#4-select-a-module}
@@ -113,7 +113,7 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ O console procura por `xxx.safe` no diretório `Application_Modules/generic/` no nó de conexão (`node1`) se você colocou um módulo lá durante a instalação.
 
 
-![Escolha o módulo para {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Escolha o módulo para {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configure o módulo {#5-configure-the-module}
@@ -129,7 +129,7 @@ Assumimos que os arquivos VM1 estão em `/var/lib/libvirt/images/vm1/` (consulte
 ℹ️ Você não precisa configurar um endereço IP virtual. VM1 será reiniciada no {{ .Get "app" }} secundário com seu endereço IP físico, e esse endereço IP será redirecionado.
 
 
-![Insira os parâmetros {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Insira os parâmetros {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. Verificador personalizado para detetar o mau funcionamento da máquina virtual {#6-custom-checker-to-detect-vm-malfunction}
@@ -142,10 +142,10 @@ O verificador personalizado verifica se a VM está em execução (com o comando 
   * Se você definir `stopstart` em `Action`, haverá um failover direto no outro nó {{ .Get "app" }} assim que a VM não estiver em execução.
 
 
-ℹ️ Para manutenção, se você quiser parar a máquina virtual, o verificador personalizado a reiniciará automaticamente. Para evitar isso, você pode [suspender temporariamente o verificador 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Ou você pode removê-lo excluindo a linha de configuração no console.
+ℹ️ Para manutenção, se você quiser parar a máquina virtual, o verificador personalizado a reiniciará automaticamente. Para evitar isso, você pode [suspender temporariamente o verificador 🖼️](/images/en/safekit-disable-checkers.png). Ou você pode removê-lo excluindo a linha de configuração no console.
 
 
-![Insira os parâmetros do verificador personalizado {{ .Get "app" }}](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![Insira os parâmetros do verificador personalizado {{ .Get "app" }}](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. Editar scripts (opcional) {#7-edit-scripts-optional}
@@ -158,7 +158,7 @@ O verificador personalizado verifica se a VM está em execução (com o comando 
   * Mantenha a criptografia da comunicação entre os nós.
 
 
-![Criptografia de comunicação do módulo {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Criptografia de comunicação do módulo {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. Salvar e aplicar {#9-save-and-apply}
@@ -166,7 +166,7 @@ O verificador personalizado verifica se a VM está em execução (com o comando 
   * `Save and apply` a configuração e os scripts em ambos os nós.
 
 
-![Salve e aplique a configuração do módulo {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![Salve e aplique a configuração do módulo {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. Verifique se a configuração foi bem-sucedida {#10-verify-successful-configuration}
@@ -175,7 +175,7 @@ O verificador personalizado verifica se a VM está em execução (com o comando 
   * Se ocorrer uma `Failure` de configuração ❌ em um nó, abra o acordeão ▼ desse nó e revise as mensagens. Observe que você pode usar a IA SafeKit 🤖 para obter assistência.
 
 
-![Verifique se a configuração do módulo {{ .Get "app" }} foi bem-sucedida](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Verifique se a configuração do módulo {{ .Get "app" }} foi bem-sucedida](/images/en/09-module-save-check.png)
 
 
 ### 11. Inicie o nó com dados atualizados {#11-start-the-node-with-up-to-date-data}
@@ -192,7 +192,7 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 ⚠️ Use `Start` para inícios subsequentes: SafeKit mantém o servidor mais atualizado. Iniciar `As primary` é um início especial na primeira vez ou durante operações excepcionais.
 
 
-![Inicie o nó {{ .Get "app" }} como primário com os dados atualizados](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Inicie o nó {{ .Get "app" }} como primário com os dados atualizados](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Aguarde a transição para ALONE (verde) {#12-wait-for-the-transition-to-alone-green}
@@ -200,17 +200,17 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
   * O nó 1 deve atingir o estado ALONE (verde), o que significa que o script `start_prim` foi executado no nó 1.
 
 
-⚠️ Se ALONE (verde) não for atingido ou se VM1 não for iniciado, analise o motivo com o [log do módulo 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) do nó 1.
+⚠️ Se ALONE (verde) não for atingido ou se VM1 não for iniciado, analise o motivo com o [log do módulo 🖼️](/images/en/24-module-log-script.png) do nó 1.
 
   * Clique no ícone **de log** 🔍 do `node1` para abrir o log do módulo e procure mensagens de erro, como um verificador que detecta um erro e interrompe o módulo.
   * Clique em `start_prim` no log: as mensagens de saída do script são exibidas à direita e os erros podem ser detectados, como VM1 iniciada incorretamente.
   * Use o SafeKit AI 🤖 para obter ajuda com as mensagens de log.
 
 
-⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu início como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu início como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Iniciar o nó 2 {#13-start-node-2}
@@ -223,10 +223,10 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 
   * O nó 2 permanece no SECOND estado (laranja) enquanto resincroniza os diretórios replicados (cópia do nó 1 para o nó 2).
   * Isso pode levar algum tempo, dependendo do tamanho dos arquivos a serem resincronizados nos diretórios replicados e da largura de banda da rede.
-  * Para ver o progresso da cópia, consulte o [log do módulo 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) do nó 2. Use o SafeKit AI 🤖 para obter assistência com as mensagens de log.
+  * Para ver o progresso da cópia, consulte o [log do módulo 🖼️](/images/en/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/images/en/26-replication-resources-reintegration.png) do nó 2. Use o SafeKit AI 🤖 para obter assistência com as mensagens de log.
 
 
-![Inicie o nó 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Inicie o nó 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Verifique se o cluster está operacional {#14-verify-that-the-cluster-is-operational}
@@ -237,7 +237,7 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 Apenas as alterações dentro dos arquivos são replicadas em tempo real neste estado.
 
 
-![O nó {{ .Get "app" }} 2 é SECOND (verde)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![O nó {{ .Get "app" }} 2 é SECOND (verde)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Testes {#15-testing}
@@ -247,7 +247,7 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
   * Verifique com as ferramentas {{ .Get "app" }} se `VM1` está sendo executada no nó 2.
 
 
-⚠️ Se ALONE (verde) não for atingido no node2 ou se VM1 não for iniciada, analise o motivo com o [log do módulo 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) do nó 2.
+⚠️ Se ALONE (verde) não for atingido no node2 ou se VM1 não for iniciada, analise o motivo com o [log do módulo 🖼️](/images/en/38-module-log-script-second.png) do nó 2.
 
   * Clique no ícone **de log** 🔍 do `node2` para abrir o log do módulo e procure mensagens de erro, como um verificador detectando um erro e interrompendo o módulo.
   * Clique em `start_prim` no log: as mensagens de saída do script são exibidas à direita e os erros podem ser detectados, como VM1 iniciada incorretamente.
@@ -257,13 +257,13 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
 ⚠️
 
   * Se tudo estiver bem, inicie o node1, que irá ressincronizar os diretórios replicados do node2.
-  * Se as coisas derem errado, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com seus dados localmente íntegros no momento da parada.
+  * Se as coisas derem errado, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com seus dados localmente íntegros no momento da parada.
 
 
-ℹ️ Observe que você tem uma **[🖼️ linha do tempo](/wp-content/uploads/2026/05/safekit-console-timeline.png)** 🕒 que pode ser útil para entender o que acontece no cluster.
+ℹ️ Observe que você tem uma **[🖼️ linha do tempo](/images/en/safekit-console-timeline.png)** 🕒 que pode ser útil para entender o que acontece no cluster.
 
 
-![Pare o módulo {{ .Get "app" }} no servidor PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Pare o módulo {{ .Get "app" }} no servidor PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Se necessário, configure um verificador de divisão de cluster {#16-if-necessary-configure-a-splitbrain-checker}
@@ -280,7 +280,7 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
   * Observação: você pode definir vários IPs separados por espaços em branco. Observe que os endereços IP devem ser acessíveis a partir de um nó, mas não do outro, no caso de isolamento de rede.
 
 
-![Insira os parâmetros de divisão de rede {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Insira os parâmetros de divisão de rede {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Replicando snapshots {#17-replicating-snapshots}
@@ -320,7 +320,7 @@ As capturas de tela criadas no nó PRIM ficam operacionais no nó 2 após o fail
         virsh snapshot-list vm1
 
 
-![Insira os parâmetros {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Insira os parâmetros {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. Suporte {#18-support}
@@ -331,6 +331,6 @@ As capturas de tela criadas no nó PRIM ficam operacionais no nó 2 após o fail
 ℹ️ [Mais informações sobre o suporte aqui](/pt-br/resources/safekit-support/).
 
 
-![Tire capturas de tela do {{ .Get "app" }} para obter suporte](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Tire capturas de tela do {{ .Get "app" }} para obter suporte](/images/en/30-snapshots-mirror.png)
 
 

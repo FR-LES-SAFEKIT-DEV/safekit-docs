@@ -6,7 +6,7 @@ category: "resources"
 lang: "ja"
 topics: "WindowsまたはLinux用のSafeKit 1か月無料ライセンスキーをメールで受け取る"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 

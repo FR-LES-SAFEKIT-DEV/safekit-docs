@@ -7,13 +7,13 @@ lang: "de"
 topics: "SafeKit bietet zwei Lösungen für Redundanz und Hochverfügbarkeit von physical security-Software"
 hashpart: "safekit-security-solutions"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.8 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 ---
 
 # Hochverfügbarkeit für physische Sicherheitssysteme {#high-availability-for-physical-security-software}
 
-![Hochverfügbarkeit und Redundanz für Software für die physische Sicherheit](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![Hochverfügbarkeit und Redundanz für Software für die physische Sicherheit](/images/en/safekit-eacs-512-512.jpg)
 
 
 {{%  insert-safekit-security-solutions-de app="physical security"  %}}

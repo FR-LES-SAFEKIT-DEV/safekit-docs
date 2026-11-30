@@ -5,7 +5,7 @@ description: "Contacte con Eviden sobre el software de alta disponibilidad SafeK
 lang: "es"
 category: "home"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "ContactPage"
 ---
 

@@ -6,7 +6,7 @@ lang: "en"
 category: "home"
 sitemap:
   disable: true
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "ContactPage"
 ---
 

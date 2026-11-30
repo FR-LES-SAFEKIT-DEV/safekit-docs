@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "边缘计算的高可用性挑战, 为什么 SafeKit 是边缘计算的天然之选, 边缘和分布式部署的适用性, 为什么边缘 OT 环境与众不同, 边缘计算的理想用例, 边缘计算与数据中心高可用性：主要区别, 支持的操作系统和平台"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 SafeKit 正是为弥补这一空白而生。它能让工厂、石油平台、船舶、楼宇安防、空中交通管制、5G 网络、医疗保健、零售等领域的边缘应用程序持续运行。它只需要两台通过 LAN 连接的标准服务器。
 
 
-![用于边缘计算的 SafeKit](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![用于边缘计算的 SafeKit](/images/en/safekit-edge-512-512.jpg)
 
 
 ## 为什么 SafeKit 是边缘计算的天然之选 {#what-makes-safekit-the-natural-fit-for-edge}

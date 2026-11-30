@@ -6,7 +6,7 @@ category: "resources"
 lang: "ja"
 topics: "SafeKit ビデオライブラリ, SafeKit テクニカルフェイルオーバーチュートリアルとデモ"
 hashpart: "safekit-video-library, safekit-failover-tutorials"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

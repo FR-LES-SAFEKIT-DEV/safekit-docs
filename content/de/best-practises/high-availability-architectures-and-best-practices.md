@@ -7,7 +7,7 @@ lang: "de"
 topics: "Was sind die Architekturen für Hochverfügbarkeit und die bewährten Verfahren?, Vergleichstabellen zu Hochverfügbarkeitsarchitekturen und Best Practices"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dieser Artikel beleuchtet die verschiedenen Hochverfügbarkeitsarchitekturen und Best Practices, indem er die Vor- und Nachteile jeder Architektur aufzeigt.
 
 
-![Hochverfügbarkeitsarchitekturen und Best Practices](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![Hochverfügbarkeitsarchitekturen und Best Practices](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 Die folgenden Vergleichstabellen erläutern detailliert die Architektur und die bewährten Verfahren von SafeKit, einer Hochverfügbarkeitssoftware.

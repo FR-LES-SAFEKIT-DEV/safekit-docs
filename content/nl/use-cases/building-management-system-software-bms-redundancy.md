@@ -7,14 +7,14 @@ lang: "nl"
 topics: "Wat is een gebouwbeheersysteem (BMS)?, Waarom is BMS-software cruciaal?, Belangrijkste BMS-leveranciers, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van BMS-software, SafeKit een erkende oplossing op de beveiligingsmarkt"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Hoge beschikbaarheid voor gebouwbeheer (BMS) {#high-availability-for-building-management-bms}
 
-![Hoge beschikbaarheid en redundantie voor gebouwbeheersystemen (BMS)](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![Hoge beschikbaarheid en redundantie voor gebouwbeheersystemen (BMS)](/images/en/safekit-bms-512-512.jpg)
 
 ##  Wat is een gebouwbeheersysteem (BMS)? {#what-is-a-building-management-system-bms}
 

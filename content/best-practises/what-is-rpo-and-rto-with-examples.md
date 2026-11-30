@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "Quick Summary: RPO vs. RTO, Table of Contents, How do I calculate RPO and RTO for a High Availability and Business Continuity solution?, How do I determine RPO and RTO for a Backup and Disaster Recovery solution?, How does a SafeKit Mirror Cluster achieve zero RPO and low RTO?, What are the RTO benchmarks for a SafeKit Farm Cluster with Load Balancing?, Comparison tables: RTO vs RPO, High Availability in Action: Real-Time Demos of Zero Data Loss and Near-Zero Downtime, FAQ: Optimizing RPO and RTO for Business Continuity"
 hashpart: "article-summary, table-of-contents, calculate-rpo-rto-high-availability, calculate-rpo-rto-backup-solution, rpo-rto-safekit-mirror-cluster, rpo-rto-safekit-farm-cluster, rpo-vs-rto-comparison, safekit-rpo-rto-video-demos, faq-rpo-rto"
-image: "/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg"
+image: "/images/en/rto-rpo-5-1024-en-2.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Can RPO and RTO be zero?", "answer": "**Yes.** Achieving a **zero RPO** means no data loss, which is possible through synchronous data mirroring. A **near-zero RTO** is achieved through automated failover software like SafeKit, which detects failures and restarts applications on a secondary node within seconds or minutes."}, {"question": "Which is more important: RPO or RTO?", "answer": "Neither is inherently more important; they serve different roles. **RPO (Recovery Point Objective)** focuses on data loss—how much data you can afford to lose. **RTO (Recovery Time Objective)** focuses on downtime—how quickly you must be back online. For mission-critical applications, both must be minimized."}, {"question": "How do RPO and RTO differ between application-level HA and VM-level HA with SafeKit?", "answer": "While both ensure an **RPO of 0** via synchronous replication, they differ in recovery time:\r\n\r\n  * **Application Level:** Faster RTO (approx. 1 min) because only application services restart on an already running OS. It also detects specific software/process crashes.\r\n  * **VM Level:** Higher RTO because the entire Virtual Machine must reboot on the secondary host. While application-agnostic, it lacks granular monitoring of the application processes themselves."}, {"question": "What is the difference between HA and backup solutions in terms of RTO?", "answer": "High Availability (HA) typically offers a much lower RTO (seconds to minutes) because it handles local failures automatically. Disaster Recovery (DR) with backup solutions usually has a higher RTO (hours to days) because it involves recovering data and services at a geographically distant site after a major catastrophe."}, {"question": "How do I achieve the best RPO and RTO between remote sites?", "answer": "Achieving a **zero RPO** and **near-zero RTO** across remote sites requires a combination of **synchronous replication** and an **Extended LAN (Stretched VLAN)**:\r\n\r\n  * **Extended LAN / Stretched VLAN:** By stretching the same subnet (Layer 2) across two data centers, you can move an application from Site A to Site B without changing its IP address, avoiding complex DNS updates.\r\n  * **The SafeKit Solution:** SafeKit leverages this by providing a **software-defined Virtual IP (VIP)** that floats between sites. It instantly reroutes traffic to the secondary site using Gratuitous ARP (GARP).\r\n\r\n\r\nThis delivers an **RPO = 0** (real-time mirroring) and a **minimal RTO** (failover in approx. 1 minute) without human intervention."}, {"question": "Why is combining High Availability and Backup essential for optimizing RPO and RTO?", "answer": "Combining High Availability (HA) with a backup solution is the only way to achieve a recovery strategy that offers the best of both worlds. While they are often discussed together, they solve different parts of the RPO/RTO equation:\r\n\r\n  * **High Availability (via SafeKit):** Delivers a near-zero RTO and a zero RPO during hardware or software failures. By using real-time synchronous replication, the secondary server is always up-to-date. If the primary fails, the service restarts on the secondary immediately with no data loss.\r\n  * **Backup Solutions:** Backups protect against data integrity issues (like ransomware or accidental deletion). Because HA replicates changes instantly, it will \"faithfully\" replicate a virus or a deleted database record to the standby server. A backup allows you to \"go back in time\" to a point before the corruption occurred.\r\n  * **The Hybrid Approach:** For maximum resilience, organizations use a **3-node hybrid architecture**. This includes a 2-node local cluster with synchronous replication for immediate HA, and a third remote copy (asynchronous) for Disaster Recovery. This layered defense ensures that you have a \"live\" copy for instant recovery and a \"historical\" copy for data safety."}]
 ---
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "Can RPO and RTO be zero?", "answer": "**Yes.** Achievi
   * **SafeKit:** Delivers an **RPO of 0** (no data loss) and a **low RTO** (fast restart) through synchronous replication and automatic failover.
 
 
-![A comparison chart of RPO (Recovery Point Objective) and RTO (Recovery Time Objective), illustrating how SafeKit achieves zero data loss and fast application restart.](/wp-content/uploads/2026/08/rto-rpo-5-1024-en-2.jpg "w:512")
+![A comparison chart of RPO (Recovery Point Objective) and RTO (Recovery Time Objective), illustrating how SafeKit achieves zero data loss and fast application restart.](/images/en/rto-rpo-5-1024-en-2.jpg "w:512")
 
 **RPO vs. RTO: Comparing Data Loss and Recovery Time in SafeKit**
 
@@ -48,7 +48,7 @@ schemaFaq: [{"question": "Can RPO and RTO be zero?", "answer": "**Yes.** Achievi
 **High Availability (HA)** is a technical architecture designed to ensure a system remains operational and accessible for a specified percentage of time (e.g., 99.99%).
 
 
-![SafeKit high availability software logo representing synchronous replication and failover](/wp-content/uploads/2026/01/safekit-icon-512x512-1.png "w:128")
+![SafeKit high availability software logo representing synchronous replication and failover](/images/en/safekit-icon-512x512-1.png "w:128")
 
 
 To achieve the RPO and RTO targets defined in a **Business Continuity Plan**, high availability is typically implemented through two primary architectures:
@@ -84,7 +84,7 @@ To achieve a low RTO, a high availability solution utilizes **automatic failover
 A **Backup Solution** is a data protection strategy designed to create periodic copies of data to a secondary storage device or the cloud. Unlike High Availability, backup focuses on **long-term data retention** and recovery from data corruption or site-wide disasters.
 
 
-![Backup solution icon representing a backup architecture for long-term data retention](/wp-content/uploads/2026/01/backup-icon.png "w:128")
+![Backup solution icon representing a backup architecture for long-term data retention](/images/en/backup-icon.png "w:128")
 
 
 To meet the RPO and RTO targets defined in a **Disaster Recovery Plan**, backup is typically implemented through two primary methods:
@@ -120,7 +120,7 @@ For a backup solution, the RTO can range from **several hours to several days**,
 The **SafeKit Mirror Cluster** is a software-based high availability solution that implements a shared-nothing architecture. Unlike traditional clusters that require an expensive SAN, SafeKit uses the local resources of two standard servers to create a highly resilient environment.
 
 
-![SafeKit Mirror Cluster architecture showing real-time byte-level file replication between primary and secondary nodes](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit Mirror Cluster architecture showing real-time byte-level file replication between primary and secondary nodes](/images/en/safekit-prim-second-300.png "w:300")
 
 
 To ensure maximum uptime and data protection within your **Business Continuity Plan**, the SafeKit mirror cluster operates through two integrated mechanisms:
@@ -159,7 +159,7 @@ By utilizing **application-level high availability**, SafeKit eliminates the "re
 The **SafeKit <span class="notranslate farm-term" translate="no">Farm</span> Cluster** is a software-based high availability solution designed for stateless applications (like web servers) that require both **scalability** and **redundancy**. Unlike a mirror cluster that focuses on data replication, a <span class="notranslate farm-term" translate="no">farm</span> cluster distributes incoming traffic across multiple active nodes.
 
 
-![SafeKit Farm Cluster architecture demonstrating network load balancing and failover for stateless applications](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit Farm Cluster architecture demonstrating network load balancing and failover for stateless applications](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 To maintain **Business Continuity** for high-traffic environments, the SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster operates through two core mechanisms:

@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Réplication synchrone SafeKit pour la haute disponibilité (HA) vs. réplication de sauvegarde asynchrone pour la reprise après sinistre (DR), Table des matières, HADR synchrone : aucune perte de données sur les réseaux rapides (LAN/VLAN), HADR asynchrone : reprise après sinistre sur des réseaux lents (WAN), Comment combiner HADR et la sauvegarde pour une résilience système totale, Comparaison des architectures HADR : réseaux rapides et lents, Guide vidéo : Comment mettre en œuvre HADR avec SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 59 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ Pour répondre aux contraintes des WAN à faible bande passante, SafeKit est con
 Par conséquent, l’environnement est protégé contre les pannes matérielles ou logicielles via SafeKit, et sécurisé contre les erreurs logiques et les cybermenaces telles que les rançongiciels grâce à la solution de sauvegarde.
 
 
-![Un schéma technique montrant pourquoi la haute disponibilité (SafeKit) et les sauvegardes sont complémentaires : SafeKit gère le basculement matériel/logiciel via la réplication synchrone, tandis que la sauvegarde asynchrone protège contre les rançongiciels et les erreurs logiques.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Un schéma technique montrant pourquoi la haute disponibilité (SafeKit) et les sauvegardes sont complémentaires : SafeKit gère le basculement matériel/logiciel via la réplication synchrone, tandis que la sauvegarde asynchrone protège contre les rançongiciels et les erreurs logiques.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **Haute disponibilité avec SafeKit et reprise après sinistre avec des sauvegardes**
 
@@ -45,7 +45,7 @@ Par conséquent, l’environnement est protégé contre les pannes matérielles 
 ### Comment mettre en œuvre HADR sur un réseau rapide ? {#hadr-fast-network-architecture}
 
 
-![Architecture combinant la haute disponibilité et la reprise après sinistre (HADR) sans disques partagés](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![Architecture combinant la haute disponibilité et la reprise après sinistre (HADR) sans disques partagés](/images/en/remote-datacenters.png "w:256")
 
 
 Pour mettre en œuvre HADR sur un réseau rapide, déployez deux nœuds sur des sites distants pour fournir simultanément une haute disponibilité et une reprise après sinistre. Cette configuration garantit que votre application reste disponible même si un site entier tombe en panne, sans la complexité d’une infrastructure de stockage partagée.
@@ -68,7 +68,7 @@ L'architecture HADR synchrone nécessite un LAN étendu ou un VLAN étendu pour 
 ### Comment mettre en œuvre HADR sur un réseau lent ? {#hadr-slow-network-architecture}
 
 
-![Architecture HADR séparant la haute disponibilité de la reprise après sinistre](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![Architecture HADR séparant la haute disponibilité de la reprise après sinistre](/images/en/hadr-slow-network-1.png "w:256")
 
 
 Pour mettre en œuvre HADR sur un réseau lent (WAN), l’architecture sépare généralement **la haute disponibilité** de **la reprise après sinistre**. Dans ce scénario, deux nœuds sont déployés sur le site principal pour la redondance locale, tandis qu’une stratégie de sauvegarde ou de réplication asynchrone distincte est utilisée pour protéger les données sur un site distant.
@@ -91,11 +91,11 @@ La solution optimale consiste à déployer **SafeKit** sur le site principal pou
 ### Comparaison de la haute disponibilité et de la sauvegarde des données {#ha-vs-backup-comparison}
 
 
-![Logo du logiciel de haute disponibilité SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![Logo du logiciel de haute disponibilité SafeKit](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![Icône de la stratégie de sauvegarde des données](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![Icône de la stratégie de sauvegarde des données](/images/en/backup-icon.png "w:64")
 
 
 Bien que les deux soient essentiels pour la protection des données, **la haute disponibilité (HA)** et **les solutions de sauvegarde** ciblent des risques différents. **La haute disponibilité**, optimisée par SafeKit, fournit un mécanisme de basculement « en direct » pour maintenir les applications accessibles pendant les pannes de serveur ou les défaillances matérielles. À l’inverse, une **solution de sauvegarde** agit comme une archive « historique ». Alors que la haute disponibilité assure une disponibilité du système de 99,99 % en répliquant les données en temps réel, la sauvegarde se concentre sur l’intégrité des données, fournissant les points de restauration nécessaires pour récupérer après des erreurs logiques, des suppressions accidentelles ou des attaques de rançongiciels.

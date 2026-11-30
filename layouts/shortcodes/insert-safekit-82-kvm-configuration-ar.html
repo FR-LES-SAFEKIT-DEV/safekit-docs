@@ -41,12 +41,12 @@
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * اضبط [خيار التخزين المؤقت على "بلا"](/wp-content/uploads/2022/07/kvm-2.png) في نفس الملف، لضمان سلامة البيانات في حالة حدوث عطل: 
+  * اضبط [خيار التخزين المؤقت على "بلا"](/images/en/kvm-2.png) في نفس الملف، لضمان سلامة البيانات في حالة حدوث عطل: 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * إغلاق ملف تكوين vm1
-  * تعطيل [بدء التشغيل التلقائي vm1](/wp-content/uploads/2022/07/kvm-3.png) : 
+  * تعطيل [بدء التشغيل التلقائي vm1](/images/en/kvm-3.png) : 
 
         virsh autostart vm1 --disable
 
@@ -84,7 +84,7 @@
 ℹ️ لتأمين وحدة التحكم بالويب، راجع 🛠️ [11. تأمين خدمة الويب SafeKit](/ar/resources/safekit-user-guide-82/#https) في دليل المستخدم.
 
 
-![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. تكوين عناوين العقد {#3-configure-node-addresses}
@@ -100,7 +100,7 @@
 ℹ️ إذا نقرت على `Advanced configuration`، فسيتم عرض ملف `cluster.xml`. يتم ملء هذا الملف تلقائيًا بواسطة وحدة التحكم ونشره على العُقد.
 
 
-![أدخل عُقد مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![أدخل عُقد مجموعة {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. حدد وحدة نمطية {#4-select-a-module}
@@ -113,7 +113,7 @@
 ℹ️ تبحث وحدة التحكم عن `xxx.safe` في دليل `Application_Modules/generic/` على عقدة الاتصال (`node1`) إذا قمت بوضع وحدة هناك أثناء التثبيت.
 
 
-![اختر وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![اختر وحدة {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. تهيئة الوحدة {#5-configure-the-module}
@@ -129,7 +129,7 @@
 ℹ️ لا تحتاج إلى تكوين عنوان IP ظاهري. ستتم إعادة تشغيل VM1 على {{ .Get "app" }} الثانوي باستخدام عنوان IP الفعلي الخاص به، وسيتم إعادة توجيه عنوان IP هذا.
 
 
-![أدخل معلمات {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![أدخل معلمات {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. أداة فحص مخصصة للكشف عن أعطال الجهاز الظاهري {#6-custom-checker-to-detect-vm-malfunction}
@@ -142,10 +142,10 @@
   * إذا قمت بتعيين `stopstart` في `Action`، فسيحدث تحويل تلقائي إلى عقدة {{ .Get "app" }} الأخرى بمجرد توقف تشغيل الجهاز الظاهري.
 
 
-ℹ️ لأغراض الصيانة، إذا أردت إيقاف الجهاز الافتراضي، فستقوم أداة الفحص المخصصة بإعادة تشغيله تلقائيًا. لتجنب ذلك، يمكنك [إيقاف أداة الفحص مؤقتًا 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). أو يمكنك إزالتها عن طريق حذف سطر التكوين في وحدة التحكم.
+ℹ️ لأغراض الصيانة، إذا أردت إيقاف الجهاز الافتراضي، فستقوم أداة الفحص المخصصة بإعادة تشغيله تلقائيًا. لتجنب ذلك، يمكنك [إيقاف أداة الفحص مؤقتًا 🖼️](/images/en/safekit-disable-checkers.png). أو يمكنك إزالتها عن طريق حذف سطر التكوين في وحدة التحكم.
 
 
-![أدخل معلمات مدقق {{ .Get "app" }} المخصص](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![أدخل معلمات مدقق {{ .Get "app" }} المخصص](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. تعديل النصوص البرمجية (اختياري) {#7-edit-scripts-optional}
@@ -158,7 +158,7 @@
   * الحفاظ على تشفير الاتصال بين العُقد.
 
 
-![تشفير الاتصالات لوحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![تشفير الاتصالات لوحدة {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. حفظ وتطبيق {#9-save-and-apply}
@@ -166,7 +166,7 @@
   * `Save and apply` على كلتا العقدتين.
 
 
-![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. التحقق من نجاح التهيئة {#10-verify-successful-configuration}
@@ -175,7 +175,7 @@
   * إذا حدث `Failure` في التكوين ❌ على عقدة واحدة، فافتح قائمة ▼ الخاصة بتلك العقدة وراجع الرسائل. لاحظ أنه يمكنك استخدام SafeKit AI 🤖 للمساعدة.
 
 
-![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. ابدأ تشغيل العقدة ببيانات محدثة {#11-start-the-node-with-up-to-date-data}
@@ -192,7 +192,7 @@
 ⚠️ استخدم `Start` لبدء التشغيل اللاحق: يحتفظ SafeKit بأحدث خادم. "البدء `As primary` هو بدء تشغيل خاص يتم في المرة الأولى أو أثناء العمليات الاستثنائية.
 
 
-![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. انتظر حتى يتم الانتقال إلى ALONE (باللون الأخضر) {#12-wait-for-the-transition-to-alone-green}
@@ -200,17 +200,17 @@
   * يجب أن يصل العقدة 1 إلى حالة ALONE (خضراء)، مما يعني أن البرنامج النصي `start_prim` قد تم تنفيذه على العقدة 1.
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (الأخضر) أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) الخاص بالعقدة 1.
+⚠️ إذا لم يتم الوصول إلى ALONE (الأخضر) أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/images/en/24-module-log-script.png) الخاص بالعقدة 1.
 
   * انقر فوق أيقونة **سجل** `node1` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: يتم عرض رسائل إخراج البرنامج النصي على اليمين ويمكن اكتشاف الأخطاء مثل بدء تشغيل VM1 بشكل غير صحيح.
   * استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-⚠️ إذا كانت المجموعة في `WAIT (red) not uptodate, STOP (red) not uptodate`، أوقف عقدة WAIT [وأجبر تشغيلها كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ إذا كانت المجموعة في `WAIT (red) not uptodate, STOP (red) not uptodate`، أوقف عقدة WAIT [وأجبر تشغيلها كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. بدء العقدة 2 {#13-start-node-2}
@@ -223,10 +223,10 @@
 
   * تظل العقدة 2 في الحالة SECOND (البرتقالية) أثناء إعادة مزامنة الدلائل المكررة (النسخ من العقدة 1 إلى العقدة 2).
   * قد يستغرق هذا بعض الوقت اعتمادًا على حجم الملفات التي ستتم إعادة مزامنتها في الدلائل المكررة وعرض النطاق الترددي للشبكة.
-  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
+  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/images/en/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/images/en/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. التحقق من أن المجموعة تعمل {#14-verify-that-the-cluster-is-operational}
@@ -237,7 +237,7 @@
 في هذه الحالة، يتم تكرار التغييرات داخل الملفات فقط في الوقت الفعلي.
 
 
-![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. الاختبار {#15-testing}
@@ -247,7 +247,7 @@
   * تحقق باستخدام أدوات {{ .Get "app" }} من أن `VM1` يعمل على العقدة 2.
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) للعقدة 2.
+⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/images/en/38-module-log-script-second.png) للعقدة 2.
 
   * انقر فوق أيقونة **سجل** `node2` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: يتم عرض رسائل إخراج البرنامج النصي على اليمين ويمكن اكتشاف الأخطاء مثل بدء تشغيل VM1 بشكل غير صحيح.
@@ -257,13 +257,13 @@
 ⚠️
 
   * إذا كان كل شيء على ما يرام، فابدأ التشغيل على node1، والتي ستعيد مزامنة الدلائل المكررة من node2.
-  * إذا ساءت الأمور، أوقف node2 [وأجبر العقدة 1 على البدء كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا وقت الإيقاف.
+  * إذا ساءت الأمور، أوقف node2 [وأجبر العقدة 1 على البدء كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا وقت الإيقاف.
 
 
-ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
+ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/images/en/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
 
 
-![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. إذا لزم الأمر، قم بتهيئة أداة فحص انقسام الدماغ {#16-if-necessary-configure-a-splitbrain-checker}
@@ -280,7 +280,7 @@
   * ملاحظة: يمكنك تعيين عدة عناوين IP مفصولة بمسافات بيضاء. انتبه إلى أن عناوين IP يجب أن تكون قابلة للوصول من عقدة واحدة ولكن ليس من الأخرى في حالة عزل الشبكة.
 
 
-![أدخل معلمات تقسيم {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![أدخل معلمات تقسيم {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. تكرار اللقطات {#17-replicating-snapshots}
@@ -320,7 +320,7 @@
         virsh snapshot-list vm1
 
 
-![أدخل معلمات {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![أدخل معلمات {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. الدعم {#18-support}
@@ -331,6 +331,6 @@
 ℹ️ [مزيد من المعلومات حول الدعم هنا](/ar/resources/safekit-support/).
 
 
-![التقط لقطات الشاشة {{ .Get "app" }} للحصول على الدعم](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![التقط لقطات الشاشة {{ .Get "app" }} للحصول على الدعم](/images/en/30-snapshots-mirror.png)
 
 

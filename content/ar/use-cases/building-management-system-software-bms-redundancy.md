@@ -7,14 +7,14 @@ lang: "ar"
 topics: "ما هو نظام إدارة المباني (BMS)؟, لماذا يُعد برنامج إدارة المباني (BMS) بالغ الأهمية؟, أهم موردي أنظمة إدارة المباني, توفر SafeKit حلّين لتحقيق التكرار والتوافر العالي لبرامج BMS, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # التوافر العالي لإدارة المباني (BMS) {#high-availability-for-building-management-bms}
 
-![التوافر العالي والتكرار لأنظمة إدارة المباني (BMS)](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![التوافر العالي والتكرار لأنظمة إدارة المباني (BMS)](/images/en/safekit-bms-512-512.jpg)
 
 ##  ما هو نظام إدارة المباني (BMS)؟ {#what-is-a-building-management-system-bms}
 

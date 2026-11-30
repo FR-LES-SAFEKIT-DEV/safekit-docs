@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "1. 主要原则, 2. 先决条件：SafeKit 马赛克, 3. 测试 1 – 连接分布, 4. 测试 2 – 更改调度服务器, 5. 测试 3 – 使用 arp -a 检查 GARP 重路由, 6. 测试 4 – 使用 Wireshark (Windows) 或 tcpdump (Linux) 进行端到端检查, 7. 从哪个工作站进行测试, 8. 预期成果总结, 9. 故障排除, SafeKit farm 解决方案演示"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2024/03/appli-19.png"
+image: "/images/en/appli-19-2024.png"
 schemaType: "TechArticle"
 ---
 
@@ -59,7 +59,7 @@ schemaType: "TechArticle"
 
    在 HTTPS 中，使用 `https://<VIP>:9453/safekit/mosaic.html`，并在端口 9453 上设置负载均衡规则。
 
-![使用马赛克测试 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 虚拟 IP 地址](/wp-content/uploads/2024/03/appli-19.png)
+![使用马赛克测试 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 虚拟 IP 地址](/images/en/appli-19-2024.png)
 
 请观看“ [SafeKit <span class="notranslate farm-term" translate="no">farm</span> 解决方案演示](/zh-hans/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/#demonstration-of-the-safekit-farm-solution)”部分中的马赛克测试视频。
 

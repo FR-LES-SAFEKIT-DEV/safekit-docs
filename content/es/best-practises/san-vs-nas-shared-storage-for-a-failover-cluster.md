@@ -7,7 +7,7 @@ lang: "es"
 topics: "Almacenamiento compartido SAN o NAS: ¿cuál es más sencillo para un clúster de conmutación por error?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  Almacenamiento compartido SAN o almacenamiento compartido NAS iSCSI para un clúster de conmutación por error {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![Almacenamiento compartido SAN o almacenamiento compartido NAS iSCSI para un clúster de conmutación por error](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![Almacenamiento compartido SAN o almacenamiento compartido NAS iSCSI para un clúster de conmutación por error](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Varios elementos hacen que esta arquitectura sea compleja de implementar:
@@ -32,7 +32,7 @@ Varios elementos hacen que esta arquitectura sea compleja de implementar:
 ###  Almacenamiento compartido NAS SMB o almacenamiento compartido NAS NFS para un clúster de conmutación por error {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![Almacenamiento compartido NAS SMB o almacenamiento compartido NAS NFS para un clúster de conmutación por error](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![Almacenamiento compartido NAS SMB o almacenamiento compartido NAS NFS para un clúster de conmutación por error](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Varios elementos hacen que esta arquitectura sea sencilla de implementar:
@@ -46,7 +46,7 @@ Varios elementos hacen que esta arquitectura sea sencilla de implementar:
 ###  Replicación y conmutación por error en tiempo real con Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Replicación y conmutación por error en tiempo real con SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Replicación y conmutación por error en tiempo real con SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit no presenta estos problemas. Con SafeKit, la replicación y la conmutación por error no requieren almacenamiento compartido.

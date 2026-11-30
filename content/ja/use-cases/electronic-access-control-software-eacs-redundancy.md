@@ -7,14 +7,14 @@ lang: "ja"
 topics: "電子アクセス制御システム（EACS）とは何ですか？, EACS ソフトウェアが重要な理由とは？, 主な EACS ベンダー, SafeKit は、EACS ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # アクセス制御（EACS）の高可用性 {#high-availability-for-access-control-eacs}
 
-![電子アクセス制御ソフトウェア（EACS）の高可用性と冗長性](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![電子アクセス制御ソフトウェア（EACS）の高可用性と冗長性](/images/en/safekit-eacs-512-512.jpg)
 
 ##  電子アクセス制御システム（EACS）とは何ですか？ {#what-is-an-electronic-access-control-system-eacs}
 

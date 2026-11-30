@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/wp-content/uploads/2026/02/safekit-linux-app-1024.jpg"
+image: "/images/en/safekit-linux-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # Linux high availability with zero data loss {#linux-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-en app="Linux" guide="/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/wp-content/uploads/2026/02/safekit-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-en app="Linux" guide="/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/images/en/safekit-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

@@ -7,14 +7,14 @@ lang: "ja"
 topics: "ビデオ管理ソフトウェア（VMS）とは？, VMS ソフトウェアが重要な理由とは？, 主な VMS ベンダー, SafeKit は、VMS ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # ビデオ管理（VMS）の高可用性 {#high-availability-for-video-management-vms}
 
-![ビデオ管理ソフトウェア（VMS）の高可用性と冗長性](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![ビデオ管理ソフトウェア（VMS）の高可用性と冗長性](/images/en/safekit-vms-512-512.jpg)
 
 ##  ビデオ管理ソフトウェア（VMS）とは？ {#what-is-video-management-software-vms}
 

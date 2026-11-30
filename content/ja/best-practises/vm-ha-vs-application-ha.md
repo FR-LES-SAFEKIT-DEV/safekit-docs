@@ -7,7 +7,7 @@ lang: "ja"
 topics: "高可用性戦略の選択：VM HA とアプリケーション HA"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/vm-ha-4.png"
+image: "/images/en/vm-ha-4.png"
 schemaType: "TechArticle"
 ---
 

@@ -6,7 +6,7 @@ category: "resources"
 lang: "zh-hans"
 topics: "如何访问培训平台？, SafeKit 培训视频"
 hashpart: "certif, training82"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Course"
 ---
 

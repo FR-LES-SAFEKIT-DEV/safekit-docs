@@ -32,6 +32,11 @@ the SafeKit hub and four-buttons shortcodes.
 
 Documentation is stored in `content/` and organized by language and topic.
 
+Shared site images are stored in `assets/images/en/` and published at
+`/images/en/`. Hugo also processes Markdown images from this directory into
+responsive variants. Images belonging to the bundled user guides and release
+notes remain alongside their HTML under `static/`.
+
 Social sharing metadata uses a page's `socialImage` front matter field if set,
 then its `image` field, then the default `params.socialImage` from `config.toml`.
 Image values can be absolute URLs or site-root-relative paths. Twitter cards

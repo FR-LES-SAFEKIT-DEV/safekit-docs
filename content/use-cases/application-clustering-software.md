@@ -6,13 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "The OEM high availability use case"
 hashpart: "the-oem-high-availability-use-case"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM high availability: embed SafeKit in your software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM High Availability: Embedding SafeKit Clustering into Your Software](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![OEM High Availability: Embedding SafeKit Clustering into Your Software](/images/en/safekit-for-oem-512-512.jpg)
 
 ## The OEM high availability use case {#the-oem-high-availability-use-case}
 
@@ -21,7 +21,7 @@ schemaType: "Article"
 SafeKit does not depend on specific hardware. It works with any physical or virtual server.
 
 
-![Application clustering software with SafeKit](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![Application clustering software with SafeKit](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### Simple and cost-effective application clustering software for software vendors {#simple-and-economical-application-clustering-software-for-a-software-publisher}

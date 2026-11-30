@@ -7,7 +7,7 @@ lang: "ko"
 topics: "엣지에서의 고가용성 과제, SafeKit이 엣지 컴퓨팅에 자연스럽게 적합한 이유, 엣지 및 분산 배포 적합성, 엣지 OT 환경이 다른 이유, 엣지에서의 이상적인 사용 사례, 엣지 vs. 데이터센터 고가용성: 주요 차이점, 지원되는 운영 체제 및 플랫폼"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ Microsoft 장애 조치 클러스터(WSFC), Corosync를 사용한 Pacemaker 또�
 SafeKit은 바로 이러한 간극을 메우기 위해 개발되었습니다. 이 솔루션은 공장, 석유 플랫폼, 선박, 건물 보안, 항공 교통 관제, 5G 네트워크, 의료, 소매 등 다양한 분야에서 엣지 애플리케이션을 계속 실행할 수 있도록 지원합니다. LAN으로 연결된 두 대의 표준 서버만 있으면 됩니다.
 
 
-![엣지 컴퓨팅용 SafeKit](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![엣지 컴퓨팅용 SafeKit](/images/en/safekit-edge-512-512.jpg)
 
 
 ## SafeKit이 엣지 컴퓨팅에 자연스럽게 적합한 이유 {#what-makes-safekit-the-natural-fit-for-edge}

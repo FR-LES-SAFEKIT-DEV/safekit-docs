@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat zijn de verschillende high-availability-architecturen en de verschillende softwareclusters met SafeKit?, Hoe bouw je clusters met hoge beschikbaarheid met SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 21 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### Mirror-cluster {#mirror-cluster}
 
 
-![SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror-cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [Meer informatie](</nl/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span>-cluster {#farm-cluster}
 
 
-![SafeKit farm-cluster](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit farm-cluster](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [Meer informatie](</nl/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> + mirror-cluster {#farmmirror-cluster}
 
 
-![SafeKit farm + mirror-cluster](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit farm + mirror-cluster](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [Meer informatie](</nl/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### Actief/actief-cluster {#activeactive-cluster}
 
 
-![SafeKit actief-actiefcluster met realtime replicatie](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![SafeKit actief-actiefcluster met realtime replicatie](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [Meer informatie](</nl/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### N-1-cluster {#n-1-cluster}
 
 
-![SafeKit N-1 redundantiecluster](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit N-1 redundantiecluster](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [Meer informatie](</nl/architectures/n-1-redundancy/>)

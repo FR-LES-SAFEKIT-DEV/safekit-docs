@@ -7,14 +7,14 @@ lang: "ja"
 topics: "SCADA システムとは何ですか？, SCADA ソフトウェアが重要な理由とは？, 主要 SCADA ソフトウェアベンダー, SafeKit は、SCADA ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SCADA 市場で認められたソリューション、SafeKit"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada-512-512.jpg"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # SCADA と ICS の高可用性 {#high-availability-for-scada-and-ics}
 
-![SCADA および産業用制御システム（ICS）の高可用性と冗長性](/wp-content/uploads/2026/05/safekit-scada-512-512.jpg)
+![SCADA および産業用制御システム（ICS）の高可用性と冗長性](/images/en/safekit-scada-512-512.jpg)
 
 ##  SCADA システムとは何ですか？ {#what-is-a-scada-system}
 

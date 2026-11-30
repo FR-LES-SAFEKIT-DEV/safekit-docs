@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Ancienne configuration étape par étape de la solution SafeKit/Milestone XProtect"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -16,7 +16,7 @@ schemaType: "TechArticle"
 ## Ancienne configuration étape par étape de la solution SafeKit/Milestone XProtect {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Attention, certaines étapes spécifiques sont nécessaires pour la configuration de l’adresse IP virtuelle, sinon le basculement ne fonctionnera pas.
@@ -30,19 +30,19 @@ Attention, certaines étapes spécifiques sont nécessaires pour la configuratio
 Vous pouvez également exécuter la console dans un navigateur sur un poste de travail externe au cluster.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 La configuration de SafeKit s’effectue sur les deux nœuds à partir d’un seul navigateur.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Pour sécuriser la console web, consultez la section « Sécurisation de la console web SafeKit dans le Guide de l’utilisateur.
 
 
-![Démarrez la console web SafeKit pour configurer le cluster](/wp-content/uploads/2023/01/appli-1.png)
+![Démarrez la console web SafeKit pour configurer le cluster](/images/en/appli-1.png)
 
 
 ### 2. Configurer les adresses des nœuds {#2-configure-node-addresses}
@@ -51,19 +51,19 @@ Pour sécuriser la console web, consultez la section « Sécurisation de la con
   * Cliquez ensuite sur `Apply` pour enregistrer la configuration.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si la couleur d’arrière-plan node1 ou node2 est rouge, vérifiez la connectivité du navigateur aux deux nœuds et vérifiez le pare-feu sur les deux nœuds pour le dépannage.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Cette opération placera les adresses IP dans le fichier `cluster.xml` sur les deux nœuds (plus d’informations dans la formation avec la ligne de commande).
 
 
-![Saisissez les nœuds du cluster](/wp-content/uploads/2023/01/appli-3.png)
+![Saisissez les nœuds du cluster](/images/en/appli-3.png)
 
 
 ### 3. Choisissez le module {#3-choose-the-module}
@@ -71,13 +71,13 @@ Cette opération placera les adresses IP dans le fichier `cluster.xml` sur les d
   * Dans l’onglet Configuration, cliquez sur le module .safe.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 La console trouve xxx.safe dans le répertoire ’Application_Modules/demo/’ côté serveur si vous y avez déposé un module pendant l’installation.
 
 
-![Choisissez le module pour](/wp-content/uploads/2023/01/appli-4.png)
+![Choisissez le module pour](/images/en/appli-4.png)
 
 
 ### 4. Configurer le module {#4-configure-the-module}
@@ -97,7 +97,7 @@ Vérifiez que les noms des services dans ces scripts sont ceux qui sont install�
   * Sous Windows et sur les deux nœuds, avec le gestionnaire de services Windows, définissez `Boot Startup Type = Manual` pour tous les services enregistrés dans `start_prim` (SafeKit contrôle le démarrage des services dans `start_prim`).
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si SQL se trouve sur le serveur de gestion :
@@ -107,19 +107,19 @@ Si SQL se trouve sur le serveur de gestion :
   * Les bases de données SQL Milestone (.mdf et .ldf) doivent se trouver dans les mêmes répertoires sur les deux nœuds. Les répertoires doivent être configurés comme répliqués. Les bases de données Milestone sont les suivantes, conformément à cet [article](<https://doc.milestonesys.com/xprotect/xprotect-management-client/2026r1/en/change-the-location-and-name-of-a-sql-server-database.html>).
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Notez que si un nom de processus est affiché dans Process Checker, il sera surveillé avec une action de redémarrage en cas de défaillance. La configuration d’un nom de processus incorrect entraînera l’arrêt du module juste après son démarrage.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Le bouton « Appliquer » enregistrera la configuration dans les fichiers `userconfig.xml`, `start_prim`, `stop_prim` sur les deux nœuds (plus d’informations dans la formation avec la ligne de commande).
 
 
-![Accéder aux paramètres du module](/wp-content/uploads/2023/01/appli-7-1.png)
+![Accéder aux paramètres du module](/images/en/appli-7-1.png)
 
 
 ### 5. Vérifier la réussite de la configuration {#5-verify-successful-configuration}
@@ -127,25 +127,25 @@ Le bouton « Appliquer » enregistrera la configuration dans les fichiers `userc
   * Vérifiez le message de réussite (en vert) sur les deux nœuds, puis cliquez sur Suivant.
 
 
-![Vérifiez la réussite de la configuration du module](/wp-content/uploads/2023/01/appli-9-2.png)
+![Vérifiez la réussite de la configuration du module](/images/en/appli-9-2.png)
 
 
 ### 6. Ne rien démarrer et cliquez sur le bouton Fermer {#6-do-not-start-anything-and-click-on-the-close-button}
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Ne démarrez rien et cliquez sur le bouton Fermer, car une configuration spéciale est requise sur l’adresse IP virtuelle avant le démarrage
 
 
-![Sélectionnez le nœud avec les données à jour](/wp-content/uploads/2023/01/appli-10-1.png)
+![Sélectionnez le nœud avec les données à jour](/images/en/appli-10-1.png)
 
 
 ### 7. Accédez au bureau du nœud 1 et définissez l’adresse IP virtuelle dans les fichiers Milestone internes {#milestone-files}
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Depuis Milestone 2022 R3, cette étape n’est pas utile et sera effectuée automatiquement avec « Server Configurator - Registering servers - http://virtual-IP" dans une prochaine étape.
@@ -156,7 +156,7 @@ Dans une ligne de commande Powershell en tant qu’administrateur, exécutez ce 
     c:/safekit/modules//bin/UpdateAuthServerUri.ps1
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Ce script définit l’adresse IP virtuelle dans 2 fichiers internes Milestone :
@@ -174,13 +174,13 @@ Ce script définit l’adresse IP virtuelle dans 2 fichiers internes Milestone :
         "Authority": " http://**< virtual-ip>**/IDP"
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Nous supposons à cette étape que l’adresse IP virtuelle a été correctement configurée dans les étapes précédentes (le script utilise l’adresse IP virtuelle saisie dans la console SafeKit et stockée dans `userconfig.xml`).
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 ### 8. Démarrez le nœud 1 comme nœud principal dans la console, le nœud avec les données les plus récentes {#8-start-node-1-as-primary-in-the-console-the-node-with-up-to-date-data}
@@ -190,19 +190,19 @@ Nous supposons, à partir de l’étape 7, que le nœud 1 possède les répertoi
 Forcer le démarrage du nœud 1 en tant que nœud principal. Lorsque le nœud 2 sera démarré, toutes les données du nœud 1 seront copiées sur le nœud 2.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si vous faites le mauvais choix, vous risquez de synchroniser des données obsolètes sur les deux nœuds.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Il est également supposé que l’application est arrêtée sur le nœud 1 afin que SafeKit installe les mécanismes de réplication, puis démarre l’application dans le script `start_prim`.
 
 
-![Forcer le démarrage du nœud avec les données les plus récentes en tant que nœud principal](/wp-content/uploads/2022/07/appli-11-bis.png)
+![Forcer le démarrage du nœud avec les données les plus récentes en tant que nœud principal](/images/en/appli-11-bis.png)
 
 
 ### 9. Attendez la transition vers ALONE (vert) {#9-wait-for-the-transition-to-alone-green}
@@ -210,25 +210,25 @@ Il est également supposé que l’application est arrêtée sur le nœud 1 afin
   * Le nœud 1 doit atteindre l’état ALONE (vert), ce qui signifie que le script `start_prim` a été exécuté sur le nœud 1.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si le statut est ALONE (vert) et que l’application n’est pas démarrée, vérifiez les messages de sortie de `start_prim` dans le journal d’application du nœud 1.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si le nœud 1 n’atteint pas l’état ALONE (vert), analysez la raison à l’aide du journal du module du nœud 1.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si le cluster est dans l’état `WAIT (red) not uptodate - STOP (red) not uptodate`, arrêtez le nœud WAIT et forcez son démarrage en tant que primaire.
 
 
-![Le premier nœud démarre en tant que primaire et devient ALONE](/wp-content/uploads/2022/07/appli-11-bis-bis.png)
+![Le premier nœud démarre en tant que primaire et devient ALONE](/images/en/appli-11-bis-bis.png)
 
 
 ### 10. Sur le bureau du nœud 1, arrêtez, puis enregistrez l’adresse IP virtuelle et redémarrez le serveur de gestion Milestone {#10-in-the-desktop-of-node-1-stop-then-register-on-the-vitual-ip-address-and-restart-the-milestone-management-server}
@@ -241,31 +241,31 @@ Exécutez les points suivants sur le nœud 1, conformément au menu de l’image
   * **Démarrer le service du serveur de gestion**
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Cette procédure enregistre le serveur de gestion du nœud 1 dans la base de données SQL (exécutée sur le nœud 1) via une connexion à l’adresse virtuelle.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Avant la version Milestone 2022 R3, l’enregistrement a pu supprimer la configuration de l’adresse IP virtuelle dans les fichiers internes Milestone. Dans ce cas, répétez [l’étape 7](#milestone-files).
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Remarque : Pour enregistrer une version antérieure à Milestone 2020 R2, utilisez **Modifier les paramètres de chiffrement...**
 
 
-![Enregistrez le serveur de gestion dans Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![Enregistrez le serveur de gestion dans Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 11. Sur le bureau du nœud 1 avec Milestone Management Client, définissez l’adresse IP virtuelle dans les URL pour les services et le réseau {#11-in-the-desktop-of-node-1-with-milestone-management-client-set-the-virtual-ip-address-in-urls-for-services-and-network}
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Depuis Milestone 2022 R3, cette étape n’est pas utile et a été effectuée automatiquement avec « Server Configurator - Enregistrement des serveurs - http://virtual-IP".
@@ -281,18 +281,18 @@ Selon l’image :
      * Dans la fenêtre **Configuration du réseau**, modifiez l’adresse URL du serveur avec la même adresse URL, mais contenant l’adresse IP virtuelle.
 
 
-![Définissez l’adresse IP virtuelle dans les URL et dans le Management Client Milestone](/wp-content/uploads/2022/07/milestone-url-vip.png)
+![Définissez l’adresse IP virtuelle dans les URL et dans le Management Client Milestone](/images/en/milestone-url-vip.png)
 
 
 ### 12. Sur le bureau du nœud 1 avec Milestone Management Client, définissez les rôles d’administrateur pour assurer un basculement correct {#role}
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Si Milestone « Authentification Windows » a été configurée avec un Active Directory, l’utilisateur/mot de passe sera récupéré dans l’AD externe sur le nœud secondaire après un basculement, il n’y a donc pas de configuration spéciale.
 
-Lorsque vous démarrez Milestone XProtect Management Client, vous devez vous authentifier soit avec « l’authentification Windows », soit avec « l’authentification de base » ([cliquez ici pour voir la capture d’écran](</wp-content/uploads/2022/07/milestone-management-server-connect.png>)).
+Lorsque vous démarrez Milestone XProtect Management Client, vous devez vous authentifier soit avec « l’authentification Windows », soit avec « l’authentification de base » ([cliquez ici pour voir la capture d’écran](</images/en/milestone-management-server-connect.png>)).
 
 Ouvrez **Milestone XProtect Management Client** et accédez **à Sécurité / Rôles** (voir l’image)
 
@@ -300,7 +300,7 @@ Ouvrez **Milestone XProtect Management Client** et accédez **à Sécurité / R�
   * Créez un utilisateur avec une « authentification de base » (**Admin** sur l’image) pour être sûr de vous réauthentifier sur le nœud secondaire après un basculement. Pour « l’authentification de base », l’utilisateur/mot de passe est stocké dans la base de données SQL et sera récupéré sur le nœud secondaire après un basculement.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 En définissant le groupe BUILTIN\Administrators, vous pourrez vous authentifier sur le nœud secondaire avec un administrateur Windows local.
@@ -310,13 +310,13 @@ Sinon, aucune authentification ne sera possible avec un compte Windows local sur
 C’est parce que le groupe BUILTIN\Administrators a le même SID sur les deux nœuds. Pour les autres groupes locaux ou utilisateurs locaux, l’authentification ne sera pas possible sur le secondaire, car les SID sont différents entre les deux nœuds, même s’ils ont le même nom.
 
 
-![Définir des rôles dans le Management Client Milestone](/wp-content/uploads/2022/07/milestone-management-server-roles.png)
+![Définir des rôles dans le Management Client Milestone](/images/en/milestone-management-server-roles.png)
 
 
 ### 13. Accédez au bureau du nœud 2 et définissez l’adresse IP virtuelle dans les fichiers internes Milestone {#milestone-files-2}
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Depuis Milestone 2022 R3, cette étape n’est pas utile et sera effectuée automatiquement avec « Server Configurator - Registering servers - http://virtual-IP" dans une prochaine étape.
@@ -327,7 +327,7 @@ Dans une ligne de commande Powershell en tant qu’administrateur, exécutez ce 
     c:/safekit/modules/milestone/bin/UpdateAuthServerUri.ps1
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Ce script définit l’adresse IP virtuelle dans 2 fichiers internes Milestone :
@@ -350,7 +350,7 @@ Ce script définit l’adresse IP virtuelle dans 2 fichiers internes Milestone :
   * **Arrêtez ensuite le service du serveur de gestion**.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Le compte de l’utilisateur qui effectue l’enregistrement sur le nœud 2 doit avoir le rôle d’administrateur dans Milestone sur le nœud 1.
@@ -358,19 +358,19 @@ Le compte de l’utilisateur qui effectue l’enregistrement sur le nœud 2 doit
 Si c’est l’administrateur local du nœud 2 qui effectue l’enregistrement, le groupe Windows intégré `BUILTIN\Administrators` doit avoir été défini dans Management Client / Sécurité / Rôles à [l’étape 12](#role) Sinon, l’enregistrement ne fonctionnera pas.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Cette procédure enregistre le serveur de gestion du nœud 2 dans la base de données SQL (exécutée sur le nœud 1) via une connexion à l’adresse virtuelle.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Avec une version de Milestone antérieure à 2022 R3, l’enregistrement peut avoir supprimé la configuration de l’adresse IP virtuelle dans les fichiers internes Milestone. Dans ce cas, répétez [l’étape 13](#milestone-files-2).
 
 
-![Enregistrez le serveur de gestion auprès de Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![Enregistrez le serveur de gestion auprès de Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 15. Démarrer le nœud 2 {#15-start-node-2}
@@ -379,7 +379,7 @@ Avec une version de Milestone antérieure à 2022 R3, l’enregistrement peut av
   * Attendez le SECOND état (vert).
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Le nœud 2 reste dans le SECOND état (magenta) pendant la resynchronisation des répertoires répliqués (copie du nœud 1 vers le nœud 2).
@@ -389,7 +389,7 @@ Cette opération peut prendre un certain temps en fonction de la taille des fich
 Pour suivre la progression de la copie, consultez le journal du module du nœud 2 avec l’option détaillée, sans oublier d’actualiser la fenêtre.
 
 
-![Le premier nœud démarre en tant que primaire et devient ALONE](/wp-content/uploads/2022/07/appli-11.png)
+![Le premier nœud démarre en tant que primaire et devient ALONE](/images/en/appli-11.png)
 
 
 ### 16. Vérifiez que le cluster est opérationnel {#16-verify-that-the-cluster-is-operational}
@@ -400,13 +400,13 @@ Pour suivre la progression de la copie, consultez le journal du module du nœud 
 Dans cet état, seules les modifications apportées aux fichiers sont répliquées en temps réel.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Les composants qui sont des clients de services doivent être configurés avec l’adresse IP virtuelle. La configuration peut être effectuée avec un nom DNS (si un nom DNS a été créé et associé à l’adresse IP virtuelle).
 
 
-![Le deuxième nœud démarre en tant que SECOND](/wp-content/uploads/2022/07/appli-12.png)
+![Le deuxième nœud démarre en tant que SECOND](/images/en/appli-12.png)
 
 
 ### 17. Configurer l’adresse IP virtuelle dans les serveurs d’enregistrement {#17-configure-the-virtual-ip-address-in-recording-servers}
@@ -436,7 +436,7 @@ Le problème est résolu dans Milestone 2023 R3.
   * Et avec la console d’administration Microsoft (MMC), vérifiez le basculement des services (arrêtés sur le nœud 1 dans le script `stop_prim` et démarrés sur le nœud 2 dans le script `start_prim`).
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si votre système est PRIM-SECOND et que tout fonctionne correctement, effectuez un arrêt sur le PRIM et vérifiez que tout fonctionne correctement sur node2, qui devient ALONE. Si tout est correct, lancez un démarrage sur node1, qui resynchronisera les répertoires répliqués à partir node2.
@@ -446,22 +446,22 @@ Si les choses tournent mal, arrêtez node2 et forcez le démarrage du node1 en t
 L’échange implique un arrêt-redémarrage du PRIM, qui resynchronisera les données du node2 immédiatement après son arrêt, ne laissant aucune chance de redémarrage sur des données saines en cas de problème de configuration de réplication.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si l’application n’est pas démarrée sur le nœud 2 alors que l’état est ALONE (vert), vérifiez les messages de sortie du script `start_prim` dans le journal des applications du nœud 2.
 
 
-![Avertissement](/wp-content/uploads/2022/07/warning-small.png)
+![Avertissement](/images/en/warning-small.png)
 
 
 Si ALONE (vert) n’est pas atteint, analysez la raison à l’aide du journal du module du nœud 2.
 
 
-![Remarque](/wp-content/uploads/2022/07/note.png)
+![Remarque](/images/en/note.png)
 
 
 Plus d’informations sur les tests dans le guide de l’utilisateur
 
 
-![Arrêtez le module sur le serveur PRIM](/wp-content/uploads/2022/07/appli-19.png)
+![Arrêtez le module sur le serveur PRIM](/images/en/appli-19-2022.png)

@@ -7,13 +7,13 @@ lang: "ko"
 topics: "OEM 고가용성 사용 사례"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM 고가용성: 소프트웨어에 SafeKit 내장 {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 고가용성: 소프트웨어에 SafeKit 클러스터링 내장하기](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![OEM 고가용성: 소프트웨어에 SafeKit 클러스터링 내장하기](/images/en/safekit-for-oem-512-512.jpg)
 
 ## OEM 고가용성 사용 사례 {#the-oem-high-availability-use-case}
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 SafeKit은 특정 하드웨어에 의존하지 않습니다. 모든 물리적 또는 가상 서버에서 작동합니다.
 
 
-![SafeKit을 사용한 애플리케이션 클러스터링 소프트웨어](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![SafeKit을 사용한 애플리케이션 클러스터링 소프트웨어](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### 소프트웨어 공급업체를 위한 간단하고 비용 효율적인 애플리케이션 클러스터링 소프트웨어 {#simple-and-economical-application-clustering-software-for-a-software-publisher}

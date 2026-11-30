@@ -6,7 +6,7 @@ category: "solutions"
 lang: "it"
 topics: "Come funziona il cluster mirror SafeKit senza SAN con Podman, Come funziona il cluster mirror SafeKit per Podman?, Limiti dell’alta disponibilità SafeKit, Confronto: cluster SafeKit senza SAN e HA Podman tradizionale, Confronto: SafeKit e HA Linux open source (Pacemaker/Corosync/DRBD), Riepilogo dell’alta disponibilità Podman, FAQ: come implementa SafeKit l’alta disponibilità per Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
+image: "/images/en/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Alta disponibilità Podman senza perdita di dati {#podman-high-availability-with-zero-data-loss}
 
-![Architettura del cluster di alta disponibilità SafeKit per Podman: IP virtuale, failover automatico, failback automatico e replica in tempo reale](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+![Architettura del cluster di alta disponibilità SafeKit per Podman: IP virtuale, failover automatico, failback automatico e replica in tempo reale](/images/en/safekit-podman-5-1024.jpg "w:512")
 
 **Alta disponibilità per i container Podman con l’architettura senza SAN di SafeKit.**
 

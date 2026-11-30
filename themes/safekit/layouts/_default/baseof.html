@@ -13,7 +13,7 @@
             {{ with .Params.redirectURL }}<meta http-equiv="refresh" content="0; url={{ . }}">{{ end }}
     <title>{{ .Title }}{{ if not (strings.Contains (strings.ToLower .Title) "safekit") }} - SafeKit{{ end }}</title>
     {{ with .Params.description }}<meta name="description" content="{{ . }}">{{ end }}
-    <link rel="icon" href="{{ "wp-content/themes/safekit/computer-safekit-icon-svg.svg" | relURL }}" type="image/svg+xml">
+    <link rel="icon" href="{{ "images/en/computer-safekit-icon-svg.svg" | relURL }}" type="image/svg+xml">
     {{ with .Params.canonical }}<link rel="canonical" href="{{ . }}">{{ end }}
     {{ if ne .Kind "404" }}
     {{ $realBase := .Site.Params.sitemapBaseURL | default .Site.BaseURL }}
@@ -163,7 +163,7 @@
     {{ if and .IsHome (eq .Lang "en") }}
     {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "url" $pageURL "publisher" (dict "@id" $organizationID) }}
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
-    {{ $logo := replace ("wp-content/uploads/2026/08/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
+    {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
     {{ $contact := dict "@type" "ContactPoint" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
     {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "url" "https://eviden.com/" "logo" $logo "contactPoint" $contact }}
     <script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
@@ -229,7 +229,7 @@
     </main>
     {{ partial "footer.html" . }}
     <a href="{{ "resources/safekit-support/" | relURL }}" class="chat-fab" title="Ask SafeKit AI">
-        <img src="{{ "wp-content/themes/safekit/chat-robot-1.svg" | relURL }}" alt="SafeKit AI Chat">
+        <img src="{{ "images/en/chat-robot-1.svg" | relURL }}" alt="SafeKit AI Chat">
         <span class="chat-fab-label">SafeKit AI</span>
     </a>
 <script>

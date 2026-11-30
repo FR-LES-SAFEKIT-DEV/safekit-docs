@@ -7,7 +7,7 @@ lang: "ko"
 topics: "고가용성 전략 선택: VM HA와 애플리케이션 HA 중 어떤 것을 선택해야 할까요?"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/vm-ha-4.png"
+image: "/images/en/vm-ha-4.png"
 schemaType: "TechArticle"
 ---
 

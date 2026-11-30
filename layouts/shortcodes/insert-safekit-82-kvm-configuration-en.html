@@ -40,12 +40,12 @@ by :
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * Set the [cache option to 'none'](/wp-content/uploads/2022/07/kvm-2.png) in the same file, for data integrity in case of crash: 
+  * Set the [cache option to 'none'](/images/en/kvm-2.png) in the same file, for data integrity in case of crash: 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * Close the vm1 configuration file
-  * Disable [vm1 automatic start](/wp-content/uploads/2022/07/kvm-3.png): 
+  * Disable [vm1 automatic start](/images/en/kvm-3.png): 
 
         virsh autostart vm1 --disable
 
@@ -83,7 +83,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ To secure the web console, see 🛠️ [11\. Securing the SafeKit web service](/resources/safekit-user-guide-82/#https) in the User's Guide.
 
 
-![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/images/en/01-login-large.png)
 
 
 ### 3. Configure node addresses
@@ -99,7 +99,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ If you click on `Advanced configuration`, the `cluster.xml` file is displayed. This file is automatically populated by the console and deployed on the nodes.
 
 
-![Enter the nodes of the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Enter the nodes of the {{ .Get "app" }} cluster](/images/en/02-cluster-edit.png)
 
 
 ### 4. Select a module
@@ -112,7 +112,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ The console looks for `xxx.safe` in the `Application_Modules/generic/` directory on the connection node (`node1`) if you placed a module there during installation.
 
 
-![Choose the module for {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choose the module for {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configure the module
@@ -128,7 +128,7 @@ We assume that the VM1 files are in `/var/lib/libvirt/images/vm1/` (see [prerequ
 ℹ️ You do not need to configure a virtual IP address. VM1 will be rebooted on the secondary {{ .Get "app" }} with its physical IP address, and this IP address will be rerouted.
 
 
-![Enter the {{ .Get "app" }} parameters](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Enter the {{ .Get "app" }} parameters](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. Custom checker to detect VM malfunction
@@ -141,10 +141,10 @@ The custom checker checks if the VM is running (with the 'virsh domstate' comman
   * If you set `stopstart` in `Action`, there is a direct failover on the other {{ .Get "app" }} node as soon as the VM is not running.
 
 
-ℹ️ For maintenance, if you want to stop the virtual machine, the custom checker will restart it automatically. To avoid that, you can temporarily [suspend the checker 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Or you can remove it by deleting the configuration line in the console.
+ℹ️ For maintenance, if you want to stop the virtual machine, the custom checker will restart it automatically. To avoid that, you can temporarily [suspend the checker 🖼️](/images/en/safekit-disable-checkers.png). Or you can remove it by deleting the configuration line in the console.
 
 
-![Enter the {{ .Get "app" }} custom checker parameters](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![Enter the {{ .Get "app" }} custom checker parameters](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. Edit scripts (optional)
@@ -157,7 +157,7 @@ The custom checker checks if the VM is running (with the 'virsh domstate' comman
   * Keep encryption of communication between nodes.
 
 
-![Communication encryption of the {{ .Get "app" }} module](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Communication encryption of the {{ .Get "app" }} module](/images/en/07-module-encryption.png)
 
 
 ### 9. Save and apply
@@ -165,7 +165,7 @@ The custom checker checks if the VM is running (with the 'virsh domstate' comman
   * `Save and apply` the configuration and scripts on both nodes.
 
 
-![Save and apply the {{ .Get "app" }} module configuration](/wp-content/uploads/2024/03/08-module-save.png)
+![Save and apply the {{ .Get "app" }} module configuration](/images/en/08-module-save.png)
 
 
 ### 10. Verify successful configuration
@@ -174,7 +174,7 @@ The custom checker checks if the VM is running (with the 'virsh domstate' comman
   * If the configuration `Failure` ❌ occurs on one node, open the ▼ accordion for that node and review the messages. Note that you can use the SafeKit AI 🤖 for assistance.
 
 
-![Check the {{ .Get "app" }} module configuration success](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Check the {{ .Get "app" }} module configuration success](/images/en/09-module-save-check.png)
 
 
 ### 11. Start the node with up-to-date data
@@ -191,7 +191,7 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
 ⚠️ Use `Start` for subsequent starts: SafeKit retains the most up-to-date server. Starting `As primary` is a special start-up the first time or during exceptional operations.
 
 
-![Start as primary the {{ .Get "app" }} node with the up-to-date data](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Start as primary the {{ .Get "app" }} node with the up-to-date data](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Wait for the transition to ALONE (green)
@@ -199,17 +199,17 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
   * Node 1 should reach the ALONE (green) state, which means that the `start_prim` script has been executed on node 1.
 
 
-⚠️ If ALONE (green) is not reached or if VM1 is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) of node 1.
+⚠️ If ALONE (green) is not reached or if VM1 is not started, analyze why with the [module log 🖼️](/images/en/24-module-log-script.png) of node 1.
 
   * Click the 🔍 **log** icon of `node1` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right and errors can be detected such as VM1 incorrectly started.
   * Use the SafeKit AI 🤖 for assistance with log messages.
 
 
-⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Start node 2
@@ -222,10 +222,10 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
 
   * Node 2 stays in the SECOND (orange) state while resynchronizing the replicated directories (copy from node 1 to node 2).
   * This may take a while depending on the size of files to resynchronize in replicated directories and the network bandwidth.
-  * To see the progress of the copy, see the [module log 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) and the [replication resources 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
+  * To see the progress of the copy, see the [module log 🖼️](/images/en/27-module-log-reintegration.png) and the [replication resources 🖼️](/images/en/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
 
 
-![Start the {{ .Get "app" }} node 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Start the {{ .Get "app" }} node 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Verify that the cluster is operational
@@ -236,7 +236,7 @@ When node 2 will be started, all data will be copied from node 1 to node 2.
 Only changes inside files are replicated in real time in this state.
 
 
-![The {{ .Get "app" }} node 2 is SECOND (green)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![The {{ .Get "app" }} node 2 is SECOND (green)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Testing
@@ -246,7 +246,7 @@ Only changes inside files are replicated in real time in this state.
   * Check with {{ .Get "app" }} tools that `VM1` is running on node 2.
 
 
-⚠️ If ALONE (green) is not reached on node2 or if VM1 is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) of node 2.
+⚠️ If ALONE (green) is not reached on node2 or if VM1 is not started, analyze why with the [module log 🖼️](/images/en/38-module-log-script-second.png) of node 2.
 
   * Click the 🔍 **log** icon of `node2` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right and errors can be detected such as VM1 incorrectly started.
@@ -256,13 +256,13 @@ Only changes inside files are replicated in real time in this state.
 ⚠️
 
   * If everything is okay, initiate a start on node1, which will resynchronize the replicated directories from node2.
-  * If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
+  * If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
 
 
-ℹ️ Note that you have a 🕒 **[timeline 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** that can be helpful to understand what happens in the cluster.
+ℹ️ Note that you have a 🕒 **[timeline 🖼️](/images/en/safekit-console-timeline.png)** that can be helpful to understand what happens in the cluster.
 
 
-![Stop the {{ .Get "app" }} module on the PRIM server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stop the {{ .Get "app" }} module on the PRIM server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. If necessary, configure a splitbrain checker
@@ -279,7 +279,7 @@ Only changes inside files are replicated in real time in this state.
   * Note: you can set several IPs separated by white spaces. Pay attention that the IP addresses must be accessible from one node but not from the other in the event of network isolation.
 
 
-![Enter the {{ .Get "app" }} splitbrain parameters](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Enter the {{ .Get "app" }} splitbrain parameters](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Replicating snapshots
@@ -319,7 +319,7 @@ Snapshots created on the PRIM node are operational on node 2 after failover, but
         virsh snapshot-list vm1
 
 
-![Enter the {{ .Get "app" }} parameters](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Enter the {{ .Get "app" }} parameters](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. Support
@@ -330,6 +330,6 @@ Snapshots created on the PRIM node are operational on node 2 after failover, but
 ℹ️ [More information on the support here](/resources/safekit-support/).
 
 
-![Take the {{ .Get "app" }} snapshots for support](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Take the {{ .Get "app" }} snapshots for support](/images/en/30-snapshots-mirror.png)
 
 

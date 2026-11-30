@@ -7,7 +7,7 @@ lang: "ar"
 topics: "برامج استمرارية الأعمال والتعافي من الكوارث"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### أسباب اختيار برنامج SafeKit لاستمرارية الأعمال والتعافي من الكوارث {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![برنامج بسيط لاستمرارية الأعمال والتعافي من الكوارث مع SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![برنامج بسيط لاستمرارية الأعمال والتعافي من الكوارث مع SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 يكون التكوين هو نفسه سواء قمت بنشر مجموعة SafeKit في غرفة خوادم واحدة أو عبر غرفتي خوادم بعيدتين. المتطلب الوحيد هو LAN موسعة أو شبكة VLAN ممتدة بين المواقع البعيدة.

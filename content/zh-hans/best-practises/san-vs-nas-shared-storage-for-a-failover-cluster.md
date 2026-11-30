@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SAN 或 NAS 共享存储：哪种更适合故障转移集群？"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  用于故障转移集群的 SAN 共享存储或 NAS iSCSI 共享存储 {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![用于故障转移集群的 SAN 共享存储或 NAS iSCSI 共享存储](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![用于故障转移集群的 SAN 共享存储或 NAS iSCSI 共享存储](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 有几个因素使得该架构难以实施：
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ###  用于故障转移集群的 NAS SMB 共享存储或 NAS NFS 共享存储 {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![用于故障转移集群的 NAS SMB 共享存储或 NAS NFS 共享存储](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![用于故障转移集群的 NAS SMB 共享存储或 NAS NFS 共享存储](/images/en/nas-shared-storage-1.png "w:200")
 
 
 以下几个要素使该架构易于实施：
@@ -46,7 +46,7 @@ schemaType: "TechArticle"
 ###  使用 Eviden SafeKit 进行实时复制和故障转移 {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![使用 SafeKit 进行实时复制和故障转移](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![使用 SafeKit 进行实时复制和故障转移](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit 没有这些问题。使用 SafeKit，复制和故障转移不需要共享存储。

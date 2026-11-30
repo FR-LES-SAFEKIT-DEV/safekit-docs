@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "Milestone XProtect 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Milestone XProtect 解决方案概述, 在 Windows 上安装 SafeKit/Milestone XProtect 解决方案 (milestone.safe), SafeKit/Milestone XProtect 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ schemaType: "TechArticle"
   * 从 SERVICES 宏中删除：MSSQLServer、Milestone XProtect Management Server、Milestone XProtect Log Server
   * 删除 SQL 数据和日志文件夹的复制
   * 移除 sqlservr.exe 上的进程检查器，
-  * 在逐步配置过程中，使用**管理集群**的虚拟 IP 地址[注册](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>)事件服务器（或从下载管理器安装事件服务器，并在安装过程中设置**管理集群**的虚拟 IP 地址），
-  * 在 Milestone 管理客户端中，将[“已注册服务”](</wp-content/uploads/2022/07/milestone-url-vip.png>)中的事件服务器设置为**事件集群**的虚拟 IP 地址。
+  * 在逐步配置过程中，使用**管理集群**的虚拟 IP 地址[注册](</images/en/milestone-management-server-register-2020.png>)事件服务器（或从下载管理器安装事件服务器，并在安装过程中设置**管理集群**的虚拟 IP 地址），
+  * 在 Milestone 管理客户端中，将[“已注册服务”](</images/en/milestone-url-vip.png>)中的事件服务器设置为**事件集群**的虚拟 IP 地址。
 
 
 ### ℹ️ 录音机冗余 {#ℹ-recorder-redundancy}

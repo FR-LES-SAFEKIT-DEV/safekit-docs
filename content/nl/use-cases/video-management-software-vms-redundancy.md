@@ -7,14 +7,14 @@ lang: "nl"
 topics: "Wat is videobeheersoftware (VMS)?, Waarom is VMS-software essentieel?, Belangrijkste VMS-leveranciers, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van VMS-software, SafeKit een erkende oplossing op de beveiligingsmarkt"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # Hoge beschikbaarheid voor videobeheer (VMS) {#high-availability-for-video-management-vms}
 
-![Hoge beschikbaarheid en redundantie voor videobeheersoftware (VMS)](/wp-content/uploads/2026/05/safekit-vms-512-512.jpg)
+![Hoge beschikbaarheid en redundantie voor videobeheersoftware (VMS)](/images/en/safekit-vms-512-512.jpg)
 
 ##  Wat is videobeheersoftware (VMS)? {#what-is-video-management-software-vms}
 

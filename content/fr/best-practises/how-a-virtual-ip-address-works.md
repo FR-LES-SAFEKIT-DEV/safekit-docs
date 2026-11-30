@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Qu’est-ce qu’une adresse IP virtuelle dans un cluster de haute disponibilité ?, Implémentation de l’IP virtuelle dans SafeKit, Fonctionnement d’une adresse IP virtuelle dans le même sous-réseau (cluster mirror), Fonctionnement d’une adresse IP virtuelle sur différents sous-réseaux avec un équilibreur de charge (cluster mirror), Fonctionnement d’une adresse IP virtuelle sur différents sous-réseaux avec les interfaces de ligne de commande des fournisseurs de services cloud (cluster mirror), Fonctionnement d’une IP virtuelle sur différents sous-réseaux avec BGP (cluster mirror), Fonctionnement de la redirection DNS entre différents sous-réseaux (cluster mirror), Fonctionnement de l’équilibrage de charge IP virtuelle dans un cluster farm sur le même sous-réseau, Fonctionnement d’une adresse IP virtuelle à répartition de charge sur différents sous-réseaux (cluster farm), Comparaison : mise en œuvre de l’IP virtuelle latence et transparence de l’application, Foire aux questions sur l’IP virtuelle"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 20 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Qu’est-ce qu’une adresse IP virtuelle et en quoi diffère-t-elle d’une adresse IP physique ?", "answer": "Une **adresse IP physique** est liée à une carte réseau. Une **adresse IP virtuelle** n’est pas liée au matériel. Dans un cluster SafeKit, les clients utilisent toujours l’adresse IP virtuelle. Si le serveur principal tombe en panne, l’adresse IP virtuelle se déplace automatiquement vers un nœud sain. Vous n’avez pas besoin de modifier la configuration du client."}, {"question": "Ai-je besoin d’un équilibreur de charge matériel pour utiliser une adresse IP virtuelle ?", "answer": "Non. **SafeKit** gère l’IP virtuelle avec un logiciel. Dans le même sous-réseau, il utilise **l’alias IP** et **l’ARP gratuit (GARP)** pour rediriger le trafic. Vous n’avez pas besoin d’un équilibreur de charge externe ou d’un serveur proxy."}, {"question": "Qu’est-ce que le protocole ARP gratuit (GARP) et pourquoi est-il utilisé ?", "answer": "**L’ARP gratuit (GARP)** est un message réseau envoyé à tous les périphériques. Il met à jour les tables ARP des commutateurs et des routeurs. En cas de basculement, le nouveau serveur principal envoie un message GARP. Le message indique que l’**adresse IP virtuelle** est maintenant liée à l’adresse MAC du nouveau serveur principal. Le trafic est alors immédiatement redirigé."}, {"question": "Puis-je associer un nom DNS à une adresse IP virtuelle ?", "answer": "**Oui.** Créez un enregistrement A standard pour l’IP virtuelle. La redirection se fait au **niveau de l’IP virtuelle** (avec ARP ou redirection réseau), et **non au niveau du DNS**. Vous n’avez pas de retards DNS ni de problèmes de TTL, et le basculement reste **transparent pour l’application**."}, {"question": "Comment fonctionne une adresse IP virtuelle dans le cloud (AWS, Azure, GCP) ?", "answer": "Dans le cloud, les messages GARP de couche 2 ne sont pas disponibles pour le réacheminement d’une adresse IP virtuelle. SafeKit fonctionne avec **les équilibreurs de charge cloud** (AWS Elastic Load Balancing, Azure Load Balancer ou Google Cloud Load Balancing). SafeKit fournit une **URL de vérification de l’état de santé**. L’équilibreur de charge la lit et envoie le trafic au nœud actif."}, {"question": "Un VLAN étendu est-il préférable à un équilibreur de charge pour la reprise après sinistre ?", "answer": "**Oui**. Entre les centres de données distants, un **VLAN étendu** est souvent préférable, car le basculement reste **transparent pour l’application**. L’**adresse IP virtuelle ne change pas**, de sorte que l’application et ses clients continuent d’utiliser la même adresse après un basculement entre les centres de données."}, {"question": "Quelles sont les limites de la redirection DNS par rapport à une adresse IP virtuelle ?", "answer": "**La redirection DNS** dépend du **TTL (Time to Live)** et du cache DNS du client. La récupération peut prendre des heures. De plus, **les clients qui n’effectuent pas une nouvelle recherche DNS** continuent à utiliser le serveur défaillant. Une **adresse IP virtuelle** est redirigée immédiatement avec des messages GARP au niveau de la couche 2. Le cache DNS du client n’a aucun effet."}, {"question": "Pourquoi une adresse IP virtuelle locale est-elle importante pour la transparence des applications ?", "answer": "Avec une **IP virtuelle** locale, l’application utilise une adresse qui ne change pas. SafeKit effectue la redirection dans le **noyau**. L’application ne voit pas le basculement. Avec DNAT, l’adresse utilisée par l’application change."}, {"question": "Une adresse IP virtuelle conserve-t-elle l’adresse IP d’origine du client ?", "answer": "Oui. SafeKit n’utilise pas le NAT source (SNAT). L’IP virtuelle est locale sur le serveur actif, de sorte que l’application reçoit l’**IP d’origine du client**. Ceci est important pour les audits de sécurité, la persistance de session et les journaux réglementaires."}]
 ---
@@ -39,7 +39,7 @@ Dans cet article également :
   * [Foire aux questions sur l’IP virtuelle](#virtual-ip-faq)
   * [🔍 Explorez SafeKit](#hub)
 
-![Diagramme comparatif du comportement de l’IP virtuelle dans Eviden SafeKit : clusters mirror affichant une IP flottante sur le nœud actif par rapport clusters farm affichant l’équilibrage de la charge réseau sur tous les nœuds.](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Diagramme comparatif du comportement de l’IP virtuelle dans Eviden SafeKit : clusters mirror affichant une IP flottante sur le nœud actif par rapport clusters farm affichant l’équilibrage de la charge réseau sur tous les nœuds.](/images/en/vip-3-1024.jpg "w:512")
 
 **Implémentation d’une adresse IP virtuelle pour clusters mirror et <span class="notranslate farm-term" translate="no">farm</span> dans SafeKit.**
 
@@ -54,7 +54,7 @@ Sur un réseau local, **SafeKit** gère automatiquement l’IP virtuelle et le b
 ### Cluster mirror local : basculement à 2 nœuds sur Windows ou Linux {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![Mécanisme de basculement d’IP virtuelle SafeKit entre deux serveurs du même sous-réseau](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![Mécanisme de basculement d’IP virtuelle SafeKit entre deux serveurs du même sous-réseau](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 Dans un **cluster mirror SafeKit**, les deux nœuds se trouvent dans le même sous-réseau. La haute disponibilité utilise une **adresse IP virtuelle**. SafeKit gère l’adresse IP virtuelle dans la pile réseau du système d’exploitation. Aucun matériel spécial n’est requis. L’adresse IP virtuelle est ajoutée aux adresses IP physiques du serveur 1 et du serveur 2 avec **un alias IP**. Les clients se connectent toujours à l’adresse IP virtuelle.
 
@@ -81,7 +81,7 @@ La **solution de sous-réseau unique décrite ci-dessus** fonctionne également 
 
 ### Équilibreur de charge avec contrôles d’intégrité SafeKit {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![Schéma d’un basculement d’adresse IP virtuelle à l’aide d’un équilibreur de charge sur deux sous-réseaux différents.](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![Schéma d’un basculement d’adresse IP virtuelle à l’aide d’un équilibreur de charge sur deux sous-réseaux différents.](/images/en/vip-mirror-different-subnet.png "w:256")
 
 Lorsque les nœuds se trouvent dans **des sous-réseaux différents**, l’ARP gratuit ne peut pas déplacer l’IP virtuelle. Dans ce cas, l’IP virtuelle se trouve sur un **équilibreur de charge**. L’équilibreur de charge envoie le trafic au serveur principal.
 
@@ -192,7 +192,7 @@ Le script `stop_prim` n’a rien à faire. Si l’ancien serveur principal plant
 
 ### Exemple : Résolution DNS et clients qui conservent l’ancienne adresse IP {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![Schéma illustrant la résolution de nom DNS vers l’adresse IP physique 1 dans un cluster de haute disponibilité](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![Schéma illustrant la résolution de nom DNS vers l’adresse IP physique 1 dans un cluster de haute disponibilité](/images/en/dns-rerouting.png "w:256")
 
  Résolution DNS : les clients sont toujours connectés à l’IP physique 1 dans un cluster de haute disponibilité
 
@@ -234,7 +234,7 @@ Lorsqu’il y a beaucoup de trafic, SafeKit peut répartir le travail entre plus
 ### Architecture de cluster <span class="notranslate farm-term" translate="no">farm</span> : répartition de la charge entre les nœuds Windows ou Linux {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![Schéma d’une adresse IP virtuelle à répartition de charge au sein du même sous-réseau](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![Schéma d’une adresse IP virtuelle à répartition de charge au sein du même sous-réseau](/images/en/vip-farm-same-subnet.png "w:256")
 
 Dans un **cluster <span class="notranslate farm-term" translate="no">farm</span> d’équilibrage de charge**, les clients se connectent à une adresse IP virtuelle et les requêtes sont partagées entre plusieurs serveurs en même temps. Cet exemple montre deux nœuds. Vous pouvez ajouter d’autres nœuds au cluster. Dans le même sous-réseau, l’adresse IP virtuelle est configurée avec un alias IP sur la carte réseau de **chaque serveur** du cluster.
 
@@ -266,7 +266,7 @@ Un cluster <span class="notranslate farm-term" translate="no">farm</span> peut r
 ### Clusters <span class="notranslate farm-term" translate="no">farm</span> inter-sous-réseaux : plusieurs nœuds Windows ou Linux {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![Schéma d’un cluster farm avec répartition de charge fonctionnant sur deux sous-réseaux différents.](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![Schéma d’un cluster farm avec répartition de charge fonctionnant sur deux sous-réseaux différents.](/images/en/vip-farm-different-subnet.png "w:256")
 
 Lorsque les nœuds <span class="notranslate farm-term" translate="no">farm</span> se trouvent dans **des sous-réseaux différents** (par exemple, dans plusieurs zones de disponibilité du cloud), l’**IP virtuelle** se trouve sur un **équilibreur de charge** externe. L’équilibreur de charge envoie le trafic aux adresses IP physiques des serveurs de chaque sous-réseau.
 

@@ -7,7 +7,7 @@ lang: "de"
 topics: "1. Grundprinzipien, 2. Voraussetzung: das SafeKit-Mosaik, 3. Test 1 – Verteilung der Verbindungen, 4. Test 2 – Wechsel des Dispatching-Servers, 5. Test 3 – Überprüfung GARP -Umleitung mit arp -a, 6. Test 4 – End-to-End-Prüfung mit Wireshark (Windows) oder tcpdump (Linux), 7. Von welchen Arbeitsplätzen aus testen?, 8. Zusammenfassung der erwarteten Ergebnisse, 9. Fehlerbehebung, Demonstration der SafeKit farm Lösung"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 17 expressions"
-image: "/wp-content/uploads/2024/03/appli-19.png"
+image: "/images/en/appli-19-2024.png"
 schemaType: "TechArticle"
 ---
 
@@ -59,7 +59,7 @@ Das Mosaik ist eine Testseite, die von SafeKit bereitgestellt wird. Es öffnet v
 
    Verwenden Sie bei HTTPS `https://<VIP>:9453/safekit/mosaic.html` mit der Lastausgleichsregel auf Port 9453.
 
-![Testen Sie die virtuelle IP-Adresse einer SafeKit <span class="notranslate farm-term" translate="no">farm</span> mit dem Mosaik](/wp-content/uploads/2024/03/appli-19.png)
+![Testen Sie die virtuelle IP-Adresse einer SafeKit <span class="notranslate farm-term" translate="no">farm</span> mit dem Mosaik](/images/en/appli-19-2024.png)
 
 Sehen Sie sich das Mosaik -Testvideo im Abschnitt „ [Demonstration der SafeKit <span class="notranslate farm-term" translate="no">farm</span> Lösung](/de/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/#demonstration-of-the-safekit-farm-solution) “ an.
 

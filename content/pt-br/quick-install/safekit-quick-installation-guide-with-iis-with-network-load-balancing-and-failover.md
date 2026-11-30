@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para IIS, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/IIS, Instalação da solução SafeKit/IIS no Windows (iisfarm.safe), Configuração passo a passo da solução SafeKit/IIS, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/wp-content/uploads/2024/03/15-monitoring-up-up.png"
+image: "/images/en/15-monitoring-up-up.png"
 schemaType: "TechArticle"
 ---
 

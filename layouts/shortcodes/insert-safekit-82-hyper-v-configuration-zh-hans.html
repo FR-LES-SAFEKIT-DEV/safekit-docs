@@ -46,7 +46,7 @@
 ℹ️ 要保护 Web 控制台，请参阅用户指南中的 🛠️ [11. 保护 SafeKit Web 服务](/zh-hans/resources/safekit-user-guide-82/#https)。
 
 
-![启动 SafeKit Web 控制台以配置 {{ .Get "app" }} 集群](/wp-content/uploads/2024/03/01-login-large.png)
+![启动 SafeKit Web 控制台以配置 {{ .Get "app" }} 集群](/images/en/01-login-large.png)
 
 
 ### 3. 配置节点地址 {#3-configure-node-addresses}
@@ -62,7 +62,7 @@
 ℹ️ 如果您单击 `Advanced configuration`，则会显示 `cluster.xml` 文件。此文件由控制台自动填充并部署到节点上。
 
 
-![输入 {{ .Get "app" }} 集群的节点](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![输入 {{ .Get "app" }} 集群的节点](/images/en/02-cluster-edit.png)
 
 
 ### 4. 选择模块 {#4-select-a-module}
@@ -75,7 +75,7 @@
 ℹ️ 如果您在安装期间将模块放置在连接节点（`node1`）上的 `Application_Modules/generic/` 目录中，则控制台会在该目录中搜索 `xxx.safe`。
 
 
-![选择 {{ .Get "app" }} 模块](/wp-content/uploads/2024/03/04-module-new.png)
+![选择 {{ .Get "app" }} 模块](/images/en/04-module-new.png)
 
 
 ### 5. 配置模块 {#5-configure-the-module}
@@ -104,7 +104,7 @@
 ℹ️ 应用 SafeKit 配置时，虚拟机的 `Automatic Start Action` 在 {{ .Get "app" }} 中设置为 `Nothing`。这确保了虚拟机不会在 Hyper-V 主机启动时自动启动，而是在模块本身启动时才启动。
 
 
-![输入 {{ .Get "app" }} 参数](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![输入 {{ .Get "app" }} 参数](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. 自定义检查器以检测虚拟机故障 {#vm-checker}
@@ -119,14 +119,14 @@
   * 如果在 `Action` 中设置了 `stopstart`，则一旦虚拟机对心跳没有响应，另一个 {{ .Get "app" }} 节点就会直接发生故障转移。
 
 
-ℹ️ 如果您想在维护期间停止虚拟机，自定义检查器将自动重新启动它。为避免这种情况，您可以暂时[暂停检查器 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)。或者，您可以通过在控制台中删除配置行来将其移除。
+ℹ️ 如果您想在维护期间停止虚拟机，自定义检查器将自动重新启动它。为避免这种情况，您可以暂时[暂停检查器 🖼️](/images/en/safekit-disable-checkers.png)。或者，您可以通过在控制台中删除配置行来将其移除。
 
-ℹ️ 恢复检查点时也是如此。{{ .Get "app" }} 将停止虚拟机以执行操作，虚拟机检查器可能会通过自动重新启动虚拟机做出负面反应。为避免这种情况，请在继续操作之前[暂停检查器 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)。
+ℹ️ 恢复检查点时也是如此。{{ .Get "app" }} 将停止虚拟机以执行操作，虚拟机检查器可能会通过自动重新启动虚拟机做出负面反应。为避免这种情况，请在继续操作之前[暂停检查器 🖼️](/images/en/safekit-disable-checkers.png)。
 
 ℹ️ 默认情况下，自定义检查器允许虚拟机启动 50 秒，之后才认为其不可用。如果您的 {{ .Get "app" }} 虚拟机需要更多时间启动，您可以通过在 userconfig.xml 中的 vmcheck.ps1 自定义检查器中添加 -InitialGrace 来增加此延迟。该值以 5 秒为增量表示。例如，-InitialGrace 20 允许 100 秒的宽限期：`<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`。
 
 
-![输入 {{ .Get "app" }} 自定义检查器参数](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![输入 {{ .Get "app" }} 自定义检查器参数](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. 编辑脚本（可选） {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@
   * 保持节点间通信的加密。
 
 
-![{{ .Get "app" }} 模块的通信加密](/wp-content/uploads/2024/03/07-module-encryption.png)
+![{{ .Get "app" }} 模块的通信加密](/images/en/07-module-encryption.png)
 
 
 ### 9. 保存并应用 {#9-save-and-apply}
@@ -147,7 +147,7 @@
   * 在两个节点上 `Save and apply` 配置和脚本。
 
 
-![保存并应用 {{ .Get "app" }} 模块配置](/wp-content/uploads/2024/03/08-module-save.png)
+![保存并应用 {{ .Get "app" }} 模块配置](/images/en/08-module-save.png)
 
 
 ### 10. 验证配置是否成功 {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@
   * 如果某个节点上发生配置 `Failure` ❌，请打开该节点的▼手风琴，然后查看消息。请注意，您可以使用 SafeKit AI 🤖 寻求帮助。
 
 
-![检查 {{ .Get "app" }} 模块配置是否成功](/wp-content/uploads/2024/03/09-module-save-check.png)
+![检查 {{ .Get "app" }} 模块配置是否成功](/images/en/09-module-save-check.png)
 
 
 ### 11. 使用最新数据启动节点 {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@
 ⚠️ 首次启动后，请使用 `Start`：SafeKit 会保留最新的服务器。首次启动或在特殊操作期间，请使用“启动 `As primary`。
 
 
-![将包含最新数据的 {{ .Get "app" }} 节点启动为主要节点](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![将包含最新数据的 {{ .Get "app" }} 节点启动为主要节点](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. 等待过渡到 ALONE ”（绿色） {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@
   * 节点 1 应达到 ALONE（绿色）状态，这意味着 `start_prim` 脚本已在节点 1 上执行。
 
 
-⚠️ 如果未达到 ALONE（绿色）或未启动 VM1，请使用节点 1 的[模块日志 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png)分析原因。
+⚠️ 如果未达到 ALONE（绿色）或未启动 VM1，请使用节点 1 的[模块日志 🖼️](/images/en/24-module-log-script.png)分析原因。
 
   * 单击 `node1` 的 🔍**日志**图标，打开模块日志，查找错误消息，例如检查器检测到错误并停止模块。
   * 单击日志中的 `start_prim`：脚本的输出消息显示在右侧，您可以检测错误，例如 VM1 是否未正确启动。
   * 使用 SafeKit AI 🤖 获取日志消息方面的帮助。
 
 
-⚠️ 如果集群处于 `WAIT (red) not uptodate, STOP (red) not uptodate` 状态，请停止 WAIT 节点并[强制将其启动为主节点 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。
+⚠️ 如果集群处于 `WAIT (red) not uptodate, STOP (red) not uptodate` 状态，请停止 WAIT 节点并[强制将其启动为主节点 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。
 
 
-![第一个 {{ .Get "app" }} 节点以主节点身份启动，并成为 ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![第一个 {{ .Get "app" }} 节点以主节点身份启动，并成为 ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. 启动节点 2 {#13-start-node-2}
@@ -203,13 +203,13 @@
 ℹ️ 节点 2 在重新同步复制目录（从节点 1 复制到节点 2）时保持 SECOND（橙色）状态。
 
   * 这可能需要一段时间，具体取决于复制目录中要重新同步的文件大小和网络带宽。
-  * 要查看复制进度，请参阅节点 2 的[模块日志 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png)和[复制资源 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png)使用 SafeKit AI 🤖 协助处理日志消息。
+  * 要查看复制进度，请参阅节点 2 的[模块日志 🖼️](/images/en/27-module-log-reintegration.png)和[复制资源 🖼️](/images/en/26-replication-resources-reintegration.png)使用 SafeKit AI 🤖 协助处理日志消息。
 
 
 ℹ️ 使用 {{ .Get "app" }} 差异磁盘时，仅差异磁盘在初始同步后需要重新同步，从而为大型虚拟硬盘节省时间。
 
 
-![启动 {{ .Get "app" }} 节点 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![启动 {{ .Get "app" }} 节点 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. 验证集群是否正常运行 {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@
 在此状态下，只有文件内部的更改会实时复制。
 
 
-![{{ .Get "app" }} 节点 2 为 SECOND（绿色）](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![{{ .Get "app" }} 节点 2 为 SECOND（绿色）](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. 测试 {#15-testing}
@@ -230,7 +230,7 @@
   * 请与 {{ .Get "app" }} 管理器确认 `VM1` 是否在节点 2 上运行。
 
 
-⚠️ 如果 node2 未达到 ALONE（绿色）状态或 VM1 未启动，请使用节点 2 的[模块日志 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png)分析原因。
+⚠️ 如果 node2 未达到 ALONE（绿色）状态或 VM1 未启动，请使用节点 2 的[模块日志 🖼️](/images/en/38-module-log-script-second.png)分析原因。
 
   * 单击 `node2` 的 🔍**日志**图标以打开模块日志，并查找错误消息，例如检测器检测到错误并停止模块。
   * 单击日志中的 `start_prim`：脚本的输出消息显示在右侧，您可以检测错误，例如 VM1 是否未正确启动。
@@ -241,12 +241,12 @@
 
 ⚠️ 如果一切正常，请启动 node1。然后，Node1 将从 node2 重新同步复制的目录。
 
-如果出现问题，请停止 node2 并[强制节点 1 启动为主节点 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)，它将使用停止时本地健康的数据重新启动。
+如果出现问题，请停止 node2 并[强制节点 1 启动为主节点 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)，它将使用停止时本地健康的数据重新启动。
 
-ℹ️ 请注意，您有一个 🕒**[时间线 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)**，可以帮助您了解集群中发生的情况。
+ℹ️ 请注意，您有一个 🕒**[时间线 🖼️](/images/en/safekit-console-timeline.png)**，可以帮助您了解集群中发生的情况。
 
 
-![停止 PRIM 服务器上的 {{ .Get "app" }} 模块](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![停止 PRIM 服务器上的 {{ .Get "app" }} 模块](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. 如有必要，请配置脑裂检测器 {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@
   * 注意：您可以使用空格分隔设置多个 IP。请确保在网络隔离的情况下，这些 IP 地址可以从一个节点访问，但不能从另一个节点访问。
 
 
-![输入 {{ .Get "app" }} 分割脑参数](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![输入 {{ .Get "app" }} 分割脑参数](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. 虚拟机内关键服务发生故障时自动重启 {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@
 要测试此功能，请使用任务管理器并终止与关键服务关联的进程（结束任务）。通过服务管理器或“net stop”命令干净地停止服务不会触发 Windows 服务管理器中的恢复操作。
 
 
-![关键服务失败时，{{ .Get "app" }} 虚拟机的故障转移](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![关键服务失败时，{{ .Get "app" }} 虚拟机的故障转移](/images/en/hyperv-critical-service.png)
 
 
 ### 18. 支持 {#18-support}
@@ -292,6 +292,6 @@
 ℹ️ [有关支持的更多信息，请点击此处](/zh-hans/resources/safekit-support/)。
 
 
-![截取 {{ .Get "app" }} 快照以获得支持](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![截取 {{ .Get "app" }} 快照以获得支持](/images/en/30-snapshots-mirror.png)
 
 

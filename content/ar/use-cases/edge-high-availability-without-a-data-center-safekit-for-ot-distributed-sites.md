@@ -7,7 +7,7 @@ lang: "ar"
 topics: "تحدي التوافر العالي في الحافة, لماذا يُعد SafeKit الخيار الطبيعي للحوسبة الطرفية؟, مدى ملاءمة النشر على الحافة والموزع, لماذا تختلف بيئات تكنولوجيا التشغيل الطرفية؟, حالات الاستخدام المثالية على الحافة, الوصول إلى الحافة مقابل مركز البيانات عالي التوافر: الفروق الرئيسية, أنظمة التشغيل والمنصات المدعومة"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-edge-512-512.jpg"
+image: "/images/en/safekit-edge-512-512.jpg"
 schemaType: "Article"
 ---
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 صُمم SafeKit خصيصًا لسد هذه الفجوة. فهو يحافظ على تشغيل التطبيقات الطرفية في المصانع، ومنصات النفط، والسفن، وأمن المباني، ومراقبة الحركة الجوية، وشبكات الجيل الخامس، والرعاية الصحية، وتجارة التجزئة، وغيرها. ولا يحتاج إلا إلى خادمين قياسيين متصلين بشبكة LAN.
 
 
-![SafeKit للحوسبة الطرفية](/wp-content/uploads/2026/05/safekit-edge-512-512.jpg)
+![SafeKit للحوسبة الطرفية](/images/en/safekit-edge-512-512.jpg)
 
 
 ## لماذا يُعد SafeKit الخيار الطبيعي للحوسبة الطرفية؟ {#what-makes-safekit-the-natural-fit-for-edge}

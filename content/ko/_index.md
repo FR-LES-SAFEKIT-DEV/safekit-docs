@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SafeKit의 기능, 보호 수준 선택, 애플리케이션용 기성 모듈, 고객 사용 사례, 간단하고 예측 가능한 가격 책정, 고려해야 할 제한 사항, 세이프킷 비디오 라이브러리"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ SafeKit은 Windows 및 Linux 환경에서 단일 웹 콘솔 또는 단일 명령
 | **자동 페일백** | 수리된 서버는 애플리케이션이 계속 실행되는 동안 백그라운드에서 재동기화됩니다. |
 | **부하 분산** | 네트워크 부하 분산은 외부 로드 밸런서나 프록시 없이 서버 내에서 실행됩니다. |
 
-![Windows 및 Linux용 2노드 mirror 클러스터를 모니터링하는 SafeKit 웹 콘솔(PRIM 및 SECOND 서버 및 활성 데이터 복제 포함)](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![Windows 및 Linux용 2노드 mirror 클러스터를 모니터링하는 SafeKit 웹 콘솔(PRIM 및 SECOND 서버 및 활성 데이터 복제 포함)](/images/en/mirror-monitoring-prim-second.png)
 
 SAN, 쿼럼 디스크, Active Directory 또는 운영 체제나 데이터베이스의 엔터프라이즈 에디션은 필요하지 않습니다.
 

@@ -7,7 +7,7 @@ lang: "it"
 topics: "SAN o NAS: quale soluzione di archiviazione condivisa è più semplice per un cluster di failover?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  Archiviazione condivisa SAN o archiviazione condivisa NAS iSCSI per un cluster di failover {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![Archiviazione condivisa SAN o archiviazione condivisa NAS iSCSI per un cluster di failover](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![Archiviazione condivisa SAN o archiviazione condivisa NAS iSCSI per un cluster di failover](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Diversi elementi rendono questa architettura complessa da implementare:
@@ -32,7 +32,7 @@ Diversi elementi rendono questa architettura complessa da implementare:
 ###  Archiviazione condivisa NAS SMB o archiviazione condivisa NAS NFS per un cluster di failover {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![Archiviazione condivisa NAS SMB o archiviazione condivisa NAS NFS per un cluster di failover](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![Archiviazione condivisa NAS SMB o archiviazione condivisa NAS NFS per un cluster di failover](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Diversi elementi rendono questa architettura semplice da implementare:
@@ -46,7 +46,7 @@ Diversi elementi rendono questa architettura semplice da implementare:
 ###  Replica e failover in tempo reale con Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Replica e failover in tempo reale con SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Replica e failover in tempo reale con SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit non presenta questi problemi. Con SafeKit, la replica e il failover non richiedono uno storage condiviso.

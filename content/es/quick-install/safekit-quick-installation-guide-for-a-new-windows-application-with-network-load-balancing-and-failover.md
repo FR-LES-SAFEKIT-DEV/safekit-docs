@@ -7,7 +7,7 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para Windows, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/Windows, Instalación de la solución SafeKit/Windows (farm.safe), Configuración paso a paso de la solución SafeKit/Windows, Demostración de la solución farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/wp-content/uploads/2024/03/15-monitoring-up-up.png"
+image: "/images/en/15-monitoring-up-up.png"
 schemaType: "TechArticle"
 ---
 

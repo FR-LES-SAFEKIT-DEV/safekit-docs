@@ -4,7 +4,7 @@
 {{- $app := .Get "app" -}}
 {{- if or (not $app) (eq $app "Hyper-V") -}}{{- $app = "your critical applications" -}}{{- end -}}
 
-![SafeKit Hyper-V high availability cluster for {{ $app }}: real-time VM replication and automatic failover](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
+![SafeKit Hyper-V high availability cluster for {{ $app }}: real-time VM replication and automatic failover](/images/en/safekit-vm-repli-720-720.jpg "w:512")
 
 **SafeKit Hyper-V cluster for {{ $app }}**
 
@@ -30,7 +30,7 @@ The steps below describe one VM in one mirror module. Each replicated VM runs in
 
 Server 1 (PRIM) runs the VM. SafeKit replicates the VM files (virtual hard disk and VM configuration) in real time. Only the changes in the files are sent over the network.
 
-![Byte-level replication of the VM files in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Byte-level replication of the VM files in a SafeKit cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 The replication is [synchronous](/best-practises/synchronous-replication-vs-asynchronous-replication/). Unlike asynchronous replication, no data is lost on failure.
 
@@ -42,7 +42,7 @@ When Server 1 fails, Server 2 takes over. SafeKit restarts the VM on Server 2. H
 
 The VM runs on Server 2 and updates its local files. These updates are no longer replicated to Server 1.
 
-![VM failover in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![VM failover in a SafeKit cluster](/images/en/safekit-stop-alone-300.png "w:300")
 
 The failover time is the fault-detection time (30 seconds by default) plus the VM restart time.
 
@@ -50,7 +50,7 @@ The failover time is the fault-detection time (30 seconds by default) plus the V
 
 Failback means restarting Server 1 after you fix the problem. SafeKit automatically resynchronizes the VM files.
 
-![Failback in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in a SafeKit cluster](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 Failback does not stop the VM. The VM continues to run on Server 2.
 
@@ -58,13 +58,13 @@ Failback does not stop the VM. The VM continues to run on Server 2.
 
 After the resynchronization, the VM files are in mirror mode again, as in step 1. The cluster is back in high availability mode. The VM runs on Server 2, and SafeKit replicates the file updates to Server 1.
 
-![Return to normal operation in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Return to normal operation in a SafeKit cluster](/images/en/safekit-second-prim-300.png "w:300")
 
 To run the VM on Server 1 again, you can switch it manually in the web console at a suitable time. You can also configure an automatic switch.
 
 ### How to configure a SafeKit Hyper-V cluster? {#safekit-mirror-cluster-configure}
 
-![SafeKit web console: configuration of a 2-node Hyper-V cluster, with VM replication and automatic failover](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+![SafeKit web console: configuration of a 2-node Hyper-V cluster, with VM replication and automatic failover](/images/en/19-module-hyperv-edit-config-1.png "w:694")
 
 The **SafeKit web console** makes the configuration simple. In a few steps, you set up a **SafeKit cluster**:
 
@@ -77,7 +77,7 @@ The cluster includes a [split-brain checker that handles network isolation](</be
 
 ### How to monitor a SafeKit Hyper-V cluster? {#safekit-mirror-cluster-monitoring}
 
-![SafeKit web console: monitoring of a 2-node mirror cluster, with the PRIM and SECOND states and real-time replication](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![SafeKit web console: monitoring of a 2-node mirror cluster, with the PRIM and SECOND states and real-time replication](/images/en/14-monitoring-prim-second.png "w:604")
 
 The **SafeKit web console** shows the state of the cluster and the progress of the data synchronization in real time.
 

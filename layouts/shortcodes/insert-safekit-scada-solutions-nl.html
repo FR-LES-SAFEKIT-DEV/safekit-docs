@@ -12,7 +12,7 @@
 Bij dit type oplossing worden alleen de toepassingsgegevens gerepliceerd. En alleen de toepassing wordt opnieuw gestart in geval van een storing.
 
 
-![Redundantie op applicatieniveau voor {{ .Get "app" }} software](/wp-content/uploads/2023/02/application-ha-4.png "w:168")
+![Redundantie op applicatieniveau voor {{ .Get "app" }} software](/images/en/application-ha-4.png "w:168")
 
 
 Met deze oplossing moeten herstartscripts worden geschreven om de toepassing opnieuw te starten. Deze oplossing is platformonafhankelijk en werkt met toepassingen in fysieke machines, virtuele machines en in de cloud. Elke hypervisor wordt ondersteund (VMware, Hyper-V ...).
@@ -25,7 +25,7 @@ Met deze oplossing moeten herstartscripts worden geschreven om de toepassing opn
 Bij dit type oplossing wordt de {{ .Get "app" }}-software in een virtuele machine geplaatst. De volledige virtuele machine (VM) wordt gerepliceerd en opnieuw opgestart (applicatie + besturingssysteem).
 
 
-![Redundantie op het niveau van de virtuele machine voor een {{ .Get "app" }} software](/wp-content/uploads/2023/02/vm-ha-4.png "w:186")
+![Redundantie op het niveau van de virtuele machine voor een {{ .Get "app" }} software](/images/en/vm-ha-4.png "w:186")
 
 
 Het voordeel van deze oplossing is dat er geen herstartscripts per applicatie geschreven hoeven te worden. Deze oplossing is generiek voor alle {{ .Get "app" }} software. Het werkt met Windows/Hyper-V en Linux/KVM, maar niet met VMware. Dit is een actief/actieve oplossing waarbij meerdere virtuele machines worden gerepliceerd en opnieuw opgestart tussen twee knooppunten.

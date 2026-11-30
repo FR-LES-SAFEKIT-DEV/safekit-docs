@@ -7,7 +7,7 @@ lang: "de"
 topics: "Synchrone SafeKit-Replikation für Hochverfügbarkeit (HA) vs. asynchrone Backup-Replikation für Notfallwiederherstellung (DR), Inhaltsverzeichnis, Synchrones HADR: Null Datenverlust über schnelle Netzwerke (LAN/VLAN), Asynchrones HADR: Disaster Recovery über langsame Netzwerke (WAN), HADR und Backup für vollständige Systemresilienz kombinieren, Vergleich von HADR-Architekturen: Schnelle vs. langsame Netzwerke, Videoanleitung: Implementierung von HADR mit SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ Um die Einschränkungen von WANs mit geringerer Bandbreite zu beheben, ist SafeK
 Folglich wird die Umgebung durch SafeKit vor Hardware- oder Softwarefehlern geschützt und durch die Backup-Lösung vor logischen Fehlern und Cyber-Bedrohungen wie Ransomware gesichert.
 
 
-![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **Hochverfügbarkeit mit SafeKit und Notfallwiederherstellung mit Backups**
 
@@ -45,7 +45,7 @@ Folglich wird die Umgebung durch SafeKit vor Hardware- oder Softwarefehlern gesc
 ### Wie implementiert man HADR über ein schnelles Netzwerk? {#hadr-fast-network-architecture}
 
 
-![Architektur, die Hochverfügbarkeit und Disaster Recovery (HADR) ohne gemeinsam genutzte Datenträger kombiniert](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![Architektur, die Hochverfügbarkeit und Disaster Recovery (HADR) ohne gemeinsam genutzte Datenträger kombiniert](/images/en/remote-datacenters.png "w:256")
 
 
 Um HADR über ein schnelles Netzwerk zu implementieren, stellen Sie zwei Knoten an entfernten Standorten bereit, um gleichzeitig Hochverfügbarkeit und Disaster Recovery zu gewährleisten. Diese Konfiguration stellt sicher, dass Ihre Anwendung auch dann verfügbar bleibt, wenn ein ganzer Standort ausfällt, ohne die Komplexität einer gemeinsam genutzten Speicherinfrastruktur.
@@ -68,7 +68,7 @@ Synchrones HADR erfordert aus drei entscheidenden Gründen ein erweitertes LAN o
 ### Wie implementiert man HADR über ein langsames Netzwerk? {#hadr-slow-network-architecture}
 
 
-![HADR-Architektur, die Hochverfügbarkeit von Disaster Recovery trennt](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![HADR-Architektur, die Hochverfügbarkeit von Disaster Recovery trennt](/images/en/hadr-slow-network-1.png "w:256")
 
 
 Um HADR über ein langsames Netzwerk (WAN) zu implementieren, trennt die Architektur typischerweise **Hochverfügbarkeit** von **Disaster Recovery**. In diesem Szenario werden zwei Knoten am primären Standort für lokale Redundanz bereitgestellt, während eine separate Sicherungs- oder asynchrone Replikationsstrategie verwendet wird, um Daten an einem entfernten Standort zu schützen.
@@ -91,11 +91,11 @@ Da die asynchrone Replikation über ein langsames Netzwerk einen potenziellen Da
 ### Vergleich von Hochverfügbarkeit und Datensicherung {#ha-vs-backup-comparison}
 
 
-![Logo der Hochverfügbarkeitssoftware SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![Logo der Hochverfügbarkeitssoftware SafeKit](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![Symbol für die Datensicherungsstrategie](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![Symbol für die Datensicherungsstrategie](/images/en/backup-icon.png "w:64")
 
 
 Obwohl beide für den Datenschutz entscheidend sind, zielen **Hochverfügbarkeits- (HA)** und **Backup-Lösungen** auf unterschiedliche Risiken ab. **Hochverfügbarkeit**, unterstützt durch SafeKit, bietet einen „Live“-Failover-Mechanismus, um Anwendungen bei Serverausfällen oder Hardwarefehlern zugänglich zu halten. Im Gegensatz dazu fungiert eine **Backup-Lösung** als „historisches“ Archiv. Während HA eine Systemverfügbarkeit von 99,99 % durch die Replikation von Daten in Echtzeit gewährleistet, konzentriert sich das Backup auf die Datenintegrität und bietet die notwendigen Wiederherstellungspunkte, um sich von logischen Fehlern, versehentlichen Löschungen oder Ransomware-Angriffen zu erholen.

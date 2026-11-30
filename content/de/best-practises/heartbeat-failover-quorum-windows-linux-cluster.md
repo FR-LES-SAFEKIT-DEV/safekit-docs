@@ -7,7 +7,7 @@ lang: "de"
 topics: "Welche verschiedenen Szenarien gibt es bei Netzwerktrennung in einem Cluster?, Wie funktionieren Heartbeats und Failover in einem Windows- oder Linux-Cluster?, Split-Brain und Quorum mit Servern in zwei entfernten Computerräumen, Einfaches Cluster-Quorum mit dem SafeKit-Split-Brain-Checker"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -44,7 +44,7 @@ Zwei Heartbeat-Kanäle in zwei verschiedenen Netzwerken werden empfohlen, sind a
 ## Split-Brain und Quorum mit Servern in zwei entfernten Computerräumen {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![Heartbeat, Failover und Quorum in einem Windows- oder Linux-Cluster](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![Heartbeat, Failover und Quorum in einem Windows- oder Linux-Cluster](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### Zwei entfernte Computerräume {#remote-computer-rooms}

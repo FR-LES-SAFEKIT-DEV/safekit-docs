@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "Microsoft NLB multicast mode, Microsoft NLB unicast mode, Alternative with SafeKit, How does the SafeKit farm cluster work for {{ $app }}?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/wp-content/uploads/2026/01/safekit-farm-cluster-config.png"
+image: "/images/en/safekit-farm-cluster-config.png"
 schemaType: "TechArticle"
 ---
 

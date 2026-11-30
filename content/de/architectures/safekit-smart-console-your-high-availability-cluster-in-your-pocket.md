@@ -7,7 +7,7 @@ lang: "de"
 topics: "Smart Console: intuitive und fehlerfreie Hochverfügbarkeit auf Desktop und Mobilgeräten, Inhaltsverzeichnis, Wie funktioniert ein SafeKit-Mirror-Cluster mit der Webkonsole?, Wie funktioniert ein SafeKit-Farm-Cluster mit der Webkonsole?, Wie kann man mehrere Module und mehrere Cluster über die Webkonsole überwachen?, Wie können Warnmeldungen in der Konsole überwacht und E-Mail-Benachrichtigungen verwaltet werden?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-mirror-cluster-config.png"
 schemaType: "TechArticle"
 ---
 
@@ -32,7 +32,7 @@ Ob Sie an Ihrem Schreibtisch oder unterwegs sind, das Smartphone-kompatible Dash
 ### Wie konfiguriert man einen SafeKit-Mirror-Cluster? {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web Console: Dashboard für die Hochverfügbarkeitskonfiguration, Heartbeat-Netzwerke, die virtuelle IP-Konfiguration und die Echtzeit-Verzeichnisreplikation für einen Mirror-Cluster anzeigt.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web Console: Dashboard für die Hochverfügbarkeitskonfiguration, Heartbeat-Netzwerke, die virtuelle IP-Konfiguration und die Echtzeit-Verzeichnisreplikation für einen Mirror-Cluster anzeigt.](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 Die **SafeKit-Webkonsole** bietet eine intuitive Schnittstelle zur Orchestrierung der Hochverfügbarkeit für Ihre kritischen Anwendungen. In nur wenigen Schritten können Sie einen **SafeKit-Mirror-Cluster** konfigurieren, um die Geschäftskontinuität zu gewährleisten:
@@ -49,7 +49,7 @@ Das SafeKit-Cluster verfügt über eine spezielle Split-Brain-Checker, um Proble
 ### Wie überwacht man einen SafeKit-Mirror-Cluster? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web Console: Echtzeitüberwachung eines 2-Knoten Mirror-Cluster die PRIM und SECOND Zustände mit aktiver Datenreplikation anzeigt.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web Console: Echtzeitüberwachung eines 2-Knoten Mirror-Cluster die PRIM und SECOND Zustände mit aktiver Datenreplikation anzeigt.](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 Die **SafeKit-Managementkonsole** bietet eine einheitliche Ansicht Ihrer Hochverfügbarkeitsinfrastruktur. Sie ermöglicht es Administratoren, den **Betriebsstatus** des Clusters zu überwachen und die Datensynchronisierung in Echtzeit zu verfolgen.
@@ -69,7 +69,7 @@ Bei einem Mirror-Cluster mit zwei Knoten zeigt die Konsole die Rollen der einzel
 ### Wie konfiguriere ich einen SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster? {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console: Farm-Cluster-Konfiguration für Netzwerk-Lastausgleich und virtuelle IP-Verwaltung.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console: Farm-Cluster-Konfiguration für Netzwerk-Lastausgleich und virtuelle IP-Verwaltung.](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 Der **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster** ist für Hochverfügbarkeit und Skalierbarkeit von Diensten ausgelegt. Die Konfiguration konzentriert sich auf die gleichzeitige Verteilung des eingehenden Datenverkehrs auf beide Knoten:
@@ -84,7 +84,7 @@ Der **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Clu
 ### Wie überwacht man einen SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster? {#safekit-farm-cluster-monitoring}
 
 
-![SafeKit-Konsole: Überwachung eines 2-Knoten Farm-Cluster der beide Knoten im UP Zustand mit aktiver Lastverteilung anzeigt.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+![SafeKit-Konsole: Überwachung eines 2-Knoten Farm-Cluster der beide Knoten im UP Zustand mit aktiver Lastverteilung anzeigt.](/images/en/safekit-farm-cluster-monitor.png "w:473")
 
 
 Die Überwachung eines <span class="notranslate farm-term" translate="no">Farm</span>-Clusters bietet Einblick in den **Aktiv-Aktiv**-Charakter der Infrastruktur, bei dem alle Knoten zur Leistung der Anwendung beitragen (in diesem Beispiel werden 2 Knoten angezeigt; skalierbar auf zusätzliche Knoten):
@@ -102,7 +102,7 @@ Die Überwachung eines <span class="notranslate farm-term" translate="no">Farm</
 ### Multi-Modul-Visualisierung innerhalb eines einzelnen Clusters {#safekit-multi-module}
 
 
-![SafeKit Web Console: 4 Hyper-V-Module, die auf demselben 2-Knoten-Cluster bereitgestellt werden.](/wp-content/uploads/2026/05/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web Console: 4 Hyper-V-Module, die auf demselben 2-Knoten-Cluster bereitgestellt werden.](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 Bei der Bereitstellung **mehrerer Module** auf einem einzelnen 2-Knoten-Cluster bietet die SafeKit Web Console **individuelle Überwachungswidgets** für jedes Modul. Dies ist besonders wertvoll für **SafeKit Hyper-V** Lösungen. 
@@ -121,7 +121,7 @@ Diese granulare Transparenz stellt sicher, dass Sie selbst in Umgebungen mit hoh
 ### Multi-Cluster-Visualisierung {#safekit-multi-cluster}
 
 
-![SafeKit Web Console: 4 Cluster auf 8 Servern bereitgestellt.](/wp-content/uploads/2026/05/safekit-console-north-south-east-west-801.jpg "w:966")
+![SafeKit Web Console: 4 Cluster auf 8 Servern bereitgestellt.](/images/en/safekit-console-north-south-east-west-801.jpg "w:966")
 
 
 Wenn Sie **mehrere Cluster** auf mehreren Servern bereitstellen, können Sie entweder mehrere Browser-Registerkarten verwenden, um eine Verbindung zu jedem Cluster herzustellen, oder die PWA-Funktion (Progressive Web App) der Konsole nutzen. Durch die Verwendung der PWA werden die Navigationsmenüs des Browsers entfernt, wodurch Bildschirmplatz gespart wird, um die Clusterüberwachung auf Ihrem Desktop besser zu organisieren. 

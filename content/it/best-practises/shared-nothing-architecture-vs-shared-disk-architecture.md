@@ -7,7 +7,7 @@ lang: "it"
 topics: "Architettura shared-nothing vs. architettura a disco condiviso per cluster ad alta disponibilità, Architettura shared-nothing vs. architettura a disco condiviso: pro e contro"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png"
+image: "/images/en/file-replication-vs-shared-disk.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Questo articolo confronta due architetture per cluster ad alta disponibilità: l’architettura shared-nothing e l’architettura a disco condiviso. Spiega i loro pro e contro e tratta i vincoli hardware, l’impatto sull’organizzazione dei dati dell’applicazione, il tempo di ripristino e la semplicità di implementazione.
 
 
-![architettura shared-nothing vs. architettura a disco condiviso](/wp-content/uploads/2023/02/file-replication-vs-shared-disk.png "w:200")
+![architettura shared-nothing vs. architettura a disco condiviso](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 Le tabelle di confronto riportate di seguito illustrano in dettaglio le differenze tra l’architettura a disco condiviso e SafeKit. Questo prodotto di clustering software implementa un’architettura shared-nothing.

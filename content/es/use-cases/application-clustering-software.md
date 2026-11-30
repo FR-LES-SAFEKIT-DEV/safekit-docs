@@ -7,13 +7,13 @@ lang: "es"
 topics: "El caso de uso de alta disponibilidad OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # Alta disponibilidad OEM: integre SafeKit en su software {#oem-high-availability-embed-safekit-in-your-software}
 
-![Alta disponibilidad OEM: Integración de la agrupación en clúster SafeKit en su software](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![Alta disponibilidad OEM: Integración de la agrupación en clúster SafeKit en su software](/images/en/safekit-for-oem-512-512.jpg)
 
 ## El caso de uso de alta disponibilidad OEM {#the-oem-high-availability-use-case}
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 SafeKit no depende de un hardware específico. Funciona con cualquier servidor físico o virtual.
 
 
-![Software de agrupación de aplicaciones con SafeKit](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![Software de agrupación de aplicaciones con SafeKit](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### Software de agrupación de aplicaciones sencillo y rentable para proveedores de software {#simple-and-economical-application-clustering-software-for-a-software-publisher}

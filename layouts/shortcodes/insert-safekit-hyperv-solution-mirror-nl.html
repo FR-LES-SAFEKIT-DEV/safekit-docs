@@ -4,7 +4,7 @@
 {{- $app := .Get "app" -}}
 {{- if or (not $app) (eq $app "Hyper-V") -}}{{- $app = "uw kritieke applicaties" -}}{{- end -}}
 
-![SafeKit Hyper-V-cluster met hoge beschikbaarheid voor {{ $app }}: realtime replicatie van VM's en automatische failover](/wp-content/uploads/2026/01/safekit-vm-repli-720-720.jpg "w:512")
+![SafeKit Hyper-V-cluster met hoge beschikbaarheid voor {{ $app }}: realtime replicatie van VM's en automatische failover](/images/en/safekit-vm-repli-720-720.jpg "w:512")
 
 **SafeKit Hyper-V-cluster voor {{ $app }}**
 
@@ -30,7 +30,7 @@ De onderstaande stappen beschrijven één VM in één mirror-module. Elke gerepl
 
 Server 1 (PRIM) voert de VM uit. SafeKit repliceert de VM-bestanden (virtuele harde schijf en VM-configuratie) in realtime. Alleen de wijzigingen in de bestanden worden over het netwerk verzonden.
 
-![Replicatie op byteniveau van de VM-bestanden in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicatie op byteniveau van de VM-bestanden in een SafeKit-cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 De replicatie is [synchroon](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders dan bij asynchrone replicatie gaan er bij een storing geen gegevens verloren.
 
@@ -42,7 +42,7 @@ Als server 1 uitvalt, neemt server 2 het over. SafeKit herstart de VM op server 
 
 De VM draait op server 2 en werkt zijn lokale bestanden bij. Deze updates worden niet meer naar server 1 gerepliceerd.
 
-![Failover van de VM in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover van de VM in een SafeKit-cluster](/images/en/safekit-stop-alone-300.png "w:300")
 
 De failovertijd is de tijd voor storingsdetectie (standaard 30 seconden) plus de herstarttijd van de VM.
 
@@ -50,7 +50,7 @@ De failovertijd is de tijd voor storingsdetectie (standaard 30 seconden) plus de
 
 Failback betekent dat u server 1 herstart nadat u het probleem hebt opgelost. SafeKit synchroniseert de VM-bestanden automatisch opnieuw.
 
-![Failback in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in een SafeKit-cluster](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 De failback stopt de VM niet. De VM blijft op server 2 draaien.
 
@@ -58,13 +58,13 @@ De failback stopt de VM niet. De VM blijft op server 2 draaien.
 
 Na de hersynchronisatie staan de VM-bestanden weer in mirror-modus, zoals in stap 1. Het cluster is weer in de modus voor hoge beschikbaarheid. De VM draait op server 2, en SafeKit repliceert de bestandsupdates naar server 1.
 
-![Terugkeer naar de normale werking in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Terugkeer naar de normale werking in een SafeKit-cluster](/images/en/safekit-second-prim-300.png "w:300")
 
 Om de VM weer op server 1 uit te voeren, kunt u hem op een geschikt moment handmatig omschakelen in de webconsole. U kunt ook een automatische omschakeling configureren.
 
 ### Hoe configureert u een SafeKit Hyper-V-cluster? {#safekit-mirror-cluster-configure}
 
-![SafeKit-webconsole: configuratie van een Hyper-V-cluster met 2 nodes, met VM-replicatie en automatische failover](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+![SafeKit-webconsole: configuratie van een Hyper-V-cluster met 2 nodes, met VM-replicatie en automatische failover](/images/en/19-module-hyperv-edit-config-1.png "w:694")
 
 De **SafeKit-webconsole** maakt de configuratie eenvoudig. In een paar stappen zet u een **SafeKit-cluster** op:
 
@@ -77,7 +77,7 @@ Het cluster bevat een [split-brain-checker die netwerkisolatie afhandelt](</best
 
 ### Hoe bewaakt u een SafeKit Hyper-V-cluster? {#safekit-mirror-cluster-monitoring}
 
-![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en realtime replicatie](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en realtime replicatie](/images/en/14-monitoring-prim-second.png "w:604")
 
 De **SafeKit-webconsole** toont in realtime de status van het cluster en de voortgang van de gegevenssynchronisatie.
 

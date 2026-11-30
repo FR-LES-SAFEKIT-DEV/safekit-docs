@@ -7,7 +7,7 @@ lang: "ja"
 topics: "Kubernetes の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Kubernetes ソリューションの概要, Linux (k3s.safe) への SafeKit/Kubernetes ソリューションのインストールと設定, クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ schemaType: "TechArticle"
   * Linux コマンドラインで、両方のノードで K3S が起動していること（`start_prim` と `start_second` で起動）、およびプライマリノードで MariaDB 起動していること（`start_prim` で起動）を確認します。
 
 
-![SafeKit ウェブコンソールで Kubernetes クラスターが起動しました](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![SafeKit ウェブコンソールで Kubernetes クラスターが起動しました](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. テスト {#7-testing}
@@ -131,30 +131,30 @@ schemaType: "TechArticle"
   * そして、Linux のコマンドラインで、サービスのフェイルオーバーを確認します (`stop_prim` スクリプトでノード 1 で停止し、`start_prim` スクリプトでノード 2 で開始します)。と K3S MariaDB node2 で実行される必要があります。
 
 
-![警告](/wp-content/uploads/2022/07/warning-small.png)
+![警告](/images/en/warning-small.png)
 
 
 node2 で ALONE（緑）に到達しない場合は、ノード 2 のモジュールログで原因を分析してください。
 
   * `node2` をクリックして、モジュールログを表示します。
-  * `start_prim` のサービス名が無効な[SQL Server モジュールログの例です](</wp-content/uploads/2024/03/24-module-log-script.png>)sqlserver.exe プロセスは監視されますが、起動されていないため、最終的にモジュールは停止します。
+  * `start_prim` のサービス名が無効な[SQL Server モジュールログの例です](</images/en/24-module-log-script.png>)sqlserver.exe プロセスは監視されますが、起動されていないため、最終的にモジュールは停止します。
 
 
-![警告](/wp-content/uploads/2022/07/warning-small.png)
+![警告](/images/en/warning-small.png)
 
 
 すべて問題なければ、node1 で開始すると、node2 からレプリケートされたディレクトリが再同期されます。
 
-問題が発生した場合は、node2 停止し、node1 を[プライマリとして強制的に起動します](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>)。これにより、停止時のローカルに正常なデータで再起動されます。
+問題が発生した場合は、node2 停止し、node1 を[プライマリとして強制的に起動します](</images/en/10-monitoring-mirror-stop-stop-prim.png>)。これにより、停止時のローカルに正常なデータで再起動されます。
 
 
-![注](/wp-content/uploads/2022/07/note.png)
+![注](/images/en/note.png)
 
 
 🛠️ [テストに関する詳細は、ユーザーガイドをご覧ください。](</ja/resources/safekit-user-guide-82/#tests>)
 
 
-![PRIM サーバー上のモジュールを停止します](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![PRIM サーバー上のモジュールを停止します](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. WordPress などの Kubernetes アプリケーションでクラスターを試す {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ WordPress は自動的に高可用性を備えています
   * サポートを受けるには、ノードごとに 1 つずつ、合計 2 つの SafeKit `Snapshots`（2 つの .zip ファイル）を取得してください。
 
 
-![注](/wp-content/uploads/2022/07/note.png)
+![注](/images/en/note.png)
 
 
 🛠️ [ユーザーガイドのトラブルシューティング](</ja/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![サポートのためにスナップショットを撮る](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![サポートのためにスナップショットを撮る](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. 必要に応じて、スプリットブレインチェッカー {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ WordPress は自動的に高可用性を備えています
   * `arg="witness IP"` は、ping の引数です。この値を、ウィットネス (通常はルーターなどの堅牢な要素) の IP に変更します。
 
 
-![パラメータを入力してください](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![パラメータを入力してください](/images/en/05-module-mirror-edit-config.png)
 
 
 

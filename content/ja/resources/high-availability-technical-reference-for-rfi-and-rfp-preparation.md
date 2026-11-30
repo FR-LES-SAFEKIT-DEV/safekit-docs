@@ -7,7 +7,7 @@ lang: "ja"
 topics: "概要, 目次, 製品情報, サポートされているオペレーティングシステムとプラットフォーム, SafeKit High Availability の制限事項, 事前設定済みのアプリケーションモジュール, SafeKit HA モジュールとクイックインストールガイド, アーキテクチャとデプロイメント, データ損失と復旧時間（RPO と RTO）, リモートサイトと分散配置, 監視とアラート, セキュリティとコンプライアンス, ライセンス, サポートとメンテナンス, 他のソリューションとの比較, 便利なリンク"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "TechArticle"
 ---
 

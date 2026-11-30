@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SafeKit를 사용한 다양한 고가용성 아키텍처와 다양한 소프트웨어 클러스터는 무엇인가요?, SafeKit으로 고가용성 클러스터를 구축하는 방법은 무엇인가요?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 27 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "CollectionPage"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "CollectionPage"
 ### Mirror 클러스터 {#mirror-cluster}
 
 
-![SafeKit mirror 클러스터](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror 클러스터](/images/en/safekit-prim-second-300.png "w:300")
 
 
 [추가 정보](</ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/>)
@@ -26,7 +26,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> 클러스터 {#farm-cluster}
 
 
-![SafeKit farm 클러스터](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+![SafeKit farm 클러스터](/images/en/safekit-up-up-up-300.png "w:300")
 
 
 [추가 정보](</ko/architectures/network-load-balancing-cluster/>)
@@ -34,7 +34,7 @@ schemaType: "CollectionPage"
 ### <span class="notranslate farm-term" translate="no">Farm</span> + mirror 클러스터 {#farmmirror-cluster}
 
 
-![SafeKit farm + mirror 클러스터](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit farm + mirror 클러스터](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 [추가 정보](</ko/architectures/clustering-software-load-balancing-mirroring/>)
@@ -42,7 +42,7 @@ schemaType: "CollectionPage"
 ### 액티브/액티브 클러스터 {#activeactive-cluster}
 
 
-![실시간 복제를 지원하는 SafeKit 능동-능동 클러스터](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![실시간 복제를 지원하는 SafeKit 능동-능동 클러스터](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 [추가 정보](</ko/architectures/active-active-cluster-real-time-replication/>)
@@ -50,7 +50,7 @@ schemaType: "CollectionPage"
 ### N-1 클러스터 {#n-1-cluster}
 
 
-![SafeKit N-1 이중화 클러스터](/wp-content/uploads/2023/02/safekit-n-1-300-3.png "w:300")
+![SafeKit N-1 이중화 클러스터](/images/en/safekit-n-1-300-3.png "w:300")
 
 
 [추가 정보](</ko/architectures/n-1-redundancy/>)

@@ -7,14 +7,14 @@ lang: "ja"
 topics: "ビル管理システム（BMS）とは？, BMS ソフトウェアが重要な理由とは？, 主要 BMS ベンダー, SafeKit は、BMS ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms-512-512.jpg"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # ビル管理（BMS）の高可用性 {#high-availability-for-building-management-bms}
 
-![ビル管理システム（BMS）の高可用性と冗長性](/wp-content/uploads/2026/05/safekit-bms-512-512.jpg)
+![ビル管理システム（BMS）の高可用性と冗長性](/images/en/safekit-bms-512-512.jpg)
 
 ##  ビル管理システム（BMS）とは？ {#what-is-a-building-management-system-bms}
 

@@ -6,7 +6,7 @@ category: "solutions"
 lang: "zh-hans"
 topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, SafeKit 高可用性的限制, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # 仅需两个节点即可实现 Kubernetes K3s 高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![SafeKit 双节点 K3s 高可用性架构：虚拟 IP、实时复制和自动故障转移](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
+![SafeKit 双节点 K3s 高可用性架构：虚拟 IP、实时复制和自动故障转移](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
 
 **适用于双节点 K3s 集群的无共享高可用性（HA）**
 
@@ -54,7 +54,7 @@ NFS 存储和 PV |  • 承载虚拟 IP 和 NFS 端口<br>• 管理活动的 NF
 此步骤展示了 **服务器 1（PRIM）** 与 **服务器 2（SECOND）** 之间的高可用性架构。如[架构表](#safekit-k3s-architecture-table)所示，两台服务器都运行 K3s master 和 agent 组件。
 
 
-![Kubernetes K3s mirror 集群中的字节级文件复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Kubernetes K3s mirror 集群中的字节级文件复制](/images/en/safekit-prim-second-300.png "w:300")
 
 
 **虚拟 IP（VIP）**、**NFS 持久存储**和 **MariaDB** 仅在服务器 1（PRIM）上处于活动状态。两个节点上的 K3s master 通过虚拟 IP 和 MariaDB 端口读取集群状态。SafeKit 对 MariaDB 和 NFS 持久文件进行[同步复制](</zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/>)：发生故障后**不会丢失任何数据（RPO=0）**。
@@ -66,7 +66,7 @@ K3s master 直接与 K3s agent 通信，将工作负载分布到两个（或更�
 当 **服务器 1（PRIM）** 发生故障时，**服务器 2（SECOND）** 会自动接管集群。
 
 
-![Kubernetes K3s mirror 集群中的故障转移](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Kubernetes K3s mirror 集群中的故障转移](/images/en/safekit-stop-alone-300.png "w:300")
 
 
 SafeKit 检测到故障后，立即将集群的**虚拟 IP 地址**移到服务器 2，然后启动本地的 **MariaDB** 和 **NFS 服务**。得益于步骤 1 中的同步复制，服务器 2 上的所有 MariaDB 数据库和 NFS 持久卷（PV）文件都已是最新的：不会丢失任何数据。
@@ -80,7 +80,7 @@ SafeKit 检测到故障后，立即将集群的**虚拟 IP 地址**移到服务�
 问题修复后，服务器 1 重新启动时即进行 **回切**。SafeKit 自动重新同步 MariaDB 和 NFS 文件，并且只复制停机期间在服务器 2 上更改的数据。重新集成**不会中断服务**：K3s master 和 agent 继续在服务器 2 上运行。
 
 
-![K3s mirror 集群中的自动重新同步和回切](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![K3s mirror 集群中的自动重新同步和回切](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 
 SafeKit 根据服务器的停止方式调整恢复时间：
@@ -94,7 +94,7 @@ SafeKit 根据服务器的停止方式调整恢复时间：
 重新集成后，集群再次处于**完整镜像模式**，与步骤 1 相同。高可用性得以恢复：**MariaDB** 和 **NFS** 在服务器 2 上保持活动状态，SafeKit 将所有文件更改实时复制到服务器 1。
 
 
-![Kubernetes K3s mirror 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Kubernetes K3s mirror 集群恢复正常运行](/images/en/safekit-second-prim-300.png "w:300")
 
 
 **K3s master** 和 **K3s agent** 在服务器 1 上自动重启。Kubernetes 调度器再次将服务器 1 视为健康节点，并可将 Pod 移回，在两台服务器之间分配负载。
@@ -104,7 +104,7 @@ SafeKit 根据服务器的停止方式调整恢复时间：
 ### 如何配置 SafeKit mirror 集群？ {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web 控制台：配置 mirror 集群，包括心跳网络、虚拟 IP 和文件夹实时复制](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web 控制台：配置 mirror 集群，包括心跳网络、虚拟 IP 和文件夹实时复制](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit Web 控制台**可让您为关键应用程序设置高可用性。只需几个步骤，即可配置 **SafeKit mirror 集群**：
@@ -121,7 +121,7 @@ SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额
 ### 如何监控 SafeKit mirror 集群？ {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web 控制台：实时监控处于 PRIM 和 SECOND 状态、复制正在进行的双节点 mirror 集群](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit Web 控制台：实时监控处于 PRIM 和 SECOND 状态、复制正在进行的双节点 mirror 集群](/images/en/safekit-mirror-cluster-monitor.png "w:478")
 
 
 **SafeKit 控制台**提供高可用性基础架构的统一视图。管理员可以查看集群的**状态**，并实时跟踪数据同步。

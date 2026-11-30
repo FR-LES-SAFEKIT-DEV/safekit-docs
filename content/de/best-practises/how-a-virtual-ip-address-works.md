@@ -7,7 +7,7 @@ lang: "de"
 topics: "Was ist eine virtuelle IP-Adresse in einem Hochverfügbarkeitscluster?, Implementierung von virtuellen IPs in SafeKit, Funktionsweise einer virtuellen IP-Adresse im selben Subnetz (Mirror-Cluster), Wie eine virtuelle IP-Adresse über verschiedene Subnetze hinweg mit einem Load Balancer (Mirror-Cluster) funktioniert, Wie eine virtuelle IP-Adresse über verschiedene Subnetze mit Cloud-Provider-CLIs funktioniert (Mirror-Cluster), Wie eine virtuelle IP-Adresse über verschiedene Subnetze hinweg mit BGP funktioniert (Mirror-Cluster), So funktioniert die DNS-Umleitung über verschiedene Subnetze hinweg (Mirror-Cluster), So funktioniert das virtuelle IP-Load-Balancing in einem Farm-Cluster im selben Subnetz, Wie eine lastausgeglichene virtuelle IP-Adresse über verschiedene Subnetze hinweg funktioniert (Farm-Cluster), Vergleich: Implementierung virtueller IPs Latenz und Anwendungstransparenz, Häufig gestellte Fragen zu virtuellen IPs"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 17 expressions"
-image: "/wp-content/uploads/2026/01/vip-3-1024.jpg"
+image: "/images/en/vip-3-1024.jpg"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Was ist eine virtuelle IP-Adresse und wie unterscheidet sie sich von einer physischen IP-Adresse?", "answer": "Eine **physische IP-Adresse** ist mit einer Netzwerkkarte verknüpft. Eine **virtuelle IP-Adresse** ist nicht mit Hardware verknüpft. In einem SafeKit-Cluster verwenden Clients immer die virtuelle IP-Adresse. Wenn der primäre Server ausfällt, wird die virtuelle IP-Adresse automatisch auf einen funktionierenden Knoten verschoben. Sie müssen die Client-Konfiguration nicht ändern."}, {"question": "Benötige ich einen Hardware Load Balancer, um eine virtuelle IP-Adresse zu verwenden?", "answer": "Nein. **SafeKit** verwaltet die virtuelle IP-Adresse mit Software. Im selben Subnetz verwendet es **IP-Aliasing** und **Gratuitous ARP (GARP),** um den Datenverkehr umzuleiten. Sie benötigen keinen externen Load Balancer oder einen Proxy-Server."}, {"question": "Was ist Gratuitous ARP (GARP) und wozu wird es verwendet?", "answer": "**Gratuitous ARP (GARP)** ist eine Netzwerknachricht, die an alle Geräte gesendet wird. Sie aktualisiert die ARP-Tabellen von Switches und Routern. Bei einem Failover sendet der neue primäre Server eine GARP -Nachricht. Die Nachricht besagt, dass die **virtuelle IP-Adresse** nun mit der MAC-Adresse des neuen primären Servers verknüpft ist. Der Datenverkehr wird dann sofort umgeleitet."}, {"question": "Kann ich einen DNS-Namen mit einer virtuellen IP-Adresse verknüpfen?", "answer": "**Ja.** Erstellen Sie einen Standard-A-Eintrag für die virtuelle IP. Die Umleitung erfolgt auf der **Ebene der virtuellen IP** (mit ARP oder Netzwerkumleitung), **nicht auf der DNS-Ebene**. Sie haben keine DNS-Verzögerungen oder TTL-Probleme, und das Failover bleibt **für die Anwendung transparent**."}, {"question": "Wie funktioniert eine virtuelle IP-Adresse in der Cloud (AWS, Azure, GCP)?", "answer": "In der Cloud stehen Layer-2 GARP Nachrichten für das Umleiten einer virtuellen IP nicht zur Verfügung. SafeKit arbeitet mit **Cloud Load Balancer** (AWS Elastic Load Balancing, Azure Load Balancer oder Google Cloud Load Balancing). SafeKit stellt eine **Health-Check-URL** bereit. Der Load Balancer liest diese und sendet den Datenverkehr an den aktiven Knoten."}, {"question": "Ist ein Stretched VLAN für die Notfallwiederherstellung besser als ein Load Balancer ?", "answer": "**Ja**. Zwischen Remote-Rechenzentren ist ein **Stretched VLAN** oft besser, da das Failover **für die Anwendung transparent** bleibt. Die **virtuelle IP-Adresse ändert sich nicht**, sodass die Anwendung und ihre Clients nach einem Failover zwischen Rechenzentren weiterhin dieselbe Adresse verwenden."}, {"question": "Welche Grenzen hat die DNS-Umleitung im Vergleich zu einer virtuellen IP?", "answer": "**Die DNS-Umleitung** hängt von der **TTL (Time to Live)** und vom DNS-Cache des Clients ab. Die Wiederherstellung kann Stunden dauern. Außerdem verwenden **Clients, die keine neue DNS-Abfrage durchführen,** weiterhin den ausgefallenen Server. Eine **virtuelle IP** wird sofort mit GARP Nachrichten auf Layer 2 umgeleitet. Der DNS-Cache des Clients hat keine Auswirkungen."}, {"question": "Warum ist eine lokale virtuelle IP-Adresse für die Anwendungstransparenz wichtig?", "answer": "Mit einer lokalen **virtuellen IP-Adresse** verwendet die Anwendung eine Adresse, die sich nicht ändert. SafeKit führt die Umleitung im **Kernel** durch. Die Anwendung sieht das Failover nicht. Mit DNAT ändert sich die von der Anwendung verwendete Adresse."}, {"question": "Behält eine virtuelle IP-Adresse die ursprüngliche Client-IP-Adresse bei?", "answer": "Ja. SafeKit verwendet kein Source-NAT (SNAT). Die virtuelle IP-Adresse ist lokal auf dem aktiven Server, sodass die Anwendung die **ursprüngliche Client-IP-Adresse** erhält. Dies ist wichtig für Sicherheitsaudits, Sitzungsbeständigkeit und regulatorische Protokolle."}]
 ---
@@ -39,7 +39,7 @@ Auch in diesem Artikel:
   * [Häufig gestellte Fragen zu virtuellen IPs](#virtual-ip-faq)
   * [🔍 SafeKit entdecken](#hub)
 
-![Vergleichsdiagramm des virtuellen IP-Verhaltens in Eviden SafeKit: Mirror-Cluster mit einer Floating-IP auf dem aktiven Knoten im Vergleich zu Farm-Cluster mit Netzwerklastverteilung über alle Knoten hinweg.](/wp-content/uploads/2026/01/vip-3-1024.jpg "w:512")
+![Vergleichsdiagramm des virtuellen IP-Verhaltens in Eviden SafeKit: Mirror-Cluster mit einer Floating-IP auf dem aktiven Knoten im Vergleich zu Farm-Cluster mit Netzwerklastverteilung über alle Knoten hinweg.](/images/en/vip-3-1024.jpg "w:512")
 
 **Implementierung einer virtuellen IP für Mirror- und <span class="notranslate farm-term" translate="no">Farm</span>-Cluster in SafeKit.**
 
@@ -54,7 +54,7 @@ In einem lokalen Netzwerk verwaltet **SafeKit** die virtuelle IP und das Anwendu
 ### Lokaler Mirror-Cluster: 2-Knoten-Failover unter Windows oder Linux {#local-mirror-cluster-seamless-2-node-windows-or-linux-failover}
 
 
-![SafeKit-Mechanismus für virtuelles IP-Failover zwischen zwei Servern im selben Subnetz](/wp-content/uploads/2023/05/vip-mirror-same-subnet-1.png "w:256")
+![SafeKit-Mechanismus für virtuelles IP-Failover zwischen zwei Servern im selben Subnetz](/images/en/vip-mirror-same-subnet-1.png "w:256")
 
 In einem **SafeKit- Mirror-Cluster** befinden sich die beiden Knoten im selben Subnetz. Hochverfügbarkeit verwendet eine **virtuelle IP**. SafeKit verwaltet die virtuelle IP im Netzwerkstapel des Betriebssystems. Es ist keine spezielle Hardware erforderlich. Die virtuelle IP wird den physischen IP-Adressen von Server 1 und Server 2 mit **IP-Aliasing** hinzugefügt. Clients verbinden sich immer mit der virtuellen IP.
 
@@ -81,7 +81,7 @@ Die **oben beschriebene Lösung für dasselbe Subnetz** funktioniert auch für *
 
 ### Load Balancer mit SafeKit-Integritätsprüfungen {#cloud-ready-traffic-orchestration-via-load-balancer-integration}
 
-![Diagramm eines virtuellen IP-Failovers mit einem Load Balancer über zwei verschiedene Subnetze](/wp-content/uploads/2023/05/vip-mirror-different-subnet.png "w:256")
+![Diagramm eines virtuellen IP-Failovers mit einem Load Balancer über zwei verschiedene Subnetze](/images/en/vip-mirror-different-subnet.png "w:256")
 
 Wenn sich die Knoten in **verschiedenen Subnetzen** befinden, kann Gratuitous ARP die virtuelle IP nicht verschieben. In diesem Fall befindet sich die virtuelle IP auf einem **Load Balancer**. Der Load Balancer sendet den Datenverkehr an den primären Server.
 
@@ -192,7 +192,7 @@ Das `stop_prim`-Skript muss nichts tun. Wenn der alte primäre Server abstürzt,
 
 ### Beispiel: DNS-Auflösung und Clients, die die alte IP-Adresse behalten {#the-technical-scenario-dns-resolution-and-the-stuck-client}
 
-![Diagramm, das die DNS-Namensauflösung zu physischer IP 1 in einem Hochverfügbarkeitscluster zeigt](/wp-content/uploads/2025/12/dns-rerouting.png "w:256")
+![Diagramm, das die DNS-Namensauflösung zu physischer IP 1 in einem Hochverfügbarkeitscluster zeigt](/images/en/dns-rerouting.png "w:256")
 
  DNS-Auflösung: Clients sind weiterhin mit der physischen IP 1 in einem Hochverfügbarkeitscluster verbunden.
 
@@ -234,7 +234,7 @@ Bei hohem Datenverkehr kann SafeKit die Arbeit auf mehrere aktive Server verteil
 ### <span class="notranslate farm-term" translate="no">Farm</span>-Cluster-Architektur: Lastenausgleich zwischen Windows- oder Linux-Knoten {#farm-cluster-architecture-load-balancing-across-windows-or-linux-nodes}
 
 
-![Diagramm einer lastausgeglichenen virtuellen IP-Adresse innerhalb desselben Subnetzes](/wp-content/uploads/2023/05/vip-farm-same-subnet.png "w:256")
+![Diagramm einer lastausgeglichenen virtuellen IP-Adresse innerhalb desselben Subnetzes](/images/en/vip-farm-same-subnet.png "w:256")
 
 In einem **Lastenausgleichs- <span class="notranslate farm-term" translate="no">Farm</span>-Cluster** verbinden sich Clients mit einer virtuellen IP-Adresse, und die Anfragen werden gleichzeitig auf mehrere Server verteilt. Dieses Beispiel zeigt zwei Knoten. Sie können dem Cluster weitere Knoten hinzufügen. Im selben Subnetz wird die virtuelle IP-Adresse mit IP-Aliasing auf der Netzwerkkarte **jedes Servers** im Cluster konfiguriert.
 
@@ -266,7 +266,7 @@ Ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster kann 
 ### <span class="notranslate farm-term" translate="no">Farm</span>-Cluster mit mehreren Subnetzen: mehrere Windows- oder Linux-Knoten {#cross-subnet-farm-clusters-multi-node-windows--linux-scalability}
 
 
-![Diagramm eines lastausgeglichenen Farm-Cluster der über zwei verschiedene Subnetze hinweg betrieben wird](/wp-content/uploads/2023/05/vip-farm-different-subnet.png "w:256")
+![Diagramm eines lastausgeglichenen Farm-Cluster der über zwei verschiedene Subnetze hinweg betrieben wird](/images/en/vip-farm-different-subnet.png "w:256")
 
 Wenn sich die <span class="notranslate farm-term" translate="no">farm</span> in **verschiedenen Subnetzen** befinden (z. B. in mehreren Cloud-Verfügbarkeitszonen), befindet sich die **virtuelle IP-Adresse** auf einem externen **Load Balancer**. Der Load Balancer leitet den Datenverkehr an die physischen IP-Adressen der Server in jedem Subnetz weiter.
 

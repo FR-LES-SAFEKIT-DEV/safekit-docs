@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat SafeKit doet, Kies uw beschermingsniveau, Kant-en-klare modules voor uw applicaties, Gebruiksscenario's van klanten, Eenvoudige en voorspelbare prijzen, Beperkingen om rekening mee te houden, SafeKit-videobibliotheek"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 53 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -31,7 +31,7 @@ SafeKit combineert vier functies in één product, dat wordt beheerd vanuit éé
 | **Automatische failback** | De herstelde server wordt op de achtergrond opnieuw gesynchroniseerd terwijl de toepassing blijft draaien. |
 | **Taakverdeling** | Netwerktaakverdeling wordt binnen de servers uitgevoerd, zonder externe load balancer of proxy's. |
 
-![SafeKit webconsole die een mirror-cluster met 2 nodes voor Windows en Linux bewaakt, met de PRIM en SECOND servers en actieve datareplicatie](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![SafeKit webconsole die een mirror-cluster met 2 nodes voor Windows en Linux bewaakt, met de PRIM en SECOND servers en actieve datareplicatie](/images/en/mirror-monitoring-prim-second.png)
 
 U hebt geen SAN, een quorumschijf, Active Directory of enterprise-edities van uw besturingssysteem of database nodig.
 

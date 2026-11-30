@@ -7,7 +7,7 @@ lang: "ja"
 topics: "1. 主要原則, 2. 前提条件：仮想 IP（VIP）の設定, 3. テスト 1 – プライマリサーバーが保持する仮想 IP（VIP）, 4. テスト 2 – 手動フェイルオーバー（プライマリの停止）, 5. テスト 3 – arp -a を使用した MAC ルーティングの確認, 6. テスト 4 – Wireshark (Windows) または tcpdump (Linux) を使用したエンドツーエンドチェック, 7. テストを行うワークステーション, 8. 期待される結果の概要, 9. トラブルシューティング"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
-image: "/wp-content/uploads/2024/03/appli-20.png"
+image: "/images/en/appli-20.png"
 schemaType: "TechArticle"
 ---
 
@@ -62,7 +62,7 @@ schemaType: "TechArticle"
 4. SafeKit モザイクで仮想 IP（VIP）経由のアクセスを確認します。**外部**クライアントのブラウザから、`http://<VIP>:9010/safekit/mosaic.html` に接続し（SafeKit ウェブサーバーとコンソールが HTTPS に切り替えられている場合はポート 9453 を使用）、mirror **モジュール名**を入力してテストを実行します。
    →**期待される結果：** モザイクのすべてのセルに**プライマリサーバー**の名前が単色で表示されます。仮想 IP（VIP）へのすべての TCP 接続はプライマリによって処理されます。
 
-![モザイクを使用して SafeKit mirror の仮想 IP アドレスをテストする](/wp-content/uploads/2024/03/appli-20.png)
+![モザイクを使用して SafeKit mirror の仮想 IP アドレスをテストする](/images/en/appli-20.png)
 
 ## 4. テスト 2 – 手動フェイルオーバー（プライマリの停止） {#4-test-2--manual-failover-stop-of-the-primary}
 

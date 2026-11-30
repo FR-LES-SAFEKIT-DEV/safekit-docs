@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Hoge beschikbaarheid en schaalbaarheid van bedrijfskritische web- en databaseapplicaties met de SafeKit-clusteringsoftware"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### Taakverdeling, spiegeling en failover {#load-balancing-mirroring-and-failover}
 
 
-![SafeKit clustering met taakverdeling en mirroring](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit clustering met taakverdeling en mirroring](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### Voorbeeld met de SafeKit-clusteringsoftware {#example-with-the-safekit-clustering-software}

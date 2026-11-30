@@ -46,7 +46,7 @@
 ℹ️ لتأمين وحدة التحكم بالويب، راجع 🛠️ [11. تأمين خدمة الويب SafeKit](/ar/resources/safekit-user-guide-82/#https) في دليل المستخدم.
 
 
-![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. تكوين عناوين العقد {#3-configure-node-addresses}
@@ -62,7 +62,7 @@
 ℹ️ إذا نقرت على `Advanced configuration`، فسيتم عرض ملف `cluster.xml`. يتم ملء هذا الملف تلقائيًا بواسطة وحدة التحكم ونشره على العُقد.
 
 
-![أدخل عُقد مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![أدخل عُقد مجموعة {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. حدد وحدة نمطية {#4-select-a-module}
@@ -75,7 +75,7 @@
 ℹ️ تبحث وحدة التحكم عن `xxx.safe` في دليل `Application_Modules/generic/` على عقدة الاتصال (`node1`) إذا قمت بوضع وحدة هناك أثناء التثبيت.
 
 
-![اختر وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![اختر وحدة {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. تهيئة الوحدة {#5-configure-the-module}
@@ -104,7 +104,7 @@
 ℹ️ عند تطبيق تكوين SafeKit، يتم تعيين `Automatic Start Action` للجهاز الظاهري على `Nothing` في {{ .Get "app" }}. وهذا يضمن عدم بدء تشغيل الجهاز الظاهري تلقائيًا عند بدء تشغيل مضيف Hyper-V، بل يتم تشغيله فقط عند بدء تشغيل الوحدة النمطية نفسها.
 
 
-![أدخل معلمات {{ .Get "app" }}](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![أدخل معلمات {{ .Get "app" }}](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. أداة فحص مخصصة للكشف عن أعطال الجهاز الظاهري {#vm-checker}
@@ -119,14 +119,14 @@
   * إذا قمت بتعيين `stopstart` في `Action`، فهناك تحويل تلقائي مباشر إلى عقدة {{ .Get "app" }} الأخرى بمجرد أن لا تستجيب الأجهزة الافتراضية إلى نبضات heartbeat.
 
 
-ℹ️ لأغراض الصيانة، إذا أردت إيقاف الجهاز الافتراضي، فستقوم أداة الفحص المخصصة بإعادة تشغيله تلقائيًا. لتجنب ذلك، يمكنك [إيقاف أداة الفحص مؤقتًا 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). أو يمكنك إزالتها عن طريق حذف سطر التكوين في وحدة التحكم.
+ℹ️ لأغراض الصيانة، إذا أردت إيقاف الجهاز الافتراضي، فستقوم أداة الفحص المخصصة بإعادة تشغيله تلقائيًا. لتجنب ذلك، يمكنك [إيقاف أداة الفحص مؤقتًا 🖼️](/images/en/safekit-disable-checkers.png). أو يمكنك إزالتها عن طريق حذف سطر التكوين في وحدة التحكم.
 
-ℹ️ الأمر نفسه ينطبق عند الرغبة في استعادة نقطة حفظ. سيتوقف {{ .Get "app" }} عن تشغيل الجهاز الافتراضي لإجراء العملية، وقد يتفاعل مدقق الجهاز الافتراضي سلبًا عن طريق إعادة تشغيل الجهاز الافتراضي تلقائيًا. لتجنب ذلك، [قم بتعليق المدقق 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png) قبل المتابعة في العملية.
+ℹ️ الأمر نفسه ينطبق عند الرغبة في استعادة نقطة حفظ. سيتوقف {{ .Get "app" }} عن تشغيل الجهاز الافتراضي لإجراء العملية، وقد يتفاعل مدقق الجهاز الافتراضي سلبًا عن طريق إعادة تشغيل الجهاز الافتراضي تلقائيًا. لتجنب ذلك، [قم بتعليق المدقق 🖼️](/images/en/safekit-disable-checkers.png) قبل المتابعة في العملية.
 
 ℹ️ بشكل افتراضي، يسمح الفاحص المخصص بـ 50 ثانية لجهاز VM للتمهيد قبل اعتباره غير متاح. إذا كان جهاز VM {{ .Get "app" }} بتطبيقك يتطلب وقتًا أطول للبدء، فيمكنك زيادة هذا التأخير عن طريق إضافة -InitialGrace إلى الفاحص المخصص vmcheck.ps1 في userconfig.xml. يتم التعبير عن القيمة بزيادات قدرها 5 ثوانٍ. على سبيل المثال، -InitialGrace 20 يسمح بفترة سماح مدتها 100 ثانية: `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![أدخل معلمات مدقق {{ .Get "app" }} المخصص](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![أدخل معلمات مدقق {{ .Get "app" }} المخصص](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. تعديل النصوص البرمجية (اختياري) {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@
   * الحفاظ على تشفير الاتصال بين العُقد.
 
 
-![تشفير الاتصالات لوحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![تشفير الاتصالات لوحدة {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. حفظ وتطبيق {#9-save-and-apply}
@@ -147,7 +147,7 @@
   * `Save and apply` على كلتا العقدتين.
 
 
-![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. التحقق من نجاح التهيئة {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@
   * إذا حدث `Failure` في التكوين ❌ على عقدة واحدة، فافتح قائمة ▼ الخاصة بتلك العقدة وراجع الرسائل. لاحظ أنه يمكنك استخدام SafeKit AI 🤖 للمساعدة.
 
 
-![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. ابدأ تشغيل العقدة ببيانات محدثة {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@
 ⚠️ استخدم `Start` لبدء التشغيل اللاحق: يحتفظ SafeKit بأحدث خادم. "البدء `As primary` هو بدء تشغيل خاص يتم في المرة الأولى أو أثناء العمليات الاستثنائية.
 
 
-![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. انتظر حتى يتم الانتقال إلى ALONE (باللون الأخضر) {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@
   * يجب أن يصل العقدة 1 إلى حالة ALONE (خضراء)، مما يعني أن البرنامج النصي `start_prim` قد تم تنفيذه على العقدة 1.
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (الأخضر) أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) الخاص بالعقدة 1.
+⚠️ إذا لم يتم الوصول إلى ALONE (الأخضر) أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/images/en/24-module-log-script.png) الخاص بالعقدة 1.
 
   * انقر فوق أيقونة **سجل** `node1` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: تُعرض رسائل إخراج البرنامج النصي على اليمين، ويمكنك اكتشاف الأخطاء، على سبيل المثال إذا لم تبدأ VM1 بشكل صحيح.
   * استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-⚠️ إذا كانت المجموعة في `WAIT (red) not uptodate, STOP (red) not uptodate`، أوقف عقدة WAIT [وأجبر تشغيلها كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ إذا كانت المجموعة في `WAIT (red) not uptodate, STOP (red) not uptodate`، أوقف عقدة WAIT [وأجبر تشغيلها كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. بدء العقدة 2 {#13-start-node-2}
@@ -203,13 +203,13 @@
 ℹ️ تبقى العقدة 2 في الحالة SECOND (البرتقالية) أثناء إعادة مزامنة الدلائل المكررة (النسخ من العقدة 1 إلى العقدة 2).
 
   * قد يستغرق هذا بعض الوقت اعتمادًا على حجم الملفات التي ستتم إعادة مزامنتها في الدلائل المكررة وعرض النطاق الترددي للشبكة.
-  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
+  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/images/en/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/images/en/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
 ℹ️ عند استخدام أقراص التباين {{ .Get "app" }}، يحتاج قرص التباين فقط إلى إعادة مزامنة بعد المزامنة الأولية، مما يوفر الوقت للأقراص الصلبة الافتراضية الكبيرة.
 
 
-![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. التحقق من أن المجموعة تعمل {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@
 في هذه الحالة، يتم تكرار التغييرات داخل الملفات فقط في الوقت الفعلي.
 
 
-![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. الاختبار {#15-testing}
@@ -230,7 +230,7 @@
   * تحقق مع مدير {{ .Get "app" }} من أن `VM1` يعمل على العقدة 2.
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) للعقدة 2.
+⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل VM1، فقم بتحليل السبب باستخدام [سجل الوحدة 🖼️](/images/en/38-module-log-script-second.png) للعقدة 2.
 
   * انقر فوق أيقونة **سجل** `node2` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: تُعرض رسائل إخراج البرنامج النصي على اليمين، ويمكنك اكتشاف الأخطاء، على سبيل المثال إذا لم تبدأ VM1 بشكل صحيح.
@@ -241,12 +241,12 @@
 
 ⚠️ إذا كان كل شيء على ما يرام، فابدأ تشغيل node1 ثم تقوم Node1 بإعادة مزامنة الدلائل المكررة من node2.
 
-إذا ساءت الأمور، أوقف node2 [وأجبر العقدة 1 على البدء كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا وقت الإيقاف.
+إذا ساءت الأمور، أوقف node2 [وأجبر العقدة 1 على البدء كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)، والتي ستتم إعادة تشغيلها ببياناتها السليمة محليًا وقت الإيقاف.
 
-ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
+ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/images/en/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
 
 
-![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. إذا لزم الأمر، قم بتهيئة مدقق split-brain {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@
   * ملاحظة: يمكنك تعيين عدة عناوين IP مفصولة بمسافات بيضاء. تأكد من أن عناوين IP يمكن الوصول إليها من عقدة واحدة ولكن ليس من العقدة الأخرى في حالة عزل الشبكة.
 
 
-![أدخل معلمات تقسيم {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![أدخل معلمات تقسيم {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. إعادة التشغيل التلقائي في حالة فشل خدمة حرجة داخل الجهاز الظاهري {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@
 لاختبار هذه الميزة، استخدم "إدارة المهام" وأوقف العملية (إنهاء المهمة) المرتبطة بالخدمة الهامة. إن الإيقاف النظيف للخدمة من خلال "إدارة الخدمات" أو الأمر "net stop" لا يؤدي إلى تشغيل إجراء الاسترداد داخل "إدارة خدمات Windows.
 
 
-![التحويل التلقائي لآلة {{ .Get "app" }} الافتراضية عند فشل خدمة حرجة](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![التحويل التلقائي لآلة {{ .Get "app" }} الافتراضية عند فشل خدمة حرجة](/images/en/hyperv-critical-service.png)
 
 
 ### 18. الدعم {#18-support}
@@ -292,6 +292,6 @@
 ℹ️ [مزيد من المعلومات حول الدعم هنا](/ar/resources/safekit-support/).
 
 
-![التقط لقطات الشاشة {{ .Get "app" }} للحصول على الدعم](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![التقط لقطات الشاشة {{ .Get "app" }} للحصول على الدعم](/images/en/30-snapshots-mirror.png)
 
 

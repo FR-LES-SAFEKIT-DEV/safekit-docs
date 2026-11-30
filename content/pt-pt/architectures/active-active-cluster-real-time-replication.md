@@ -7,7 +7,7 @@ lang: "pt-pt"
 topics: "Como funciona um cluster ativo-ativo com replicação em tempo real?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dois servidores executam aplicações e fazem cópias de segurança um do outro. Isto chama-se failover mútuo: cada servidor é a cópia de segurança do outro servidor. Cada aplicação utiliza os seus próprios diretórios de ficheiros replicados.
 
 
-![Cluster ativo-ativo SafeKit com replicação em tempo real](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![Cluster ativo-ativo SafeKit com replicação em tempo real](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Se um servidor falhar num cluster ativo-ativo, todas as aplicações são executadas no servidor restante. Quando o servidor que falhou é reiniciado, cada aplicação regressa ao seu servidor primário predefinido.

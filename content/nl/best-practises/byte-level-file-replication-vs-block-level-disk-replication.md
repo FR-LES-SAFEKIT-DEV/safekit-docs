@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau in een high-availability-cluster, Voor- en nadelen van bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dit artikel vergelijkt de voor- en nadelen van bestandsreplicatie op byteniveau en schijfreplicatie op blokniveau in een cluster met hoge beschikbaarheid. Er wordt gekeken naar vier criteria: het volume van gerepliceerde gegevens, de impact op de organisatie van applicatiegegevens, de hersteltijd en de eenvoud van de implementatie.
 
 
-![Bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau](/wp-content/uploads/2023/02/file-replication-vs-disk-replication.png "w:200")
+![Bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 De onderstaande vergelijkingstabel legt de bestandsreplicatie op byteniveau, geïmplementeerd door SafeKit, in detail uit. SafeKit is een softwareproduct voor hoge beschikbaarheid.

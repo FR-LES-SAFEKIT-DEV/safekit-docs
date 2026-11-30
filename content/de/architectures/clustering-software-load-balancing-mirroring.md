@@ -7,7 +7,7 @@ lang: "de"
 topics: "Hochverfügbarkeit und Skalierbarkeit kritischer Web- und Datenbankanwendungen mit der Clustering-Software SafeKit"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-farm-mirror-300-4.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ### Lastverteilung, Spiegelung und Failover {#load-balancing-mirroring-and-failover}
 
 
-![SafeKit-Clustering mit Lastverteilung und Spiegelung](/wp-content/uploads/2023/02/safekit-farm-mirror-300-4.png "w:300")
+![SafeKit-Clustering mit Lastverteilung und Spiegelung](/images/en/safekit-farm-mirror-300-4.png "w:300")
 
 
 ### Beispiel mit der Clustering-Software SafeKit {#example-with-the-safekit-clustering-software}

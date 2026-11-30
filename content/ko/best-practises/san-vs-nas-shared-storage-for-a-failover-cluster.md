@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SAN 또는 NAS 공유 스토리지: 장애 조치 클러스터에 더 간단한 것은 무엇일까요?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  장애 조치 클러스터용 SAN 공유 스토리지 또는 NAS iSCSI 공유 스토리지 {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![장애 조치 클러스터용 SAN 공유 스토리지 또는 NAS iSCSI 공유 스토리지](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![장애 조치 클러스터용 SAN 공유 스토리지 또는 NAS iSCSI 공유 스토리지](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 이 아키텍처를 구현하기 어렵게 만드는 몇 가지 요소는 다음과 같습니다:
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ###  장애 조치 클러스터용 NAS SMB 공유 스토리지 또는 NAS NFS 공유 스토리지 {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![장애 조치 클러스터용 NAS SMB 공유 스토리지 또는 NAS NFS 공유 스토리지](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![장애 조치 클러스터용 NAS SMB 공유 스토리지 또는 NAS NFS 공유 스토리지](/images/en/nas-shared-storage-1.png "w:200")
 
 
 몇 가지 요소 덕분에 이 아키텍처를 구현하기 쉽습니다:
@@ -46,7 +46,7 @@ schemaType: "TechArticle"
 ###  Eviden SafeKit을 사용한 실시간 복제 및 장애 조치 {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![SafeKit을 이용한 실시간 복제 및 장애 조치](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![SafeKit을 이용한 실시간 복제 및 장애 조치](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit은 이러한 문제가 없습니다. SafeKit을 사용하면 복제 및 장애 조치에 공유 스토리지가 필요하지 않습니다.

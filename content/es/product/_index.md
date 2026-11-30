@@ -7,7 +7,7 @@ lang: "es"
 topics: "¿Qué es SafeKit?, ¿Por qué es esencial un producto todo en uno de alta disponibilidad sin SAN?, Cómo elegir su estrategia de alta disponibilidad: HA de VM frente a HA de aplicación, Limitaciones de alta disponibilidad SafeKit, Videoteca de SafeKit, Comparación de SafeKit con los clústeres tradicionales de alta disponibilidad (HA), Paquetes de software SafeKit HA - Versión 8.2, Sistemas operativos y plataformas compatibles, Clave de prueba SafeKit HA, Guías de configuración SafeKit para su clúster de alta disponibilidad, Soporte SafeKit, Formación y certificación gratuitas sobre SafeKit, Documentación de marketing de producto, Módulos de alta disponibilidad SafeKit y guías de instalación rápida"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -26,7 +26,7 @@ SafeKit protege sus aplicaciones contra:
 * **Fallos de software:** SafeKit detecta un proceso crítico que se bloquea o se congela y lo reinicia automáticamente.
 * **Errores humanos:** una configuración sencilla y una única consola web reducen el riesgo de cometer errores.
 
-![Logotipo de Evidian SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:128")
+![Logotipo de Evidian SafeKit](/images/en/safekit-icon-512x512-1.png "w:128")
 
 {{%  insert-safekit-4-buttons-es  %}}
 

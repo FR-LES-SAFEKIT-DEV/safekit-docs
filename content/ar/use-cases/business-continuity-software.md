@@ -7,7 +7,7 @@ lang: "ar"
 topics: "استمرارية الأعمال في المؤسسات الموزعة"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 تُشغِّل المؤسسة الموزعة نفس التطبيقات الهامة في العديد من المكاتب الفرعية. ومع SafeKit، أصبح نشر عشرات المجموعات المتطابقة أمرًا بسيطًا.
 
 
-![برامج استمرارية الأعمال في المؤسسات الموزعة](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![برامج استمرارية الأعمال في المؤسسات الموزعة](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### كيفية نشر برامج استمرارية الأعمال دون مهارات تقنية معلومات محددة؟ {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

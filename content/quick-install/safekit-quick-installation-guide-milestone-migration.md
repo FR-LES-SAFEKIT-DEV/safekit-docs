@@ -6,7 +6,7 @@ category: "quick-install"
 lang: "en"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -19,7 +19,7 @@ schemaType: "TechArticle"
  
 
 
-![Warning](/wp-content/uploads/2022/07/warning-small.png)
+![Warning](/images/en/warning-small.png)
 
 
 This KB from Milestone explains the procedure: [How to upgrade an XProtect Management Server when full Safekit cluster is configured](<https://support.milestonesys.com/article/upgrade-XProtect-MS-when-full-Evidian-Safekit-cluster-is-configured-howto>).

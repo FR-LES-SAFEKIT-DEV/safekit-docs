@@ -6,7 +6,7 @@ category: "best-practises"
 lang: "en"
 topics: "SAN or NAS shared storage: which is simpler for a failover cluster?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -17,7 +17,7 @@ schemaType: "TechArticle"
 ###  SAN shared storage or NAS iSCSI shared storage for a failover cluster {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![SAN shared storage or NAS iSCSI shared storage for a failover cluster](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![SAN shared storage or NAS iSCSI shared storage for a failover cluster](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Several elements make this architecture complex to implement:
@@ -31,7 +31,7 @@ Several elements make this architecture complex to implement:
 ###  NAS SMB shared storage or NAS NFS shared storage for a failover cluster {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![NAS SMB shared storage or NAS NFS shared storage for a failover cluster](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![NAS SMB shared storage or NAS NFS shared storage for a failover cluster](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Several elements make this architecture simple to implement:
@@ -45,7 +45,7 @@ Several elements make this architecture simple to implement:
 ###  Real-time replication and failover with Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Real-time replication and failover with SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Real-time replication and failover with SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit does not have these issues. With SafeKit, replication and failover do not require shared storage.

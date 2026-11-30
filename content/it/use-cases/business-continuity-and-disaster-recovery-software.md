@@ -7,7 +7,7 @@ lang: "it"
 topics: "Software per la continuità aziendale e il disaster recovery"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### Motivi per scegliere il software SafeKit per la continuità aziendale e il disaster recovery {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![Software semplice per la continuità aziendale e il disaster recovery con SafeKit](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![Software semplice per la continuità aziendale e il disaster recovery con SafeKit](/images/en/remote-datacenters.png "w:300")
 
 
 La configurazione è la stessa sia che si distribuisca un cluster SafeKit in una sala server o in due sale server remote. L’unico requisito è una LAN estesa o una VLAN estesa tra i siti remoti.

@@ -7,7 +7,7 @@ lang: "ar"
 topics: "دليل التثبيت السريع Nedap عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Nedap, تثبيت حل SafeKit/Nedap على Windows (nedap.safe), تكوين حل SafeKit/Nedap خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 

@@ -7,7 +7,7 @@ lang: "de"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
  
 
 
-![Warnung](/wp-content/uploads/2022/07/warning-small.png)
+![Warnung](/images/en/warning-small.png)
 
 
 Dieses KB von Milestone erläutert das Verfahren: [So aktualisieren Sie einen XProtect Management Server, wenn ein vollständiger Safekit-Cluster konfiguriert ist](<https://support.milestonesys.com/article/upgrade-XProtect-MS-when-full-Evidian-Safekit-cluster-is-configured-howto>).

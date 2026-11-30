@@ -24,7 +24,7 @@
 ℹ️ Per proteggere la console web, consultare 🛠️ [11. Protezione del servizio web SafeKit](/it/resources/safekit-user-guide-82/#https) nella Guida per l’utente.
 
 
-![Console web SafeKit per il cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Console web SafeKit per il cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. Configurare gli indirizzi dei nodi {#2-configure-node-addresses}
@@ -41,7 +41,7 @@
 ℹ️ Fare clic su `Advanced configuration` per visualizzare il file `cluster.xml`. La console compila questo file e lo distribuisce su entrambi i nodi.
 
 
-![Indirizzi dei nodi per il cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Indirizzi dei nodi per il cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. Seleziona un modulo {#3-select-a-module}
@@ -54,7 +54,7 @@
 ℹ️ Se durante l’installazione è stato aggiunto un file modulo `xxx.safe`, la console lo cerca nella directory `Application_Modules/generic/` sul `node1`.
 
 
-![Scegli il modulo per {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Scegli il modulo per {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configurare il modulo {#4-configure-the-module}
@@ -79,7 +79,7 @@
 ℹ️ Quando si applica la configurazione, SafeKit imposta il tipo di avvio del servizio Windows su `Manual`. I servizi si avviano con il modulo, non all’avvio del sistema. SafeKit impedisce inoltre l’avvio di questi servizi all’avvio del sistema su Linux.
 
 
-![Impostazioni del modulo per l’ {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/wp-content/uploads/2025/05/36-module-farm-config-edit-1.jpg)
+![Impostazioni del modulo per l’ {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span>](/images/en/36-module-farm-config-edit-1.jpg)
 
 
 ### 5. Modifica gli script (facoltativo) {#5-edit-scripts-optional}
@@ -91,7 +91,7 @@
   * Lo script `start_both.ps1` controlla anche ogni servizio. Arresta il modulo se un servizio non si avvia.
 
 
-![Riavvia gli script per il modulo {{ .Get "app" }}](/wp-content/uploads/2025/05/35-module-iis-edit-script-1.png)
+![Riavvia gli script per il modulo {{ .Get "app" }}](/images/en/35-module-iis-edit-script-1.png)
 
 
 ### 6. Crittografia della comunicazione (opzionale) {#6-communication-encryption-optional}
@@ -99,7 +99,7 @@
   * Mantenere la crittografia della comunicazione abilitata tra i nodi.
 
 
-![Crittografia della comunicazione per il modulo {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Crittografia della comunicazione per il modulo {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Salva e applica {#7-save-and-apply}
@@ -107,7 +107,7 @@
   * Fare clic su `Save and apply` per distribuire la configurazione e gli script su entrambi i nodi.
 
 
-![Distribuzione della configurazione per il modulo {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Distribuzione della configurazione per il modulo {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. Controllare il risultato della configurazione {#8-check-the-configuration-result}
@@ -116,7 +116,7 @@
   * Se un nodo mostra ❌ `Failure`, espandere il suo pannello ▼ e leggere i messaggi. Utilizzare SafeKit AI 🤖 se si necessita di aiuto.
 
 
-![Risultato della configurazione per il modulo {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Risultato della configurazione per il modulo {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Avviare il cluster <span class="notranslate farm-term" translate="no">farm</span> sul nodo 1 e sul nodo 2 {#9-start-the-farm-cluster-on-node-1-and-node-2}
@@ -124,31 +124,31 @@
   * Aprite il menu ⋯ e selezionate `Start` su entrambi i nodi, come mostrato nell’immagine.
 
 
-![Avviare il cluster {{ .Get "app" }} su entrambi i nodi](/wp-content/uploads/2024/03/11-monitoring-farm-stop-stop-start.png)
+![Avviare il cluster {{ .Get "app" }} su entrambi i nodi](/images/en/11-monitoring-farm-stop-stop-start.png)
 
 
 ### 10. Attendere che entrambi i nodi siano `UP` (verdi) {#10-wait-until-both-nodes-are-up-green}
 
 <p>Entrambi i nodi devono raggiungere lo stato <code>UP</code> (verde). Ciò significa che lo script <code>start_both</code> è stato eseguito su entrambi i nodi.</p>
 
-<p> ⚠️ Se un nodo non raggiunge <code>UP</code> (verde), o se l’applicazione non si avvia, controllare il suo log del modulo <a href="/wp-content/uploads/2024/03/37-module-log-farm-script.png">🖼️</a>. </p>
+<p> ⚠️ Se un nodo non raggiunge <code>UP</code> (verde), o se l’applicazione non si avvia, controllare il suo log del modulo <a href="/images/en/37-module-log-farm-script.png">🖼️</a>. </p>
 
   * Fare clic sull’icona 🔍 per `node1` o `node2` per aprire il registro del modulo. Cercare errori, ad esempio un controllo che ha arrestato il modulo.
   * Nel log, fare clic su `start_both`. L’output dello script viene visualizzato a destra. Controllare la presenza di errori di avvio del servizio.
   * Usa SafeKit AI 🤖 per ricevere assistenza con i messaggi di log.
 
 
-ℹ️ Utilizza la 🕒 **[cronologia 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** per comprendere la sequenza degli eventi nel cluster.
+ℹ️ Utilizza la 🕒 **[cronologia 🖼️](/images/en/safekit-console-timeline.png)** per comprendere la sequenza degli eventi nel cluster.
 
 
-![Entrambi i nodi del cluster {{ .Get "app" }} sono in esecuzione](/wp-content/uploads/2024/03/15-monitoring-up-up.png)
+![Entrambi i nodi del cluster {{ .Get "app" }} sono in esecuzione](/images/en/15-monitoring-up-up.png)
 
 
 ### 11. Test {#11-testing}
 
 SafeKit include un test mosaico integrato. Vedere [Test dell’indirizzo IP virtuale di bilanciamento del carico in un cluster farm SafeKit](/it/best-practises/test-load-balancing-vip-farm/).
 
-![Testare l’indirizzo IP virtuale {{ .Get "app" }} con il mosaico](/wp-content/uploads/2024/03/appli-19.png)
+![Testare l’indirizzo IP virtuale {{ .Get "app" }} con il mosaico](/images/en/appli-19-2024.png)
 
 ℹ️ Per maggiori dettagli e video, consulta la [formazione online SafeKit](/it/resources/safekit-on-line-training/).
 
@@ -161,4 +161,4 @@ SafeKit include un test mosaico integrato. Vedere [Test dell’indirizzo IP virt
 ℹ️ Per maggiori informazioni, consultare [il supporto SafeKit](/it/resources/safekit-support/).
 
 
-![Supporto per gli snapshot per il cluster {{ .Get "app" }}](/wp-content/uploads/2026/09/32-snapshots-network-load-balancing-cluster.png)
+![Supporto per gli snapshot per il cluster {{ .Get "app" }}](/images/en/32-snapshots-network-load-balancing-cluster.png)

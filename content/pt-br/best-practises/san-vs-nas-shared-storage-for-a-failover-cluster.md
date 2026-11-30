@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Armazenamento compartilhado SAN ou NAS: qual é o mais simples para um cluster de failover?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  Armazenamento compartilhado SAN ou armazenamento compartilhado iSCSI NAS para um cluster de failover {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![Armazenamento compartilhado SAN ou armazenamento compartilhado iSCSI NAS para um cluster de failover](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![Armazenamento compartilhado SAN ou armazenamento compartilhado iSCSI NAS para um cluster de failover](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Vários elementos tornam essa arquitetura complexa de implementar:
@@ -32,7 +32,7 @@ Vários elementos tornam essa arquitetura complexa de implementar:
 ###  Armazenamento compartilhado NAS SMB ou armazenamento compartilhado NAS NFS para um cluster de failover {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![Armazenamento compartilhado NAS SMB ou armazenamento compartilhado NAS NFS para um cluster de failover](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![Armazenamento compartilhado NAS SMB ou armazenamento compartilhado NAS NFS para um cluster de failover](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Vários elementos tornam essa arquitetura simples de implementar:
@@ -46,7 +46,7 @@ Vários elementos tornam essa arquitetura simples de implementar:
 ###  Replicação e failover em tempo real com Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Replicação e failover em tempo real com SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Replicação e failover em tempo real com SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit não tem esses problemas. Com SafeKit, a replicação e failover não exigem armazenamento compartilhado.

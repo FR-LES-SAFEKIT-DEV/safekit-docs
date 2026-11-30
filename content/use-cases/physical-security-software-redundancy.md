@@ -6,13 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "SafeKit brings two solutions for redundancy and high availability of a physical security software"
 hashpart: "safekit-security-solutions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 ---
 
 # High availability for physical security software {#high-availability-for-physical-security-software}
 
-![High Availability and Redundancy for Physical Security Software](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![High Availability and Redundancy for Physical Security Software](/images/en/safekit-eacs-512-512.jpg)
 
 
 {{%  insert-safekit-security-solutions-en app="physical security"  %}}

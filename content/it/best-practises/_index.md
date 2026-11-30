@@ -7,7 +7,7 @@ lang: "it"
 topics: "Best practice per il clustering SafeKit: architettura HA replica e ridondanza, Architettura e modelli di progettazione, Alta disponibilità e disaster recovery, Strategie di replica, Clustering e failover, Archiviazione e infrastruttura, Implementazione e migrazione"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "CollectionPage"
 ---
 

@@ -28,7 +28,7 @@
 ℹ️ لتأمين وحدة التحكم بالويب، راجع 🛠️ [11. تأمين خدمة الويب SafeKit](/ar/resources/safekit-user-guide-82/#https) في دليل المستخدم.
 
 
-![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![ابدأ تشغيل وحدة تحكم الويب SafeKit لتهيئة مجموعة {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. تكوين عناوين العقد {#2-configure-node-addresses}
@@ -44,7 +44,7 @@
 ℹ️ إذا نقرت على `Advanced configuration`، فسيتم عرض ملف `cluster.xml`. يتم ملء هذا الملف تلقائيًا بواسطة وحدة التحكم ونشره على العُقد.
 
 
-![أدخل عُقد مجموعة {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![أدخل عُقد مجموعة {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. حدد وحدة نمطية {#3-select-a-module}
@@ -57,13 +57,13 @@
 ℹ️ تبحث وحدة التحكم عن `xxx.safe` في دليل `Application_Modules/generic/` على عقدة الاتصال (`node1`) إذا قمت بوضع وحدة هناك أثناء التثبيت.
 
 
-![اختر وحدة {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![اختر وحدة {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. تكوين الوحدة {#4-configure-the-module}
 
   * في `Module startup at boot`، اختر بدءًا تلقائيًا للوحدة عند الإقلاع دون تأخير.
-  * في `Macros`/`SERVICES`، أدخل أسماء خدمات تطبيقك، بترتيب بدء التشغيل، مفصولة بفواصل. راجع لقطة الشاشة هذه للحصول على مثال مرئي [لخدمات Milestone XProtect 🖼️](/wp-content/uploads/2025/05/milestone-services.png).
+  * في `Macros`/`SERVICES`، أدخل أسماء خدمات تطبيقك، بترتيب بدء التشغيل، مفصولة بفواصل. راجع لقطة الشاشة هذه للحصول على مثال مرئي [لخدمات Milestone XProtect 🖼️](/images/en/milestone-services.png).
   * في `Heartbeat networks`، يجب أن يكون لديك شبكة نبضة heartbeat واحدة يتم عليها النسخ المتماثل. إذا أضفت شبكة خاصة في الخطوة 2، يمكنك تكوين نبضات heartbeat، مع تدفق النسخ المتماثل على الشبكة الخاصة.
   * في `Virtual IP addresses`، أدخل عنوان IP ظاهري. عنوان IP الظاهري هو عنوان IP قياسي في نفس شبكة IP (نفس الشبكة الفرعية) مثل عناوين IP لكلتا العقدتين.  
 يجب تكوين عملاء التطبيق باستخدام عنوان IP الظاهري (أو اسم DNS المرتبط بعنوان IP الظاهري).  
@@ -71,7 +71,7 @@
   * في `Replicated directories`، اضبط مسارات الدلائل المراد تكرارها. تحقق من وجودها على كلا العقدتين واحتوائها على بيانات التطبيق.  
 تُعدّ عملية تكرار البيانات والسجلات ضرورية لقاعدة البيانات.  
 يمكنك إنشاء أدلة مكررة إضافية حسب الحاجة.  
-راجع لقطة الشاشة هذه للحصول على مثال مرئي [لنسخ Milestone XProtect SQL 🖼️](/wp-content/uploads/2025/05/milestone-replication.png).
+راجع لقطة الشاشة هذه للحصول على مثال مرئي [لنسخ Milestone XProtect SQL 🖼️](/images/en/milestone-replication.png).
   * في `Checkers`، يمكنك تكوين أدوات الفحص إذا لزم الأمر، مثل مراقبة العمليات، وأدوات الفحص المخصصة، وأدوات فحص بروتوكول التحكم بالإرسال (TCP)، وأدوات فحص اختبار الاتصال (ping)، أو أدوات فحص انقسام الدماغ.  
 على سبيل المثال، إذا تم عرض اسم عملية في `Monitored processes/services`، فسيتم مراقبتها مع إجراء إعادة تشغيل في حالة الفشل. سيؤدي تكوين اسم عملية خاطئ إلى توقف الوحدة مباشرة بعد بدء تشغيلها.
 
@@ -88,7 +88,7 @@
 ℹ️ عند تطبيق تكوين SafeKit، يتم تعيين `startup type` الخدمات تلقائيًا إلى `Manual` في خدمات Windows. وهذا يضمن عدم بدء تشغيل الخدمات تلقائيًا عند إقلاع النظام، بل يتم تشغيلها فقط عند بدء تشغيل الوحدة النمطية نفسها.
 
 
-![أدخل إعدادات وحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![أدخل إعدادات وحدة {{ .Get "app" }}](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. تعديل البرامج النصية (اختياري) {#5-edit-scripts-optional}
@@ -99,7 +99,7 @@
   * بالإضافة إلى ذلك، يتحقق الملف `start_prim.ps1` من بدء تشغيل كل خدمة ويوقف الوحدة النمطية إذا فشلت أي خدمة في البدء بشكل صحيح.
 
 
-![أدخل إعدادات وحدة {{ .Get "app" }}](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![أدخل إعدادات وحدة {{ .Get "app" }}](/images/en/28-module-edit-script.png)
 
 
 ### 6. تشفير الاتصالات (اختياري) {#6-communication-encryption-optional}
@@ -107,7 +107,7 @@
   * الحفاظ على تشفير الاتصال بين العُقد.
 
 
-![تشفير الاتصالات لوحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![تشفير الاتصالات لوحدة {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. حفظ وتطبيق {#7-save-and-apply}
@@ -115,7 +115,7 @@
   * انقر على `Save and apply` لحفظ التكوين والبرامج النصية على كلتا العقدتين.
 
 
-![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![حفظ وتطبيق تكوين وحدة {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. التحقق من نجاح التهيئة {#8-verify-successful-configuration}
@@ -124,7 +124,7 @@
   * إذا ظهرت رسالة `Failure` في التكوين ❌ على إحدى العُقد، فافتح القائمة المنسدلة ▼ لتلك العقدة وراجع الرسائل. لاحظ أنه يمكنك استخدام SafeKit AI 🤖 للمساعدة.
 
 
-![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![التحقق من نجاح تكوين وحدة {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. ابدأ تشغيل العقدة ببيانات محدثة {#9-start-the-node-with-up-to-date-data}
@@ -141,7 +141,7 @@
 ⚠️ استخدم `Start` لبدء التشغيل اللاحق: يحتفظ SafeKit بأحدث خادم. استخدم `As primary` فقط لبدء التشغيل الأول أو أثناء العمليات الاستثنائية.
 
 
-![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![ابدأ بعقدة {{ .Get "app" }} الأساسية التي تحتوي على أحدث البيانات](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. انتظر حتى يتم الانتقال إلى ALONE (باللون الأخضر) {#10-wait-for-the-transition-to-alone-green}
@@ -149,24 +149,24 @@
   * يجب أن تصل العقدة 1 إلى حالة ALONE (خضراء)، مما يعني تعيين عنوان IP الظاهري وتنفيذ البرنامج النصي `start_prim` على العقدة 1.
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) أو إذا لم يتم بدء تشغيل التطبيق، فحلل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) الخاص بالعقدة 1.
+⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) أو إذا لم يتم بدء تشغيل التطبيق، فحلل السبب باستخدام [سجل الوحدة 🖼️](/images/en/24-module-log-script.png) الخاص بالعقدة 1.
 
   * انقر فوق أيقونة **سجل** `node1` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: يتم عرض رسائل إخراج البرنامج النصي على اليمين، ويمكنك اكتشاف الأخطاء، على سبيل المثال إذا لم تبدأ الخدمة بشكل صحيح.
   * استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-⚠️ إذا كانت حالة المجموعة `WAIT (red) not uptodate, STOP (red) not uptodate`، فتوقف عن عقدة WAIT [وأجبر بدء تشغيلها كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ إذا كانت حالة المجموعة `WAIT (red) not uptodate, STOP (red) not uptodate`، فتوقف عن عقدة WAIT [وأجبر بدء تشغيلها كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![تبدأ عقدة {{ .Get "app" }} الأولى كعقدة أساسية وتصبح ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. في سطح مكتب العقدة 1، أوقف ثم سجل على عنوان IP الظاهري، وطبق قاعدة معارف Milestone وأعد تشغيل خادم إدارة Milestone {#11-in-the-desktop-of-node-1-stop-then-register-on-the-virtual-ip-address-apply-the-milestone-kb-and-restart-the-milestone-management-server}
 
 على العقدة 1، نفّذ الخطوات التالية باستخدام القائمة الموضحة في الصورة:
 
-  * استخدم قائمة **ALONE** في وحدة تحكم SafeKit لتعطيل **أدوات الفحص** **ومراقبة العمليات/الخدمات** لمنع الكشف الخاطئ عند إيقاف خدمة خادم الإدارة ([إيقاف مؤقت لأداة الفحص 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)).
+  * استخدم قائمة **ALONE** في وحدة تحكم SafeKit لتعطيل **أدوات الفحص** **ومراقبة العمليات/الخدمات** لمنع الكشف الخاطئ عند إيقاف خدمة خادم الإدارة ([إيقاف مؤقت لأداة الفحص 🖼️](/images/en/safekit-disable-checkers.png)).
   * انقر بزر الماوس الأيمن على أيقونة **خادم إدارة Milestone** في شريط المهام.
   * انقر **فوق إيقاف خدمة خادم الإدارة**.
   * ثم اختر **Server Configurator " ...** وقم بتسجيل عنوان IP الظاهري.
@@ -186,13 +186,13 @@
     * `</ClusterLocalWebserverUri>`
     * لمزيد من المعلومات، راجع **[مقالة قاعدة المعارف هذه Milestone](https://milestonesys.my.site.com/developer/s/article/Management-Client-and-Smart-Client-are-not-functioning-properly-after-node-switch-in-a-clustered-Management-Server-setup)**.
   * انقر فوق **بدء خدمة خادم الإدارة**.
-  * استخدم قائمة **ALONE** في وحدة تحكم SafeKit لتمكين **أدوات الفحص** **ومراقبة العمليات/الخدمات** ([قم بتمكين أداة الفحص 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)).
+  * استخدم قائمة **ALONE** في وحدة تحكم SafeKit لتمكين **أدوات الفحص** **ومراقبة العمليات/الخدمات** ([قم بتمكين أداة الفحص 🖼️](/images/en/safekit-disable-checkers.png)).
 
 
 ℹ️ يسجل هذا الإجراء خادم إدارة العقدة 1 في قاعدة بيانات SQL (التي تعمل على العقدة 1) من خلال اتصال بالعنوان الافتراضي.
 
 
-![تسجيل خادم الإدارة في Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![تسجيل خادم الإدارة في Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 12. في سطح مكتب العقدة 2، سجّل خادم الإدارة على عنوان IP الظاهري {#12-in-the-desktop-of-node-2-register-the-management-server-on-the-virtual-ip-address}
@@ -225,12 +225,12 @@
 ℹ️ يسجل هذا الإجراء خادم إدارة العقدة 2 في قاعدة بيانات SQL (التي تعمل على العقدة 1) من خلال اتصال بالعنوان الافتراضي.
 
 
-![تسجيل خادم الإدارة في Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![تسجيل خادم الإدارة في Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 13. حل مشكلة مصادقة Windows عند تجاوز الفشل {#role}
 
-عند بدء تشغيل Management Client Milestone XProtect، يجب عليك المصادقة باستخدام إحدى الطرق التالية. اعتمادًا على اختيارك، يلزم اتخاذ خطوات محددة لضمان عمل تسجيل الدخول بعد تجاوز الفشل SafeKit. راجع [لقطة شاشة تسجيل الدخول 🖼️](/wp-content/uploads/2022/07/milestone-management-server-connect.png).
+عند بدء تشغيل Management Client Milestone XProtect، يجب عليك المصادقة باستخدام إحدى الطرق التالية. اعتمادًا على اختيارك، يلزم اتخاذ خطوات محددة لضمان عمل تسجيل الدخول بعد تجاوز الفشل SafeKit. راجع [لقطة شاشة تسجيل الدخول 🖼️](/images/en/milestone-management-server-connect.png).
 
 #### مصادقة Windows باستخدام Active Directory (AD) {#windows-authentication-with-active-directory-ad}
 
@@ -255,7 +255,7 @@
 بالنسبة لـ "المصادقة الأساسية"، يتم تخزين بيانات اعتماد المستخدم مباشرة في قاعدة بيانات SQL. ونظرًا لأن SafeKit ينسخ قاعدة بيانات SQL إلى العقدة الثانوية في الوقت الفعلي، فإن هؤلاء المستخدمين يكونون متاحين دائمًا فور حدوث تجاوز الفشل.
 
 
-![تعيين الأدوار في Management Client Milestone](/wp-content/uploads/2022/07/milestone-management-server-roles.png)
+![تعيين الأدوار في Management Client Milestone](/images/en/milestone-management-server-roles.png)
 
 
 ### 14. ابدأ العقدة 2 {#14-start-node-2}
@@ -268,10 +268,10 @@
 
   * تظل العقدة 2 في الحالة SECOND (البرتقالية) أثناء إعادة مزامنة الدلائل المكررة (النسخ من العقدة 1 إلى العقدة 2).
   * قد يستغرق هذا بعض الوقت اعتمادًا على حجم الملفات التي ستتم إعادة مزامنتها في الدلائل المكررة وعرض النطاق الترددي للشبكة.
-  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
+  * لمعرفة تقدم عملية النسخ، راجع [سجل الوحدة 🖼️](/images/en/27-module-log-reintegration.png) [وموارد النسخ المتماثل 🖼️](/images/en/26-replication-resources-reintegration.png) للعقدة 2. استخدم SafeKit AI 🤖 للمساعدة في رسائل السجل.
 
 
-![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![ابدأ تشغيل عقدة {{ .Get "app" }} 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 15. التحقق من أن المجموعة تعمل {#15-verify-that-the-cluster-is-operational}
@@ -287,7 +287,7 @@
   * يجب تكوين المكونات التي هي عملاء لخدمات {{ .Get "app" }} باستخدام عنوان IP الظاهري. يمكن إجراء التكوين باستخدام اسم DNS (إذا تم إنشاء اسم DNS وربطه بعنوان IP الظاهري).
 
 
-![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![عقدة {{ .Get "app" }} 2 هي SECOND (الخضراء)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 16. الاختبار {#16-testing}
@@ -297,7 +297,7 @@
   * باستخدام وحدة تحكم إدارة Microsoft (MMC) على Windows أو باستخدام أسطر الأوامر على Linux، تحقق من تجاوز الفشل لخدمات {{ .Get "app" }} (توقفت على العقدة 1 في البرنامج النصي `stop_prim` وبدأت على العقدة 2 في البرنامج النصي `start_prim`).
 
 
-⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل التطبيق، فحلل السبب باستخدام [سجل الوحدة 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) للعقدة 2.
+⚠️ إذا لم يتم الوصول إلى ALONE (أخضر) على node2 أو إذا لم يتم بدء تشغيل التطبيق، فحلل السبب باستخدام [سجل الوحدة 🖼️](/images/en/38-module-log-script-second.png) للعقدة 2.
 
   * انقر فوق أيقونة **سجل** `node2` 🔍 لفتح سجل الوحدة والبحث عن رسائل الخطأ مثل اكتشاف المدقق لخطأ وإيقاف الوحدة.
   * انقر على `start_prim` في السجل: يتم عرض رسائل إخراج البرنامج النصي على اليمين، ويمكنك اكتشاف الأخطاء، على سبيل المثال إذا لم تبدأ الخدمة بشكل صحيح.
@@ -307,15 +307,15 @@
 ⚠️
 
   * إذا كان كل شيء على ما يرام، فابدأ تشغيل node1 ثم تقوم Node1 بإعادة مزامنة الدلائل المكررة من node2.
-  * إذا حدث خطأ ما، أوقف node2 [وأجبر node1 على البدء كعقدة أساسية 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png). ثم تتم إعادة تشغيل Node1 بالبيانات المحلية التي كانت سليمة عند إيقافها.
+  * إذا حدث خطأ ما، أوقف node2 [وأجبر node1 على البدء كعقدة أساسية 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png). ثم تتم إعادة تشغيل Node1 بالبيانات المحلية التي كانت سليمة عند إيقافها.
 
 
-ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
+ℹ️ لاحظ أن لديك 🕒 **[جدولًا زمنيًا 🖼️](/images/en/safekit-console-timeline.png)** يمكن أن يكون مفيدًا لفهم ما يحدث في المجموعة.
 
 ℹ️ يمكنك العثور على مزيد من التفاصيل، بالإضافة إلى مقاطع الفيديو، في [التدريب عبر الإنترنت SafeKit](/ar/resources/safekit-on-line-training/).
 
 
-![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![إيقاف وحدة {{ .Get "app" }} على خادم PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 17. الدعم {#17-support}
@@ -326,6 +326,6 @@
 ℹ️ [مزيد من المعلومات حول الدعم هنا](/ar/resources/safekit-support/).
 
 
-![التقط SafeKit snapshots لمجموعة {{ .Get "app" }} للحصول على الدعم](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![التقط SafeKit snapshots لمجموعة {{ .Get "app" }} للحصول على الدعم](/images/en/30-snapshots-mirror.png)
 
 

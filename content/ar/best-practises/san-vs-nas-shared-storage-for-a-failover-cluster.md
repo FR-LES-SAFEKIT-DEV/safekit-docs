@@ -7,7 +7,7 @@ lang: "ar"
 topics: "التخزين المشترك من نوع SAN أو NAS: أيهما أبسط لمجموعة تجاوز الفشل؟"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  تخزين SAN مشترك أو تخزين NAS iSCSI مشترك لمجموعة تجاوز الفشل {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![تخزين SAN مشترك أو تخزين NAS iSCSI مشترك لمجموعة تجاوز الفشل](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![تخزين SAN مشترك أو تخزين NAS iSCSI مشترك لمجموعة تجاوز الفشل](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 هناك عدة عناصر تجعل هذه البنية معقدة التنفيذ:
@@ -32,7 +32,7 @@ schemaType: "TechArticle"
 ###  وحدة تخزين مشتركة من نوع NAS SMB أو وحدة تخزين مشتركة من نوع NAS NFS لمجموعة تجاوز الفشل {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![وحدة تخزين مشتركة من نوع NAS SMB أو وحدة تخزين مشتركة من نوع NAS NFS لمجموعة تجاوز الفشل](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![وحدة تخزين مشتركة من نوع NAS SMB أو وحدة تخزين مشتركة من نوع NAS NFS لمجموعة تجاوز الفشل](/images/en/nas-shared-storage-1.png "w:200")
 
 
 هناك عدة عناصر تجعل هذه البنية سهلة التنفيذ:
@@ -46,7 +46,7 @@ schemaType: "TechArticle"
 ###  النسخ المتماثل في الوقت الفعلي وتجاوز الفشل باستخدام Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![النسخ المتماثل في الوقت الفعلي وتجاوز الأعطال باستخدام SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![النسخ المتماثل في الوقت الفعلي وتجاوز الأعطال باستخدام SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 لا يواجه SafeKit هذه المشكلات. فمع SafeKit، لا يتطلب النسخ المتماثل وتجاوز الفشل مساحة تخزين مشتركة.

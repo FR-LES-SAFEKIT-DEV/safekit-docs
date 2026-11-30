@@ -7,7 +7,7 @@ lang: "ar"
 topics: "تقنيات تكرار البيانات على مستوى قاعدة البيانات، أو مستوى القرص، أو مستوى الملف؟, جداول مقارنة بين تقنيات تكرار البيانات"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 44 expressions"
-image: "/wp-content/uploads/2023/03/data-replication-techniques.png"
+image: "/images/en/data-replication-techniques.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 تقارن هذه المقالة إيجابيات وسلبيات تقنيات تكرار البيانات على مستوى قاعدة البيانات ومستوى القرص ومستوى الملف في مجموعات التوافر العالي. وتنظر في ثلاثة معايير: تجاوز الفشل، الاسترجاع (failback)، وبساطة التنفيذ.
 
 
-![تقنيات تكرار البيانات](/wp-content/uploads/2023/03/data-replication-techniques.png "w:128")
+![تقنيات تكرار البيانات](/images/en/data-replication-techniques.png "w:128")
 
 
 توضح جداول المقارنة أدناه بالتفصيل تقنيات تكرار البيانات التي ينفذها SafeKit، وهو منتج برمجي عالي التوافر.

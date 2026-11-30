@@ -9,7 +9,7 @@
 
 O servidor 1 (PRIM) executa a aplicação. Os clientes ligam-se a um [endereço IP virtual](/best-practises/how-a-virtual-ip-address-works/). O SafeKit replica em tempo real, através da rede, as alterações feitas nos ficheiros.
 
-![Replicação de ficheiros ao nível do byte para {{ $app }} num cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicação de ficheiros ao nível do byte para {{ $app }} num cluster mirror SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 A replicação é [síncrona](/best-practises/synchronous-replication-vs-asynchronous-replication/). Ao contrário da replicação assíncrona, nenhum dado se perde se um servidor falhar.
 
@@ -21,7 +21,7 @@ Quando o servidor 1 falha, o servidor 2 assume. O SafeKit transfere o endereço 
 
 No servidor 2, a aplicação encontra atualizados os ficheiros replicados pelo SafeKit. A aplicação continua em execução no servidor 2. Modifica os seus ficheiros localmente, e essas alterações deixam de ser replicadas para o servidor 1.
 
-![Failover da aplicação num cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover da aplicação num cluster mirror SafeKit](/images/en/safekit-stop-alone-300.png "w:300")
 
 O tempo de failover é o tempo de deteção da falha (30 segundos por predefinição) mais o tempo de arranque da aplicação.
 
@@ -31,7 +31,7 @@ Para o failback, corrige o problema no servidor 1 e reinicia-o.
 
 O SafeKit ressincroniza os ficheiros automaticamente. Atualiza apenas os ficheiros modificados no servidor 2 enquanto o servidor 1 estava parado.
 
-![Failback num cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback num cluster mirror SafeKit](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 O failback não perturba a aplicação, que continua em execução no servidor 2.
 
@@ -39,13 +39,13 @@ O failback não perturba a aplicação, que continua em execução no servidor 2
 
 Após a ressincronização, os ficheiros voltam ao modo espelho, como na etapa 1. O cluster volta a ter alta disponibilidade: a aplicação é executada no servidor 2, e o SafeKit replica as alterações dos ficheiros para o servidor 1.
 
-![Regresso ao funcionamento normal num cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Regresso ao funcionamento normal num cluster mirror SafeKit](/images/en/safekit-second-prim-300.png "w:300")
 
 Para executar de novo a aplicação no servidor 1, pode transferi-la manualmente na consola web no momento adequado. Também pode configurar uma transferência automática.
 
 ### Como configurar um cluster mirror SafeKit? {#safekit-mirror-cluster-configure}
 
-![Consola web do SafeKit: configuração de um cluster mirror, com redes de heartbeat, endereço IP virtual e replicação de pastas em tempo real](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Consola web do SafeKit: configuração de um cluster mirror, com redes de heartbeat, endereço IP virtual e replicação de pastas em tempo real](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 A **consola web do SafeKit** simplifica a configuração da alta disponibilidade. Em poucos passos, configura um **cluster mirror SafeKit**:
 
@@ -59,7 +59,7 @@ O cluster SafeKit inclui um checker de split-brain. Este resolve os problemas de
 
 ### Como monitorizar um cluster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
 
-![Consola web do SafeKit: monitorização de um cluster mirror de 2 nós, com os estados PRIM e SECOND e a replicação em tempo real ativa](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![Consola web do SafeKit: monitorização de um cluster mirror de 2 nós, com os estados PRIM e SECOND e a replicação em tempo real ativa](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 A **consola web do SafeKit** oferece uma visão única da sua infraestrutura de alta disponibilidade. Os administradores podem monitorizar o **estado** do cluster e acompanhar a sincronização dos dados em tempo real.
 

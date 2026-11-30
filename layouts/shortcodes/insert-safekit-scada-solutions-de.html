@@ -12,7 +12,7 @@
 Bei dieser Art von Lösung werden nur Anwendungsdaten repliziert. Und nur die Anwendung wird im Fehlerfall neu gestartet.
 
 
-![Redundanz auf Anwendungsebene für eine {{ .Get "app" }}-Software](/wp-content/uploads/2023/02/application-ha-4.png "w:168")
+![Redundanz auf Anwendungsebene für eine {{ .Get "app" }}-Software](/images/en/application-ha-4.png "w:168")
 
 
 Bei dieser Lösung müssen Neustartskripte geschrieben werden, um die Anwendung neu zu starten. Diese Lösung ist plattformunabhängig und funktioniert mit Anwendungen in physischen Maschinen, virtuellen Maschinen und in der Cloud. Jeder Hypervisor wird unterstützt (VMware, Hyper-V usw.).
@@ -25,7 +25,7 @@ Bei dieser Lösung müssen Neustartskripte geschrieben werden, um die Anwendung 
 Bei dieser Art von Lösung wird die {{ .Get "app" }}-Software in einer virtuellen Maschine untergebracht. Die gesamte virtuelle Maschine (VM) wird repliziert und neu gestartet (Anwendung + Betriebssystem).
 
 
-![Redundanz auf der Ebene der virtuellen Maschine für eine {{ .Get "app" }}-Software](/wp-content/uploads/2023/02/vm-ha-4.png "w:186")
+![Redundanz auf der Ebene der virtuellen Maschine für eine {{ .Get "app" }}-Software](/images/en/vm-ha-4.png "w:186")
 
 
 Der Vorteil dieser Lösung besteht darin, dass keine Neustartskripte pro Anwendung geschrieben werden müssen. Diese Lösung ist generisch für jede {{ .Get "app" }}-Software. Sie funktioniert mit Windows/Hyper-V und Linux/KVM, aber nicht mit VMware. Dies ist eine Aktiv/Aktiv-Lösung mit mehreren virtuellen Maschinen, die zwischen zwei Knoten repliziert und neu gestartet werden.

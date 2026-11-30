@@ -7,7 +7,7 @@ lang: "de"
 topics: "SAN- oder NAS-Gemeinsamspeicher: Was ist für einen Failover-Cluster einfacher?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/03/raw-disk-shared-storage.png"
+image: "/images/en/raw-disk-shared-storage.png"
 schemaType: "TechArticle"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "TechArticle"
 ###  SAN Shared-Storage oder NAS-iSCSI-Shared-Storage für einen Failover-Cluster {#san-shared-storage-or-nas-iscsi-shared-storage-for-a-failover-cluster}
 
 
-![SAN Shared-Storage oder NAS-iSCSI-Shared-Storage für einen Failover-Cluster](/wp-content/uploads/2023/03/raw-disk-shared-storage.png "w:200")
+![SAN Shared-Storage oder NAS-iSCSI-Shared-Storage für einen Failover-Cluster](/images/en/raw-disk-shared-storage.png "w:200")
 
 
 Mehrere Elemente machen diese Architektur komplex in der Umsetzung:
@@ -32,7 +32,7 @@ Mehrere Elemente machen diese Architektur komplex in der Umsetzung:
 ###  NAS-SMB-Freigabespeicher oder NAS-NFS-Freigabespeicher für einen Failover-Cluster {#nas-smb-shared-storage-or-nas-nfs-shared-storage-for-a-failover-cluster}
 
 
-![NAS-SMB-Freigabespeicher oder NAS-NFS-Freigabespeicher für einen Failover-Cluster](/wp-content/uploads/2023/03/nas-shared-storage-1.png "w:200")
+![NAS-SMB-Freigabespeicher oder NAS-NFS-Freigabespeicher für einen Failover-Cluster](/images/en/nas-shared-storage-1.png "w:200")
 
 
 Mehrere Elemente vereinfachen die Implementierung dieser Architektur:
@@ -46,7 +46,7 @@ Mehrere Elemente vereinfachen die Implementierung dieser Architektur:
 ###  Echtzeit-Replikation und Failover mit Eviden SafeKit {#real-time-replication-and-failover-with-eviden-safekit}
 
 
-![Echtzeit-Replikation und Failover mit SafeKit](/wp-content/uploads/2023/03/no-shared-storage.png "w:200")
+![Echtzeit-Replikation und Failover mit SafeKit](/images/en/no-shared-storage.png "w:200")
 
 
 SafeKit hat diese Probleme nicht. Mit SafeKit erfordern Replikation und Failover keinen gemeinsam genutzten Speicher.

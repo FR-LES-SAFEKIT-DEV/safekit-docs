@@ -12,7 +12,7 @@
 Dans ce type de solution, seules les données de l’application sont répliquées. Et seule l’application est redémarrée en cas de panne.
 
 
-![Redondance au niveau de l’application pour un logiciel {{ .Get "app" }}](/wp-content/uploads/2023/02/application-ha-4.png "w:168")
+![Redondance au niveau de l’application pour un logiciel {{ .Get "app" }}](/images/en/application-ha-4.png "w:168")
 
 
 Cette solution nécessite une compréhension technique de l’application. Vous devez définir les services à redémarrer, spécifier les dossiers d’application à répliquer et configurer une adresse IP virtuelle pour le basculement. Mais cette solution est indépendante de la plateforme et fonctionne avec des applications à l’intérieur de machines physiques, de machines virtuelles, dans le Cloud. Tout hyperviseur est pris en charge (VMware, Hyper-V ...).
@@ -30,7 +30,7 @@ Cette solution nécessite une compréhension technique de l’application. Vous 
 Dans ce type de solution, le logiciel {{ .Get "app" }} est placé dans une machine virtuelle. La machine virtuelle (VM) complète est répliquée et redémarrée (application + système d’exploitation).
 
 
-![Redondance au niveau de la machine virtuelle pour un logiciel {{ .Get "app" }}](/wp-content/uploads/2023/02/vm-ha-4.png "w:184")
+![Redondance au niveau de la machine virtuelle pour un logiciel {{ .Get "app" }}](/images/en/vm-ha-4.png "w:184")
 
 
 L’avantage de cette solution est qu’elle ne nécessite pas de compréhension technique de l’application ; il suffit de définir l’emplacement des fichiers de la machine virtuelle où l’application est installée. Cette solution est générique pour tout logiciel {{ .Get "app" }}. Cependant, elle ne fonctionne qu’avec Windows/Hyper-V et Linux/KVM, mais pas avec VMware. Il s’agit d’une solution active/active avec plusieurs machines virtuelles répliquées et redémarrées entre deux nœuds.

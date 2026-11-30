@@ -7,7 +7,7 @@ lang: "ja"
 topics: "Milestone XProtect の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Milestone XProtect ソリューションの概要, Windows への SafeKit/Milestone XProtect ソリューションのインストール (milestone.safe), SafeKit/Milestone XProtect ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -53,8 +53,8 @@ schemaType: "TechArticle"
   * SERVICES マクロから削除する：MSSQLServer、Milestone XProtect Management Server、Milestone XProtect Log Server
   * SQL データとログフォルダーのレプリケーションを削除します
   * sqlservr.exe のプロセスチェッカーを削除します
-  * ステップバイステップの構成中に、イベントサーバーを**管理クラスター**の仮想 IP アドレスに[登録します](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>)（または、ダウンロードマネージャーからイベントサーバーをインストールし、インストール中に**管理クラスター**の仮想 IP アドレスを設定します）
-  * Milestone 管理クライアントの[[登録済みサービス]](</wp-content/uploads/2022/07/milestone-url-vip.png>)で、イベントサーバーを**イベントクラスター**の仮想 IP アドレスに設定します。
+  * ステップバイステップの構成中に、イベントサーバーを**管理クラスター**の仮想 IP アドレスに[登録します](</images/en/milestone-management-server-register-2020.png>)（または、ダウンロードマネージャーからイベントサーバーをインストールし、インストール中に**管理クラスター**の仮想 IP アドレスを設定します）
+  * Milestone 管理クライアントの[[登録済みサービス]](</images/en/milestone-url-vip.png>)で、イベントサーバーを**イベントクラスター**の仮想 IP アドレスに設定します。
 
 
 ### ℹ️ レコーダーの冗長性 {#ℹ-recorder-redundancy}

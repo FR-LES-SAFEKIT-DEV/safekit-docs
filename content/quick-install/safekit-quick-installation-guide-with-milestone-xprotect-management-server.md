@@ -6,7 +6,7 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Milestone XProtect, SafeKit High Availability Limitations, Overview of the SafeKit / Milestone XProtect solution, Installation of the SafeKit / Milestone XProtect solution on Windows (milestone.safe), Step by step configuration of the SafeKit / Milestone XProtect solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -52,8 +52,8 @@ And for the Event cluster, at step 4 during the step by step configuration of mi
   * remove from the SERVICES macro: MSSQLServer, Milestone XProtect Management Server, Milestone XProtect Log Server,
   * remove the replication of SQL Data and Log folders,
   * remove the process checker on sqlservr.exe,
-  * during the step-by-step configuration, [register](</wp-content/uploads/2022/07/milestone-management-server-register-2020.png>) the Event server with the virtual IP address of the **Management cluster** (or install the Event server from the Download Manager and set the virtual IP address of the **Management cluster** during the installation),
-  * in the Milestone management client, set the Event Server with the virtual IP address of the **Event cluster** in the [Registered Services](</wp-content/uploads/2022/07/milestone-url-vip.png>).
+  * during the step-by-step configuration, [register](</images/en/milestone-management-server-register-2020.png>) the Event server with the virtual IP address of the **Management cluster** (or install the Event server from the Download Manager and set the virtual IP address of the **Management cluster** during the installation),
+  * in the Milestone management client, set the Event Server with the virtual IP address of the **Event cluster** in the [Registered Services](</images/en/milestone-url-vip.png>).
 
 
 ### ℹ️ Recorder redundancy {#ℹ-recorder-redundancy}

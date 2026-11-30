@@ -7,7 +7,7 @@ lang: "es"
 topics: "Replicación síncrona SafeKit para alta disponibilidad (HA) frente a replicación asíncrona de copias de seguridad para recuperación ante desastres (DR), Índice, HADR síncrono: cero pérdida de datos en redes rápidas (LAN/VLAN), HADR asíncrono: recuperación ante desastres en redes lentas (WAN), Cómo combinar HADR y copias de seguridad para lograr una resiliencia total del sistema, Comparación de las arquitecturas HADR: redes rápidas frente a redes lentas, Guía en vídeo: Cómo implementar HADR con SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ Para hacer frente a las limitaciones de las WAN de menor ancho de banda, SafeKit
 En consecuencia, el entorno está protegido contra fallos de hardware o software a través de SafeKit, y está protegido contra errores lógicos y amenazas cibernéticas como el ransomware a través de la solución de copia de seguridad.
 
 
-![Un diagrama técnico que muestra por qué la alta disponibilidad (SafeKit) y las copias de seguridad son complementarias: SafeKit gestiona la conmutación por error de hardware/software mediante la replicación síncrona, mientras que la copia de seguridad asíncrona protege contra el ransomware y los errores lógicos.](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Un diagrama técnico que muestra por qué la alta disponibilidad (SafeKit) y las copias de seguridad son complementarias: SafeKit gestiona la conmutación por error de hardware/software mediante la replicación síncrona, mientras que la copia de seguridad asíncrona protege contra el ransomware y los errores lógicos.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **Alta disponibilidad con SafeKit y recuperación ante desastres con copias de seguridad**
 
@@ -45,7 +45,7 @@ En consecuencia, el entorno está protegido contra fallos de hardware o software
 ### ¿Cómo implementar HADR en una red rápida? {#hadr-fast-network-architecture}
 
 
-![Arquitectura que combina alta disponibilidad y recuperación ante desastres (HADR) sin discos compartidos](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![Arquitectura que combina alta disponibilidad y recuperación ante desastres (HADR) sin discos compartidos](/images/en/remote-datacenters.png "w:256")
 
 
 Para implementar HADR en una red rápida, implemente dos nodos en sitios remotos para proporcionar alta disponibilidad y recuperación ante desastres simultáneamente. Esta configuración garantiza que su aplicación permanezca disponible incluso si falla un sitio completo, sin la complejidad de una infraestructura de almacenamiento compartido.
@@ -68,7 +68,7 @@ La HADR síncrona requiere una LAN extendida o una VLAN extendida por tres razon
 ### ¿Cómo implementar HADR en una red lenta? {#hadr-slow-network-architecture}
 
 
-![Arquitectura HADR que separa la alta disponibilidad de la recuperación ante desastres](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![Arquitectura HADR que separa la alta disponibilidad de la recuperación ante desastres](/images/en/hadr-slow-network-1.png "w:256")
 
 
 Para implementar HADR en una red lenta (WAN), la arquitectura suele separar **la alta disponibilidad** de **la recuperación ante desastres**. En este escenario, se implementan dos nodos en el sitio principal para la redundancia local, mientras que se utiliza una estrategia de copia de seguridad o replicación asincrónica independiente para proteger los datos en un sitio remoto distante.
@@ -91,11 +91,11 @@ Debido a que la replicación asíncrona a través de una red lenta implica una p
 ### Comparación entre alta disponibilidad y copia de seguridad de datos {#ha-vs-backup-comparison}
 
 
-![Logotipo del software de alta disponibilidad SafeKit](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![Logotipo del software de alta disponibilidad SafeKit](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![Icono de estrategia de copia de seguridad de datos](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![Icono de estrategia de copia de seguridad de datos](/images/en/backup-icon.png "w:64")
 
 
 Aunque ambas son fundamentales para la protección de datos, **la alta disponibilidad (HA)** y **las soluciones de copia de seguridad** se dirigen a riesgos diferentes. **La alta disponibilidad**, impulsada por SafeKit, proporciona un mecanismo de conmutación por error "en vivo" para mantener las aplicaciones accesibles durante las interrupciones del servidor o los fallos de hardware. Por el contrario, una **solución de copia de seguridad** actúa como un archivo "histórico". Mientras que la HA garantiza una disponibilidad del sistema del 99,99 % replicando los datos en tiempo real, la copia de seguridad se centra en la integridad de los datos, proporcionando los puntos de restauración necesarios para recuperarse de errores lógicos, eliminaciones accidentales o ataques de ransomware.

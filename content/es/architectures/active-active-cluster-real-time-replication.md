@@ -7,7 +7,7 @@ lang: "es"
 topics: "¿Cómo funciona un clúster activo-activo con replicación en tiempo real?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dos servidores ejecutan aplicaciones y se respaldan mutuamente. Esto se llama conmutación por error mutua: cada servidor es la copia de seguridad del otro servidor. Cada aplicación utiliza sus propios directorios de archivos replicados.
 
 
-![Clúster activo-activo SafeKit con replicación en tiempo real](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![Clúster activo-activo SafeKit con replicación en tiempo real](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Si un servidor falla en un clúster activo-activo, todas las aplicaciones se ejecutan en el servidor restante. Cuando el servidor fallido se reinicia, cada aplicación vuelve a su servidor primario predeterminado.

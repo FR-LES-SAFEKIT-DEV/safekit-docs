@@ -7,14 +7,14 @@ lang: "es"
 topics: "Salas de control del transporte público, ¿Por qué es fundamental la sala de control?, Alta disponibilidad SafeKit para el transporte público, Implementación en el mundo real en RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2026/05/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ-512-512.jpg"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # Alta disponibilidad para salas de control de transporte {#high-availability-for-transport-control-rooms}
 
-![Alta disponibilidad para el transporte público: sala de control centralizada](/wp-content/uploads/2026/05/safekit-occ-512-512.jpg)
+![Alta disponibilidad para el transporte público: sala de control centralizada](/images/en/safekit-occ-512-512.jpg)
 
 ## Salas de control del transporte público {#public-transport-control-rooms}
 

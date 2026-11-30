@@ -7,13 +7,13 @@ lang: "ar"
 topics: "حالة استخدام التوافر العالي OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # التوافر العالي لـ OEM: دمج SafeKit في برنامجك {#oem-high-availability-embed-safekit-in-your-software}
 
-![التوافر العالي OEM: تضمين تجميع SafeKit في برامجك](/wp-content/uploads/2026/05/safekit-for-oem-512-512.jpg)
+![التوافر العالي OEM: تضمين تجميع SafeKit في برامجك](/images/en/safekit-for-oem-512-512.jpg)
 
 ## حالة استخدام التوافر العالي OEM {#the-oem-high-availability-use-case}
 
@@ -22,7 +22,7 @@ schemaType: "Article"
 لا يعتمد SafeKit على أجهزة معينة. فهو يعمل مع أي خادم مادي أو افتراضي.
 
 
-![برنامج تجميع التطبيقات مع SafeKit](/wp-content/uploads/2023/02/application-clustering-software-3.png "w:250")
+![برنامج تجميع التطبيقات مع SafeKit](/images/en/application-clustering-software-3.png "w:250")
 
 
 ### برنامج تجميع التطبيقات بسيط وفعال من حيث التكلفة لموردي البرامج {#simple-and-economical-application-clustering-software-for-a-software-publisher}

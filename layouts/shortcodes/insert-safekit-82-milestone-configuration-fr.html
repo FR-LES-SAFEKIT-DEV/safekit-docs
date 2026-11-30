@@ -28,7 +28,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Pour sécuriser la console web, consultez 🛠️ [11. Sécuriser le service web SafeKit](/fr/resources/safekit-user-guide-82/#https) dans le Guide de l’utilisateur.
 
 
-![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. Configurer les adresses des nœuds {#2-configure-node-addresses}
@@ -44,7 +44,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Si vous cliquez sur `Advanced configuration`, le fichier `cluster.xml` s’affiche. Ce fichier est automatiquement renseigné par la console et déployé sur les nœuds.
 
 
-![Saisissez les nœuds du cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Saisissez les nœuds du cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. Sélectionnez un module {#3-select-a-module}
@@ -57,13 +57,13 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ La console recherche `xxx.safe` dans le répertoire `Application_Modules/generic/` sur le nœud de connexion (`node1`) si vous y avez placé un module lors de l’installation.
 
 
-![Choisissez le module pour {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choisissez le module pour {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configurer le module {#4-configure-the-module}
 
   * Dans `Module startup at boot`, choisissez un démarrage automatique du module au démarrage sans délai.
-  * Dans `Macros`/`SERVICES`, saisissez les noms des services de votre application, dans l’ordre de démarrage, séparés par des virgules. Consultez cette capture d’écran pour un exemple visuel des [services Milestone XProtect 🖼️](/wp-content/uploads/2025/05/milestone-services.png).
+  * Dans `Macros`/`SERVICES`, saisissez les noms des services de votre application, dans l’ordre de démarrage, séparés par des virgules. Consultez cette capture d’écran pour un exemple visuel des [services Milestone XProtect 🖼️](/images/en/milestone-services.png).
   * Dans `Heartbeat networks`, vous devez avoir un seul réseau heartbeat sur lequel la réplication est effectuée. Si vous avez ajouté un réseau privé à l’étape 2, vous pouvez configurer deux heartbeats, avec le flux de réplication sur le réseau privé.
   * Dans `Virtual IP addresses`, entrez une adresse IP virtuelle. Une adresse IP virtuelle est une adresse IP standard dans le même réseau IP (même sous-réseau) que les adresses IP des deux nœuds.  
 Les clients d’application doivent être configurés avec l’adresse IP virtuelle (ou le nom DNS associé à l’adresse IP virtuelle).  
@@ -71,7 +71,7 @@ L’adresse IP virtuelle est automatiquement commutée en cas de défaillance.
   * Dans `Replicated directories`, définissez les chemins d’accès des répertoires à répliquer. Vérifiez qu’ils existent sur les deux nœuds et qu’ils contiennent les données de l’application.  
 La réplication des données et des journaux est essentielle pour une base de données.  
 Vous pouvez créer des répertoires répliqués supplémentaires selon vos besoins.  
-Consultez cette capture d’écran pour un exemple visuel de [la réplication SQL Milestone XProtect 🖼️](/wp-content/uploads/2025/05/milestone-replication.png).
+Consultez cette capture d’écran pour un exemple visuel de [la réplication SQL Milestone XProtect 🖼️](/images/en/milestone-replication.png).
   * Dans `Checkers`, vous pouvez configurer des vérificateurs si nécessaire, tels que la surveillance des processus, les vérificateurs personnalisés, les vérificateurs TCP, les vérificateurs de ping ou les vérificateurs split brain.  
 Par exemple, si un nom de processus est affiché dans `Monitored processes/services`, il sera surveillé avec une action de redémarrage en cas de défaillance. La configuration d’un nom de processus incorrect entraînera l’arrêt du module juste après son démarrage.
 
@@ -88,7 +88,7 @@ Par exemple, si un nom de processus est affiché dans `Monitored processes/servi
 ℹ️ Lorsque vous appliquez la configuration SafeKit, le `startup type` des services est automatiquement défini sur `Manual` dans les Services Windows. Cela garantit que les services ne démarrent pas automatiquement au démarrage du système, mais qu’ils ne sont démarrés que lorsque le module lui-même est démarré.
 
 
-![Accéder aux paramètres du module {{ .Get "app" }}](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![Accéder aux paramètres du module {{ .Get "app" }}](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. Modifier les scripts (facultatif) {#5-edit-scripts-optional}
@@ -99,7 +99,7 @@ Par exemple, si un nom de processus est affiché dans `Monitored processes/servi
   * De plus, `start_prim.ps1` vérifie le démarrage de chaque service et arrête le module si un service ne démarre pas correctement.
 
 
-![Accéder aux paramètres du module {{ .Get "app" }}](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![Accéder aux paramètres du module {{ .Get "app" }}](/images/en/28-module-edit-script.png)
 
 
 ### 6. Chiffrement des communications (facultatif) {#6-communication-encryption-optional}
@@ -107,7 +107,7 @@ Par exemple, si un nom de processus est affiché dans `Monitored processes/servi
   * Conservez le chiffrement des communications entre les nœuds.
 
 
-![Chiffrement de la communication du module de l’{{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Chiffrement de la communication du module de l’{{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Enregistrer et appliquer {#7-save-and-apply}
@@ -115,7 +115,7 @@ Par exemple, si un nom de processus est affiché dans `Monitored processes/servi
   * Cliquez sur `Save and apply` pour enregistrer la configuration et les scripts sur les deux nœuds.
 
 
-![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. Vérifier la réussite de la configuration {#8-verify-successful-configuration}
@@ -124,7 +124,7 @@ Par exemple, si un nom de processus est affiché dans `Monitored processes/servi
   * Si un message `Failure` de configuration ❌ s’affiche sur un nœud, ouvrez l’accordéon ▼ de ce nœud et consultez les messages. Notez que vous pouvez utiliser l’IA SafeKit 🤖 pour obtenir de l’aide.
 
 
-![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Démarrer le nœud avec des données à jour {#9-start-the-node-with-up-to-date-data}
@@ -141,7 +141,7 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
 ⚠️ Utilisez `Start` pour les démarrages suivants : SafeKit conserve le serveur le plus à jour. Utilisez `As primary` uniquement pour le premier démarrage ou lors d’opérations exceptionnelles.
 
 
-![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. Attendez la transition vers ALONE (vert) {#10-wait-for-the-transition-to-alone-green}
@@ -149,24 +149,24 @@ Lorsque le nœud 2 est démarré, toutes les données sont copiées du nœud 1 v
   * Le nœud 1 doit atteindre l’état ALONE (vert), ce qui signifie que l’IP virtuelle est définie et que le script `start_prim` a été exécuté sur le nœud 1.
 
 
-⚠️ Si ALONE (vert) n’est pas atteint ou si l’application n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) du nœud 1.
+⚠️ Si ALONE (vert) n’est pas atteint ou si l’application n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/images/en/24-module-log-script.png) du nœud 1.
 
   * Cliquez sur l’icône de **journal** 🔍 du `node1` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite, et vous pouvez détecter les erreurs, par exemple si un service n’a pas démarré correctement.
   * Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-⚠️ Si l’état du cluster est `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Si l’état du cluster est `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. Sur le bureau du nœud 1, arrêtez, puis enregistrez sur l’adresse IP virtuelle, appliquez le KB Milestone et redémarrez le serveur de gestion Milestone {#11-in-the-desktop-of-node-1-stop-then-register-on-the-virtual-ip-address-apply-the-milestone-kb-and-restart-the-milestone-management-server}
 
 Sur le nœud 1, effectuez les étapes suivantes avec le menu affiché dans l’image :
 
-  * Utilisez le menu **ALONE** de la console SafeKit pour désactiver **les vérificateurs** et **la surveillance des processus/services** afin d’éviter les fausses détections lors de l’arrêt du service du serveur de gestion ([suspendre le vérificateur 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)).
+  * Utilisez le menu **ALONE** de la console SafeKit pour désactiver **les vérificateurs** et **la surveillance des processus/services** afin d’éviter les fausses détections lors de l’arrêt du service du serveur de gestion ([suspendre le vérificateur 🖼️](/images/en/safekit-disable-checkers.png)).
   * Cliquez avec le bouton droit de la souris sur l’icône **du serveur de gestion Milestone** dans la barre des tâches.
   * Cliquez sur **Arrêter le service du serveur de gestion**.
   * Choisissez ensuite **Server Configurator ...** et enregistrez l’adresse IP virtuelle.
@@ -186,13 +186,13 @@ Sur le nœud 1, effectuez les étapes suivantes avec le menu affiché dans l’i
     * `</ClusterLocalWebserverUri>`
     * Pour plus d’informations, consultez cet **[article de la base de connaissances Milestone](https://milestonesys.my.site.com/developer/s/article/Management-Client-and-Smart-Client-are-not-functioning-properly-after-node-switch-in-a-clustered-Management-Server-setup)**.
   * Cliquez sur **Démarrer le service du serveur de gestion**.
-  * Utilisez le menu **ALONE** de la console SafeKit pour activer **les vérificateurs** et **la surveillance des processus/services** ([activez le vérificateur 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)).
+  * Utilisez le menu **ALONE** de la console SafeKit pour activer **les vérificateurs** et **la surveillance des processus/services** ([activez le vérificateur 🖼️](/images/en/safekit-disable-checkers.png)).
 
 
 ℹ️ Cette procédure enregistre le serveur de gestion du nœud 1 dans la base de données SQL (exécutée sur le nœud 1) via une connexion à l’adresse virtuelle.
 
 
-![Enregistrez le serveur de gestion dans Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![Enregistrez le serveur de gestion dans Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 12. Sur le bureau du nœud 2, enregistrez le serveur de gestion sur l’adresse IP virtuelle {#12-in-the-desktop-of-node-2-register-the-management-server-on-the-virtual-ip-address}
@@ -225,12 +225,12 @@ Sur le nœud 1, effectuez les étapes suivantes avec le menu affiché dans l’i
 ℹ️ Cette procédure enregistre le serveur de gestion du nœud 2 dans la base de données SQL (exécutée sur le nœud 1) via une connexion à l’adresse virtuelle.
 
 
-![Enregistrez le serveur de gestion auprès de Milestone 2020+](/wp-content/uploads/2022/07/milestone-management-server-register-2020.png)
+![Enregistrez le serveur de gestion auprès de Milestone 2020+](/images/en/milestone-management-server-register-2020.png)
 
 
 ### 13. Résoudre le problème d’authentification Windows en cas de basculement {#role}
 
-Lorsque vous démarrez Milestone XProtect Management Client, vous devez vous authentifier en utilisant l’une des méthodes suivantes. Selon votre choix, des étapes spécifiques sont nécessaires pour garantir que la connexion fonctionne après un basculement SafeKit. Voir la [capture d’écran de connexion 🖼️](/wp-content/uploads/2022/07/milestone-management-server-connect.png).
+Lorsque vous démarrez Milestone XProtect Management Client, vous devez vous authentifier en utilisant l’une des méthodes suivantes. Selon votre choix, des étapes spécifiques sont nécessaires pour garantir que la connexion fonctionne après un basculement SafeKit. Voir la [capture d’écran de connexion 🖼️](/images/en/milestone-management-server-connect.png).
 
 #### Authentification Windows avec Active Directory (AD) {#windows-authentication-with-active-directory-ad}
 
@@ -255,7 +255,7 @@ Si l’authentification Windows Milestone est configurée avec un Active Directo
 Pour l’« authentification de base », les informations d’identification de l’utilisateur sont stockées directement dans la base de données SQL. SafeKit répliquant la base de données SQL sur le nœud secondaire en temps réel, ces utilisateurs sont toujours disponibles immédiatement après un basculement.
 
 
-![Définir des rôles dans le Management Client Milestone](/wp-content/uploads/2022/07/milestone-management-server-roles.png)
+![Définir des rôles dans le Management Client Milestone](/images/en/milestone-management-server-roles.png)
 
 
 ### 14. Démarrer le nœud 2 {#14-start-node-2}
@@ -268,10 +268,10 @@ Pour l’« authentification de base », les informations d’identification de 
 
   * Le nœud 2 reste dans l’état SECOND (orange) pendant la resynchronisation des répertoires répliqués (copie du nœud 1 vers le nœud 2).
   * Cette opération peut prendre un certain temps en fonction de la taille des fichiers à resynchroniser dans les répertoires répliqués et de la bande passante du réseau.
-  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
+  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/images/en/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/images/en/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-![Démarrez le nœud 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Démarrez le nœud 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 15. Vérifiez que le cluster est opérationnel {#15-verify-that-the-cluster-is-operational}
@@ -287,7 +287,7 @@ Pour l’« authentification de base », les informations d’identification de 
   * Les composants qui sont des clients des services {{ .Get "app" }} doivent être configurés avec l’adresse IP virtuelle. La configuration peut être effectuée avec un nom DNS (si un nom DNS a été créé et associé à l’adresse IP virtuelle).
 
 
-![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 16. Tests {#16-testing}
@@ -297,7 +297,7 @@ Pour l’« authentification de base », les informations d’identification de 
   * Avec la console d’administration Microsoft (MMC) sous Windows ou avec des lignes de commande sous Linux, vérifiez le basculement des services {{ .Get "app" }} (arrêtés sur le nœud 1 dans le script `stop_prim` et démarrés sur le nœud 2 dans le script `start_prim`).
 
 
-⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si l’application n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) du nœud 2.
+⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si l’application n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/images/en/38-module-log-script-second.png) du nœud 2.
 
   * Cliquez sur l’icône de **journal** 🔍 du `node2` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite, et vous pouvez détecter les erreurs, par exemple si un service n’a pas démarré correctement.
@@ -307,15 +307,15 @@ Pour l’« authentification de base », les informations d’identification de 
 ⚠️
 
   * Si tout est correct, démarrez node1. Node1 resynchronise alors les répertoires répliqués à partir de node2.
-  * Si quelque chose ne va pas, arrêtez node2 et [forcez node1 à démarrer en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png). Node1 redémarre alors avec les données locales qui étaient saines lorsqu’il s’est arrêté.
+  * Si quelque chose ne va pas, arrêtez node2 et [forcez node1 à démarrer en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png). Node1 redémarre alors avec les données locales qui étaient saines lorsqu’il s’est arrêté.
 
 
-ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
+ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/images/en/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
 
 ℹ️ Retrouvez plus de détails, ainsi que des vidéos, dans la [formation en ligne SafeKit](/fr/resources/safekit-on-line-training/).
 
 
-![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 17. Assistance {#17-support}
@@ -326,6 +326,6 @@ Pour l’« authentification de base », les informations d’identification de 
 ℹ️ [Plus d’informations sur l’assistance ici](/fr/resources/safekit-support/).
 
 
-![Prenez SafeKit snapshots du cluster {{ .Get "app" }} pour l’assistance](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Prenez SafeKit snapshots du cluster {{ .Get "app" }} pour l’assistance](/images/en/30-snapshots-mirror.png)
 
 

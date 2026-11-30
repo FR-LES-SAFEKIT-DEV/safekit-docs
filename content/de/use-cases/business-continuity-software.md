@@ -7,7 +7,7 @@ lang: "de"
 topics: "Geschäftskontinuität in einem verteilten Unternehmen"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 47 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Ein verteiltes Unternehmen betreibt dieselben geschäftskritischen Anwendungen in vielen Niederlassungen. Mit SafeKit ist die Bereitstellung von Dutzenden identischer Cluster einfach.
 
 
-![Business-Continuity-Software in einem verteilten Unternehmen](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![Business-Continuity-Software in einem verteilten Unternehmen](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### Wie kann man Business-Continuity-Software ohne spezielle IT-Kenntnisse bereitstellen? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

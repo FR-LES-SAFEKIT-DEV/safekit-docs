@@ -7,13 +7,13 @@ lang: "ja"
 topics: "SafeKit の 30 秒エレベーターピッチ"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Article"
 ---
 
 # Windows と Linux 向け高可用性ソフトウェア {#high-availability-software-for-windows-and-linux}
 
-![高可用性ソフトウェア：SafeKit による Windows および Linux クラスタリング](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png)
+![高可用性ソフトウェア：SafeKit による Windows および Linux クラスタリング](/images/en/safekit-icon-512x512-1.png)
 
 ## SafeKit の 30 秒エレベーターピッチ {#30-seconds-elevator-pitch-for-safekit}
 

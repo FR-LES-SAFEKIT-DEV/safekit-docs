@@ -46,7 +46,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ℹ️ Web コンソールを保護するには、ユーザーガイドの 🛠️ [11. SafeKit Web サービスの保護を](/ja/resources/safekit-user-guide-82/#https)参照してください。
 
 
-![SafeKit ウェブコンソールを起動して、{{ .Get "app" }} クラスターを設定します](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit ウェブコンソールを起動して、{{ .Get "app" }} クラスターを設定します](/images/en/01-login-large.png)
 
 
 ### 3. ノードアドレスの設定 {#3-configure-node-addresses}
@@ -62,7 +62,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ℹ️ `Advanced configuration` をクリックすると、`cluster.xml` ファイルが表示されます。このファイルはコンソールによって自動的に作成され、ノードにデプロイされます。
 
 
-![{{ .Get "app" }} クラスターのノードを入力します](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![{{ .Get "app" }} クラスターのノードを入力します](/images/en/02-cluster-edit.png)
 
 
 ### 4. モジュールを選択します {#4-select-a-module}
@@ -75,7 +75,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ℹ️ インストール時にモジュールを配置した場合、コンソールは接続ノード (`node1`) の `Application_Modules/generic/` ディレクトリで `xxx.safe` を検索します。
 
 
-![{{ .Get "app" }} のモジュールを選択してください](/wp-content/uploads/2024/03/04-module-new.png)
+![{{ .Get "app" }} のモジュールを選択してください](/images/en/04-module-new.png)
 
 
 ### 5. モジュールの設定 {#5-configure-the-module}
@@ -104,7 +104,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ℹ️ SafeKit 構成を適用すると、仮想マシンの `Automatic Start Action` が {{ .Get "app" }} で `Nothing` に設定されます。これにより、Hyper-V ホストの起動時に VM が自動的に起動せず、モジュール自体が起動された場合にのみ起動されるようになります。
 
 
-![{{ .Get "app" }} パラメータを入力してください](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![{{ .Get "app" }} パラメータを入力してください](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. VM の誤動作を検出するカスタムチェッカー {#vm-checker}
@@ -119,14 +119,14 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * `Action` で `stopstart` 設定すると、VM がハートビートに応答しなくなるとすぐに、もう一方の {{ .Get "app" }} ノードで直接フェイルオーバーが行われます。
 
 
-ℹ️ メンテナンスのために仮想マシンを停止したい場合、カスタムチェッカーが自動的に再起動します。これを避けるには、[チェッカーを一時的に一時停止してください 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)。または、コンソールで設定行を削除して削除することもできます。
+ℹ️ メンテナンスのために仮想マシンを停止したい場合、カスタムチェッカーが自動的に再起動します。これを避けるには、[チェッカーを一時的に一時停止してください 🖼️](/images/en/safekit-disable-checkers.png)。または、コンソールで設定行を削除して削除することもできます。
 
-ℹ️ チェックポイントを復元する場合も同様です。{{ .Get "app" }} 操作を実行するために VM を停止しますが、VM チェッカーは VM を自動的に再起動して、負の反応を示す可能性があります。これを回避するには、操作を進める前に[チェッカーを一時停止してください 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png)。
+ℹ️ チェックポイントを復元する場合も同様です。{{ .Get "app" }} 操作を実行するために VM を停止しますが、VM チェッカーは VM を自動的に再起動して、負の反応を示す可能性があります。これを回避するには、操作を進める前に[チェッカーを一時停止してください 🖼️](/images/en/safekit-disable-checkers.png)。
 
 ℹ️ デフォルトでは、カスタムチェッカーは VM が利用不可と見なされるまでに 50 秒の起動時間を許可します。App VM {{ .Get "app" }} 起動にそれ以上の時間が必要な場合は、userconfig.xml の vmcheck.ps1 カスタムチェッカーに-InitialGrace を追加することで、この遅延を増やすことができます。値は 5 秒単位で表されます。例えば、-InitialGrace 20 は 100 秒の猶予期間を許可します：`<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`。
 
 
-![{{ .Get "app" }} カスタムチェッカーのパラメーターを入力します](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![{{ .Get "app" }} カスタムチェッカーのパラメーターを入力します](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. スクリプトを編集する（任意） {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * ノード間の通信の暗号化を維持します。
 
 
-![{{ .Get "app" }} モジュールの通信暗号化](/wp-content/uploads/2024/03/07-module-encryption.png)
+![{{ .Get "app" }} モジュールの通信暗号化](/images/en/07-module-encryption.png)
 
 
 ### 9. 保存して適用 {#9-save-and-apply}
@@ -147,7 +147,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * 両方のノードで設定とスクリプト `Save and apply`。
 
 
-![{{ .Get "app" }} モジュールの構成を保存して適用します](/wp-content/uploads/2024/03/08-module-save.png)
+![{{ .Get "app" }} モジュールの構成を保存して適用します](/images/en/08-module-save.png)
 
 
 ### 10. 設定が正常に完了したことを確認する {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * あるノードで構成の `Failure` ❌ が発生した場合は、そのノードの▼アコーディオンを開いてメッセージを確認してください。AI 🤖 SafeKit を使用して支援を受けることができます。
 
 
-![{{ .Get "app" }} モジュールの設定が成功したことを確認します](/wp-content/uploads/2024/03/09-module-save-check.png)
+![{{ .Get "app" }} モジュールの設定が成功したことを確認します](/images/en/09-module-save-check.png)
 
 
 ### 11. 最新のデータでノードを起動する {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ⚠️ 2 回目以降の起動には `Start` 使用してください。SafeKit は最新のサーバーを保持します。「Starting `As primary` は、初回起動時または例外的な操作時に使用する特別な起動方法です。
 
 
-![最新のデータを持つ {{ .Get "app" }} ノードをプライマリとして起動します](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![最新のデータを持つ {{ .Get "app" }} ノードをプライマリとして起動します](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. ALONE（緑）に切り替わるまで待ちます {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * ノード 1 は ALONE（緑）状態に達する必要があります。これは、`start_prim` スクリプトがノード 1 で実行されたことを意味します。
 
 
-⚠️ ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 1 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png)で原因を分析してください。
+⚠️ ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 1 の[モジュールログ 🖼️](/images/en/24-module-log-script.png)で原因を分析してください。
 
   * `node1` の 🔍**ログ**アイコンをクリックしてモジュールログを開き、チェッカーがエラーを検出してモジュールを停止するなどのエラーメッセージを探します。
   * ログの `start_prim` をクリックします。スクリプトの出力メッセージが右側に表示され、たとえば VM1 が正しく起動しなかった場合などにエラーを検出できます。
   * ログメッセージについては、SafeKit AI 🤖 をご利用ください。
 
 
-⚠️ クラスターが `WAIT (red) not uptodate, STOP (red) not uptodate` 状態の場合は、WAIT ノードを停止し、[プライマリとして強制的に起動してください 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。
+⚠️ クラスターが `WAIT (red) not uptodate, STOP (red) not uptodate` 状態の場合は、WAIT ノードを停止し、[プライマリとして強制的に起動してください 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。
 
 
-![最初の {{ .Get "app" }} ノードはプライマリとして起動し、ALONE になります](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![最初の {{ .Get "app" }} ノードはプライマリとして起動し、ALONE になります](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. ノード 2 を起動する {#13-start-node-2}
@@ -203,13 +203,13 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 ℹ️ ノード 2 は、レプリケートされたディレクトリを再同期している間（ノード 1 からノード 2 にコピー）、SECOND（オレンジ色の）状態を維持します。
 
   * レプリケートされたディレクトリで再同期するファイルのサイズやネットワーク帯域幅によっては、これに時間がかかる場合があります。
-  * コピーの進捗状況を確認するには、ノード 2 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png)と[レプリケーションリソース 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png)を参照してください。ログメッセージのサポートには SafeKit AI 🤖 を使用してください。
+  * コピーの進捗状況を確認するには、ノード 2 の[モジュールログ 🖼️](/images/en/27-module-log-reintegration.png)と[レプリケーションリソース 🖼️](/images/en/26-replication-resources-reintegration.png)を参照してください。ログメッセージのサポートには SafeKit AI 🤖 を使用してください。
 
 
 ℹ️ {{ .Get "app" }} 差分ディスクを使用する場合、初期同期後に差分ディスクのみを再同期すればよいため、大きな仮想ハードディスクの時間を節約できます。
 
 
-![{{ .Get "app" }} ノード 2 を起動します](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![{{ .Get "app" }} ノード 2 を起動します](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. クラスターが動作していることを確認します {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 この状態では、ファイル内の変更のみがリアルタイムで複製されます。
 
 
-![{{ .Get "app" }} ノード 2 は SECOND（緑色）です](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![{{ .Get "app" }} ノード 2 は SECOND（緑色）です](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. テスト {#15-testing}
@@ -230,7 +230,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * {{ .Get "app" }} Manager で、`VM1` がノード 2 で実行されていることを確認します。
 
 
-⚠️ node2 で ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 2 の[モジュールログ 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png)で原因を分析してください。
+⚠️ node2 で ALONE（緑）に到達しない場合、または VM1 が起動しない場合は、ノード 2 の[モジュールログ 🖼️](/images/en/38-module-log-script-second.png)で原因を分析してください。
 
   * `node2` の 🔍**ログ**アイコンをクリックしてモジュールログを開き、チェッカーがエラーを検出してモジュールを停止するなどのエラーメッセージを探します。
   * ログの `start_prim` をクリックします。スクリプトの出力メッセージが右側に表示され、たとえば VM1 が正しく起動しなかった場合などにエラーを検出できます。
@@ -241,12 +241,12 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
 
 ⚠️ すべて問題なければ、node1 を起動します。Node1 は node2 からレプリケートされたディレクトリを再同期します。
 
-問題が発生した場合は、node2 を停止し、[node1 をプライマリとして強制的に起動します 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)。これにより、停止時のローカルに正常なデータで再起動します。
+問題が発生した場合は、node2 を停止し、[node1 をプライマリとして強制的に起動します 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png)。これにより、停止時のローカルに正常なデータで再起動します。
 
-ℹ️ クラスターで何が起こっているかを理解するのに役立つ 🕒**[タイムライン 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** があることに注意してください。
+ℹ️ クラスターで何が起こっているかを理解するのに役立つ 🕒**[タイムライン 🖼️](/images/en/safekit-console-timeline.png)** があることに注意してください。
 
 
-![PRIM サーバーで {{ .Get "app" }} モジュールを停止します](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![PRIM サーバーで {{ .Get "app" }} モジュールを停止します](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. 必要に応じて、スプリットブレインチェッカー {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@ VM1 のすべてのファイルが同じフォルダにない場合は、{{ .Get
   * 注：複数の IP アドレスをスペースで区切って設定できます。ネットワークが分離された場合、IP アドレスが 1 つのノードからアクセス可能で、もう一方のノードからはアクセスできないことを確認してください。
 
 
-![{{ .Get "app" }} スプリットブレインパラメータを入力します](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![{{ .Get "app" }} スプリットブレインパラメータを入力します](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. VM 内で重要なサービスに障害が発生した場合の自動再起動 {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@ VM 内の重要なサービスに障害が発生した場合に自動再起動�
 この機能をテストするには、タスクマネージャーを使用して、重要なサービスに関連付けられたプロセスを強制終了します (タスクの終了)。サービスマネージャーまたは「net stop」コマンドを使用してサービスを正常に停止しても、Windows サービスマネージャー内の回復アクションはトリガーされません。
 
 
-![重要なサービスに障害が発生した場合の {{ .Get "app" }} VM のフェイルオーバー](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![重要なサービスに障害が発生した場合の {{ .Get "app" }} VM のフェイルオーバー](/images/en/hyperv-critical-service.png)
 
 
 ### 18. サポート {#18-support}
@@ -292,6 +292,6 @@ VM 内の重要なサービスに障害が発生した場合に自動再起動�
 ℹ️ [サポートに関する詳細はこちら](/ja/resources/safekit-support/)。
 
 
-![サポートのために {{ .Get "app" }} スナップショットを撮る](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![サポートのために {{ .Get "app" }} スナップショットを撮る](/images/en/30-snapshots-mirror.png)
 
 

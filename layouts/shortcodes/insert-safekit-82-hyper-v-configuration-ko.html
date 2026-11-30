@@ -46,7 +46,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ℹ️ 웹 콘솔을 보호하려면 사용 설명서의 🛠️ [11. SafeKit 웹 서비스 보안](/ko/resources/safekit-user-guide-82/#https)을 참조하십시오.
 
 
-![SafeKit 웹 콘솔을 시작하여 {{ .Get "app" }} 클러스터를 구성합니다](/wp-content/uploads/2024/03/01-login-large.png)
+![SafeKit 웹 콘솔을 시작하여 {{ .Get "app" }} 클러스터를 구성합니다](/images/en/01-login-large.png)
 
 
 ### 3. 노드 주소 구성 {#3-configure-node-addresses}
@@ -62,7 +62,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ℹ️ `Advanced configuration` 클릭하면 `cluster.xml` 파일이 표시됩니다. 이 파일은 콘솔에서 자동으로 채워지고 노드에 배포됩니다.
 
 
-![{{ .Get "app" }} 클러스터의 노드를 입력하세요](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![{{ .Get "app" }} 클러스터의 노드를 입력하세요](/images/en/02-cluster-edit.png)
 
 
 ### 4. 모듈 선택 {#4-select-a-module}
@@ -75,7 +75,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ℹ️ 설치 중에 모듈을 해당 디렉터리에 배치한 경우 콘솔은 연결 노드(`node1`)의 `Application_Modules/generic/` 디렉터리에서 `xxx.safe`를 검색합니다.
 
 
-![{{ .Get "app" }} 모듈을 선택하세요](/wp-content/uploads/2024/03/04-module-new.png)
+![{{ .Get "app" }} 모듈을 선택하세요](/images/en/04-module-new.png)
 
 
 ### 5. 모듈 구성 {#5-configure-the-module}
@@ -104,7 +104,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ℹ️ SafeKit 구성을 적용하면 가상 머신의 `Automatic Start Action` {{ .Get "app" }}에서 `Nothing`으로 설정됩니다. 이렇게 하면 Hyper-V 호스트가 시작될 때 VM이 자동으로 시작되지 않고 모듈 자체가 시작될 때만 시작됩니다.
 
 
-![{{ .Get "app" }} 매개변수를 입력하세요](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![{{ .Get "app" }} 매개변수를 입력하세요](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. VM 오작동 감지를 위한 맞춤형 검사기 {#vm-checker}
@@ -119,14 +119,14 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * `Action`에서 `stopstart` 설정하면 VM이 하트비트에 응답하지 않는 즉시 다른 {{ .Get "app" }} 노드로 직접 장애 조치가 이루어집니다.
 
 
-ℹ️ 유지보수를 위해 가상 머신을 중지하려는 경우, 사용자 지정 검사기가 자동으로 다시 시작합니다. 이를 방지하려면 [검사기를 일시적으로 중단할 수 있습니다 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). 또는 콘솔에서 구성 줄을 삭제하여 제거할 수 있습니다.
+ℹ️ 유지보수를 위해 가상 머신을 중지하려는 경우, 사용자 지정 검사기가 자동으로 다시 시작합니다. 이를 방지하려면 [검사기를 일시적으로 중단할 수 있습니다 🖼️](/images/en/safekit-disable-checkers.png). 또는 콘솔에서 구성 줄을 삭제하여 제거할 수 있습니다.
 
-ℹ️ 체크포인트를 복원하려는 경우에도 마찬가지입니다. {{ .Get "app" }} 작업을 수행하기 위해 VM을 중지하면 VM 검사기가 VM을 자동으로 다시 시작하여 부정적으로 반응할 수 있습니다. 이를 방지하려면 작업을 진행하기 전에 [검사기를 일시 중지하세요. 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png).
+ℹ️ 체크포인트를 복원하려는 경우에도 마찬가지입니다. {{ .Get "app" }} 작업을 수행하기 위해 VM을 중지하면 VM 검사기가 VM을 자동으로 다시 시작하여 부정적으로 반응할 수 있습니다. 이를 방지하려면 작업을 진행하기 전에 [검사기를 일시 중지하세요. 🖼️](/images/en/safekit-disable-checkers.png).
 
 ℹ️ 기본적으로 사용자 지정 검사기는 VM이 부팅되는 데 50초를 허용하며, 그 이후에는 VM을 사용할 수 없는 것으로 간주합니다. {{ .Get "app" }} VM을 시작하는 데 더 많은 시간이 필요한 경우 userconfig.xml의 vmcheck.ps1 사용자 지정 검사기에 -InitialGrace를 추가하여 이 지연 시간을 늘릴 수 있습니다. 값은 5초 단위로 표현됩니다. 예를 들어, -InitialGrace 20은 100초의 유예 기간을 허용합니다: `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![{{ .Get "app" }} 사용자 지정 검사기 매개변수를 입력하세요](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![{{ .Get "app" }} 사용자 지정 검사기 매개변수를 입력하세요](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. 스크립트 편집(선택 사항) {#7-edit-scripts-optional}
@@ -139,7 +139,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * 노드 간 통신 암호화를 유지하세요.
 
 
-![{{ .Get "app" }} 모듈의 통신 암호화](/wp-content/uploads/2024/03/07-module-encryption.png)
+![{{ .Get "app" }} 모듈의 통신 암호화](/images/en/07-module-encryption.png)
 
 
 ### 9. 저장 및 적용 {#9-save-and-apply}
@@ -147,7 +147,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * 두 노드 모두에서 구성을 `Save and apply`.
 
 
-![{{ .Get "app" }} 모듈 구성을 저장하고 적용합니다](/wp-content/uploads/2024/03/08-module-save.png)
+![{{ .Get "app" }} 모듈 구성을 저장하고 적용합니다](/images/en/08-module-save.png)
 
 
 ### 10. 구성 성공 여부 확인 {#10-verify-successful-configuration}
@@ -156,7 +156,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * 한 노드에서 구성 `Failure` ❌ 가 발생하면 해당 노드의 ▼ 아코디언을 열고 메시지를 검토하십시오. SafeKit AI 🤖 를 사용하여 도움을 받을 수 있습니다.
 
 
-![{{ .Get "app" }} 모듈 구성 성공 여부 확인](/wp-content/uploads/2024/03/09-module-save-check.png)
+![{{ .Get "app" }} 모듈 구성 성공 여부 확인](/images/en/09-module-save-check.png)
 
 
 ### 11. 최신 데이터로 노드를 시작합니다 {#11-start-the-node-with-up-to-date-data}
@@ -173,7 +173,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ⚠️ 후속 시작 시에는 `Start` 사용하십시오. SafeKit은 최신 서버를 유지합니다. `As primary` 시작하는 것은 처음이거나 예외적인 작업 중에 특별히 시작하는 것입니다.
 
 
-![최신 데이터가 있는 {{ .Get "app" }} 노드를 기본으로 시작합니다](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![최신 데이터가 있는 {{ .Get "app" }} 노드를 기본으로 시작합니다](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. ALONE (녹색)로 전환될 때까지 기다리십시오 {#12-wait-for-the-transition-to-alone-green}
@@ -181,17 +181,17 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * 노드 1은 ALONE (녹색) 상태에 도달해야 합니다. 이는 `start_prim` 스크립트가 노드 1에서 실행되었음을 의미합니다.
 
 
-⚠️ ALONE (녹색)에 도달하지 못했거나 VM1 시작되지 않은 경우 노드 1의 [모듈 로그 🖼️ 를](/wp-content/uploads/2024/03/24-module-log-script.png) 통해 원인을 분석하십시오.
+⚠️ ALONE (녹색)에 도달하지 못했거나 VM1 시작되지 않은 경우 노드 1의 [모듈 로그 🖼️ 를](/images/en/24-module-log-script.png) 통해 원인을 분석하십시오.
 
   * `node1`의 🔍 **로그** 아이콘을 클릭하여 모듈 로그를 열고, 검사기가 오류를 감지하여 모듈을 중지시키는 등의 오류 메시지를 찾습니다.
   * 로그에서 `start_prim`을 클릭하면 스크립트의 출력 메시지가 오른쪽에 표시되며, 예를 들어 VM1이 제대로 시작되지 않은 경우 오류를 감지할 수 있습니다.
   * 로그 메시지 관련 지원은 SafeKit AI 🤖 이용하세요.
 
 
-⚠️ 클러스터가 `WAIT (red) not uptodate, STOP (red) not uptodate` 상태인 경우 WAIT 노드를 중지하고 [주 노드로 강제 시작합니다 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ 클러스터가 `WAIT (red) not uptodate, STOP (red) not uptodate` 상태인 경우 WAIT 노드를 중지하고 [주 노드로 강제 시작합니다 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![첫 번째 {{ .Get "app" }} 노드는 기본으로 시작하여 ALONE 상태가 됩니다](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![첫 번째 {{ .Get "app" }} 노드는 기본으로 시작하여 ALONE 상태가 됩니다](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. 노드 2 시작 {#13-start-node-2}
@@ -203,13 +203,13 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 ℹ️ 노드 2는 복제된 디렉터리를 재동기화하는 동안(노드 1에서 노드 2로 복사) SECOND (주황색) 상태를 유지합니다.
 
   * 복제된 디렉터리에서 다시 동기화할 파일의 크기와 네트워크 대역폭에 따라 시간이 다소 걸릴 수 있습니다.
-  * 복사 진행 상황을 확인하려면 노드 2의 [모듈 로그 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) 및 [복제 리소스 🖼️ 를](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) 참조하십시오. 로그 메시지 지원이 필요한 경우 SafeKit AI 🤖 사용하십시오.
+  * 복사 진행 상황을 확인하려면 노드 2의 [모듈 로그 🖼️](/images/en/27-module-log-reintegration.png) 및 [복제 리소스 🖼️ 를](/images/en/26-replication-resources-reintegration.png) 참조하십시오. 로그 메시지 지원이 필요한 경우 SafeKit AI 🤖 사용하십시오.
 
 
 ℹ️ {{ .Get "app" }} 차등 디스크를 사용할 경우, 초기 동기화 후에는 차등 디스크만 재동기화하면 되므로 대용량 가상 하드 디스크의 시간을 절약할 수 있습니다.
 
 
-![{{ .Get "app" }} 노드 2를 시작합니다](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![{{ .Get "app" }} 노드 2를 시작합니다](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. 클러스터가 작동 중인지 확인합니다 {#14-verify-that-the-cluster-is-operational}
@@ -220,7 +220,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 이 상태에서는 파일 내부의 변경 사항만 실시간으로 복제됩니다.
 
 
-![{{ .Get "app" }} 노드 2는 SECOND (녹색)입니다](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![{{ .Get "app" }} 노드 2는 SECOND (녹색)입니다](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. 테스트 {#15-testing}
@@ -230,7 +230,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * {{ .Get "app" }} 관리자에게 `VM1` 노드 2에서 실행 중인지 확인하세요.
 
 
-⚠️ node2에서 ALONE (녹색)에 도달하지 못했거나 VM1 시작되지 않은 경우 노드 2의 [모듈 로그 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) 통해 원인을 분석하십시오.
+⚠️ node2에서 ALONE (녹색)에 도달하지 못했거나 VM1 시작되지 않은 경우 노드 2의 [모듈 로그 🖼️](/images/en/38-module-log-script-second.png) 통해 원인을 분석하십시오.
 
   * `node2`의 🔍 **로그** 아이콘을 클릭하여 모듈 로그를 열고, 검사기가 오류를 감지하여 모듈을 중지시키는 등의 오류 메시지를 찾으십시오.
   * 로그에서 `start_prim`을 클릭하면 스크립트의 출력 메시지가 오른쪽에 표시되며, 예를 들어 VM1이 제대로 시작되지 않은 경우 오류를 감지할 수 있습니다.
@@ -241,12 +241,12 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
 
 ⚠️ 모든 것이 정상이라면 node1을 시작하십시오. 그러면 Node1이 node2로부터 복제된 디렉터리를 다시 동기화합니다.
 
-문제가 발생하면 node2를 중지하고 [node1이 기본 노드로 시작되도록 강제하면 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png) 중지 시점에 로컬에서 정상적인 데이터로 다시 시작됩니다.
+문제가 발생하면 node2를 중지하고 [node1이 기본 노드로 시작되도록 강제하면 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png) 중지 시점에 로컬에서 정상적인 데이터로 다시 시작됩니다.
 
-ℹ️ 클러스터에서 발생하는 상황을 이해하는 데 도움이 될 수 있는 🕒 **[타임라인 🖼️ 이](/wp-content/uploads/2026/05/safekit-console-timeline.png)** 있습니다.
+ℹ️ 클러스터에서 발생하는 상황을 이해하는 데 도움이 될 수 있는 🕒 **[타임라인 🖼️ 이](/images/en/safekit-console-timeline.png)** 있습니다.
 
 
-![PRIM 서버에서 {{ .Get "app" }} 모듈을 중지합니다](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![PRIM 서버에서 {{ .Get "app" }} 모듈을 중지합니다](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. 필요한 경우 스플릿 브레인 체커를 구성합니다 {#16-if-necessary-configure-a-splitbrain-checker}
@@ -263,7 +263,7 @@ VM1의 모든 파일이 동일한 폴더에 있지 않은 경우 {{ .Get "app" }
   * 참고: 공백으로 구분된 여러 IP를 설정할 수 있습니다. 네트워크 격리 시 한 노드에서는 IP 주소에 액세스할 수 있지만 다른 노드에서는 액세스할 수 없는지 확인하십시오.
 
 
-![{{ .Get "app" }} 분할 브레인 매개변수를 입력하세요](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![{{ .Get "app" }} 분할 브레인 매개변수를 입력하세요](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. VM 내에서 중요 서비스가 실패할 경우 자동 재시작 {#17-automatic-restart-if-a-critical-service-fails-inside-the-vm}
@@ -281,7 +281,7 @@ VM 내의 중요한 서비스에 장애가 발생할 때 자동 다시 시작 �
 이 기능을 테스트하려면 작업 관리자를 사용하여 중요 서비스와 관련된 프로세스를 종료(작업 끝내기)하십시오. 서비스 관리자 또는 "net stop" 명령을 통해 서비스를 정상적으로 중지하면 Windows 서비스 관리자 내에서 복구 작업이 트리거되지 않습니다.
 
 
-![중요 서비스 장애 시 {{ .Get "app" }} VM 장애 조치](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![중요 서비스 장애 시 {{ .Get "app" }} VM 장애 조치](/images/en/hyperv-critical-service.png)
 
 
 ### 18. 지원 {#18-support}
@@ -292,6 +292,6 @@ VM 내의 중요한 서비스에 장애가 발생할 때 자동 다시 시작 �
 ℹ️ [지원에 대한 자세한 정보는 여기에서 확인하세요](/ko/resources/safekit-support/).
 
 
-![지원을 위해 {{ .Get "app" }} 스냅샷을 찍으세요](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![지원을 위해 {{ .Get "app" }} 스냅샷을 찍으세요](/images/en/30-snapshots-mirror.png)
 
 

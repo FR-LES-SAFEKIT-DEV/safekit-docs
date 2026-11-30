@@ -45,7 +45,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ To secure the web console, see 🛠️ [11\. Securing the SafeKit web service](/resources/safekit-user-guide-82/#https) in the User's Guide.
 
 
-![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/01-login-large.png)
+![Start the SafeKit web console to configure the {{ .Get "app" }} cluster](/images/en/01-login-large.png)
 
 
 ### 3. Configure node addresses
@@ -61,7 +61,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ If you click on `Advanced configuration`, the `cluster.xml` file is displayed. This file is automatically populated by the console and deployed on the nodes.
 
 
-![Enter the nodes of the {{ .Get "app" }} cluster](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Enter the nodes of the {{ .Get "app" }} cluster](/images/en/02-cluster-edit.png)
 
 
 ### 4. Select a module
@@ -74,7 +74,7 @@ You can also run the console in a browser on a workstation external to the clust
 ℹ️ The console looks for `xxx.safe` in the `Application_Modules/generic/` directory on the connection node (`node1`) if you placed a module there during installation.
 
 
-![Choose the module for {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choose the module for {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configure the module
@@ -103,7 +103,7 @@ This will be the case, for example, when switching between primary and secondary
 ℹ️ When you apply the SafeKit configuration, the `Automatic Start Action` of the virtual machine is set to `Nothing` in {{ .Get "app" }}. This ensures that the VM does not start automatically when the Hyper‑V host starts, but is instead started only when the module itself is started.
 
 
-![Enter the {{ .Get "app" }} parameters](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png)
+![Enter the {{ .Get "app" }} parameters](/images/en/19-module-hyperv-edit-config-1.png)
 
 
 ### 6. Custom checker to detect VM malfunction {#vm-checker}
@@ -118,14 +118,14 @@ If the {{ .Get "app" }} Heartbeat Service does not respond to the message (VM lo
   * If you set `stopstart` in `Action`, there is a direct failover on the other {{ .Get "app" }} node as soon as the VM does not respond to heartbeats.
 
 
-ℹ️ For maintenance, if you want to stop the virtual machine, the custom checker will restart it automatically. To avoid that, you can temporarily [suspend the checker 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Or you can remove it by deleting the configuration line in the console.
+ℹ️ For maintenance, if you want to stop the virtual machine, the custom checker will restart it automatically. To avoid that, you can temporarily [suspend the checker 🖼️](/images/en/safekit-disable-checkers.png). Or you can remove it by deleting the configuration line in the console.
 
-ℹ️ It’s the same when you want to restore a checkpoint. {{ .Get "app" }} will stop the VM to perform the operation, and the VM checker may react negatively by automatically restarting the VM. To avoid this, [suspend the checker 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png) before proceeding with the operation.
+ℹ️ It’s the same when you want to restore a checkpoint. {{ .Get "app" }} will stop the VM to perform the operation, and the VM checker may react negatively by automatically restarting the VM. To avoid this, [suspend the checker 🖼️](/images/en/safekit-disable-checkers.png) before proceeding with the operation.
 
 ℹ️ By default, the custom checker allows 50 seconds for the VM to boot before considering it unavailable. If your {{ .Get "app" }} VM requires more time to start, you can increase this delay by adding -InitialGrace to the vmcheck.ps1 custom checker in userconfig.xml. The value is expressed in 5-second increments. For example, -InitialGrace 20 allows a 100-second grace period: `<custom ident="VM1" exec="vmcheck.ps1" arg="%VM_NAME% -InitialGrace 20" when="prim" action="restart"></custom>`.
 
 
-![Enter the {{ .Get "app" }} custom checker parameters](/wp-content/uploads/2024/04/safekit-custom-checker-hyperv.png)
+![Enter the {{ .Get "app" }} custom checker parameters](/images/en/safekit-custom-checker-hyperv.png)
 
 
 ### 7. Edit scripts (optional)
@@ -138,7 +138,7 @@ If the {{ .Get "app" }} Heartbeat Service does not respond to the message (VM lo
   * Keep encryption of communication between nodes.
 
 
-![Communication encryption of the {{ .Get "app" }} module](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Communication encryption of the {{ .Get "app" }} module](/images/en/07-module-encryption.png)
 
 
 ### 9. Save and apply
@@ -146,7 +146,7 @@ If the {{ .Get "app" }} Heartbeat Service does not respond to the message (VM lo
   * `Save and apply` the configuration and scripts on both nodes.
 
 
-![Save and apply the {{ .Get "app" }} module configuration](/wp-content/uploads/2024/03/08-module-save.png)
+![Save and apply the {{ .Get "app" }} module configuration](/images/en/08-module-save.png)
 
 
 ### 10. Verify successful configuration
@@ -155,7 +155,7 @@ If the {{ .Get "app" }} Heartbeat Service does not respond to the message (VM lo
   * If the configuration `Failure` ❌ occurs on one node, open the ▼ accordion for that node and review the messages. Note that you can use the SafeKit AI 🤖 for assistance.
 
 
-![Check the {{ .Get "app" }} module configuration success](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Check the {{ .Get "app" }} module configuration success](/images/en/09-module-save-check.png)
 
 
 ### 11. Start the node with up-to-date data
@@ -172,7 +172,7 @@ When node 2 is started, all data will be copied from node 1 to node 2.
 ⚠️ Use `Start` for subsequent starts: SafeKit retains the most up-to-date server. Starting `As primary` is a special start-up the first time or during exceptional operations.
 
 
-![Start as primary the {{ .Get "app" }} node with the up-to-date data](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Start as primary the {{ .Get "app" }} node with the up-to-date data](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Wait for the transition to ALONE (green)
@@ -180,17 +180,17 @@ When node 2 is started, all data will be copied from node 1 to node 2.
   * Node 1 should reach the ALONE (green) state, which means that the `start_prim` script has been executed on node 1.
 
 
-⚠️ If ALONE (green) is not reached or if VM1 is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) of node 1.
+⚠️ If ALONE (green) is not reached or if VM1 is not started, analyze why with the [module log 🖼️](/images/en/24-module-log-script.png) of node 1.
 
   * Click the 🔍 **log** icon of `node1` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right, and you can detect errors, for example if VM1 did not start correctly.
   * Use the SafeKit AI 🤖 for assistance with log messages.
 
 
-⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ If the cluster is in `WAIT (red) not uptodate, STOP (red) not uptodate` state, stop the WAIT node and [force its start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![The first {{ .Get "app" }} node starts as primary and becomes ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Start node 2
@@ -202,13 +202,13 @@ When node 2 is started, all data will be copied from node 1 to node 2.
 ℹ️ Node 2 stays in the SECOND (orange) state while resynchronizing the replicated directories (copy from node 1 to node 2).
 
   * This may take a while depending on the size of files to resynchronize in replicated directories and the network bandwidth.
-  * To see the progress of the copy, see the [module log 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) and the [replication resources 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
+  * To see the progress of the copy, see the [module log 🖼️](/images/en/27-module-log-reintegration.png) and the [replication resources 🖼️](/images/en/26-replication-resources-reintegration.png) of node 2. Use the SafeKit AI 🤖 for assistance with log messages.
 
 
 ℹ️ When using {{ .Get "app" }} differencing disks, only the differencing disk needs resynchronization after the initial sync, saving time for large virtual hard disks.
 
 
-![Start the {{ .Get "app" }} node 2](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Start the {{ .Get "app" }} node 2](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Verify that the cluster is operational
@@ -219,7 +219,7 @@ When node 2 is started, all data will be copied from node 1 to node 2.
 Only changes inside files are replicated in real time in this state.
 
 
-![The {{ .Get "app" }} node 2 is SECOND (green)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![The {{ .Get "app" }} node 2 is SECOND (green)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Testing
@@ -229,7 +229,7 @@ Only changes inside files are replicated in real time in this state.
   * Check with {{ .Get "app" }} manager that `VM1` is running on node 2.
 
 
-⚠️ If ALONE (green) is not reached on node2 or if VM1 is not started, analyze why with the [module log 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) of node 2.
+⚠️ If ALONE (green) is not reached on node2 or if VM1 is not started, analyze why with the [module log 🖼️](/images/en/38-module-log-script-second.png) of node 2.
 
   * Click the 🔍 **log** icon of `node2` to open the module log and look for error messages such as a checker detecting an error and stopping the module.
   * Click on `start_prim` in the log: output messages of the script are displayed on the right, and you can detect errors, for example if VM1 did not start correctly.
@@ -240,12 +240,12 @@ Only changes inside files are replicated in real time in this state.
 
 ⚠️ If everything is okay, start node1. Node1 then resynchronizes the replicated directories from node2.
 
-If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
+If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), which will restart with its locally healthy data at the time of the stop.
 
-ℹ️ Note that you have a 🕒 **[timeline 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** that can be helpful to understand what happens in the cluster.
+ℹ️ Note that you have a 🕒 **[timeline 🖼️](/images/en/safekit-console-timeline.png)** that can be helpful to understand what happens in the cluster.
 
 
-![Stop the {{ .Get "app" }} module on the PRIM server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stop the {{ .Get "app" }} module on the PRIM server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. If necessary, configure a splitbrain checker
@@ -262,7 +262,7 @@ If things go wrong, stop node2 and [force node 1 to start as primary 🖼️](/w
   * Note: you can set several IPs separated by white spaces. Make sure that the IP addresses are accessible from one node but not from the other in the event of network isolation.
 
 
-![Enter the {{ .Get "app" }} splitbrain parameters](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Enter the {{ .Get "app" }} splitbrain parameters](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Automatic restart if a critical service fails inside the VM
@@ -280,7 +280,7 @@ Of course, you can implement more subtle recovery with your own scripts. However
 To test the feature, use Task Manager and kill the process (End task) associated with the critical service. A clean stop of the service through Service Manager or the "net stop" command does not trigger the recovery action inside Windows Service Manager.
 
 
-![Failover of the {{ .Get "app" }} VM when a critical service fails](/wp-content/uploads/2023/11/hyperv-critical-service.png)
+![Failover of the {{ .Get "app" }} VM when a critical service fails](/images/en/hyperv-critical-service.png)
 
 
 ### 18. Support
@@ -291,6 +291,6 @@ To test the feature, use Task Manager and kill the process (End task) associated
 ℹ️ [More information on the support here](/resources/safekit-support/).
 
 
-![Take the {{ .Get "app" }} snapshots for support](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Take the {{ .Get "app" }} snapshots for support](/images/en/30-snapshots-mirror.png)
 
 

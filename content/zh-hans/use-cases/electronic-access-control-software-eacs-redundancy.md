@@ -7,14 +7,14 @@ lang: "zh-hans"
 topics: "什么是电子门禁系统 (EACS)？, 为什么 EACS 软件至关重要？, 主要 EACS 供应商, SafeKit 为 EACS 软件的冗余和高可用性提供了两种解决方案, SafeKit，安全市场公认的解决方案"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 51 expressions"
-image: "/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs-512-512.jpg"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # 门禁控制（EACS）的高可用 {#high-availability-for-access-control-eacs}
 
-![电子门禁控制软件 (EACS) 的高可用性和冗余性](/wp-content/uploads/2026/05/safekit-eacs-512-512.jpg)
+![电子门禁控制软件 (EACS) 的高可用性和冗余性](/images/en/safekit-eacs-512-512.jpg)
 
 ##  什么是电子门禁系统 (EACS)？ {#what-is-an-electronic-access-control-system-eacs}
 

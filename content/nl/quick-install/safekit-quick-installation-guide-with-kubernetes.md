@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Kubernetes, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Kubernetes-oplossing, Installatie en configuratie van de SafeKit/Kubernetes-oplossing op Linux (k3s.safe), Wat zijn de verschillende scenario's in geval van netwerkisolatie in een cluster?, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ Het antwoord moet vergelijkbaar zijn met de afbeelding.
   * Controleer met Linux opdrachtregels of K3S op beide knooppunten is gestart (gestart in `start_prim` en `start_second`) en dat MariaDB is gestart op het primaire knooppunt (gestart in `start_prim`).
 
 
-![Kubernetes cluster gestart in de SafeKit webconsole](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Kubernetes cluster gestart in de SafeKit webconsole](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. Testen {#7-testing}
@@ -131,30 +131,30 @@ Het antwoord moet vergelijkbaar zijn met de afbeelding.
   * Controleer met de opdrachtregels op Linux de failover van services (gestopt op node 1 in het `stop_prim`-script en gestart op node 2 in het `start_prim` script). MariaDB en K3S moeten op node2 draaien.
 
 
-![Waarschuwing](/wp-content/uploads/2022/07/warning-small.png)
+![Waarschuwing](/images/en/warning-small.png)
 
 
 Als ALONE (groen) niet wordt bereikt op node2, analyseer dan waarom met het modullogboek van node 2.
 
   * Klik op `node2` om het modulelogboek weer te geven.
-  * [Voorbeeld van een SQL Server-moduillogboek](</wp-content/uploads/2024/03/24-module-log-script.png>) waarin de servicenaam in `start_prim` ongeldig is. Het proces sqlserver.exe wordt gemonitord, maar omdat het niet wordt gestart, stopt de module uiteindelijk.
+  * [Voorbeeld van een SQL Server-moduillogboek](</images/en/24-module-log-script.png>) waarin de servicenaam in `start_prim` ongeldig is. Het proces sqlserver.exe wordt gemonitord, maar omdat het niet wordt gestart, stopt de module uiteindelijk.
 
 
-![Waarschuwing](/wp-content/uploads/2022/07/warning-small.png)
+![Waarschuwing](/images/en/warning-small.png)
 
 
 Als alles in orde is, start u node1 op, die de gerepliceerde mappen van node2 opnieuw synchroniseert.
 
-Als er iets misgaat, stop dan node2 en [forceer de start als primair](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>) van node1, die opnieuw zal opstarten met zijn lokaal gezonde gegevens op het moment van de stop.
+Als er iets misgaat, stop dan node2 en [forceer de start als primair](</images/en/10-monitoring-mirror-stop-stop-prim.png>) van node1, die opnieuw zal opstarten met zijn lokaal gezonde gegevens op het moment van de stop.
 
 
-![Opmerking](/wp-content/uploads/2022/07/note.png)
+![Opmerking](/images/en/note.png)
 
 
 🛠️ [Meer informatie over de tests vindt u in de gebruikershandleiding.](</nl/resources/safekit-user-guide-82/#tests>)
 
 
-![Stop de module op de PRIM server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stop de module op de PRIM server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. Probeer het cluster met een Kubernetes-applicatie zoals WordPress {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ De vorige helm-opdracht zou de WordPress-image moeten downloaden van `registry-1
   * Om ondersteuning te krijgen, maakt u 2 SafeKit `Snapshots` (2 .zip-bestanden), één voor elke node.
 
 
-![Opmerking](/wp-content/uploads/2022/07/note.png)
+![Opmerking](/images/en/note.png)
 
 
 🛠️ [Probleemoplossing in de gebruikershandleiding.](</nl/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![Maak screenshots ter ondersteuning](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Maak screenshots ter ondersteuning](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. Configureer indien nodig een split-brain-checker {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ De vorige helm-opdracht zou de WordPress-image moeten downloaden van `registry-1
   * `arg="witness IP"` is een argument voor de ping. Wijzig deze waarde met het IP-adres van de witness (een robuust element, meestal een router).
 
 
-![Voer de parameters in](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![Voer de parameters in](/images/en/05-module-mirror-edit-config.png)
 
 
 

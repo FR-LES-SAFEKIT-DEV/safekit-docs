@@ -7,14 +7,14 @@ lang: "ja"
 topics: "公共交通機関の運行管理室, なぜコントロールルームは重要なのでしょうか？, 公共交通機関向け SafeKit 高可用性ソリューション, RATP における実世界での導入"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/wp-content/uploads/2026/05/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ-512-512.jpg"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # 交通管制室の高可用性 {#high-availability-for-transport-control-rooms}
 
-![公共交通機関の高可用性：集中管理室](/wp-content/uploads/2026/05/safekit-occ-512-512.jpg)
+![公共交通機関の高可用性：集中管理室](/images/en/safekit-occ-512-512.jpg)
 
 ## 公共交通機関の運行管理室 {#public-transport-control-rooms}
 

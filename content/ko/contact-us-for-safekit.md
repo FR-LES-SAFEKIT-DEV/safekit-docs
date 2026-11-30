@@ -5,7 +5,7 @@ description: "Windows 및 Linux용 SafeKit 고가용성 소프트웨어에 관�
 lang: "ko"
 category: "home"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "ContactPage"
 ---
 

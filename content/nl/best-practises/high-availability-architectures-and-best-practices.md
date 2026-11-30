@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Wat zijn de architecturen voor hoge beschikbaarheid en de best practices?, Vergelijkende tabellen over architecturen en best practices voor hoge beschikbaarheid"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Dit artikel onderzoekt de verschillende architecturen voor hoge beschikbaarheid en de best practices door de voor- en nadelen van elke architectuur te bespreken.
 
 
-![Architecturen en best practices voor hoge beschikbaarheid](/wp-content/uploads/2023/03/high-availability-architectures-and-best-practices.png "w:400")
+![Architecturen en best practices voor hoge beschikbaarheid](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 De volgende vergelijkingstabellen lichten de architectuur en de best practices van SafeKit, een software voor hoge beschikbaarheid, in detail toe.

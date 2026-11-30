@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制, 目录, 同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失, 异步 HADR：通过慢速网络（广域网）进行灾难恢复, 如何结合 HADR 和备份实现全面的系统弹性, HADR 架构比较：快速网络与慢速网络, 视频指南：如何使用 SafeKit 实现 HADR"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -22,7 +22,7 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 因此，通过 SafeKit，环境可以免受硬件或软件故障的影响，并通过备份解决方案，可以防止逻辑错误和勒索软件等网络威胁。
 
 
-![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/wp-content/uploads/2026/01/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 **使用 SafeKit 实现高可用性，通过备份实现灾难恢复**
 
@@ -45,7 +45,7 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 ### 如何在高速网络上实现 HADR？ {#hadr-fast-network-architecture}
 
 
-![不使用共享磁盘的 HADR（高可用性和灾难恢复）架构](/wp-content/uploads/2023/02/remote-datacenters.png "w:256")
+![不使用共享磁盘的 HADR（高可用性和灾难恢复）架构](/images/en/remote-datacenters.png "w:256")
 
 
 要在高速网络上实施 HADR，请在远程站点上部署两个节点，以同时提供高可用性和灾难恢复。这种设置可确保即使整个站点发生故障，您的应用程序仍保持可用，而无需共享存储基础设施的复杂性。
@@ -68,7 +68,7 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 ### 如何在慢速网络上实施 HADR？ {#hadr-slow-network-architecture}
 
 
-![HADR 架构将高可用性与灾难恢复分离](/wp-content/uploads/2023/03/hadr-slow-network-1.png "w:256")
+![HADR 架构将高可用性与灾难恢复分离](/images/en/hadr-slow-network-1.png "w:256")
 
 
 要在慢速网络（广域网）上实施 HADR，架构通常将**高可用性**与**灾难恢复**分开。在这种情况下，两个节点部署在主站点以实现本地冗余，而单独的备份或异步复制策略用于保护远程站点的数据。
@@ -91,11 +91,11 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 ### 高可用性和数据备份的比较 {#ha-vs-backup-comparison}
 
 
-![SafeKit 高可用性软件徽标](/wp-content/uploads/2026/04/safekit-icon-512x512-1.png "w:64")
+![SafeKit 高可用性软件徽标](/images/en/safekit-icon-512x512-1.png "w:64")
 
  
 
-![数据备份策略图标](/wp-content/uploads/2026/01/backup-icon.png "w:64")
+![数据备份策略图标](/images/en/backup-icon.png "w:64")
 
 
 虽然**高可用性（HA）** 和**备份解决方案**对于数据保护都至关重要，但它们针对的风险不同。**由 SafeKit 驱动的高可用性**提供“实时”故障转移机制，以在服务器中断或硬件故障期间保持应用程序的可访问性。**相反，备份解决方案**充当“历史”存档。虽然高可用性通过实时复制数据来确保 99.99% 的系统可用性，但备份侧重于数据完整性，提供必要的恢复点以从逻辑错误、意外删除或勒索软件攻击中恢复。

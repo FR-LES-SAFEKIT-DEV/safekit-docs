@@ -6,7 +6,7 @@ category: "home"
 lang: "en"
 topics: "What SafeKit does, Choose your protection level, Ready-made modules for your applications, Customer use cases, Simple and predictable pricing, Limitations to consider, SafeKit Video Library"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
@@ -30,7 +30,7 @@ SafeKit combines four functions in a single product, managed from one web consol
 | **Automatic failback** | The repaired server resynchronizes in the background while the application keeps running. |
 | **Load balancing** | Network load balancing runs inside the servers, with no external load balancer or proxy. |
 
-![SafeKit web console monitoring a 2-node mirror cluster for Windows and Linux, with the PRIM and SECOND servers and active data replication](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png)
+![SafeKit web console monitoring a 2-node mirror cluster for Windows and Linux, with the PRIM and SECOND servers and active data replication](/images/en/mirror-monitoring-prim-second.png)
 
 You do not need a SAN, a quorum disk, Active Directory, or enterprise editions of your operating system or database.
 

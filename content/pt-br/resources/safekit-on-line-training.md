@@ -6,7 +6,7 @@ category: "resources"
 lang: "pt-br"
 topics: "Como acessar a plataforma de treinamento?, Vídeos de treinamento do SafeKit"
 hashpart: "certif, training82"
-image: "/wp-content/uploads/2026/04/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "Course"
 ---
 

@@ -7,7 +7,7 @@ lang: "es"
 topics: "Continuidad del negocio en una empresa distribuida"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 48 expressions"
-image: "/wp-content/uploads/2023/02/distributed-enterprise-1.png"
+image: "/images/en/distributed-enterprise-1.png"
 schemaType: "Article"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "Article"
 Una empresa distribuida ejecuta las mismas aplicaciones críticas en muchas sucursales. Con SafeKit, implementar docenas de clústeres idénticos es sencillo.
 
 
-![Software de continuidad de negocio en una empresa distribuida](/wp-content/uploads/2023/02/distributed-enterprise-1.png "w:300")
+![Software de continuidad de negocio en una empresa distribuida](/images/en/distributed-enterprise-1.png "w:300")
 
 
 ### ¿Cómo implementar un software de continuidad de negocio sin conocimientos informáticos específicos? {#how-to-deploy-a-business-continuity-software-without-specific-it-skills}

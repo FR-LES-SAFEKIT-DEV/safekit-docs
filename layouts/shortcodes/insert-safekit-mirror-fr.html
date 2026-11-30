@@ -9,7 +9,7 @@
 
 Le serveur 1 (PRIM) exécute l’application. Les clients se connectent à une [adresse IP virtuelle](/best-practises/how-a-virtual-ip-address-works/). SafeKit réplique en temps réel, par le réseau, les modifications faites dans les fichiers.
 
-![Réplication de fichiers au niveau octet pour {{ $app }} dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Réplication de fichiers au niveau octet pour {{ $app }} dans un cluster mirror SafeKit](/images/en/safekit-prim-second-300.png "w:300")
 
 La réplication est [synchrone](/best-practises/synchronous-replication-vs-asynchronous-replication/). Contrairement à la réplication asynchrone, aucune donnée n’est perdue si un serveur tombe en panne.
 
@@ -21,7 +21,7 @@ Quand le serveur 1 tombe en panne, le serveur 2 prend le relais. SafeKit bascule
 
 Sur le serveur 2, l’application retrouve à jour les fichiers répliqués par SafeKit. L’application continue de s’exécuter sur le serveur 2. Elle modifie ses fichiers localement, et ces modifications ne sont plus répliquées vers le serveur 1.
 
-![Failover de l’application dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover de l’application dans un cluster mirror SafeKit](/images/en/safekit-stop-alone-300.png "w:300")
 
 Le temps de failover est égal au temps de détection de la panne (30 secondes par défaut) plus le temps de démarrage de l’application.
 
@@ -31,7 +31,7 @@ Pour le failback, vous corrigez le problème sur le serveur 1 et vous le redéma
 
 SafeKit resynchronise automatiquement les fichiers. Il met à jour uniquement les fichiers modifiés sur le serveur 2 pendant l’arrêt du serveur 1.
 
-![Failback dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback dans un cluster mirror SafeKit](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 Le failback ne perturbe pas l’application, qui continue de s’exécuter sur le serveur 2.
 
@@ -39,13 +39,13 @@ Le failback ne perturbe pas l’application, qui continue de s’exécuter sur l
 
 Après la resynchronisation, les fichiers sont de nouveau en mode miroir, comme à l’étape 1. Le cluster est de nouveau en haute disponibilité : l’application s’exécute sur le serveur 2, et SafeKit réplique les modifications des fichiers vers le serveur 1.
 
-![Retour au fonctionnement normal dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Retour au fonctionnement normal dans un cluster mirror SafeKit](/images/en/safekit-second-prim-300.png "w:300")
 
 Pour exécuter de nouveau l’application sur le serveur 1, vous pouvez la basculer manuellement dans la console web au moment opportun. Vous pouvez aussi configurer une bascule automatique.
 
 ### Comment configurer un cluster mirror SafeKit ? {#safekit-mirror-cluster-configure}
 
-![Console web SafeKit : configuration d’un cluster mirror, avec réseaux de heartbeat, adresse IP virtuelle et réplication de répertoires en temps réel](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![Console web SafeKit : configuration d’un cluster mirror, avec réseaux de heartbeat, adresse IP virtuelle et réplication de répertoires en temps réel](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 La **console web SafeKit** rend la configuration de la haute disponibilité simple. En quelques étapes, vous mettez en place un **cluster mirror SafeKit** :
 
@@ -59,7 +59,7 @@ Le cluster SafeKit inclut un checker de split-brain. Il résout les problèmes d
 
 ### Comment surveiller un cluster mirror SafeKit ? {#safekit-mirror-cluster-monitoring}
 
-![Console web SafeKit : surveillance d’un cluster mirror à 2 nœuds, avec les états PRIM et SECOND et la réplication en temps réel active](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![Console web SafeKit : surveillance d’un cluster mirror à 2 nœuds, avec les états PRIM et SECOND et la réplication en temps réel active](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 La **console web SafeKit** donne une vue unique de votre infrastructure de haute disponibilité. Les administrateurs peuvent surveiller l’**état** du cluster et suivre la synchronisation des données en temps réel.
 

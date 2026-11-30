@@ -7,7 +7,7 @@ lang: "it"
 topics: "Come funziona un cluster attivo-attivo con replica in tempo reale?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 41 expressions"
-image: "/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-mirror-mirror-300-1.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 Due server eseguono applicazioni e si eseguono il backup a vicenda. Questo processo è chiamato failover reciproco: ogni server è il backup dell’altro server. Ogni applicazione utilizza le proprie directory di file replicate.
 
 
-![Cluster attivo-attivo SafeKit con replica in tempo reale](/wp-content/uploads/2023/02/safekit-mirror-mirror-300-1.png "w:300")
+![Cluster attivo-attivo SafeKit con replica in tempo reale](/images/en/safekit-mirror-mirror-300-1.png "w:300")
 
 
 Se un server in un cluster attivo-attivo si guasta, tutte le applicazioni vengono eseguite sul server rimanente. Quando il server guasto si riavvia, ogni applicazione ritorna al suo server primario predefinito.

@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "集群中网络隔离的不同场景有哪些？, 在 Windows 或 Linux 集群中，心跳和故障转移是如何工作的？, 脑裂和仲裁，服务器位于两个远程机房, 使用 SafeKit 脑裂检测器实现简单的集群仲裁"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 54 expressions"
-image: "/wp-content/uploads/2023/02/quorum-with-remote-sites.png"
+image: "/images/en/quorum-with-remote-sites.png"
 schemaType: "TechArticle"
 ---
 
@@ -44,7 +44,7 @@ SafeKit 软件支持多个心跳。两台服务器共享的每个网络都可以
 ## 脑裂和仲裁，服务器位于两个远程机房 {#split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms}
 
 
-![Windows 或 Linux 集群中的心跳、故障转移和仲裁](/wp-content/uploads/2023/02/quorum-with-remote-sites.png "w:200")
+![Windows 或 Linux 集群中的心跳、故障转移和仲裁](/images/en/quorum-with-remote-sites.png "w:200")
 
 
 ### 两个远程机房 {#remote-computer-rooms}

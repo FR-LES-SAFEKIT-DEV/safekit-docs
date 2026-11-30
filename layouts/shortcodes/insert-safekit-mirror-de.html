@@ -9,7 +9,7 @@
 
 Server 1 (PRIM) führt die Anwendung aus. Die Clients verbinden sich mit einer [virtuellen IP-Adresse](/best-practises/how-a-virtual-ip-address-works/). SafeKit repliziert die Änderungen in den Dateien in Echtzeit über das Netzwerk.
 
-![Dateireplikation auf Byte-Ebene für {{ $app }} in einem SafeKit-Mirror-Cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Dateireplikation auf Byte-Ebene für {{ $app }} in einem SafeKit-Mirror-Cluster](/images/en/safekit-prim-second-300.png "w:300")
 
 Die Replikation ist [synchron](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders als bei asynchroner Replikation gehen bei einem Serverausfall keine Daten verloren.
 
@@ -21,7 +21,7 @@ Wenn Server 1 ausfällt, übernimmt Server 2. SafeKit schaltet die virtuelle IP-
 
 Auf Server 2 findet die Anwendung die von SafeKit replizierten Dateien auf dem neuesten Stand. Die Anwendung läuft auf Server 2 weiter. Sie ändert ihre Dateien lokal, und diese Änderungen werden nicht mehr auf Server 1 repliziert.
 
-![Failover der Anwendung in einem SafeKit-Mirror-Cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![Failover der Anwendung in einem SafeKit-Mirror-Cluster](/images/en/safekit-stop-alone-300.png "w:300")
 
 Die Failover-Zeit ist die Zeit zur Erkennung des Ausfalls (standardmäßig 30 Sekunden) plus die Startzeit der Anwendung.
 
@@ -31,7 +31,7 @@ Für das Failback beheben Sie das Problem auf Server 1 und starten ihn neu.
 
 SafeKit resynchronisiert die Dateien automatisch. Es aktualisiert nur die Dateien, die auf Server 2 geändert wurden, während Server 1 gestoppt war.
 
-![Failback in einem SafeKit-Mirror-Cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![Failback in einem SafeKit-Mirror-Cluster](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 Das Failback stört die Anwendung nicht. Sie läuft auf Server 2 weiter.
 
@@ -39,13 +39,13 @@ Das Failback stört die Anwendung nicht. Sie läuft auf Server 2 weiter.
 
 Nach der Resynchronisation sind die Dateien wieder im Spiegelmodus, wie in Schritt 1. Der Cluster ist wieder hochverfügbar: Die Anwendung läuft auf Server 2, und SafeKit repliziert die Dateiänderungen auf Server 1.
 
-![Rückkehr zum Normalbetrieb in einem SafeKit-Mirror-Cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![Rückkehr zum Normalbetrieb in einem SafeKit-Mirror-Cluster](/images/en/safekit-second-prim-300.png "w:300")
 
 Um die Anwendung wieder auf Server 1 auszuführen, können Sie sie zu einem geeigneten Zeitpunkt manuell in der Webkonsole umschalten. Sie können auch ein automatisches Umschalten konfigurieren.
 
 ### Wie konfiguriert man einen SafeKit-Mirror-Cluster? {#safekit-mirror-cluster-configure}
 
-![SafeKit-Webkonsole: Konfiguration eines Mirror-Clusters mit Heartbeat-Netzwerken, virtueller IP-Adresse und Echtzeit-Replikation von Ordnern](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit-Webkonsole: Konfiguration eines Mirror-Clusters mit Heartbeat-Netzwerken, virtueller IP-Adresse und Echtzeit-Replikation von Ordnern](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 Mit der **SafeKit-Webkonsole** ist die Konfiguration der Hochverfügbarkeit einfach. In wenigen Schritten richten Sie einen **SafeKit-Mirror-Cluster** ein:
 
@@ -59,7 +59,7 @@ Der SafeKit-Cluster enthält einen Split-Brain-Checker. Er löst Probleme bei Ne
 
 ### Wie überwacht man einen SafeKit-Mirror-Cluster? {#safekit-mirror-cluster-monitoring}
 
-![SafeKit-Webkonsole: Überwachung eines Mirror-Clusters mit 2 Knoten, mit den Zuständen PRIM und SECOND und aktiver Echtzeit-Replikation](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![SafeKit-Webkonsole: Überwachung eines Mirror-Clusters mit 2 Knoten, mit den Zuständen PRIM und SECOND und aktiver Echtzeit-Replikation](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 Die **SafeKit-Webkonsole** bietet eine einheitliche Sicht auf Ihre Hochverfügbarkeitsinfrastruktur. Administratoren können den **Zustand** des Clusters überwachen und die Datensynchronisation in Echtzeit verfolgen.
 

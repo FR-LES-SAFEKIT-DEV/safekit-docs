@@ -9,7 +9,7 @@
 
 服务器 1（PRIM）运行应用程序。客户端连接到一个[虚拟 IP 地址](/best-practises/how-a-virtual-ip-address-works/)。SafeKit 通过网络实时复制文件中的更改。
 
-![SafeKit mirror 集群中适用于 {{ $app }} 的字节级文件复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![SafeKit mirror 集群中适用于 {{ $app }} 的字节级文件复制](/images/en/safekit-prim-second-300.png "w:300")
 
 复制是[同步](/best-practises/synchronous-replication-vs-asynchronous-replication/)的。与异步复制不同，即使服务器发生故障，也不会丢失数据。
 
@@ -21,7 +21,7 @@
 
 在服务器 2 上，应用程序可以找到 SafeKit 已复制的最新文件。应用程序继续在服务器 2 上运行。它在本地修改文件，这些更改不再复制到服务器 1。
 
-![SafeKit mirror 集群中的应用程序故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+![SafeKit mirror 集群中的应用程序故障切换](/images/en/safekit-stop-alone-300.png "w:300")
 
 故障切换时间等于故障检测时间（默认 30 秒）加上应用程序启动时间。
 
@@ -31,7 +31,7 @@
 
 SafeKit 自动重新同步文件。它只更新服务器 1 停止期间在服务器 2 上修改过的文件。
 
-![SafeKit mirror 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+![SafeKit mirror 集群中的故障恢复](/images/en/safekit-resynchro-alone-300.png "w:300")
 
 故障恢复不会干扰应用程序，应用程序继续在服务器 2 上运行。
 
@@ -39,13 +39,13 @@ SafeKit 自动重新同步文件。它只更新服务器 1 停止期间在服务
 
 重新同步后，文件再次处于镜像模式，与步骤 1 相同。集群恢复高可用性：应用程序在服务器 2 上运行，SafeKit 将文件更改复制到服务器 1。
 
-![SafeKit mirror 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+![SafeKit mirror 集群恢复正常运行](/images/en/safekit-second-prim-300.png "w:300")
 
 如果希望应用程序再次在服务器 1 上运行，可以在合适的时间通过 Web 控制台手动切换。也可以配置自动切换。
 
 ### 如何配置 SafeKit mirror 集群？ {#safekit-mirror-cluster-configure}
 
-![SafeKit Web 控制台：配置 mirror 集群，包括心跳网络、虚拟 IP 地址和文件夹实时复制](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web 控制台：配置 mirror 集群，包括心跳网络、虚拟 IP 地址和文件夹实时复制](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 **SafeKit Web 控制台**让高可用性的配置变得简单。只需几个步骤，即可搭建 **SafeKit mirror 集群**：
 
@@ -59,7 +59,7 @@ SafeKit 集群包含一个脑裂检查器。它无需第三台见证服务器或
 
 ### 如何监控 SafeKit mirror 集群？ {#safekit-mirror-cluster-monitoring}
 
-![SafeKit Web 控制台：监控双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及正在进行的实时复制](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
+![SafeKit Web 控制台：监控双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及正在进行的实时复制](/images/en/mirror-monitoring-prim-second.png "w:604")
 
 **SafeKit Web 控制台**提供高可用性基础架构的统一视图。管理员可以监控集群的**状态**，并实时跟踪数据同步。
 

@@ -41,12 +41,12 @@ par :
 
         <source file='/var/lib/libvirt/images/vm1/vm1.qcow2'>
 
-  * Définissez l’[option de cache sur « aucune »](/wp-content/uploads/2022/07/kvm-2.png) dans le même fichier, pour l’intégrité des données en cas de panne : 
+  * Définissez l’[option de cache sur « aucune »](/images/en/kvm-2.png) dans le même fichier, pour l’intégrité des données en cas de panne : 
 
         <disk type='file' device='disk'> <driver name='qemu' type='qcow2' **cache='none'** />
 
   * Fermer le fichier de configuration vm1
-  * Désactiver [le démarrage automatique de vm1](/wp-content/uploads/2022/07/kvm-3.png) : 
+  * Désactiver [le démarrage automatique de vm1](/images/en/kvm-3.png) : 
 
         virsh autostart vm1 --disable
 
@@ -84,7 +84,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Pour sécuriser la console web, consultez 🛠️ [11. Sécuriser le service web SafeKit](/fr/resources/safekit-user-guide-82/#https) dans le Guide de l’utilisateur.
 
 
-![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Démarrez la console web SafeKit pour configurer le cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 3. Configurer les adresses des nœuds {#3-configure-node-addresses}
@@ -100,7 +100,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ Si vous cliquez sur `Advanced configuration`, le fichier `cluster.xml` s’affiche. Ce fichier est automatiquement renseigné par la console et déployé sur les nœuds.
 
 
-![Saisissez les nœuds du cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Saisissez les nœuds du cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 4. Sélectionnez un module {#4-select-a-module}
@@ -113,7 +113,7 @@ Vous pouvez également exécuter la console dans un navigateur sur un poste de t
 ℹ️ La console recherche `xxx.safe` dans le répertoire `Application_Modules/generic/` sur le nœud de connexion (`node1`) si vous y avez placé un module lors de l’installation.
 
 
-![Choisissez le module pour {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Choisissez le module pour {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 5. Configurer le module {#5-configure-the-module}
@@ -129,7 +129,7 @@ Nous supposons que les fichiers de la VM1 se trouvent dans `/var/lib/libvirt/ima
 ℹ️ Vous n’avez pas besoin de configurer une adresse IP virtuelle. VM1 sera redémarrée sur l’ {{ .Get "app" }} secondaire avec son adresse IP physique, et cette adresse IP sera redirigée.
 
 
-![Saisissez les paramètres {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Saisissez les paramètres {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 6. Vérificateur personnalisé pour détecter les dysfonctionnements de la machine virtuelle {#6-custom-checker-to-detect-vm-malfunction}
@@ -142,10 +142,10 @@ Le vérificateur personnalisé vérifie si la MV est en cours d’exécution (av
   * Si vous définissez `stopstart` dans `Action`, un basculement direct s’effectue sur l’autre nœud {{ .Get "app" }} dès que la machine virtuelle n’est plus en cours d’exécution.
 
 
-ℹ️ Pour la maintenance, si vous souhaitez arrêter la machine virtuelle, le vérificateur personnalisé la redémarrera automatiquement. Pour éviter cela, vous pouvez [suspendre temporairement le vérificateur 🖼️](/wp-content/uploads/2024/04/safekit-disable-checkers.png). Ou vous pouvez le supprimer en supprimant la ligne de configuration dans la console.
+ℹ️ Pour la maintenance, si vous souhaitez arrêter la machine virtuelle, le vérificateur personnalisé la redémarrera automatiquement. Pour éviter cela, vous pouvez [suspendre temporairement le vérificateur 🖼️](/images/en/safekit-disable-checkers.png). Ou vous pouvez le supprimer en supprimant la ligne de configuration dans la console.
 
 
-![Saisissez les paramètres du vérificateur personnalisé {{ .Get "app" }}](/wp-content/uploads/2024/12/custom-kvm-checker-2.png)
+![Saisissez les paramètres du vérificateur personnalisé {{ .Get "app" }}](/images/en/custom-kvm-checker-2.png)
 
 
 ### 7. Modifier les scripts (facultatif) {#7-edit-scripts-optional}
@@ -158,7 +158,7 @@ Le vérificateur personnalisé vérifie si la MV est en cours d’exécution (av
   * Conservez le chiffrement des communications entre les nœuds.
 
 
-![Chiffrement de la communication du module de l’ {{ .Get "app" }}](/wp-content/uploads/2024/03/07-module-encryption.png)
+![Chiffrement de la communication du module de l’ {{ .Get "app" }}](/images/en/07-module-encryption.png)
 
 
 ### 9. Enregistrer et appliquer {#9-save-and-apply}
@@ -166,7 +166,7 @@ Le vérificateur personnalisé vérifie si la MV est en cours d’exécution (av
   * `Save and apply` la configuration et les scripts sur les deux nœuds.
 
 
-![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/wp-content/uploads/2024/03/08-module-save.png)
+![Enregistrez et appliquez la configuration du module {{ .Get "app" }}](/images/en/08-module-save.png)
 
 
 ### 10. Vérifier la réussite de la configuration {#10-verify-successful-configuration}
@@ -175,7 +175,7 @@ Le vérificateur personnalisé vérifie si la MV est en cours d’exécution (av
   * Si l’ `Failure` de configuration ❌ se produit sur un nœud, ouvrez l’accordéon ▼ pour ce nœud et consultez les messages. Notez que vous pouvez utiliser l’IA SafeKit 🤖 pour obtenir de l’aide.
 
 
-![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/wp-content/uploads/2024/03/09-module-save-check.png)
+![Vérifier la réussite de la configuration du module {{ .Get "app" }}](/images/en/09-module-save-check.png)
 
 
 ### 11. Démarrer le nœud avec des données à jour {#11-start-the-node-with-up-to-date-data}
@@ -192,7 +192,7 @@ Lorsque le nœud 2 sera démarré, toutes les données seront copiées du nœud 
 ⚠️ Utilisez `Start` pour les démarrages suivants : SafeKit conserve le serveur le plus à jour. Démarrer `As primary` est un démarrage spécial la première fois ou lors d’opérations exceptionnelles.
 
 
-![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Démarrez le nœud {{ .Get "app" }} en tant que nœud principal avec les données à jour](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 12. Attendez la transition vers ALONE (vert) {#12-wait-for-the-transition-to-alone-green}
@@ -200,17 +200,17 @@ Lorsque le nœud 2 sera démarré, toutes les données seront copiées du nœud 
   * Le nœud 1 doit atteindre l’état ALONE (vert), ce qui signifie que le script `start_prim` a été exécuté sur le nœud 1.
 
 
-⚠️ Si ALONE (vert) n’est pas atteint ou si VM1 n’est pas démarré, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) du nœud 1.
+⚠️ Si ALONE (vert) n’est pas atteint ou si VM1 n’est pas démarré, analysez la raison avec le [journal du module 🖼️](/images/en/24-module-log-script.png) du nœud 1.
 
   * Cliquez sur l’icône **de journal** 🔍 du `node1` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite et les erreurs peuvent être détectées, comme le démarrage incorrect VM1.
   * Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-⚠️ Si le cluster est dans l’état `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Si le cluster est dans l’état `WAIT (red) not uptodate, STOP (red) not uptodate`, arrêtez le nœud WAIT et [forcez son démarrage en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![Le premier nœud {{ .Get "app" }} démarre en tant que primaire et devient ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 13. Démarrer le nœud 2 {#13-start-node-2}
@@ -223,10 +223,10 @@ Lorsque le nœud 2 sera démarré, toutes les données seront copiées du nœud 
 
   * Le nœud 2 reste dans le SECOND état (orange) pendant la resynchronisation des répertoires répliqués (copie du nœud 1 vers le nœud 2).
   * Cette opération peut prendre un certain temps en fonction de la taille des fichiers à resynchroniser dans les répertoires répliqués et de la bande passante du réseau.
-  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
+  * Pour voir la progression de la copie, consultez le [journal du module 🖼️](/images/en/27-module-log-reintegration.png) et les [ressources de réplication 🖼️](/images/en/26-replication-resources-reintegration.png) du nœud 2. Utilisez l’IA SafeKit 🤖 pour obtenir de l’aide concernant les messages du journal.
 
 
-![Démarrez le nœud 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Démarrez le nœud 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 14. Vérifiez que le cluster est opérationnel {#14-verify-that-the-cluster-is-operational}
@@ -237,7 +237,7 @@ Lorsque le nœud 2 sera démarré, toutes les données seront copiées du nœud 
 Dans cet état, seules les modifications apportées aux fichiers sont répliquées en temps réel.
 
 
-![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Le nœud {{ .Get "app" }} 2 est SECOND (vert)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 15. Tests {#15-testing}
@@ -247,7 +247,7 @@ Dans cet état, seules les modifications apportées aux fichiers sont répliqué
   * Vérifiez avec les outils {{ .Get "app" }} que `VM1` s’exécute sur le nœud 2.
 
 
-⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si VM1 n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) du nœud 2.
+⚠️ Si ALONE (vert) n’est pas atteint sur node2 ou si VM1 n’est pas démarrée, analysez la raison avec le [journal du module 🖼️](/images/en/38-module-log-script-second.png) du nœud 2.
 
   * Cliquez sur l’icône **de journal** 🔍 du `node2` pour ouvrir le journal du module et recherchez les messages d’erreur, tels qu’un vérificateur détectant une erreur et arrêtant le module.
   * Cliquez sur `start_prim` dans le journal : les messages de sortie du script sont affichés à droite et les erreurs peuvent être détectées, comme le démarrage incorrect VM1.
@@ -257,13 +257,13 @@ Dans cet état, seules les modifications apportées aux fichiers sont répliqué
 ⚠️
 
   * Si tout est correct, lancez une synchronisation sur node1, ce qui resynchronisera les répertoires répliqués à partir node2.
-  * Si les choses tournent mal, arrêtez node2 et [forcez le nœud 1 à démarrer en tant que primaire 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), qui redémarrera avec ses données localement saines au moment de l’arrêt.
+  * Si les choses tournent mal, arrêtez node2 et [forcez le nœud 1 à démarrer en tant que primaire 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), qui redémarrera avec ses données localement saines au moment de l’arrêt.
 
 
-ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/wp-content/uploads/2026/05/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
+ℹ️ Notez que vous disposez d’une 🕒 **[chronologie 🖼️](/images/en/safekit-console-timeline.png)** qui peut être utile pour comprendre ce qui se passe dans le cluster.
 
 
-![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Arrêtez le module {{ .Get "app" }} sur le serveur PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 16. Si nécessaire, configurez un vérificateur de scission de cerveau {#16-if-necessary-configure-a-splitbrain-checker}
@@ -280,7 +280,7 @@ Dans cet état, seules les modifications apportées aux fichiers sont répliqué
   * Remarque : vous pouvez définir plusieurs adresses IP séparées par des espaces. Notez que les adresses IP doivent être accessibles à partir d’un nœud, mais pas de l’autre en cas d’isolement du réseau.
 
 
-![Saisissez les paramètres de la fonction de détection de cerveau divisé {{ .Get "app" }}](/wp-content/uploads/2024/04/safekit-split-brain-checker.png)
+![Saisissez les paramètres de la fonction de détection de cerveau divisé {{ .Get "app" }}](/images/en/safekit-split-brain-checker.png)
 
 
 ### 17. Réplication des instantanés {#17-replicating-snapshots}
@@ -320,7 +320,7 @@ Les instantanés créés sur le nœud PRIM sont opérationnels sur le nœud 2 ap
         virsh snapshot-list vm1
 
 
-![Saisissez les paramètres {{ .Get "app" }}](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png)
+![Saisissez les paramètres {{ .Get "app" }}](/images/en/21-module-kvm-edit-config-1.png)
 
 
 ### 18. Soutien {#18-support}
@@ -331,6 +331,6 @@ Les instantanés créés sur le nœud PRIM sont opérationnels sur le nœud 2 ap
 ℹ️ [Plus d’informations sur l’assistance ici](/fr/resources/safekit-support/).
 
 
-![Prenez des captures d’écran {{ .Get "app" }} pour obtenir de l’aide](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Prenez des captures d’écran {{ .Get "app" }} pour obtenir de l’aide](/images/en/30-snapshots-mirror.png)
 
 

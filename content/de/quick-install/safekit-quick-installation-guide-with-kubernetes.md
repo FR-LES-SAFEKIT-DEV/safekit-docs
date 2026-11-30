@@ -7,7 +7,7 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Kubernetes, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Kubernetes-Lösung, Installation und Konfiguration der SafeKit/Kubernetes-Lösung unter Linux (k3s.safe), Welche verschiedenen Szenarien gibt es bei Netzwerktrennung in einem Cluster?, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -121,7 +121,7 @@ Die Antwort sollte dem Bild ähneln.
   * Überprüfen Sie mit Linux-Befehlszeilen, ob K3S auf beiden Knoten gestartet wurde (gestartet in `start_prim` und `start_second`) und ob MariaDB auf dem primären Knoten gestartet wurde (gestartet in `start_prim`).
 
 
-![Kubernetes Cluster in der SafeKit Webkonsole gestartet](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![Kubernetes Cluster in der SafeKit Webkonsole gestartet](/images/en/14-monitoring-prim-second.png)
 
 
 ### 7. Testen {#7-testing}
@@ -131,30 +131,30 @@ Die Antwort sollte dem Bild ähneln.
   * Überprüfen Sie mit Befehlszeilen unter Linux das Failover von Diensten (gestoppt auf Knoten 1 im `stop_prim`-Skript und gestartet auf Knoten 2 im `start_prim`-Skript). MariaDB und K3S sollten auf node2 laufen.
 
 
-![Warnung](/wp-content/uploads/2022/07/warning-small.png)
+![Warnung](/images/en/warning-small.png)
 
 
 Wenn ALONE (grün) auf node2 nicht erreicht wird, analysieren Sie dies mit dem Modulprotokoll von Knoten 2.
 
   * Klicken Sie auf `node2`, um das Modulprotokoll anzuzeigen.
-  * [Beispiel für ein SQL Server-Modulprotokoll,](</wp-content/uploads/2024/03/24-module-log-script.png>) bei dem der Dienstname in `start_prim` ungültig ist. Der sqlserver.exe-Prozess wird überwacht, aber da er nicht gestartet wird, stoppt das Modul am Ende.
+  * [Beispiel für ein SQL Server-Modulprotokoll,](</images/en/24-module-log-script.png>) bei dem der Dienstname in `start_prim` ungültig ist. Der sqlserver.exe-Prozess wird überwacht, aber da er nicht gestartet wird, stoppt das Modul am Ende.
 
 
-![Warnung](/wp-content/uploads/2022/07/warning-small.png)
+![Warnung](/images/en/warning-small.png)
 
 
 Wenn alles in Ordnung ist, starten Sie einen Start auf node1, wodurch die replizierten Verzeichnisse von node2 erneut synchronisiert werden.
 
-Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie den Start](</wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png>) von node1 als primären Knoten, der mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet wird.
+Wenn etwas schiefgeht, stoppen Sie node2 und [erzwingen Sie den Start](</images/en/10-monitoring-mirror-stop-stop-prim.png>) von node1 als primären Knoten, der mit seinen lokal intakten Daten zum Zeitpunkt des Stopps neu gestartet wird.
 
 
-![Hinweis](/wp-content/uploads/2022/07/note.png)
+![Hinweis](/images/en/note.png)
 
 
 🛠️ [Weitere Informationen zu den Tests finden Sie im Benutzerhandbuch.](</de/resources/safekit-user-guide-82/#tests>)
 
 
-![Stoppen Sie das Modul auf dem PRIM-Server](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Stoppen Sie das Modul auf dem PRIM-Server](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 8. Testen Sie den Cluster mit einer Kubernetes-Anwendung wie WordPress {#8-try-the-cluster-with-a-kubernetes-application-like-wordpress}
@@ -208,13 +208,13 @@ Der vorherige Helm-Befehl sollte das WordPress-Image von `registry-1.docker.io` 
   * Um Unterstützung zu erhalten, erstellen Sie 2 SafeKit `Snapshots` (2 .zip-Dateien), einen für jeden Knoten.
 
 
-![Hinweis](/wp-content/uploads/2022/07/note.png)
+![Hinweis](/images/en/note.png)
 
 
 🛠️ [Fehlerbehebung im Benutzerhandbuch.](</de/resources/safekit-user-guide-82/#Troubleshooting>)
 
 
-![Machen Sie Screenshots zur Unterstützung](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Machen Sie Screenshots zur Unterstützung](/images/en/30-snapshots-mirror.png)
 
 
 ### 10. Konfigurieren Sie bei Bedarf einen Split-Brain-Checker {#10-if-necessary-configure-a-splitbrain-checker}
@@ -241,7 +241,7 @@ Der vorherige Helm-Befehl sollte das WordPress-Image von `registry-1.docker.io` 
   * `arg="witness IP"` ist ein Argument für den Ping. Ändern Sie diesen Wert mit der IP-Adresse des Zeugen (ein robustes Element, typischerweise ein Router).
 
 
-![Geben Sie die Parameter ein](/wp-content/uploads/2024/03/05-module-mirror-edit-config.png)
+![Geben Sie die Parameter ein](/images/en/05-module-mirror-edit-config.png)
 
 
 

@@ -26,7 +26,7 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ Para proteger o console da web, consulte 🛠️ [11. Protegendo o serviço da web SafeKit](/pt-br/resources/safekit-user-guide-82/#https) no Guia do Usuário.
 
 
-![Inicie o console web SafeKit para configurar o cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/01-login-large.png)
+![Inicie o console web SafeKit para configurar o cluster {{ .Get "app" }}](/images/en/01-login-large.png)
 
 
 ### 2. Configurar endereços de nós {#2-configure-node-addresses}
@@ -42,7 +42,7 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ Se você clicar em `Advanced configuration`, o arquivo `cluster.xml` será exibido. Este arquivo é preenchido automaticamente pelo console e implantado nos nós.
 
 
-![Insira os nós do cluster {{ .Get "app" }}](/wp-content/uploads/2024/03/02-cluster-edit.png)
+![Insira os nós do cluster {{ .Get "app" }}](/images/en/02-cluster-edit.png)
 
 
 ### 3. Selecione um módulo {#3-select-a-module}
@@ -55,13 +55,13 @@ Você também pode executar o console em um navegador em uma estação de trabal
 ℹ️ O console procura por `xxx.safe` no diretório `Application_Modules/generic/` no nó de conexão (`node1`) se você colocou um módulo lá durante a instalação.
 
 
-![Escolha o módulo para {{ .Get "app" }}](/wp-content/uploads/2024/03/04-module-new.png)
+![Escolha o módulo para {{ .Get "app" }}](/images/en/04-module-new.png)
 
 
 ### 4. Configure o módulo {#4-configure-the-module}
 
   * Em `Module startup at boot`, escolha o início automático do módulo na inicialização sem atraso.
-  * Em `Macros`/`SERVICES`, insira os nomes dos serviços do seu aplicativo, na ordem de inicialização, separados por vírgulas. Consulte esta captura de tela para obter um exemplo visual dos [serviços Milestone XProtect 🖼️](/wp-content/uploads/2025/05/milestone-services.png).
+  * Em `Macros`/`SERVICES`, insira os nomes dos serviços do seu aplicativo, na ordem de inicialização, separados por vírgulas. Consulte esta captura de tela para obter um exemplo visual dos [serviços Milestone XProtect 🖼️](/images/en/milestone-services.png).
   * Nas `Heartbeat networks`, você deve ter uma única rede de pulsações na qual a replicação é feita. Se você adicionou uma LAN privada na etapa 2, poderá configurar duas pulsações com o fluxo de replicação na LAN privada.
   * Em `Virtual IP addresses`, insira um endereço IP virtual. Um endereço IP virtual é um endereço IP padrão na mesma rede IP (mesma sub-rede) que os endereços IP de ambos os nós.  
 Os clientes da aplicação devem ser configurados com o endereço IP virtual (ou o nome DNS associado ao endereço IP virtual).  
@@ -69,7 +69,7 @@ O endereço IP virtual é alterado automaticamente em caso de falha.
   * Em `Replicated directories`, defina os caminhos dos diretórios a serem replicados. Verifique se eles existem em ambos os nós e contêm os dados do aplicativo.  
 A replicação de dados e de logs é essencial para um banco de dados.  
 Você pode criar diretórios replicados adicionais conforme necessário.  
-Veja esta captura de tela para um exemplo visual da [replicação SQL Milestone XProtect 🖼️](/wp-content/uploads/2025/05/milestone-replication.png).
+Veja esta captura de tela para um exemplo visual da [replicação SQL Milestone XProtect 🖼️](/images/en/milestone-replication.png).
   * Em `Checkers`, você poderá configurar verificadores, se necessário, como monitoramento de processos, verificadores personalizados, TCP, ping ou verificadores de divisão de cérebro.  
 Por exemplo, se um nome de processo for exibido em `Monitored processes/services`, ele será monitorado com uma ação de reinicialização em caso de falha. A configuração de um nome de processo incorreto fará com que o módulo pare logo após o seu início.
 
@@ -81,7 +81,7 @@ Por exemplo, se um nome de processo for exibido em `Monitored processes/services
 ℹ️ Ao aplicar a configuração SafeKit, o `startup type` dos serviços é automaticamente definido como `Manual` nos serviços Windows. Isso garante que os serviços não sejam iniciados automaticamente quando o sistema é inicializado, mas sim apenas quando o próprio módulo é iniciado (o mesmo se aplica no Linux).
 
 
-![Acesse as configurações do módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/05-module-mirror-edit-config-3.png)
+![Acesse as configurações do módulo {{ .Get "app" }}](/images/en/05-module-mirror-edit-config-3.png)
 
 
 ### 5. Editar scripts (opcional) {#5-edit-scripts-optional}
@@ -92,7 +92,7 @@ Por exemplo, se um nome de processo for exibido em `Monitored processes/services
   * Além disso, `start_prim.ps1` verifica a inicialização de cada serviço e interrompe o módulo se algum serviço não for iniciado corretamente.
 
 
-![Acesse as configurações do módulo {{ .Get "app" }}](/wp-content/uploads/2026/09/28-module-edit-script.png)
+![Acesse as configurações do módulo {{ .Get "app" }}](/images/en/28-module-edit-script.png)
 
 
 ### 6. Criptografia de comunicação (opcional) {#6-communication-encryption-optional}
@@ -100,7 +100,7 @@ Por exemplo, se um nome de processo for exibido em `Monitored processes/services
   * Mantenha a criptografia da comunicação entre os nós.
 
 
-![Criptografia de comunicação do módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/07-module-encryption-1.png)
+![Criptografia de comunicação do módulo {{ .Get "app" }}](/images/en/07-module-encryption-1.png)
 
 
 ### 7. Salvar e aplicar {#7-save-and-apply}
@@ -108,7 +108,7 @@ Por exemplo, se um nome de processo for exibido em `Monitored processes/services
   * `Save and apply` a configuração e os scripts em ambos os nós.
 
 
-![Salve e aplique a configuração do módulo {{ .Get "app" }}](/wp-content/uploads/2025/05/08-module-save-1.png)
+![Salve e aplique a configuração do módulo {{ .Get "app" }}](/images/en/08-module-save-1.png)
 
 
 ### 8. Verifique se a configuração foi bem-sucedida {#8-verify-successful-configuration}
@@ -120,7 +120,7 @@ Por exemplo, se um nome de processo for exibido em `Monitored processes/services
 ⚠️ No Linux, você pode receber um erro nesta etapa se os diretórios replicados forem pontos de montagem. 🛠️ [Consulte SK-0030 para resolver o problema](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf).
 
 
-![Verifique se a configuração do módulo {{ .Get "app" }} foi bem-sucedida](/wp-content/uploads/2025/05/09-module-save-check-1.png)
+![Verifique se a configuração do módulo {{ .Get "app" }} foi bem-sucedida](/images/en/09-module-save-check-1.png)
 
 
 ### 9. Inicie o nó com dados atualizados {#9-start-the-node-with-up-to-date-data}
@@ -137,7 +137,7 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 ⚠️ Use `Start` para inícios subsequentes: SafeKit mantém o servidor mais atualizado. Iniciar `As primary` é um início especial na primeira vez ou durante operações excepcionais.
 
 
-![Inicie o nó {{ .Get "app" }} como primário com os dados atualizados](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png)
+![Inicie o nó {{ .Get "app" }} como primário com os dados atualizados](/images/en/10-monitoring-mirror-stop-stop-prim.png)
 
 
 ### 10. Aguarde a transição para ALONE (verde) {#10-wait-for-the-transition-to-alone-green}
@@ -145,17 +145,17 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
   * O nó 1 deve atingir o estado ALONE (verde), o que significa que o IP virtual está definido e que o script `start_prim` foi executado no nó 1.
 
 
-⚠️ Se ALONE (verde) não for atingido ou se o aplicativo não for iniciado, analise o motivo com o [log do módulo 🖼️](/wp-content/uploads/2024/03/24-module-log-script.png) do nó 1.
+⚠️ Se ALONE (verde) não for atingido ou se o aplicativo não for iniciado, analise o motivo com o [log do módulo 🖼️](/images/en/24-module-log-script.png) do nó 1.
 
   * Clique no ícone **de log** 🔍 do `node1` para abrir o log do módulo e procure mensagens de erro, como um verificador que detecta um erro e interrompe o módulo.
   * Clique em `start_prim` no log: as mensagens de saída do script são exibidas à direita e os erros podem ser detectados, como um serviço iniciado incorretamente.
   * Use o SafeKit AI 🤖 para obter ajuda com as mensagens de log.
 
 
-⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu início como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png).
+⚠️ Se o cluster estiver no estado `WAIT (red) not uptodate, STOP (red) not uptodate`, pare o nó WAIT e [force o seu início como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png).
 
 
-![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/wp-content/uploads/2024/03/12-monitoring-alone-stop.png)
+![O primeiro nó {{ .Get "app" }} inicia como primário e fica ALONE](/images/en/12-monitoring-alone-stop.png)
 
 
 ### 11. Iniciar nó 2 {#11-start-node-2}
@@ -167,10 +167,10 @@ Quando o nó 2 for iniciado, todos os dados serão copiados do nó 1 para o nó 
 ℹ️ O nó 2 permanece no SECOND estado (laranja) enquanto resincroniza os diretórios replicados (cópia do nó 1 para o nó 2).
 
   * Isso pode levar algum tempo, dependendo do tamanho dos arquivos a serem resincronizados nos diretórios replicados e da largura de banda da rede.
-  * Para ver o progresso da cópia, consulte o [log do módulo 🖼️](/wp-content/uploads/2024/03/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/wp-content/uploads/2024/03/26-replication-resources-reintegration.png) do nó 2. Use o SafeKit AI 🤖 para obter assistência com as mensagens de log.
+  * Para ver o progresso da cópia, consulte o [log do módulo 🖼️](/images/en/27-module-log-reintegration.png) e os [recursos de replicação 🖼️](/images/en/26-replication-resources-reintegration.png) do nó 2. Use o SafeKit AI 🤖 para obter assistência com as mensagens de log.
 
 
-![Inicie o nó 2 {{ .Get "app" }}](/wp-content/uploads/2024/03/13-monitoring-alone-stop-start.png)
+![Inicie o nó 2 {{ .Get "app" }}](/images/en/13-monitoring-alone-stop-start.png)
 
 
 ### 12. Verifique se o cluster está operacional {#12-verify-that-the-cluster-is-operational}
@@ -183,7 +183,7 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
 ⚠️ Os componentes que são clientes dos serviços {{ .Get "app" }} devem ser configurados com o endereço IP virtual. A configuração pode ser feita com um nome DNS (se um nome DNS tiver sido criado e associado ao endereço IP virtual).
 
 
-![O nó {{ .Get "app" }} 2 é SECOND (verde)](/wp-content/uploads/2024/03/14-monitoring-prim-second.png)
+![O nó {{ .Get "app" }} 2 é SECOND (verde)](/images/en/14-monitoring-prim-second.png)
 
 
 ### 13. Testes {#13-testing}
@@ -193,7 +193,7 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
   * E com Microsoft Management Console (MMC) no Windows ou com linhas de comando no Linux, verifique o failover dos serviços {{ .Get "app" }} (parado no nó 1 no script `stop_prim` e iniciado no nó 2 no script `start_prim`).
 
 
-⚠️ Se ALONE (verde) não for atingido no node2 ou se o aplicativo não for iniciado, analise o motivo com o [log do módulo 🖼️](/wp-content/uploads/2024/03/38-module-log-script-second.png) do nó 2.
+⚠️ Se ALONE (verde) não for atingido no node2 ou se o aplicativo não for iniciado, analise o motivo com o [log do módulo 🖼️](/images/en/38-module-log-script-second.png) do nó 2.
 
   * Clique no ícone **de log** 🔍 do `node2` para abrir o log do módulo e procure mensagens de erro, como um verificador detectando um erro e interrompendo o módulo.
   * Clique em `start_prim` no log: as mensagens de saída do script são exibidas à direita e os erros podem ser detectados, como um serviço iniciado incorretamente.
@@ -203,13 +203,13 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
 ⚠️ 
 
   * Se tudo estiver bem, inicie o node1, que irá ressincronizar os diretórios replicados do node2.
-  * Se as coisas derem errado, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/wp-content/uploads/2024/03/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com seus dados localmente íntegros no momento da parada.
+  * Se as coisas derem errado, pare node2 e [force o nó 1 a iniciar como primário 🖼️](/images/en/10-monitoring-mirror-stop-stop-prim.png), que será reiniciado com seus dados localmente íntegros no momento da parada.
 
 
 ℹ️ Encontre mais detalhes, juntamente com vídeos, no [Treinamento Online SafeKit](/pt-br/resources/safekit-on-line-training/).
 
 
-![Pare o módulo {{ .Get "app" }} no servidor PRIM](/wp-content/uploads/2024/03/16-monitoring-prim-second-stop.png)
+![Pare o módulo {{ .Get "app" }} no servidor PRIM](/images/en/16-monitoring-prim-second-stop.png)
 
 
 ### 14. Suporte {#14-support}
@@ -220,6 +220,6 @@ Apenas as alterações dentro dos arquivos são replicadas em tempo real neste e
 ℹ️ [Mais informações sobre o suporte aqui](/pt-br/resources/safekit-support/).
 
 
-![Tire capturas de tela do {{ .Get "app" }} para obter suporte](/wp-content/uploads/2024/03/30-snapshots-mirror.png)
+![Tire capturas de tela do {{ .Get "app" }} para obter suporte](/images/en/30-snapshots-mirror.png)
 
 

@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "业务连续性和灾难恢复软件"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/wp-content/uploads/2023/02/remote-datacenters.png"
+image: "/images/en/remote-datacenters.png"
 schemaType: "Article"
 ---
 
@@ -18,7 +18,7 @@ schemaType: "Article"
 ### 选择 SafeKit 软件实现业务连续性和灾难恢复的理由 {#reasons-to-choose-the-safekit-software-for-business-continuity-and-disaster-recovery}
 
 
-![使用 SafeKit 简单的业务连续性和灾难恢复软件](/wp-content/uploads/2023/02/remote-datacenters.png "w:300")
+![使用 SafeKit 简单的业务连续性和灾难恢复软件](/images/en/remote-datacenters.png "w:300")
 
 
 无论您是在一个服务器机房还是在两个远程服务器机房中部署 SafeKit 集群，配置都是相同的。唯一的要求是远程站点之间有一个扩展的 LAN 或扩展 VLAN。

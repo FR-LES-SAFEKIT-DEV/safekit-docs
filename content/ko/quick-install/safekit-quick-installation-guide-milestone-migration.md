@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/wp-content/uploads/2024/03/14-monitoring-prim-second.png"
+image: "/images/en/14-monitoring-prim-second.png"
 schemaType: "TechArticle"
 ---
 
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
  
 
 
-![경고](/wp-content/uploads/2022/07/warning-small.png)
+![경고](/images/en/warning-small.png)
 
 
 Milestone의 이 기술 자료에서는 [전체 Safekit 클러스터가 구성된 경우 XProtect Management Server를 업그레이드하는](<https://support.milestonesys.com/article/upgrade-XProtect-MS-when-full-Evidian-Safekit-cluster-is-configured-howto>) 절차를 설명합니다.
