@@ -1,223 +1,206 @@
 ---
 title: "Alta disponibilidad de Kubernetes K3s con solo dos nodos"
 canonical: "https://safekit.eviden.com/es/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "Alta disponibilidad de Kubernetes K3s en dos nodos con SafeKit: replicación síncrona y conmutación por error automática, sin almacenamiento externo ni quórum etcd."
+description: "Alta disponibilidad de Kubernetes K3s en dos nodos con SafeKit: replicación síncrona y conmutación automática, sin almacenamiento externo ni quórum etcd."
 category: "solutions"
 lang: "es"
-topics: "Simplificando la alta disponibilidad de K3s: ¿Por qué elegir SafeKit en lugar de MetalLB y Longhorn?, Índice, ¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Kubernetes K3s?, ¿Cómo funciona el clúster mirror SafeKit con Kubernetes K3S?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit vs. pila K3s estándar (MetalLB y Longhorn), Guía en vídeo: Configuración de un clúster mirror SafeKit HA"
-hashpart: "safekit-k3s-ha-introduction, toc, safekit-mirror-k3s-cluster, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster"
-translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.8 | Translation LLM | 24 expressions"
+topics: "Alta disponibilidad sencilla para K3s: ¿por qué elegir SafeKit en lugar de MetalLB y Longhorn?, ¿Cómo funciona el clúster mirror de SafeKit con Kubernetes K3s?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit frente a la pila K3s estándar (MetalLB y Longhorn), Guía en vídeo: configuración de un clúster HA mirror de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad de Kubernetes K3s?"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Alta disponibilidad de Kubernetes K3s con solo dos nodos {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-## Simplificando la alta disponibilidad de K3s: ¿Por qué elegir SafeKit en lugar de MetalLB y Longhorn? {#safekit-k3s-ha-introduction}
+![Arquitectura de SafeKit para la alta disponibilidad de K3s con 2 nodos: IP virtual, replicación en tiempo real y conmutación automática](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
 
-Si bien el stack estándar de código abierto (MetalLB + Longhorn) para K3s es potente para grandes centros de datos, introduce una complejidad excesiva para sitios locales de 2 nodos. **SafeKit** simplifica el entorno K3s al reemplazar las herramientas de red y almacenamiento independientes con un único motor de alta disponibilidad consolidado. 
+**Alta disponibilidad (HA) sin recursos compartidos para clústeres K3s de 2 nodos**
 
-### ¿Por qué usar SafeKit para la alta disponibilidad (HA) de K3s de 2 nodos? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
+## Alta disponibilidad sencilla para K3s: ¿por qué elegir SafeKit en lugar de MetalLB y Longhorn? {#safekit-k3s-ha-introduction}
 
-  * **Alta disponibilidad real de 2 nodos:** SafeKit proporciona redundancia total con solo **2 nodos**, lo que elimina el requisito de 3 nodos para el quórum *de etcd*.
-  * **Pérdida de datos cero (RPO = 0):** reemplaza el almacenamiento en bloque de alta sobrecarga con **replicación sincrónica a nivel de byte** para un rendimiento SSD local.
-  * **Protección flexible a nivel de archivo:** SafeKit realiza la replicación basada en host a nivel de archivo, lo que es completamente transparente para la aplicación. Protege no solo las bases de datos, sino también todas las carpetas y datos asociados. Puede replicar las carpetas existentes exactamente donde están instaladas, incluso en el **disco del sistema**.
-  * **IP virtual integrada (VIP):** gestiona de forma nativa la IP del clúster a nivel del kernel, lo que elimina la necesidad de configuraciones separadas **de MetalLB**.
-  * **Conmutación por error y recuperación automáticas:** activa una transición inmediata al nodo secundario en caso de error; una vez que el nodo primario está en buen estado, SafeKit ejecuta **la resincronización automática de datos** sin intervención manual.
-  * **Consumo de recursos ultrabajo:** SafeKit funciona sin la gran sobrecarga de gestión de los pods de almacenamiento (CSI/Longhorn) y los pods de red (CNI/MetalLB) que requieren las pilas estándar, lo que libera RAM y CPU críticas para sus aplicaciones.
-  * **Amigable para el generalista de TI:** Reemplaza la compleja **infraestructura YAML** para redes y almacenamiento con una **sencilla interfaz gráfica de usuario web** y scripts de implementación automatizados, lo que le permite centrarse únicamente en sus aplicaciones.
+La pila de código abierto estándar para K3s (MetalLB + Longhorn) funciona bien en grandes centros de datos, pero es demasiado compleja para sitios locales de 2 nodos. **SafeKit** sustituye las herramientas de red y de almacenamiento separadas por un único motor de alta disponibilidad.
 
+### ¿Por qué usar SafeKit para la alta disponibilidad (HA) de K3s con 2 nodos? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
-![Diagrama de arquitectura SafeKit para alta disponibilidad de K3s de 2 nodos con IP virtual integrada, replicación en tiempo real y conmutación por error automática.](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
-
- **Alta disponibilidad (HA) sin recursos compartidos para clústeres K3s de 2 nodos**  
-
-
-<a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-kubernetes/">⚡ Guía rápida de instalación de un clúster HA Kubernetes ></a>
-## Índice {#toc}
-
-  * [¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Kubernetes K3s?](#safekit-mirror-k3s-cluster)
-  * [¿Cómo funciona el clúster mirror SafeKit con Kubernetes K3S?](#safekit-mirror-cluster)
-  * [Limitaciones de alta disponibilidad SafeKit](#safekit-ha-limitations)
-  * [Comparación: SafeKit vs. pila K3s estándar (MetalLB y Longhorn)](#safekit-k3s-ha-comparison)
-  * [Guía en vídeo: Configuración de un clúster HA mirror SafeKit Mirror](#videoguide-safekit-mirror-cluster)
-  * [🔍 Explora SafeKit](#hub)
+  * **Verdadera alta disponibilidad con 2 nodos:** SafeKit ofrece redundancia completa con solo **2 nodos**. No necesita un tercer nodo para el quórum de _etcd_.
+  * **Sin pérdida de datos (RPO=0):** la **replicación síncrona a nivel de byte** sustituye al pesado almacenamiento de bloques, con el rendimiento de los SSD locales.
+  * **Replicación a nivel de archivo:** la replicación es transparente para la aplicación. SafeKit protege las bases de datos y todas las carpetas y datos relacionados. Usted replica las carpetas existentes donde están instaladas, incluso en el **disco del sistema**.
+  * **IP virtual (VIP) integrada:** SafeKit gestiona la dirección IP del clúster a nivel de kernel. No necesita configurar **MetalLB**.
+  * **Conmutación y failback automáticos:** si un nodo falla, el otro nodo toma el relevo de inmediato. Cuando el nodo averiado se repara, SafeKit **resincroniza los datos automáticamente**, sin intervención manual.
+  * **Consumo mínimo de recursos:** SafeKit no necesita pods de almacenamiento (CSI/Longhorn) ni pods de red (CNI/MetalLB). Queda más RAM y CPU disponible para sus aplicaciones.
+  * **Para generalistas de TI:** una **consola web sencilla** y scripts de implementación automática sustituyen al complejo **YAML de infraestructura** para la red y el almacenamiento. Usted se centra en sus aplicaciones.
 
 
-## ¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Kubernetes K3s? {#safekit-mirror-k3s-cluster}
+<a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-kubernetes/">⚡ Guía de instalación rápida de un clúster HA de Kubernetes ></a>
 
-### ¿Cómo implemento la alta disponibilidad para un clúster K3s Kubernetes de 2 nodos? {#how-do-i-implement-high-availability-for-a-2-node-kubernetes-k3s-cluster}
+## ¿Cómo funciona el clúster mirror de SafeKit con Kubernetes K3s? {#safekit-mirror-cluster}
 
-Puede implementar alta disponibilidad (HA) para un clúster Kubernetes K3s de 2 nodos utilizando el **módulo mirror SafeKit k3s.safe**. Esta solución le permite implementar un entorno redundante sin necesidad de almacenamiento NFS externo, una base de datos de configuración externa dedicada o experiencia especializada Kubernetes.
+### ¿Cómo ofrece SafeKit la alta disponibilidad de K3s? {#safekit-k3s-architecture-table}
 
-### ¿Por qué usar K3s para la computación perimetral y de IoT? {#why-use-k3s-for-edge-and-iot-computing}
+**Arquitectura y redundancia de un clúster K3s de 2 nodos con SafeKit**
 
-[K3s](<https://k3s.io/>) es el motor Kubernetes preferido para **IoT y computación perimetral** porque es una distribución ligera y certificada diseñada para entornos con recursos limitados. Simplifica la sobrecarga operativa de Kubernetes estándar manteniendo una compatibilidad total.
-
-### ¿Cuáles son las características principales del módulo mirror k3s.safe? {#what-are-the-key-features-of-the-k3ssafe-mirror-module}
-
-El módulo k3s.safe proporciona una pila HA completa para K3s mediante la implementación de:
-
-  * **Nodos activos duales:** ejecuta 2 maestros/agentes K3s activos simultáneamente para alojar pods.
-  * **Replicación de bases de datos:** replicación en tiempo real de la base de datos de configuración de MariaDB entre nodos.
-  * **Almacenamiento persistente:** replicación de volúmenes persistentes a través de un aprovisionador dinámico de cliente NFS integrado (nfs-client).
-  * **Continuidad de la red:** incluye una dirección IP virtual para un acceso ininterrumpido del cliente.
-  * **Recuperación automatizada:** compatibilidad total con la conmutación por error y la recuperación automática.
-
-
-### Además de K3s, ¿qué aplicaciones y entornos puede proteger SafeKit? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
-
-SafeKit es una solución versátil de alta disponibilidad **para Windows y Linux** que va mucho más allá clúster mirror K3s. Permite **la replicación síncrona en tiempo real** y la conmutación por error automática para una amplia gama de cargas de trabajo críticas, que incluyen:
-
-  * **Entornos virtuales y físicos:** máquinas virtuales Hyper-V o KVM completas.
-  * **Orquestación de contenedores:** entornos Docker y Podman.
-  * **Datos y servicios:** directorios de archivos individuales, servicios y diversas bases de datos.
-  * **Infraestructura en la nube:** alta disponibilidad para aplicaciones en la nube.
-
-
-SafeKit también proporciona a **clústeres <span class="notranslate farm-term" translate="no">farm</span>** **un equilibrio de carga de red y una conmutación por error** nativos para aplicaciones sin estado, como **los servidores web**.
-
-💡 [Explora la lista completa de soluciones de alta disponibilidad compatibles aquí.](</es/solutions/>)
-
-### ¿Cómo consigue SafeKit la alta disponibilidad de K3s? {#safekit-k3s-architecture-table}
-
-**Arquitectura y lógica de redundancia para un clúster K3s de 2 nodos con SafeKit**
-
-Clúster K3s de 2 nodos | SafeKit PRIM (nodo principal) | SafeKit SECOND (nodo secundario)  
+Clúster K3s de 2 nodos | SafeKit PRIM (nodo primario) | SafeKit SECOND (nodo secundario)  
 ---|---|---  
-Ejecución de la carga de trabajo | Los servicios maestros y de agente de K3s están activos, gestionando la orquestación del clúster y ejecutando pods. | Los servicios del maestro y del agente de K3s permanecen activos, proporcionando procesamiento paralelo y alta disponibilidad.  
-Almacenamiento NFS y PV |  • IP virtual y puerto NFS del host <br> • Gestiona los recursos compartidos NFS exportados activos <br> • Almacena volúmenes persistentes (PV) de K3s  | Réplica síncrona: SafeKit replica todos los volúmenes persistentes en tiempo real para garantizar la pérdida cero de datos.  
-Base de datos de configuración |  • Aloja la IP virtual y el puerto MariaDB <br> • Gestiona la base de datos de configuración activa de K3s  | Replicación de bases de datos: la base de datos MariaDB se replica de forma síncrona, lo que preserva el estado del clúster para la conmutación por error.  
+Carga de trabajo | Los servicios master y agent de K3s están activos: gestionan el clúster y ejecutan los pods. | Los servicios master y agent de K3s también están activos: comparten la carga y ofrecen alta disponibilidad.  
+Almacenamiento NFS y PV |  • Aloja la IP virtual y el puerto NFS<br>• Gestiona las exportaciones NFS activas<br>• Almacena los volúmenes persistentes (PV) de K3s  | Espejo síncrono: SafeKit replica todos los volúmenes persistentes en tiempo real, sin pérdida de datos.  
+Base de datos de configuración |  • Aloja la IP virtual y el puerto MariaDB<br>• Gestiona la base de datos de configuración activa de K3s  | Replicación de la base de datos: la base de datos MariaDB se replica de forma síncrona, por lo que el estado del clúster se conserva en una conmutación.  
   
-**Mecanismo de conmutación por error automática:** en caso de fallo del nodo principal, SafeKit migra automáticamente las IP virtuales y los servicios de almacenamiento al nodo secundario, lo que garantiza un servicio ininterrumpido para el clúster K3s.
+**Conmutación automática:** si el nodo primario falla, SafeKit mueve automáticamente las IP virtuales y los servicios de almacenamiento al nodo secundario. El clúster K3s sigue funcionando.
 
-## ¿Cómo funciona el clúster mirror SafeKit con Kubernetes K3S? {#safekit-mirror-cluster}
+### Paso 1: replicación de archivos a nivel de byte en un clúster mirror {#step-1-byte-level-file-replication-in-a-mirror-cluster}
 
-### Paso 1: Replicación de archivos a nivel de byte en un clúster mirror {#step-1-byte-level-file-replication-in-a-mirror-cluster}
-
-Esta etapa ilustra la arquitectura de alta disponibilidad entre **el servidor 1 (PRIM)** y **el servidor 2 (SECOND)**. Ambos servidores ejecutan los componentes maestros y de agente de K3s como se define en la [tabla de arquitectura](#safekit-k3s-architecture-table).
+Este paso muestra la arquitectura de alta disponibilidad entre el **servidor 1 (PRIM)** y el **servidor 2 (SECOND)**. Ambos servidores ejecutan los componentes master y agent de K3s, como se muestra en la [tabla de arquitectura](#safekit-k3s-architecture-table).
 
 
-![Replicación de archivos a nivel de byte en un clúster mirror Kubernetes K3s](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Replicación de archivos a nivel de byte en un clúster mirror de Kubernetes K3s](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
 
-Actualmente, la **IP virtual (VIP)**, **el almacenamiento persistente NFS** y **MariaDB** están activos solo en el servidor 1 (PRIM). Los componentes maestros de K3s en ambos nodos se sincronizan entre sí accediendo al estado del clúster a través de la IP virtual y el puerto MariaDB. SafeKit implementa [la replicación síncrona](</es/best-practises/synchronous-replication-vs-asynchronous-replication/>) de MariaDB y de los archivos NFS persistentes, lo que garantiza **la pérdida cero de datos (RPO = 0)** en caso de fallo.
+La **IP virtual (VIP)**, el **almacenamiento persistente NFS** y **MariaDB** solo están activos en el servidor 1 (PRIM). Los masters de K3s de ambos nodos leen el estado del clúster a través de la IP virtual y el puerto MariaDB. SafeKit ofrece la [replicación síncrona](</es/best-practises/synchronous-replication-vs-asynchronous-replication/>) de MariaDB y de los archivos NFS persistentes: **no se pierde ningún dato (RPO=0)** tras un fallo.
 
-Los maestros de K3s distribuyen la carga de trabajo entre ambos nodos (o más) comunicándose directamente con los agentes de K3s. Los clientes externos se conectan al  
-[dirección IP virtual del clúster](</es/best-practises/how-a-virtual-ip-address-works/>) en el nodo PRIM. Mediante los mecanismos estándar Kubernetes, el maestro de K3s retransmite el tráfico a los pods distribuidos por los nodos. Del mismo modo, los pods acceden a sus **volúmenes persistentes (PV)** en el servidor PRIM a través de la IP virtual y el puerto NFS.
+Los masters de K3s reparten la carga entre ambos nodos (o más) comunicándose directamente con los agents de K3s. Los clientes externos se conectan a la [dirección IP virtual del clúster](</es/best-practises/how-a-virtual-ip-address-works/>) en el nodo PRIM. Con los mecanismos estándar de Kubernetes, el master de K3s envía el tráfico a los pods de los distintos nodos. Los pods también acceden a sus **volúmenes persistentes (PV)** en el servidor PRIM a través de la IP virtual y el puerto NFS.
 
-### Paso 2: Conmutación por error automática y continuidad del servicio {#step-2-automatic-failover-and-service-continuity}
+### Paso 2: conmutación automática y continuidad del servicio {#step-2-automatic-failover-and-service-continuity}
 
-Cuando **el servidor 1 (PRIM)** falla, **el servidor 2 (SECOND)** asume automáticamente las operaciones del clúster para garantizar la continuidad.
-
-
-![Conmutación por error en un clúster mirror Kubernetes K3S](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+Cuando el **servidor 1 (PRIM)** falla, el **servidor 2 (SECOND)** toma automáticamente el relevo del clúster.
 
 
-SafeKit detecta el fallo y migra inmediatamente la **dirección IP virtual** del clúster al Servidor 2. A continuación, promueve los **servicios** locales **MariaDB** y NFS a un estado activo. Debido a la replicación síncrona realizada en el Paso 1, todas las bases de datos MariaDB y los archivos de volumen persistente (PV) de NFS ya están actualizados en el Servidor 2, lo que garantiza la pérdida cero de datos.
-
-Con el estado del clúster conservado, el **maestro de K3s** en el servidor 2 continúa la ejecución. Detecta la pérdida del agente del servidor 1 y reprograma automáticamente los pods afectados en los agentes de K3s activos restantes. El tiempo total de conmutación por error (RTO) es la suma del intervalo de detección de fallos (por defecto: 30 segundos) y el tiempo necesario para que los componentes de K3s se inicialicen en el nodo secundario.
-
-Mientras el servidor 1 está desconectado, los servicios MariaDB y NFS continúan ejecutándose en el servidor 2, escribiendo los cambios solo localmente.  
+![Conmutación en un clúster mirror de Kubernetes K3s](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
 
-### Paso 3: Conmutación por error y reintegración automática {#step-3-failback-and-automatic-reintegration}
+SafeKit detecta el fallo y mueve de inmediato la **dirección IP virtual** del clúster al servidor 2. Después inicia **MariaDB** y los **servicios NFS** locales. Gracias a la replicación síncrona del paso 1, todas las bases de datos MariaDB y los archivos de los volúmenes persistentes (PV) NFS ya están actualizados en el servidor 2: no se pierde ningún dato.
 
-**La recuperación de fallos** se produce cuando el servidor 1 se reinicia después de que se haya resuelto el problema inicial. SafeKit resincroniza automáticamente los archivos MariaDB y NFS, actualizando solo los datos modificados en el servidor 2 durante el tiempo de inactividad. Este proceso de reintegración **no es disruptivo**; los componentes maestros y agentes de K3s continúan ejecutándose en el servidor 2 sin interrupción. 
+El estado del clúster se conserva, por lo que el **master de K3s** del servidor 2 sigue funcionando. Detecta que se ha perdido el agent del servidor 1 y vuelve a programar automáticamente los pods afectados en los agents de K3s restantes. El tiempo total de conmutación (RTO) es el tiempo de detección del fallo (30 segundos por defecto) más el tiempo que K3s necesita para iniciarse en el nodo secundario.
 
+Mientras el servidor 1 está caído, MariaDB y NFS siguen funcionando en el servidor 2 y escriben los cambios solo de forma local.
 
-![Resincronización automática y conmutación por error en un clúster mirror de K3s](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+### Paso 3: failback y reintegración automática {#step-3-failback-and-automatic-reintegration}
 
- 
-
-SafeKit optimiza el tiempo de recuperación en función de cómo se detuvo el servidor: 
-
-  * **Apagado limpio:** Si SafeKit se detuvo intencionalmente en el Servidor 1, solo las zonas específicas modificadas dentro de los archivos se resincronizan utilizando **mapas de bits de seguimiento de modificaciones**. Esto garantiza una reintegración ultrarrápida. 
-  * **Fallo del sistema (por ejemplo, fallo de alimentación):** Si el Servidor 1 sufrió un apagado incorrecto, los mapas de bits de modificación se omiten por seguridad. SafeKit en su lugar, resincroniza todos los archivos con una marca de tiempo de modificación más reciente que el último punto de sincronización establecido, lo que garantiza **la integridad total de los datos**. 
+El **failback** se produce cuando el servidor 1 se reinicia tras corregir el problema. SafeKit resincroniza automáticamente los archivos de MariaDB y NFS, y copia solo los datos modificados en el servidor 2 durante la interrupción. La reintegración **no interrumpe el servicio**: el master y el agent de K3s siguen funcionando en el servidor 2.
 
 
-### Paso 4: Restaurar la alta disponibilidad y la distribución de la carga {#step-4-restoring-high-availability-and-load-distribution}
-
-Tras la reintegración, el clúster vuelve al **modo mirror completo**, reflejando el estado descrito en el paso 1. El sistema está una vez más en un estado de alta disponibilidad: los servicios **MariaDB** y **NFS** permanecen activos en el servidor 2, mientras que SafeKit realiza la replicación en tiempo real de todas las actualizaciones de archivos al servidor 1. 
+![Resincronización automática y failback en un clúster mirror de K3s](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
 
-![Volver al funcionamiento normal en un clúster mirror Kubernetes K3s](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+SafeKit adapta el tiempo de recuperación a la forma en que se detuvo el servidor:
 
- 
-
-El **maestro de K3s** y **el agente de K3s** se reinician automáticamente en el servidor 1. El planificador Kubernetes ahora reconoce el servidor 1 como un nodo saludable y puede comenzar a reprogramar los pods para distribuir la carga de trabajo entre ambos servidores. 
-
-Si el administrador prefiere que los servicios MariaDB y NFS se ejecuten en el Servidor 1 (restaurando el rol PRIM original), se puede activar un **cambio** manualmente a través de la consola web en un momento conveniente o automatizado a través de la configuración. 
-
-### ¿Cómo configurar un clúster mirror SafeKit? {#safekit-mirror-cluster-configure}
+  * **Apagado limpio:** si SafeKit se detuvo normalmente en el servidor 1, solo se resincronizan las zonas modificadas dentro de los archivos, mediante **bitmaps de seguimiento de cambios**. La reintegración es muy rápida.
+  * **Caída del sistema (por ejemplo, un corte de corriente):** si el servidor 1 se detuvo de forma anormal, los bitmaps no se usan, por seguridad. SafeKit resincroniza todos los archivos modificados después del último punto de sincronización, lo que garantiza la **integridad completa de los datos**.
 
 
-![Consola web SafeKit: Panel de configuración de alta disponibilidad que muestra las redes de latidos, la configuración de IP virtual y la replicación de directorios en tiempo real para un clúster mirror.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+### Paso 4: alta disponibilidad y distribución de la carga restablecidas {#step-4-restoring-high-availability-and-load-distribution}
+
+Después de la reintegración, el clúster vuelve a estar en **modo espejo completo**, como en el paso 1. La alta disponibilidad se restablece: **MariaDB** y **NFS** siguen activos en el servidor 2, y SafeKit replica en tiempo real todos los cambios de archivos al servidor 1.
 
 
-La **consola web SafeKit** proporciona una interfaz intuitiva para organizar la alta disponibilidad de sus aplicaciones críticas. En solo unos pasos, puede configurar un **clúster mirror SafeKit** para garantizar la continuidad del negocio:
-
-  * **Conmutación por error de la aplicación (pestaña Macros):** defina los servicios de aplicación específicos que se reiniciarán automáticamente en caso de error.
-  * **Red(es) de latido:** ruta(s) de comunicación dedicada(s) utilizada(s) por los nodos del clúster para supervisar continuamente el estado y la disponibilidad de los demás y sincronizar las decisiones de conmutación por error.
-  * **Gestión de IP virtual:** configure la IP virtual (VIP) para la reconexión transparente del cliente después de una conmutación por error.
-  * **Replicación en tiempo real:** Seleccione los directorios críticos para la replicación síncrona a nivel de byte basada en el host.
-  * **Checkers:** supervise el estado de la aplicación y active la recuperación automática si se detecta un error en un proceso.
+![Vuelta al funcionamiento normal en un clúster mirror de Kubernetes K3s](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
 
-El clúster SafeKit incluye un verificador de división de clúster dedicado para resolver problemas de aislamiento de red sin necesidad de una tercera máquina testigo o una red de latidos adicional. Obtenga más información sobre [los latidos, la conmutación por error y el quórum en un clúster](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+El **master de K3s** y el **agent de K3s** se reinician automáticamente en el servidor 1. El planificador de Kubernetes vuelve a ver el servidor 1 como un nodo en buen estado y puede devolver pods para repartir la carga entre ambos servidores.
 
-### ¿Cómo supervisar un clúster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
+Si el administrador quiere que MariaDB y NFS vuelvan a ejecutarse en el servidor 1 (su rol PRIM original), puede iniciar manualmente un **cambio de rol** en la consola web en el momento adecuado, o automatizarlo en la configuración.
 
-
-![Consola web SafeKit: supervisión en tiempo real de un clúster mirror de 2 nodos que muestra los estados PRIM y SECOND con replicación de datos activa.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
-
-
-La **consola de administración SafeKit** ofrece una vista unificada de su infraestructura de alta disponibilidad. Permite a los administradores supervisar el **estado operativo** del clúster y realizar un seguimiento de la sincronización de datos en tiempo real.
-
-Para un clúster mirror de 2 nodos, la consola muestra claramente las funciones de cada servidor:
-
-  * **PRIM (primario):** el nodo activo que ejecuta actualmente la aplicación y gestiona la IP virtual. Realiza escrituras en el almacenamiento local y replicación en tiempo real al nodo secundario.
-  * **SECOND (Secundario):** El nodo en espera recibe actualizaciones síncronas a nivel de byte. Está listo para asumir el control al instante si el primario falla.
-  * **Estado ALONE:** le avisa visualmente cuando el clúster se está ejecutando en un solo nodo (por ejemplo, durante el mantenimiento o después de una falla), lo que indica que la redundancia se pierde temporalmente.
-  * **Progreso de la resincronización:** cuando un nodo fallido se recupera, su estado se vuelve naranja durante la reintegración de datos en segundo plano, lo que garantiza que no haya tiempo de inactividad durante la fase de "regreso a la normalidad".
+### ¿Cómo configurar un clúster mirror de SafeKit? {#safekit-mirror-cluster-configure}
 
 
-Más allá de los simples iconos de estado, la interfaz proporciona **una orquestación de conmutación por error con un solo clic**, lo que le permite reasignar manualmente el rol principal para el mantenimiento planificado, al tiempo que garantiza la disponibilidad continua para la actividad del usuario.
+![Consola web de SafeKit: configuración de un clúster mirror con redes de heartbeat, IP virtual y replicación de carpetas en tiempo real](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+
+
+La **consola web de SafeKit** le permite configurar la alta disponibilidad de sus aplicaciones críticas. En pocos pasos, configura un **clúster mirror de SafeKit**:
+
+  * **Failover de la aplicación (pestaña Macros):** los servicios de la aplicación que se reinician automáticamente después de un fallo.
+  * **Red(es) de heartbeat:** la ruta o rutas de red que los nodos usan para supervisarse mutuamente y decidir el failover.
+  * **IP virtual:** la IP virtual (VIP) permite que los clientes se reconecten de forma transparente después de un failover.
+  * **Replicación en tiempo real:** las carpetas críticas que se replican, con replicación síncrona a nivel de byte.
+  * **Checkers:** supervisan la aplicación e inician una recuperación automática si falla un proceso.
+
+
+El clúster SafeKit incluye un checker de split-brain que gestiona el aislamiento de red sin una tercera máquina testigo ni una red de heartbeat adicional. Más información sobre [heartbeat, failover y quórum en un clúster](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+
+### ¿Cómo supervisar un clúster mirror de SafeKit? {#safekit-mirror-cluster-monitoring}
+
+
+![Consola web de SafeKit: supervisión en tiempo real de un clúster mirror de 2 nodos en los estados PRIM y SECOND con la replicación activa](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+
+
+La **consola de SafeKit** ofrece una vista única de su infraestructura de alta disponibilidad. Los administradores ven el **estado** del clúster y siguen la sincronización de datos en tiempo real.
+
+En un clúster mirror de 2 nodos, la consola muestra el rol de cada servidor:
+
+  * **PRIM (primario):** el nodo activo, que ejecuta la aplicación y tiene la IP virtual. Escribe en su disco local y replica en tiempo real al nodo secundario.
+  * **SECOND (secundario):** el nodo en espera, que recibe las actualizaciones síncronas a nivel de byte. Está listo para tomar el relevo de inmediato si el primario falla.
+  * **Estado ALONE:** indica que el clúster funciona en un solo nodo (por ejemplo, durante un mantenimiento o después de un fallo): la redundancia se pierde temporalmente.
+  * **Progreso de la resincronización:** cuando un nodo que ha fallado vuelve, su estado es naranja mientras los datos se resincronizan en segundo plano, sin tiempo de inactividad.
+
+
+La consola también permite **cambiar el rol primario con un clic** para un mantenimiento planificado, mientras los usuarios siguen trabajando.
 
 
 {{%  insert-safekit-usage-es  %}}
  
 
-## Comparación: SafeKit vs. pila K3s estándar (MetalLB y Longhorn) {#safekit-k3s-ha-comparison}
+## Comparación: SafeKit frente a la pila K3s estándar (MetalLB y Longhorn) {#safekit-k3s-ha-comparison}
 
-**Comparación: SafeKit vs. soluciones estándar de código abierto (MetalLB + Longhorn)**
+**Comparación: SafeKit frente a la pila de código abierto estándar (MetalLB + Longhorn)**
 
-Capacidad | SafeKit (K3s.safe) | MetalLB + Longhorn (K8s estándar)  
+Característica | SafeKit (k3s.safe) | MetalLB + Longhorn (Kubernetes estándar)  
 ---|---|---  
-Arquitectura | Todo en uno: redes, replicación y conmutación por error integradas en un solo paquete. | Pila DIY (hágalo usted mismo): se requieren varios paquetes independientes (CNI, CSI, LoadBalancer).  
-Eficiencia del hardware | HA de 2 nodos puro: redundancia total sin un tercer nodo "testigo" o árbitro. | Mínimo de 3 nodos: normalmente se requieren números impares para el quórum de Etcd y la seguridad del almacenamiento.  
-Networking (VIP) | Nativo: IP virtual gestionada a nivel del sistema operativo; transparente para K3s. | Complejo: Requiere la instalación de MetalLB con configuración L2 o BGP utilizando pods de altavoz dedicados que consumen CPU/RAM en cada nodo.  
-Requisitos de almacenamiento | Síncrono a nivel de byte: replicación de archivos en tiempo real de directorios existentes; funciona en discos de sistema estándar; replicación de archivos a nivel de byte con una sobrecarga mínima de CPU/red. | A nivel de bloque: almacenamiento de bloques distribuido (Longhorn) mediante pods de almacenamiento dedicados; mayor consumo de recursos.  
-Inteligencia de conmutación por error | Estabilidad independiente: SafeKit funciona fuera del tiempo de ejecución del contenedor. Supervisa directamente el sistema operativo y el hardware, lo que garantiza la conmutación por error incluso si el plano de control Kubernetes o el motor de contenedores se cuelgan. | Dependencia circular: la lógica de conmutación por error se aloja *dentro* de los pods que está destinada a proteger. Si el sistema operativo host o el motor K3s se cuelgan, los pods de gestión (MetalLB/Longhorn) también se congelan, lo que a menudo requiere una intervención manual para romper el "bloqueo"  
-Administración | Simplificado: se puede gestionar a través de una única consola web; no se requiere un experto Kubernetes. | Especializado: Requiere un conocimiento profundo de YAML, Helm y los controladores internos de K8s.  
+Arquitectura | Todo en uno: red, replicación y conmutación en un solo paquete. | Pila que debe construir usted mismo: varios paquetes separados (CNI, CSI, balanceador de carga).  
+Hardware | Verdadera HA con 2 nodos: redundancia completa sin un tercer nodo testigo. | Al menos 3 nodos: normalmente un número impar para el quórum etcd y la seguridad del almacenamiento.  
+Red (VIP) | Nativa: el sistema operativo gestiona la IP virtual, de forma transparente para K3s. | Compleja: MetalLB debe instalarse con una configuración L2 o BGP, con pods speaker que consumen CPU y RAM en cada nodo.  
+Almacenamiento | Replicación síncrona a nivel de byte: replicación en tiempo real de las carpetas existentes, en discos del sistema estándar, con poca carga de CPU y de red. | Nivel de bloque: almacenamiento de bloques distribuido (Longhorn) con pods de almacenamiento, que consumen más recursos.  
+Conmutación | Independiente: SafeKit se ejecuta fuera del runtime de contenedores. Supervisa directamente el sistema operativo y el hardware, por lo que la conmutación funciona incluso si el plano de control de Kubernetes o el motor de contenedores se bloquea. | Dependencia circular: la conmutación se ejecuta _dentro_ de los pods que debe proteger. Si el sistema operativo o K3s se bloquea, los pods de MetalLB y Longhorn también se congelan, y a menudo se necesita una intervención manual.  
+Administración | Sencilla: una sola consola web, sin necesidad de un experto en Kubernetes. | Especializada: requiere buenos conocimientos de YAML, Helm y los controladores de Kubernetes.  
   
-**En resumen**, si bien una pila estándar de bricolaje (MetalLB + Longhorn) ofrece modularidad para los expertos Kubernetes, crea una **dependencia circular** en la que las herramientas de almacenamiento y redes son vulnerables a los mismos fallos de nodo que están diseñadas para gestionar. **SafeKit** rompe este bucle al operar como una capa de infraestructura independiente; proporciona una solución de alta disponibilidad de 2 nodos más robusta y agnóstica del hardware que permanece operativa incluso si el motor Kubernetes o el sistema operativo anfitrión se cuelgan. Esto garantiza la recuperación automatizada y la integridad de los datos sin la pesada sobrecarga de recursos, el quórum obligatorio de tres nodos o la complejidad de configuración requerida por el almacenamiento de bloques distribuido tradicional y las superposiciones de red.
+**En resumen**, una pila estándar (MetalLB + Longhorn) es modular para los expertos en Kubernetes, pero crea una **dependencia circular**: las herramientas de almacenamiento y de red están expuestas a los mismos fallos de nodo que deben gestionar. **SafeKit** evita este problema porque funciona como una capa independiente. Es una solución HA de 2 nodos más robusta, independiente del hardware, que sigue funcionando incluso si Kubernetes o el sistema operativo se bloquea. La recuperación es automática y los datos se mantienen coherentes, sin un gran consumo de recursos, sin quórum de 3 nodos y sin configuración compleja.
 
-## Guía en vídeo: Configuración de un clúster mirror SafeKit HA {#videoguide-safekit-mirror-cluster}
+## Guía en vídeo: configuración de un clúster HA mirror de SafeKit {#videoguide-safekit-mirror-cluster}
 
-### Vídeo SafeKit: Agrupación en clúster a nivel de aplicación (8:47) {#demo-mirror-ha-cluster}
+### Vídeo de SafeKit: clustering a nivel de aplicación (8:47) {#demo-mirror-ha-cluster}
 
-Aunque este vídeo demuestra la alta disponibilidad de SafeKit para Microsoft SQL Server, ofrece una excelente visión general de cómo la solución protege los entornos K3s. SafeKit funciona de forma idéntica para cualquier otra base de datos o aplicación de misión crítica.
+Este vídeo muestra la alta disponibilidad de SafeKit para Microsoft SQL Server, pero también ofrece una buena visión general de cómo SafeKit protege K3s. SafeKit funciona de la misma manera para cualquier base de datos o aplicación crítica.
 
-### Momentos destacados del vídeo {#video-highlights}
+### Puntos destacados del vídeo {#video-highlights}
 
   1. 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configura el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Iniciar y probar la replicación, migración y conmutación por error de SQL en caso de fallo](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  2. 🎬 [Configurar el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
+  3. 🎬 [Iniciar y probar la replicación SQL, la migración y la conmutación en caso de caída](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+
+## Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad de Kubernetes K3s? {#safekit-mirror-k3s-cluster}
+
+### ¿Cómo implementar la alta disponibilidad de un clúster Kubernetes K3s de 2 nodos? {#how-do-i-implement-high-availability-for-a-2-node-kubernetes-k3s-cluster}
+
+Utilice el **módulo mirror k3s.safe de SafeKit**. Implementa un entorno redundante sin almacenamiento NFS externo, sin base de datos de configuración externa y sin conocimientos de Kubernetes.
+
+### ¿Por qué usar K3s para el edge computing y el IoT? {#why-use-k3s-for-edge-and-iot-computing}
+
+[K3s](<https://k3s.io/>) es el motor de Kubernetes preferido para el **IoT y el edge computing**. Es una distribución ligera y certificada, diseñada para entornos con recursos limitados. Es más sencillo de operar que Kubernetes estándar y sigue siendo totalmente compatible.
+
+### ¿Cuáles son las principales funciones del módulo mirror k3s.safe? {#what-are-the-key-features-of-the-k3ssafe-mirror-module}
+
+El módulo k3s.safe ofrece una pila HA completa para K3s:
+
+  * **Dos nodos activos:** 2 masters/agents de K3s se ejecutan al mismo tiempo y alojan pods.
+  * **Replicación de la base de datos:** replicación en tiempo real de la base de datos de configuración MariaDB entre los nodos.
+  * **Almacenamiento persistente:** replicación de los volúmenes persistentes mediante un aprovisionador dinámico NFS integrado (nfs-client).
+  * **Continuidad de red:** una dirección IP virtual ofrece a los clientes un acceso transparente.
+  * **Recuperación automática:** conmutación y failback automáticos.
 
 
-&amp;amp;amp;amp;amp;amp;lt;br /&amp;amp;amp;amp;amp;amp;gt; 
+### ¿Qué otras aplicaciones y entornos puede proteger SafeKit? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+
+SafeKit es una solución de alta disponibilidad versátil **para Windows y Linux**. Ofrece **replicación síncrona en tiempo real** y conmutación automática para muchas cargas de trabajo críticas:
+
+  * **Entornos virtuales y físicos:** máquinas virtuales Hyper-V o KVM completas.
+  * **Contenedores:** entornos Docker y Podman.
+  * **Datos y servicios:** directorios de archivos, servicios y bases de datos.
+  * **Infraestructura en la nube:** alta disponibilidad para aplicaciones en la nube.
+
+
+SafeKit también ofrece **clústeres <span class="notranslate farm-term" translate="no">Farm</span>**, con **balanceo de carga de red y conmutación** nativos para aplicaciones sin estado, como los **servidores web**.
+
+💡 [Vea la lista completa de soluciones HA compatibles.](</es/solutions/>)
 
 
 {{%  insert-safekit-hub-es  %}}

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/solutions/kubernetes-k3s-the-simplest-hig
 description: "Kubernetes K3s high availability on two nodes with SafeKit: synchronous replication and automatic failover, without external storage or an etcd quorum."
 category: "solutions"
 lang: "en"
-topics: "Simplifying K3s HA: Why Choose SafeKit Over MetalLB and Longhorn?, Table of Contents, How the SafeKit software simply implements a Kubernetes K3s high availability cluster?, How the SafeKit mirror cluster works with Kubernetes K3S?, SafeKit High Availability Limitations, Comparison: SafeKit vs. Standard K3s Stack (MetalLB & Longhorn), Video Guide: Configuring a SafeKit HA mirror cluster"
-hashpart: "safekit-k3s-ha-introduction, toc, safekit-mirror-k3s-cluster, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster"
+topics: "Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, SafeKit High Availability Limitations, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn), Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a Kubernetes K3s high availability cluster?"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
@@ -13,210 +13,193 @@ schemaApplications: ["K3s"]
 
 # Kubernetes K3s high availability with just two nodes {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-## Simplifying K3s HA: Why Choose SafeKit Over MetalLB and Longhorn? {#safekit-k3s-ha-introduction}
+![SafeKit architecture for 2-node K3s high availability: virtual IP, real-time replication and automatic failover](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
 
-While the standard open-source stack (MetalLB + Longhorn) for K3s is powerful for large data centers, it introduces excessive complexity for 2-node on-premises sites. **SafeKit** simplifies the K3s environment by replacing standalone networking and storage tools with a single, consolidated HA engine. 
+**Shared-nothing high availability (HA) for 2-node K3s clusters**
 
-### Why Use SafeKit for 2-Node K3s High Availability (HA)? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
+## Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn? {#safekit-k3s-ha-introduction}
 
-  * **True 2-Node High Availability:** SafeKit provides full redundancy with only **2 nodes** , eliminating the 3-node requirement for _etcd_ quorum.
-  * **Zero Data Loss (RPO=0):** Replaces high-overhead block storage with **Synchronous Byte-level replication** for local SSD performance.
-  * **Flexible File-Level Protection:** SafeKit performs host-based replication at the file level, which is completely transparent for the application. It protects not just databases, but all associated folders and data. You can replicate existing folders exactly where they are installed, even on the **system disk**.
-  * **Integrated Virtual IP (VIP):** Natively manages the cluster IP at the kernel level, removing the need for separate **MetalLB** configurations.
-  * **Automatic Failover & Failback:** Triggers an immediate transition to the secondary node upon failure; once the primary node is healthy, SafeKit executes **automatic data resynchronization** without manual intervention.
-  * **Ultra-Low Overhead:** SafeKit operates without the heavy management overhead of storage pods (CSI/Longhorn) and networking pods (CNI/MetalLB) required by standard stacks, freeing up critical RAM and CPU for your applications.
-  * **IT Generalist Friendly:** Replaces complex **infrastructure YAML** for networking and storage with a **simple web GUI** and automated deployment scripts, leaving you to focus only on your applications.
+The standard open-source stack for K3s (MetalLB + Longhorn) works well in large data centers, but it is too complex for 2-node on-premises sites. **SafeKit** replaces the separate network and storage tools with a single high availability engine.
 
+### Why use SafeKit for 2-node K3s high availability (HA)? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
-![SafeKit architecture diagram for 2-node K3s high availability featuring integrated Virtual IP, real-time replication, and automatic failover.](/wp-content/uploads/2026/02/safekit-mirror-k3s-1024.jpg "w:512")
-
- **Shared-nothing high availability (HA) for 2-node K3s clusters**  
-
-
-<a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-kubernetes/">⚡ Quick Kubernetes HA cluster installation guide ></a>
-## Table of Contents {#toc}
-
-  * [How the SafeKit software simply implements a Kubernetes K3s high availability cluster?](#safekit-mirror-k3s-cluster)
-  * [How the SafeKit mirror cluster works with Kubernetes K3S?](#safekit-mirror-cluster)
-  * [SafeKit High Availability Limitations](#safekit-ha-limitations)
-  * [Comparison: SafeKit vs. Standard K3s Stack (MetalLB & Longhorn)](#safekit-k3s-ha-comparison)
-  * [Video Guide: Configuring a SafeKit Mirror HA cluster](#videoguide-safekit-mirror-cluster)
-  * [🔍 Explore SafeKit](#hub)
+  * **Real 2-node high availability:** SafeKit provides full redundancy with only **2 nodes**. You do not need a third node for the _etcd_ quorum.
+  * **No data loss (RPO=0):** **synchronous byte-level replication** replaces heavy block storage, with the performance of local SSDs.
+  * **File-level replication:** replication is transparent for the application. SafeKit protects the databases and all the related folders and data. You replicate the existing folders where they are installed, even on the **system disk**.
+  * **Built-in virtual IP (VIP):** SafeKit manages the cluster IP address at kernel level. You do not need to configure **MetalLB**.
+  * **Automatic failover and failback:** if a node fails, the other node takes over immediately. When the failed node is repaired, SafeKit **resynchronizes the data automatically**, with no manual action.
+  * **Very low overhead:** SafeKit does not need storage pods (CSI/Longhorn) or network pods (CNI/MetalLB). More RAM and CPU stay available for your applications.
+  * **For IT generalists:** a **simple web console** and automatic deployment scripts replace complex **infrastructure YAML** for network and storage. You focus on your applications.
 
 
-## How the SafeKit software simply implements a Kubernetes K3s high availability cluster? {#safekit-mirror-k3s-cluster}
+<a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-kubernetes/">⚡ Quick installation guide for a Kubernetes HA cluster ></a>
 
-### How do I implement high availability for a 2-node Kubernetes K3s cluster? {#how-do-i-implement-high-availability-for-a-2-node-kubernetes-k3s-cluster}
+## How does the SafeKit mirror cluster work with Kubernetes K3s? {#safekit-mirror-cluster}
 
-You can implement high availability (HA) for a 2-node Kubernetes K3s cluster using the **SafeKit k3s.safe mirror module**. This solution allows you to deploy a redundant environment without the need for external NFS storage, a dedicated external configuration database, or specialized Kubernetes expertise.
+### How does SafeKit provide K3s high availability? {#safekit-k3s-architecture-table}
 
-### Why use K3s for Edge and IoT computing? {#why-use-k3s-for-edge-and-iot-computing}
+**Architecture and redundancy of a 2-node K3s cluster with SafeKit**
 
-[K3s](<https://k3s.io/>) is the preferred Kubernetes engine for **IoT and Edge computing** because it is a lightweight, certified distribution designed for resource-constrained environments. It simplifies the operational overhead of standard Kubernetes while maintaining full compatibility.
-
-### What are the key features of the k3s.safe mirror module? {#what-are-the-key-features-of-the-k3ssafe-mirror-module}
-
-The k3s.safe module provides a comprehensive HA stack for K3s by implementing:
-
-  * **Dual Active Nodes:** Runs 2 active K3s masters/agents simultaneously to host pods.
-  * **Database Replication:** Real-time replication of the MariaDB configuration database between nodes.
-  * **Persistent Storage:** Replication of persistent volumes via an integrated NFS client dynamic provisioner (nfs-client).
-  * **Network Continuity:** Includes a Virtual IP address for seamless client access.
-  * **Automated Recovery:** Full support for automatic failover and failback.
-
-
-### Beyond K3s, which applications and environments can SafeKit protect? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
-
-SafeKit is a versatile high-availability solution **for both Windows and Linux** that extends far beyond K3s mirror cluster. It enables **synchronous real-time replication** and automatic failover for a wide range of critical workloads, including:
-
-  * **Virtual & Physical Environments:** Complete Hyper-V or KVM virtual machines.
-  * **Container Orchestration:** Docker, Podman environments.
-  * **Data & Services:** Individual file directories, services, and various databases.
-  * **Cloud Infrastructure:** High availability for Cloud applications.
-
-
-SafeKit also provides **<span class="notranslate farm-term" translate="no">Farm</span> Clusters** with native **Network Load Balancing and Failover** for stateless applications like **Web Servers**.
-
-💡 [Explore the full list of supported HA solutions here.](</solutions/>)
-
-### How SafeKit Achieves K3s High Availability? {#safekit-k3s-architecture-table}
-
-**Architecture and Redundancy Logic for a 2-Node K3s Cluster using SafeKit**
-
-2-Node K3s Cluster | SafeKit PRIM (Primary Node) | SafeKit SECOND (Secondary Node)  
+2-node K3s cluster | SafeKit PRIM (primary node) | SafeKit SECOND (secondary node)  
 ---|---|---  
-Workload Execution | K3s master and agent services are active, managing cluster orchestration and running pods. | K3s master and agent services remain active, providing parallel processing and high availability.  
-NFS Storage & PVs |  • Hosts Virtual IP and NFS Port<br>• Manages active exported NFS shares<br>• Stores K3s Persistent Volumes (PVs)  | Synchronous Mirroring: SafeKit replicates all persistent volumes in real-time to ensure zero data loss.  
-Configuration Database |  • Hosts Virtual IP and MariaDB Port<br>• Manages active K3s configuration database  | Database Replication: The MariaDB database is mirrored synchronously, preserving cluster state for failover.  
+Workload | The K3s master and agent services are active: they manage the cluster and run pods. | The K3s master and agent services are also active: they share the load and provide high availability.  
+NFS storage and PVs |  • Hosts the virtual IP and the NFS port<br>• Manages the active NFS exports<br>• Stores the K3s persistent volumes (PVs)  | Synchronous mirroring: SafeKit replicates all persistent volumes in real time, with no data loss.  
+Configuration database |  • Hosts the virtual IP and the MariaDB port<br>• Manages the active K3s configuration database  | Database replication: the MariaDB database is mirrored synchronously, so the cluster state is kept for a failover.  
   
-**Automatic Failover Mechanism:** In the event of a Primary node failure, SafeKit automatically migrates the Virtual IPs and storage services to the Secondary node, ensuring uninterrupted service for the K3s cluster.
+**Automatic failover:** if the primary node fails, SafeKit automatically moves the virtual IPs and the storage services to the secondary node. The K3s cluster keeps running.
 
-## How the SafeKit mirror cluster works with Kubernetes K3S? {#safekit-mirror-cluster}
+### Step 1: byte-level file replication in a mirror cluster {#step-1-byte-level-file-replication-in-a-mirror-cluster}
 
-### Step 1: Byte-Level File Replication in a Mirror Cluster {#step-1-byte-level-file-replication-in-a-mirror-cluster}
-
-This stage illustrates the high-availability architecture between **Server 1 (PRIM)** and **Server 2 (SECOND)**. Both servers run K3s master and agent components as defined in the [architecture table](#safekit-k3s-architecture-table).
+This step shows the high availability architecture between **server 1 (PRIM)** and **server 2 (SECOND)**. Both servers run the K3s master and agent components, as shown in the [architecture table](#safekit-k3s-architecture-table).
 
 
-![File replication at byte level in a Kubernetes K3s mirror cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+![Byte-level file replication in a Kubernetes K3s mirror cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
 
-Currently, the **Virtual IP (VIP)** , **NFS persistent storage** , and **MariaDB** are active on Server 1 (PRIM) only. The K3s master components on both nodes synchronize with each other by accessing the cluster state via the Virtual IP and the MariaDB port. SafeKit implements [synchronous replication](</best-practises/synchronous-replication-vs-asynchronous-replication/>) of MariaDB and persistent NFS files, ensuring **zero data loss (RPO = 0)** in the event of a failure.
+The **virtual IP (VIP)**, the **NFS persistent storage** and **MariaDB** are active only on server 1 (PRIM). The K3s masters on both nodes read the cluster state through the virtual IP and the MariaDB port. SafeKit provides [synchronous replication](</best-practises/synchronous-replication-vs-asynchronous-replication/>) of MariaDB and of the persistent NFS files: **no data is lost (RPO=0)** after a failure.
 
-The K3s masters distribute the workload across both nodes (or more) by communicating directly with the K3s agents. External clients connect to the  
-[cluster's Virtual IP address](</best-practises/how-a-virtual-ip-address-works/>) on the PRIM node. Using standard Kubernetes mechanisms, the K3s master relays traffic to pods distributed across the nodes. Similarly, pods access their **persistent volumes (PVs)** on the PRIM server via the Virtual IP and NFS port.
+The K3s masters spread the workload across both nodes (or more) by talking directly to the K3s agents. External clients connect to the [virtual IP address of the cluster](</best-practises/how-a-virtual-ip-address-works/>) on the PRIM node. With standard Kubernetes mechanisms, the K3s master sends the traffic to the pods on the different nodes. The pods also access their **persistent volumes (PVs)** on the PRIM server through the virtual IP and the NFS port.
 
-### Step 2: Automatic Failover and Service Continuity {#step-2-automatic-failover-and-service-continuity}
+### Step 2: automatic failover and service continuity {#step-2-automatic-failover-and-service-continuity}
 
-When **Server 1 (PRIM)** fails, **Server 2 (SECOND)** automatically takes over the cluster operations to ensure continuity.
-
-
-![Failover in a Kubernetes K3S mirror cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+When **server 1 (PRIM)** fails, **server 2 (SECOND)** automatically takes over the cluster.
 
 
-SafeKit detects the failure and immediately migrates the cluster's **Virtual IP address** to Server 2. It then promotes the local **MariaDB** and **NFS services** to an active state. Because of the synchronous replication performed in Step 1, all MariaDB databases and NFS Persistent Volume (PV) files are already up-to-date on Server 2, ensuring zero data loss.
-
-With the cluster state preserved, the **K3s Master** on Server 2 continues execution. It detects the loss of the Server 1 agent and automatically reschedules the affected pods onto the remaining active K3s agents. The total failover time (RTO) is the sum of the fault-detection interval (default: 30 seconds) and the time required for K3s components to initialize on the secondary node.
-
-While Server 1 is offline, MariaDB and NFS services continue to run on Server 2, writing changes only locally.  
+![Failover in a Kubernetes K3s mirror cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
 
-### Step 3: Failback and Automatic Reintegration {#step-3-failback-and-automatic-reintegration}
+SafeKit detects the failure and immediately moves the **virtual IP address** of the cluster to server 2. It then starts the local **MariaDB** and **NFS services**. Thanks to the synchronous replication of step 1, all MariaDB databases and NFS persistent volume (PV) files are already up to date on server 2: no data is lost.
 
-**Failback** occurs when Server 1 is restarted after the initial issue has been resolved. SafeKit automatically resynchronizes the MariaDB and NFS files, updating only the data modified on Server 2 during the downtime. This reintegration process is **non-disruptive** ; K3s master and agent components continue to run on Server 2 without interruption. 
+The cluster state is kept, so the **K3s master** on server 2 keeps running. It detects that the server 1 agent is lost and automatically reschedules the affected pods on the remaining K3s agents. The total failover time (RTO) is the failure detection time (30 seconds by default) plus the time K3s needs to start on the secondary node.
+
+While server 1 is down, MariaDB and NFS keep running on server 2 and write changes only locally.
+
+### Step 3: failback and automatic reintegration {#step-3-failback-and-automatic-reintegration}
+
+**Failback** happens when server 1 restarts after the problem is fixed. SafeKit automatically resynchronizes the MariaDB and NFS files, and copies only the data changed on server 2 during the outage. The reintegration does **not interrupt the service**: the K3s master and agent keep running on server 2.
 
 
 ![Automatic resynchronization and failback in a K3s mirror cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
- 
 
-SafeKit optimizes recovery time based on how the server was stopped: 
+SafeKit adapts the recovery time to how the server was stopped:
 
-  * **Clean Shutdown:** If SafeKit was stopped intentionally on Server 1, only the specific modified zones within the files are resynchronized using **modification tracking bitmaps**. This ensures an ultra-fast reintegration. 
-  * **System Crash (e.g., Power Failure):** If Server 1 suffered an unclean shutdown, the modification bitmaps are bypassed for safety. SafeKit instead resynchronizes all files with a modification timestamp more recent than the last established synchronization point, ensuring **total data integrity**. 
+  * **Clean shutdown:** if SafeKit was stopped normally on server 1, only the changed zones inside the files are resynchronized, using **modification tracking bitmaps**. The reintegration is very fast.
+  * **System crash (for example a power failure):** if server 1 stopped abnormally, the bitmaps are not used, for safety. SafeKit resynchronizes all files modified after the last synchronization point, which guarantees **full data integrity**.
 
 
-### Step 4: Restoring High Availability and Load Distribution {#step-4-restoring-high-availability-and-load-distribution}
+### Step 4: high availability and load distribution restored {#step-4-restoring-high-availability-and-load-distribution}
 
-Following reintegration, the cluster returns to **full mirror mode** , mirroring the state described in Step 1. The system is once again in a highly available state: **MariaDB** and **NFS services** remain active on Server 2, while SafeKit performs real-time replication of all file updates back to Server 1. 
+After the reintegration, the cluster is again in **full mirror mode**, as in step 1. High availability is restored: **MariaDB** and **NFS** stay active on server 2, and SafeKit replicates all file changes to server 1 in real time.
 
 
 ![Return to normal operation in a Kubernetes K3s mirror cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
- 
 
-The **K3s Master** and **K3s Agent** are automatically restarted on Server 1. The Kubernetes scheduler now recognizes Server 1 as a healthy node and can begin rescheduling pods to distribute the workload across both servers. 
+The **K3s master** and **K3s agent** restart automatically on server 1. The Kubernetes scheduler sees server 1 as a healthy node again and can move pods back to spread the load across both servers.
 
-If the administrator prefers the MariaDB and NFS services to run on Server 1 (restoring the original PRIM role), a **switchover** can be triggered manually via the web console at a convenient time or automated through the configuration settings. 
+If the administrator wants MariaDB and NFS to run on server 1 again (its original PRIM role), a **switchover** can be started manually in the web console at a convenient time, or automated in the configuration.
 
-### How to configure a SafeKit Mirror Cluster? {#safekit-mirror-cluster-configure}
-
-
-![SafeKit Web Console: High Availability configuration dashboard showing heartbeat networks, virtual IP setup, and real-time directory replication for a mirror cluster.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+### How to configure a SafeKit mirror cluster? {#safekit-mirror-cluster-configure}
 
 
-The **SafeKit web console** provides an intuitive interface to orchestrate high availability for your critical applications. In just a few steps, you can configure a **SafeKit mirror cluster** to ensure business continuity:
-
-  * **Application Failover (Macros Tab):** Define the specific application services to be automatically restarted in the event of a failure.
-  * **Heartbeat network(s):** Dedicated communication path(s) used by cluster nodes to continuously monitor each other's health and availability and synchronize failover decisions.
-  * **Virtual IP Management:** Set up the Virtual IP (VIP) for transparent client reconnection after a failover.
-  * **Real-Time Replication:** Select the critical directories for host-based, synchronous byte-level replication.
-  * **Checkers:** Monitor the application's health and trigger automatic recovery if a process failure is detected.
+![SafeKit web console: mirror cluster configuration with heartbeat networks, virtual IP and real-time folder replication](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
 
 
-The SafeKit cluster includes a dedicated split-brain checker to resolve network isolation issues without the need for a third witness machine or an additional heartbeat network. Learn more about [heartbeat, failover and quorum in a cluster](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+The **SafeKit web console** lets you set up high availability for your critical applications. In a few steps, you configure a **SafeKit mirror cluster**:
+
+  * **Application failover (Macros tab):** the application services to restart automatically after a failure.
+  * **Heartbeat network(s):** the network path(s) that the nodes use to monitor each other and decide on failover.
+  * **Virtual IP:** the virtual IP (VIP) that lets clients reconnect transparently after a failover.
+  * **Real-time replication:** the critical folders to replicate, with synchronous byte-level replication.
+  * **Checkers:** monitor the application and start an automatic recovery if a process fails.
+
+
+The SafeKit cluster includes a split-brain checker that handles network isolation without a third witness machine or an extra heartbeat network. Learn more about [heartbeat, failover and quorum in a cluster](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
 
 ### How to monitor a SafeKit mirror cluster? {#safekit-mirror-cluster-monitoring}
 
 
-![SafeKit Web Console: Real-time monitoring of a 2-node mirror cluster showing PRIM and SECOND states with active data replication.](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
+![SafeKit web console: real-time monitoring of a 2-node mirror cluster in PRIM and SECOND states with active replication](/wp-content/uploads/2026/01/safekit-mirror-cluster-monitor.png "w:478")
 
 
-The **SafeKit management console** offers a unified view of your high availability infrastructure. It allows administrators to monitor the **operational state** of the cluster and track data synchronization in real-time.
+The **SafeKit console** gives a single view of your high availability infrastructure. Administrators see the **state** of the cluster and follow data synchronization in real time.
 
-For a 2-node mirror cluster, the console clearly displays the roles of each server:
+For a 2-node mirror cluster, the console shows the role of each server:
 
-  * **PRIM (Primary):** The active node currently running the application and managing the Virtual IP. It performs writes to the local storage and real-time replication to the secondary node.
-  * **SECOND (Secondary):** The standby node receiving synchronous byte-level updates. It is ready to take over instantly if the Primary fails.
-  * **ALONE State:** Visually alerts you when the cluster is running on a single node (e.g., during maintenance or after a failure), indicating that redundancy is temporarily lost.
-  * **Resynchronization Progress:** When a failed node recovers, its status turns orange during background data reintegration, ensuring no downtime during the "return to normal" phase.
+  * **PRIM (primary):** the active node that runs the application and holds the virtual IP. It writes to its local disk and replicates in real time to the secondary node.
+  * **SECOND (secondary):** the standby node that receives the synchronous byte-level updates. It is ready to take over immediately if the primary fails.
+  * **ALONE state:** shows that the cluster runs on a single node (for example during maintenance or after a failure): redundancy is temporarily lost.
+  * **Resynchronization progress:** when a failed node comes back, its state is orange while data is resynchronized in the background, with no downtime.
 
 
-Beyond simple status icons, the interface provides **one-click failover orchestration** , allowing you to manually reassign the primary role for planned maintenance while ensuring continuous availability for user activity.
+The console also lets you **move the primary role in one click** for planned maintenance, while users keep working.
 
 
 {{%  insert-safekit-usage-en  %}}
  
 
-## Comparison: SafeKit vs. Standard K3s Stack (MetalLB & Longhorn) {#safekit-k3s-ha-comparison}
+## Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn) {#safekit-k3s-ha-comparison}
 
-**Comparison: SafeKit vs. Standard Open-Source (MetalLB + Longhorn)**
+**Comparison: SafeKit vs. the standard open-source stack (MetalLB + Longhorn)**
 
-Capability | SafeKit (K3s.safe) | MetalLB + Longhorn (Standard K8s)  
+Feature | SafeKit (k3s.safe) | MetalLB + Longhorn (standard Kubernetes)  
 ---|---|---  
-Architecture | All-in-One: Integrated networking, replication, and failover in a single package. | DIY (Do It Yourself) Stack: Multiple independent packages required (CNI, CSI, LoadBalancer).  
-Hardware Efficiency | Pure 2-Node HA: Full redundancy without a 3rd "witness" or arbiter node. | 3-Node Minimum: Typically requires odd numbers for Etcd quorum and storage safety.  
-Networking (VIP) | Native: Virtual IP managed at the OS level; transparent to K3s. | Complex: Requires MetalLB installation with L2 or BGP configuration using dedicated speaker pods which consume CPU/RAM on each node.  
-Storage Requirements | Byte-Level Synchronous: Real-time file replication of existing directories; works on standard system disks; byte-level file replication with minimal CPU/Network overhead. | Block-Level: Distributed block storage (Longhorn) using dedicated storage pods; higher resource consumption.  
-Failover Intelligence | Independent Stability: SafeKit operates outside the container runtime. It monitors the OS and hardware directly, ensuring failover even if the Kubernetes control plane or container engine hangs. | Circular Dependency: Failover logic is hosted _inside_ the pods it is meant to protect. If the host OS or K3s engine hangs, the management pods (MetalLB/Longhorn) also freeze, often requiring manual triage to break the "lock."  
-Administration | Simplified: Manageable via a single web console; no Kubernetes expert required. | Specialized: Requires deep knowledge of YAML, Helm, and K8s internal controllers.  
+Architecture | All-in-one: network, replication and failover in a single package. | Stack to build yourself: several separate packages (CNI, CSI, load balancer).  
+Hardware | Real 2-node HA: full redundancy without a third witness node. | At least 3 nodes: usually an odd number for the etcd quorum and storage safety.  
+Network (VIP) | Native: the virtual IP is managed by the operating system, transparently for K3s. | Complex: MetalLB must be installed with an L2 or BGP configuration, with speaker pods that use CPU and RAM on each node.  
+Storage | Synchronous byte-level replication: real-time replication of existing folders, on standard system disks, with low CPU and network overhead. | Block level: distributed block storage (Longhorn) with storage pods, which use more resources.  
+Failover | Independent: SafeKit runs outside the container runtime. It monitors the operating system and hardware directly, so failover works even if the Kubernetes control plane or the container engine hangs. | Circular dependency: failover runs _inside_ the pods it must protect. If the operating system or K3s hangs, the MetalLB and Longhorn pods also freeze, and manual action is often needed.  
+Administration | Simple: a single web console, no Kubernetes expert needed. | Specialized: requires good knowledge of YAML, Helm and Kubernetes controllers.  
   
-**In summary** , while a standard DIY stack (MetalLB + Longhorn) offers modularity for Kubernetes experts, it creates a **circular dependency** where the storage and networking tools are vulnerable to the same node failures they are designed to manage. **SafeKit** breaks this loop by operating as an independent infrastructure layer; it provides a more robust, hardware-agnostic 2-node HA solution that remains operational even if the Kubernetes engine or host OS hangs. This ensures automated recovery and data integrity without the heavy resource overhead, mandatory three-node quorum, or configuration complexity required by traditional distributed block storage and networking overlays.
+**In summary**, a standard stack (MetalLB + Longhorn) is modular for Kubernetes experts, but it creates a **circular dependency**: the storage and network tools are exposed to the same node failures that they must handle. **SafeKit** avoids this problem because it runs as an independent layer. It is a more robust 2-node HA solution, independent of the hardware, that keeps working even if Kubernetes or the operating system hangs. Recovery is automatic and data stays consistent, without heavy resource use, without a 3-node quorum and without complex configuration.
 
-## Video Guide: Configuring a SafeKit HA mirror cluster {#videoguide-safekit-mirror-cluster}
+## Video guide: configuring a SafeKit mirror HA cluster {#videoguide-safekit-mirror-cluster}
 
-### SafeKit Video: Application-Level Clustering (8:47) {#demo-mirror-ha-cluster}
+### SafeKit video: application-level clustering (8:47) {#demo-mirror-ha-cluster}
 
-While this video demonstrates SafeKit's high availability for Microsoft SQL Server, it provides an excellent overview of how the solution secures K3s environments. SafeKit functions identically for any other database or business-critical application.
+This video shows SafeKit high availability for Microsoft SQL Server, but it is also a good overview of how SafeKit protects K3s. SafeKit works the same way for any database or critical application.
 
-### Video Highlights {#video-highlights}
+### Video highlights {#video-highlights}
 
   1. 🎬 [2 nodes with SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
   2. 🎬 [Configure the cluster and the mirror.safe module](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Start and test SQL replication, migration, failover on crash](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  3. 🎬 [Start and test SQL replication, migration and failover on crash](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+
+## FAQ: how does SafeKit implement a Kubernetes K3s high availability cluster? {#safekit-mirror-k3s-cluster}
+
+### How do I implement high availability for a 2-node Kubernetes K3s cluster? {#how-do-i-implement-high-availability-for-a-2-node-kubernetes-k3s-cluster}
+
+Use the **SafeKit k3s.safe mirror module**. You deploy a redundant environment without external NFS storage, without an external configuration database and without Kubernetes expertise.
+
+### Why use K3s for edge and IoT computing? {#why-use-k3s-for-edge-and-iot-computing}
+
+[K3s](<https://k3s.io/>) is the preferred Kubernetes engine for **IoT and edge computing**. It is a lightweight, certified distribution designed for environments with limited resources. It is simpler to operate than standard Kubernetes and stays fully compatible.
+
+### What are the main features of the k3s.safe mirror module? {#what-are-the-key-features-of-the-k3ssafe-mirror-module}
+
+The k3s.safe module provides a complete HA stack for K3s:
+
+  * **Two active nodes:** 2 K3s masters/agents run at the same time and host pods.
+  * **Database replication:** real-time replication of the MariaDB configuration database between the nodes.
+  * **Persistent storage:** replication of the persistent volumes through a built-in NFS dynamic provisioner (nfs-client).
+  * **Network continuity:** a virtual IP address gives clients transparent access.
+  * **Automatic recovery:** automatic failover and failback.
 
 
-&amp;amp;amp;amp;amp;amp;lt;br /&amp;amp;amp;amp;amp;amp;gt; 
+### Which other applications and environments can SafeKit protect? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+
+SafeKit is a versatile high availability solution **for Windows and Linux**. It provides **synchronous real-time replication** and automatic failover for many critical workloads:
+
+  * **Virtual and physical environments:** complete Hyper-V or KVM virtual machines.
+  * **Containers:** Docker and Podman environments.
+  * **Data and services:** file directories, services and databases.
+  * **Cloud infrastructure:** high availability for cloud applications.
+
+
+SafeKit also provides **<span class="notranslate farm-term" translate="no">Farm</span> clusters**, with native **network load balancing and failover** for stateless applications such as **web servers**.
+
+💡 [See the full list of supported HA solutions.](</solutions/>)
 
 
 {{%  insert-safekit-hub-en  %}}
