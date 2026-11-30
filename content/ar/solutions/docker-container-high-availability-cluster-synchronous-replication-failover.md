@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/docker-container-high-availa
 description: "التوافر العالي لـ Docker مع SafeKit: نسخ متزامن لبيانات الحاويات وتجاوز فشل تلقائي بين خادمَي Linux، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker, كيف تعمل مجموعة mirror من SafeKit لـ {{ $app }}؟, قيود التوافر العالي SafeKit, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Docker, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Docker؟"
+topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker, كيف تعمل مجموعة mirror من SafeKit لـ Docker؟, حدود التوافر العالي في SafeKit, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Docker, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Docker؟"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # التوافر العالي لـ Docker دون فقدان البيانات {#docker-high-availability-with-zero-data-loss}
+
+![بنية مجموعة التوافر العالي SafeKit لـ Docker: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**التوافر العالي لحاويات Docker مع بنية SafeKit دون SAN.**
 
 ## كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
   * ✅ **النسخ المتزامن:** لا فقدان للبيانات (RPO=0) بين العقدتين.
   * ✅ **تجاوز الفشل والاسترجاع (failback) تلقائيًا:** يُعاد تشغيل التطبيق بسرعة على العقدة الأخرى، دون نصوص برمجية يدوية.
 
-
-![بنية مجموعة التوافر العالي SafeKit لـ Docker: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **التوافر العالي لحاويات Docker مع بنية SafeKit دون SAN.**  
 
 
 <a class="btn-quick-install" href="/ar/quick-install/safekit-quick-installation-guide-with-docker/">⚡ دليل التثبيت السريع لـ HA مع Docker ></a>

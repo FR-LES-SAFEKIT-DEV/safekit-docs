@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/docker-container-high-availa
 description: "Alta disponibilidad de Docker con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN."
 category: "solutions"
 lang: "es"
-topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Docker, ¿Cómo funciona el clúster mirror de SafeKit para {{ $app }}?, Limitaciones de alta disponibilidad SafeKit, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Docker, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Docker?"
+topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Docker, ¿Cómo funciona el clúster mirror de SafeKit para Docker?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Docker, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Alta disponibilidad de Docker sin pérdida de datos {#docker-high-availability-with-zero-data-loss}
+
+![Arquitectura del clúster de alta disponibilidad SafeKit para Docker: IP virtual, conmutación automática, failback automático y replicación en tiempo real](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**Alta disponibilidad para contenedores Docker con la arquitectura sin SAN de SafeKit.**
 
 ## Cómo funciona el clúster mirror de SafeKit sin SAN con Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit utiliza replicación síncrona en tiempo real y una **dirección IP virt
   * ✅ **Replicación síncrona:** sin pérdida de datos (RPO=0) entre los dos nodos.
   * ✅ **Conmutación y failback automáticos:** la aplicación se reinicia rápidamente en el otro nodo, sin scripts manuales.
 
-
-![Arquitectura del clúster de alta disponibilidad SafeKit para Docker: IP virtual, conmutación automática, failback automático y replicación en tiempo real](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **Alta disponibilidad para contenedores Docker con la arquitectura sin SAN de SafeKit.**  
 
 
 <a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Guía de instalación rápida de HA para Docker ></a>

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/podman-the-simplest-high-ava
 description: "Podman-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten und automatisches Failover zwischen zwei Linux-Servern, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Podman, Wie funktioniert der SafeKit-Mirror-Cluster für {{ $app }}?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Podman-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Podman-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Podman?"
+topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Podman, Wie funktioniert der SafeKit-Mirror-Cluster für Podman?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Podman-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Podman-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Podman-Hochverfügbarkeit ohne Datenverlust {#podman-high-availability-with-zero-data-loss}
+
+![Architektur des SafeKit-Hochverfügbarkeitsclusters für Podman: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+
+**Hochverfügbarkeit für Podman-Container mit der SafeKit-Architektur ohne SAN.**
 
 ## So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -29,10 +33,6 @@ SafeKit nutzt synchrone Echtzeitreplikation und eine **automatisch umgeschaltete
   * ✅ **Synchrone Replikation:** kein Datenverlust (RPO=0) zwischen den beiden Knoten.
   * ✅ **Automatisches Failover und Failback:** Die Anwendung startet schnell auf dem anderen Knoten neu, ohne manuelle Skripte.
 
-
-![Architektur des SafeKit-Hochverfügbarkeitsclusters für Podman: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
-
- **Hochverfügbarkeit für Podman-Container mit der SafeKit-Architektur ohne SAN.**  
 
 
 <a class="btn-quick-install" href="/de/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Schnellinstallationsanleitung für HA mit Podman ></a>

@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "السحابة" -}}{{- end -}}
 
+![مجموعة SafeKit farm لـ {{ $app }}: عنوان IP افتراضي، وتجاوز الفشل التلقائي، والاسترجاع التلقائي (failback)، وموازنة حمل الشبكة]({{ .Get "img" }} "w:512")
+
+**مجموعة NLB من نوع <span class="notranslate farm-term" translate="no">Farm</span> من SafeKit لـ {{ $app }}**
+
 ## موازن حمل سحابي مع مراقبة التطبيقات والإصلاح الذاتي {#cloud-load-balancer-self-healing}
 
 مجموعة <span class="notranslate farm-term" translate="no">Farm</span> من SafeKit هي حل برمجي للتوافر العالي مصمم للسحابة. وهي توفر **مراقبة عميقة وإصلاحًا ذاتيًا** مباشرةً على عقد التطبيق: تُكتشف أعطال البرامج وتُصلح محليًا قبل أن تؤثر على التوافر. وتعمل مع **موازن الحمل السحابي**، الذي لا ترسل فحوصات السلامة فيه حركة المرور إلا إلى العقد التي تعمل بشكل صحيح.
@@ -15,10 +19,6 @@
   * **بديل لـ Kubernetes:** يوفر SafeKit التوافر العالي للتطبيقات القديمة والتطبيقات في الحاويات غير المصممة لـ Kubernetes، دون تكلفة تنسيق Kubernetes وتعقيده.
   * **النشر نفسه في الموقع وفي السحابة:** الفرق الوحيد هو [عنوان IP الافتراضي الذي يُكوَّن في موازن حمل سحابي](/best-practises/how-a-virtual-ip-address-works/).
 
-
-![مجموعة SafeKit farm لـ {{ $app }}: عنوان IP افتراضي، وتجاوز الفشل التلقائي، والاسترجاع التلقائي (failback)، وموازنة حمل الشبكة]({{ .Get "img" }} "w:512")
-
-**مجموعة NLB من نوع <span class="notranslate farm-term" translate="no">Farm</span> من SafeKit لـ {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ دليل التثبيت السريع لمجموعة <code>farm</code> ></a>
 

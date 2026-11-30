@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/docker-container-high-availa
 description: "SafeKit による Docker の高可用性：コンテナデータの同期レプリケーションと、2 台の Linux サーバー間の自動フェイルオーバー。SAN は不要です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携, {{ $app }} 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SAN 不要の SafeKit クラスターと従来の Docker HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性のまとめ, FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
+topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携、Docker 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SAN 不要の SafeKit クラスターと従来の Docker HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Docker 高可用性のまとめ、FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # データ損失ゼロの Docker 高可用性 {#docker-high-availability-with-zero-data-loss}
+
+![Docker 向け SafeKit 高可用性クラスターのアーキテクチャ：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**SafeKit の SAN 不要アーキテクチャによる Docker コンテナの高可用性。**
 
 ## SAN 不要の SafeKit mirror クラスターと Docker の連携 {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit は、リアルタイムの同期レプリケーションと**自動的�
   * ✅ **同期レプリケーション：** 2 つのノード間でデータ損失はありません（RPO=0）。
   * ✅ **自動フェイルオーバーと自動フェイルバック：** 手動スクリプトなしで、アプリケーションはもう一方のノードで素早く再起動します。
 
-
-![Docker 向け SafeKit 高可用性クラスターのアーキテクチャ：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **SafeKit の SAN 不要アーキテクチャによる Docker コンテナの高可用性。**  
 
 
 <a class="btn-quick-install" href="/ja/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Docker 向け HA クイックインストールガイド ></a>

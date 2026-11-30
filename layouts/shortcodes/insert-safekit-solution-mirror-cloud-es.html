@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "la nube" -}}{{- end -}}
 
+![Clúster de alta disponibilidad de SafeKit para {{ $app }}: IP virtual, failover automático, failback automático y replicación de archivos síncrona en tiempo real]({{ .Get "img" }} "w:512")
+
+**Clúster HA mirror de SafeKit para {{ $app }}**
+
 ## Alta disponibilidad sin compartir para {{ $app }}: sin disco compartido y sin pérdida de datos {#cloud-ha-limitation}
 
 Los proveedores cloud ofrecen redundancia nativa, pero hay una brecha entre la replicación de datos y una alta disponibilidad real. Hoy, los usuarios de la nube deben elegir entre dos opciones imperfectas: la **replicación asíncrona** nativa, con failover manual y riesgo de pérdida de datos, o un **disco compartido en la nube**, sin failover automático.
@@ -19,10 +23,6 @@ Los proveedores cloud ofrecen redundancia nativa, pero hay una brecha entre la r
 
 SafeKit es una capa de software ligera de **alta disponibilidad**. Ofrece redundancia de nivel empresarial y continuidad del negocio en la nube, por una fracción del coste de las suites de clúster tradicionales.
 
-
-![Clúster de alta disponibilidad de SafeKit para {{ $app }}: IP virtual, failover automático, failback automático y replicación de archivos síncrona en tiempo real]({{ .Get "img" }} "w:512")
-
-**Clúster HA mirror de SafeKit para {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guía de instalación rápida del clúster mirror ></a>
 

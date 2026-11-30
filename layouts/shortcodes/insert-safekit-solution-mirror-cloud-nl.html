@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "de cloud" -}}{{- end -}}
 
+![SafeKit-cluster met hoge beschikbaarheid voor {{ $app }}: virtueel IP, automatische failover, automatische failback en synchrone realtime bestandsreplicatie]({{ .Get "img" }} "w:512")
+
+**SafeKit mirror HA-cluster voor {{ $app }}**
+
 ## Shared-nothing hoge beschikbaarheid voor {{ $app }}: geen gedeelde schijf en geen gegevensverlies {#cloud-ha-limitation}
 
 Cloudproviders bieden native redundantie, maar er zit een kloof tussen gegevensreplicatie en echte hoge beschikbaarheid. Cloudgebruikers moeten vandaag kiezen tussen twee onvolmaakte opties: native **asynchrone replicatie**, met handmatige failover en een risico op gegevensverlies, of een **gedeelde cloudschijf**, zonder automatische failover.
@@ -19,10 +23,6 @@ Cloudproviders bieden native redundantie, maar er zit een kloof tussen gegevensr
 
 SafeKit is een lichte softwarelaag voor **hoge beschikbaarheid**. Het biedt redundantie en bedrijfscontinuïteit van enterpriseniveau in de cloud, voor een fractie van de kosten van traditionele clustersuites.
 
-
-![SafeKit-cluster met hoge beschikbaarheid voor {{ $app }}: virtueel IP, automatische failover, automatische failback en synchrone realtime bestandsreplicatie]({{ .Get "img" }} "w:512")
-
-**SafeKit mirror HA-cluster voor {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiehandleiding voor het mirror-cluster ></a>
 

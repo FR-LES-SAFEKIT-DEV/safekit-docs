@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "云" -}}{{- end -}}
 
+![适用于 {{ $app }} 的 SafeKit farm 集群：虚拟 IP、自动故障切换、自动回切和网络负载均衡]({{ .Get "img" }} "w:512")
+
+**适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群**
+
 ## 具备应用监控和自我修复功能的云负载均衡器 {#cloud-load-balancer-self-healing}
 
 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> 集群是专为云设计的软件高可用性解决方案。它直接在应用节点上提供**深度监控和自我修复**：软件故障在影响可用性之前就会在本地被检测和修复。它与**云负载均衡器**配合工作，其健康检查只将流量发送到正常工作的节点。
@@ -15,10 +19,6 @@ SafeKit <span class="notranslate farm-term" translate="no">Farm</span> 集群是
   * **Kubernetes 替代方案：** SafeKit 为并非为 Kubernetes 设计的传统应用程序和容器化应用程序提供高可用性，无需承担 Kubernetes 编排的成本和复杂性。
   * **本地部署与云部署方式相同：** 唯一的区别是[在云负载均衡器中配置的虚拟 IP](/best-practises/how-a-virtual-ip-address-works/)。
 
-
-![适用于 {{ $app }} 的 SafeKit farm 集群：虚拟 IP、自动故障切换、自动回切和网络负载均衡]({{ .Get "img" }} "w:512")
-
-**适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ <code>farm</code> 集群快速安装指南 ></a>
 

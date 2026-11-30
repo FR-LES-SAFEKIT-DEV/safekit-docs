@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/podman-the-simplest-high-availa
 description: "Podman high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
+topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
@@ -12,6 +12,10 @@ schemaApplications: ["Podman"]
 ---
 
 # Podman high availability with zero data loss {#podman-high-availability-with-zero-data-loss}
+
+![SafeKit High Availability Cluster Architecture for Podman providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+
+**High availability for Podman containers with the SafeKit SANless architecture.**
 
 ## How the SANless SafeKit Mirror Cluster Works with Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -28,10 +32,6 @@ SafeKit uses real-time synchronous replication and an **automatically switched v
   * ✅ **Synchronous replication:** no data loss (RPO=0) between the two nodes.
   * ✅ **Automatic failover and failback:** the application restarts quickly on the other node, with no manual scripts.
 
-
-![SafeKit High Availability Cluster Architecture for Podman providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
-
- **High availability for Podman containers with the SafeKit SANless architecture.**  
 
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Quick HA installation guide for Podman ></a>

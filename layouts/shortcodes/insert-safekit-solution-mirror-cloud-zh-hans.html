@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "云" -}}{{- end -}}
 
+![适用于 {{ $app }} 的 SafeKit 高可用性集群：虚拟 IP、自动故障切换、自动回切和同步实时文件复制]({{ .Get "img" }} "w:512")
+
+**适用于 {{ $app }} 的 SafeKit mirror HA 集群**
+
 ## 适用于 {{ $app }} 的无共享高可用性：无需共享磁盘，零数据丢失 {#cloud-ha-limitation}
 
 云服务商提供原生冗余，但数据复制与真正的高可用性之间仍有差距。如今，云用户只能在两种不完善的方案中选择：原生**异步复制**，需要手动故障切换并存在数据丢失风险；或者**云共享磁盘**，但没有自动故障切换。
@@ -19,10 +23,6 @@
 
 SafeKit 是一个轻量级的**高可用性**软件层。它在云中提供企业级冗余和业务连续性，而成本仅为传统集群套件的一小部分。
 
-
-![适用于 {{ $app }} 的 SafeKit 高可用性集群：虚拟 IP、自动故障切换、自动回切和同步实时文件复制]({{ .Get "img" }} "w:512")
-
-**适用于 {{ $app }} 的 SafeKit mirror HA 集群**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ mirror 集群快速安装指南 ></a>
 

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/docker-container-high-availabil
 description: "Docker high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary, FAQ: How does SafeKit implement high availability for Docker?"
+topics: "How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary, FAQ: How does SafeKit implement high availability for Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -12,6 +12,10 @@ schemaApplications: ["Docker"]
 ---
 
 # Docker high availability with zero data loss {#docker-high-availability-with-zero-data-loss}
+
+![SafeKit High Availability Cluster Architecture for Docker providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**High availability for Docker containers with the SafeKit SANless architecture.**
 
 ## How the SANless SafeKit Mirror Cluster Works with Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -28,10 +32,6 @@ SafeKit uses real-time synchronous replication and an **automatically switched v
   * ✅ **Synchronous replication:** no data loss (RPO=0) between the two nodes.
   * ✅ **Automatic failover and failback:** the application restarts quickly on the other node, with no manual scripts.
 
-
-![SafeKit High Availability Cluster Architecture for Docker providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **High availability for Docker containers with the SafeKit SANless architecture.**  
 
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Quick HA installation guide for Docker ></a>

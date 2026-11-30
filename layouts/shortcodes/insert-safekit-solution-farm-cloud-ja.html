@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "クラウド" -}}{{- end -}}
 
+![{{ $app }} 向け SafeKit farm クラスター：仮想 IP、自動フェイルオーバー、自動フェイルバック、ネットワーク負荷分散]({{ .Get "img" }} "w:512")
+
+**{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB クラスター**
+
 ## アプリケーション監視と自己修復を備えたクラウドロードバランサー {#cloud-load-balancer-self-healing}
 
 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> クラスターは、クラウド向けに設計されたソフトウェアの高可用性ソリューションです。アプリケーションノード上で直接、**詳細な監視と自己修復**を行います。ソフトウェアの障害は、可用性に影響が出る前にローカルで検出・修復されます。**クラウドロードバランサー**と連携し、そのヘルスチェックによって、正常に動作しているノードにだけトラフィックを送ります。
@@ -15,10 +19,6 @@ SafeKit <span class="notranslate farm-term" translate="no">Farm</span> クラス
   * **Kubernetes の代替：** SafeKit は、Kubernetes 向けに設計されていないレガシーアプリケーションやコンテナー化アプリケーションに高可用性を提供します。Kubernetes オーケストレーションのコストや複雑さはありません。
   * **オンプレミスとクラウドで同じ導入方法：** 唯一の違いは、[クラウドロードバランサーで構成する仮想 IP](/best-practises/how-a-virtual-ip-address-works/) です。
 
-
-![{{ $app }} 向け SafeKit farm クラスター：仮想 IP、自動フェイルオーバー、自動フェイルバック、ネットワーク負荷分散]({{ .Get "img" }} "w:512")
-
-**{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB クラスター**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ <code>farm</code> クラスターのクイックインストールガイド ></a>
 

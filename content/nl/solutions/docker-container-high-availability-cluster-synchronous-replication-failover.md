@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/solutions/docker-container-high-availa
 description: "Hoge beschikbaarheid voor Docker met SafeKit: synchrone replicatie van containergegevens en automatische failover tussen twee Linux-servers, zonder SAN."
 category: "solutions"
 lang: "nl"
-topics: "Hoe het SafeKit mirror-cluster zonder SAN werkt met Docker, Hoe werkt het SafeKit mirror-cluster voor {{ $app }}?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit-cluster zonder SAN vs. traditionele Docker-HA, Vergelijking: SafeKit vs. open-source Linux HA (Pacemaker/Corosync/DRBD), Samenvatting: hoge beschikbaarheid voor Docker, FAQ: hoe implementeert SafeKit hoge beschikbaarheid voor Docker?"
+topics: "Hoe het SafeKit mirror-cluster zonder SAN werkt met Docker, Hoe werkt het SafeKit mirror-cluster voor Docker?, Beperkingen van SafeKit-hoge beschikbaarheid, Vergelijking: SafeKit-cluster zonder SAN vs. traditionele Docker-HA, Vergelijking: SafeKit vs. open-source Linux HA (Pacemaker/Corosync/DRBD), Samenvatting: hoge beschikbaarheid voor Docker, FAQ: hoe implementeert SafeKit hoge beschikbaarheid voor Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Hoge beschikbaarheid voor Docker zonder gegevensverlies {#docker-high-availability-with-zero-data-loss}
+
+![Architectuur van het SafeKit-cluster voor hoge beschikbaarheid voor Docker: virtueel IP, automatische failover, automatische failback en realtime replicatie](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**Hoge beschikbaarheid voor Docker-containers met de SafeKit-architectuur zonder SAN.**
 
 ## Hoe het SafeKit mirror-cluster zonder SAN werkt met Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit gebruikt synchrone realtime replicatie en een **automatisch omgeschakeld
   * ✅ **Synchrone replicatie:** geen gegevensverlies (RPO=0) tussen de twee nodes.
   * ✅ **Automatische failover en failback:** de applicatie start snel opnieuw op de andere node, zonder handmatige scripts.
 
-
-![Architectuur van het SafeKit-cluster voor hoge beschikbaarheid voor Docker: virtueel IP, automatische failover, automatische failback en realtime replicatie](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **Hoge beschikbaarheid voor Docker-containers met de SafeKit-architectuur zonder SAN.**  
 
 
 <a class="btn-quick-install" href="/nl/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Snelle installatiegids voor HA met Docker ></a>

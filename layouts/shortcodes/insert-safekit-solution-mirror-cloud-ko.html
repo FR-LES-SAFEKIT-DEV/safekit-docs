@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "클라우드" -}}{{- end -}}
 
+![{{ $app }}용 SafeKit 고가용성 클러스터: 가상 IP, 자동 페일오버, 자동 페일백, 동기식 실시간 파일 복제]({{ .Get "img" }} "w:512")
+
+**{{ $app }}용 SafeKit mirror HA 클러스터**
+
 ## {{ $app }}용 비공유(shared-nothing) 고가용성: 공유 디스크 없이 데이터 손실 제로 {#cloud-ha-limitation}
 
 클라우드 공급자는 기본 이중화 기능을 제공하지만, 데이터 복제와 실제 고가용성 사이에는 차이가 있습니다. 현재 클라우드 사용자는 두 가지 불완전한 방법 중 하나를 선택해야 합니다. 수동 페일오버와 데이터 손실 위험이 있는 기본 **비동기식 복제** 또는 자동 페일오버가 없는 **클라우드 공유 디스크**입니다.
@@ -19,10 +23,6 @@
 
 SafeKit은 **고가용성**을 위한 경량 소프트웨어 계층입니다. 기존 클러스터 제품군에 비해 훨씬 적은 비용으로 클라우드에서 엔터프라이즈급 이중화와 비즈니스 연속성을 제공합니다.
 
-
-![{{ $app }}용 SafeKit 고가용성 클러스터: 가상 IP, 자동 페일오버, 자동 페일백, 동기식 실시간 파일 복제]({{ .Get "img" }} "w:512")
-
-**{{ $app }}용 SafeKit mirror HA 클러스터**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ mirror 클러스터 빠른 설치 가이드 ></a>
 

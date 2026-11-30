@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "de cloud" -}}{{- end -}}
 
+![SafeKit farm-cluster voor {{ $app }}: virtueel IP, automatische failover, automatische failback en netwerktaakverdeling]({{ .Get "img" }} "w:512")
+
+**SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-NLB-cluster voor {{ $app }}**
+
 ## Cloud-load balancer met applicatiebewaking en zelfherstel {#cloud-load-balancer-self-healing}
 
 Een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster is een softwareoplossing voor hoge beschikbaarheid die ontworpen is voor de cloud. Het biedt **diepgaande bewaking en zelfherstel** rechtstreeks op de applicatienodes: softwarestoringen worden lokaal gedetecteerd en hersteld voordat ze de beschikbaarheid aantasten. Het werkt samen met de **cloud-load balancer** en de statuscontroles ervan sturen het verkeer alleen naar nodes die correct werken.
@@ -15,10 +19,6 @@ Een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-clust
   * **Alternatief voor Kubernetes:** SafeKit biedt hoge beschikbaarheid voor legacy- en gecontaineriseerde applicaties die niet voor Kubernetes ontworpen zijn, zonder de kosten en complexiteit van Kubernetes-orkestratie.
   * **Dezelfde implementatie on-premises en in de cloud:** het enige verschil is het [virtuele IP, geconfigureerd in een cloud-load balancer](/best-practises/how-a-virtual-ip-address-works/).
 
-
-![SafeKit farm-cluster voor {{ $app }}: virtueel IP, automatische failover, automatische failback en netwerktaakverdeling]({{ .Get "img" }} "w:512")
-
-**SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-NLB-cluster voor {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiehandleiding voor het <code>farm</code>-cluster ></a>
 

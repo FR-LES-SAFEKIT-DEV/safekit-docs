@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ko/solutions/docker-container-high-availa
 description: "SafeKit을 사용한 Docker 고가용성: 컨테이너 데이터의 동기식 복제와 두 Linux 서버 간 자동 페일오버를 SAN 없이 제공합니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, {{ $app }}용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # 데이터 손실 없는 Docker 고가용성 {#docker-high-availability-with-zero-data-loss}
+
+![Docker용 SafeKit 고가용성 클러스터 아키텍처: 가상 IP, 자동 페일오버, 자동 페일백, 실시간 복제](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**SafeKit의 SAN 불필요 아키텍처를 사용한 Docker 컨테이너의 고가용성.**
 
 ## SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식 {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit은 실시간 동기식 복제와 **자동으로 전환되는 가상 IP �
   * ✅ **동기식 복제:** 두 노드 간 데이터 손실이 없습니다(RPO=0).
   * ✅ **자동 페일오버 및 페일백:** 수동 스크립트 없이 애플리케이션이 다른 노드에서 빠르게 재시작됩니다.
 
-
-![Docker용 SafeKit 고가용성 클러스터 아키텍처: 가상 IP, 자동 페일오버, 자동 페일백, 실시간 복제](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **SafeKit의 SAN 불필요 아키텍처를 사용한 Docker 컨테이너의 고가용성.**  
 
 
 <a class="btn-quick-install" href="/ko/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Docker용 HA 빠른 설치 가이드 ></a>

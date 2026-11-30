@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/docker-container-high-a
 description: "使用 SafeKit 实现 Docker 高可用性：在两台 Linux 服务器之间同步复制容器数据并自动故障转移，无需 SAN。"
 category: "solutions"
 lang: "zh-hans"
-topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 {{ $app }} 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
+topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 Docker 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # 零数据丢失的 Docker 高可用性 {#docker-high-availability-with-zero-data-loss}
+
+![适用于 Docker 的 SafeKit 高可用性集群架构：虚拟 IP、自动故障转移、自动回切和实时复制](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
+
+**采用 SafeKit 无 SAN 架构的 Docker 容器高可用性。**
 
 ## 无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作 {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -29,10 +33,6 @@ SafeKit 使用实时同步复制和**自动切换的虚拟 IP 地址**。其结�
   * ✅ **同步复制：**两个节点之间不会丢失数据（RPO=0）。
   * ✅ **自动故障转移和回切：**应用程序在另一个节点上快速重启，无需手动脚本。
 
-
-![适用于 Docker 的 SafeKit 高可用性集群架构：虚拟 IP、自动故障转移、自动回切和实时复制](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **采用 SafeKit 无 SAN 架构的 Docker 容器高可用性。**  
 
 
 <a class="btn-quick-install" href="/zh-hans/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Docker HA 快速安装指南 ></a>

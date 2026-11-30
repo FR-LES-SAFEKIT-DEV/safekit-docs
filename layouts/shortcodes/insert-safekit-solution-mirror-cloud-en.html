@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "the cloud" -}}{{- end -}}
 
+![SafeKit high availability cluster for {{ $app }}: virtual IP, automatic failover, automatic failback and synchronous real-time file replication]({{ .Get "img" }} "w:512")
+
+**SafeKit mirror HA cluster for {{ $app }}**
+
 ## Shared-nothing high availability for {{ $app }}: no shared disk and no data loss {#cloud-ha-limitation}
 
 Cloud providers offer native redundancy, but there is a gap between data replication and real high availability. Today, cloud users must choose between two imperfect options: native **asynchronous replication**, with manual failover and a risk of data loss, or a **cloud shared disk**, with no automatic failover.
@@ -19,10 +23,6 @@ Cloud providers offer native redundancy, but there is a gap between data replica
 
 SafeKit is a lightweight software layer for **high availability**. It provides enterprise-class redundancy and business continuity in the cloud, at a fraction of the cost of traditional cluster suites.
 
-
-![SafeKit high availability cluster for {{ $app }}: virtual IP, automatic failover, automatic failback and synchronous real-time file replication]({{ .Get "img" }} "w:512")
-
-**SafeKit mirror HA cluster for {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Quick installation guide for the mirror cluster ></a>
 

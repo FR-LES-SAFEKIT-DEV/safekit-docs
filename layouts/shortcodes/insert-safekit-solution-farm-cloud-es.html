@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "la nube" -}}{{- end -}}
 
+![Clúster farm de SafeKit para {{ $app }}: IP virtual, failover automático, failback automático y balanceo de carga de red]({{ .Get "img" }} "w:512")
+
+**Clúster NLB <span class="notranslate farm-term" translate="no">Farm</span> de SafeKit para {{ $app }}**
+
 ## Balanceador de carga cloud con supervisión de aplicaciones y autorreparación {#cloud-load-balancer-self-healing}
 
 Un clúster <span class="notranslate farm-term" translate="no">Farm</span> de SafeKit es una solución de software de alta disponibilidad diseñada para la nube. Ofrece **supervisión profunda y autorreparación** directamente en los nodos de aplicación: los fallos de software se detectan y se reparan localmente antes de que afecten a la disponibilidad. Funciona con el **balanceador de carga cloud**, cuyas comprobaciones de estado solo envían tráfico a los nodos que funcionan correctamente.
@@ -15,10 +19,6 @@ Un clúster <span class="notranslate farm-term" translate="no">Farm</span> de Sa
   * **Alternativa a Kubernetes:** SafeKit proporciona alta disponibilidad para aplicaciones heredadas y en contenedores que no están diseñadas para Kubernetes, sin el coste ni la complejidad de la orquestación de Kubernetes.
   * **El mismo despliegue on-premise y en la nube:** la única diferencia es la [IP virtual, configurada en un balanceador de carga cloud](/best-practises/how-a-virtual-ip-address-works/).
 
-
-![Clúster farm de SafeKit para {{ $app }}: IP virtual, failover automático, failback automático y balanceo de carga de red]({{ .Get "img" }} "w:512")
-
-**Clúster NLB <span class="notranslate farm-term" translate="no">Farm</span> de SafeKit para {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guía de instalación rápida del clúster <code>farm</code> ></a>
 

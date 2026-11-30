@@ -3,6 +3,10 @@
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
 {{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "le cloud" -}}{{- end -}}
 
+![Cluster farm SafeKit pour {{ $app }} : IP virtuelle, failover automatique, failback automatique et équilibrage de charge réseau]({{ .Get "img" }} "w:512")
+
+**Cluster NLB <span class="notranslate farm-term" translate="no">Farm</span> SafeKit pour {{ $app }}**
+
 ## Load balancer cloud avec surveillance applicative et auto-réparation {#cloud-load-balancer-self-healing}
 
 Un cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKit est une solution logicielle de haute disponibilité conçue pour le cloud. Il assure une **surveillance approfondie et l’auto-réparation** directement sur les nœuds applicatifs : les pannes logicielles sont détectées et réparées localement avant d’affecter la disponibilité. Il fonctionne avec le **load balancer cloud**, dont les contrôles de santé n’envoient le trafic qu’aux nœuds qui fonctionnent correctement.
@@ -15,10 +19,6 @@ Un cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKi
   * **Alternative à Kubernetes :** SafeKit assure la haute disponibilité des applications existantes et conteneurisées qui ne sont pas conçues pour Kubernetes, sans le coût ni la complexité de l’orchestration Kubernetes.
   * **Même déploiement sur site et dans le cloud :** la seule différence est l’[IP virtuelle, configurée dans un load balancer cloud](/best-practises/how-a-virtual-ip-address-works/).
 
-
-![Cluster farm SafeKit pour {{ $app }} : IP virtuelle, failover automatique, failback automatique et équilibrage de charge réseau]({{ .Get "img" }} "w:512")
-
-**Cluster NLB <span class="notranslate farm-term" translate="no">Farm</span> SafeKit pour {{ $app }}**
 
 <a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guide d’installation rapide du cluster <code>farm</code> ></a>
 

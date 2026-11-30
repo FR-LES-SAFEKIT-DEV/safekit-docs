@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/fr/solutions/podman-the-simplest-high-ava
 description: "Haute disponibilité Podman avec SafeKit : réplication synchrone des données des conteneurs et basculement automatique entre deux serveurs Linux, sans SAN."
 category: "solutions"
 lang: "fr"
-topics: "Comment le cluster mirror SafeKit sans SAN fonctionne avec Podman, Comment fonctionne le cluster mirror SafeKit pour {{ $app }} ?, Limitations de la haute disponibilité SafeKit, Comparaison : cluster SafeKit sans SAN et HA Podman traditionnelle, Comparaison : SafeKit et la HA Linux open source (Pacemaker/Corosync/DRBD), Résumé de la haute disponibilité Podman, FAQ : comment SafeKit met-il en œuvre la haute disponibilité pour Podman ?"
+topics: "Comment le cluster mirror SafeKit sans SAN fonctionne avec Podman, Comment fonctionne le cluster mirror SafeKit pour Podman ?, Limites de la haute disponibilité SafeKit, Comparaison : cluster SafeKit sans SAN et HA Podman traditionnelle, Comparaison : SafeKit et la HA Linux open source (Pacemaker/Corosync/DRBD), Résumé de la haute disponibilité Podman, FAQ : comment SafeKit met-il en œuvre la haute disponibilité pour Podman ?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
@@ -13,6 +13,10 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Haute disponibilité Podman sans perte de données {#podman-high-availability-with-zero-data-loss}
+
+![Architecture du cluster de haute disponibilité SafeKit pour Podman : IP virtuelle, basculement automatique, failback automatique et réplication en temps réel](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+
+**Haute disponibilité des conteneurs Podman avec l’architecture sans SAN de SafeKit.**
 
 ## Comment le cluster mirror SafeKit sans SAN fonctionne avec Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -29,10 +33,6 @@ SafeKit utilise la réplication synchrone en temps réel et une **adresse IP vir
   * ✅ **Réplication synchrone :** aucune perte de données (RPO=0) entre les deux nœuds.
   * ✅ **Basculement et failback automatiques :** l’application redémarre rapidement sur l’autre nœud, sans script manuel.
 
-
-![Architecture du cluster de haute disponibilité SafeKit pour Podman : IP virtuelle, basculement automatique, failback automatique et réplication en temps réel](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
-
- **Haute disponibilité des conteneurs Podman avec l’architecture sans SAN de SafeKit.**  
 
 
 <a class="btn-quick-install" href="/fr/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Guide d’installation rapide de la HA pour Podman ></a>
