@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # Bilanciamento del carico e failover integrati per Apache {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-it app="Apache" guide="/it/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-it app="Apache" guide="/it/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/it/safekit-farm-apache-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-it  %}}
 

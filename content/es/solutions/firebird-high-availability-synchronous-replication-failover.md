@@ -7,7 +7,7 @@ lang: "es"
 topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para {{ $app }}?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ $app }} sin SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/en/safekit-firebird-1024.jpg"
+image: "/images/es/safekit-firebird-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Firebird"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Firebird"]
 # Alta disponibilidad de Firebird sin pérdida de datos {#firebird-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-es app="Firebird" guide="/es/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/en/safekit-firebird-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-es app="Firebird" guide="/es/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/es/safekit-firebird-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-es  %}}
 

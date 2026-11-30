@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # Apache용 내장 부하 분산 및 장애 조치 {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-ko app="Apache" guide="/ko/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ko app="Apache" guide="/ko/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ko/safekit-farm-apache-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ko  %}}
 

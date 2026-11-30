@@ -7,14 +7,14 @@ lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour {{ $app }} ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour {{ $app }} ?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/en/safekit-farm-linux-app-1024.jpg"
+image: "/images/fr/safekit-farm-linux-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # Équilibrage de charge et basculement intégrés pour Linux {#built-in-load-balancing-and-failover-for-linux}
 
 
-{{%  insert-safekit-solution-farm-2-fr app="Linux" guide="/fr/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-fr app="Linux" guide="/fr/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-network-load-balancing-and-failover/" img="/images/fr/safekit-farm-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-fr  %}}
 

@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # Apache 向け組み込み型の負荷分散とフェイルオーバー {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-ja app="Apache" guide="/ja/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ja app="Apache" guide="/ja/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ja/safekit-farm-apache-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 

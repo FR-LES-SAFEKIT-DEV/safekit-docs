@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # 面向 Apache 的内置负载均衡与故障转移 {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-zh-hans app="Apache" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-zh-hans app="Apache" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/zh-hans/safekit-farm-apache-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

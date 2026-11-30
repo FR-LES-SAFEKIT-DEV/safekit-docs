@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # موازنة حمل وتجاوز فشل مدمجان لـ Apache {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-ar app="Apache" guide="/ar/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ar app="Apache" guide="/ar/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ar/safekit-farm-apache-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

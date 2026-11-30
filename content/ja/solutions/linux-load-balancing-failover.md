@@ -7,14 +7,14 @@ lang: "ja"
 topics: "SafeKit farm クラスター：ソフトウェア負荷分散と自動フェイルオーバー, {{ $app }} 向け SafeKit farm クラスターはどのように動作しますか？, 比較：SafeKit farm クラスターとハードウェアロードバランサー, ビデオガイド：SafeKit farm クラスターの構成, SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-farm-linux-app-1024.jpg"
+image: "/images/ja/safekit-farm-linux-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # Linux 向け組み込み型の負荷分散とフェイルオーバー {#built-in-load-balancing-and-failover-for-linux}
 
 
-{{%  insert-safekit-solution-farm-2-ja app="Linux" guide="/ja/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ja app="Linux" guide="/ja/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-network-load-balancing-and-failover/" img="/images/ja/safekit-farm-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 
