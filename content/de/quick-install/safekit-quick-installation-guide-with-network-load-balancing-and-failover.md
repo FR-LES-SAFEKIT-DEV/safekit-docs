@@ -1,5 +1,5 @@
 ---
-title: "SafeKit installieren: Lastverteilung für Apache (apache_farm.safe)"
+title: "SafeKit installieren: Lastverteilung für Apache (apachefarm.safe)"
 canonical: "https://safekit.eviden.com/de/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
 description: "Schritt für Schritt: Installieren Sie das SafeKit-Modul apache_farm.safe unter Windows oder Linux für Netzwerk-Lastverteilung und Failover von Apache-Webservern."
 category: "quick-install"

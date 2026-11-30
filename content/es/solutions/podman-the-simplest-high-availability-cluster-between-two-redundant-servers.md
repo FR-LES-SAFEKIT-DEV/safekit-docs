@@ -1,106 +1,100 @@
 ---
 title: "Alta disponibilidad de Podman sin pérdida de datos"
 canonical: "https://safekit.eviden.com/es/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
-description: "Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos de los contenedores y conmutación por error automática entre dos servidores Linux, sin SAN."
+description: "Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN."
 category: "solutions"
 lang: "es"
-topics: "Cómo funciona el clúster mirror SANless SafeKit con Podman, Índice, ¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Podman?, ¿Cómo funciona el clúster mirror SafeKit con Podman ?, Limitaciones de alta disponibilidad SafeKit, Comparación: clúster SANless SafeKit frente a HA Podman tradicional, Comparación: SafeKit vs. Linux HA de código abierto (Pacemaker/Corosync/DRBD), Resumen de alta disponibilidad Podman"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, table-of-contents, how-safekit-implements-podman-ha, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide"
-translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.6 | Translation LLM | 24 expressions"
+topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, ¿Cómo funciona el clúster mirror de SafeKit para {{ $app }}?, Limitaciones de alta disponibilidad SafeKit, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
+translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Alta disponibilidad de Podman sin pérdida de datos {#podman-high-availability-with-zero-data-loss}
 
-## Cómo funciona el clúster mirror SANless SafeKit con Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
+## Cómo funciona el clúster mirror de SafeKit sin SAN con Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
-SafeKit ofrece una **solución de alta disponibilidad (HA) ligera y "justa"**, diseñada para organizaciones que consideran que **Kubernetes** consume demasiados recursos, es demasiado complejo o está sobrediseñado para cargas de trabajo de contenedores localizadas o de computación perimetral. **SafeKit** proporciona un **clúster de alta disponibilidad de 2 nodos, simplificado y todo en uno para Podman** en Linux. Sirve como una alternativa integrada y sin interrupciones a la compleja pila de HA Linux "hágalo usted mismo" (DIY), eliminando la carga técnica de configurar manualmente **Corosync** para la pertenencia al nodo, **Pacemaker** para la orquestación de recursos y **DRBD** para la replicación a nivel de bloque. Al utilizar la replicación síncrona en tiempo real y una **dirección IP virtual conmutada automáticamente**, SafeKit crea un **clúster robusto sin SAN** que elimina el requisito de costosos almacenamientos compartidos. Esta arquitectura garantiza la reconexión transparente del cliente, la conmutación por error automática rápida y una **garantía de cero pérdida de datos (RPO = 0)** para las aplicaciones contenerizadas.
+SafeKit es una solución de alta disponibilidad sencilla para contenedores. Está diseñada para las organizaciones que consideran **Kubernetes** demasiado pesado o complejo para cargas de trabajo locales o en el edge.
 
-  * ✅ **Alternativa Kubernetes:** alta disponibilidad para contenedores sin la sobrecarga de la red de K8s (Ingress/Balanceadores de carga) y la orquestación.
-  * ✅ **Arquitectura simplificada:** reemplaza la pila de Corosync/Pacemaker/DRBD con un único paquete de software.
-  * ✅ **No se requiere almacenamiento compartido:** arquitectura SANless que utiliza discos locales y replicación a nivel de byte.
-  * ✅ **Conmutación por error automática de IP virtual (VIP):** garantiza la reconexión transparente del cliente durante un cambio.
-  * ✅ **Replicación de datos síncrona:** pérdida de datos cero garantizada (RPO = 0) entre nodos.
-  * ✅ **Conmutación por error y recuperación automática:** reinicio rápido de la aplicación en el nodo redundante sin necesidad de scripts manuales.
+**SafeKit** ofrece un **clúster de alta disponibilidad de 2 nodos para Podman** en Linux, en un solo software. Sustituye la compleja pila HA de Linux que usted mismo debe construir: **Corosync** para la pertenencia de los nodos, **Pacemaker** para la gestión de recursos y **DRBD** para la replicación a nivel de bloque.
 
+SafeKit utiliza replicación síncrona en tiempo real y una **dirección IP virtual conmutada automáticamente**. El resultado es un **clúster sin SAN**: no se necesita un costoso almacenamiento compartido. Los clientes se reconectan de forma transparente, la conmutación es rápida y automática, y **no hay pérdida de datos (RPO=0)**.
 
-![Arquitectura de clúster de alta disponibilidad SafeKit para Podman que proporciona IP virtual, conmutación por error automática, failback automático y replicación en tiempo real](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
-
-**Una solución de alta disponibilidad (HA) para contenedores Podman que utiliza la arquitectura SANless de SafeKit .**
-
-<a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Guía rápida de instalación de HA para Podman ></a>
-## Índice {#table-of-contents}
-
-  * [¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Podman?](#how-safekit-implements-podman-ha)
-  * [¿Cómo funciona el clúster mirror SafeKit con Podman?](#safekit-mirror-cluster)
-  * [Limitaciones de alta disponibilidad SafeKit](#safekit-ha-limitations)
-  * [Comparación: clúster SANless SafeKit frente a HA Podman tradicional](#safekit-podman-comparison)
-  * [Comparación: SafeKit vs. Linux HA de código abierto (Pacemaker/Corosync/DRBD)](#safekit-vs-linux-ha-stack)
-  * [Resumen de alta disponibilidad Podman](#podman-ha-summary-quick-installation-guide)
-  * [🔍 Explora SafeKit](#hub)
+  * ✅ **Alternativa a Kubernetes:** alta disponibilidad para contenedores sin la red (Ingress, balanceadores de carga) ni la orquestación de Kubernetes.
+  * ✅ **Arquitectura sencilla:** un solo software sustituye a Corosync, Pacemaker y DRBD.
+  * ✅ **Sin almacenamiento compartido:** arquitectura sin SAN con discos locales y replicación a nivel de byte.
+  * ✅ **Conmutación automática de la IP virtual (VIP):** los clientes se reconectan de forma transparente tras una conmutación.
+  * ✅ **Replicación síncrona:** sin pérdida de datos (RPO=0) entre los dos nodos.
+  * ✅ **Conmutación y failback automáticos:** la aplicación se reinicia rápidamente en el otro nodo, sin scripts manuales.
 
 
-## ¿Cómo implementa el software SafeKit un clúster de alta disponibilidad Podman? {#how-safekit-implements-podman-ha}
+![Arquitectura del clúster de alta disponibilidad SafeKit para Podman: IP virtual, conmutación automática, failback automático y replicación en tiempo real](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
 
-### ¿Cómo puedo lograr una alta disponibilidad para Podman en dos servidores? {#how-can-i-achieve-high-availability-for-podman-on-two-servers}
+ **Alta disponibilidad para contenedores Podman con la arquitectura sin SAN de SafeKit.**  
 
-**SafeKit** proporciona una solución de alta disponibilidad para **Podman** entre dos servidores redundantes sin necesidad de un disco compartido. El sistema funciona configurando **la replicación en tiempo real** de los directorios asociados a los datos persistentes de Podman. En caso de fallo, SafeKit gestiona la conmutación por error automática y reinicia sus contenedores en el nodo secundario en cuestión de segundos.
 
-### ¿Cómo funciona la conmutación por error automática de la red para los contenedores Podman? {#how-does-automatic-network-failover-work-for-podman-containers}
-
-SafeKit implementa una **dirección IP virtual (VIP) conmutada automáticamente**. Esta VIP sirve como punto de entrada único para las aplicaciones cliente. Si el servidor principal falla, SafeKit mueve la IP virtual al servidor redundante utilizando **ARP gratuito**. Esto garantiza que los clientes se vuelvan a conectar de forma transparente a la misma dirección IP donde se ha reiniciado la aplicación Podman.
-
-### ¿Qué es un clúster "SANless" para Podman? {#what-is-a-sanless-cluster-for-podman}
-
-Un **clúster SANless** para Podman es una arquitectura que proporciona alta disponibilidad sin necesidad de una costosa red de área de almacenamiento (SAN) o almacenamiento conectado en red (NAS). **SafeKit** utiliza **la replicación síncrona** basada en host para mirror datos entre los discos locales de dos servidores. Esto elimina el almacenamiento compartido como un único punto de fallo y garantiza un **objetivo de punto de recuperación (RPO) de cero**, lo que significa que no se producen pérdidas de datos durante una conmutación por error.
-
-### ¿Es posible configurar un clúster Podman sin conocimientos Kubernetes? {#is-it-possible-to-set-up-a-podman-cluster-without-kubernetes-skills}
-
-Sí. Este artículo explica cómo [implementar rápidamente un clúster Podman](</es/quick-install/safekit-quick-installation-guide-with-podman/>) sin necesidad de conocimientos especializados en clústeres ni una compleja orquestación Kubernetes. Al utilizar **los scripts de reinicio automático** de SafeKit para gestionar el inicio y la detención de las aplicaciones Podman, se obtiene una solución de redundancia robusta que es mucho más sencilla de implementar y mantener que K8s.
-
-### ¿En qué se diferencia la replicación SafeKit de las soluciones a nivel de bloque como DRBD para Podman? {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-podman}
-
-A diferencia de la mayoría de las soluciones sin SAN que utilizan **la replicación a nivel de bloque** (como DRBD), **SafeKit** realiza **la replicación basada en host a nivel de archivo**. Este enfoque es completamente transparente para la aplicación Podman porque no requiere que migre los datos a un volumen de "disco replicado" específico y recién creado. En su lugar, simplemente configure SafeKit para replicar las carpetas de aplicaciones existentes, incluso las que se encuentran en el **disco del sistema**. Esto le permite implementar alta disponibilidad para Podman exactamente donde ya está instalado, sin una compleja reconfiguración del disco o cambios en la aplicación.
-
-### ¿Puede SafeKit proporcionar alta disponibilidad para aplicaciones más allá de Podman? {#can-safekit-provide-high-availability-for-applications-beyond-podman}
-
-Sí. **SafeKit** es un software de alta disponibilidad genérico y muy versátil, compatible tanto con **Windows como Linux**. Además de Podman, SafeKit puede utilizarse para implementar **la replicación en tiempo real y la conmutación por error automática** para cualquier directorio de archivos, servicio o base de datos. Es compatible con una amplia gama de tecnologías, incluyendo **máquinas virtuales Hyper-V y KVM**, **Docker**, **K3s** y varias **aplicaciones en la nube**. Esto convierte SafeKit en una solución de clúster universal para proteger cargas de trabajo críticas en diversos entornos de TI sin necesidad de hardware especializado.
-
+<a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Guía de instalación rápida de HA para Podman ></a>
 
 {{%  insert-safekit-mirror-es app="Podman"  %}}
 
 {{%  insert-safekit-usage-es  %}}
  
 
-## Comparación: clúster SANless SafeKit frente a HA Podman tradicional {#safekit-podman-comparison}
+## Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman {#safekit-podman-comparison}
 
-Característica | HA tradicional (K8s / Almacenamiento compartido) | SafeKit (SANless Mirror)  
+Característica | HA tradicional (Kubernetes / almacenamiento compartido) | SafeKit (mirror sin SAN)  
 ---|---|---  
-Arquitectura de almacenamiento | Requiere una costosa **SAN o NAS** (disco compartido) | Sin recursos compartidos: utiliza solo discos locales  
-Tipo de replicación | A menudo a nivel de bloque (complejo de configurar) | Replicación de archivos a nivel de byte (transparente)  
-Consistencia de los datos | Depende de la fiabilidad del almacenamiento externo | Replicación síncrona (RPO = 0)  
-Configuración de la red | Complejo (balanceadores de carga, Ingress, etc.) | Conmutación por error automática de la IP virtual (VIP)  
-Requisito de habilidad | Experto (especialista Kubernetes /clustering) | Sencillo: no se requieren habilidades especializadas  
-Proceso de recuperación ante fallos | Resincronización manual o compleja | Resincronización automática de los datos modificados  
+Arquitectura de almacenamiento | Requiere un costoso **SAN o NAS** (disco compartido) | Sin recursos compartidos: solo discos locales  
+Tipo de replicación | A menudo a nivel de bloque (compleja de configurar) | Replicación de archivos a nivel de byte (transparente)  
+Coherencia de los datos | Depende de la fiabilidad del almacenamiento externo | Replicación síncrona (RPO=0)  
+Configuración de red | Compleja (balanceadores de carga, Ingress, etc.) | Conmutación automática de la IP virtual (VIP)  
+Conocimientos necesarios | Experto (especialistas en Kubernetes y clústeres) | Sencillo: no se requieren conocimientos especiales  
+Failback | Resincronización manual o compleja | Resincronización automática de los datos modificados  
   
-## Comparación: SafeKit vs. Linux HA de código abierto (Pacemaker/Corosync/DRBD) {#safekit-vs-linux-ha-stack}
+## Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD) {#safekit-vs-linux-ha-stack}
 
-Característica | Pila de alta disponibilidad Linux (Pacemaker + Corosync + DRBD) | SafeKit (SANless Mirror)  
+Característica | Pila HA de Linux (Pacemaker + Corosync + DRBD) | SafeKit (mirror sin SAN)  
 ---|---|---  
-Arquitectura | Modular: requiere la gestión de más de 3 herramientas y módulos del kernel distintos. | Todo en uno: un único software integrado para la replicación y la conmutación por error.  
-Nivel de replicación | A nivel de bloque (DRBD): Replica todo el volumen de la partición o del disco. | A nivel de byte (SafeKit): replica solo los datos modificados dentro de archivos específicos.  
-Facilidad de configuración | Complejo: requiere experiencia en CLI (interfaz de línea de comandos) para programar manualmente las restricciones de ordenación (IP virtual, montajes), los scripts de recuperación de aplicaciones y las reglas de quórum/vallado. | Sencillo: consola web intuitiva y módulos de aplicación listos para usar.  
-Vallas (STONITH) | Obligatorio para evitar la corrupción: STONITH (Shoot The Other Node In The Head) requiere un hardware especializado (IPMI/iDRAC) para cortar literalmente la alimentación o reiniciar el servidor que falla. | Basado en software: [resolución inteligente de la división del clúster sin necesidad de hardware adicional.](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
-Proceso de recuperación ante fallos | Manual/Técnico: Riesgo de divergencia de datos o "cerebro dividido" durante la resincronización. | Automático y transparente: resincronización en segundo plano con retorno seguro en caso de error.  
-Mantenimiento | Requiere habilidades altamente especializadas para actualizar o solucionar problemas de componentes individuales. | Fácil de mantener por los administradores generales del sistema a través del panel web.  
+Arquitectura | Modular: 3 o más herramientas y módulos del kernel distintos que gestionar. | Todo en uno: un solo software para la replicación y la conmutación.  
+Nivel de replicación | Nivel de bloque (DRBD): replica toda la partición o el volumen de disco. | Nivel de byte (SafeKit): replica solo los datos modificados dentro de los archivos.  
+Configuración | Compleja: se necesita experiencia en línea de comandos para programar restricciones de orden (IP virtual, montajes), scripts de recuperación y reglas de quórum/fencing. | Sencilla: consola web y módulos de aplicación listos para usar.  
+Fencing (STONITH) | Obligatorio para evitar la corrupción de datos: STONITH (Shoot The Other Node In The Head) necesita hardware especial (IPMI/iDRAC) para apagar o reiniciar el servidor averiado. | Por software: [resolución del split brain sin hardware adicional.](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Failback | Manual y técnico: riesgo de divergencia de datos o de split brain durante la resincronización. | Automático y transparente: resincronización en segundo plano y failback seguro.  
+Mantenimiento | Se necesitan conocimientos especializados para actualizar y diagnosticar cada componente. | Fácil de mantener por los administradores de sistemas con la consola web.  
   
-## Resumen de alta disponibilidad Podman {#podman-ha-summary-quick-installation-guide}
+## Resumen de la alta disponibilidad de Podman {#podman-ha-summary-quick-installation-guide}
 
-**SafeKit** proporciona un **clúster de alta disponibilidad (HA) sencillo de 2 nodos para Podman**, que ofrece una **alternativa ligera Kubernetes** para cargas de trabajo de misión crítica. Al reemplazar la compleja pila de **Corosync, Pacemaker y DRBD**, SafeKit elimina la necesidad de costosos sistemas de almacenamiento compartido **SAN/NAS**.
+**SafeKit** ofrece un **clúster HA sencillo de 2 nodos para Podman**. Es una **alternativa ligera a Kubernetes** para cargas de trabajo críticas. Sustituye la compleja pila **Corosync, Pacemaker y DRBD** y no requiere un costoso almacenamiento compartido **SAN/NAS**.
 
-Mediante **la replicación síncrona en tiempo real** y la **conmutación por error automática de IP virtual (VIP)**, SafeKit garantiza **la pérdida cero de datos (RPO = 0)** y la recuperación transparente de aplicaciones. Es la solución ideal para organizaciones que requieren **una alta disponibilidad robusta y sin SAN** con una configuración mínima y una sobrecarga administrativa reducida.
+Con la **replicación síncrona en tiempo real** y la **conmutación automática de la IP virtual (VIP)**, SafeKit garantiza **ninguna pérdida de datos (RPO=0)** y una recuperación transparente de la aplicación. Es la solución adecuada para las organizaciones que necesitan **alta disponibilidad sin SAN** con poca configuración y administración.
+
+## Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman? {#how-safekit-implements-podman-ha}
+
+### ¿Cómo lograr la alta disponibilidad de Podman en dos servidores? {#how-can-i-achieve-high-availability-for-podman-on-two-servers}
+
+**SafeKit** ofrece alta disponibilidad entre dos servidores redundantes, sin disco compartido. Usted configura la **replicación en tiempo real** de los directorios que contienen los datos persistentes de los contenedores. Si un servidor falla, SafeKit conmuta automáticamente y reinicia los contenedores en el otro servidor en pocos segundos.
+
+### ¿Cómo funciona la conmutación automática de red para los contenedores Podman? {#how-does-automatic-network-failover-work-for-podman-containers}
+
+SafeKit utiliza una **dirección IP virtual (VIP) conmutada automáticamente**. Los clientes se conectan a esta dirección única. Si el servidor primario falla, SafeKit mueve la IP virtual al otro servidor con un **ARP gratuito**. Los clientes se reconectan entonces de forma transparente a la misma dirección IP, en el servidor donde se ha reiniciado la aplicación.
+
+### ¿Qué es un clúster «sin SAN» para Podman? {#what-is-a-sanless-cluster-for-podman}
+
+Un **clúster sin SAN** ofrece alta disponibilidad sin una costosa red de área de almacenamiento (SAN) ni almacenamiento conectado a la red (NAS). **SafeKit** utiliza la **replicación síncrona** para copiar los datos entre los discos locales de los dos servidores. El almacenamiento compartido deja de ser un punto único de fallo, y el **objetivo de punto de recuperación (RPO) es cero**: no se pierde ningún dato durante una conmutación.
+
+### ¿Es posible configurar un clúster Podman sin conocimientos de Kubernetes? {#is-it-possible-to-set-up-a-podman-cluster-without-kubernetes-skills}
+
+Sí. Este artículo explica cómo [configurar rápidamente un clúster Podman](</es/quick-install/safekit-quick-installation-guide-with-podman/>) sin conocimientos de clústeres y sin Kubernetes. Los **scripts de reinicio** de SafeKit inician y detienen los contenedores automáticamente. Esta solución es mucho más sencilla de implementar y mantener que Kubernetes.
+
+### ¿En qué se diferencia la replicación de SafeKit de las soluciones a nivel de bloque como DRBD? {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-podman}
+
+La mayoría de las soluciones sin SAN, como DRBD, utilizan la **replicación a nivel de bloque**. **SafeKit** utiliza la **replicación a nivel de archivo**. Es transparente para la aplicación: no es necesario mover los datos a un nuevo volumen de disco replicado. Basta con configurar las carpetas existentes de la aplicación que se deben replicar, incluso en el **disco del sistema**. La alta disponibilidad se implementa donde la aplicación ya está instalada, sin reconfigurar los discos y sin modificar la aplicación.
+
+### ¿Puede SafeKit ofrecer alta disponibilidad para otras aplicaciones? {#can-safekit-provide-high-availability-for-applications-beyond-podman}
+
+Sí. **SafeKit** es un software de alta disponibilidad genérico para **Windows y Linux**. Ofrece **replicación en tiempo real y conmutación automática** para cualquier directorio, servicio o base de datos. Admite muchas tecnologías: **máquinas virtuales Hyper-V y KVM**, **Podman**, **K3s** y **aplicaciones en la nube**. SafeKit protege las cargas de trabajo críticas en cualquier entorno de TI, sin hardware especial.
 
 
 {{%  insert-safekit-hub-es  %}}

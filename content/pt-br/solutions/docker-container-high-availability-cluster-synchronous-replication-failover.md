@@ -1,111 +1,100 @@
 ---
-title: "Docker: alta disponibilidade sem perda de dados"
+title: "Alta disponibilidade do Docker sem perda de dados"
 canonical: "https://safekit.eviden.com/pt-br/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "Alta disponibilidade do Docker com SafeKit: replicação síncrona dos dados dos contêineres e failover automático entre dois servidores Linux, sem SAN."
+description: "Alta disponibilidade do Docker com o SafeKit: replicação síncrona dos dados dos contêineres e failover automático entre dois servidores Linux, sem SAN."
 category: "solutions"
 lang: "pt-br"
-topics: "Como o SANless SafeKit cluster mirror funciona com Docker, Índice, Como o software SafeKit implementa de forma simples um cluster de alta disponibilidade Docker ?, Como o cluster mirror SafeKit funciona com Docker ?, Limitações SafeKit de Alta Disponibilidade, Comparação: Cluster SANless SafeKit vs. HA Docker Tradicional, Comparação: SafeKit vs. Linux HA de código aberto (Pacemaker/Corosync/DRBD), Resumo da Alta Disponibilidade Docker"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, table-of-contents, how-safekit-implements-docker-ha, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide"
-translation: "translate_md 2026-11-08.1 | glossaire 2026-11-08.1 | Translation LLM | 23 expressions"
+topics: "Como o cluster mirror SafeKit sem SAN funciona com o Docker, Como funciona o cluster mirror SafeKit para {{ $app }}?, Limitações SafeKit de Alta Disponibilidade, Comparação: cluster SafeKit sem SAN e HA tradicional do Docker, Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD), Resumo da alta disponibilidade do Docker, Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Docker?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
-# Docker: alta disponibilidade sem perda de dados {#docker-high-availability-with-zero-data-loss}
+# Alta disponibilidade do Docker sem perda de dados {#docker-high-availability-with-zero-data-loss}
 
-## Como o SANless SafeKit cluster mirror funciona com Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
+## Como o cluster mirror SafeKit sem SAN funciona com o Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
-SafeKit oferece uma **solução de alta disponibilidade (HA) leve e "na medida certa"**, desenvolvida para organizações que consideram **Kubernetes** muito intensivo em recursos, complexo ou superdimensionado para cargas de trabalho de contêineres localizadas ou de computação de borda.
+O SafeKit é uma solução de alta disponibilidade simples para contêineres. Ele foi criado para as organizações que consideram o **Kubernetes** pesado ou complexo demais para cargas de trabalho locais ou de edge.
 
-**SafeKit** oferece um **cluster de alta disponibilidade simplificado e completo de 2 nós para Docker** no Linux. Ele serve como uma alternativa integrada e perfeita para a complexa pilha de HA Linux "Faça Você Mesmo" (DIY) — eliminando o ônus técnico de configurar manualmente **o Corosync** para associação de nós, **o Pacemaker** para orquestração de recursos e **o DRBD** para replicação em nível de bloco.
+O **SafeKit** oferece um **cluster de alta disponibilidade de 2 nós para Docker** no Linux, em um único software. Ele substitui a complexa pilha de HA do Linux que você precisa montar sozinho: **Corosync** para a associação dos nós, **Pacemaker** para o gerenciamento de recursos e **DRBD** para a replicação em nível de bloco.
 
-Ao utilizar replicação síncrona em tempo real e um **endereço IP virtual comutado automaticamente**, SafeKit cria um **cluster robusto sem SAN** que elimina a necessidade de armazenamento compartilhado caro. Essa arquitetura garante reconexão transparente do cliente, failover automático rápido e **garantia de perda zero de dados (RPO = 0)** para aplicações em contêineres.
+O SafeKit usa replicação síncrona em tempo real e um **endereço IP virtual comutado automaticamente**. O resultado é um **cluster sem SAN**: nenhum armazenamento compartilhado caro é necessário. Os clientes se reconectam de forma transparente, o failover é rápido e automático, e **não há perda de dados (RPO=0)**.
 
-  * ✅ **Alternativa Kubernetes:** alta disponibilidade para contêineres sem a sobrecarga da rede K8s (Ingress/Balanceadores de Carga) e orquestração.
-  * ✅ **Arquitetura simplificada:** substitui a pilha Corosync/Pacemaker/DRBD por um único pacote de software.
-  * ✅ **Não é necessário armazenamento compartilhado:** arquitetura SANless que utiliza discos locais e replicação em nível de byte.
-  * ✅ **Failover automático de IP virtual (VIP):** garante a reconexão transparente do cliente durante uma troca.
-  * ✅ **Replicação de dados síncrona:** Perda de dados zero garantida (RPO = 0) entre os nós.
-  * ✅ **Failover e Failback automatizados:** reinicialização rápida da aplicação no nó redundante sem scripts manuais.
-
-
-![Arquitetura de Cluster de Alta Disponibilidade SafeKit para Docker, que oferece IP Virtual, Failover Automático, failback automático e Replicação em Tempo Real](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
-
- **Uma solução de alta disponibilidade (HA) para contêineres Docker usando a arquitetura SANless do SafeKit .**  
+  * ✅ **Alternativa ao Kubernetes:** alta disponibilidade para contêineres sem a rede (Ingress, balanceadores de carga) e a orquestração do Kubernetes.
+  * ✅ **Arquitetura simples:** um único software substitui o Corosync, o Pacemaker e o DRBD.
+  * ✅ **Sem armazenamento compartilhado:** arquitetura sem SAN com discos locais e replicação em nível de byte.
+  * ✅ **Failover automático do IP virtual (VIP):** os clientes se reconectam de forma transparente após um failover.
+  * ✅ **Replicação síncrona:** nenhuma perda de dados (RPO=0) entre os dois nós.
+  * ✅ **Failover e failback automáticos:** o aplicativo reinicia rapidamente no outro nó, sem scripts manuais.
 
 
-<a class="btn-quick-install" href="/pt-br/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Guia rápido de instalação do HA para Docker ></a>
-## Índice {#table-of-contents}
+![Arquitetura do cluster de alta disponibilidade SafeKit para Docker: IP virtual, failover automático, failback automático e replicação em tempo real](/wp-content/uploads/2026/02/safekit-docker-5-1024.jpg "w:512")
 
-  * [Como o software SafeKit implementa de forma simples um cluster de alta disponibilidade Docker ?](#how-safekit-implements-docker-ha)
-  * [Como o cluster mirror SafeKit funciona com Docker ?](#safekit-mirror-cluster)
-  * [Limitações SafeKit de Alta Disponibilidade](#safekit-ha-limitations)
-  * [Comparação: Cluster SANless SafeKit vs. HA Docker Tradicional](#safekit-docker-comparison)
-  * [Comparação: SafeKit vs. Linux HA de código aberto (Pacemaker/Corosync/DRBD)](#safekit-vs-linux-ha-stack)
-  * [Resumo da Alta Disponibilidade Docker](#docker-ha-summary-quick-installation-guide)
-  * [🔍 Explore SafeKit](#hub)
+ **Alta disponibilidade para contêineres Docker com a arquitetura sem SAN do SafeKit.**  
 
 
-## Como o software SafeKit implementa de forma simples um cluster de alta disponibilidade Docker ? {#how-safekit-implements-docker-ha}
-
-### Como posso obter alta disponibilidade para Docker em dois servidores? {#how-can-i-achieve-high-availability-for-docker-on-two-servers}
-
-**SafeKit** oferece uma solução de alta disponibilidade para **Docker** entre dois servidores redundantes, sem a necessidade de um disco compartilhado. O sistema funciona configurando **a replicação em tempo real** de diretórios associados aos dados persistentes do Docker. Em caso de falha, SafeKit gerencia o failover automático e reinicia seus contêineres no nó secundário em segundos.
-
-### Como funciona o failover automático de rede para contêineres Docker ? {#how-does-automatic-network-failover-work-for-docker-containers}
-
-SafeKit implementa um **endereço IP virtual (VIP) comutado automaticamente**. Este VIP serve como um ponto de entrada único para aplicações cliente. Se o servidor principal falhar, SafeKit move o IP virtual para o servidor redundante usando **o ARP Gratuito**. Isso garante que os clientes se reconectem de forma transparente ao mesmo endereço IP onde a aplicação Docker foi reiniciada.
-
-### O que é um cluster "SANless" para Docker ? {#what-is-a-sanless-cluster-for-docker}
-
-Um **cluster SANless** para Docker é uma arquitetura que oferece alta disponibilidade sem a necessidade de uma dispendiosa Storage Area Network (SAN) ou Network Attached Storage (NAS). **SafeKit** usa **replicação síncrona** baseada em host para mirror dados entre os discos locais de dois servidores. Isso elimina o armazenamento compartilhado como um ponto único de falha e garante um **Recovery Point Objective (RPO) de zero**, o que significa que nenhuma perda de dados ocorre durante uma falha.
-
-### É possível configurar um cluster Docker sem ter conhecimentos Kubernetes ? {#is-it-possible-to-set-up-a-docker-cluster-without-kubernetes-skills}
-
-Sim. Este artigo explica como [implementar rapidamente um cluster Docker](</pt-br/quick-install/safekit-quick-installation-guide-with-docker/>) sem habilidades especializadas em clustering ou orquestração complexa Kubernetes. Ao usar **os scripts de reinicialização automática** do SafeKit para gerenciar o início e a parada de aplicativos Docker, você obtém uma solução de redundância robusta que é muito mais simples de implantar e manter do que o K8s.
-
-### Como a replicação SafeKit difere das soluções de nível de bloco, como o DRBD para Docker ? {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-docker}
-
-Ao contrário da maioria das soluções SANless que usam **replicação em nível de bloco** (como o DRBD), **SafeKit** executa **a replicação baseada em host no nível do arquivo**. Essa abordagem é totalmente transparente para o aplicativo Docker, pois não exige que você migre dados para um volume de "disco replicado" específico e recém-criado. Em vez disso, basta configurar SafeKit para replicar as pastas de aplicativos existentes — mesmo aquelas no **disco do sistema**. Isso permite implementar alta disponibilidade para Docker exatamente onde ele já está instalado, sem complexa reconfiguração de disco ou alterações de aplicativo.
-
-### SafeKit pode fornecer alta disponibilidade para aplicações além Docker ? {#can-safekit-provide-high-availability-for-applications-beyond-docker}
-
-Sim. **SafeKit** é um software de alta disponibilidade genérico e altamente versátil, compatível com **Windows e Linux**. Além Docker, SafeKit pode ser usado para implementar **replicação em tempo real e failover automático** para qualquer diretório de arquivos, serviço ou banco de dados. Ele oferece suporte a uma ampla gama de tecnologias, incluindo **máquinas virtuais Hyper-V e KVM**, **Docker**, **K3s** e vários **aplicativos em nuvem**. Isso torna SafeKit uma solução de clusterização universal para proteger cargas de trabalho críticas em diversos ambientes de TI, sem a necessidade de hardware especializado.
-
+<a class="btn-quick-install" href="/pt-br/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Guia de instalação rápida de HA para Docker ></a>
 
 {{%  insert-safekit-mirror-pt-br app="Docker"  %}}
 
 {{%  insert-safekit-usage-pt-br  %}}
  
 
-## Comparação: Cluster SANless SafeKit vs. HA Docker Tradicional {#safekit-docker-comparison}
+## Comparação: cluster SafeKit sem SAN e HA tradicional do Docker {#safekit-docker-comparison}
 
-Recurso | HA tradicional (K8s / Armazenamento compartilhado) | SafeKit (Mirror sem SAN)  
+Recurso | HA tradicional (Kubernetes / armazenamento compartilhado) | SafeKit (mirror sem SAN)  
 ---|---|---  
-Arquitetura de Armazenamento | Requer **SAN ou NAS** (disco compartilhado) caros | Sem compartilhamento: usa apenas discos locais  
-Tipo de Replicação | Frequentemente em nível de bloco (complexo de configurar) | Replicação de arquivos em nível de byte (transparente)  
-Consistência dos Dados | Depende da confiabilidade do armazenamento externo | Replicação Síncrona (RPO = 0)  
-Configuração de Rede | Complexo (balanceadores de carga, Ingress, etc.) | Failover automático de IP virtual (VIP)  
-Requisito de Habilidade | Especialista (Kubernetes /especialistas em clustering) | Simples: não são necessárias competências especializadas  
-Processo de Failback | Ressincronização manual ou complexa | Ressincronização automática de dados modificados  
+Arquitetura de armazenamento | Requer um **SAN ou NAS** caro (disco compartilhado) | Sem compartilhamento: apenas discos locais  
+Tipo de replicação | Muitas vezes em nível de bloco (complexa de configurar) | Replicação de arquivos em nível de byte (transparente)  
+Consistência dos dados | Depende da confiabilidade do armazenamento externo | Replicação síncrona (RPO=0)  
+Configuração de rede | Complexa (balanceadores de carga, Ingress etc.) | Failover automático do IP virtual (VIP)  
+Conhecimentos necessários | Especialista (Kubernetes e clustering) | Simples: nenhum conhecimento especial necessário  
+Failback | Ressincronização manual ou complexa | Ressincronização automática dos dados modificados  
   
-## Comparação: SafeKit vs. Linux HA de código aberto (Pacemaker/Corosync/DRBD) {#safekit-vs-linux-ha-stack}
+## Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD) {#safekit-vs-linux-ha-stack}
 
-Recurso | Pilha de alta disponibilidade Linux (Pacemaker + Corosync + DRBD) | SafeKit (Mirror sem SAN)  
+Recurso | Pilha de HA do Linux (Pacemaker + Corosync + DRBD) | SafeKit (mirror sem SAN)  
 ---|---|---  
-Arquitetura | Modular: Requer o gerenciamento de 3 ou mais ferramentas e módulos de kernel distintos. | Tudo em um: software único e integrado para replicação e failover.  
-Nível de Replicação | Nível de bloco (DRBD): Replica todo o volume da partição/disco. | Nível de byte (SafeKit): Replica apenas os dados modificados dentro de arquivos específicos.  
-Facilidade de configuração | Complexo: requer experiência em CLI (interface de linha de comando) para programar manualmente restrições de ordenação (IP virtual, montagens), scripts de recuperação de aplicativos e regras de quórum/isolamento. | Simples: console web intuitivo e módulos de aplicação prontos para uso.  
-Cerca (STONITH) | Obrigatório para evitar corrupção: STONITH (Shoot The Other Node In The Head) requer um hardware especializado (IPMI/iDRAC) para literalmente cortar a energia ou reiniciar o servidor com falha. | Baseado em software: [resolução inteligente de problemas de divisão de rede sem hardware adicional.](</pt-br/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
-Processo de Failback | Manual/Técnico: Risco de divergência de dados ou "split-brain" durante a ressincronização. | Automático e transparente: resincronização em segundo plano com retorno seguro em caso de falha.  
-Manutenção | Requer habilidades altamente especializadas para atualizar/solucionar problemas de componentes individuais. | Fácil de manter por administradores de sistema em geral através de um painel de controle via web.  
+Arquitetura | Modular: 3 ou mais ferramentas e módulos do kernel distintos para gerenciar. | Tudo em um: um único software para replicação e failover.  
+Nível de replicação | Nível de bloco (DRBD): replica a partição ou o volume de disco inteiro. | Nível de byte (SafeKit): replica apenas os dados modificados dentro dos arquivos.  
+Configuração | Complexa: é preciso dominar a linha de comando para programar restrições de ordem (IP virtual, montagens), scripts de recuperação e regras de quórum/fencing. | Simples: console web e módulos de aplicativos prontos para uso.  
+Fencing (STONITH) | Obrigatório para evitar a corrupção de dados: o STONITH (Shoot The Other Node In The Head) exige hardware especial (IPMI/iDRAC) para desligar ou reiniciar o servidor com falha. | Por software: [resolução de split brain sem hardware adicional.](</pt-br/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Failback | Manual e técnico: risco de divergência de dados ou de split brain durante a ressincronização. | Automático e transparente: ressincronização em segundo plano e failback seguro.  
+Manutenção | São necessários conhecimentos especializados para atualizar e diagnosticar cada componente. | Fácil de manter pelos administradores de sistemas com o console web.  
   
-## Resumo da Alta Disponibilidade Docker {#docker-ha-summary-quick-installation-guide}
+## Resumo da alta disponibilidade do Docker {#docker-ha-summary-quick-installation-guide}
 
-**SafeKit** oferece um **cluster de alta disponibilidade (HA) simples de 2 nós para Docker**, proporcionando uma **alternativa leve Kubernetes** para cargas de trabalho de missão crítica. Ao substituir a complexa pilha **Corosync, Pacemaker e DRBD**, SafeKit elimina a necessidade de armazenamento compartilhado caro **SAN/NAS**.
+O **SafeKit** oferece um **cluster HA simples de 2 nós para Docker**. É uma **alternativa leve ao Kubernetes** para cargas de trabalho críticas. Ele substitui a complexa pilha **Corosync, Pacemaker e DRBD** e não exige um armazenamento compartilhado **SAN/NAS** caro.
 
-Através **de replicação síncrona em tempo real** e um **failover automático de IP Virtual (VIP)**, SafeKit garante **perda zero de dados (RPO = 0)** e recuperação transparente de aplicações. É a solução ideal para organizações que exigem **alta disponibilidade robusta e sem SAN** com configuração mínima e sobrecarga administrativa.
+Com a **replicação síncrona em tempo real** e o **failover automático do IP virtual (VIP)**, o SafeKit garante **nenhuma perda de dados (RPO=0)** e uma recuperação transparente do aplicativo. É a solução certa para as organizações que precisam de **alta disponibilidade sem SAN** com pouca configuração e administração.
+
+## Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Docker? {#how-safekit-implements-docker-ha}
+
+### Como obter alta disponibilidade para Docker em dois servidores? {#how-can-i-achieve-high-availability-for-docker-on-two-servers}
+
+O **SafeKit** oferece alta disponibilidade entre dois servidores redundantes, sem disco compartilhado. Você configura a **replicação em tempo real** dos diretórios que contêm os dados persistentes dos contêineres. Se um servidor falhar, o SafeKit faz o failover automaticamente e reinicia os contêineres no outro servidor em poucos segundos.
+
+### Como funciona o failover de rede automático para contêineres Docker? {#how-does-automatic-network-failover-work-for-docker-containers}
+
+O SafeKit usa um **endereço IP virtual (VIP) comutado automaticamente**. Os clientes se conectam a esse endereço único. Se o servidor primário falhar, o SafeKit move o IP virtual para o outro servidor com um **ARP gratuito**. Os clientes então se reconectam de forma transparente ao mesmo endereço IP, no servidor onde o aplicativo foi reiniciado.
+
+### O que é um cluster “sem SAN” para Docker? {#what-is-a-sanless-cluster-for-docker}
+
+Um **cluster sem SAN** oferece alta disponibilidade sem uma rede de armazenamento (SAN) ou um armazenamento conectado à rede (NAS) caros. O **SafeKit** usa a **replicação síncrona** para copiar os dados entre os discos locais dos dois servidores. O armazenamento compartilhado deixa de ser um ponto único de falha, e o **objetivo de ponto de recuperação (RPO) é zero**: nenhum dado é perdido durante um failover.
+
+### É possível configurar um cluster Docker sem conhecimentos de Kubernetes? {#is-it-possible-to-set-up-a-docker-cluster-without-kubernetes-skills}
+
+Sim. Este artigo explica como [configurar rapidamente um cluster Docker](</pt-br/quick-install/safekit-quick-installation-guide-with-docker/>) sem conhecimentos de clustering e sem Kubernetes. Os **scripts de reinicialização** do SafeKit iniciam e param os contêineres automaticamente. Essa solução é muito mais simples de implantar e manter do que o Kubernetes.
+
+### Como a replicação do SafeKit difere das soluções em nível de bloco como o DRBD? {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-docker}
+
+A maioria das soluções sem SAN, como o DRBD, usa a **replicação em nível de bloco**. O **SafeKit** usa a **replicação em nível de arquivo**. Isso é transparente para o aplicativo: você não precisa mover os dados para um novo volume de disco replicado. Basta configurar as pastas existentes do aplicativo a replicar, mesmo no **disco do sistema**. A alta disponibilidade é implementada onde o aplicativo já está instalado, sem reconfiguração dos discos e sem alteração do aplicativo.
+
+### O SafeKit pode oferecer alta disponibilidade para outros aplicativos? {#can-safekit-provide-high-availability-for-applications-beyond-docker}
+
+Sim. O **SafeKit** é um software de alta disponibilidade genérico para **Windows e Linux**. Ele oferece **replicação em tempo real e failover automático** para qualquer diretório, serviço ou banco de dados. Ele oferece suporte a muitas tecnologias: **máquinas virtuais Hyper-V e KVM**, **Docker**, **K3s** e **aplicativos em nuvem**. O SafeKit protege cargas de trabalho críticas em qualquer ambiente de TI, sem hardware especial.
 
 
 {{%  insert-safekit-hub-pt-br  %}}

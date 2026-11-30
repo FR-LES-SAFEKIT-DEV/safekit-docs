@@ -1,146 +1,131 @@
-{{/* translation: translate_md 2026-11-07.21 | glossaire 2026-11-07.24 | Translation LLM | 30 expressions */}}
-{{/* Shortcode: insert-safekit-solution-mirror-cloud-en — 4 instances in 4 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-mirror-cloud-nl — 4 instances in 4 files */}}
+{{/* Parameters: app (optional; omitted, "" or "Cloud" = generic cloud text), guide, img */}}
 {{/* Source: content\solutions\aws-high-availability-cluster-synchronous-replication-failover.md */}}
+{{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "de cloud" -}}{{- end -}}
+
+## Shared-nothing hoge beschikbaarheid voor {{ $app }}: geen gedeelde schijf en geen gegevensverlies {#cloud-ha-limitation}
+
+Cloudproviders bieden native redundantie, maar er zit een kloof tussen gegevensreplicatie en echte hoge beschikbaarheid. Cloudgebruikers moeten vandaag kiezen tussen twee onvolmaakte opties: native **asynchrone replicatie**, met handmatige failover en een risico op gegevensverlies, of een **gedeelde cloudschijf**, zonder automatische failover.
+
+### SafeKit: een eenvoudig alles-in-één-alternatief voor complexe cloudclusters {#safekit-cloud-mirror}
+
+  * **Alles-in-één-cluster met 2 nodes:** één softwarepakket biedt **native Multi-AZ-ondersteuning (Availability Zone)**, een virtueel IP, automatische failover, automatische failback en synchrone realtime bestandsreplicatie.
+  * **Geen gegevensverlies (RPO=0):** in tegenstelling tot native replicatie van cloud-VM's voor disaster recovery (DR) gebruikt SafeKit **synchrone replicatie op bestandsniveau**. Transactionele gegevens blijven consistent en na een storing gaan er geen gegevens verloren.
+  * **Shared-nothing-architectuur:** geen gedeelde cloudschijf, dus geen problemen met schijfvergrendeling. **SafeKit gebruikt lokale schijven voor maximale snelheid en minimale kosten.** Traditionele clusters moeten vaak wachten tot de cloudprovider de opslagvergrendeling van een uitgevallen node vrijgeeft. SafeKit repliceert mappen tussen de lokale schijven van de nodes, dus de failover is direct.
+  * **Geen herconfiguratie van de applicatie:** replicatie op bestandsniveau is transparant. U beschermt de applicatie en haar gegevens op de plaats waar ze al geïnstalleerd zijn, zelfs op de systeemschijf. U hoeft geen gegevens naar een gedeelde cloudschijf te verplaatsen.
+  * **Alternatief voor Kubernetes:** SafeKit biedt hoge beschikbaarheid voor legacy- en gecontaineriseerde applicaties die niet voor Kubernetes ontworpen zijn, zonder de kosten en complexiteit van Kubernetes-orkestratie.
+  * **Dezelfde implementatie on-premises en in de cloud:** het enige verschil is het [virtuele IP, geconfigureerd in een cloud-load balancer](/best-practises/how-a-virtual-ip-address-works/).
 
 
-
-## SafeKit Shared-Nothing HA in {{ .Get "app" }}: elimineer gedeelde schijven met nul gegevensverlies {#cloud-ha-limitation}
-
-Hoewel grote **cloudproviders** ingebouwde redundantie bieden, laten ze vaak een aanzienlijke kloof tussen datareplicatie en echte hoge beschikbaarheid. Momenteel moeten cloudgebruikers kiezen tussen twee suboptimale paden: **asynchrone replicatie**, die handmatige failover vereist en het risico op gegevensverlies met zich meebrengt, of **een gedeelde cloudschijf**, die de geautomatiseerde failovermechanismen mist die nodig zijn voor een naadloze bedrijfscontinuïteit.
-
-### SafeKit: het lichtgewicht, alles-in-één alternatief voor complexe {{ .Get "app" }} clusters {#safekit-cloud-mirror}
-
-  * **Alles-in-één 2-node {{ .Get "app" }} cluster:** SafeKit is een complete oplossing die **native Multi-AZ (Availability Zone)** -mogelijkheden biedt met virtueel IP, automatische failover, automatische failback en synchrone real-time bestandsreplicatie in één geïntegreerd softwarepakket.
-  * **Geen gegevensverlies (RPO = 0):** In tegenstelling tot de native cloud-VM-replicatie voor DR (Disaster Recovery), gebruikt SafeKit **synchrone replicatie op bestandsniveau** om de gegevensintegriteit voor transactionele toepassingen te waarborgen, waardoor er geen gegevensverlies optreedt tijdens een storing.
-  * **Shared-Nothing-architectuur:** SafeKit elimineert de noodzaak van gedeelde cloudschijven en lost de bijbehorende problemen met 'schijfvergrendeling' op. **Het maakt gebruik van lokale schijven voor maximale snelheid en minimale kosten**. Waar traditionele clusters vaak wachten tot de cloudprovider een opslagvergrendeling van een mislukt knooppunt vrijgeeft, gebruikt SafeKit onafhankelijke, gesynchroniseerde mappen binnen de lokale schijven van elk knooppunt om een onmiddellijke failover te garanderen.
-  * **Herconfiguratie zonder applicatie:** SafeKit voert transparante replicatie op bestandsniveau uit, waardoor u apps en gegevens kunt beschermen precies waar ze zijn geïnstalleerd, inclusief op de systeemdisk, zonder dat u gegevens hoeft te migreren naar speciale gedeelde cloudschijven.
-  * **Kubernetes alternatief:** SafeKit biedt hoge beschikbaarheid voor zowel oudere als gecontaineriseerde applicaties (niet ontworpen voor Kubernetes) zonder de operationele overhead en complexiteit van Kubernetes orkestratie.
-  * **Uniforme implementatie (on-premise of cloud):** Afgezien van het configureren van het [virtuele IP-adres binnen een cloud load balancer](/nl/best-practises/how-a-virtual-ip-address-works/), blijft het SafeKit implementatieproces identiek voor zowel on-premise als cloudomgevingen.
+SafeKit is een lichte softwarelaag voor **hoge beschikbaarheid**. Het biedt redundantie en bedrijfscontinuïteit van enterpriseniveau in de cloud, voor een fractie van de kosten van traditionele clustersuites.
 
 
-Door **hoge beschikbaarheid** te consolideren in een lichtgewicht softwarelaag, levert SafeKit redundantie en bedrijfscontinuïteit van enterprise-kwaliteit in de cloud tegen een fractie van de kosten van traditionele clusteringpakketten.
+![SafeKit-cluster met hoge beschikbaarheid voor {{ $app }}: virtueel IP, automatische failover, automatische failback en synchrone realtime bestandsreplicatie]({{ .Get "img" }} "w:512")
 
+**SafeKit mirror HA-cluster voor {{ $app }}**
 
-![SafeKit High Availability {{ .Get "app" }} Cluster-architectuur met virtueel IP-adres, automatische failover, automatische failback en synchrone realtime bestandsreplicatie]({{ .Get "img" }} "w:512")
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiehandleiding voor het mirror-cluster ></a>
 
-**SafeKit HA mirror-cluster voor {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Snelle installatiegids voor mirror-cluster voor {{ .Get "app" }} ></a>
-## Inhoudsopgave {#toc}
-
-  * [Hoe implementeert de SafeKit-software eenvoudig een 'shared-nothing {{ .Get "app" }} cluster met hoge beschikbaarheid?](#safekit-mirror-ha-cluster)
-  * [Hoe werkt het SafeKit mirror-cluster met {{ .Get "app" }} ?](#safekit-mirror-cluster)
-  * [Beperkingen SafeKit High Availability](#safekit-ha-limitations)
-  * [Vergelijking: SafeKit voor {{ .Get "app" }} versus native cloud HA/DR-oplossingen](#safekit-mirror-ha-comparison)
-  * [Videogids: Een SafeKit mirror HA-cluster configureren](#videoguide-safekit-mirror-cluster)
-  * [🔍 SafeKit-navigatiehub voor hoge beschikbaarheid](#hub)
-
-
-## Hoe implementeert de SafeKit-software eenvoudig een 'shared-nothing {{ .Get "app" }} cluster met hoge beschikbaarheid? {#safekit-mirror-ha-cluster}
-
-### Wat is de SafeKit Mirror HA-oplossing voor {{ .Get "app" }} ? {#what-is-the-safekit-mirror-ha-solution-for--get-app-}
-
-SafeKit biedt hoge beschikbaarheid voor {{ .Get "app" }} tussen twee virtuele machines in twee beschikbaarheidszones (AZ).
-
-Dit artikel legt uit hoe u snel een {{ .Get "app" }} cluster kunt implementeren zonder gedeelde cloudschijven en zonder specifieke vaardigheden.
-
-Het principe van de oplossing is het definiëren van de mappen waarin de toepassingsgegevens van de {{ .Get "app" }}, de services, een virtueel IP-adres en checkers zich bevinden.
-
-SafeKit implementeert vervolgens **real-time replicatie** en **automatische failover** om een continue beschikbaarheid van de dienstverlening te garanderen.
-
-### Waarom kiezen voor een uniforme alles-in-één HA-oplossing in plaats van gefragmenteerde tools? {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
-
-In tegenstelling tot "bolt-on"-oplossingen die afzonderlijke producten voor replicatie en clustering combineren, integreert **SafeKit** **virtueel IP, automatische failover, automatische failback en synchrone real-time bestandsreplicatie** in één engine.
-
-Dit elimineert het 'kaartenhuis'-risico waarbij updates kwetsbare koppelingen tussen verschillende tools verbreken, biedt een enkel verantwoordingspunt voor de gehele HA-stack en vermindert menselijke fouten door een enkele interface te bieden voor **applicatie-HA {{ .Get "app" }}**.
-
-### Hoe gaat SafeKit om met uniforme implementatie en het virtuele IP-adres in de cloud? {#how-does-safekit-handle-uniform-deployment-and-the-cloud-virtual-ip}
-
-SafeKit is een cloud-agnostische oplossing, wat betekent dat het implementatieproces en de architectuur hetzelfde blijven voor on-premises servers en alle belangrijke cloudproviders. Het enige architectonische verschil zit in de manier waarop het **[virtuele IP-adres](/nl/best-practises/how-a-virtual-ip-address-works/)** aan het netwerk wordt gepresenteerd:
-
-  * **On-Premises:** SafeKit beheert de VIP rechtstreeks door **GARP pakketten (gratuitous ARP)** naar lokale switches te sturen, waardoor het IP-adres direct tussen knooppunten wordt verplaatst.
-  * **In de cloud:** Aangezien cloudnetwerken GARP niet ondersteunen, wordt het virtuele IP-adres gehost door een **cloud- load balancer**. **SafeKit levert de health probe** om te bepalen welke node de primaire is. Hierdoor kan de load balancer de actieve node in realtime detecteren en er automatisch verkeer naartoe routeren, wat zorgt voor een naadloze failover tussen beschikbaarheidszones.
-
-
-### Wat zijn de onderscheidende voordelen van SafeKit voor hoge beschikbaarheid {{ .Get "app" }} in vergelijking met concurrenten? {#what-are-the-distinctive-advantages-of-safekit-for--get-app--high-availability-compared-to-competitors}
-
-SafeKit onderscheidt zich van traditionele {{ .Get "app" }} clusters door zijn **'shared-nothing'-architectuur** en vereenvoudigde implementatie. Waar de meeste bedrijfsoplossingen een complex beheer van gedeelde cloudschijven vereisen, biedt SafeKit:
-
-  * **Synchrone replicatie met nul gegevensverlies:** SafeKit implementeert 100% synchrone replicatie, wat zorgt voor totale gegevensintegriteit voor transactionele toepassingen. In geval van een storing is er **geen gegevensverlies (RPO = 0)**. Bovendien kan SafeKit niet alleen de databases van {{ .Get "app" }} repliceren, maar **ook alle andere gegevensmappen** (logboeken, configuratiebestanden, enz.), waardoor de gehele omgeving wordt gespiegeld.
-  * **Vereenvoudigde 2-node clustering:** In tegenstelling tot standaard clusters die vaak een "witness" (een 3e node, schijf, gedeelde map) vereisen om een quorum te behouden, levert SafeKit volledige hoge beschikbaarheid met slechts twee redundante servers, waardoor de infrastructuurkosten en complexiteit worden verminderd.  
-[Lees meer over ons heartbeat- en quorummechanisme](/nl/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
-  * **Uniform beheer:** beheerders kunnen de failover van {{ .Get "app" }}, datareplicatie en monitoring beheren via één enkele SafeKit console. Dit maakt hoge beschikbaarheid toegankelijk voor teams zonder gespecialiseerde "clusterbeheerder"-expertise.
-  * **Aangepaste checkers:** SafeKit gaat verder dan basisservicebewaking; het **biedt checkers** om de status van het applicatieproces van de {{ .Get "app" }} te bewaken. Het systeem is zeer uitbreidbaar, waardoor aangepaste checkers kunnen worden toegevoegd die zijn afgestemd op uw omgeving.
-
-
-### Hoe verlaagt SafeKit de TCO (Total Cost of Ownership) voor {{ .Get "app" }} in vergelijking met standaard clustering? {#how-does-safekit-reduce-the-tco-total-cost-of-ownership-for--get-app--compared-to-standard-clustering}
-
-In tegenstelling tot traditionele oplossingen voor hoge beschikbaarheid is SafeKit ontworpen om te werken met een **absolute minimale infrastructuur-overhead**, zonder dat dit ten koste gaat van de betrouwbaarheid. De belangrijkste besparingen in vergelijking met traditionele failover-clusters zijn:
-
-  * **Geen kosten voor gedeelde cloudschijven:** SafeKit maakt gebruik van een 'shared-nothing'-architectuur die werkt met lokale schijven.
-  * **Geen Enterprise Edition vereist:** Hoewel de native database-replicatiemechanismen dure Enterprise-licenties kunnen vereisen, heeft SafeKit **de Enterprise-editie niet nodig**. Het werkt naadloos met de standaardeditie en zelfs de **gratis editie**, en biedt hoogwaardige beschikbaarheid tegen een fractie van de kosten.
-  * **Echte 2-node-efficiëntie:** In tegenstelling tot standaardclusters die vaak een "witness" (een 3e node, schijf of bestandsshare) vereisen om een quorum te behouden, levert SafeKit volledige hoge beschikbaarheid met slechts **twee redundante servers**.
-  * **Geen gedwongen abonnementen:** SafeKit biedt een **eeuwigdurende licentie**. U bent eigenaar van uw software, waardoor u de "abonnementsval" en onvoorspelbare jaarlijkse prijsverhogingen vermijdt die gebruikelijk zijn bij moderne cloud-only of op abonnementen gebaseerde modellen.
-  * **Lage operationele kosten (OPEX):** Als plug-and-play-oplossing vereist het geen gespecialiseerde training of dure externe consultancy voor onderhoud, in tegenstelling tot complexe open-source clusteringtools.
-  * **CPU-onafhankelijke prijsstelling:** Licentieverlening is onafhankelijk van het aantal CPU's of cores. Met slechts twee licenties voor twee nodes kunt u uw {{ .Get "app" }} applicatie beschermen tegen storingen.
-
-
-### Is het mogelijk om een {{ .Get "app" }} mirror-cluster op te zetten zonder clusteringvaardigheden? {#is-it-possible-to-set-up-a--get-app--mirror-cluster-without-clustering-skills}
-
-Ja. Dit artikel legt uit hoe u [snel een {{ .Get "app" }} mirror-cluster kunt implementeren]({{ .Get "guide" }}) zonder dat u complexe HA-clusteringsvaardigheden nodig hebt. Door gebruik te maken van de **geautomatiseerde failover-scripts** van SafeKit voor de replicatie en het opnieuw opstarten van uw **{{ .Get "app" }} applicatie**, krijgt u een robuuste redundantieoplossing die aanzienlijk eenvoudiger te implementeren en te onderhouden is dan traditionele clusteringsoplossingen.
-
-### Welke applicaties en omgevingen kan SafeKit beschermen, naast {{ .Get "app" }} ? {#beyond--get-app--which-applications-and-environments-can-safekit-protect}
-
-SafeKit is een veelzijdige high-availability-oplossing **voor zowel Windows als Linux** die veel verder gaat dan {{ .Get "app" }} mirror-cluster. Het maakt **synchrone real-time replicatie** en automatische failover mogelijk voor een breed scala aan kritieke workloads, waaronder:
-
-  * **Virtuele en fysieke omgevingen:** complete Hyper-V of KVM virtuele machines.
-  * **Containerorkestratie:** Docker, Podman en K3s-omgevingen (Kubernetes).
-  * **Gegevens en diensten:** Individuele bestandsmappen, diensten en diverse databases.
-  * **Cloudinfrastructuur:** hoge beschikbaarheid voor cloudtoepassingen.
-
-
-SafeKit biedt **farm-clusters** ook native **netwerktaakverdeling en failover** voor stateless applicaties zoals **webservers**.
-
-💡 [Bekijk hier de volledige lijst met ondersteunde HA-oplossingen.](/nl/solutions/)
-
-
-{{ $.Page.RenderString (printf "{{%%  insert-safekit-mirror-nl app=%q  %%}}" (.Get "app")) }}
+{{ $.Page.RenderString (printf "{{%%  insert-safekit-mirror-nl app=%q  %%}}" $app) }}
 
 {{ $.Page.RenderString "{{%  insert-safekit-usage-nl  %}}" }}
 
 
-## Vergelijking: SafeKit voor {{ .Get "app" }} versus native cloud HA/DR-oplossingen {#safekit-mirror-ha-comparison}
+## Vergelijking: SafeKit versus native HA/DR-oplossingen in de cloud {#safekit-mirror-ha-comparison}
 
-Functie | SafeKit voor {{ .Get "app" }} | Native Cloud Gedeelde schijf | Native Cloud VM-replicatie voor DR (Disaster Recovery)  
+Functie | SafeKit | Native gedeelde cloudschijf | Native replicatie van cloud-VM's voor disaster recovery (DR)  
 ---|---|---|---  
-Architectuur | Shared-Nothing: maakt gebruik van lokale schijven voor maximale snelheid en minimale kosten. | Gedeelde opslag: Afhankelijk van door de cloud beheerde schijven. | Blokniveau: repliceert volledige VM-schijven naar een passieve regio.  
-Gegevensintegriteit (RPO) | Nul (RPO = 0): synchrone replicatie op bestandsniveau. | Nul: synchroon schrijven naar een gedeelde schijf. | Niet-nul: asynchrone replicatie die resulteert in een gegevensachterstand.  
-Failover-/failbacklogica | Volautomatisch: geïntegreerde bewaking en herstart. | Vereist een failovertool van een derde partij die gedeelde cloudschijven ondersteunt. | Handmatig: Vereist de activering van een noodherstelplan.  
-Applicatie-instellingen | Geen herconfiguratie: beschermt toepassingen waar ze momenteel zijn geïnstalleerd. | Reconfiguratie: Toepassingsgegevens moeten worden gemigreerd naar een specifieke gedeelde schijf. | Geen: legt het volledige besturingssysteem en de toepassing vast zoals ze zijn.  
-Replicatiebereik | Voltooid: mappen met toepassingsgegevens (DB + configuratie + logboeken). | Gedeeltelijk: Alleen gegevens die zijn opgeslagen op het gedeelde volume. | Totaal: repliceert de volledige virtuele machine.  
-VM-lokalisatie | Native Multi-AZ: synchrone replicatie tussen beschikbaarheidszones binnen een regio. | Afhankelijk van de provider: Vereist gedeelde opslag die wordt gerepliceerd in de beschikbaarheidszones. | Regionaal: voornamelijk ontworpen voor replicatie tussen geografisch verafgelegen regio's.  
-Implementatietijd | Laag: < 30 minuten (on-premise of cloud). | Hoog: Dagen of weken voor clusterconfiguratie. | Medium: Vereist het instellen van DR-kluizen en -beleidsregels.  
+Architectuur | Shared-nothing: lokale schijven voor maximale snelheid en minimale kosten. | Gedeelde opslag: afhankelijk van door de cloud beheerde schijven. | Op blokniveau: repliceert volledige VM-schijven naar een passieve regio.  
+Gegevensintegriteit (RPO) | Nul (RPO=0): synchrone replicatie op bestandsniveau. | Nul: synchrone schrijfbewerkingen naar een gedeelde schijf. | Niet nul: asynchrone replicatie, met een vertraging van de gegevens.  
+Failover en failback | Volledig automatisch: geïntegreerde bewaking en herstart. | Vereist een failovertool van derden die gedeelde cloudschijven ondersteunt. | Handmatig: een disaster-recoveryplan moet worden geactiveerd.  
+Applicatie-instelling | Geen herconfiguratie: beschermt de applicatie waar ze geïnstalleerd is. | Herconfiguratie: de applicatiegegevens moeten naar een gedeelde schijf worden verplaatst. | Geen: legt het volledige besturingssysteem en de applicatie vast zoals ze zijn.  
+Replicatiebereik | Volledig: datamappen van de applicatie (database, configuratie, logs). | Gedeeltelijk: alleen de gegevens op het gedeelde volume. | Totaal: de volledige virtuele machine.  
+Locatie van de VM's | Native Multi-AZ: synchrone replicatie tussen Availability Zones binnen een regio. | Afhankelijk van de provider: vereist gedeelde opslag die tussen Availability Zones wordt gerepliceerd. | Regionaal: vooral ontworpen voor replicatie tussen verre regio's.  
+Implementatietijd | Kort: minder dan 30 minuten (on-premises of in de cloud). | Lang: dagen of weken om het cluster te configureren. | Gemiddeld: DR-vaults en -beleid moeten worden ingesteld.  
 
-### Is hoge beschikbaarheid een vervanging voor native cloud-VM-replicatie voor DR (Disaster Recovery)? {#ha-vs-backup-ransomware}
+### Vervangt hoge beschikbaarheid de native replicatie van cloud-VM's voor disaster recovery (DR)? {#ha-vs-backup-ransomware}
 
-**Nee**, hoge beschikbaarheid en back-ups zijn complementair, niet uitwisselbaar. Hoewel **SafeKit** **de bedrijfscontinuïteit** waarborgt door applicaties operationeel te houden tijdens een hardwarecrash, beschermt het niet tegen logische fouten, onbedoelde verwijderingen of ransomware-aanvallen. Omdat realtime replicatie elke wijziging onmiddellijk spiegelt, wordt een ransomware-aanval op de primaire node bijvoorbeeld onmiddellijk gedupliceerd op de secundaire node. Om te herstellen van dergelijke cyberdreigingen of onbedoelde verwijderingen, hebt u een speciale **back-upoplossing** nodig met een robuust retentiebeleid. Hierdoor kunt u uw omgeving "terugspoelen" naar een gezonde toestand van vóór de corruptie.
+**Nee.** Hoge beschikbaarheid en back-ups vullen elkaar aan. **SafeKit** zorgt voor **bedrijfscontinuïteit** door de applicatie te laten draaien na een hardwarestoring. Het beschermt niet tegen logische fouten, onbedoelde verwijderingen of ransomware. Realtime replicatie kopieert elke wijziging direct: een ransomware-aanval op de primaire node wordt ook naar de secundaire node gekopieerd. Om van deze bedreigingen te herstellen, hebt u een **back-upoplossing** met een goed bewaarbeleid nodig. Daarmee zet u de omgeving terug naar een gezonde toestand van vóór de beschadiging.
 
 ### Conclusie {#conclusion}
 
-Door een **'shared-nothing'-architectuur** te hanteren, elimineert SafeKit de complexiteit en kosten van gedeelde schijven die in de cloud worden beheerd. In tegenstelling tot traditionele clustering biedt het een **infrastructuuronafhankelijke** oplossing die geen herconfiguratie van applicaties of datamigratie vereist. Met native **Multi-AZ-** ondersteuning en een implementatietijd van minder dan 30 minuten zorgt SafeKit ervoor dat uw {{ .Get "app" }} omgeving veerkrachtig blijft met **nul gegevensverlies (RPO =0)** en volledig geautomatiseerd herstel.
+Met zijn **shared-nothing-architectuur** neemt SafeKit de complexiteit en kosten van door de cloud beheerde gedeelde schijven weg. Het is **onafhankelijk van de infrastructuur** en vereist geen herconfiguratie van de applicatie en geen gegevensmigratie. Met native **Multi-AZ**-ondersteuning en een implementatie in minder dan 30 minuten houdt SafeKit de applicatie veerkrachtig, met **geen gegevensverlies (RPO=0)** en volledig automatisch herstel.
 
-## Videogids: Een SafeKit HA- mirror-cluster configureren {#videoguide-safekit-mirror-cluster}
+## Videogids: een SafeKit mirror HA-cluster configureren {#videoguide-safekit-mirror-cluster}
 
-### SafeKit video: Clustering op applicatieniveau (8:47) {#demo-mirror-ha-cluster}
+### SafeKit-video: clustering op applicatieniveau (8:47) {#demo-mirror-ha-cluster}
 
-Ontdek in deze video hoe SafeKit een **mirror HA-cluster** implementeert zonder de complexiteit van een cloud-shared-disk-clustering. Hoewel deze demonstratie Microsoft SQL Server gebruikt, werkt de oplossing identiek voor andere databases en applicaties. Merk op dat het virtuele IP-adres in deze video is geconfigureerd voor een on-premise-oplossing en niet voor een cloud load balancer met SafeKit health probes. 
+Deze video laat zien hoe SafeKit een **mirror HA-cluster** implementeert zonder de complexiteit van een cluster met gedeelde cloudschijven. De demonstratie gebruikt Microsoft SQL Server, maar de oplossing werkt op dezelfde manier voor andere databases en applicaties. Let op: in deze video is het virtuele IP geconfigureerd voor een on-premises implementatie, niet voor een cloud-load balancer met SafeKit-health probes.
 
-### Videohoogtepunten {#video-highlights}
+### Hoogtepunten van de video {#video-highlights}
 
-  1. 🎬 [2 knooppunten met SQL Server](https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s) (0:32)
-  2. 🎬 [Configureer het cluster en de mirror.safe-module](https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s) (3:58)
-  3. 🎬 [SQL-replicatie, -migratie en -failover bij een crash starten en testen](https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s) (4:17)
+  1. 🎬 [2 nodes met SQL Server](https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s) (0:32)
+  2. 🎬 [Het cluster en de module mirror.safe configureren](https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s) (3:58)
+  3. 🎬 [SQL-replicatie, migratie en failover bij een crash starten en testen](https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s) (4:17)
+
+## FAQ: hoe implementeert SafeKit een shared-nothing-cluster met hoge beschikbaarheid voor {{ $app }}? {#safekit-mirror-ha-cluster}
+
+### Wat is de SafeKit mirror HA-oplossing? {#safekit-mirror-ha-solution}
+
+SafeKit biedt hoge beschikbaarheid tussen twee virtuele machines in twee Availability Zones (AZ).
+
+Dit artikel legt uit hoe u snel een cluster opzet zonder gedeelde cloudschijven en zonder speciale kennis.
+
+U definieert de mappen met de applicatiegegevens, de services van de applicatie, een virtueel IP en checkers.
+
+SafeKit zorgt vervolgens voor **realtime replicatie** en **automatische failover** om de service beschikbaar te houden.
+
+### Waarom kiezen voor een alles-in-één HA-oplossing in plaats van afzonderlijke tools? {#all-in-one-ha-vs-fragmented-tools}
+
+Sommige oplossingen combineren afzonderlijke producten voor replicatie en clustering. **SafeKit** integreert **virtueel IP, automatische failover, automatische failback en synchrone realtime bestandsreplicatie** in één engine.
+
+Updates kunnen de koppelingen tussen afzonderlijke tools niet verbreken, er is één aanspreekpunt voor de volledige HA-stack en één interface voor **applicatie-HA** vermindert menselijke fouten.
+
+### Hoe biedt SafeKit dezelfde implementatie en een virtueel IP in de cloud? {#uniform-deployment-cloud-virtual-ip}
+
+SafeKit is niet afhankelijk van een cloudprovider: de implementatie en de architectuur zijn hetzelfde on-premises en bij alle grote cloudproviders. Het enige verschil is hoe het **[virtuele IP](/best-practises/how-a-virtual-ip-address-works/)** aan het netwerk wordt aangeboden:
+
+  * **On-premises:** SafeKit beheert het virtuele IP rechtstreeks. Het stuurt **GARP-pakketten (gratuitous ARP)** naar de lokale switches en verplaatst het IP direct tussen de nodes.
+  * **In de cloud:** cloudnetwerken ondersteunen geen GARP, dus het virtuele IP wordt gehost door een **cloud-load balancer**. **SafeKit levert de health probe** die de primaire node identificeert. De load balancer detecteert de actieve node in realtime en stuurt het verkeer ernaartoe, met automatische failover tussen Availability Zones.
 
 
+### Wat zijn de belangrijkste voordelen van SafeKit ten opzichte van andere oplossingen? {#safekit-distinctive-advantages}
 
+SafeKit onderscheidt zich van traditionele clusters door zijn **shared-nothing-architectuur** en eenvoudige implementatie. De meeste enterpriseoplossingen vereisen complex beheer van gedeelde cloudschijven. SafeKit biedt:
+
+  * **Synchrone replicatie zonder gegevensverlies:** de replicatie is 100% synchroon, dus transactionele gegevens blijven consistent. Na een storing is er **geen gegevensverlies (RPO=0)**. SafeKit repliceert de databases van de applicatie en ook **elke andere datamap** (logs, configuratiebestanden enz.): de volledige omgeving wordt gespiegeld.
+  * **Eenvoudig cluster met 2 nodes:** standaardclusters vereisen vaak een witness (een derde node, schijf of bestandsshare) voor het quorum. SafeKit biedt volledige hoge beschikbaarheid met slechts twee redundante servers, wat kosten en complexiteit verlaagt.  
+[Meer informatie over het heartbeat- en quorummechanisme](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
+  * **Eén beheerconsole:** beheerders beheren de failover van applicaties, gegevensreplicatie en bewaking in één SafeKit-console. Teams hebben geen clusterexperts nodig.
+  * **Aangepaste checkers:** SafeKit doet meer dan eenvoudige servicebewaking: het **levert checkers** die de processen van de applicatie bewaken. U kunt ook uw eigen checkers toevoegen.
+
+
+### Hoe verlaagt SafeKit de totale eigendomskosten (TCO) ten opzichte van standaardclusters? {#safekit-tco}
+
+SafeKit is ontworpen om te werken met **een minimale infrastructuur**, zonder in te leveren op betrouwbaarheid. De belangrijkste besparingen ten opzichte van een traditioneel failovercluster zijn:
+
+  * **Geen kosten voor gedeelde cloudschijven:** de shared-nothing-architectuur werkt met lokale schijven.
+  * **Geen Enterprise-editie nodig:** native databasereplicatie kan een dure Enterprise-licentie vereisen. SafeKit **heeft de Enterprise-editie niet nodig**. Het werkt met de Standard-editie en zelfs met de **gratis editie**.
+  * **Slechts 2 nodes:** standaardclusters vereisen vaak een witness (een derde node, schijf of bestandsshare) voor het quorum. SafeKit biedt volledige hoge beschikbaarheid met slechts **twee redundante servers**.
+  * **Geen verplicht abonnement:** SafeKit biedt een **eeuwigdurende licentie**. U bent eigenaar van uw software en vermijdt onvoorspelbare jaarlijkse prijsverhogingen.
+  * **Lage operationele kosten (OPEX):** SafeKit is een plug-and-play-oplossing. In tegenstelling tot complexe opensource-clustertools vereist het geen speciale training en geen externe consultants voor onderhoud.
+  * **Prijs onafhankelijk van CPU's:** de licentie hangt niet af van het aantal CPU's of cores. Twee licenties voor twee nodes beschermen de applicatie tegen storingen.
+
+
+### Kan ik een mirror-cluster opzetten zonder clusteringkennis? {#mirror-cluster-without-clustering-skills}
+
+Ja. Dit artikel legt uit hoe u [snel een mirror-cluster opzet]({{ .Get "guide" }}) zonder complexe clusteringkennis. De **failoverscripts** van SafeKit beheren de replicatie en de herstart van de **applicatie**. Deze redundantieoplossing is veel eenvoudiger te implementeren en te onderhouden dan traditionele clusteroplossingen.
+
+### Welke andere applicaties en omgevingen kan SafeKit beschermen? {#supported-applications-and-environments}
+
+SafeKit is een veelzijdige oplossing voor hoge beschikbaarheid **voor Windows en Linux**. Het biedt **synchrone realtime replicatie** en automatische failover voor veel kritieke workloads:
+
+  * **Virtuele en fysieke omgevingen:** volledige virtuele Hyper-V- of KVM-machines.
+  * **Containers:** Docker-, Podman- en K3s-omgevingen (Kubernetes).
+  * **Gegevens en services:** bestandsmappen, services en databases.
+  * **Cloudinfrastructuur:** hoge beschikbaarheid voor cloudapplicaties.
+
+
+SafeKit biedt ook **farm-clusters**, met native **netwerktaakverdeling en failover** voor stateless applicaties zoals **webservers**.
+
+💡 [Bekijk de volledige lijst met ondersteunde HA-oplossingen.](/solutions/)

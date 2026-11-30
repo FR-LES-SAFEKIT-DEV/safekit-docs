@@ -1,5 +1,5 @@
 ---
-title: "SafeKit installieren: Lastverteilung für IIS (iis_farm.safe)"
+title: "SafeKit installieren: Lastverteilung für IIS (iisfarm.safe)"
 canonical: "https://safekit.eviden.com/de/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/"
 description: "Schritt für Schritt: Installieren Sie das SafeKit-Modul iis_farm.safe unter Windows für Netzwerk-Lastverteilung und Failover von IIS-Webservern auf einer virtuellen IP."
 category: "quick-install"

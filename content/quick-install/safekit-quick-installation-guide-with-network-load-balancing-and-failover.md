@@ -1,5 +1,5 @@
 ---
-title: "Install SafeKit for Apache load balancing (apache_farm.safe)"
+title: "Install SafeKit for Apache load balancing (apachefarm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
 description: "Step-by-step guide: install the SafeKit apache_farm.safe module on Windows or Linux for network load balancing and failover of Apache web servers."
 category: "quick-install"

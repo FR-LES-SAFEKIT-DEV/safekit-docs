@@ -1,177 +1,165 @@
-{{/* translation: translate_md 2026-11-07.23 | glossaire 2026-11-07.26 | Translation LLM | 36 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-cloud-en — 4 instances in 4 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-cloud-zh-hans — 4 instances in 4 files */}}
+{{/* Parameters: app (optional; omitted, "" or "Cloud" = generic cloud text), guide, img */}}
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
+{{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "云" -}}{{- end -}}
 
+## 具备应用监控和自我修复功能的云负载均衡器 {#cloud-load-balancer-self-healing}
 
+SafeKit <span class="notranslate farm-term" translate="no">Farm</span> 集群是专为云设计的软件高可用性解决方案。它直接在应用节点上提供**深度监控和自我修复**：软件故障在影响可用性之前就会在本地被检测和修复。它与**云负载均衡器**配合工作，其健康检查只将流量发送到正常工作的节点。
 
-## 通过应用级监控和自我修复功能增强云负载均衡器 {#enhance-the-cloud-load-balancer-with-application-level-monitoring-and-self-healing}
+### 适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群有哪些优势？ {#safekit-farm-cloud-advantages}
 
-SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（适用于 {{ .Get "app" }}） 是一种针对云环境优化的软件定义高可用性解决方案。通过在应用程序节点上直接提供**深度监控和自我修复**功能，它确保在软件故障影响可用性之前，在本地检测并解决这些故障。**它与 {{ .Get "app" }} 负载均衡器**无缝集成，使用智能运行状况检查仅将流量路由到完全运行的节点。
+  * **负载均衡器集成：** SafeKit 向云负载均衡器提供精确的健康检查。流量根据应用程序的真实状态进行路由，而不仅仅依据服务器 ping。
+  * **深度监控和自我修复：** SafeKit 能检测“僵尸”状态，即云实例仍在运行，但应用程序已崩溃。SafeKit 首先在本地重启服务，然后通知云负载均衡器进行故障切换。
+  * **<span class="notranslate farm-term" translate="no">farm</span> 与 mirror 混合集群：** 您可以将 <span class="notranslate farm-term" translate="no">farm</span> 集群（通过云负载均衡器实现前端扩展）与 mirror 集群（后端数据的同步复制）结合使用。这解决了云中持久存储的问题。
+  * **Kubernetes 替代方案：** SafeKit 为并非为 Kubernetes 设计的传统应用程序和容器化应用程序提供高可用性，无需承担 Kubernetes 编排的成本和复杂性。
+  * **本地部署与云部署方式相同：** 唯一的区别是[在云负载均衡器中配置的虚拟 IP](/best-practises/how-a-virtual-ip-address-works/)。
 
-### SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为 {{ .Get "app" }} 程序带来了哪些优势？ {#what-are-the-advantages-of-a-safekit-farm-cluster-for--get-app--applications}
 
-  * **{{ .Get "app" }} 负载均衡器集成：** 自动为 {{ .Get "app" }} 负载均衡器提供精确的运行状况检查，确保流量根据 {{ .Get "app" }} 实际状态进行路由，而不仅仅是服务器 ping。
-  * **深度监控和自我修复：** 检测“僵尸”状态，即云实例“正在运行”，但应用程序已崩溃 SafeKit 在通知云负载均衡器进行故障转移之前，会在本地触发自动服务重启。
-  * **混合 <span class="notranslate farm-term" translate="no">Farm</span> 和 Mirror 功能：** 独特地允许 <span class="notranslate farm-term" translate="no">farm</span> 集群（通过云 LB 扩展前端）与 mirror 集群（用于后端数据的同步复制）混合，从而解决 {{ .Get "app" }} 中的持久性存储挑战。
-  * **Kubernetes 替代方案：** SafeKit 为传统和容器化应用程序（非为 Kubernetes 设计）提供高可用性，而无需 Kubernetes 编排的操作开销和复杂性。
-  * **统一部署（本地或云）：** 除了[在云负载均衡器中配置虚拟 IP 外](/zh-hans/best-practises/how-a-virtual-ip-address-works/)，SafeKit 部署过程在本地和云环境中保持一致。
+![适用于 {{ $app }} 的 SafeKit farm 集群：虚拟 IP、自动故障切换、自动回切和网络负载均衡]({{ .Get "img" }} "w:512")
 
+**适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群**
 
-![SafeKit 高可用性 {{ .Get "app" }} 集群架构提供虚拟 IP、自动故障转移、自动回切和网络负载均衡]({{ .Get "img" }} "w:512")
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ <code>farm</code> 集群快速安装指南 ></a>
 
-**适用于 {{ .Get "app" }} SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群**
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群在云中如何工作？ {#safekit-farm-cluster}
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ .Get "app" }} <code>farm</code> 集群快速安装指南 ></a>
-## 目录 {#toc}
+### 网络负载均衡（NLB）的工作原理 {#how-nlb-works}
 
-  * [SafeKit 软件如何简单地实现 {{ .Get "app" }}网络负载均衡(NLB) 集群？](#safekit-farm-ha-cluster)
-  * [SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群如何与 {{ .Get "app" }} 配合使用？](#safekit-farm-cluster)
-  * [比较：本地 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与云端 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群](#safekit-farm-ha-comparison)
-  * [视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群](#videoguide-safekit-farm-cluster)
-  * [🔍 SafeKit 高可用性导航中心](#hub)
+  * **Multi-AZ 部署：** 节点分布在多个可用区（Multi-AZ）中，最大限度地抵御数据中心故障。
+  * **双活冗余：** 关键应用程序同时在 <span class="notranslate farm-term" translate="no">farm</span> 的所有节点上运行。
+  * **智能流量路由：** 用户连接到由云负载均衡器管理的[虚拟 IP 地址](/best-practises/how-a-virtual-ip-address-works/)。
+  * **实时健康监控：** 负载均衡器使用 SafeKit 健康检查 URL。节点正常时，SafeKit 返回 **HTTP 200 OK**；节点故障时，返回 **HTTP 404**（或超时）。负载均衡器随后只将流量发送到正常工作的节点。
 
 
-## SafeKit 软件如何简单地实现 {{ .Get "app" }}网络负载均衡(NLB) 集群？ {#safekit-farm-ha-cluster}
+### 高可用性（HA）的工作原理 {#how-ha-works}
 
-### SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB {{ .Get "app" }} 解决方案是什么？ {#what-is-the-safekit-farm-nlb-solution-for--get-app-}
+  * **高级应用检查：** SafeKit 通过内置的进程检测器和自定义脚本持续监控应用程序。
+  * **自我修复：** 发生软件错误后，SafeKit 尝试使用预配置的重启脚本在本地重启应用程序。
+  * **透明故障切换：** 如果本地重启失败，SafeKit 将停止响应健康检查。负载均衡器随即把流量转移到其余正常节点。
+  * **维护简单：** 每个节点都有一个 SafeKit Web 控制台连接器。只需单击一下，即可将节点移出集群，进行硬件或软件维护。
 
-SafeKit 为跨两个或多个节点的 {{ .Get "app" }} 提供网络负载均衡和高可用性。
 
-本文介绍如何在无需专业高可用性 (HA) 知识的情况下，快速实施 {{ .Get "app" }} 集群。
+![云中具有 Multi-AZ 冗余的 SafeKit farm 集群：负载均衡器使用 HTTP 健康检查在活动节点之间路由流量并处理自动故障切换](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
 
-该解决方案通过将 SafeKit 的**应用程序运行状况检查**与在 {{ .Get "app" }} 负载均衡器级别定义的虚拟 IP 集成在一起，从而实现其功能。通过配置特定的应用程序服务名称和应用程序检查器，SafeKit 确保负载均衡器仅将流量引导至运行状况良好且可操作的应用程序。
+**云中的 SafeKit NLB 和 HA 架构**
 
-SafeKit 支持**网络负载均衡和自动故障转移**，为您的关键任务应用程序提供无缝的可扩展性和持续的服务可用性。
+### 如何配置负载均衡器规则：应用程序是有状态还是无状态？ {#stateful-stateless}
 
-### SafeKit 应用程序监控与标准 NLB 健康检查有何不同？ {#how-does-safekit-application-monitoring-differ-from-standard-nlb-health-checks}
+负载均衡器的配置取决于应用程序是有状态还是无状态：
 
-与依赖简单 **ping** 和端口检查的标准 NLB 硬件不同，SafeKit 具有**集成的应用程序级检查器**。传统负载均衡器仅确认服务器是否“存活”，而 SafeKit 监控特定 {{ .Get "app" }} 程序的实际运行状况。
+#### 有状态配置（会话亲和性） {#stateful-configuration}
 
-这种深度监控使系统能够检测到“僵尸”状态（即服务器正常运行但软件崩溃），从而触发**自动服务重启**或流量重定向，而标准 NLB 解决方案无法执行这些操作。
+**有状态**应用程序需要会话亲和性（持久性）。客户端在多个 TCP 会话中始终连接到同一节点，以保留其应用上下文。负载均衡器规则基于**客户端 IP 地址**。每个客户端绑定到一个节点，但不同客户端的流量会分布到 <span class="notranslate farm-term" translate="no">farm</span> 的各个节点上。
 
-### SafeKit 如何处理统一部署和云虚拟 IP？ {#how-does-safekit-handle-uniform-deployment-and-the-cloud-virtual-ip}
+#### 无状态配置（无亲和性） {#stateless-configuration}
 
-SafeKit 是一种与云无关的解决方案，可确保部署过程和架构在本地服务器和所有主要云提供商之间保持一致。主要架构差异在于 **[虚拟 IP (VIP)](/zh-hans/best-practises/how-a-virtual-ip-address-works/)** 如何呈现给网络：
+**无状态**应用程序不需要会话亲和性。会话之间不会在节点上保留本地上下文，因此客户端的每个新 TCP 会话都可以转到不同的节点。负载均衡器规则基于 **TCP 会话**。这可以在 <span class="notranslate farm-term" translate="no">farm</span> 中实现最佳的流量分配，但仅适用于不依赖会话的服务。
 
-  * **本地部署：** SafeKit 使用高效的**内核级过滤**直接在应用程序服务器上管理 VIP 负载均衡。**故障转移通过向本地交换机发送 GARP（免费 ARP）** 数据包来处理，该数据包会立即将 IP 重新分配给活动节点。
-  * **在云中：** 由于云网络不支持 GARP，虚拟 IP 由**云负载均衡器**托管。**在此配置中， SafeKit 提供确定节点状态所需的智能运行状况检查**。这使负载均衡器能够实时检测活动节点并自动路由流量，从而确保可用区之间的无缝故障转移。
+### 如何配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-configuration}
 
 
-### 为什么选择统一的一体化高可用性解决方案，而不是零散的工具？ {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
+![SafeKit Web 控制台：用于网络负载均衡和虚拟 IP 管理的 farm 集群配置](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-与将独立产品组合在一起进行集群的“附加”解决方案不同，**SafeKit** 将**虚拟 IP、网络负载均衡、自动故障转移、自动回切和同步实时文件复制集成**到单个引擎中。
 
-这消除了更新破坏不同工具之间脆弱链接的“纸牌屋”风险，为整个 HA 堆栈提供了一个单一的责任点，并通过为 **{{ .Get "app" }}应用级 HA** 提供一个单一的界面来减少人为错误。
+**SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群**提供服务的高可用性和可扩展性。该配置将传入流量同时分配到所有节点：
 
-### 是否可以在没有集群技能的情况下建立 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#is-it-possible-to-set-up-a--get-app--farm-cluster-without-clustering-skills}
+  * **负载均衡的服务（Macros 选项卡）：** 必须在所有节点上保持运行的应用程序服务（例如 Apache、IIS、NGINX）。
+  * **心跳网络：** 用于检测节点已离开 <span class="notranslate farm-term" translate="no">farm</span> 的网络路径。
+  * **虚拟 IP（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** 本地部署时，在 SafeKit Web 控制台中配置虚拟 IP。在云中，在云负载均衡器中配置虚拟 IP，并使用 SafeKit 健康检查。
+  * **负载均衡规则：** 本地部署时，在 SafeKit Web 控制台中配置流量分配规则（源 IP 地址或端口）。在云中，在云负载均衡器中配置该规则。
+  * **检测器：** 监控应用程序，并在进程故障时自动重启应用程序。
 
-是的。本文介绍了如何在不需要专业和复杂的集群技能的情况下[快速实现 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 集群]({{ .Get "guide" }})。通过使用 SafeKit 的健康检查来处理虚拟 IP 网络负载均衡，以及 SafeKit 的应用程序监控和重启，您可以获得一个强大的可扩展解决方案，其部署和维护比传统的 NLB 集群解决方案简单得多。
 
-### 除了 {{ .Get "app" }}，SafeKit 还能保护哪些应用和环境？ {#beyond--get-app--which-applications-and-environments-can-safekit-protect}
+### 如何监控 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-monitoring}
 
-SafeKit 是一款**适用于 Windows 和 Linux** 多功能高可用性解决方案，其功能远超 {{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> 集群。**它支持 mirror 集群，具有同步实时复制**和自动故障转移功能，适用于各种关键工作负载，包括：
 
-  * **虚拟和物理环境：** 完整的 Hyper-V 或 KVM 虚拟机。
-  * **容器编排：** Docker、Podman 和 K3s (Kubernetes) 环境。
-  * **数据与服务：** 单个文件目录、服务和各种数据库。
-  * **云基础设施：** 为云应用程序提供高可用性。
+![SafeKit 控制台：监控双节点 farm 集群，两个节点均为 UP 状态并进行负载均衡](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
 
-💡 [在此处查看支持的 HA 解决方案的完整列表。](/zh-hans/solutions/)
+控制台显示 <span class="notranslate farm-term" translate="no">farm</span> 集群的**双活**运行：所有节点共同分担应用负载（本例中为 2 个节点）：
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群如何与 {{ .Get "app" }} 配合使用？ {#safekit-farm-cluster}
+  * **UP 状态（2 个节点各 50%）：** 在正常的 <span class="notranslate farm-term" translate="no">farm</span> 中，两个节点均为“UP”（50%）。两者都通过共享虚拟 IP 接收和处理客户端请求。
+  * **自动重新平衡：** 如果一个节点发生故障，控制台会显示另一个节点承担 100% 的流量。故障切换时间取决于云负载均衡器健康检查的轮询间隔。
+  * **节点重新加入：** 修复后的节点重启时，会从“STOP”变为“UP”，并自动获得其应分担的负载，无需管理员任何操作。
+  * **无数据同步：** <span class="notranslate farm-term" translate="no">farm</span> 集群没有橙色的重新同步状态。节点是无状态的，或共享一个后端数据库（该数据库可由单独的 mirror 集群保护）。
 
-### 网络负载均衡(NLB) 如何为 {{ .Get "app" }} 工作 {#how-network-load-balancing-nlb-works-for--get-app-}
 
-  * **多可用区部署：** 节点分布在多个可用区（Multi-AZ）中，以确保在数据中心中断时具有最大的弹性。
-  * **主动-主动冗余：** 关键 {{ .Get "app" }} 程序在 <span class="notranslate farm-term" translate="no">farm</span> 中的所有节点上同时运行。
-  * **智能流量路由：** 用户通过由 {{ .Get "app" }} 负载均衡器管理的[虚拟 IP 地址](/zh-hans/best-practises/how-a-virtual-ip-address-works/)进行连接。
-  * **实时健康监控：** 负载均衡器利用 SafeKit 的健康检查 URL。**当节点健康时，SafeKit 返回 HTTP 200 OK**；当节点出现故障时，返回 **HTTP 404**（或超时），从而允许负载均衡器自动将流量仅路由到运行中的节点。
+通过控制台，还可以一键停止或启动节点以进行计划维护。共享虚拟 IP 会自动重新分配流量，用户不会受到任何中断。
 
+## 比较：本地部署与云中的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群 {#safekit-farm-ha-comparison}
 
-### {{ .Get "app" }} 的高可用性 (HA) 工作原理 {#how-high-availability-ha-works-for--get-app-}
+**本地部署与云中的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群技术比较**
 
-  * **高级应用程序检查：** SafeKit 使用内置进程检查器和可自定义的脚本持续监控 {{ .Get "app" }} 程序。
-  * **自我修复功能：** 如果出现软件故障，SafeKit 会自动尝试使用预配置的重启脚本在本地重新启动应用程序。
-  * **无缝故障转移：** 如果本地重启失败，SafeKit 将停止响应健康检查，从而触发负载均衡器立即故障转移到其余健康的节点。
-  * **简化维护：** 每个节点都包含一个 SafeKit Web 控制台连接器，提供“一键式”界面，用于在进行硬件或软件维护时手动将节点从集群中排除。
-
-
-![显示具有多可用区冗余的 {{ .Get "app" }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群图表，其中负载均衡器使用 HTTP 健康检查在活动节点之间路由流量并处理自动故障转移。](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
-
-**SafeKit NLB 和 HA 架构适用于 {{ .Get "app" }}**
-
-### 如何配置负载均衡器规则： {{ .Get "app" }} 程序是有状态还是无状态？ {#stateful-stateless}
-
-负载均衡器的配置取决于您的应用程序是有状态还是无状态：
-
-#### 有状态配置（会话亲和性） {#stateful-configuration-session-affinity}
-
-对于**有状态**{{ .Get "app" }} 程序，需要会话亲和性（持久性）。这可确保特定客户端在多个 TCP 会话中保持连接到同一节点，以维护其应用程序上下文。在此场景中，负载均衡器根据**客户端 IP 地址**配置规则。因此，虽然单个客户端锁定到特定节点，但来自不同客户端的流量会分布到 <span class="notranslate farm-term" translate="no">farm</span> 中的各个节点。
-
-#### 无状态配置（无亲和性） {#stateless-configuration-no-affinity}
-
-相反，对于**无状态**{{ .Get "app" }} 程序，不需要会话亲和性。由于会话之间没有在节点上存储本地上下文，因此单个客户端可以在每个新的 TCP 会话中跨不同节点进行平衡。在这种情况下，负载均衡器规则是根据**TCP 会话标识**配置的。此配置可为整个 <span class="notranslate farm-term" translate="no">farm</span> 提供最有效的流量分配，但它仅适用于设计时没有会话依赖性的服务。
-
-### 如何在 {{ .Get "app" }} 中配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-configuration}
-
-
-![SafeKit Web Console：用于网络负载均衡和虚拟 IP 管理的 <span class="notranslate farm-term" translate="no">farm</span> 集群配置。](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
-
-
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群**旨在实现服务的高可用性和可扩展性。其配置侧重于同时在两个节点上分配传入流量：
-
-  * **负载均衡服务（宏选项卡）：** 定义要在所有节点上保持激活的特定应用程序服务（例如，Apache、IIS、Nginx）。
-  * **心跳网络：** 用于检测节点是否已离开 <span class="notranslate farm-term" translate="no">farm</span> 的通信路径。
-  * **虚拟 IP（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** 对于本地部署，请直接在 SafeKit Web 控制台中配置 VIP。对于云部署，请使用 SafeKit 的健康检查在云负载均衡器中配置虚拟 IP。
-  * **负载均衡规则：** 对于本地部署，请在 SafeKit Web 控制台中根据源 IP 地址或端口配置流量分配策略。对于云部署，请在云负载均衡器中配置策略。
-  * **检查器：** 监控应用程序的运行状况，并在检测到进程故障时触发自动重启。
-
-
-### 如何在 {{ .Get "app" }} 中监控 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#safekit-farm-cluster-monitoring}
-
-
-![SafeKit 控制台：监控一个双节点 <span class="notranslate farm-term" translate="no">farm</span> 集群显示两个节点均处于 UP 状态，并处于主动负载均衡模式。](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-监控一个 <span class="notranslate farm-term" translate="no">farm</span> 集群可以了解基础设施的**主动-主动**性质，其中所有节点都为应用程序的性能做出贡献（此示例中显示 2 个节点）：
-
-  * **UP 状态（2 个节点均为 50%）：** 在健康的 <span class="notranslate farm-term" translate="no">farm</span> 中，两个节点都处于“ UP ”（50%）状态，这意味着它们都通过共享虚拟 IP 积极接收和处理客户端请求。
-  * **自动重新平衡：** 如果一个节点发生故障，控制台会直观地显示剩余节点承担 100% 的流量。故障转移延迟取决于云负载均衡器的健康检查轮询间隔。
-  * **节点插入：** 修复后的节点重新启动时，会从“ STOP ”状态转变为“ UP ”状态，并自动开始接收其负载部分，无需管理员干预。
-  * **无数据同步：** 请注意，在 <span class="notranslate farm-term" translate="no">farm</span> 集群中，没有“橙色”重新同步状态，因为节点预计是无状态或共享后端数据库（可以在 mirror 集群中单独保护）。
-
-
-除了简单的状态图标，该界面还提供一键式节点管理，允许您在计划维护期间手动停止或启动节点，同时共享的虚拟 IP 会自动重新分配流量，而不会中断用户活动。
-
-## 比较：本地 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与云端 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群 {#safekit-farm-ha-comparison}
-
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群本地部署与云部署的技术比较**
-
-特色 | SafeKit 本地部署（物理机/虚拟机） | 云端 SafeKit  
+功能 | 本地部署的 SafeKit（物理服务器或虚拟机） | 云中的 SafeKit  
 ---|---|---  
-虚拟 IP（VIP）管理 | SafeKit 通过免费 ARP (GARP) 直接管理 VIP。 | 虚拟 IP 由云负载均衡器 (NLB) 托管。  
-流量分配 | 由 SafeKit 内核过滤算法在本地节点间处理。 | 由基于 SafeKit 健康状态的云负载均衡器处理。  
-健康监测 | 内部心跳监控节点运行状况。 | 负载均衡器轮询 SafeKit 健康检查 URL（HTTP 200/404）。  
-深度监控与自我修复 | SafeKit 会在故障转移之前监控应用程序进程并执行本地重启脚本。 | SafeKit 监控应用程序进程，并停止响应 Cloud LB 健康检查以触发故障转移。  
-故障转移机制 | VIP 在本地网络上的节点之间即时移动。 | 负载均衡器会自动停止将流量路由到故障节点。  
-基础设施要求 | 标准第 2 层网络（VIP 使用同一子网）。 | 多可用区 (AZ) 可实现最大弹性。  
+虚拟 IP（VIP）管理 | SafeKit 通过免费 ARP（GARP）直接管理虚拟 IP。 | 虚拟 IP 由云负载均衡器（NLB）托管。  
+流量分配 | SafeKit 内核过滤算法将流量分配到本地节点。 | 云负载均衡器根据 SafeKit 健康状态分配流量。  
+健康监控 | 内部心跳监控节点状态。 | 负载均衡器轮询 SafeKit 健康检查 URL（HTTP 200/404）。  
+深度监控和自我修复 | SafeKit 监控应用程序进程，并在故障切换前运行本地重启脚本。 | SafeKit 监控应用程序进程，并停止响应负载均衡器健康检查以触发故障切换。  
+故障切换 | 虚拟 IP 在本地网络的节点之间立即切换。 | 负载均衡器自动停止向故障节点发送流量。  
+基础设施 | 标准二层网络（虚拟 IP 位于同一子网）。 | Multi-AZ（可用区），实现最大弹性。  
 
-**总而言之**，无论是本地部署还是云端部署，SafeKit 都能确保您的关键应用程序保持弹性、可扩展性，并通过单一统一界面轻松管理。**对于软件发行商而言， SafeKit 纯软件的特性**是为您的产品目录添加高可用性选项的终极选择。与依赖硬件或特定于云的解决方案不同，SafeKit 是 100% 独立于平台的，无论您的客户是在本地、虚拟化环境还是公共云中部署，您都可以提供一致的高可用性体验。
+**总之**，无论是本地部署还是云中，SafeKit 都能让关键应用程序保持弹性和可扩展性，并可在一个界面中轻松管理。对于软件厂商而言，SafeKit 是**纯软件**：它是为其产品添加高可用性选项的最佳选择。SafeKit 不依赖硬件或云服务商。您的客户在本地、虚拟环境或公有云中都能获得相同的 HA。
 
-## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 集群 {#videoguide-safekit-farm-cluster}
+## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群 {#videoguide-safekit-farm-cluster}
 
-### SafeKit 视频：网络负载均衡和虚拟 IP 管理 (5:03) {#demo-farm}
+### SafeKit 视频：网络负载均衡和虚拟 IP 管理（5:03） {#demo-farm}
 
-此视频演示了 **SafeKit 的本地部署**。配置与**云部署**非常相似，主要区别在于虚拟 IP 设置（由云负载均衡器取代）。 
+本视频展示的是 **SafeKit 本地部署**。其配置与**云部署**非常相似，主要区别在于虚拟 IP：在云中，它由云负载均衡器取代。
 
-了解如何实施**虚拟 IP 地址**，为双节点集群提供单个入口点。SafeKit 通过自动管理虚拟 IP 来简化**网络负载均衡**，确保客户端流量在节点之间分配，并在故障转移期间即时重定向。
+了解如何将**虚拟 IP 地址**用作双节点集群的单一入口点。SafeKit 简化了**网络负载均衡**：它自动管理虚拟 IP，将客户端流量分配到各个节点，并在故障后立即重定向流量。
 
-### 视频亮点 {#video-highlights}
+### 视频要点 {#video-highlights}
 
   1. 🎬 [架构：为共享虚拟 IP 准备 2 个节点](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s) (0:13)
   2. 🎬 [配置：设置 farm.safe 模块和虚拟 IP 地址](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s) (2:20)
-  3. 🎬 [验证：服务器崩溃时的故障转移测试和虚拟 IP 重定向](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
+  3. 🎬 [验证：服务器崩溃时的故障切换测试和虚拟 IP 重定向](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
+
+## 常见问题：SafeKit 如何实现适用于 {{ $app }} 的网络负载均衡？ {#safekit-farm-ha-cluster}
+
+### 什么是 SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB 解决方案？ {#safekit-farm-nlb-solution}
+
+SafeKit 在两个或更多节点之间提供网络负载均衡和高可用性。
+
+本文介绍如何快速搭建集群，无需高可用性（HA）专业知识。
+
+SafeKit **应用健康检查**与云负载均衡器中定义的虚拟 IP 配合工作。您只需配置应用程序服务和应用检测器，负载均衡器随后只将流量发送到正常的应用程序。
+
+SafeKit 提供**网络负载均衡和自动故障切换**：您的关键应用程序可以扩展并始终保持可用。
+
+### SafeKit 应用监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
+
+标准 NLB 设备使用简单的 **ping** 和端口检查。SafeKit 具有**内置的应用级检测器**。传统负载均衡器只检查服务器是否“存活”，而 SafeKit 监控应用程序的真实健康状况。
+
+SafeKit 能检测“僵尸”状态，即服务器仍在运行，但软件已崩溃。随后，它会触发**服务自动重启**或重定向流量，这是标准 NLB 解决方案无法做到的。
+
+### SafeKit 如何在云中实现相同的部署和虚拟 IP？ {#uniform-deployment-cloud-virtual-ip}
+
+SafeKit 不依赖任何云服务商：在本地以及所有主流云服务商中，部署和架构都是相同的。主要区别在于**[虚拟 IP（VIP）](/best-practises/how-a-virtual-ip-address-works/)**如何呈现给网络：
+
+  * **本地部署：** SafeKit 通过高效的**内核级过滤**，直接在应用服务器上对虚拟 IP 进行负载均衡。故障切换时，SafeKit 向本地交换机发送 **GARP（免费 ARP）**数据包，交换机会立即将 IP 分配给活动节点。
+  * **云中部署：** 云网络不支持 GARP，因此虚拟 IP 由**云负载均衡器**托管。**SafeKit 提供健康检查**，报告每个节点的状态。负载均衡器实时检测活动节点并将流量路由到这些节点，在可用区之间实现自动故障切换。
 
 
+### 为什么选择一体化 HA 解决方案，而不是多个独立工具？ {#all-in-one-ha-vs-fragmented-tools}
+
+有些解决方案将不同的集群产品组合在一起。**SafeKit** 在一个引擎中集成了**虚拟 IP、网络负载均衡、自动故障切换、自动回切和同步实时文件复制**。
+
+更新不会破坏不同工具之间的连接，整个 HA 堆栈由一方负责，而且通过统一的**应用级 HA** 界面可以减少人为错误。
+
+### 没有集群技能也能搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群吗？ {#farm-cluster-without-clustering-skills}
+
+可以。本文介绍如何[快速搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群]({{ .Get "guide" }})，无需复杂的集群技能。SafeKit 健康检查负责虚拟 IP 的负载均衡，SafeKit 还会监控并重启应用程序。与传统 NLB 集群解决方案相比，此可扩展解决方案的部署和维护要简单得多。
+
+### SafeKit 还可以保护哪些其他应用程序和环境？ {#supported-applications-and-environments}
+
+SafeKit 是一种适用于 **Windows 和 Linux** 的多功能高可用性解决方案。它还提供 mirror 集群，为许多关键工作负载提供**同步实时复制**和自动故障切换：
+
+  * **虚拟和物理环境：** 完整的 Hyper-V 或 KVM 虚拟机。
+  * **容器：** Docker、Podman 和 K3s（Kubernetes）环境。
+  * **数据和服务：** 文件目录、服务和数据库。
+  * **云基础设施：** 云应用程序的高可用性。
+
+
+💡 [查看支持的 HA 解决方案的完整列表。](/solutions/)

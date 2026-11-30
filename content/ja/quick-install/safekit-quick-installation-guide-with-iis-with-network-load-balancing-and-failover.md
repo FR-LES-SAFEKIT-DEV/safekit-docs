@@ -1,5 +1,5 @@
 ---
-title: "SafeKit のインストール：IIS の負荷分散（iis_farm.safe）"
+title: "SafeKit のインストール：IIS の負荷分散（iisfarm.safe）"
 canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/"
 description: "手順ガイド：Windows に SafeKit の iis_farm.safe モジュールを導入し、仮想 IP で IIS Web サーバーのネットワーク負荷分散とフェイルオーバーを実現。"
 category: "quick-install"

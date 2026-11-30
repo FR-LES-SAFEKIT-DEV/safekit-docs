@@ -1,5 +1,5 @@
 ---
-title: "Installa SafeKit per il bilanciamento del carico di Apache (apache_farm.safe)"
+title: "Installa SafeKit per il bilanciamento del carico di Apache (apachefarm.safe)"
 canonical: "https://safekit.eviden.com/it/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
 description: "Guida passo passo: installa il modulo SafeKit apache_farm.safe su Windows o Linux per il bilanciamento del carico di rete e il failover dei server web Apache."
 category: "quick-install"

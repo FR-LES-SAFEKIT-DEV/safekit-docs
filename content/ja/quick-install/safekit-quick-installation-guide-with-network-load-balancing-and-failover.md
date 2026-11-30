@@ -1,5 +1,5 @@
 ---
-title: "SafeKit のインストール：Apache の負荷分散（apache_farm.safe）"
+title: "SafeKit のインストール：Apache の負荷分散（apachefarm.safe）"
 canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
 description: "手順ガイド：Windows または Linux に SafeKit の apache_farm.safe モジュールを導入し、Apache サーバーの負荷分散とフェイルオーバーを実現。"
 category: "quick-install"

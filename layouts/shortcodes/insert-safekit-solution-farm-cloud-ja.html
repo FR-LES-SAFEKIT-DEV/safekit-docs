@@ -1,177 +1,165 @@
-{{/* translation: translate_md 2026-11-07.23 | glossaire 2026-11-07.26 | Translation LLM | 36 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-cloud-en — 4 instances in 4 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-cloud-ja — 4 instances in 4 files */}}
+{{/* Parameters: app (optional; omitted, "" or "Cloud" = generic cloud text), guide, img */}}
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
+{{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "クラウド" -}}{{- end -}}
 
+## アプリケーション監視と自己修復を備えたクラウドロードバランサー {#cloud-load-balancer-self-healing}
 
+SafeKit <span class="notranslate farm-term" translate="no">Farm</span> クラスターは、クラウド向けに設計されたソフトウェアの高可用性ソリューションです。アプリケーションノード上で直接、**詳細な監視と自己修復**を行います。ソフトウェアの障害は、可用性に影響が出る前にローカルで検出・修復されます。**クラウドロードバランサー**と連携し、そのヘルスチェックによって、正常に動作しているノードにだけトラフィックを送ります。
 
-## アプリケーションレベルのモニタリングと自動修復機能で Cloud Load Balancer を強化 {#enhance-the-cloud-load-balancer-with-application-level-monitoring-and-self-healing}
+### {{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターのメリットは何ですか？ {#safekit-farm-cloud-advantages}
 
-SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター（{{ .Get "app" }} 向け）、クラウド環境向けに最適化されたソフトウェア定義の高可用性ソリューションです。アプリケーションノード上で**ディープモニタリングとセルフヒーリングを**直接提供することで、可用性に影響を与える前にソフトウェア障害を検出し、ローカルで解決します。**また、インテリジェントなヘルスチェックを使用して、完全に稼働しているノードにのみトラフィックをルーティングすることで、 {{ .Get "app" }} ロードバランサー**とシームレスに統合します。
+  * **ロードバランサーとの統合：** SafeKit はクラウドロードバランサーに正確なヘルスチェックを提供します。トラフィックは、サーバーの ping だけでなく、アプリケーションの実際の状態に基づいて転送されます。
+  * **詳細な監視と自己修復：** SafeKit は、クラウドインスタンスは動作しているのにアプリケーションがクラッシュしている「ゾンビ」状態を検出します。SafeKit はまずローカルでサービスを再起動し、その後、クラウドロードバランサーにフェイルオーバーを指示します。
+  * **<span class="notranslate farm-term" translate="no">farm</span> クラスターと mirror クラスターのハイブリッド構成：** <span class="notranslate farm-term" translate="no">farm</span> クラスター（クラウドロードバランサーによるフロントエンドのスケーリング）と mirror クラスター（バックエンドデータの同期レプリケーション）を組み合わせることができます。これにより、クラウドにおける永続ストレージの課題を解決できます。
+  * **Kubernetes の代替：** SafeKit は、Kubernetes 向けに設計されていないレガシーアプリケーションやコンテナー化アプリケーションに高可用性を提供します。Kubernetes オーケストレーションのコストや複雑さはありません。
+  * **オンプレミスとクラウドで同じ導入方法：** 唯一の違いは、[クラウドロードバランサーで構成する仮想 IP](/best-practises/how-a-virtual-ip-address-works/) です。
 
-### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター{{ .Get "app" }} アプリケーションに利用するメリットは何ですか？ {#what-are-the-advantages-of-a-safekit-farm-cluster-for--get-app--applications}
 
-  * **{{ .Get "app" }} Load Balancer との統合：**{{ .Get "app" }} Load Balancer に正確なヘルスチェックを自動的に提供し、サーバーの ping だけでなく、{{ .Get "app" }} アプリケーションの実際の状態に基づいてトラフィックがルーティングされるようにします。
-  * **ディープモニタリングとセルフヒーリング：** Cloud インスタンスが「実行中」であるにもかかわらずアプリケーションがクラッシュしている「ゾンビ」状態を検出します。SafeKit は、Cloud ロードバランサーにフェイルオーバーを通知する前に、ローカルで自動的にサービスを再起動します。
-  * **ハイブリッド <span class="notranslate farm-term" translate="no">Farm</span> と Mirror 機能：**<span class="notranslate farm-term" translate="no">farm</span> クラスター(Cloud LB を介したフロントエンドのスケーリング用)と mirror クラスター(バックエンドの同期データレプリケーション用)を独自に組み合わせることで、{{ .Get "app" }} における永続ストレージの課題を解決します。
-  * **Kubernetes 代替：** SafeKit、Kubernetes オーケストレーションの運用上のオーバーヘッドや複雑さを伴うことなく、レガシーアプリケーションとコンテナ化されたアプリケーションの両方に高可用性を提供します（Kubernetes 向けに設計されていません）。
-  * **統一されたデプロイ（オンプレミスまたはクラウド）：**[クラウドロードバランサー内で仮想 IP](/ja/best-practises/how-a-virtual-ip-address-works/)を構成する以外は、SafeKit デプロイプロセスはオンプレミスとクラウド環境で同一です。
+![{{ $app }} 向け SafeKit farm クラスター：仮想 IP、自動フェイルオーバー、自動フェイルバック、ネットワーク負荷分散]({{ .Get "img" }} "w:512")
 
+**{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB クラスター**
 
-![SafeKit 高可用性 {{ .Get "app" }} クラスターアーキテクチャ仮想 IP、自動フェイルオーバー、自動フェイルバックバック、およびネットワーク負荷分散を提供します]({{ .Get "img" }} "w:512")
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ <code>farm</code> クラスターのクイックインストールガイド ></a>
 
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB クラスター（{{ .Get "app" }} 向け）**
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターはクラウドでどのように動作しますか？ {#safekit-farm-cluster}
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ .Get "app" }} 用 <code>farm</code> クラスターのクイックインストールガイド ></a>
-## 目次 {#toc}
+### ネットワーク負荷分散（NLB）の仕組み {#how-nlb-works}
 
-  * [SafeKit ソフトウェアは、どのようにしてシンプルな {{ .Get "app" }}ネットワーク負荷分散（NLB）クラスターを実装するのでしょうか？](#safekit-farm-ha-cluster)
-  * [SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターどのように {{ .Get "app" }} と連携しますか？](#safekit-farm-cluster)
-  * [比較：オンプレミスの SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターとクラウドの SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター](#safekit-farm-ha-comparison)
-  * [ビデオガイド：SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB クラスターの構成](#videoguide-safekit-farm-cluster)
-  * [🔍 SafeKit 高可用性ナビゲーションハブ](#hub)
+  * **Multi-AZ 構成：** データセンターの障害に対する回復力を最大化するため、ノードを複数のアベイラビリティーゾーン（Multi-AZ）に分散します。
+  * **アクティブ/アクティブの冗長性：** 重要なアプリケーションは、<span class="notranslate farm-term" translate="no">farm</span> のすべてのノードで同時に実行されます。
+  * **スマートなトラフィック転送：** ユーザーは、クラウドロードバランサーが管理する[仮想 IP アドレス](/best-practises/how-a-virtual-ip-address-works/)に接続します。
+  * **リアルタイムのヘルス監視：** ロードバランサーは SafeKit のヘルスチェック URL を使用します。SafeKit は、ノードが正常な場合は **HTTP 200 OK** を、障害が発生した場合は **HTTP 404**（またはタイムアウト）を返します。ロードバランサーは、動作しているノードにだけトラフィックを送ります。
 
 
-## SafeKit ソフトウェアは、どのようにしてシンプルな {{ .Get "app" }}ネットワーク負荷分散（NLB）クラスターを実装するのでしょうか？ {#safekit-farm-ha-cluster}
+### 高可用性（HA）の仕組み {#how-ha-works}
 
-### SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB の {{ .Get "app" }} ソリューションとは何ですか？ {#what-is-the-safekit-farm-nlb-solution-for--get-app-}
+  * **高度なアプリケーションチェック：** SafeKit は、組み込みのプロセスチェッカーとカスタムスクリプトでアプリケーションを継続的に監視します。
+  * **自己修復：** ソフトウェアエラーが発生すると、SafeKit は事前に構成された再起動スクリプトで、アプリケーションをローカルで再起動しようとします。
+  * **透過的なフェイルオーバー：** ローカルでの再起動に失敗すると、SafeKit はヘルスチェックへの応答を停止します。ロードバランサーは、トラフィックを残りの正常なノードに即座に移します。
+  * **簡単なメンテナンス：** 各ノードには SafeKit Web コンソールのコネクターがあります。ワンクリックでノードをクラスターから外し、ハードウェアやソフトウェアのメンテナンスを行えます。
 
-SafeKit は、2 つ以上のノードにわたる {{ .Get "app" }} のネットワーク負荷分散と高可用性を提供します。
 
-この記事では、高可用性（HA）に関する専門知識がなくても、{{ .Get "app" }} クラスターを迅速に実装する方法を説明します。
+![Multi-AZ 冗長構成のクラウド上の SafeKit farm クラスター：ロードバランサーが HTTP ヘルスチェックを使ってアクティブノード間でトラフィックを転送し、自動フェイルオーバーを処理](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
 
-このソリューションは、SafeKit の**アプリケーションヘルスチェック**と、{{ .Get "app" }} ロードバランサーレベルで定義された仮想 IP を統合することで機能します。特定のアプリケーションサービス名とアプリケーションチェッカーを設定することで、SafeKit ロードバランサーが正常で稼働中のアプリケーションにのみトラフィックを誘導するようにします。
+**クラウドにおける SafeKit の NLB と HA のアーキテクチャ**
 
-SafeKit **ネットワーク負荷分散と自動フェイルオーバー**を可能にし、ミッションクリティカルなアプリケーションにシームレスなスケーラビリティと継続的なサービス可用性を提供します。
+### ロードバランサーのルールの構成方法：アプリケーションはステートフルですか、ステートレスですか？ {#stateful-stateless}
 
-### SafeKit アプリケーションモニタリングは、標準的な NLB ヘルスチェックとどのように異なりますか？ {#how-does-safekit-application-monitoring-differ-from-standard-nlb-health-checks}
+ロードバランサーの構成は、アプリケーションがステートフルかステートレスかによって異なります：
 
-単純な **ping** とポートチェックに依存する標準的な NLB ハードウェアとは異なり、SafeKit **統合されたアプリケーションレベルのチェッカーを**備えています。従来のバランサーはサーバーが「稼働中」であるかのみを確認しますが、SafeKit 特定の {{ .Get "app" }} の実際の健全性を監視します。
+#### ステートフル構成（セッションアフィニティあり） {#stateful-configuration}
 
-この詳細な監視により、システムは「ゾンビ」状態（サーバーは稼働しているがソフトウェアがクラッシュしている状態）を検出できます。これにより、標準的な NLB ソリューションでは実行できない**自動サービス再起動**やトラフィックのリダイレクトがトリガーされます。
+**ステートフル**なアプリケーションには、セッションアフィニティ（永続性）が必要です。アプリケーションのコンテキストを保持するため、クライアントは複数の TCP セッションにわたって同じノードに接続し続けます。ロードバランサーのルールは**クライアントの IP アドレス**に基づきます。各クライアントは 1 つのノードに割り当てられますが、複数のクライアントのトラフィックは <span class="notranslate farm-term" translate="no">farm</span> のノード全体に分散されます。
 
-### SafeKit は、ユニフォームデプロイメントとクラウド仮想 IP をどのように処理しますか？ {#how-does-safekit-handle-uniform-deployment-and-the-cloud-virtual-ip}
+#### ステートレス構成（アフィニティなし） {#stateless-configuration}
 
-SafeKit はクラウドに依存しないソリューションであり、オンプレミスサーバーとすべての主要なクラウドプロバイダー間で、デプロイプロセスとアーキテクチャ整合性を保つことを保証します。主なアーキテクチャの違いは **[、仮想 IP（VIP）](/ja/best-practises/how-a-virtual-ip-address-works/)** がネットワークに提示される方法にあります
+**ステートレス**なアプリケーションには、セッションアフィニティは不要です。セッション間でノードにローカルコンテキストが保持されないため、クライアントの新しい TCP セッションはそれぞれ別のノードに送られる可能性があります。ロードバランサーのルールは **TCP セッション**に基づきます。これにより <span class="notranslate farm-term" translate="no">farm</span> 全体で最適なトラフィック分散が得られますが、セッションに依存しないサービスに限られます。
 
-  * **オンプレミス：** SafeKit、効率的な**カーネルレベルのフィルタリング**を使用して、アプリケーションサーバー上で直接 VIP ロードバランシングを管理します。**フェイルオーバーは、 GARP（Gratuitous ARP）** パケットをローカルスイッチに送信することで処理され、これにより IP がアクティブノードに瞬時に再割り当てされます。
-  * **クラウド環境：** クラウドネットワークは GARP をサポートしていないため、仮想 IP は**クラウドロードバランサー**によってホストされます。**この構成では、 SafeKit ノードの状態を判断するために必要なインテリジェントなヘルスチェックを提供します**。これにより、ロードバランサーはアクティブなノードをリアルタイムで検出し、トラフィックを自動的にルーティングし、アベイラビリティゾーン全体でシームレスなフェイルオーバーを保証します。
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの構成方法は？ {#safekit-farm-cluster-configuration}
 
 
-### 断片的なツールではなく、統合されたオールインワンの HA ソリューションを選択する理由とは？ {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
+![SafeKit Web コンソール：ネットワーク負荷分散と仮想 IP 管理のための farm クラスターの構成](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-クラスタリングのために別々の製品を組み合わせる「ボルトオン」ソリューションとは異なり、**SafeKit** **仮想 IP、ネットワーク負荷分散、自動フェイルオーバー、自動フェイルバック、および同期リアルタイムファイルレプリケーションを**単一のエンジンに統合します。
 
-これにより、更新によって異なるツール間の脆弱なリンクが壊れる「砂上の楼閣」のリスクが排除され、HA スタック全体にわたる単一の責任の所在が提供され、**{{ .Get "app" }}アプリケーション HA** の単一インターフェースを提供することで人的ミスが軽減されます。
+**SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター**は、サービスの高可用性とスケーラビリティを提供します。構成により、受信トラフィックがすべてのノードに同時に分散されます：
 
-### クラスタリングのスキルがなくても、{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> クラスターを構築することは可能ですか？ {#is-it-possible-to-set-up-a--get-app--farm-cluster-without-clustering-skills}
+  * **負荷分散されるサービス（Macros タブ）：** すべてのノードでアクティブな状態を維持する必要があるアプリケーションサービス（例：Apache、IIS、NGINX）。
+  * **ハートビートネットワーク：** ノードが <span class="notranslate farm-term" translate="no">farm</span> から離脱したことを検出するためのネットワーク経路。
+  * **仮想 IP（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** オンプレミスでは、SafeKit Web コンソールで仮想 IP を構成します。クラウドでは、SafeKit のヘルスチェックを使用して、クラウドロードバランサーで仮想 IP を構成します。
+  * **負荷分散ルール：** オンプレミスでは、SafeKit Web コンソールでトラフィック分散ルール（送信元 IP アドレスまたはポート）を構成します。クラウドでは、クラウドロードバランサーでルールを構成します。
+  * **チェッカー：** アプリケーションを監視し、プロセスに障害が発生すると自動的に再起動します。
 
-はい。この記事では SafeKit 専門的で複雑なクラスタリングスキルを必要とせずに[、{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> クラスターを迅速に実装する]({{ .Get "guide" }})方法を説明します。SafeKit のヘルスチェックを使用して仮想 IP ネットワーク負荷分散を処理し、のアプリケーション監視と再起動を行うことで、従来の NLB クラスタリングソリューションよりもはるかに簡単に展開および保守できる、堅牢でスケーラブルなソリューションが得られます。
 
-### SafeKit は、{{ .Get "app" }} 以外にどのようなアプリケーションや環境を保護できますか？ {#beyond--get-app--which-applications-and-environments-can-safekit-protect}
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの監視方法は？ {#safekit-farm-cluster-monitoring}
 
-SafeKit は、**Windows と Linux 両方に対応**した汎用性の高い高可用性ソリューションであり、{{ .Get "app" }} <span class="notranslate farm-term" translate="no">farm</span> クラスターはるかに超えた機能を提供します。**同期リアルタイムレプリケーション**と自動フェイルオーバーによる mirror クラスターを可能にし、以下を含む幅広い重要なワークロードに対応します
 
-  * **仮想環境と物理環境：** 完全な Hyper-V または KVM 仮想マシン。
-  * **コンテナオーケストレーション：** Docker、Podman、K3s (Kubernetes) 環境。
-  * **データとサービス：** 個別のファイルディレクトリ、サービス、および各種データベース。
-  * **クラウドインフラストラクチャ：** クラウドアプリケーションの可用性を高めます。
+![SafeKit コンソール：2 ノードの farm クラスターの監視。両ノードが UP で、負荷分散がアクティブ](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
 
-💡 [サポートされている HA ソリューションの全リストはこちらでご確認ください。](/ja/solutions/)
+コンソールには、<span class="notranslate farm-term" translate="no">farm</span> クラスターの**アクティブ/アクティブ**動作が表示されます。すべてのノードがアプリケーションの負荷を分担します（この例では 2 ノード）：
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターどのように {{ .Get "app" }} と連携しますか？ {#safekit-farm-cluster}
+  * **UP 状態（2 ノードで各 50%）：** 正常な <span class="notranslate farm-term" translate="no">farm</span> では、両方のノードが「UP」（50%）です。どちらも共有仮想 IP を通じてクライアントのリクエストを受信・処理します。
+  * **自動リバランス：** ノードに障害が発生すると、もう一方のノードがトラフィックの 100% を引き受ける様子がコンソールに表示されます。フェイルオーバー時間は、クラウドロードバランサーのヘルスチェックのポーリング間隔によって決まります。
+  * **ノードの再統合：** 修復されたノードが再起動すると、「STOP」から「UP」に移行し、管理者の操作なしで自動的に負荷の分担を受け持ちます。
+  * **データ同期なし：** <span class="notranslate farm-term" translate="no">farm</span> クラスターには、オレンジ色の再同期状態はありません。ノードはステートレスであるか、バックエンドのデータベース（別の mirror クラスターで保護可能）を共有します。
 
-### ネットワーク負荷分散(NLB) が {{ .Get "app" }} にどのように機能するか {#how-network-load-balancing-nlb-works-for--get-app-}
 
-  * **マルチ AZ 配置：** データセンターの障害に対する回復性を最大限に高めるため、ノードは複数のアベイラビリティゾーン（マルチ AZ）に分散されます。
-  * **アクティブ/アクティブ冗長化：** 重要な {{ .Get "app" }} は、<span class="notranslate farm-term" translate="no">farm</span> 内のすべてのノードで同時に実行されます。
-  * **インテリジェントなトラフィックルーティング：** ユーザーは、{{ .Get "app" }} ロードバランサーによって管理される[仮想 IP アドレス](/ja/best-practises/how-a-virtual-ip-address-works/)を介して接続します。
-  * **リアルタイムヘルスモニタリング：** ロードバランサーは SafeKit のヘルスチェック URL を活用します。**SafeKit は、ノードが正常な場合は HTTP 200 OK** を返し、障害発生時には **HTTP 404**（またはタイムアウト）を返します。これにより、ロードバランサーは稼働中のノードにのみ自動的にトラフィックをルーティングできます。
+コンソールでは、計画メンテナンスのためにノードをワンクリックで停止・起動することもできます。共有仮想 IP がトラフィックを自動的に再分散するため、ユーザーへのサービスは中断されません。
 
+## 比較：オンプレミスとクラウドの SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター {#safekit-farm-ha-comparison}
 
-### {{ .Get "app" }} の高可用性（HA）の仕組み {#how-high-availability-ha-works-for--get-app-}
+**オンプレミスとクラウドにおける SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの技術比較**
 
-  * **高度なアプリケーションチェック：** SafeKit 内蔵のプロセスチェッカーとカスタマイズ可能なスクリプトを使用して、{{ .Get "app" }} を継続的に監視します。
-  * **自己修復機能：** ソフトウェアの不具合が発生した場合、SafeKit 事前に設定された再起動スクリプトを使用して、アプリケーションをローカルで自動的に再起動しようとします。
-  * **シームレスなフェイルオーバー：** ローカルの再起動が失敗した場合、SafeKit ヘルスチェックへの応答を停止し、ロードバランサーにトリガーを送信して、残りの正常なノードへの即時フェイルオーバーを実行します。
-  * **メンテナンスの簡素化：** 各ノードには SafeKit ウェブコンソールコネクタが含まれており、ハードウェアまたはソフトウェアのメンテナンスのために、ノードをクラスターから手動で除外するための「ワンクリック」インターフェースを提供します。
-
-
-![Multi-AZ 冗長性を備えた {{ .Get "app" }} 用 SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの図。ロードバランサーが HTTP ヘルスチェックを使用してアクティブノード間のトラフィックをルーティングし、自動フェイルオーバーを処理する様子を示しています。](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
-
-**SafeKit NLB および HA アーキテクチャ（{{ .Get "app" }} 用）**
-
-### ロードバランサーのルールを構成する方法： {{ .Get "app" }} はステートフルですか、それともステートレスですか？ {#stateful-stateless}
-
-ロードバランサーの構成は、アプリケーションがステートフルかステートレスかによって異なります
-
-#### ステートフル構成（セッションアフィニティ） {#stateful-configuration-session-affinity}
-
-**ステートフル**{{ .Get "app" }} の場合、セッションアフィニティ（永続性）が必要です。これにより、特定のクライアントが複数の TCP セッションにわたって同じノードに接続されたままで、アプリケーションコンテキストを維持できます。このシナリオでは、ロードバランサーは**クライアントの IP アドレス**に基づくルールで構成されています。その結果、個々のクライアントが特定のノードにロックされている間、異なるクライアントからのトラフィックは <span class="notranslate farm-term" translate="no">farm</span> 内のさまざまなノードに分散されます。
-
-#### ステートレス構成（アフィニティなし） {#stateless-configuration-no-affinity}
-
-逆に、**ステートレス**{{ .Get "app" }} の場合、セッションアフィニティは必要ありません。セッション間でローカルコンテキストがノードに保存されないため、単一のクライアントは、新しい TCP セッションごとに異なるノード間で負荷分散できます。この場合、ロードバランサーのルールは**TCP セッション ID** に基づいて構成されます。この構成は、<span class="notranslate farm-term" translate="no">farm</span> 全体で最も効率的なトラフィック分散を提供しますが、セッションの依存関係なしに設計されたサービスにのみ適用できます。
-
-### {{ .Get "app" }} で SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを構成する方法 {#safekit-farm-cluster-configuration}
-
-
-![SafeKit Web Console:ネットワーク負荷分散と仮想 IP 管理のための <span class="notranslate farm-term" translate="no">farm</span> クラスター構成。](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
-
-
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター**は、サービスの高可用性とスケーラビリティを考慮して設計されています。この構成では、両方のノードに同時に着信トラフィックを分散することに重点を置いています
-
-  * **ロードバランシングサービス（マクロタブ）：** すべてのノードでアクティブに保つ特定のアプリケーションサービス（例：Apache、IIS、Nginx）を定義します。
-  * **ハートビートネットワーク：** ノードが <span class="notranslate farm-term" translate="no">farm</span> から離脱したかどうかを検出するために使用される通信パス。
-  * **仮想 IP（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** オンプレミス展開の場合、SafeKit ウェブコンソールで直接 VIP を設定します。クラウド展開の場合、SafeKit のヘルスチェックを使用して、クラウドロードバランサーで仮想 IP を設定します。
-  * **ロードバランシングルール：** オンプレミス展開の場合、SafeKit ウェブコンソールでソース IP アドレスまたはポートに基づいてトラフィック分散ポリシーを設定します。クラウド展開の場合、クラウドロードバランサーでポリシーを設定します。
-  * **チェッカー：** アプリケーションの正常性を監視し、プロセスの障害が検出された場合は自動再起動をトリガーします。
-
-
-### {{ .Get "app" }} で SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを監視する方法 {#safekit-farm-cluster-monitoring}
-
-
-![SafeKit Console: 2 ノード <span class="notranslate farm-term" translate="no">farm</span> クラスターを監視。両方のノードが UP 状態で、アクティブな負荷分散が行われていることを示しています。](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-<span class="notranslate farm-term" translate="no">Farm</span> クラスターを監視すると、インフラストラクチャの**アクティブアクティブな**性質を可視化できます。この性質では、すべてのノードがアプリケーションのパフォーマンスに貢献します（この例では 2 つのノードが表示されます）
-
-  * **UP 状態 (2 ノードで 50%):** 正常な <span class="notranslate farm-term" translate="no">farm</span> では、両方のノードが「UP」(50%)状態にあり、共有仮想 IP を介してクライアント要求をアクティブに受信および処理していることを意味します。
-  * **自動再調整：** 1 つのノードに障害が発生した場合、コンソールには残りのノードがトラフィックの 100% を処理していることが視覚的に表示されます。フェイルオーバーの遅延は、クラウドロードバランサーのヘルスチェックポーリング間隔によって異なります。
-  * **ノード挿入：** 修復されたノードが再起動すると、「STOP」から「UP」に移行し、管理者の介入なしに自動的に負荷の一部を受信し始めます。
-  * **データ同期なし：**<span class="notranslate farm-term" translate="no">farm</span> クラスターでは、ノードはステートレスであるか、バックエンドデータベースを共有することが想定されているため、「オレンジ色」の再同期状態はありません（バックエンドデータベースは mirror クラスターで個別に保護できます）。
-
-
-シンプルなステータスアイコンに加え、このインターフェースはワンクリックのノード管理を提供します。計画的なメンテナンスのためにノードを手動で停止または開始できる一方で、共有仮想 IP はユーザーの活動を中断することなく自動的にトラフィックを再分配します。
-
-## 比較：オンプレミスの SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターとクラウドの SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター {#safekit-farm-ha-comparison}
-
-**SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターのオンプレミスとクラウドの技術比較**
-
-機能 | SafeKit オンプレミス (物理/仮想マシン) | クラウド上の SafeKit  
+機能 | オンプレミスの SafeKit（物理サーバーまたは VM） | クラウドの SafeKit  
 ---|---|---  
-仮想 IP（VIP）管理 | SafeKit は、Gratuitous ARP (GARP) を介して VIP を直接管理します。 | 仮想 IP は、クラウドロードバランサー（NLB）によってホストされます。  
-トラフィックの分散 | ローカルノード間で SafeKit カーネルフィルタリングアルゴリズムによって処理されます。 | SafeKit ヘルスステータスに基づいて、クラウドロードバランサーによって処理されます。  
-健康状態の監視 | 内部ハートビートはノードの正常性を監視します。 | ロードバランサーは、SafeKit ヘルスチェック URL（HTTP 200/404）をポーリングします。  
-ディープモニタリングとセルフヒーリング | SafeKit アプリケーションプロセスを監視し、フェイルオーバー前にローカルの再起動スクリプトを実行します。 | SafeKit アプリケーションプロセスを監視し、Cloud LB のヘルスチェックへの応答を停止してフェイルオーバーをトリガーします。  
-フェイルオーバーメカニズム | VIP はローカルネットワーク上のノード間で瞬時に移動します。 | ロードバランサーは、障害が発生したノードへのトラフィックのルーティングを自動的に停止します。  
-インフラ要件 | 標準レイヤー 2 ネットワーク（VIP と同じサブネット）。 | 最大限の耐障害性のためにマルチ AZ（アベイラビリティゾーン）を使用。  
+仮想 IP（VIP）の管理 | SafeKit が Gratuitous ARP（GARP）で仮想 IP を直接管理。 | 仮想 IP はクラウドロードバランサー（NLB）でホスト。  
+トラフィック分散 | SafeKit のカーネルフィルタリングアルゴリズムが、ローカルノード間でトラフィックを分散。 | クラウドロードバランサーが、SafeKit のヘルス状態に応じてトラフィックを分散。  
+ヘルス監視 | 内部ハートビートがノードの状態を監視。 | ロードバランサーが SafeKit のヘルスチェック URL（HTTP 200/404）をポーリング。  
+詳細な監視と自己修復 | SafeKit がアプリケーションのプロセスを監視し、フェイルオーバーの前にローカルの再起動スクリプトを実行。 | SafeKit がアプリケーションのプロセスを監視し、ロードバランサーのヘルスチェックへの応答を停止してフェイルオーバーを起動。  
+フェイルオーバー | 仮想 IP がローカルネットワーク上のノード間で即座に移動。 | ロードバランサーが、障害ノードへのトラフィック送信を自動的に停止。  
+インフラストラクチャ | 標準的なレイヤー 2 ネットワーク（仮想 IP は同じサブネット）。 | 回復力を最大化する Multi-AZ（アベイラビリティーゾーン）。  
 
-**要約すると**は、SafeKit オンプレミスでもクラウドでも、単一の統合インターフェースを介して、重要なアプリケーションの回復力、スケーラビリティ、管理の容易さを保証します。**ソフトウェアベンダーにとって、 SafeKit ソフトウェアのみで構成されるという特性**は、製品カタログに高可用性オプションを追加するための究極の選択肢です。ハードウェア依存型またはクラウド固有のソリューションとは異なり、SafeKit は 100% アグノスティックであるため、お客様がオンプレミス、仮想化環境、またはパブリッククラウドのいずれにデプロイする場合でも、一貫した HA エクスペリエンスを提供できます。
+**まとめると**、オンプレミスでもクラウドでも、SafeKit は重要なアプリケーションの回復力とスケーラビリティを維持し、1 つのインターフェイスで簡単に管理できます。ソフトウェアベンダーにとって、SafeKit は**ソフトウェアのみ**のソリューションであり、自社製品に高可用性オプションを追加するのに最適です。SafeKit はハードウェアにもクラウドプロバイダーにも依存しません。お客様は、オンプレミスでも、仮想環境でも、パブリッククラウドでも、同じ HA を利用できます。
 
-## ビデオガイド：SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB クラスターの構成 {#videoguide-safekit-farm-cluster}
+## ビデオガイド：SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB クラスターの構成 {#videoguide-safekit-farm-cluster}
 
-### SafeKit ビデオ：ネットワーク負荷分散と仮想 IP 管理 (5:03) {#demo-farm}
+### SafeKit ビデオ：ネットワーク負荷分散と仮想 IP の管理（5:03） {#demo-farm}
 
-このビデオでは、**SafeKit のオンプレミス展開**について説明します。**構成はクラウド展開**と非常によく似ていますが、主な違いは仮想 IP 設定です（これはクラウドロードバランサーに置き換えられます）。 
+このビデオでは、**SafeKit のオンプレミス環境での導入**を紹介します。構成は**クラウドでの導入**とほぼ同じです。主な違いは仮想 IP で、クラウドではクラウドロードバランサーに置き換えられます。
 
-2 ノードクラスターに単一のエントリポイントを提供するために、**仮想 IP アドレス**を実装する方法を学びます。SafeKit は、仮想 IP を自動的に管理することで**ネットワーク負荷分散**を簡素化し、クライアントがノード全体に分散され、フェイルオーバー時に即座にリダイレクトされることを保証します。
+**仮想 IP アドレス**を 2 ノードクラスターの単一のエントリーポイントとして使用する方法を説明します。SafeKit は**ネットワーク負荷分散**を簡素化します。仮想 IP を自動的に管理し、クライアントのトラフィックをノード間で分散し、障害発生時には即座に転送先を切り替えます。
 
-### 動画ハイライト {#video-highlights}
+### ビデオのポイント {#video-highlights}
 
-  1. 🎬 [アーキテクチャ：共有仮想 IP 用に 2 つのノードを準備する](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s) (0:13)
-  2. 🎬 [設定：farm.safe モジュールと仮想 IP アドレスの設定](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s) (2:20)
-  3. 🎬 [検証：サーバークラッシュ時のフェイルオーバーテストと仮想 IP リダイレクト](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
+  1. 🎬 [アーキテクチャ：共有仮想 IP 用に 2 ノードを準備](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s) (0:13)
+  2. 🎬 [構成：farm.safe モジュールと仮想 IP アドレスの設定](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s) (2:20)
+  3. 🎬 [検証：サーバークラッシュ時のフェイルオーバーと仮想 IP のリダイレクトのテスト](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
+
+## FAQ：SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？ {#safekit-farm-ha-cluster}
+
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> NLB ソリューションとは何ですか？ {#safekit-farm-nlb-solution}
+
+SafeKit は、2 台以上のノードでネットワーク負荷分散と高可用性を提供します。
+
+この記事では、高可用性（HA）の専門知識なしで、クラスターをすばやく構築する方法を説明します。
+
+SafeKit の**アプリケーションヘルスチェック**は、クラウドロードバランサーで定義された仮想 IP と連携します。アプリケーションのサービスとアプリケーションのチェッカーを構成すると、ロードバランサーは正常なアプリケーションにだけトラフィックを送ります。
+
+SafeKit は**ネットワーク負荷分散と自動フェイルオーバー**を提供し、重要なアプリケーションのスケーラビリティと可用性を維持します。
+
+### SafeKit のアプリケーション監視は、標準の NLB ヘルスチェックとどう違いますか？ {#application-monitoring-vs-nlb-health-checks}
+
+標準の NLB 機器は、単純な **ping** とポートチェックを使用します。SafeKit には**アプリケーションレベルのチェッカーが組み込まれています**。従来のロードバランサーは、サーバーが「動作している」かどうかしか確認しません。SafeKit はアプリケーションの実際の状態を監視します。
+
+SafeKit は、サーバーは動作しているのにソフトウェアがクラッシュしている「ゾンビ」状態を検出します。その後、**サービスの自動再起動**を行うか、トラフィックを切り替えます。標準の NLB ソリューションでは、これはできません。
+
+### SafeKit は、クラウドで同じ導入方法と仮想 IP をどのように実現しますか？ {#uniform-deployment-cloud-virtual-ip}
+
+SafeKit はクラウドプロバイダーに依存しません。導入方法とアーキテクチャは、オンプレミスでも主要なクラウドプロバイダーでも同じです。主な違いは、**[仮想 IP（VIP）](/best-practises/how-a-virtual-ip-address-works/)** をネットワークに公開する方法です：
+
+  * **オンプレミス：** SafeKit は、効率的な**カーネルレベルのフィルタリング**により、アプリケーションサーバー上で仮想 IP を直接分散します。フェイルオーバー時には、SafeKit がローカルスイッチに **GARP（Gratuitous ARP）** パケットを送信し、IP をアクティブノードに即座に割り当てます。
+  * **クラウド：** クラウドネットワークは GARP をサポートしていないため、仮想 IP は**クラウドロードバランサー**でホストされます。**SafeKit は各ノードの状態を示すヘルスチェックを提供します**。ロードバランサーはアクティブノードをリアルタイムで検出してトラフィックを転送し、アベイラビリティーゾーン間で自動フェイルオーバーを行います。
 
 
+### 別々のツールではなく、オールインワンの HA ソリューションを選ぶ理由は？ {#all-in-one-ha-vs-fragmented-tools}
+
+クラスタリングに別々の製品を組み合わせるソリューションもあります。**SafeKit** は、**仮想 IP、ネットワーク負荷分散、自動フェイルオーバー、自動フェイルバック、同期リアルタイムファイルレプリケーション**を 1 つのエンジンに統合しています。
+
+更新によって別々のツール間の連携が壊れることはありません。HA スタック全体の責任窓口は 1 つで、**アプリケーション HA** を 1 つのインターフェイスで管理できるため、人為的ミスが減ります。
+
+### クラスタリングのスキルがなくても <span class="notranslate farm-term" translate="no">farm</span> クラスターを構築できますか？ {#farm-cluster-without-clustering-skills}
+
+はい。この記事では、複雑なクラスタリングのスキルなしで [<span class="notranslate farm-term" translate="no">farm</span> クラスターをすばやく構築する方法]({{ .Get "guide" }})を説明します。SafeKit のヘルスチェックが仮想 IP の負荷分散を管理し、SafeKit がアプリケーションを監視・再起動します。このスケーラブルなソリューションは、従来の NLB クラスターソリューションよりもはるかに簡単に導入・保守できます。
+
+### SafeKit はほかにどのようなアプリケーションや環境を保護できますか？ {#supported-applications-and-environments}
+
+SafeKit は、**Windows と Linux 向け**の汎用的な高可用性ソリューションです。mirror クラスターも提供しており、多くの重要なワークロードに**同期リアルタイムレプリケーション**と自動フェイルオーバーを提供します：
+
+  * **仮想環境と物理環境：** Hyper-V または KVM の仮想マシン全体。
+  * **コンテナー：** Docker、Podman、K3s（Kubernetes）環境。
+  * **データとサービス：** ファイルディレクトリ、サービス、データベース。
+  * **クラウドインフラストラクチャ：** クラウドアプリケーションの高可用性。
+
+
+💡 [サポートされている HA ソリューションの一覧を見る。](/solutions/)

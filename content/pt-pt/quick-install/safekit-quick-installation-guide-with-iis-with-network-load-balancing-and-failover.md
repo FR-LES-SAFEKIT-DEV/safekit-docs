@@ -1,5 +1,5 @@
 ---
-title: "Instalar SafeKit: balanceamento de carga de IIS (iis_farm.safe)"
+title: "Instalar SafeKit: balanceamento de carga de IIS (iisfarm.safe)"
 canonical: "https://safekit.eviden.com/pt-pt/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/"
 description: "Guia passo a passo: instale o módulo SafeKit iis_farm.safe em Windows para balanceamento de carga de rede e failover de servidores web IIS num IP virtual."
 category: "quick-install"

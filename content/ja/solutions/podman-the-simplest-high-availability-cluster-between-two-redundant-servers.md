@@ -1,106 +1,100 @@
 ---
-title: "Podman の高可用性（データ損失ゼロ）"
+title: "データ損失ゼロの Podman 高可用性"
 canonical: "https://safekit.eviden.com/ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
-description: "SafeKit による Podman の高可用性：Linux サーバー 2 台間でコンテナデータの同期レプリケーションと自動フェイルオーバー。SAN 不要。"
+description: "SafeKit による Podman の高可用性：コンテナデータの同期レプリケーションと、2 台の Linux サーバー間の自動フェイルオーバー。SAN は不要です。"
 category: "solutions"
 lang: "ja"
-topics: "SANless SafeKit mirror クラスターが Podman で動作する仕組み, 目次, SafeKit ソフトウェアは、どのようにして Podman 高可用性クラスターを簡単に実装するのでしょうか？, SafeKit mirror クラスター、どのように Podman と連携しますか？, SafeKit High Availability の制限事項, 比較：SafeKit SANless Cluster と従来の Podman HA, 比較：SafeKit とオープンソース Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性概要"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, table-of-contents, how-safekit-implements-podman-ha, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide"
-translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.6 | Translation LLM | 36 expressions"
+topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携, {{ $app }} 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SAN 不要の SafeKit クラスターと従来の Podman HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性のまとめ, FAQ：SafeKit は Podman の高可用性をどのように実装しますか？"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
+translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
-# Podman の高可用性（データ損失ゼロ） {#podman-high-availability-with-zero-data-loss}
+# データ損失ゼロの Podman 高可用性 {#podman-high-availability-with-zero-data-loss}
 
-## SANless SafeKit mirror クラスターが Podman で動作する仕組み {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
+## SAN 不要の SafeKit mirror クラスターと Podman の連携 {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
-SafeKit は、**Kubernetes** リソースを大量に消費しすぎたり、複雑すぎたり、あるいはローカライズされたコンピューティングやエッジコンピューティングのコンテナワークロードには**過剰**に設計されすぎていると感じる組織向けに、軽量で「必要十分な」HA ソリューションを提供します。**SafeKit** は、Linux 上の **Podman 向けに、合理化されたオールインワンの 2 ノード高可用性クラスターを**提供します。**これは、複雑な「Do It Yourself」（DIY） Linux HA スタックに代わるシームレスで統合されたソリューションとして機能し、ノードメンバーシップのための Corosync**、リソースオーケストレーションのための **Pacemaker**、ブロックレベルレプリケーションのための **DRBD を**手動で設定する技術的な負担を排除します。**リアルタイムの同期レプリケーションと自動的に切り替えられる仮想 IP アドレス**を利用することで、SafeKit 高価な共有ストレージの要件を排除する堅牢な **SAN レスクラスター**を構築します。**このアーキテクチャ、コンテナ化されたアプリケーションに対して、透過的なクライアント再接続、迅速な自動フェイルオーバー、およびゼロデータ損失保証（RPO =0）** を保証します。
+SafeKit は、コンテナ向けのシンプルな高可用性ソリューションです。ローカルやエッジのワークロードには **Kubernetes** は重すぎる、または複雑すぎると考える組織向けに設計されています。
 
-  * ✅**Kubernetes 代替：** K8s のネットワーキング（イングレス/ロードバランサー）やオーケストレーションのオーバーヘッドなしで、コンテナの高可用性を実現します。
-  * ✅**アーキテクチャの簡素化：** Corosync/Pacemaker/DRBD スタックを単一のソフトウェアパッケージに置き換えます。
-  * ✅**共有ストレージ不要：** ローカルディスクとバイトレベルのレプリケーションを使用する SAN アーキテクチャ。
-  * ✅**自動仮想 IP（VIP）フェイルオーバー：** スイッチング中のクライアントの再接続を透過的に保証します。
-  * ✅**同期データレプリケーション：** ノード間のデータ損失ゼロを保証（RPO = 0）。
-  * ✅**自動フェイルオーバーとフェイルバック：** 手動スクリプトなしで、冗長ノード上でアプリケーションを迅速に再起動します。
+**SafeKit** は、Linux 上で **Podman 向けの 2 ノード高可用性クラスター**を 1 つのソフトウェアで提供します。自分で構築する必要がある複雑な Linux HA スタック（ノードメンバーシップ用の **Corosync**、リソース管理用の **Pacemaker**、ブロックレベルレプリケーション用の **DRBD**）を置き換えます。
+
+SafeKit は、リアルタイムの同期レプリケーションと**自動的に切り替わる仮想 IP アドレス**を使用します。その結果、**SAN 不要のクラスター**が実現し、高価な共有ストレージは不要です。クライアントは透過的に再接続し、フェイルオーバーは高速かつ自動で、**データ損失はありません（RPO=0）**。
+
+  * ✅ **Kubernetes の代替：** Kubernetes のネットワーク（Ingress、ロードバランサー）やオーケストレーションなしで、コンテナの高可用性を実現します。
+  * ✅ **シンプルなアーキテクチャ：** 1 つのソフトウェアで Corosync、Pacemaker、DRBD を置き換えます。
+  * ✅ **共有ストレージ不要：** ローカルディスクとバイトレベルのレプリケーションによる SAN 不要のアーキテクチャです。
+  * ✅ **仮想 IP（VIP）の自動フェイルオーバー：** フェイルオーバー後、クライアントは透過的に再接続します。
+  * ✅ **同期レプリケーション：** 2 つのノード間でデータ損失はありません（RPO=0）。
+  * ✅ **自動フェイルオーバーと自動フェイルバック：** 手動スクリプトなしで、アプリケーションはもう一方のノードで素早く再起動します。
 
 
-![Podman 向け SafeKit 高可用性クラスターアーキテクチャ（仮想 IP、自動フェイルオーバー、自動フェイルバックバック、リアルタイムレプリケーションを提供）](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
+![Podman 向け SafeKit 高可用性クラスターのアーキテクチャ：仮想 IP、自動フェイルオーバー、自動フェイルバック、リアルタイムレプリケーション](/wp-content/uploads/2026/02/safekit-podman-5-1024.jpg "w:512")
 
-**SafeKit の SANless アーキテクチャを使用した、Podman コンテナ向けの HA（高可用性）ソリューション**。
+ **SafeKit の SAN 不要アーキテクチャによる Podman コンテナの高可用性。**  
+
 
 <a class="btn-quick-install" href="/ja/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Podman 向け HA クイックインストールガイド ></a>
-## 目次 {#table-of-contents}
-
-  * [SafeKit ソフトウェアは、どのようにして Podman 高可用性クラスターを簡単に実装するのでしょうか？](#how-safekit-implements-podman-ha)
-  * [SafeKit mirror クラスターが Podman とどのように連携しますか？](#safekit-mirror-cluster)
-  * [SafeKit High Availability の制限事項](#safekit-ha-limitations)
-  * [比較：SafeKit SANless Cluster と従来の Podman HA](#safekit-podman-comparison)
-  * [比較：SafeKit とオープンソース Linux HA（Pacemaker/Corosync/DRBD）](#safekit-vs-linux-ha-stack)
-  * [Podman 高可用性概要](#podman-ha-summary-quick-installation-guide)
-  * [🔍 SafeKit を探索する](#hub)
-
-
-## SafeKit ソフトウェアは、どのようにして Podman 高可用性クラスターを簡単に実装するのでしょうか？ {#how-safekit-implements-podman-ha}
-
-### 2 台のサーバーで Podman の高可用性を実現するにはどうすればよいですか？ {#how-can-i-achieve-high-availability-for-podman-on-two-servers}
-
-**SafeKit** は、共有ディスクを必要とせずに、2 台の冗長サーバー間で **Podman** 向けの HA ソリューションを提供します。**このシステムは、Podman の永続データに関連付けられたディレクトリのリアルタイムレプリケーション**を構成することで機能します。障害発生時には、SafeKit 自動フェイルオーバーを管理し、数秒でセカンダリノード上でコンテナを再起動します。
-
-### Podman コンテナの自動ネットワークフェイルオーバーはどのように機能しますか？ {#how-does-automatic-network-failover-work-for-podman-containers}
-
-SafeKit は、**自動的に切り替わる仮想 IP（VIP）アドレス**を実装します。この VIP は、クライアントアプリケーションの単一のエントリポイントとして機能します。プライマリサーバーに障害が発生した場合、SafeKit **Gratuitous ARP** を使用して仮想 IP を冗長サーバーに移動します。これにより、クライアントは Podman アプリケーションが再起動されたのと同じ IP アドレスに透過的に再接続されます。
-
-### Podman における「SANless」クラスターとは何ですか？ {#what-is-a-sanless-cluster-for-podman}
-
-Podman 用の **SAN レス・クラスター**は、高価なストレージ・エリア・ネットワーク（SAN）やネットワーク接続ストレージ（NAS）を必要とせずに高可用性を提供するアーキテクチャです。**SafeKit** は、ホストベースの**同期レプリケーション**を使用して、2 台のサーバーのローカルディスク間でデータを mirror します。**これにより、共有ストレージが単一障害点となることがなくなり、リカバリ・ポイント目標（RPO）がゼロで**あることが保証されます。つまり、フェイルオーバー中にデータ損失が発生することはありません。
-
-### Kubernetes スキルがなくても Podman クラスターを構築することは可能ですか？ {#is-it-possible-to-set-up-a-podman-cluster-without-kubernetes-skills}
-
-はい。この記事では、専門的なクラスタリングスキルや複雑な Kubernetes オーケストレーションなしで、[Podman クラスターを迅速に実装する](</ja/quick-install/safekit-quick-installation-guide-with-podman/>)SafeKit を説明します。の**自動再起動スクリプト**を使用して Podman アプリケーションの起動と停止を処理することで、K8s よりもはるかに簡単にデプロイおよび保守できる堅牢な冗長性ソリューションが得られます。
-
-### SafeKit レプリケーションは、Podman 向けの DRBD のようなブロックレベルのソリューションとどう違うのですか？ {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-podman}
-
-**ブロックレベルレプリケーション**（DRBD など）を使用するほとんどの SAN レスソリューションとは異なり、**SafeKit** **ファイルレベルでホストベースのレプリケーション**を実行します。このアプローチは、特定の新規作成された「レプリケートディスク」ボリュームにデータを移行する必要がないため、Podman アプリケーションにとって完全に透過的です。代わりに、**既存のアプリケーションフォルダー（システムディスク**上のフォルダーも含む）をレプリケートするように SafeKit を構成するだけです。これにより、複雑なディスク再構成やアプリケーションの変更なしに、Podman がすでにインストールされている場所に正確に高可用性を実装できます。
-
-### SafeKit Podman 以外のアプリケーションでも高可用性を提供できますか？ {#can-safekit-provide-high-availability-for-applications-beyond-podman}
-
-はい。**SafeKit** は、**Windows と Linux** 両方に対応した、非常に汎用性の高い高可用性ソフトウェアです。**Podman にも、SafeKit はあらゆるファイルディレクトリ、サービス、データベースのリアルタイムレプリケーションと自動フェイルオーバーを**実装するために使用できます。**Hyper-V や KVM 仮想マシン**、**Docker**、**K3s**、さまざまな**クラウドアプリケーション**など、幅広いテクノロジーをサポートしています。これにより、SafeKit は、特殊なハードウェアを必要とせずに、多様な IT 環境で重要なワークロードを保護するためのユニバーサルなクラスタリングソリューションとなります。
-
 
 {{%  insert-safekit-mirror-ja app="Podman"  %}}
 
 {{%  insert-safekit-usage-ja  %}}
  
 
-## 比較：SafeKit SANless Cluster と従来の Podman HA {#safekit-podman-comparison}
+## 比較：SAN 不要の SafeKit クラスターと従来の Podman HA {#safekit-podman-comparison}
 
-機能 | 従来の HA（K8s / 共有ストレージ） | SafeKit (SAN レス Mirror)  
+機能 | 従来の HA（Kubernetes / 共有ストレージ） | SafeKit（SAN 不要の mirror）  
 ---|---|---  
-ストレージアーキテクチャ | 高価な **SAN または NAS**（共有ディスク）が必要 | 共有なし：ローカルディスクのみを使用します  
-レプリケーションの種類 | 多くの場合、ブロックレベル（設定が複雑） | バイトレベルのファイルレプリケーション（透過的）  
-データの整合性 | 外部ストレージの信頼性に依存する | 同期レプリケーション (RPO = 0)  
-ネットワーク設定 | 複雑なもの（ロードバランサー、イングレスなど） | 自動仮想 IP（VIP）フェイルオーバー  
-スキル要件 | 専門家（Kubernetes /クラスタリングスペシャリスト） | シンプル：特別なスキルは不要です  
-フェイルバックプロセス | 手動または複雑な再同期 | 変更されたデータの自動再同期  
+ストレージアーキテクチャ | 高価な **SAN または NAS**（共有ディスク）が必要 | シェアードナッシング：ローカルディスクのみ  
+レプリケーションの種類 | 多くの場合ブロックレベル（設定が複雑） | バイトレベルのファイルレプリケーション（透過的）  
+データの整合性 | 外部ストレージの信頼性に依存 | 同期レプリケーション（RPO=0）  
+ネットワーク設定 | 複雑（ロードバランサー、Ingress など） | 仮想 IP（VIP）の自動フェイルオーバー  
+必要なスキル | エキスパート（Kubernetes とクラスタリングの専門家） | シンプル：特別なスキルは不要  
+フェイルバック | 手動または複雑な再同期 | 変更されたデータの自動再同期  
   
-## 比較：SafeKit とオープンソース Linux HA（Pacemaker/Corosync/DRBD） {#safekit-vs-linux-ha-stack}
+## 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD） {#safekit-vs-linux-ha-stack}
 
-機能 | Linux HA スタック (Pacemaker + Corosync + DRBD) | SafeKit (SAN レス Mirror)  
+機能 | Linux HA スタック（Pacemaker + Corosync + DRBD） | SafeKit（SAN 不要の mirror）  
 ---|---|---  
-アーキテクチャ | モジュール式：3 つ以上の異なるツールとカーネルモジュールを管理する必要があります。 | オールインワン：レプリケーションとフェイルオーバーを統合した単一のソフトウェア。  
-レプリケーションレベル | ブロックレベル (DRBD): パーティション/ディスクボリューム全体を複製します。 | バイトレベル (SafeKit): 特定のファイル内で変更されたデータのみをレプリケートします。  
-設定の容易さ | 複雑：順序制約 (仮想 IP、マウント)、アプリケーションリカバリスクリプト、およびクォーラム/フェンシングルールを手動でプログラムするには、CLI (コマンドラインインターフェイス) の専門知識が必要です。 | シンプル：直感的なウェブコンソールと、すぐに使えるアプリケーションモジュール。  
-フェンシング (STONITH) | 破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）は、障害が発生したサーバーの電源を文字通り遮断するか、再起動するために、専用のハードウェア（IPMI/iDRAC）を必要とします。 | ソフトウェアベース：[追加のハードウェアなしでインテリジェントなスプリットブレイン解決を実現。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
-フェイルバックプロセス | 手動/技術的：再同期中にデータが分岐したり、「スプリットブレイン」が発生したりするリスク。 | 自動化と透過性：安全なフェイルバックを伴うバックグラウンド再同期。  
-メンテナンス | 個々のコンポーネントの更新やトラブルシューティングには、高度な専門スキルが必要です。 | Web ダッシュボードを介して、一般的なシステム管理者でも簡単にメンテナンスできます。  
+アーキテクチャ | モジュール型：3 つ以上の個別ツールとカーネルモジュールを管理する必要があります。 | オールインワン：レプリケーションとフェイルオーバーを 1 つのソフトウェアで実現します。  
+レプリケーションのレベル | ブロックレベル（DRBD）：パーティションまたはディスクボリューム全体をレプリケートします。 | バイトレベル（SafeKit）：ファイル内の変更されたデータのみをレプリケートします。  
+設定 | 複雑：順序制約（仮想 IP、マウント）、復旧スクリプト、クォーラム/フェンシングのルールをプログラムするには、コマンドラインの専門知識が必要です。 | シンプル：Web コンソールとすぐに使えるアプリケーションモジュール。  
+フェンシング（STONITH） | データ破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）では、障害が発生したサーバーの電源を切る、または再起動するための専用ハードウェア（IPMI/iDRAC）が必要です。 | ソフトウェアベース：[追加ハードウェアなしでスプリットブレインを解決します。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+フェイルバック | 手動で技術的：再同期中にデータの不一致やスプリットブレインが発生するリスクがあります。 | 自動かつ透過的：バックグラウンドでの再同期と安全なフェイルバック。  
+保守 | 各コンポーネントの更新とトラブルシューティングには専門スキルが必要です。 | システム管理者が Web コンソールで簡単に保守できます。  
   
-## Podman 高可用性概要 {#podman-ha-summary-quick-installation-guide}
+## Podman 高可用性のまとめ {#podman-ha-summary-quick-installation-guide}
 
-**SafeKit** は、**Podman 向けのシンプルな 2 ノード HA クラスターを**提供し、ミッションクリティカルなワークロード向けに軽量な **Kubernetes 代替手段**を提供します。**複雑な Corosync、Pacemaker、DRBD** スタックを置き換えることで、SafeKit 高価な **SAN/NAS** 共有ストレージの必要性をなくします。
+**SafeKit** は、シンプルな **Podman 向け 2 ノード HA クラスター**を提供します。重要なワークロードのための軽量な **Kubernetes の代替**です。複雑な **Corosync、Pacemaker、DRBD** のスタックを置き換え、高価な **SAN/NAS** 共有ストレージを必要としません。
 
-SafeKit は、**リアルタイムの同期レプリケーション**と**自動仮想 IP（VIP）フェイルオーバー**により、**データ損失ゼロ（RPO =0）** と透過的なアプリケーションリカバリを保証します。**最小限の設定と管理オーバーヘッドで、堅牢な SAN レス高可用性を**必要とする組織にとって理想的なソリューションです。
+**リアルタイムの同期レプリケーション**と**仮想 IP（VIP）の自動フェイルオーバー**により、SafeKit は**データ損失ゼロ（RPO=0）**と透過的なアプリケーション復旧を実現します。少ない設定と管理で **SAN 不要の高可用性**を必要とする組織に最適なソリューションです。
+
+## FAQ：SafeKit は Podman の高可用性をどのように実装しますか？ {#how-safekit-implements-podman-ha}
+
+### 2 台のサーバーで Podman の高可用性を実現するには？ {#how-can-i-achieve-high-availability-for-podman-on-two-servers}
+
+**SafeKit** は、共有ディスクなしで 2 台の冗長サーバー間の高可用性を提供します。コンテナの永続データを含むディレクトリの**リアルタイムレプリケーション**を設定します。サーバーに障害が発生すると、SafeKit は自動的にフェイルオーバーし、数秒でもう一方のサーバー上のコンテナを再起動します。
+
+### Podman コンテナの自動ネットワークフェイルオーバーはどのように機能しますか？ {#how-does-automatic-network-failover-work-for-podman-containers}
+
+SafeKit は**自動的に切り替わる仮想 IP（VIP）アドレス**を使用します。クライアントはこの 1 つのアドレスに接続します。プライマリサーバーに障害が発生すると、SafeKit は **Gratuitous ARP** を使用して仮想 IP をもう一方のサーバーに移動します。クライアントは、アプリケーションが再起動したサーバー上の同じ IP アドレスに透過的に再接続します。
+
+### Podman 向けの「SAN 不要」クラスターとは何ですか？ {#what-is-a-sanless-cluster-for-podman}
+
+**SAN 不要のクラスター**は、高価なストレージエリアネットワーク（SAN）やネットワーク接続ストレージ（NAS）なしで高可用性を提供します。**SafeKit** は**同期レプリケーション**を使用して、2 台のサーバーのローカルディスク間でデータをコピーします。共有ストレージが単一障害点ではなくなり、**目標復旧時点（RPO）はゼロ**です。つまり、フェイルオーバー中にデータは失われません。
+
+### Kubernetes のスキルがなくても Podman クラスターを構築できますか？ {#is-it-possible-to-set-up-a-podman-cluster-without-kubernetes-skills}
+
+はい。この記事では、クラスタリングのスキルも Kubernetes も使わずに [Podman クラスターを素早く構築する方法](</ja/quick-install/safekit-quick-installation-guide-with-podman/>)を説明します。SafeKit の**再起動スクリプト**がコンテナを自動的に起動・停止します。このソリューションは、Kubernetes よりもはるかに簡単に導入・保守できます。
+
+### SafeKit のレプリケーションは、DRBD のようなブロックレベルのソリューションとどう違いますか？ {#how-does-safekit-replication-differ-from-block-level-solutions-like-drbd-for-podman}
+
+DRBD など、SAN 不要のソリューションの多くは**ブロックレベルのレプリケーション**を使用します。**SafeKit** は**ファイルレベルのレプリケーション**を使用します。これはアプリケーションに対して透過的です。データを新しいレプリケーション用ディスクボリュームに移動する必要はありません。**システムディスク**上にあっても、既存のアプリケーションフォルダーをレプリケーション対象として設定するだけです。ディスクの再構成やアプリケーションの変更なしで、アプリケーションがすでにインストールされている場所で高可用性を実装できます。
+
+### SafeKit はほかのアプリケーションにも高可用性を提供できますか？ {#can-safekit-provide-high-availability-for-applications-beyond-podman}
+
+はい。**SafeKit** は **Windows と Linux** に対応した汎用の高可用性ソフトウェアです。あらゆるディレクトリ、サービス、データベースに**リアルタイムレプリケーションと自動フェイルオーバー**を提供します。**Hyper-V と KVM の仮想マシン**、**Podman**、**K3s**、**クラウドアプリケーション**など、多くのテクノロジーをサポートします。SafeKit は、専用ハードウェアなしで、あらゆる IT 環境の重要なワークロードを保護します。
 
 
 {{%  insert-safekit-hub-ja  %}}

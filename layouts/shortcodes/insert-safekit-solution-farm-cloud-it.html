@@ -1,177 +1,165 @@
-{{/* translation: translate_md 2026-11-07.23 | glossaire 2026-11-07.26 | Translation LLM | 24 expressions */}}
-{{/* Shortcode: insert-safekit-solution-farm-cloud-en — 4 instances in 4 files */}}
-{{/* Parameters: app, guide, img */}}
+{{/* Shortcode: insert-safekit-solution-farm-cloud-it — 4 instances in 4 files */}}
+{{/* Parameters: app (optional; omitted, "" or "Cloud" = generic cloud text), guide, img */}}
 {{/* Source: content\solutions\aws-load-balancing-cluster-failover.md */}}
+{{- $app := .Get "app" -}}{{- if or (not $app) (eq $app "Cloud") -}}{{- $app = "il cloud" -}}{{- end -}}
+
+## Load balancer cloud con monitoraggio delle applicazioni e auto-riparazione {#cloud-load-balancer-self-healing}
+
+Un cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKit è una soluzione software di alta disponibilità progettata per il cloud. Fornisce **monitoraggio approfondito e auto-riparazione** direttamente sui nodi applicativi: i guasti software vengono rilevati e riparati localmente prima che incidano sulla disponibilità. Funziona con il **load balancer cloud** e i suoi controlli di integrità inviano il traffico solo ai nodi che funzionano correttamente.
+
+### Quali sono i vantaggi di un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit per {{ $app }}? {#safekit-farm-cloud-advantages}
+
+  * **Integrazione con il load balancer:** SafeKit fornisce al load balancer cloud controlli di integrità precisi. Il traffico viene instradato in base allo stato reale dell’applicazione, non solo in base ai ping dei server.
+  * **Monitoraggio approfondito e auto-riparazione:** SafeKit rileva gli stati "zombie", in cui l’istanza cloud è in esecuzione ma l’applicazione è andata in crash. SafeKit riavvia prima il servizio localmente, poi segnala al load balancer cloud di eseguire il failover.
+  * **Cluster <span class="notranslate farm-term" translate="no">farm</span> e mirror ibridi:** è possibile combinare un cluster <span class="notranslate farm-term" translate="no">farm</span> (scalabilità del front-end con il load balancer cloud) con un cluster mirror (replica sincrona dei dati di back-end). Questo risolve il problema dello storage persistente nel cloud.
+  * **Alternativa a Kubernetes:** SafeKit fornisce alta disponibilità per applicazioni legacy e containerizzate non progettate per Kubernetes, senza il costo e la complessità dell’orchestrazione Kubernetes.
+  * **Stessa implementazione on-premise e nel cloud:** l’unica differenza è l’[IP virtuale, configurato in un load balancer cloud](/best-practises/how-a-virtual-ip-address-works/).
 
 
+![Cluster farm SafeKit per {{ $app }}: IP virtuale, failover automatico, failback automatico e bilanciamento del carico di rete]({{ .Get "img" }} "w:512")
 
-## Migliora il Cloud Load Balancer con il monitoraggio a livello di applicazione e l’autoriparazione {#enhance-the-cloud-load-balancer-with-application-level-monitoring-and-self-healing}
+**Cluster NLB <span class="notranslate farm-term" translate="no">Farm</span> SafeKit per {{ $app }}**
 
-Un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit per {{ .Get "app" }} è una soluzione di alta disponibilità definita dal software e ottimizzata per gli ambienti cloud. Fornendo **un monitoraggio approfondito e l’autoriparazione** direttamente sui nodi dell’applicazione, garantisce che i guasti software vengano rilevati e risolti localmente prima che influiscano sulla disponibilità. Si integra perfettamente con **i bilanciatori del carico {{ .Get "app" }}**, utilizzando controlli di integrità intelligenti per instradare il traffico solo verso i nodi pienamente operativi.
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guida di installazione rapida del cluster <code>farm</code> ></a>
 
-### Quali sono i vantaggi di un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit per le applicazioni {{ .Get "app" }}? {#what-are-the-advantages-of-a-safekit-farm-cluster-for--get-app--applications}
+## Come funziona il cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit nel cloud? {#safekit-farm-cluster}
 
-  * **Integrazione {{ .Get "app" }} Load Balancer:** fornisce automaticamente controlli di integrità precisi agli {{ .Get "app" }} Load Balancer, garantendo che il traffico venga instradato in base allo stato effettivo dell’applicazione {{ .Get "app" }} anziché solo ai ping del server.
-  * **Monitoraggio approfondito e autoriparazione:** rileva gli stati "zombie" in cui un’istanza cloud è "in esecuzione" ma l’applicazione si è arrestata in modo anomalo. SafeKit avvia un riavvio automatico del servizio in locale prima di notificare al bilanciatore del carico cloud di eseguire il failover.
-  * **Funzionalità <span class="notranslate farm-term" translate="no">Farm</span> e Mirror ibrida:** consente in modo unico di combinare un cluster <span class="notranslate farm-term" translate="no">farm</span> (per scalare i front-end tramite Cloud LB) con un cluster mirror (per la replica sincrona dei dati dei back-end), risolvendo la sfida dell’archiviazione persistente nelle {{ .Get "app" }}.
-  * **Alternativa Kubernetes:** SafeKit offre un’elevata disponibilità sia per le applicazioni legacy che per quelle containerizzate (non progettate per Kubernetes) senza l’overhead operativo e la complessità dell’orchestrazione di Kubernetes.
-  * **Distribuzione uniforme (on-premise o cloud):** a parte la configurazione [dell’IP virtuale all’interno di un bilanciatore del carico cloud](/it/best-practises/how-a-virtual-ip-address-works/), il processo di distribuzione SafeKit rimane identico negli ambienti on-premise e cloud.
+### Come funziona il bilanciamento del carico di rete (NLB) {#how-nlb-works}
 
-
-![Architettura del cluster {{ .Get "app" }} ad alta disponibilità SafeKit che fornisce IP virtuale, failover automatico, failback automatico e bilanciamento del carico di rete]({{ .Get "img" }} "w:512")
-
-**Cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit per {{ .Get "app" }}**
-
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Guida rapida all’installazione del cluster <code>farm</code> per {{ .Get "app" }} ></a>
-## Indice {#toc}
-
-  * [In che modo il software SafeKit implementa semplicemente un cluster di bilanciamento del carico di rete (NLB) {{ .Get "app" }}?](#safekit-farm-ha-cluster)
-  * [Come funziona il cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit con {{ .Get "app" }}?](#safekit-farm-cluster)
-  * [Confronto: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit On-Premises e cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit nel Cloud](#safekit-farm-ha-comparison)
-  * [Guida video: configurazione di un cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit](#videoguide-safekit-farm-cluster)
-  * [🔍 Hub di navigazione per l’alta disponibilità di SafeKit](#hub)
+  * **Implementazione Multi-AZ:** i nodi sono distribuiti su più Availability Zone (Multi-AZ) per la massima resilienza in caso di interruzioni del data center.
+  * **Ridondanza attivo-attivo:** l’applicazione critica è in esecuzione contemporaneamente su tutti i nodi della <span class="notranslate farm-term" translate="no">farm</span>.
+  * **Instradamento intelligente del traffico:** gli utenti si connettono a un [indirizzo IP virtuale](/best-practises/how-a-virtual-ip-address-works/) gestito dal load balancer cloud.
+  * **Monitoraggio dell’integrità in tempo reale:** il load balancer usa l’URL di controllo di integrità di SafeKit. SafeKit restituisce **HTTP 200 OK** quando un nodo è integro e **HTTP 404** (o un timeout) quando è guasto. Il load balancer invia quindi il traffico solo ai nodi funzionanti.
 
 
-## In che modo il software SafeKit implementa semplicemente un cluster di bilanciamento del carico di rete (NLB) {{ .Get "app" }}? {#safekit-farm-ha-cluster}
+### Come funziona l’alta disponibilità (HA) {#how-ha-works}
 
-### Qual è la soluzione SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB per {{ .Get "app" }}? {#what-is-the-safekit-farm-nlb-solution-for--get-app-}
-
-SafeKit fornisce il bilanciamento del carico di rete e l’alta disponibilità per {{ .Get "app" }} su due o più nodi.
-
-Questo articolo spiega come implementare rapidamente un cluster {{ .Get "app" }} senza richiedere competenze specialistiche in materia di alta disponibilità (HA).
-
-La soluzione funziona integrando **i controlli di integrità delle applicazioni** di SafeKit con un IP virtuale definito a livello di bilanciatore del carico {{ .Get "app" }}. Configurando nomi di servizi applicativi e controlli applicativi specifici, SafeKit garantisce che il bilanciatore del carico indirizzi il traffico solo verso applicazioni integre e operative.
-
-SafeKit consente **il bilanciamento del carico di rete e il failover automatico**, offrendo scalabilità continua e disponibilità continua del servizio per le applicazioni mission-critical.
-
-### In che modo il monitoraggio delle applicazioni SafeKit si differenzia dai controlli di integrità standard di NLB? {#how-does-safekit-application-monitoring-differ-from-standard-nlb-health-checks}
-
-A differenza dell’hardware NLB standard che si basa su semplici **ping** e controlli delle porte, SafeKit dispone di **controlli integrati a livello di applicazione**. Mentre un bilanciatore tradizionale conferma solo se un server è "attivo", SafeKit monitora lo stato di salute effettivo di specifiche {{ .Get "app" }}.
-
-Questo monitoraggio approfondito consente al sistema di rilevare gli stati "zombie", in cui il server è attivo ma il software si è arrestato in modo anomalo, attivando **il riavvio automatico del servizio** o il reindirizzamento del traffico che le soluzioni NLB standard non sono in grado di eseguire.
-
-### In che modo SafeKit gestisce l’implementazione uniforme e l’IP virtuale del cloud? {#how-does-safekit-handle-uniform-deployment-and-the-cloud-virtual-ip}
-
-SafeKit è una soluzione cloud-agnostic, che garantisce la coerenza del processo di implementazione e dell’architettura tra i server on-premise e tutti i principali fornitori di servizi cloud. La principale differenza architetturale risiede nel modo in cui l’**[IP virtuale (VIP)](/it/best-practises/how-a-virtual-ip-address-works/)** viene presentato alla rete:
-
-  * **On-Premises:** SafeKit gestisce il bilanciamento del carico VIP direttamente sui server delle applicazioni utilizzando un efficiente **filtraggio a livello di kernel**. Il failover viene gestito inviando pacchetti **GARP (Gratuitous ARP)** agli switch locali, che riassegnano istantaneamente l’IP ai nodi attivi.
-  * **Nel cloud:** poiché le reti cloud non supportano GARP, l’IP virtuale è ospitato da un **bilanciatore del carico cloud**. In questa configurazione, **SafeKit fornisce i controlli di integrità intelligenti** necessari per determinare lo stato del nodo. Ciò consente al bilanciatore del carico di rilevare i nodi attivi in tempo reale e di instradare automaticamente il traffico, garantendo un failover continuo tra le zone di disponibilità.
+  * **Controlli avanzati dell’applicazione:** SafeKit monitora continuamente l’applicazione con checker di processo integrati e script personalizzati.
+  * **Auto-riparazione:** dopo un errore software, SafeKit tenta di riavviare l’applicazione localmente con script di riavvio preconfigurati.
+  * **Failover trasparente:** se i riavvii locali falliscono, SafeKit smette di rispondere ai controlli di integrità. Il load balancer sposta allora immediatamente il traffico sui nodi integri rimanenti.
+  * **Manutenzione semplice:** ogni nodo dispone di un connettore per la console web SafeKit. Con un clic è possibile rimuovere un nodo dal cluster per la manutenzione hardware o software.
 
 
-### Perché scegliere una soluzione HA unificata e completa invece di strumenti frammentati? {#why-choose-a-unified-all-in-one-ha-solution-over-fragmented-tools}
+![Cluster farm SafeKit nel cloud con ridondanza Multi-AZ: un load balancer usa controlli di integrità HTTP per instradare il traffico tra i nodi attivi e gestire il failover automatico](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
 
-A differenza delle soluzioni "bolt-on" che combinano prodotti separati per il clustering, **SafeKit** integra **IP virtuale, bilanciamento del carico di rete, failover automatico, failback automatico e replica di file in tempo reale sincrona** in un unico motore.
+**Architettura NLB e HA di SafeKit nel cloud**
 
-Ciò elimina il rischio di "castello di carte" in cui gli aggiornamenti interrompono i collegamenti fragili tra strumenti diversi, fornisce un unico punto di responsabilità per l’intero stack HA e riduce l’errore umano fornendo un’unica interfaccia per **l’ HA applicativa {{ .Get "app" }}**.
+### Come configurare la regola del load balancer: l’applicazione è con stato o senza stato? {#stateful-stateless}
 
-### È possibile configurare un cluster {{ .Get "app" }} cluster <span class="notranslate farm-term" translate="no">farm</span> senza competenze di clustering? {#is-it-possible-to-set-up-a--get-app--farm-cluster-without-clustering-skills}
+La configurazione del load balancer dipende dal fatto che l’applicazione sia con stato o senza stato:
 
-Sì. Questo articolo spiega come [implementare rapidamente un cluster <span class="notranslate farm-term" translate="no">farm</span> {{ .Get "app" }} farm]({{ .Get "guide" }}) senza la necessità di competenze specialistiche e complesse in materia di clustering. Utilizzando i controlli di integrità di SafeKit per gestire il bilanciamento del carico della rete IP virtuale e il monitoraggio e il riavvio delle applicazioni di SafeKit, si ottiene una soluzione robusta e scalabile, significativamente più semplice da implementare e mantenere rispetto alle soluzioni di clustering NLB tradizionali.
+#### Configurazione con stato (affinità di sessione) {#stateful-configuration}
 
-### Oltre {{ .Get "app" }}, quali applicazioni e ambienti può proteggere SafeKit ? {#beyond--get-app--which-applications-and-environments-can-safekit-protect}
+Un’applicazione **con stato** richiede l’affinità di sessione (persistenza). Un client resta connesso allo stesso nodo per più sessioni TCP, in modo da conservare il suo contesto applicativo. La regola del load balancer si basa sull’**indirizzo IP del client**. Ogni client è associato a un nodo, ma il traffico dei diversi client è distribuito tra i nodi della <span class="notranslate farm-term" translate="no">farm</span>.
 
-SafeKit è una soluzione versatile ad alta disponibilità **per Windows e Linux** che va ben oltre il cluster {{ .Get "app" }} cluster <span class="notranslate farm-term" translate="no">farm</span>. Consente cluster mirror con **replica sincrona in tempo reale** e failover automatico per un’ampia gamma di carichi di lavoro critici, tra cui:
+#### Configurazione senza stato (nessuna affinità) {#stateless-configuration}
+
+Un’applicazione **senza stato** non richiede l’affinità di sessione. Nessun contesto locale viene conservato sul nodo tra una sessione e l’altra, quindi ogni nuova sessione TCP di un client può andare a un nodo diverso. La regola del load balancer si basa sulla **sessione TCP**. Questo offre la migliore distribuzione del traffico nella <span class="notranslate farm-term" translate="no">farm</span>, ma solo per i servizi che non dipendono dalle sessioni.
+
+### Come configurare un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit? {#safekit-farm-cluster-configuration}
+
+
+![Console web SafeKit: configurazione del cluster farm per il bilanciamento del carico di rete e la gestione dell’IP virtuale](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+
+
+Il **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** fornisce alta disponibilità e scalabilità dei servizi. La configurazione distribuisce il traffico in ingresso su tutti i nodi contemporaneamente:
+
+  * **Servizi con bilanciamento del carico (scheda Macros):** i servizi dell’applicazione (ad esempio Apache, IIS, NGINX) che devono restare attivi su tutti i nodi.
+  * **Rete/i di heartbeat:** il percorso o i percorsi di rete usati per rilevare che un nodo ha lasciato la <span class="notranslate farm-term" translate="no">farm</span>.
+  * **IP virtuale (VIP <span class="notranslate farm-term" translate="no">Farm</span>):** on-premise, configurare l’IP virtuale nella console web SafeKit. Nel cloud, configurare l’IP virtuale nel load balancer cloud, con il controllo di integrità SafeKit.
+  * **Regole di bilanciamento del carico:** on-premise, configurare la regola di distribuzione del traffico (indirizzo IP di origine o porta) nella console web SafeKit. Nel cloud, configurare la regola nel load balancer cloud.
+  * **Checker:** monitorano l’applicazione e la riavviano automaticamente se un processo si arresta.
+
+
+### Come monitorare un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit? {#safekit-farm-cluster-monitoring}
+
+
+![Console SafeKit: monitoraggio di un cluster farm a 2 nodi, con entrambi i nodi UP e bilanciamento del carico attivo](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
+
+
+La console mostra il funzionamento **attivo-attivo** del cluster <span class="notranslate farm-term" translate="no">farm</span>: tutti i nodi condividono il carico dell’applicazione (2 nodi in questo esempio):
+
+  * **Stato UP (50% su 2 nodi):** in una <span class="notranslate farm-term" translate="no">farm</span> integra, entrambi i nodi sono "UP" (50%). Entrambi ricevono ed elaborano le richieste dei client tramite l’IP virtuale condiviso.
+  * **Ribilanciamento automatico:** se un nodo si guasta, la console mostra l’altro nodo che prende il 100% del traffico. Il tempo di failover dipende dall’intervallo di polling del controllo di integrità del load balancer cloud.
+  * **Reintegrazione del nodo:** quando un nodo riparato si riavvia, passa da "STOP" a "UP" e riceve automaticamente la sua parte del carico, senza alcun intervento dell’amministratore.
+  * **Nessuna sincronizzazione dei dati:** un cluster <span class="notranslate farm-term" translate="no">farm</span> non ha uno stato arancione di risincronizzazione. I nodi sono senza stato o condividono un database di back-end (che può essere protetto da un cluster mirror separato).
+
+
+La console consente anche di arrestare o avviare un nodo con un clic per la manutenzione pianificata. L’IP virtuale condiviso ridistribuisce automaticamente il traffico, senza interruzioni per gli utenti.
+
+## Confronto: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit on-premise e nel cloud {#safekit-farm-ha-comparison}
+
+**Confronto tecnico del cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit on-premise e nel cloud**
+
+Funzionalità | SafeKit on-premise (server fisici o VM) | SafeKit nel cloud  
+---|---|---  
+Gestione dell’IP virtuale (VIP) | SafeKit gestisce direttamente l’IP virtuale con il gratuitous ARP (GARP). | L’IP virtuale è ospitato da un load balancer cloud (NLB).  
+Distribuzione del traffico | L’algoritmo di filtraggio nel kernel di SafeKit distribuisce il traffico tra i nodi locali. | Il load balancer cloud distribuisce il traffico in base allo stato di integrità SafeKit.  
+Monitoraggio dell’integrità | Heartbeat interni monitorano lo stato dei nodi. | Il load balancer interroga un URL di controllo di integrità SafeKit (HTTP 200/404).  
+Monitoraggio approfondito e auto-riparazione | SafeKit monitora i processi dell’applicazione ed esegue script di riavvio locali prima del failover. | SafeKit monitora i processi dell’applicazione e smette di rispondere al controllo di integrità del load balancer per attivare un failover.  
+Failover | L’IP virtuale si sposta immediatamente tra i nodi della rete locale. | Il load balancer smette automaticamente di inviare traffico al nodo guasto.  
+Infrastruttura | Rete standard di livello 2 (stessa subnet per l’IP virtuale). | Multi-AZ (Availability Zone) per la massima resilienza.  
+
+**In sintesi**, on-premise o nel cloud, SafeKit mantiene le applicazioni critiche resilienti, scalabili e facili da gestire in un’unica interfaccia. Per i produttori di software, SafeKit è **solo software**: è la scelta migliore per aggiungere un’opzione di alta disponibilità ai loro prodotti. SafeKit non dipende dall’hardware né da un provider cloud. I vostri clienti ottengono la stessa HA on-premise, in ambienti virtuali o nei cloud pubblici.
+
+## Video guida: configurare un cluster NLB <span class="notranslate farm-term" translate="no">Farm</span> SafeKit {#videoguide-safekit-farm-cluster}
+
+### Video SafeKit: bilanciamento del carico di rete e gestione dell’IP virtuale (5:03) {#demo-farm}
+
+Questo video mostra un’**implementazione on-premise di SafeKit**. La configurazione è molto simile a un’**implementazione nel cloud**. La differenza principale è l’IP virtuale, che viene sostituito da un load balancer cloud.
+
+Scopri come usare un **indirizzo IP virtuale** come punto di accesso unico per un cluster a 2 nodi. SafeKit semplifica il **bilanciamento del carico di rete**: gestisce automaticamente l’IP virtuale, distribuisce il traffico dei client tra i nodi e lo reindirizza subito dopo un guasto.
+
+### Punti salienti del video {#video-highlights}
+
+  1. 🎬 [Architettura: preparare 2 nodi per un IP virtuale condiviso](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s) (0:13)
+  2. 🎬 [Configurazione: impostare il modulo farm.safe e l’indirizzo IP virtuale](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s) (2:20)
+  3. 🎬 [Validazione: test di failover e reindirizzamento dell’IP virtuale in caso di crash del server](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
+
+## FAQ: come implementa SafeKit il bilanciamento del carico di rete per {{ $app }}? {#safekit-farm-ha-cluster}
+
+### Che cos’è la soluzione NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit? {#safekit-farm-nlb-solution}
+
+SafeKit fornisce bilanciamento del carico di rete e alta disponibilità su due o più nodi.
+
+Questo articolo spiega come configurare rapidamente un cluster senza competenze di alta disponibilità (HA).
+
+I **controlli di integrità applicativi** di SafeKit funzionano con un IP virtuale definito nel load balancer cloud. Si configurano i servizi dell’applicazione e i checker dell’applicazione. Il load balancer invia quindi il traffico solo alle applicazioni integre.
+
+SafeKit fornisce **bilanciamento del carico di rete e failover automatico**: le applicazioni critiche scalano e restano disponibili.
+
+### In che cosa il monitoraggio delle applicazioni di SafeKit è diverso dai controlli di integrità NLB standard? {#application-monitoring-vs-nlb-health-checks}
+
+Le apparecchiature NLB standard usano semplici **ping** e controlli delle porte. SafeKit ha **checker integrati a livello di applicazione**. Un load balancer tradizionale verifica solo che un server sia "vivo". SafeKit monitora lo stato reale dell’applicazione.
+
+SafeKit rileva gli stati "zombie", in cui il server è in esecuzione ma il software è andato in crash. Attiva quindi un **riavvio automatico del servizio** o reindirizza il traffico, cosa che le soluzioni NLB standard non possono fare.
+
+### Come offre SafeKit la stessa implementazione e un IP virtuale nel cloud? {#uniform-deployment-cloud-virtual-ip}
+
+SafeKit non dipende da un provider cloud: l’implementazione e l’architettura sono le stesse on-premise e con tutti i principali provider cloud. La differenza principale è il modo in cui l’**[IP virtuale (VIP)](/best-practises/how-a-virtual-ip-address-works/)** viene presentato alla rete:
+
+  * **On-premise:** SafeKit bilancia l’IP virtuale direttamente sui server applicativi, con un efficiente **filtraggio a livello di kernel**. Per il failover, SafeKit invia pacchetti **GARP (gratuitous ARP)** agli switch locali, che assegnano subito l’IP ai nodi attivi.
+  * **Nel cloud:** le reti cloud non supportano il GARP, quindi l’IP virtuale è ospitato da un **load balancer cloud**. **SafeKit fornisce i controlli di integrità** che indicano lo stato di ogni nodo. Il load balancer rileva in tempo reale i nodi attivi e vi instrada il traffico, con failover automatico tra Availability Zone.
+
+
+### Perché scegliere una soluzione HA all-in-one invece di strumenti separati? {#all-in-one-ha-vs-fragmented-tools}
+
+Alcune soluzioni combinano prodotti separati per il clustering. **SafeKit** integra **IP virtuale, bilanciamento del carico di rete, failover automatico, failback automatico e replica sincrona dei file in tempo reale** in un solo motore.
+
+Gli aggiornamenti non possono interrompere i collegamenti tra strumenti separati, c’è un solo responsabile per l’intero stack HA e un’unica interfaccia per l’**HA applicativa** riduce gli errori umani.
+
+### Posso configurare un cluster <span class="notranslate farm-term" translate="no">farm</span> senza competenze di clustering? {#farm-cluster-without-clustering-skills}
+
+Sì. Questo articolo spiega come [configurare rapidamente un cluster <span class="notranslate farm-term" translate="no">farm</span>]({{ .Get "guide" }}) senza competenze di clustering complesse. I controlli di integrità SafeKit gestiscono il bilanciamento del carico dell’IP virtuale e SafeKit monitora e riavvia l’applicazione. Questa soluzione scalabile è molto più semplice da implementare e mantenere rispetto alle soluzioni di cluster NLB tradizionali.
+
+### Quali altre applicazioni e ambienti può proteggere SafeKit? {#supported-applications-and-environments}
+
+SafeKit è una soluzione di alta disponibilità versatile **per Windows e Linux**. Fornisce anche cluster mirror, con **replica sincrona in tempo reale** e failover automatico per molti carichi di lavoro critici:
 
   * **Ambienti virtuali e fisici:** macchine virtuali Hyper-V o KVM complete.
-  * **Orchestrazione di container:** ambienti Docker, Podman e K3s (Kubernetes).
-  * **Dati e servizi:** directory di file individuali, servizi e vari database.
+  * **Container:** ambienti Docker, Podman e K3s (Kubernetes).
+  * **Dati e servizi:** directory di file, servizi e database.
   * **Infrastruttura cloud:** alta disponibilità per le applicazioni cloud.
 
 
-💡 [Esplora l’elenco completo delle soluzioni HA supportate qui.](/it/solutions/)
-
-## Come funziona il cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit con {{ .Get "app" }}? {#safekit-farm-cluster}
-
-### Come funziona il bilanciamento del carico di rete (NLB) per {{ .Get "app" }} {#how-network-load-balancing-nlb-works-for--get-app-}
-
-  * **Distribuzione Multi-AZ:** i nodi sono distribuiti su più zone di disponibilità (Multi-AZ) per garantire la massima resilienza contro le interruzioni del data center.
-  * **Ridondanza attiva-attiva:** l’applicazione {{ .Get "app" }} critica viene eseguita contemporaneamente su tutti i nodi del <span class="notranslate farm-term" translate="no">farm</span>.
-  * **Instradamento intelligente del traffico:** gli utenti si connettono tramite un [indirizzo IP virtuale](/it/best-practises/how-a-virtual-ip-address-works/) gestito dal bilanciatore del carico {{ .Get "app" }}.
-  * **Monitoraggio dello stato di salute in tempo reale:** il bilanciatore del carico sfrutta l’URL di controllo dello stato di salute di SafeKit. SafeKit restituisce un **HTTP 200 OK** quando un nodo è integro e un **HTTP 404** (o timeout) in caso di errore, consentendo al bilanciatore del carico di instradare automaticamente il traffico solo verso i nodi operativi.
-
-
-### Come funziona l’alta disponibilità (HA) per {{ .Get "app" }} {#how-high-availability-ha-works-for--get-app-}
-
-  * **Controllo avanzato delle applicazioni:** SafeKit monitora costantemente l’applicazione {{ .Get "app" }} utilizzando controlli di processo integrati e script personalizzabili.
-  * **Capacità di auto-ripristino:** in caso di un errore del software, SafeKit tenta automaticamente di riavviare l’applicazione localmente utilizzando script di riavvio preconfigurati.
-  * **Failover continuo:** se i riavvii locali falliscono, SafeKit smette di rispondere ai controlli di integrità, attivando il bilanciatore del carico per eseguire un failover immediato ai nodi sani rimanenti.
-  * **Manutenzione semplificata:** ogni nodo include un connettore della console web SafeKit, che fornisce un’interfaccia "one-click" per escludere manualmente i nodi dal cluster per la manutenzione hardware o software.
-
-
-![Diagramma che mostra un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit per {{ .Get "app" }} con ridondanza Multi-AZ, che mostra un load balancer che utilizza controlli di integrità HTTP per instradare il traffico tra i nodi attivi e gestire il failover automatico.](/wp-content/uploads/2023/03/cloud-farm-cluster-load-balancing-cluster.png "w:256")
-
-**Architettura NLB e HA SafeKit per {{ .Get "app" }}**
-
-### Come configurare la regola del load balancer: l’applicazione {{ .Get "app" }} è con stato o senza stato ? {#stateful-stateless}
-
-La configurazione del bilanciatore del carico dipende dal fatto che l’applicazione sia con stato o senza stato:
-
-#### Configurazione con stato (affinità di sessione) {#stateful-configuration-session-affinity}
-
-Per un’applicazione {{ .Get "app" }} **con stato**, è richiesta l’affinità di sessione (persistenza). Ciò garantisce che un client specifico rimanga connesso allo stesso nodo attraverso più sessioni TCP per mantenere il contesto dell’applicazione. In questo scenario, il bilanciatore del carico è configurato con una regola basata sull’indirizzo **IP del client**. Di conseguenza, mentre un singolo client è bloccato su un nodo specifico, il traffico di diversi client viene distribuito tra i vari nodi della <span class="notranslate farm-term" translate="no">farm</span>.
-
-#### Configurazione senza stato (nessuna affinità) {#stateless-configuration-no-affinity}
-
-Al contrario, per un’applicazione {{ .Get "app" }} **senza stato**, l’affinità di sessione non è necessaria. Poiché nessun contesto locale viene memorizzato sul nodo tra le sessioni, un singolo client può essere bilanciato su diversi nodi per ogni nuova sessione TCP. In questo caso, la regola del bilanciatore del carico è configurata in base **all’identità della sessione TCP**. Questa configurazione fornisce la distribuzione più efficiente del traffico nell’intera <span class="notranslate farm-term" translate="no">farm</span>, ma è applicabile solo ai servizi progettati senza dipendenza dalla sessione.
-
-### Come configurare un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {{ .Get "app" }}? {#safekit-farm-cluster-configuration}
-
-
-![SafeKit Web Console: configurazione cluster <span class="notranslate farm-term" translate="no">farm</span> per il bilanciamento del carico di rete e la gestione degli IP virtuali.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
-
-
-Il **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** è progettato per garantire un’elevata disponibilità e scalabilità dei servizi. La configurazione si concentra sulla distribuzione del traffico in entrata su entrambi i nodi contemporaneamente:
-
-  * **Servizi con bilanciamento del carico (scheda Macro):** definire i servizi applicativi specifici (ad esempio, Apache, IIS, Nginx) da mantenere attivi su tutti i nodi.
-  * **Rete/i heartbeat:** percorso/i di comunicazione utilizzato/i per rilevare se un nodo ha lasciato la <span class="notranslate farm-term" translate="no">farm</span>.
-  * **IP virtuale (<span class="notranslate farm-term" translate="no">Farm</span> VIP):** per la distribuzione on-premise, configurare il VIP direttamente nella console web SafeKit. Per la distribuzione cloud, configurare l’IP virtuale nel Cloud Load Balancer utilizzando il controllo di integrità di SafeKit.
-  * **Regole di bilanciamento del carico:** per la distribuzione on-premise, configurare la politica di distribuzione del traffico in base all’indirizzo IP di origine o alla porta nella console web SafeKit. Per la distribuzione nel cloud, configurare la politica nel bilanciatore del carico del cloud.
-  * **Checkers:** monitora lo stato dell’applicazione e avvia il riavvio automatico in caso di rilevamento di un errore di processo.
-
-
-### Come monitorare un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit in {{ .Get "app" }}? {#safekit-farm-cluster-monitoring}
-
-
-![SafeKit Console: monitoraggio di un cluster <span class="notranslate farm-term" translate="no">farm</span> a 2 nodi che mostra entrambi i nodi nello stato UP con bilanciamento del carico attivo.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-Il monitoraggio di un cluster <span class="notranslate farm-term" translate="no">farm</span> fornisce visibilità sulla natura **Active-Active** dell’infrastruttura, in cui tutti i nodi contribuiscono alle prestazioni dell’applicazione (mostrando 2 nodi in questo esempio):
-
-  * **Stato UP (50% su 2 nodi):** in una <span class="notranslate farm-term" translate="no">farm</span> sana, entrambi i nodi sono nello stato " UP " (50%), il che significa che entrambi ricevono ed elaborano attivamente le richieste dei client tramite l’IP virtuale condiviso.
-  * **Riequilibrio automatico:** se un nodo si guasta, la console mostra visivamente che il nodo rimanente gestisce il 100% del traffico. Il ritardo del failover dipende dall’intervallo di polling del controllo di integrità del bilanciatore del carico cloud.
-  * **Inserimento del nodo:** quando un nodo riparato viene riavviato, passa da " STOP " a " UP " e inizia automaticamente a ricevere la sua porzione di carico senza l’intervento dell’amministratore.
-  * **Nessuna sincronizzazione dei dati:** si noti che in un cluster <span class="notranslate farm-term" translate="no">farm</span> non esiste uno stato di risincronizzazione "arancione", poiché i nodi devono essere senza stato o condividere un database di backend (che può essere protetto separatamente in un cluster mirror).
-
-
-Oltre alle semplici icone di stato, l’interfaccia fornisce la gestione dei nodi con un solo clic, consentendo di arrestare o avviare manualmente un nodo per la manutenzione pianificata, mentre l’IP virtuale condiviso ridistribuisce automaticamente il traffico senza interrompere l’attività dell’utente.
-
-## Confronto: cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit On-Premises e cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit nel Cloud {#safekit-farm-ha-comparison}
-
-**Confronto tecnico tra cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit On-Premises e in Cloud**
-
-Caratteristica | SafeKit On-Premises (fisico/VM) | SafeKit nel cloud  
----|---|---  
-Gestione degli IP virtuali (VIP) | SafeKit gestisce il VIP direttamente tramite ARP gratuito (GARP). | L’IP virtuale è ospitato da un bilanciatore del carico cloud (NLB).  
-Distribuzione del traffico | Gestito dall’algoritmo di filtraggio del kernel SafeKit tra i nodi locali. | Gestito dal Cloud Load Balancer in base allo stato di salute SafeKit.  
-Monitoraggio della salute | I battiti cardiaci interni monitorano lo stato di salute dei nodi. | Il Load Balancer esegue il polling di un URL di controllo dello stato di salute SafeKit (HTTP 200/404).  
-Monitoraggio approfondito e autoriparazione | SafeKit monitora i processi dell’applicazione ed esegue gli script di riavvio locali prima di eseguire il failover. | SafeKit monitora i processi dell’applicazione e smette di rispondere al controllo di integrità di Cloud LB per attivare il failover.  
-Meccanismo di failover | Il VIP viene spostato istantaneamente tra i nodi della rete locale. | Il Load Balancer interrompe automaticamente l’instradamento del traffico verso il nodo guasto.  
-Requisiti infrastrutturali | Rete standard di livello 2 (stessa subnet per il VIP). | Multi-AZ (Zone di disponibilità) per la massima resilienza.  
-
-**In sintesi**, sia in locale che nel cloud, SafeKit garantisce che le applicazioni critiche rimangano resilienti, scalabili e facili da gestire attraverso un’unica interfaccia unificata. Per gli editori di software, la **natura puramente software SafeKit** è la scelta ideale per aggiungere un’opzione di alta disponibilità al proprio catalogo prodotti. A differenza delle soluzioni dipendenti dall’hardware o specifiche per il cloud, SafeKit è al 100% agnostico, consentendo di fornire un’esperienza HA coerente indipendentemente dal fatto che i clienti implementino in locale, in ambienti virtualizzati o su cloud pubblici.
-
-## Guida video: configurazione di un cluster NLB <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#videoguide-safekit-farm-cluster}
-
-### Video SafeKit: Bilanciamento del carico di rete e gestione degli IP virtuali (5:03) {#demo-farm}
-
-Questo video mostra una **distribuzione on-premise SafeKit**. La configurazione è molto simile a una **distribuzione cloud**, con la differenza principale rappresentata dall’impostazione dell’IP virtuale (che viene sostituita da un load balancer cloud). 
-
-Scopri come implementare un **indirizzo IP virtuale** per fornire un unico punto di ingresso per un cluster a 2 nodi. SafeKit semplifica **il bilanciamento del carico di rete** gestendo automaticamente l’IP virtuale, garantendo che il traffico dei client sia distribuito tra i nodi e reindirizzato istantaneamente durante un failover.
-
-### Momenti salienti del video {#video-highlights}
-
-  1. 🎬 [Architettura: Preparazione di 2 nodi per un IP virtuale condiviso](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s) (0:13)
-  2. 🎬 [Configurazione: impostazione del modulo farm.safe e dell’indirizzo IP virtuale](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s) (2:20)
-  3. 🎬 [Validazione: test di failover e reindirizzamento IP virtuale in caso di arresto anomalo del server](https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s) (2:30)
-
-
+💡 [Vedi l’elenco completo delle soluzioni HA supportate.](/solutions/)
