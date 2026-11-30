@@ -7,7 +7,7 @@ lang: "it"
 topics: "Cluster farm SafeKit: bilanciamento del carico software e failover automatico, Come funziona il cluster farm SafeKit per {{ $app }}?, Confronto: cluster farm SafeKit e load balancer hardware, Video guida: configurare un cluster farm SafeKit, Come implementa SafeKit il bilanciamento del carico di rete per {{ $app }}?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/en/safekit-farm-apache-1024.jpg"
+image: "/images/it/safekit-farm-apache-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
 ---

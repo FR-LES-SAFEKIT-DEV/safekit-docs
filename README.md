@@ -34,8 +34,10 @@ Documentation is stored in `content/` and organized by language and topic.
 
 Shared site images are stored in `assets/images/en/` and published at
 `/images/en/`. Hugo also processes Markdown images from this directory into
-responsive variants. Images belonging to the bundled user guides and release
-notes remain alongside their HTML under `static/`.
+responsive variants. Localized images are stored and published under the
+corresponding language directory, for example `assets/images/fr/` and
+`/images/fr/`. Images belonging to the bundled user guides and release notes
+remain alongside their HTML under `static/`.
 
 Social sharing metadata uses a page's `socialImage` front matter field if set,
 then its `image` field, then the default `params.socialImage` from `config.toml`.

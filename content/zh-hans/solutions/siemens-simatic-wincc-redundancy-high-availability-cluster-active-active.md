@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit：无需 SAN 的双节点 Hyper-V 集群, SafeKit Hyper-V 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与原生 Hyper-V 集群, 视频指南：配置 SafeKit Hyper-V 集群, SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？, SafeKit，SCADA 市场公认的解决方案"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-vm-repli-720-720.jpg"
+image: "/images/zh-hans/safekit-vm-repli-720-720.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC WinCC"]
 ---

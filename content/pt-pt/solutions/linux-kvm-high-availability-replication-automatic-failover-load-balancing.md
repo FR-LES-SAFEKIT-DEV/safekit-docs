@@ -7,7 +7,7 @@ lang: "pt-pt"
 topics: "SafeKit: cluster KVM de 2 nós sem SAN, Como funciona o cluster KVM do SafeKit?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit e o clustering tradicional, Guia em vídeo: configurar um cluster KVM do SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para {{ $app }} sem SAN?"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/en/safekit-vm-repli-720-720.jpg"
+image: "/images/pt-pt/safekit-vm-repli-720-720.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---

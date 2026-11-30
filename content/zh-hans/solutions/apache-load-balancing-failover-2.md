@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit farm 集群：软件负载均衡和自动故障切换, 适用于 {{ $app }} 的 SafeKit farm 集群如何工作？, 比较：SafeKit farm 集群与硬件负载均衡器, 视频指南：配置 SafeKit farm 集群, SafeKit 如何为 {{ $app }} 实现网络负载均衡？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-farm-apache-1024.jpg"
+image: "/images/zh-hans/safekit-farm-apache-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
 ---

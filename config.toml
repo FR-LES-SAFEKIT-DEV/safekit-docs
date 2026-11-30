@@ -149,8 +149,8 @@ disableKinds = ["taxonomy", "term"]
     source = "static"
     target = "static"
   [[module.mounts]]
-    source = "assets/images/en"
-    target = "static/images/en"
+    source = "assets/images"
+    target = "static/images"
 
 [params]
   sitemapBaseURL = "https://safekit.eviden.com/"

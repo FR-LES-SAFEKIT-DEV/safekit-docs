@@ -1,6 +1,6 @@
 {{- $dest := .Destination -}}
 {{- $relPath := strings.TrimPrefix "/" $dest -}}
-{{- $isLocal := and (or (strings.HasPrefix $relPath "images/en/") (strings.HasPrefix $relPath "wp-content/")) (not (strings.HasPrefix $dest "http")) -}}
+{{- $isLocal := and (or (strings.HasPrefix $relPath "images/") (strings.HasPrefix $relPath "wp-content/")) (not (strings.HasPrefix $dest "http")) -}}
 {{- $img := "" -}}
 {{- if $isLocal -}}
   {{- with resources.Get $relPath -}}{{- $img = . -}}{{- end -}}
