@@ -7,7 +7,7 @@
 
 **适用于 {{ $app }} 的 SafeKit mirror 集群**
 
-## {{ $app }} 的 SafeKit 高可用性：主要优势 {#safekit-mirror-ha-overview}
+## SafeKit 高可用性：主要优势 {#safekit-mirror-ha-overview}
 
 **适用于 {{ $app }} 的 SafeKit** 只需两台服务器即可实现高可用性。这是一种纯软件解决方案：无需共享存储、第三台服务器或 Active Directory。这降低了总拥有成本（TCO）。
 
@@ -20,27 +20,42 @@
   * **支持任何硬件：** 可以使用任何品牌的服务器和任何类型的内部存储。
   * **永久许可证：** 只需支付一次。无强制订阅。
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ {{ $app }} mirror 集群快速安装指南 ></a>
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ mirror 集群快速安装指南 ></a>
 
-## 目录 {#toc}
+{{ $.Page.RenderString (printf "{{%%  insert-safekit-mirror-zh-hans app=%q  %%}}" (.Get "app")) }}
 
-  * [SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？](#safekit-mirror-ha-cluster)
-  * [SafeKit mirror 集群如何与 {{ $app }} 配合工作？](#safekit-mirror-cluster)
-  * [SafeKit 高可用性的限制](#safekit-ha-limitations)
-  * [比较：适用于 {{ $app }} 的 SafeKit 与其他集群解决方案](#safekit-mirror-ha-comparison)
-  * [视频指南：配置 SafeKit mirror 集群](#videoguide-safekit-mirror-cluster)
-  * [🔍 SafeKit 高可用性导航中心](#hub)
+{{ $.Page.RenderString "{{%  insert-safekit-usage-zh-hans  %}}" }}
+
+
+## 比较：SafeKit 与其他集群解决方案 {#safekit-mirror-ha-comparison}
+
+| 功能 | SafeKit | 使用共享存储的故障切换集群 | 数据库复制 |
+|---|---|---|---|
+| 架构 | 无共享（无需 SAN） | 共享存储（SAN 或 NAS） | 无共享 |
+| 应用程序更改 | 无（应用程序保留在原安装位置） | 需要（将数据移至共享磁盘） | 无 |
+| 复制的数据 | 整个应用程序（数据库、配置、日志） | 共享磁盘上的数据 | 仅数据库 |
+| 复制类型 | 同步（RPO = 0） | 同步（通过 SAN） | 取决于版本（通常为异步） |
+| 故障切换和回切 | 自动 | 自动 | 通常为手动或较复杂 |
+| AD/LDAP 依赖 | 无 | Windows 上需要 Active Directory | 无 |
+| 部署 | 简单（不到 30 分钟） | 复杂（AD、存储、仲裁） | 中等（仅复制，无故障切换） |
+
+**总结：** SafeKit 无需 SAN、Active Directory 或专门的仲裁配置。它是一种简单的高可用性解决方案，可在任何硬件上运行。TCO 更低，SafeKit 确保应用程序始终可用，零数据丢失并可自动恢复。
+
+## 视频指南：配置 SafeKit mirror 集群 {#videoguide-safekit-mirror-cluster}
+
+
+{{ $.Page.RenderString "{{%  insert-safekit-mirror-video-zh-hans  %}}" }}
 
 ## SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？ {#safekit-mirror-ha-cluster}
 
-### 什么是适用于 {{ $app }} 的 SafeKit mirror 解决方案？ {#safekit-mirror-ha-solution}
+### 什么是SafeKit mirror 解决方案？ {#safekit-mirror-ha-solution}
 
-SafeKit 在任何品牌的两台服务器上为 {{ $app }} 提供高可用性。无需共享存储，也无需专门的集群技能。
+SafeKit 在任何品牌的两台服务器上提供高可用性。无需共享存储，也无需专门的集群技能。
 
 您需要定义：
 
-  * 包含 **{{ $app }}** 数据的文件夹，
-  * {{ $app }} 的服务，
+  * 包含 **应用程序数据**的文件夹，
+  * 应用程序的服务，
   * 一个虚拟 IP 地址，
   * 监控应用程序的检测器。
 
@@ -52,7 +67,7 @@ SafeKit 在任何品牌的两台服务器上为 {{ $app }} 提供高可用性。
 
   * 操作系统更新不会破坏不同工具之间的连接。
   * 由一家供应商支持整个 HA 解决方案。
-  * 通过一个控制台管理 {{ $app }} 的高可用性。这可以减少人为错误。
+  * 通过一个控制台管理 高可用性。这可以减少人为错误。
 
 ### 应用级还是虚拟机级高可用性：应该如何选择？ {#application-vs-vm-high-availability}
 
@@ -61,17 +76,17 @@ SafeKit 支持这两种模式：
   * **虚拟机级高可用性**（Hyper-V 或 KVM）：SafeKit 复制整个虚拟机。这是最简单的方式，因为您无需了解应用程序。
   * **应用级高可用性：** SafeKit 只复制应用程序的数据文件夹。发生故障切换时，它只重启应用程序服务，而不是整个操作系统。这种方式适用于物理服务器、虚拟机和云环境，并支持任何虚拟化管理程序。
 
-### 与其他 {{ $app }} 高可用性解决方案相比，SafeKit 有哪些优势？ {#safekit-mirror-ha-advantages}
+### 与其他高可用性解决方案相比，SafeKit 有哪些优势？ {#safekit-mirror-ha-advantages}
 
 许多解决方案需要 SAN 或复杂的复制配置。SafeKit 采用**无共享架构**，部署简单：
 
-  * **零数据丢失的同步复制：** 如果一台服务器发生故障，不会丢失任何数据（**RPO = 0**）。SafeKit 复制 {{ $app }} 数据库以及**任何其他文件夹**（日志、配置文件等）。
+  * **零数据丢失的同步复制：** 如果一台服务器发生故障，不会丢失任何数据（**RPO = 0**）。SafeKit 复制 数据库以及**任何其他文件夹**（日志、配置文件等）。
   * **仅需两台服务器：** 其他集群通常需要一个见证（第三台服务器、磁盘或文件共享）来实现仲裁。SafeKit 只需要两台服务器。这降低了成本和复杂性。  
 [详细了解 SafeKit 心跳和仲裁机制](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
-  * **一个控制台：** SafeKit Web 控制台管理 {{ $app }} 的故障切换、复制和监控。无需集群专家。
-  * **检测器：** SafeKit 监控 {{ $app }} 的进程。您可以为自己的环境添加自定义检测器。
+  * **一个控制台：** SafeKit Web 控制台管理故障切换、复制和监控。无需集群专家。
+  * **检测器：** SafeKit 监控 应用程序的进程。您可以为自己的环境添加自定义检测器。
 
-### 与标准集群相比，SafeKit 如何降低 {{ $app }} 的 TCO？ {#safekit-mirror-ha-tco}
+### 与标准集群相比，SafeKit 如何降低 TCO？ {#safekit-mirror-ha-tco}
 
 SafeKit 只需要最少的基础设施，而且不会降低可靠性。与传统故障切换集群相比，您可以在以下方面节省成本：
 
@@ -79,11 +94,11 @@ SafeKit 只需要最少的基础设施，而且不会降低可靠性。与传统
   * **版本：** 某些应用程序的原生复制需要 Enterprise 版本。SafeKit **不需要 Enterprise 版本**。它可以与 Standard 版本甚至**免费版本**配合使用。
   * **订阅：** SafeKit 提供**永久许可证**。软件归您所有。没有强制订阅，也没有意外的年度涨价。
   * **运营成本（OPEX）：** 维护无需专门培训或外部顾问。
-  * **CPU 数量：** 价格与 CPU 或核心数量无关。两个许可证即可在两台服务器上保护 {{ $app }}。
+  * **CPU 数量：** 价格与 CPU 或核心数量无关。两个许可证即可在两台服务器上保护应用程序。
 
-### 没有集群技能也能搭建 {{ $app }} mirror 集群吗？ {#mirror-cluster-without-clustering-skills}
+### 没有集群技能也能搭建 mirror 集群吗？ {#mirror-cluster-without-clustering-skills}
 
-可以。[快速安装指南]({{ .Get "guide" }})介绍了如何搭建 {{ $app }} mirror 集群。无需 SAN 或集群技能。SafeKit 提供即用型脚本，可在故障切换时重启 **{{ $app }}**。与传统集群相比，此解决方案的部署和维护更简单。
+可以。[快速安装指南]({{ .Get "guide" }})介绍了如何搭建 mirror 集群。无需 SAN 或集群技能。SafeKit 提供即用型脚本，可在故障切换时重启**应用程序**。与传统集群相比，此解决方案的部署和维护更简单。
 
 ### SafeKit 还可以保护哪些其他应用程序？ {#supported-applications-and-environments}
 
@@ -97,28 +112,3 @@ SafeKit 可在 **Windows 和 Linux** 上运行。它为以下对象提供**同�
 SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡和故障切换**功能的 **farm 集群**。
 
 💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)
-
-
-{{ $.Page.RenderString (printf "{{%%  insert-safekit-mirror-zh-hans app=%q  %%}}" (.Get "app")) }}
-
-{{ $.Page.RenderString "{{%  insert-safekit-usage-zh-hans  %}}" }}
-
-
-## 比较：适用于 {{ $app }} 的 SafeKit 与其他集群解决方案 {#safekit-mirror-ha-comparison}
-
-| 功能 | 适用于 {{ $app }} 的 SafeKit | 使用共享存储的故障切换集群 | 数据库复制 |
-|---|---|---|---|
-| 架构 | 无共享（无需 SAN） | 共享存储（SAN 或 NAS） | 无共享 |
-| 应用程序更改 | 无（应用程序保留在原安装位置） | 需要（将数据移至共享磁盘） | 无 |
-| 复制的数据 | 整个应用程序（数据库、配置、日志） | 共享磁盘上的数据 | 仅数据库 |
-| 复制类型 | 同步（RPO = 0） | 同步（通过 SAN） | 取决于版本（通常为异步） |
-| 故障切换和回切 | 自动 | 自动 | 通常为手动或较复杂 |
-| AD/LDAP 依赖 | 无 | Windows 上需要 Active Directory | 无 |
-| 部署 | 简单（不到 30 分钟） | 复杂（AD、存储、仲裁） | 中等（仅复制，无故障切换） |
-
-**总结：** SafeKit 无需 SAN、Active Directory 或专门的仲裁配置。它是一种简单的高可用性解决方案，可在任何硬件上运行。TCO 更低，SafeKit 确保 {{ $app }} 始终可用，零数据丢失并可自动恢复。
-
-## 视频指南：配置 SafeKit mirror 集群 {#videoguide-safekit-mirror-cluster}
-
-
-{{ $.Page.RenderString "{{%  insert-safekit-mirror-video-zh-hans  %}}" }}

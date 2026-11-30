@@ -8,7 +8,7 @@
 
 **SafeKit Hyper-V cluster for {{ $app }}**
 
-## SafeKit for {{ $app }}: 2-node Hyper-V cluster without a SAN {#safekit-hyperv-tco}
+## SafeKit: 2-node Hyper-V cluster without a SAN {#safekit-hyperv-tco}
 
 **SafeKit for {{ $app }}** provides high availability with two Hyper-V servers. It is a software-only solution: you do not need shared storage, a third server or Active Directory. This reduces the total cost of ownership (TCO).
 
@@ -22,20 +22,100 @@ SafeKit is a light software layer. It provides enterprise-level high availabilit
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-hyper-v/">⚡ Quick installation guide for a Hyper-V HA cluster ></a>
 
-## Table of contents {#toc}
+## How does the SafeKit Hyper-V cluster work? {#safekit-hyperv-ha-how-it-works}
 
-  * [How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?](#safekit-hyperv-ha-cluster)
-  * [How does the SafeKit Hyper-V cluster work?](#safekit-hyperv-ha-how-it-works)
-  * [SafeKit high availability limitations](#safekit-ha-limitations)
-  * [Comparison: SafeKit for {{ $app }} vs. native Hyper-V clustering](#safekit-hyperv-ha-comparison)
-  * [Video guide: configuring a SafeKit Hyper-V cluster](#videoguide-safekit-hyperv-cluster)
-  * [🔍 SafeKit high availability navigation hub](#hub)
+The steps below describe one VM in one mirror module. Each replicated VM runs in its own mirror module (up to 32 VMs). The primary server of each module can be Hyper-V server 1 or Hyper-V server 2.
+
+### 1. How does real-time replication work? {#safekit-hyperv-step1-replication}
+
+Server 1 (PRIM) runs the VM. SafeKit replicates the VM files (virtual hard disk and VM configuration) in real time. Only the changes in the files are sent over the network.
+
+![Byte-level replication of the VM files in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+
+The replication is [synchronous](/best-practises/synchronous-replication-vs-asynchronous-replication/). Unlike asynchronous replication, no data is lost on failure.
+
+You only need to configure the VM folder in SafeKit. There are no prerequisites on disk organization. The folder can be on the system disk.
+
+### 2. What happens during an automatic failover? {#safekit-hyperv-step2-failover}
+
+When Server 1 fails, Server 2 takes over. SafeKit restarts the VM on Server 2. Hyper-V finds up-to-date VM files on Server 2, because SafeKit replicated them.
+
+The VM runs on Server 2 and updates its local files. These updates are no longer replicated to Server 1.
+
+![VM failover in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+
+The failover time is the fault-detection time (30 seconds by default) plus the VM restart time.
+
+### 3. How are the data resynchronized after a failure? {#safekit-hyperv-step3-failback}
+
+Failback means restarting Server 1 after you fix the problem. SafeKit automatically resynchronizes the VM files.
+
+![Failback in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+
+Failback does not stop the VM. The VM continues to run on Server 2.
+
+### 4. How does the cluster return to normal operation? {#safekit-hyperv-step4-normal}
+
+After the resynchronization, the VM files are in mirror mode again, as in step 1. The cluster is back in high availability mode. The VM runs on Server 2, and SafeKit replicates the file updates to Server 1.
+
+![Return to normal operation in a SafeKit cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+
+To run the VM on Server 1 again, you can switch it manually in the web console at a suitable time. You can also configure an automatic switch.
+
+### How to configure a SafeKit Hyper-V cluster? {#safekit-mirror-cluster-configure}
+
+![SafeKit web console: configuration of a 2-node Hyper-V cluster, with VM replication and automatic failover](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+
+The **SafeKit web console** makes the configuration simple. In a few steps, you set up a **SafeKit cluster**:
+
+  * In `VM_PATH`, enter the root path of the replicated folder where the VM files are (`D:/Repli-Hyper-V`).
+  * In `VM_NAME`, enter the name of the VM (`VM1`).
+
+Example: with `VM1`, SafeKit replicates `D:/Repli-Hyper-V/VM1/` and restarts VM1 automatically with Hyper-V commands.
+
+The cluster includes a [split-brain checker that handles network isolation](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Technical details on heartbeat and split-brain prevention"). You do not need a third witness server or an extra heartbeat network.
+
+### How to monitor a SafeKit Hyper-V cluster? {#safekit-mirror-cluster-monitoring}
+
+![SafeKit web console: monitoring of a 2-node mirror cluster, with the PRIM and SECOND states and real-time replication](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+
+The **SafeKit web console** shows the state of the cluster and the progress of the data synchronization in real time.
+
+For a 2-node cluster, the console shows the role of each server:
+
+  * **PRIM (primary):** the active server. It runs the VM, writes the VM files on its local disk and replicates them in real time to the secondary server.
+  * **SECOND (secondary):** the standby server. It receives the updates synchronously and is ready to take over if the primary server fails.
+  * **ALONE:** the cluster runs on one server only (for example, during maintenance or after a failure). Redundancy is temporarily lost.
+  * **Resynchronization:** when a failed server restarts, its state is orange while the data are resynchronized in the background. The VM stays available.
+
+With **one click**, you can also move the primary role to the other server, for example for planned maintenance. Users can continue to work.
+
+If you replicate several VMs, the console shows one PRIM/SECOND widget for each VM. Each VM fails over independently, and you can distribute the load between the two servers.
+
+{{ $.Page.RenderString "{{%  insert-safekit-usage-en  %}}" }}
+
+## Comparison: SafeKit vs. native Hyper-V clustering {#safekit-hyperv-ha-comparison}
+
+| Feature | SafeKit | Microsoft failover cluster | Hyper-V Replica |
+|---|---|---|---|
+| Architecture | Shared-nothing (no SAN) | Shared storage (SAN or S2D) | Shared-nothing |
+| Failover | Automatic | Automatic | Manual (not a high availability solution) |
+| Replication type | Synchronous (RPO = 0) | Synchronous (through the SAN) | Asynchronous (data loss) |
+| Quorum | Not needed (built-in split-brain checker) | Third server or cloud witness | Not needed |
+| Active Directory | Not needed | Required | Not needed |
+| Deployment | Simple (less than 30 minutes) | Complex (AD, storage, quorum) | Medium |
+
+**In summary:** SafeKit needs no SAN, no Active Directory and no specific quorum configuration. It is a simple high availability solution that works on any hardware. The TCO is lower, and SafeKit keeps the application available, with zero data loss and automatic recovery.
+
+## Video guide: configuring a SafeKit Hyper-V cluster {#videoguide-safekit-hyperv-cluster}
+
+{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-en  %}}" }}
 
 ## How does SafeKit implement a high availability cluster for {{ $app }} without a SAN? {#safekit-hyperv-ha-cluster}
 
-### What is the SafeKit Hyper-V solution for {{ $app }}? {#safekit-hyperv-ha-solution}
+### What is the SafeKit Hyper-V solution? {#safekit-hyperv-ha-solution}
 
-SafeKit provides high availability for {{ $app }} on two servers of any brand. You do not need shared storage or specific clustering skills.
+SafeKit provides high availability on two servers of any brand. You do not need shared storage or specific clustering skills.
 
 The principle is simple:
 
@@ -75,7 +155,7 @@ SafeKit needs a minimum infrastructure, without reducing reliability. Compared t
   * **Operating costs (OPEX):** you do not need specific training or external consultants for maintenance.
   * **Number of CPUs:** the price does not depend on the number of CPUs or cores. Two licenses for two servers protect several Hyper-V VMs.
 
-### Can I set up a Hyper-V cluster for {{ $app }} without SAN or clustering skills? {#hyperv-cluster-without-clustering-skills}
+### Can I set up a Hyper-V cluster without SAN or clustering skills? {#hyperv-cluster-without-clustering-skills}
 
 Yes. The [quick installation guide](/quick-install/safekit-quick-installation-guide-with-hyper-v/) explains how to set up a Hyper-V cluster. You do not need SAN or clustering skills. SafeKit provides ready-to-use scripts that replicate and restart the VMs on failover. This solution is simpler to deploy and maintain than traditional virtualization suites.
 
@@ -91,92 +171,3 @@ SafeKit runs **on Windows and Linux**. It provides **synchronous real-time repli
 SafeKit also provides **farm clusters** with **load balancing and failover** for stateless applications, such as web servers.
 
 💡 [See the full list of SafeKit high availability solutions](/solutions/)
-
-## How does the SafeKit Hyper-V cluster work? {#safekit-hyperv-ha-how-it-works}
-
-The steps below describe one VM in one mirror module. Each replicated VM runs in its own mirror module (up to 32 VMs). The primary server of each module can be Hyper-V server 1 or Hyper-V server 2.
-
-### 1. How does real-time replication work? {#safekit-hyperv-step1-replication}
-
-Server 1 (PRIM) runs the VM. SafeKit replicates the VM files (virtual hard disk and VM configuration) in real time. Only the changes in the files are sent over the network.
-
-![Byte-level replication of the VM files in a SafeKit cluster for {{ $app }}](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
-
-The replication is [synchronous](/best-practises/synchronous-replication-vs-asynchronous-replication/). Unlike asynchronous replication, no data is lost on failure.
-
-You only need to configure the VM folder in SafeKit. There are no prerequisites on disk organization. The folder can be on the system disk.
-
-### 2. What happens during an automatic failover? {#safekit-hyperv-step2-failover}
-
-When Server 1 fails, Server 2 takes over. SafeKit restarts the VM on Server 2. Hyper-V finds up-to-date VM files on Server 2, because SafeKit replicated them.
-
-The VM runs on Server 2 and updates its local files. These updates are no longer replicated to Server 1.
-
-![VM failover in a SafeKit cluster for {{ $app }}](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
-
-The failover time is the fault-detection time (30 seconds by default) plus the VM restart time.
-
-### 3. How are the data resynchronized after a failure? {#safekit-hyperv-step3-failback}
-
-Failback means restarting Server 1 after you fix the problem. SafeKit automatically resynchronizes the VM files.
-
-![Failback in a SafeKit cluster for {{ $app }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-Failback does not stop the VM. The VM continues to run on Server 2.
-
-### 4. How does the cluster return to normal operation? {#safekit-hyperv-step4-normal}
-
-After the resynchronization, the VM files are in mirror mode again, as in step 1. The cluster is back in high availability mode. The VM runs on Server 2, and SafeKit replicates the file updates to Server 1.
-
-![Return to normal operation in a SafeKit cluster for {{ $app }}](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
-
-To run the VM on Server 1 again, you can switch it manually in the web console at a suitable time. You can also configure an automatic switch.
-
-### How to configure a SafeKit Hyper-V cluster for {{ $app }}? {#safekit-mirror-cluster-configure}
-
-![SafeKit web console: configuration of a 2-node Hyper-V cluster for {{ $app }}, with VM replication and automatic failover](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
-
-The **SafeKit web console** makes the configuration simple. In a few steps, you set up a **SafeKit cluster for {{ $app }}**:
-
-  * In `VM_PATH`, enter the root path of the replicated folder where the VM files are (`D:/Repli-Hyper-V`).
-  * In `VM_NAME`, enter the name of the VM (`VM1`).
-
-Example: with `VM1`, SafeKit replicates `D:/Repli-Hyper-V/VM1/` and restarts VM1 automatically with Hyper-V commands.
-
-The cluster includes a [split-brain checker that handles network isolation](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Technical details on heartbeat and split-brain prevention"). You do not need a third witness server or an extra heartbeat network.
-
-### How to monitor a SafeKit Hyper-V cluster for {{ $app }}? {#safekit-mirror-cluster-monitoring}
-
-![SafeKit web console: monitoring of a 2-node mirror cluster for {{ $app }}, with the PRIM and SECOND states and real-time replication](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
-
-The **SafeKit web console** shows the state of the cluster and the progress of the data synchronization in real time.
-
-For a 2-node cluster, the console shows the role of each server:
-
-  * **PRIM (primary):** the active server. It runs the VM, writes the VM files on its local disk and replicates them in real time to the secondary server.
-  * **SECOND (secondary):** the standby server. It receives the updates synchronously and is ready to take over if the primary server fails.
-  * **ALONE:** the cluster runs on one server only (for example, during maintenance or after a failure). Redundancy is temporarily lost.
-  * **Resynchronization:** when a failed server restarts, its state is orange while the data are resynchronized in the background. The VM stays available.
-
-With **one click**, you can also move the primary role to the other server, for example for planned maintenance. Users can continue to work.
-
-If you replicate several VMs, the console shows one PRIM/SECOND widget for each VM. Each VM fails over independently, and you can distribute the load between the two servers.
-
-{{ $.Page.RenderString "{{%  insert-safekit-usage-en  %}}" }}
-
-## Comparison: SafeKit for {{ $app }} vs. native Hyper-V clustering {#safekit-hyperv-ha-comparison}
-
-| Feature | SafeKit for {{ $app }} | Microsoft failover cluster | Hyper-V Replica |
-|---|---|---|---|
-| Architecture | Shared-nothing (no SAN) | Shared storage (SAN or S2D) | Shared-nothing |
-| Failover | Automatic | Automatic | Manual (not a high availability solution) |
-| Replication type | Synchronous (RPO = 0) | Synchronous (through the SAN) | Asynchronous (data loss) |
-| Quorum | Not needed (built-in split-brain checker) | Third server or cloud witness | Not needed |
-| Active Directory | Not needed | Required | Not needed |
-| Deployment | Simple (less than 30 minutes) | Complex (AD, storage, quorum) | Medium |
-
-**In summary:** SafeKit needs no SAN, no Active Directory and no specific quorum configuration. It is a simple high availability solution that works on any hardware. The TCO is lower, and SafeKit keeps {{ $app }} available, with zero data loss and automatic recovery.
-
-## Video guide: configuring a SafeKit Hyper-V cluster {#videoguide-safekit-hyperv-cluster}
-
-{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-en  %}}" }}

@@ -1,90 +1,73 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.12 | Translation LLM | 23 expressions */}}
-{{/* Shortcode: insert-safekit-mirror-en — 21 instances in 21 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-mirror-nl — 21 instances in 21 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "uw kritieke applicaties" -}}
 
-
-
-## Hoe werkt het SafeKit mirror-cluster met {{ .Get "app" }} ? {#safekit-mirror-cluster}
+## Hoe werkt het SafeKit mirror-cluster voor {{ $app }}? {#safekit-mirror-cluster}
 
 ### Stap 1. Realtime replicatie {#step1}
 
-Server 1 (PRIM) draait de {{ .Get "app" }} applicatie. Clients zijn verbonden met een [virtueel IP-adres](/nl/best-practises/how-a-virtual-ip-address-works/). SafeKit repliceert in realtime wijzigingen die in bestanden zijn aangebracht via het netwerk.
+Server 1 (PRIM) voert de applicatie uit. Clients maken verbinding met een [virtueel IP-adres](/best-practises/how-a-virtual-ip-address-works/). SafeKit repliceert de wijzigingen in de bestanden in realtime via het netwerk.
 
+![Bestandsreplicatie op byteniveau voor {{ $app }} in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
-![Bestandsreplicatie op byteniveau in een mirror {{ .Get "app" }} cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+De replicatie is [synchroon](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders dan bij asynchrone replicatie gaan er geen gegevens verloren als een server uitvalt.
 
-
-De replicatie is [synchroon](/nl/best-practises/synchronous-replication-vs-asynchronous-replication/) en er gaat geen data verloren bij een storing, in tegenstelling tot asynchrone replicatie.
-
-U hoeft alleen de namen van de te repliceren mappen in SafeKit te configureren. Er zijn geen vereisten voor de schijforganisatie. Mappen kunnen zich op de systeemdisk bevinden.
+U configureert alleen de namen van de mappen die u wilt repliceren. Er zijn geen eisen aan de indeling van de schijven. De mappen kunnen op de systeemschijf staan.
 
 ### Stap 2. Automatische failover {#step2}
 
-Wanneer Server 1 uitvalt, neemt Server 2 het over. SafeKit schakelt het virtuele IP-adres over en start de {{ .Get "app" }} applicatie automatisch opnieuw op Server 2.
+Als server 1 uitvalt, neemt server 2 het over. SafeKit schakelt het virtuele IP-adres om en herstart de applicatie automatisch op server 2.
 
-De toepassing vindt de bestanden die door SafeKit zijn gerepliceerd op Server 2. De toepassing blijft draaien op Server 2 door lokaal de bestanden te wijzigen die niet langer naar Server 1 worden gerepliceerd.
+Op server 2 vindt de applicatie de door SafeKit gerepliceerde bestanden, up-to-date. De applicatie blijft draaien op server 2. Ze wijzigt haar bestanden lokaal, en deze wijzigingen worden niet meer naar server 1 gerepliceerd.
 
+![Failover van de applicatie in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
-![Failover van {{ .Get "app" }} in een mirror-cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+De failovertijd is de tijd om de storing te detecteren (standaard 30 seconden) plus de opstarttijd van de applicatie.
 
+### Stap 3. Automatische failback {#step3}
 
-De failovertijd is gelijk aan de foutdetectietijd (standaard 30 seconden) plus de opstarttijd van de toepassing.
+Voor de failback lost u het probleem op server 1 op en start u de server opnieuw.
 
-### Stap 3. automatische failback {#step3}
+SafeKit hersynchroniseert de bestanden automatisch. Het werkt alleen de bestanden bij die op server 2 zijn gewijzigd terwijl server 1 was gestopt.
 
-Failback houdt in dat server 1 opnieuw wordt opgestart nadat het probleem dat de storing veroorzaakte, is opgelost.
+![Failback in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
-SafeKit synchroniseert de bestanden automatisch opnieuw, waarbij alleen de bestanden worden bijgewerkt die op Server 2 zijn gewijzigd terwijl Server 1 was gestopt.
-
-
-![Failback in een mirror {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-
-De failback vindt plaats zonder de {{ .Get "app" }} toepassing te verstoren, die kan blijven draaien op Server 2.
+De failback stoort de applicatie niet. Ze blijft draaien op server 2.
 
 ### Stap 4. Terug naar normaal {#step-4-back-to-normal}
 
-Na de reintegratie zijn de bestanden weer in mirror, zoals in stap 1. Het systeem is weer in de hoge beschikbaarheidsmodus, met de {{ .Get "app" }} applicatie die op Server 2 draait en SafeKit die bestandswijzigingen repliceert naar Server 1.
+Na de hersynchronisatie staan de bestanden weer in spiegelmodus, zoals in stap 1. Het cluster is weer hoog beschikbaar: de applicatie draait op server 2, en SafeKit repliceert de bestandswijzigingen naar server 1.
 
+![Terugkeer naar de normale werking in een SafeKit mirror-cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
-![Terugkeer naar normale werking in een mirror {{ .Get "app" }} cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+Als u de applicatie weer op server 1 wilt uitvoeren, kunt u haar op een geschikt moment handmatig omschakelen in de webconsole. U kunt ook een automatische omschakeling configureren.
 
+### Hoe configureert u een SafeKit mirror-cluster? {#safekit-mirror-cluster-configure}
 
-Als de beheerder wil dat de toepassing op Server 1 wordt uitgevoerd, kan dit handmatig via de webconsole op een geschikt moment, of automatisch via configuratie.
+![SafeKit-webconsole: configuratie van een mirror-cluster, met heartbeatnetwerken, virtueel IP-adres en realtime replicatie van mappen](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
 
-### Hoe configureer ik een SafeKit mirror-cluster voor {{ .Get "app" }} ? {#safekit-mirror-cluster-configure}
+Met de **SafeKit-webconsole** is hoge beschikbaarheid eenvoudig te configureren. In een paar stappen zet u een **SafeKit mirror-cluster** op:
 
+  * **Failover van de applicatie (tabblad Macros):** de services van de applicatie die SafeKit na een storing automatisch herstart.
+  * **Heartbeatnetwerken:** de clusternodes gebruiken ze om elkaar te bewaken en failoverbeslissingen af te stemmen.
+  * **Virtueel IP-adres:** met het virtuele IP (VIP) maken clients na een failover transparant opnieuw verbinding.
+  * **Realtime replicatie:** de kritieke mappen die worden gerepliceerd. De replicatie is synchroon en op byteniveau.
+  * **Checkers:** ze bewaken de applicatie en starten een automatisch herstel als een proces uitvalt.
 
-![SafeKit Web Console: dashboard voor hoge beschikbaarheid voor {{ .Get "app" }} met hartslagnetwerken, virtuele IP-instellingen en realtime directoryreplicatie voor een mirror-cluster.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+Het SafeKit-cluster bevat een split-brain-checker. Die lost problemen met netwerkisolatie op zonder derde witness-server en zonder extra heartbeatnetwerk. Meer informatie over [heartbeat, failover en quorum in een cluster](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
 
+### Hoe bewaakt u een SafeKit mirror-cluster? {#safekit-mirror-cluster-monitoring}
 
-De **SafeKit webconsole** biedt een intuïtieve interface om hoge beschikbaarheid voor uw bedrijfskritische applicaties te orkestreren. In slechts een paar stappen kunt u een **SafeKit mirror-cluster** configureren om bedrijfscontinuïteit te garanderen:
+![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en actieve realtime replicatie](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
 
-  * **Failover van applicaties (tabblad Macro's):** Definieer de specifieke applicatiediensten die automatisch opnieuw moeten worden gestart in geval van een storing.
-  * **Heartbeatnetwerk(en):** Toegewezen communicatiepad(en) die door clusterknooppunten worden gebruikt om de status en beschikbaarheid van elkaar continu te controleren en failoverbeslissingen te synchroniseren.
-  * **Virtueel IP-beheer:** Stel het virtuele IP-adres (VIP) in voor een transparante herverbinding van de client na een failover.
-  * **Realtime replicatie:** Selecteer de kritieke mappen voor hostgebaseerde, synchrone replicatie op byteniveau.
-  * **Checkers:** controleer de status van de toepassing en activeer automatisch herstel als er een procesfout wordt gedetecteerd.
+De **SafeKit-webconsole** geeft één overzicht van uw infrastructuur voor hoge beschikbaarheid. Beheerders kunnen de **status** van het cluster bewaken en de gegevenssynchronisatie in realtime volgen.
 
+Voor een mirror-cluster met 2 nodes toont de console de rol van elke server:
 
-Het SafeKit cluster bevat een speciale split-brain-checker om netwerkisolatieproblemen op te lossen zonder dat er een derde 'witness'-machine of een extra 'heartbeat'-netwerk nodig is. Lees meer over ['heartbeat', 'failover' en 'quorum' in een cluster](/nl/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
+  * **PRIM (primair):** de actieve node. Deze voert de applicatie uit en beheert het virtuele IP-adres. Hij schrijft naar de lokale opslag en repliceert de gegevens in realtime naar de secundaire node.
+  * **SECOND (secundair):** de standby-node. Deze ontvangt de synchrone updates op byteniveau. Hij is klaar om direct over te nemen als de primaire node uitvalt.
+  * **ALONE:** het cluster draait op slechts één node (bijvoorbeeld tijdens onderhoud of na een storing). De redundantie is tijdelijk verloren.
+  * **Hersynchronisatie:** wanneer een uitgevallen node opnieuw start, is zijn status oranje terwijl de gegevens op de achtergrond worden gehersynchroniseerd. De applicatie blijft beschikbaar tijdens de terugkeer naar normaal.
 
-### Hoe kan ik een SafeKit mirror-cluster voor {{ .Get "app" }} monitoren? {#safekit-mirror-cluster-monitoring}
-
-
-![SafeKit Web Console: real-time monitoring van een mirror-cluster met 2 knooppunten voor {{ .Get "app" }} die de statussen PRIM en SECOND weergeeft met actieve datareplicatie.](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
-
-
-De **SafeKit beheerconsole** biedt een uniform overzicht van uw hoge beschikbaarheidsinfrastructuur. Hiermee kunnen beheerders de **operationele status** van het cluster controleren en de gegevenssynchronisatie in realtime volgen.
-
-Voor een mirror-cluster met 2 knooppunten geeft de console duidelijk de rollen van elke server weer:
-
-  * **PRIM (primair):** de actieve node die momenteel de toepassing uitvoert en het virtuele IP-adres beheert. Deze voert schrijfbewerkingen uit naar de lokale opslag en realtime-replicatie naar de secundaire node.
-  * **SECOND:** Het stand-byknooppunt ontvangt synchrone updates op byteniveau. Het is direct klaar om het over te nemen als het primaire knooppunt uitvalt.
-  * **ALONE status:** Geeft een visuele waarschuwing wanneer het cluster op één knooppunt draait (bijv. tijdens onderhoud of na een storing), wat aangeeft dat de redundantie tijdelijk verloren is gegaan.
-  * **Voortgang van de resynchronisatie:** Wanneer een defecte node herstelt, wordt de status oranje tijdens de achtergrondgegevensreïntegratie, zodat er geen downtime is tijdens de fase 'terug naar normaal'.
-
-
-Naast eenvoudige statuspictogrammen biedt de interface **failover-orkestratie met één klik**, zodat u de primaire rol handmatig kunt toewijzen voor gepland onderhoud, terwijl u de continue beschikbaarheid voor gebruikersactiviteiten waarborgt.
-
+Met de console kunt u ook **de primaire rol met één klik omschakelen**, voor gepland onderhoud. De applicatie blijft beschikbaar voor de gebruikers.

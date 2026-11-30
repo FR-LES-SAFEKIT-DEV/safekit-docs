@@ -8,7 +8,7 @@
 
 **适用于 {{ $app }} 的 SafeKit KVM 集群**
 
-## 适用于 {{ $app }} 的 SafeKit：无需 SAN 的双节点 KVM 集群 {#safekit-kvm-tco}
+## SafeKit：无需 SAN 的双节点 KVM 集群 {#safekit-kvm-tco}
 
 **适用于 {{ $app }} 的 SafeKit** 只需两台 Linux KVM 服务器即可实现高可用性。这是一种纯软件解决方案：无需共享存储或第三台服务器。这降低了总拥有成本（TCO）。
 
@@ -22,20 +22,101 @@ SafeKit 是一个轻量级软件层。它以传统虚拟化套件一小部分的
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-kvm/">⚡ KVM 高可用性集群快速安装指南 ></a>
 
-## 目录 {#toc}
+## SafeKit KVM 集群如何工作？ {#safekit-kvm-ha-how-it-works}
 
-  * [SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？](#safekit-kvm-ha-cluster)
-  * [SafeKit KVM 集群如何工作？](#safekit-kvm-ha-how-it-works)
-  * [SafeKit 高可用性的限制](#safekit-ha-limitations)
-  * [比较：适用于 {{ $app }} 的 SafeKit 与传统集群](#safekit-kvm-ha-comparison)
-  * [视频指南：配置 SafeKit KVM 集群](#videoguide-safekit-kvm-cluster)
-  * [🔍 SafeKit 高可用性导航中心](#hub)
+以下步骤描述一个 mirror 模块中的一个虚拟机。每个复制的虚拟机都在自己的 mirror 模块中运行（最多 32 个虚拟机）。每个模块的主服务器可以是 KVM 服务器 1，也可以是 KVM 服务器 2。
+
+### 1. 实时复制如何工作？ {#safekit-kvm-step1-replication}
+
+服务器 1（PRIM）运行虚拟机。SafeKit 实时复制虚拟机文件（虚拟硬盘和虚拟机配置）。只有文件中的更改才会通过网络发送。
+
+![SafeKit 集群中虚拟机文件的字节级复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+
+复制是[同步](/best-practises/synchronous-replication-vs-asynchronous-replication/)的。与异步复制不同，发生故障时不会丢失数据。
+
+只需在 SafeKit 中配置虚拟机文件夹。对磁盘组织没有任何前提要求。该文件夹可以位于系统盘上。
+
+### 2. 自动故障切换期间会发生什么？ {#safekit-kvm-step2-failover}
+
+服务器 1 发生故障时，服务器 2 接管。SafeKit 在服务器 2 上重启虚拟机。由于 SafeKit 已复制这些文件，KVM 在服务器 2 上找到的是最新的虚拟机文件。
+
+虚拟机在服务器 2 上运行，并更新其本地文件。这些更新不再复制到服务器 1。
+
+![SafeKit 集群中的虚拟机故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+
+故障切换时间等于故障检测时间（默认 30 秒）加上虚拟机重启时间。
+
+### 3. 故障后如何重新同步数据？ {#safekit-kvm-step3-failback}
+
+故障恢复是指在修复问题后重启服务器 1。SafeKit 自动重新同步虚拟机文件。
+
+![SafeKit 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+
+故障恢复不会停止虚拟机。虚拟机继续在服务器 2 上运行。
+
+### 4. 集群如何恢复正常运行？ {#safekit-kvm-step4-normal}
+
+重新同步后，虚拟机文件再次处于镜像模式，与步骤 1 相同。集群恢复到高可用性模式。虚拟机在服务器 2 上运行，SafeKit 将文件更新复制到服务器 1。
+
+![SafeKit 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+
+要让虚拟机再次在服务器 1 上运行，可以在合适的时间通过 Web 控制台手动切换。也可以配置自动切换。
+
+### 如何配置SafeKit KVM 集群？ {#safekit-mirror-cluster-configure}
+
+![SafeKit Web 控制台：配置双节点 KVM 集群，支持虚拟机复制和自动故障切换](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
+
+**SafeKit Web 控制台**让配置变得简单。只需几个步骤，即可搭建**SafeKit 集群**：
+
+  * 在 `VM_PATH` 中，输入虚拟机文件所在的复制文件夹的根路径（`/var/lib/libvirt/images`）。
+  * 在 `VM_NAME` 中，输入虚拟机的名称（`VM1`）。
+
+集群包含一个[处理网络隔离的脑裂检测器](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "有关心跳和防止脑裂的技术详情")。无需第三台见证服务器或额外的心跳网络。
+
+### 如何监控SafeKit KVM 集群？ {#safekit-mirror-cluster-monitoring}
+
+![SafeKit Web 控制台：监控双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+
+**SafeKit Web 控制台**实时显示集群状态和数据同步进度。
+
+对于双节点集群，控制台显示每台服务器的角色：
+
+  * **PRIM（主）：** 活动服务器。它运行虚拟机，将虚拟机文件写入本地磁盘，并实时复制到备用服务器。
+  * **SECOND（备）：** 待机服务器。它同步接收更新，并在主服务器发生故障时随时准备接管。
+  * **ALONE：** 集群仅在一台服务器上运行（例如维护期间或故障后）。冗余暂时丢失。
+  * **重新同步：** 故障服务器重启后，在后台重新同步数据期间，其状态显示为橙色。虚拟机保持可用。
+
+只需**单击一下**，即可将主角色移到另一台服务器，例如用于计划内维护。用户可以继续工作。
+
+如果复制多个虚拟机，控制台会为每个虚拟机显示一个 PRIM/SECOND 小组件。每个虚拟机独立进行故障切换，您可以在两台服务器之间分配负载。
+
+{{ $.Page.RenderString "{{%  insert-safekit-usage-zh-hans  %}}" }}
+
+## 比较：SafeKit 与传统集群 {#safekit-kvm-ha-comparison}
+
+| 功能 | SafeKit | 企业级解决方案（如 VMware） | 标准开源 KVM |
+|---|---|---|---|
+| 架构 | 无共享（无需 SAN） | 共享存储（SAN 或 vSAN） | 复杂（Ceph 或 DRBD） |
+| 高可用性 | 2 台服务器同步镜像 | 至少 3 台服务器（vSAN 见证） | 手动，或 3 台服务器仲裁 |
+| 复制 | 文件字节级 | 磁盘块级（vSAN） | 视情况而定（文件或块） |
+| 故障切换 | 自动 | 自动（vSphere HA） | 复杂脚本 |
+| TCO | 低（永久许可证） | 高（年度订阅） | 高运营成本（维护） |
+| 所需技能 | IT 通才 | 专门认证 | Linux 专家 |
+| 部署 | 不到 30 分钟 | 数小时到数天 | 数天的配置工作 |
+
+**总结：** SafeKit 无需 SAN，也无需第三台见证服务器。这是实现高可用性的最简单方法。与企业级解决方案或手动配置的开源解决方案相比，TCO 低得多。
+
+## 视频指南：配置 SafeKit KVM 集群 {#videoguide-safekit-kvm-cluster}
+
+KVM 集群的配置与 Hyper-V 集群的配置非常相似。下面的视频演示的是 Hyper-V。通过它，您可以清楚地了解如何使用 SafeKit 配置 KVM。
+
+{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-zh-hans  %}}" }}
 
 ## SafeKit 如何在没有 SAN 的情况下为 {{ $app }} 实现高可用性集群？ {#safekit-kvm-ha-cluster}
 
-### 适用于 {{ $app }} 的 SafeKit KVM 解决方案是什么？ {#safekit-kvm-ha-solution}
+### SafeKit KVM 解决方案是什么？ {#safekit-kvm-ha-solution}
 
-SafeKit 在任何品牌的两台服务器上为 {{ $app }} 提供高可用性。无需共享存储，也无需专门的集群技能。
+SafeKit 在任何品牌的两台服务器上提供高可用性。无需共享存储，也无需专门的集群技能。
 
 原理很简单：
 
@@ -75,7 +156,7 @@ SafeKit 只需最少的基础设施，且不降低可靠性。与 VMware 或复�
   * **运营成本（OPEX）：** 维护无需专门培训或外部顾问。
   * **CPU 数量：** 价格与 CPU 或核心数量无关。两台服务器的两个许可证即可保护多个 KVM 虚拟机。
 
-### 没有 SAN 或集群技能，能否为 {{ $app }} 搭建 KVM 集群？ {#kvm-cluster-without-clustering-skills}
+### 没有 SAN 或集群技能，能否搭建 KVM 集群？ {#kvm-cluster-without-clustering-skills}
 
 可以。[快速安装指南](/quick-install/safekit-quick-installation-guide-with-kvm/)介绍了如何搭建 KVM 集群。无需 SAN 或集群技能。SafeKit 提供即用型脚本，可在故障切换时复制和重启虚拟机。与传统虚拟化套件相比，此解决方案的部署和维护更简单。
 
@@ -91,93 +172,3 @@ SafeKit 可在 **Windows 和 Linux** 上运行。它为以下对象提供**同�
 SafeKit 还为 Web 服务器等无状态应用程序提供具有**负载均衡和故障切换**功能的 **farm 集群**。
 
 💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)
-
-## SafeKit KVM 集群如何工作？ {#safekit-kvm-ha-how-it-works}
-
-以下步骤描述一个 mirror 模块中的一个虚拟机。每个复制的虚拟机都在自己的 mirror 模块中运行（最多 32 个虚拟机）。每个模块的主服务器可以是 KVM 服务器 1，也可以是 KVM 服务器 2。
-
-### 1. 实时复制如何工作？ {#safekit-kvm-step1-replication}
-
-服务器 1（PRIM）运行虚拟机。SafeKit 实时复制虚拟机文件（虚拟硬盘和虚拟机配置）。只有文件中的更改才会通过网络发送。
-
-![适用于 {{ $app }} 的 SafeKit 集群中虚拟机文件的字节级复制](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
-
-复制是[同步](/best-practises/synchronous-replication-vs-asynchronous-replication/)的。与异步复制不同，发生故障时不会丢失数据。
-
-只需在 SafeKit 中配置虚拟机文件夹。对磁盘组织没有任何前提要求。该文件夹可以位于系统盘上。
-
-### 2. 自动故障切换期间会发生什么？ {#safekit-kvm-step2-failover}
-
-服务器 1 发生故障时，服务器 2 接管。SafeKit 在服务器 2 上重启虚拟机。由于 SafeKit 已复制这些文件，KVM 在服务器 2 上找到的是最新的虚拟机文件。
-
-虚拟机在服务器 2 上运行，并更新其本地文件。这些更新不再复制到服务器 1。
-
-![适用于 {{ $app }} 的 SafeKit 集群中的虚拟机故障切换](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
-
-故障切换时间等于故障检测时间（默认 30 秒）加上虚拟机重启时间。
-
-### 3. 故障后如何重新同步数据？ {#safekit-kvm-step3-failback}
-
-故障恢复是指在修复问题后重启服务器 1。SafeKit 自动重新同步虚拟机文件。
-
-![适用于 {{ $app }} 的 SafeKit 集群中的故障恢复](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-故障恢复不会停止虚拟机。虚拟机继续在服务器 2 上运行。
-
-### 4. 集群如何恢复正常运行？ {#safekit-kvm-step4-normal}
-
-重新同步后，虚拟机文件再次处于镜像模式，与步骤 1 相同。集群恢复到高可用性模式。虚拟机在服务器 2 上运行，SafeKit 将文件更新复制到服务器 1。
-
-![适用于 {{ $app }} 的 SafeKit 集群恢复正常运行](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
-
-要让虚拟机再次在服务器 1 上运行，可以在合适的时间通过 Web 控制台手动切换。也可以配置自动切换。
-
-### 如何配置适用于 {{ $app }} 的 SafeKit KVM 集群？ {#safekit-mirror-cluster-configure}
-
-![SafeKit Web 控制台：配置适用于 {{ $app }} 的双节点 KVM 集群，支持虚拟机复制和自动故障切换](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
-
-**SafeKit Web 控制台**让配置变得简单。只需几个步骤，即可搭建**适用于 {{ $app }} 的 SafeKit 集群**：
-
-  * 在 `VM_PATH` 中，输入虚拟机文件所在的复制文件夹的根路径（`/var/lib/libvirt/images`）。
-  * 在 `VM_NAME` 中，输入虚拟机的名称（`VM1`）。
-
-集群包含一个[处理网络隔离的脑裂检测器](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "有关心跳和防止脑裂的技术详情")。无需第三台见证服务器或额外的心跳网络。
-
-### 如何监控适用于 {{ $app }} 的 SafeKit KVM 集群？ {#safekit-mirror-cluster-monitoring}
-
-![SafeKit Web 控制台：监控适用于 {{ $app }} 的双节点 mirror 集群，显示 PRIM 和 SECOND 状态以及实时复制](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
-
-**SafeKit Web 控制台**实时显示集群状态和数据同步进度。
-
-对于双节点集群，控制台显示每台服务器的角色：
-
-  * **PRIM（主）：** 活动服务器。它运行虚拟机，将虚拟机文件写入本地磁盘，并实时复制到备用服务器。
-  * **SECOND（备）：** 待机服务器。它同步接收更新，并在主服务器发生故障时随时准备接管。
-  * **ALONE：** 集群仅在一台服务器上运行（例如维护期间或故障后）。冗余暂时丢失。
-  * **重新同步：** 故障服务器重启后，在后台重新同步数据期间，其状态显示为橙色。虚拟机保持可用。
-
-只需**单击一下**，即可将主角色移到另一台服务器，例如用于计划内维护。用户可以继续工作。
-
-如果复制多个虚拟机，控制台会为每个虚拟机显示一个 PRIM/SECOND 小组件。每个虚拟机独立进行故障切换，您可以在两台服务器之间分配负载。
-
-{{ $.Page.RenderString "{{%  insert-safekit-usage-zh-hans  %}}" }}
-
-## 比较：适用于 {{ $app }} 的 SafeKit 与传统集群 {#safekit-kvm-ha-comparison}
-
-| 功能 | 适用于 {{ $app }} 的 SafeKit | 企业级解决方案（如 VMware） | 标准开源 KVM |
-|---|---|---|---|
-| 架构 | 无共享（无需 SAN） | 共享存储（SAN 或 vSAN） | 复杂（Ceph 或 DRBD） |
-| 高可用性 | 2 台服务器同步镜像 | 至少 3 台服务器（vSAN 见证） | 手动，或 3 台服务器仲裁 |
-| 复制 | 文件字节级 | 磁盘块级（vSAN） | 视情况而定（文件或块） |
-| 故障切换 | 自动 | 自动（vSphere HA） | 复杂脚本 |
-| TCO | 低（永久许可证） | 高（年度订阅） | 高运营成本（维护） |
-| 所需技能 | IT 通才 | 专门认证 | Linux 专家 |
-| 部署 | 不到 30 分钟 | 数小时到数天 | 数天的配置工作 |
-
-**总结：** SafeKit 无需 SAN，也无需第三台见证服务器。这是为 {{ $app }} 实现高可用性的最简单方法。与企业级解决方案或手动配置的开源解决方案相比，TCO 低得多。
-
-## 视频指南：配置 SafeKit KVM 集群 {#videoguide-safekit-kvm-cluster}
-
-KVM 集群的配置与 Hyper-V 集群的配置非常相似。下面的视频演示的是 Hyper-V。通过它，您可以清楚地了解如何使用 SafeKit 配置 KVM。
-
-{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-zh-hans  %}}" }}

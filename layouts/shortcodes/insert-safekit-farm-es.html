@@ -1,66 +1,55 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.14 | Translation LLM | 15 expressions */}}
-{{/* Shortcode: insert-safekit-farm-en — 8 instances in 8 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-farm-es — 8 instances in 8 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "sus aplicaciones críticas" -}}
 
+## ¿Cómo funciona el clúster <span class="notranslate farm-term" translate="no">farm</span> de SafeKit para {{ $app }}? {#safekit-farm-cluster}
 
+### Dirección IP virtual en un clúster <span class="notranslate farm-term" translate="no">farm</span> {#virtual-ip-address-farm}
 
-## ¿Cómo funciona el clúster SafeKit en modo <span class="notranslate farm-term" translate="no">farm</span> con {{ .Get "app" }} ? {#safekit-farm-cluster}
+![Balanceo de carga de red y failover para {{ $app }} en un clúster farm de SafeKit](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
 
-### Dirección IP virtual en un clúster en modo <span class="notranslate farm-term" translate="no">farm</span> {#virtual-ip-address-farm}
+En esta figura, la aplicación se ejecuta en 3 servidores. Un clúster <span class="notranslate farm-term" translate="no">farm</span> puede tener 2 o más servidores. Los usuarios se conectan a una dirección IP virtual.
 
+La [dirección IP virtual](/best-practises/how-a-virtual-ip-address-works/) se configura localmente en cada servidor del clúster <span class="notranslate farm-term" translate="no">farm</span>. Todos los servidores reciben el tráfico entrante hacia la dirección IP virtual. Un filtro de red, en el kernel de cada servidor, reparte el tráfico entre los servidores.
 
-![Cómo el clúster SafeKit implementa el balanceo de carga y la conmutación por error de la red {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+SafeKit detecta los fallos de hardware y de software. Después de un fallo, reconfigura los filtros de red. SafeKit también proporciona checkers de aplicación y scripts de recuperación que puede configurar.
 
+### Balanceo de carga en un filtro de red {#network-load-balancing}
 
-En la figura anterior, la aplicación {{ .Get "app" }} se está ejecutando en los 3 servidores (3 es un ejemplo, pueden ser 2 o más). Los usuarios están conectados a una dirección IP virtual.
+El algoritmo de balanceo de carga del filtro de red usa la identidad de los paquetes del cliente: la dirección IP del cliente y el puerto TCP del cliente. Para cada paquete, solo un filtro, en un solo servidor, acepta el paquete. Los filtros de los demás servidores lo rechazan.
 
-La [dirección IP virtual](/es/best-practises/how-a-virtual-ip-address-works/) se configura localmente en cada servidor del clúster en modo <span class="notranslate farm-term" translate="no">farm</span>.  
-El tráfico de entrada a la dirección IP virtual es recibido por todos los servidores y dividido entre ellos por un filtro de red dentro del núcleo de cada servidor.
+Cuando un servidor acepta un paquete, solo se usan la CPU y la memoria de este servidor para responder a la solicitud del cliente. El servidor envía sus respuestas directamente al cliente.
 
-SafeKit detecta fallos de hardware y software, reconfigura los filtros de red en caso de fallo y ofrece verificadores de aplicaciones y scripts de recuperación configurables.
+Si un servidor falla, el protocolo de heartbeat <span class="notranslate farm-term" translate="no">farm</span> reconfigura los filtros. El tráfico se reparte entonces entre los servidores restantes.
 
-### Equilibrio de carga en un filtro de red {#network-load-balancing}
+### Aplicaciones con estado o sin estado {#stateful-stateless}
 
-El algoritmo de equilibrio de carga de la red dentro del filtro de red se basa en la identidad de los paquetes del cliente (dirección IP del cliente, puerto TCP del cliente). Dependiendo de la identidad de la entrada del paquete del cliente, solo un filtro en un servidor acepta el paquete; los otros filtros en otros servidores lo rechazan.
+Una aplicación **con estado** usa afinidad de sesión: el contexto de un cliente se almacena en un servidor. Por eso, el cliente debe conectarse al mismo servidor en todas sus sesiones TCP. En este caso, la regla de balanceo de carga se basa en la dirección IP del cliente. Un mismo cliente se conecta siempre al mismo servidor, y los distintos clientes se reparten entre los servidores de la <span class="notranslate farm-term" translate="no">farm</span>.
 
-Una vez que un paquete es aceptado por el filtro en un servidor, solo la CPU y la memoria de este servidor son utilizadas por la {{ .Get "app" }} que responde a la solicitud del cliente. Los mensajes de salida se envían directamente desde el servidor de aplicaciones al cliente.
+Una aplicación **sin estado** no usa afinidad de sesión: no se almacena ningún contexto en un servidor entre dos sesiones. Por eso, un cliente puede conectarse a distintos servidores de la <span class="notranslate farm-term" translate="no">farm</span> en distintas sesiones TCP. En este caso, la regla de balanceo de carga se basa en la sesión TCP del cliente. Esta regla ofrece el mejor reparto de las sesiones entre los servidores, pero el servicio TCP no debe necesitar afinidad de sesión.
 
-Si un servidor falla, el protocolo de latido <span class="notranslate farm-term" translate="no">farm</span> reconfigura los filtros en el clúster de equilibrio de carga de red para reequilibrar el tráfico en los servidores disponibles restantes.
+### ¿Cómo configurar un clúster <span class="notranslate farm-term" translate="no">farm</span> de SafeKit? {#safekit-farm-cluster-configuration}
 
-### Aplicaciones con o sin estado {#stateful-stateless}
+![Consola web de SafeKit: configuración de un clúster farm, con balanceo de carga de red y dirección IP virtual](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-Con una aplicación {{ .Get "app" }} con estado, existe afinidad de sesión. El mismo cliente debe estar conectado al mismo servidor en múltiples sesiones TCP para recuperar su contexto en el servidor. En este caso, la regla de equilibrio de carga SafeKit se configura en la dirección IP del cliente. Por lo tanto, el mismo cliente siempre está conectado al mismo servidor en múltiples sesiones TCP. Y los diferentes clientes se distribuyen entre diferentes servidores en el <span class="notranslate farm-term" translate="no">farm</span>.
+Un **clúster <span class="notranslate farm-term" translate="no">farm</span> de SafeKit** proporciona alta disponibilidad y escalabilidad de los servicios. Todos los nodos reciben el tráfico entrante al mismo tiempo. Usted configura:
 
-Con una {{ .Get "app" }} sin estado, no hay afinidad de sesión. El mismo cliente puede conectarse a diferentes servidores en la <span class="notranslate farm-term" translate="no">farm</span> en múltiples sesiones TCP. No hay ningún contexto almacenado localmente en un servidor de una sesión a otra. En este caso, la regla de equilibrio de carga SafeKit se configura en la identidad de la sesión del cliente TCP. Esta configuración es la mejor para distribuir sesiones entre servidores, pero requiere un servicio TCP sin afinidad de sesión.
+  * **Servicios con balanceo de carga (pestaña Macros):** los servicios de la aplicación (por ejemplo Apache, IIS o Nginx) que se ejecutan en todos los nodos.
+  * **Redes de heartbeat:** detectan cuándo un nodo sale de la <span class="notranslate farm-term" translate="no">farm</span>. La carga se reparte de nuevo inmediatamente.
+  * **Dirección IP virtual (VIP <span class="notranslate farm-term" translate="no">Farm</span>):** a diferencia de un clúster mirror, la VIP <span class="notranslate farm-term" translate="no">Farm</span> la comparten todos los nodos. Un algoritmo de filtrado en el kernel reparte el tráfico de red.
+  * **Reglas de balanceo de carga:** la regla de reparto del tráfico, basada en la dirección IP de origen o en el puerto.
+  * **Checkers:** supervisan la aplicación y la reinician automáticamente si falla un proceso.
 
-### ¿Cómo configurar un clúster SafeKit en modo <span class="notranslate farm-term" translate="no">farm</span> para {{ .Get "app" }} ? {#safekit-farm-cluster-configuration}
+### ¿Cómo supervisar un clúster <span class="notranslate farm-term" translate="no">farm</span> de SafeKit? {#safekit-farm-cluster-monitoring}
 
+![Consola web de SafeKit: supervisión de un clúster farm de 2 nodos, con los dos nodos en estado UP y el balanceo de carga activo](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
-![Consola web SafeKit: configuración del clúster para el equilibrio de carga de la red {{ .Get "app" }} y la gestión de la IP virtual.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+En un clúster <span class="notranslate farm-term" translate="no">farm</span>, todos los nodos están activos (**activo-activo**) y comparten la carga. En este ejemplo, el clúster tiene 2 nodos:
 
+  * **Estado UP (50 % en cada nodo):** en una <span class="notranslate farm-term" translate="no">farm</span> en buen estado, los dos nodos están UP (50 %). Ambos reciben y procesan las solicitudes de los clientes a través de la dirección IP virtual compartida.
+  * **Reequilibrio automático:** si un nodo falla, la consola muestra el otro nodo con el 100 % del tráfico. No hay retraso de failover, porque el otro nodo ya está activo. Solo la detección del fallo tarda unos segundos.
+  * **Reincorporación de un nodo:** cuando un nodo reparado se reinicia, pasa de STOP a UP. Después recibe automáticamente su parte de la carga. No se necesita ninguna acción del administrador.
+  * **Sin sincronización de datos:** un clúster <span class="notranslate farm-term" translate="no">farm</span> no tiene estado naranja de resincronización. Los nodos no tienen estado, o comparten una base de datos back-end. Puede proteger esta base de datos por separado con un clúster mirror.
 
-El **clúster SafeKit en modo <span class="notranslate farm-term" translate="no">farm</span>** está diseñado para ofrecer alta disponibilidad y escalabilidad de los servicios. La configuración se centra en distribuir el tráfico entrante entre ambos nodos simultáneamente:
-
-  * **Servicios con balanceo de carga (pestaña Macros):** Defina los servicios de aplicación específicos (por ejemplo, Apache, IIS, Nginx) que se mantendrán activos en todos los nodos.
-  * **Red(es) de latidos:** ruta(s) de comunicación utilizada(s) para detectar si un nodo ha abandonado la <span class="notranslate farm-term" translate="no">farm</span>, lo que desencadena una redistribución inmediata de la carga.
-  * **IP virtual (VIP <span class="notranslate farm-term" translate="no">Farm</span>):** a diferencia de un clúster mirror, el VIP <span class="notranslate farm-term" translate="no">Farm</span> se comparte entre los nodos mediante un algoritmo de filtrado del kernel para distribuir el tráfico de red.
-  * **Reglas de equilibrio de carga:** defina la política de distribución del tráfico en función de la dirección IP o el puerto de origen.
-  * **Checkers:** supervise el estado de la aplicación y active el reinicio automático si se detecta un error en un proceso.
-
-
-### ¿Cómo supervisar un clúster SafeKit en modo <span class="notranslate farm-term" translate="no">farm</span> para {{ .Get "app" }} ? {#safekit-farm-cluster-monitoring}
-
-
-![Consola SafeKit: Supervisión de un clúster en modo granja de dos nodos que muestra ambos nodos {{ .Get "app" }} en estado UP con equilibrio de carga activo.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-La supervisión de un clúster en modo <span class="notranslate farm-term" translate="no">farm</span> proporciona visibilidad sobre la naturaleza **activa-activa** de la infraestructura, donde todos los nodos contribuyen al rendimiento de la aplicación (mostrando 2 nodos en este ejemplo):
-
-  * **Estado UP (50 % en 2 nodos):** en una <span class="notranslate farm-term" translate="no">farm</span> saludable, ambos nodos están en estado " UP " (50 %), lo que significa que ambos están recibiendo y procesando activamente las solicitudes de los clientes a través de la IP virtual compartida.
-  * **Reequilibrio automático:** si un nodo falla, la consola muestra visualmente que el nodo restante toma el 100 % del tráfico. No hay retraso de "conmutación por error", ya que el nodo superviviente ya está activo (aparte de un tiempo de detección de unos pocos segundos).
-  * **Inserción de nodo:** cuando se reinicia un nodo reparado, pasa de " STOP " a " UP " y comienza automáticamente a recibir su parte de la carga sin intervención del administrador.
-  * **Sin sincronización de datos:** Tenga en cuenta que en un clúster en modo <span class="notranslate farm-term" translate="no">farm</span>, no existe el estado de resincronización "Naranja", ya que se espera que los nodos no tengan estado o compartan una base de datos de backend (que puede protegerse por separado en un clúster mirror).
-
-
-Más allá de los simples iconos de estado, la interfaz proporciona la gestión de nodos con un solo clic, lo que le permite detener o iniciar manualmente un nodo para el mantenimiento planificado, mientras que la IP virtual compartida redistribuye automáticamente el tráfico sin interrumpir la actividad del usuario.
+La consola también permite detener o iniciar un nodo con un clic, para un mantenimiento planificado. La dirección IP virtual compartida redistribuye entonces el tráfico, y los usuarios no sufren interrupciones.

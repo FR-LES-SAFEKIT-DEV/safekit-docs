@@ -8,7 +8,7 @@
 
 **SafeKit KVM-cluster voor {{ $app }}**
 
-## SafeKit voor {{ $app }}: KVM-cluster met 2 nodes zonder SAN {#safekit-kvm-tco}
+## SafeKit: KVM-cluster met 2 nodes zonder SAN {#safekit-kvm-tco}
 
 **SafeKit voor {{ $app }}** biedt hoge beschikbaarheid met twee Linux KVM-servers. Het is een oplossing die alleen uit software bestaat: u hebt geen gedeelde opslag en geen derde server nodig. Dit verlaagt de totale eigendomskosten (TCO).
 
@@ -22,20 +22,101 @@ SafeKit is een lichte softwarelaag. Het biedt hoge beschikbaarheid op ondernemin
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-kvm/">⚡ Snelle installatiehandleiding voor een KVM HA-cluster ></a>
 
-## Inhoudsopgave {#toc}
+## Hoe werkt het SafeKit KVM-cluster? {#safekit-kvm-ha-how-it-works}
 
-  * [Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor {{ $app }} zonder SAN?](#safekit-kvm-ha-cluster)
-  * [Hoe werkt het SafeKit KVM-cluster?](#safekit-kvm-ha-how-it-works)
-  * [Beperkingen van SafeKit hoge beschikbaarheid](#safekit-ha-limitations)
-  * [Vergelijking: SafeKit voor {{ $app }} en traditionele clustering](#safekit-kvm-ha-comparison)
-  * [Videohandleiding: een SafeKit KVM-cluster configureren](#videoguide-safekit-kvm-cluster)
-  * [🔍 SafeKit-navigatiehub voor hoge beschikbaarheid](#hub)
+De onderstaande stappen beschrijven één VM in één mirror-module. Elke gerepliceerde VM draait in een eigen mirror-module (tot 32 VM's). De primaire server van elke module kan KVM-server 1 of KVM-server 2 zijn.
+
+### 1. Hoe werkt realtime replicatie? {#safekit-kvm-step1-replication}
+
+Server 1 (PRIM) voert de VM uit. SafeKit repliceert de VM-bestanden (virtuele harde schijf en VM-configuratie) in realtime. Alleen de wijzigingen in de bestanden worden over het netwerk verzonden.
+
+![Replicatie op byteniveau van de VM-bestanden in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+
+De replicatie is [synchroon](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders dan bij asynchrone replicatie gaan er bij een storing geen gegevens verloren.
+
+U hoeft alleen de VM-map in SafeKit te configureren. Er zijn geen vereisten voor de indeling van de schijven. De map kan op de systeemschijf staan.
+
+### 2. Wat gebeurt er bij een automatische failover? {#safekit-kvm-step2-failover}
+
+Als server 1 uitvalt, neemt server 2 het over. SafeKit herstart de VM op server 2. KVM vindt op server 2 actuele VM-bestanden, omdat SafeKit ze heeft gerepliceerd.
+
+De VM draait op server 2 en werkt zijn lokale bestanden bij. Deze updates worden niet meer naar server 1 gerepliceerd.
+
+![Failover van de VM in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+
+De failovertijd is de tijd voor storingsdetectie (standaard 30 seconden) plus de herstarttijd van de VM.
+
+### 3. Hoe worden de gegevens na een storing opnieuw gesynchroniseerd? {#safekit-kvm-step3-failback}
+
+Failback betekent dat u server 1 herstart nadat u het probleem hebt opgelost. SafeKit synchroniseert de VM-bestanden automatisch opnieuw.
+
+![Failback in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+
+De failback stopt de VM niet. De VM blijft op server 2 draaien.
+
+### 4. Hoe keert het cluster terug naar de normale werking? {#safekit-kvm-step4-normal}
+
+Na de hersynchronisatie staan de VM-bestanden weer in mirror-modus, zoals in stap 1. Het cluster is weer in de modus voor hoge beschikbaarheid. De VM draait op server 2, en SafeKit repliceert de bestandsupdates naar server 1.
+
+![Terugkeer naar de normale werking in een SafeKit-cluster](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+
+Om de VM weer op server 1 uit te voeren, kunt u hem op een geschikt moment handmatig omschakelen in de webconsole. U kunt ook een automatische omschakeling configureren.
+
+### Hoe configureert u een SafeKit KVM-cluster? {#safekit-mirror-cluster-configure}
+
+![SafeKit-webconsole: configuratie van een KVM-cluster met 2 nodes, met VM-replicatie en automatische failover](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
+
+De **SafeKit-webconsole** maakt de configuratie eenvoudig. In een paar stappen zet u een **SafeKit-cluster** op:
+
+  * Voer in `VM_PATH` het hoofdpad in van de gerepliceerde map waar de VM-bestanden staan (`/var/lib/libvirt/images`).
+  * Voer in `VM_NAME` de naam van de VM in (`VM1`).
+
+Het cluster bevat een [split-brain-checker die netwerkisolatie afhandelt](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Technische details over heartbeat en het voorkomen van split-brain"). U hebt geen derde witness-server of extra heartbeat-netwerk nodig.
+
+### Hoe bewaakt u een SafeKit KVM-cluster? {#safekit-mirror-cluster-monitoring}
+
+![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes, met de statussen PRIM en SECOND en realtime replicatie](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+
+De **SafeKit-webconsole** toont in realtime de status van het cluster en de voortgang van de gegevenssynchronisatie.
+
+Voor een cluster met 2 nodes toont de console de rol van elke server:
+
+  * **PRIM (primair):** de actieve server. Deze voert de VM uit, schrijft de VM-bestanden op zijn lokale schijf en repliceert ze in realtime naar de secundaire server.
+  * **SECOND (secundair):** de standby-server. Deze ontvangt de updates synchroon en is klaar om het over te nemen als de primaire server uitvalt.
+  * **ALONE:** het cluster draait op slechts één server (bijvoorbeeld tijdens onderhoud of na een storing). De redundantie is tijdelijk verloren.
+  * **Hersynchronisatie:** als een uitgevallen server herstart, is zijn status oranje terwijl de gegevens op de achtergrond opnieuw worden gesynchroniseerd. De VM blijft beschikbaar.
+
+Met **één klik** kunt u de primaire rol ook naar de andere server verplaatsen, bijvoorbeeld voor gepland onderhoud. Gebruikers kunnen blijven werken.
+
+Als u meerdere VM's repliceert, toont de console voor elke VM een PRIM/SECOND-widget. Elke VM voert onafhankelijk een failover uit, en u kunt de belasting over de twee servers verdelen.
+
+{{ $.Page.RenderString "{{%  insert-safekit-usage-nl  %}}" }}
+
+## Vergelijking: SafeKit en traditionele clustering {#safekit-kvm-ha-comparison}
+
+| Kenmerk | SafeKit | Enterprise-oplossing (bijv. VMware) | Standaard open-source KVM |
+|---|---|---|---|
+| Architectuur | Shared-nothing (geen SAN) | Gedeelde opslag (SAN of vSAN) | Complex (Ceph of DRBD) |
+| Hoge beschikbaarheid | Synchrone spiegel op 2 servers | Minimaal 3 servers (vSAN-witness) | Handmatig, of quorum met 3 servers |
+| Replicatie | Op byteniveau, op bestanden | Op blokniveau, op schijven (vSAN) | Wisselend (bestand of blok) |
+| Failover | Automatisch | Automatisch (vSphere HA) | Complexe scripts |
+| TCO | Laag (eeuwigdurende licentie) | Hoog (jaarlijkse abonnementen) | Hoge OPEX (onderhoud) |
+| Benodigde kennis | IT-generalist | Specifieke certificering | Linux-expert |
+| Implementatie | Minder dan 30 minuten | Uren tot dagen | Meerdere dagen configuratie |
+
+**Samengevat:** SafeKit heeft geen SAN en geen derde witness-server nodig. Het is de eenvoudigste manier om hoge beschikbaarheid te krijgen. De TCO is veel lager dan bij enterprise-oplossingen of handmatige open-sourceoplossingen.
+
+## Videohandleiding: een SafeKit KVM-cluster configureren {#videoguide-safekit-kvm-cluster}
+
+De configuratie van een KVM-cluster lijkt sterk op die van een Hyper-V-cluster. De video hieronder toont Hyper-V. U krijgt een duidelijk beeld van hoe u KVM met SafeKit configureert.
+
+{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-nl  %}}" }}
 
 ## Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor {{ $app }} zonder SAN? {#safekit-kvm-ha-cluster}
 
-### Wat is de SafeKit KVM-oplossing voor {{ $app }}? {#safekit-kvm-ha-solution}
+### Wat is de SafeKit KVM-oplossing? {#safekit-kvm-ha-solution}
 
-SafeKit biedt hoge beschikbaarheid voor {{ $app }} op twee servers van elk merk. U hebt geen gedeelde opslag of specifieke clusteringkennis nodig.
+SafeKit biedt hoge beschikbaarheid op twee servers van elk merk. U hebt geen gedeelde opslag of specifieke clusteringkennis nodig.
 
 Het principe is eenvoudig:
 
@@ -75,7 +156,7 @@ SafeKit heeft een minimale infrastructuur nodig, zonder de betrouwbaarheid te ve
   * **Operationele kosten (OPEX):** u hebt geen specifieke training of externe consultants nodig voor het onderhoud.
   * **Aantal CPU's:** de prijs hangt niet af van het aantal CPU's of cores. Twee licenties voor twee servers beschermen meerdere KVM-VM's.
 
-### Kan ik een KVM-cluster voor {{ $app }} opzetten zonder SAN- of clusteringkennis? {#kvm-cluster-without-clustering-skills}
+### Kan ik een KVM-cluster opzetten zonder SAN- of clusteringkennis? {#kvm-cluster-without-clustering-skills}
 
 Ja. De [snelle installatiehandleiding](/quick-install/safekit-quick-installation-guide-with-kvm/) legt uit hoe u een KVM-cluster opzet. U hebt geen SAN- of clusteringkennis nodig. SafeKit levert kant-en-klare scripts die de VM's bij een failover repliceren en herstarten. Deze oplossing is eenvoudiger te implementeren en te onderhouden dan traditionele virtualisatiesuites.
 
@@ -91,93 +172,3 @@ SafeKit werkt **op Windows en Linux**. Het biedt **synchrone realtime replicatie
 SafeKit biedt ook **farm-clusters** met **load balancing en failover** voor stateless applicaties, zoals webservers.
 
 💡 [Bekijk de volledige lijst met SafeKit-oplossingen voor hoge beschikbaarheid](/solutions/)
-
-## Hoe werkt het SafeKit KVM-cluster? {#safekit-kvm-ha-how-it-works}
-
-De onderstaande stappen beschrijven één VM in één mirror-module. Elke gerepliceerde VM draait in een eigen mirror-module (tot 32 VM's). De primaire server van elke module kan KVM-server 1 of KVM-server 2 zijn.
-
-### 1. Hoe werkt realtime replicatie? {#safekit-kvm-step1-replication}
-
-Server 1 (PRIM) voert de VM uit. SafeKit repliceert de VM-bestanden (virtuele harde schijf en VM-configuratie) in realtime. Alleen de wijzigingen in de bestanden worden over het netwerk verzonden.
-
-![Replicatie op byteniveau van de VM-bestanden in een SafeKit-cluster voor {{ $app }}](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
-
-De replicatie is [synchroon](/best-practises/synchronous-replication-vs-asynchronous-replication/). Anders dan bij asynchrone replicatie gaan er bij een storing geen gegevens verloren.
-
-U hoeft alleen de VM-map in SafeKit te configureren. Er zijn geen vereisten voor de indeling van de schijven. De map kan op de systeemschijf staan.
-
-### 2. Wat gebeurt er bij een automatische failover? {#safekit-kvm-step2-failover}
-
-Als server 1 uitvalt, neemt server 2 het over. SafeKit herstart de VM op server 2. KVM vindt op server 2 actuele VM-bestanden, omdat SafeKit ze heeft gerepliceerd.
-
-De VM draait op server 2 en werkt zijn lokale bestanden bij. Deze updates worden niet meer naar server 1 gerepliceerd.
-
-![Failover van de VM in een SafeKit-cluster voor {{ $app }}](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
-
-De failovertijd is de tijd voor storingsdetectie (standaard 30 seconden) plus de herstarttijd van de VM.
-
-### 3. Hoe worden de gegevens na een storing opnieuw gesynchroniseerd? {#safekit-kvm-step3-failback}
-
-Failback betekent dat u server 1 herstart nadat u het probleem hebt opgelost. SafeKit synchroniseert de VM-bestanden automatisch opnieuw.
-
-![Failback in een SafeKit-cluster voor {{ $app }}](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-De failback stopt de VM niet. De VM blijft op server 2 draaien.
-
-### 4. Hoe keert het cluster terug naar de normale werking? {#safekit-kvm-step4-normal}
-
-Na de hersynchronisatie staan de VM-bestanden weer in mirror-modus, zoals in stap 1. Het cluster is weer in de modus voor hoge beschikbaarheid. De VM draait op server 2, en SafeKit repliceert de bestandsupdates naar server 1.
-
-![Terugkeer naar de normale werking in een SafeKit-cluster voor {{ $app }}](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
-
-Om de VM weer op server 1 uit te voeren, kunt u hem op een geschikt moment handmatig omschakelen in de webconsole. U kunt ook een automatische omschakeling configureren.
-
-### Hoe configureert u een SafeKit KVM-cluster voor {{ $app }}? {#safekit-mirror-cluster-configure}
-
-![SafeKit-webconsole: configuratie van een KVM-cluster met 2 nodes voor {{ $app }}, met VM-replicatie en automatische failover](/wp-content/uploads/2024/03/21-module-kvm-edit-config-1.png "w:694")
-
-De **SafeKit-webconsole** maakt de configuratie eenvoudig. In een paar stappen zet u een **SafeKit-cluster voor {{ $app }}** op:
-
-  * Voer in `VM_PATH` het hoofdpad in van de gerepliceerde map waar de VM-bestanden staan (`/var/lib/libvirt/images`).
-  * Voer in `VM_NAME` de naam van de VM in (`VM1`).
-
-Het cluster bevat een [split-brain-checker die netwerkisolatie afhandelt](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "Technische details over heartbeat en het voorkomen van split-brain"). U hebt geen derde witness-server of extra heartbeat-netwerk nodig.
-
-### Hoe bewaakt u een SafeKit KVM-cluster voor {{ $app }}? {#safekit-mirror-cluster-monitoring}
-
-![SafeKit-webconsole: bewaking van een mirror-cluster met 2 nodes voor {{ $app }}, met de statussen PRIM en SECOND en realtime replicatie](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
-
-De **SafeKit-webconsole** toont in realtime de status van het cluster en de voortgang van de gegevenssynchronisatie.
-
-Voor een cluster met 2 nodes toont de console de rol van elke server:
-
-  * **PRIM (primair):** de actieve server. Deze voert de VM uit, schrijft de VM-bestanden op zijn lokale schijf en repliceert ze in realtime naar de secundaire server.
-  * **SECOND (secundair):** de standby-server. Deze ontvangt de updates synchroon en is klaar om het over te nemen als de primaire server uitvalt.
-  * **ALONE:** het cluster draait op slechts één server (bijvoorbeeld tijdens onderhoud of na een storing). De redundantie is tijdelijk verloren.
-  * **Hersynchronisatie:** als een uitgevallen server herstart, is zijn status oranje terwijl de gegevens op de achtergrond opnieuw worden gesynchroniseerd. De VM blijft beschikbaar.
-
-Met **één klik** kunt u de primaire rol ook naar de andere server verplaatsen, bijvoorbeeld voor gepland onderhoud. Gebruikers kunnen blijven werken.
-
-Als u meerdere VM's repliceert, toont de console voor elke VM een PRIM/SECOND-widget. Elke VM voert onafhankelijk een failover uit, en u kunt de belasting over de twee servers verdelen.
-
-{{ $.Page.RenderString "{{%  insert-safekit-usage-nl  %}}" }}
-
-## Vergelijking: SafeKit voor {{ $app }} en traditionele clustering {#safekit-kvm-ha-comparison}
-
-| Kenmerk | SafeKit voor {{ $app }} | Enterprise-oplossing (bijv. VMware) | Standaard open-source KVM |
-|---|---|---|---|
-| Architectuur | Shared-nothing (geen SAN) | Gedeelde opslag (SAN of vSAN) | Complex (Ceph of DRBD) |
-| Hoge beschikbaarheid | Synchrone spiegel op 2 servers | Minimaal 3 servers (vSAN-witness) | Handmatig, of quorum met 3 servers |
-| Replicatie | Op byteniveau, op bestanden | Op blokniveau, op schijven (vSAN) | Wisselend (bestand of blok) |
-| Failover | Automatisch | Automatisch (vSphere HA) | Complexe scripts |
-| TCO | Laag (eeuwigdurende licentie) | Hoog (jaarlijkse abonnementen) | Hoge OPEX (onderhoud) |
-| Benodigde kennis | IT-generalist | Specifieke certificering | Linux-expert |
-| Implementatie | Minder dan 30 minuten | Uren tot dagen | Meerdere dagen configuratie |
-
-**Samengevat:** SafeKit heeft geen SAN en geen derde witness-server nodig. Het is de eenvoudigste manier om hoge beschikbaarheid voor {{ $app }} te krijgen. De TCO is veel lager dan bij enterprise-oplossingen of handmatige open-sourceoplossingen.
-
-## Videohandleiding: een SafeKit KVM-cluster configureren {#videoguide-safekit-kvm-cluster}
-
-De configuratie van een KVM-cluster lijkt sterk op die van een Hyper-V-cluster. De video hieronder toont Hyper-V. U krijgt een duidelijk beeld van hoe u KVM met SafeKit configureert.
-
-{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-nl  %}}" }}

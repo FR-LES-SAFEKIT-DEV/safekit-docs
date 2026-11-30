@@ -7,11 +7,11 @@
 
 **适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB 集群**
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：适用于 {{ $app }} 的软件负载均衡和自动故障切换 {#safekit-farm-cluster-overview}
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：软件负载均衡和自动故障切换 {#safekit-farm-cluster-overview}
 
 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为 {{ $app }} 提供网络负载均衡（NLB）和自动故障切换。这是一种纯软件解决方案：SafeKit 直接在应用服务器上运行。无需硬件负载均衡器、代理服务器或组播配置。
 
-### 适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群有哪些优势？ {#safekit-farm-cluster-advantages}
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群有哪些优势？ {#safekit-farm-cluster-advantages}
 
   * **一体化软件：** 在一个产品中提供虚拟 IP、负载均衡、自动故障切换和自动故障恢复。
   * **无需专用硬件：** 适用于 Windows 和 Linux 的软件解决方案取代昂贵的硬件负载均衡器。系统管理员即可管理，无需网络工程师。
@@ -19,68 +19,11 @@ SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为
   * **<span class="notranslate farm-term" translate="no">Farm</span> 集群与镜像集群结合：** 可以将用于前端服务器的 <span class="notranslate farm-term" translate="no">farm</span> 集群（负载均衡）与用于后端服务器的镜像集群（同步复制）结合使用。
   * **面向软件厂商的高可用性（OEM）：** 厂商可以将 SafeKit 嵌入其应用中，交付支持集群的纯软件产品，无需额外基础设施。
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ 快速安装指南：适用于 {{ $app }} 的 <span class="notranslate farm-term" translate="no">farm</span> 集群 ></a>
-
-## 目录 {#toc}
-
-  * [SafeKit 如何为 {{ $app }} 实现网络负载均衡？](#safekit-farm-ha-cluster)
-  * [适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群如何工作？](#safekit-farm-cluster)
-  * [比较：适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与硬件负载均衡器](#safekit-farm-ha-comparison)
-  * [视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群](#videoguide-safekit-farm-cluster)
-  * [🔍 SafeKit 高可用性导航中心](#hub)
-
-## SafeKit 如何为 {{ $app }} 实现网络负载均衡？ {#safekit-farm-ha-cluster}
-
-### 什么是适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 解决方案？ {#safekit-farm-nlb-solution}
-
-SafeKit 在两台或更多服务器上为 {{ $app }} 提供网络负载均衡和高可用性。无需硬件负载均衡器，也无需专门的网络技能。
-
-您需要定义：
-
-  * 带有负载均衡规则的虚拟 IP 地址，
-  * 应用服务的名称，
-  * 监控应用程序的检测器。
-
-然后，SafeKit 提供**网络负载均衡**和**自动故障切换**。服务可以扩展并保持可用。
-
-### 与硬件解决方案相比，SafeKit 如何简化负载均衡？ {#software-load-balancing-vs-hardware}
-
-SafeKit 用**纯软件解决方案**取代负载均衡硬件。无需专用设备：SafeKit 直接在您的 **Windows 或 Linux** 应用服务器上运行。
-
-软件厂商还可以提供 **OEM 高可用性**：将 **SafeKit** 集成到其应用中，交付内置负载均衡和故障切换的**支持集群的纯软件解决方案**。
-
-### 软件负载均衡为 {{ $app }} 带来哪些优势？ {#software-load-balancing-benefits}
-
-SafeKit 用软件取代昂贵的硬件。优势如下：
-
-  * **高性能：** SafeKit 在操作系统内核中管理流量和虚拟 IP（VIP）。无需额外的网络设备。
-  * **操作简单：** 系统管理员通过一个 Web 控制台管理集群，无需网络认证。
-  * **更低的 TCO：** 无需购买或维护硬件负载均衡器。这降低了投资（CAPEX）和维护成本。
-
-### SafeKit 的监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
-
-标准负载均衡器使用简单的 **ping** 和端口检查，只检查服务器是否在运行。SafeKit 包含**应用检查器**：它们检查应用进程。
-
-因此，SafeKit 能够检测到运行中的服务器上已故障的应用，然后**自动重启服务**或将流量发送到另一台服务器。标准 NLB 解决方案无法做到这一点。
-
-### 没有集群技能，能否为 {{ $app }} 搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#farm-cluster-without-clustering-skills}
-
-可以。[快速安装指南]({{ .Get "guide" }})介绍了如何搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群。无需网络或集群技能。SafeKit 的**虚拟 IP** 负责负载均衡。与传统 NLB 解决方案相比，该解决方案更易于部署和维护。
-
-### SafeKit 还可以保护哪些其他应用程序？ {#supported-applications-and-environments}
-
-SafeKit 可在 **Windows 和 Linux** 上运行。借助镜像集群，它还为以下对象提供**同步实时复制**和自动故障切换：
-
-  * **虚拟机：** 完整的 Hyper-V 或 KVM 虚拟机。
-  * **容器：** Docker、Podman 和 K3s（Kubernetes）。
-  * **数据和服务：** 文件夹、服务和数据库。
-  * **云：** 在云中运行的应用程序。
-
-💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ 快速安装指南：<span class="notranslate farm-term" translate="no">farm</span> 集群 ></a>
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-zh-hans app=%q  %%}}" (.Get "app")) }}
 
-## 比较：适用于 {{ $app }} 的 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与硬件负载均衡器 {#safekit-farm-ha-comparison}
+## 比较：SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群与硬件负载均衡器 {#safekit-farm-ha-comparison}
 
 | 功能 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（软件） | 硬件负载均衡器 |
 |---|---|---|
@@ -96,3 +39,52 @@ SafeKit 可在 **Windows 和 Linux** 上运行。借助镜像集群，它还为�
 ## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群 {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-zh-hans  %}}" }}
+
+## SafeKit 如何为 {{ $app }} 实现网络负载均衡？ {#safekit-farm-ha-cluster}
+
+### 什么是 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 解决方案？ {#safekit-farm-nlb-solution}
+
+SafeKit 在两台或更多服务器上提供网络负载均衡和高可用性。无需硬件负载均衡器，也无需专门的网络技能。
+
+您需要定义：
+
+  * 带有负载均衡规则的虚拟 IP 地址，
+  * 应用服务的名称，
+  * 监控应用程序的检测器。
+
+然后，SafeKit 提供**网络负载均衡**和**自动故障切换**。服务可以扩展并保持可用。
+
+### 与硬件解决方案相比，SafeKit 如何简化负载均衡？ {#software-load-balancing-vs-hardware}
+
+SafeKit 用**纯软件解决方案**取代负载均衡硬件。无需专用设备：SafeKit 直接在您的 **Windows 或 Linux** 应用服务器上运行。
+
+软件厂商还可以提供 **OEM 高可用性**：将 **SafeKit** 集成到其应用中，交付内置负载均衡和故障切换的**支持集群的纯软件解决方案**。
+
+### 软件负载均衡有哪些优势？ {#software-load-balancing-benefits}
+
+SafeKit 用软件取代昂贵的硬件。优势如下：
+
+  * **高性能：** SafeKit 在操作系统内核中管理流量和虚拟 IP（VIP）。无需额外的网络设备。
+  * **操作简单：** 系统管理员通过一个 Web 控制台管理集群，无需网络认证。
+  * **更低的 TCO：** 无需购买或维护硬件负载均衡器。这降低了投资（CAPEX）和维护成本。
+
+### SafeKit 的监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
+
+标准负载均衡器使用简单的 **ping** 和端口检查，只检查服务器是否在运行。SafeKit 包含**应用检查器**：它们检查应用进程。
+
+因此，SafeKit 能够检测到运行中的服务器上已故障的应用，然后**自动重启服务**或将流量发送到另一台服务器。标准 NLB 解决方案无法做到这一点。
+
+### 没有集群技能，能否搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#farm-cluster-without-clustering-skills}
+
+可以。[快速安装指南]({{ .Get "guide" }})介绍了如何搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群。无需网络或集群技能。SafeKit 的**虚拟 IP** 负责负载均衡。与传统 NLB 解决方案相比，该解决方案更易于部署和维护。
+
+### SafeKit 还可以保护哪些其他应用程序？ {#supported-applications-and-environments}
+
+SafeKit 可在 **Windows 和 Linux** 上运行。借助镜像集群，它还为以下对象提供**同步实时复制**和自动故障切换：
+
+  * **虚拟机：** 完整的 Hyper-V 或 KVM 虚拟机。
+  * **容器：** Docker、Podman 和 K3s（Kubernetes）。
+  * **数据和服务：** 文件夹、服务和数据库。
+  * **云：** 在云中运行的应用程序。
+
+💡 [查看 SafeKit 高可用性解决方案的完整列表](/solutions/)

@@ -1,90 +1,73 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.12 | Translation LLM | 22 expressions */}}
-{{/* Shortcode: insert-safekit-mirror-en — 21 instances in 21 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-mirror-fr — 21 instances in 21 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "vos applications critiques" -}}
 
-
-
-## Comment le cluster mirror SafeKit fonctionne-t-il avec {{ .Get "app" }} ? {#safekit-mirror-cluster}
+## Comment fonctionne le cluster mirror SafeKit pour {{ $app }} ? {#safekit-mirror-cluster}
 
 ### Étape 1. Réplication en temps réel {#step1}
 
-Le serveur 1 (PRIM) exécute l’application {{ .Get "app" }}. Les clients sont connectés à une [adresse IP virtuelle](/fr/best-practises/how-a-virtual-ip-address-works/). SafeKit réplique en temps réel les modifications apportées aux fichiers via le réseau.
+Le serveur 1 (PRIM) exécute l’application. Les clients se connectent à une [adresse IP virtuelle](/best-practises/how-a-virtual-ip-address-works/). SafeKit réplique en temps réel, par le réseau, les modifications faites dans les fichiers.
 
+![Réplication de fichiers au niveau octet pour {{ $app }} dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
 
-![Réplication de fichiers au niveau de l’octet dans un cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+La réplication est [synchrone](/best-practises/synchronous-replication-vs-asynchronous-replication/). Contrairement à la réplication asynchrone, aucune donnée n’est perdue si un serveur tombe en panne.
 
+Vous configurez seulement les noms des répertoires à répliquer. Il n’y a aucune contrainte sur l’organisation des disques. Les répertoires peuvent se trouver sur le disque système.
 
-La réplication est [synchrone](/fr/best-practises/synchronous-replication-vs-asynchronous-replication/) et n’entraîne aucune perte de données en cas de défaillance, contrairement à la réplication asynchrone.
+### Étape 2. Failover automatique {#step2}
 
-Il vous suffit de configurer les noms des répertoires à répliquer dans SafeKit. Il n’y a pas de prérequis sur l’organisation du disque. Les répertoires peuvent être situés sur le disque système.
+Quand le serveur 1 tombe en panne, le serveur 2 prend le relais. SafeKit bascule l’adresse IP virtuelle et redémarre automatiquement l’application sur le serveur 2.
 
-### Étape 2. Basculement automatique {#step2}
+Sur le serveur 2, l’application retrouve à jour les fichiers répliqués par SafeKit. L’application continue de s’exécuter sur le serveur 2. Elle modifie ses fichiers localement, et ces modifications ne sont plus répliquées vers le serveur 1.
 
-Lorsque le serveur 1 tombe en panne, le serveur 2 prend le relais. SafeKit bascule l’adresse IP virtuelle et redémarre automatiquement l’application {{ .Get "app" }} sur le serveur 2.
+![Failover de l’application dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
 
-L’application trouve les fichiers répliqués par SafeKit à jour sur le serveur 2. L’application continue de s’exécuter sur le serveur 2 en modifiant localement ses fichiers qui ne sont plus répliqués sur le serveur 1.
+Le temps de failover est égal au temps de détection de la panne (30 secondes par défaut) plus le temps de démarrage de l’application.
 
+### Étape 3. Failback automatique {#step3}
 
-![Basculement de {{ .Get "app" }} dans un cluster mirror](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+Pour le failback, vous corrigez le problème sur le serveur 1 et vous le redémarrez.
 
+SafeKit resynchronise automatiquement les fichiers. Il met à jour uniquement les fichiers modifiés sur le serveur 2 pendant l’arrêt du serveur 1.
 
-Le temps de basculement est égal au temps de détection des pannes (30 secondes par défaut) plus le temps de démarrage de l’application.
+![Failback dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
 
-### Étape 3. failback automatique {#step3}
-
-Le rétablissement après défaillance consiste à redémarrer le serveur 1 après avoir corrigé le problème qui a provoqué sa défaillance.
-
-SafeKit resynchronise automatiquement les fichiers, en ne mettant à jour que les fichiers modifiés sur le serveur 2 pendant que le serveur 1 était arrêté.
-
-
-![Rétablissement après défaillance dans un cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-
-Le basculement s’effectue sans perturber l’application {{ .Get "app" }}, qui peut continuer à s’exécuter sur le serveur 2.
+Le failback ne perturbe pas l’application, qui continue de s’exécuter sur le serveur 2.
 
 ### Étape 4. Retour à la normale {#step-4-back-to-normal}
 
-Après la réintégration, les fichiers sont à nouveau en mode mirror, comme à l’étape 1. Le système est de nouveau en mode haute disponibilité, avec l’application {{ .Get "app" }} s’exécutant sur le serveur 2 et SafeKit répliquant les mises à jour de fichiers sur le serveur 1.
+Après la resynchronisation, les fichiers sont de nouveau en mode miroir, comme à l’étape 1. Le cluster est de nouveau en haute disponibilité : l’application s’exécute sur le serveur 2, et SafeKit réplique les modifications des fichiers vers le serveur 1.
 
+![Retour au fonctionnement normal dans un cluster mirror SafeKit](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
 
-![Retour au fonctionnement normal dans un cluster {{ .Get "app" }} mirror](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+Pour exécuter de nouveau l’application sur le serveur 1, vous pouvez la basculer manuellement dans la console web au moment opportun. Vous pouvez aussi configurer une bascule automatique.
 
+### Comment configurer un cluster mirror SafeKit ? {#safekit-mirror-cluster-configure}
 
-Si l’administrateur souhaite que l’application s’exécute sur le serveur 1, cela peut être fait manuellement via la console Web à un moment opportun, ou automatiquement via la configuration.
+![Console web SafeKit : configuration d’un cluster mirror, avec réseaux de heartbeat, adresse IP virtuelle et réplication de répertoires en temps réel](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
 
-### Comment configurer un cluster mirror SafeKit pour {{ .Get "app" }} ? {#safekit-mirror-cluster-configure}
+La **console web SafeKit** rend la configuration de la haute disponibilité simple. En quelques étapes, vous mettez en place un **cluster mirror SafeKit** :
 
+  * **Failover de l’application (onglet Macros) :** les services de l’application que SafeKit redémarre automatiquement après une panne.
+  * **Réseaux de heartbeat :** les nœuds du cluster les utilisent pour se surveiller mutuellement et pour coordonner les décisions de failover.
+  * **Adresse IP virtuelle :** l’IP virtuelle (VIP) permet aux clients de se reconnecter de façon transparente après un failover.
+  * **Réplication en temps réel :** les répertoires critiques à répliquer. La réplication est synchrone et au niveau octet.
+  * **Checkers :** ils surveillent l’application et lancent une reprise automatique si un processus tombe en panne.
 
-![Console Web SafeKit : tableau de bord de configuration de haute disponibilité pour {{ .Get "app" }} montrant les réseaux de pulsation, la configuration IP virtuelle et la réplication de répertoire en temps réel pour un cluster mirror.](/wp-content/uploads/2026/01/safekit-mirror-cluster-config.png "w:763")
+Le cluster SafeKit inclut un checker de split-brain. Il résout les problèmes d’isolement réseau sans troisième serveur témoin ni réseau de heartbeat supplémentaire. En savoir plus sur [le heartbeat, le failover et le quorum dans un cluster](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
 
+### Comment surveiller un cluster mirror SafeKit ? {#safekit-mirror-cluster-monitoring}
 
-La **console Web SafeKit** fournit une interface intuitive pour orchestrer la haute disponibilité de vos applications critiques. En quelques étapes seulement, vous pouvez configurer un **cluster mirror SafeKit** pour assurer la continuité des activités :
+![Console web SafeKit : surveillance d’un cluster mirror à 2 nœuds, avec les états PRIM et SECOND et la réplication en temps réel active](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
 
-  * **Basculement d’application (onglet Macros) :** Définissez les services d’application spécifiques à redémarrer automatiquement en cas de défaillance.
-  * **Réseau(x) de pulsation :** Chemin(s) de communication dédié(s) utilisé(s) par les nœuds du cluster pour surveiller en permanence l’état de santé et la disponibilité de chacun et pour synchroniser les décisions de basculement.
-  * **Gestion de l’adresse IP virtuelle :** configurez l’adresse IP virtuelle (VIP) pour une reconnexion transparente du client après un basculement.
-  * **Réplication en temps réel :** sélectionnez les répertoires critiques pour la réplication synchrone au niveau de l’octet, basée sur l’hôte.
-  * **Checkers :** surveillez l’état de l’application et déclenchez une récupération automatique si une défaillance de processus est détectée.
+La **console web SafeKit** donne une vue unique de votre infrastructure de haute disponibilité. Les administrateurs peuvent surveiller l’**état** du cluster et suivre la synchronisation des données en temps réel.
 
+Pour un cluster mirror à 2 nœuds, la console affiche le rôle de chaque serveur :
 
-Le cluster SafeKit inclut un vérificateur de split-brain dédié pour résoudre les problèmes d’isolement du réseau sans avoir besoin d’une troisième machine témoin ou d’un réseau de pulsation supplémentaire. En savoir plus sur [la pulsation, le basculement et le quorum dans un cluster](/fr/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
+  * **PRIM (primaire) :** le nœud actif. Il exécute l’application et gère l’adresse IP virtuelle. Il écrit sur le stockage local et réplique les données en temps réel vers le nœud secondaire.
+  * **SECOND (secondaire) :** le nœud de secours. Il reçoit les mises à jour synchrones au niveau octet. Il est prêt à prendre le relais immédiatement si le nœud primaire tombe en panne.
+  * **ALONE :** le cluster fonctionne sur un seul nœud (par exemple, pendant une maintenance ou après une panne). La redondance est temporairement perdue.
+  * **Resynchronisation :** quand un nœud en panne redémarre, son état est orange pendant la resynchronisation des données en arrière-plan. L’application reste disponible pendant le retour à la normale.
 
-### Comment surveiller un cluster mirror SafeKit pour {{ .Get "app" }} ? {#safekit-mirror-cluster-monitoring}
-
-
-![Console Web SafeKit : Surveillance en temps réel d’un cluster mirror 2 nœuds pour {{ .Get "app" }} affichant les états PRIM et SECOND avec réplication de données active.](/wp-content/uploads/2026/05/mirror-monitoring-prim-second.png "w:604")
-
-
-La **console de gestion SafeKit** offre une vue unifiée de votre infrastructure de haute disponibilité. Elle permet aux administrateurs de surveiller l’**état opérationnel** du cluster et de suivre la synchronisation des données en temps réel.
-
-Pour un cluster mirror à 2 nœuds, la console affiche clairement les rôles de chaque serveur :
-
-  * **PRIM (primaire) :** le nœud actif exécutant actuellement l’application et gérant l’adresse IP virtuelle. Il effectue des écritures sur le stockage local et la réplication en temps réel vers le nœud secondaire.
-  * **SECOND (Secondaire) :** Le nœud de secours reçoit des mises à jour synchrones au niveau de l’octet. Il est prêt à prendre le relais instantanément en cas de défaillance du nœud principal.
-  * **État ALONE :** vous avertit visuellement lorsque le cluster s’exécute sur un seul nœud (par exemple, pendant la maintenance ou après une panne), indiquant que la redondance est temporairement perdue.
-  * **Progression de la resynchronisation :** lorsqu’un nœud défaillant se rétablit, son statut devient orange pendant la réintégration des données en arrière-plan, garantissant l’absence d’interruption pendant la phase de « retour à la normale ».
-
-
-Au-delà des simples icônes d’état, l’interface fournit **une orchestration de basculement en un clic**, vous permettant de réaffecter manuellement le rôle principal pour la maintenance planifiée tout en assurant la disponibilité continue de l’activité des utilisateurs.
-
+La console permet aussi de **basculer le rôle primaire en un clic**, pour une maintenance planifiée. L’application reste disponible pour les utilisateurs.

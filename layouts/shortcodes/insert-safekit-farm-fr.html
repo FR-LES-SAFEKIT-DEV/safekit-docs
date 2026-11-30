@@ -1,66 +1,55 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.14 | Translation LLM | 22 expressions */}}
-{{/* Shortcode: insert-safekit-farm-en — 8 instances in 8 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-farm-fr — 8 instances in 8 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "vos applications critiques" -}}
 
+## Comment fonctionne le cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit pour {{ $app }} ? {#safekit-farm-cluster}
 
+### Adresse IP virtuelle dans un cluster <span class="notranslate farm-term" translate="no">farm</span> {#virtual-ip-address-farm}
 
-## Comment fonctionne le cluster SafeKit en mode <span class="notranslate farm-term" translate="no">farm</span> avec {{ .Get "app" }} ? {#safekit-farm-cluster}
+![Équilibrage de charge réseau et failover pour {{ $app }} dans un cluster farm SafeKit](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
 
-### Adresse IP virtuelle dans un cluster en mode <span class="notranslate farm-term" translate="no">farm</span> {#virtual-ip-address-farm}
+Dans cette figure, l’application s’exécute sur 3 serveurs. Un cluster <span class="notranslate farm-term" translate="no">farm</span> peut avoir 2 serveurs ou plus. Les utilisateurs se connectent à une adresse IP virtuelle.
 
+L’[adresse IP virtuelle](/best-practises/how-a-virtual-ip-address-works/) est configurée localement sur chaque serveur du cluster <span class="notranslate farm-term" translate="no">farm</span>. Tous les serveurs reçoivent le trafic entrant vers l’adresse IP virtuelle. Un filtre réseau, dans le noyau de chaque serveur, répartit le trafic entre les serveurs.
 
-![Comment le cluster SafeKit implémente l’équilibrage de charge et le basculement du réseau {{ .Get "app" }}](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
-
-
-Sur la figure précédente, l’application {{ .Get "app" }} s’exécute sur les 3 serveurs (3 est un exemple, il peut y en avoir 2 ou plus). Les utilisateurs sont connectés à une adresse IP virtuelle.
-
-L’[adresse IP virtuelle](/fr/best-practises/how-a-virtual-ip-address-works/) est configurée localement sur chaque serveur du cluster en mode <span class="notranslate farm-term" translate="no">farm</span>.  
-Le trafic d’entrée vers l’adresse IP virtuelle est reçu par tous les serveurs et réparti entre eux par un filtre réseau dans le noyau de chaque serveur.
-
-SafeKit détecte les pannes matérielles et logicielles, reconfigure les filtres réseau en cas de panne et propose des vérificateurs d’applications et des scripts de récupération configurables.
+SafeKit détecte les pannes matérielles et logicielles. Après une panne, il reconfigure les filtres réseau. SafeKit fournit aussi des checkers applicatifs et des scripts de reprise que vous pouvez configurer.
 
 ### Équilibrage de charge dans un filtre réseau {#network-load-balancing}
 
-L’algorithme d’équilibrage de charge du réseau à l’intérieur du filtre réseau est basé sur l’identité des paquets du client (adresse IP du client, port TCP du client). En fonction de l’identité du paquet d’entrée du client, un seul filtre dans un serveur accepte le paquet ; les autres filtres dans d’autres serveurs le rejettent.
+L’algorithme d’équilibrage de charge du filtre réseau utilise l’identité des paquets clients : l’adresse IP du client et le port TCP du client. Pour chaque paquet, un seul filtre, sur un seul serveur, accepte le paquet. Les filtres des autres serveurs le rejettent.
 
-Une fois qu’un paquet est accepté par le filtre sur un serveur, seul le processeur et la mémoire de ce serveur sont utilisés par l’ {{ .Get "app" }} qui répond à la demande du client. Les messages de sortie sont envoyés directement du serveur d’applications au client.
+Quand un serveur accepte un paquet, seuls le CPU et la mémoire de ce serveur sont utilisés pour répondre à la requête du client. Le serveur envoie ses réponses directement au client.
 
-Si un serveur tombe en panne, le protocole de pulsation de la <span class="notranslate farm-term" translate="no">farm</span> reconfigure les filtres dans le cluster d’équilibrage de charge réseau pour rééquilibrer le trafic sur les serveurs disponibles restants.
+Si un serveur tombe en panne, le protocole de heartbeat <span class="notranslate farm-term" translate="no">farm</span> reconfigure les filtres. Le trafic est alors réparti entre les serveurs restants.
 
 ### Applications avec ou sans état {#stateful-stateless}
 
-Avec une application {{ .Get "app" }} état, il existe une affinité de session. Le même client doit être connecté au même serveur sur plusieurs sessions TCP pour récupérer son contexte sur le serveur. Dans ce cas, la règle d’équilibrage de charge SafeKit est configurée sur l’adresse IP du client. Ainsi, le même client est toujours connecté au même serveur sur plusieurs sessions TCP. Et différents clients sont répartis sur différents serveurs de la <span class="notranslate farm-term" translate="no">farm</span>.
+Une application **avec état** utilise l’affinité de session : le contexte d’un client est stocké sur un serveur. Le client doit donc se connecter au même serveur pour toutes ses sessions TCP. Dans ce cas, la règle d’équilibrage de charge est basée sur l’adresse IP du client. Un même client se connecte toujours au même serveur, et les différents clients sont répartis entre les serveurs de la <span class="notranslate farm-term" translate="no">farm</span>.
 
-Avec une {{ .Get "app" }} sans état, il n’y a pas d’affinité de session. Le même client peut être connecté à différents serveurs de la <span class="notranslate farm-term" translate="no">farm</span> sur plusieurs sessions TCP. Aucun contexte n’est stocké localement sur un serveur d’une session à l’autre. Dans ce cas, la règle d’équilibrage de charge SafeKit est configurée sur l’identité de la session client TCP. Cette configuration est la meilleure pour distribuer les sessions entre les serveurs, mais elle nécessite un service TCP sans affinité de session.
+Une application **sans état** n’utilise pas l’affinité de session : aucun contexte n’est stocké sur un serveur entre deux sessions. Un client peut donc se connecter à différents serveurs de la <span class="notranslate farm-term" translate="no">farm</span> pour différentes sessions TCP. Dans ce cas, la règle d’équilibrage de charge est basée sur la session TCP du client. Cette règle donne la meilleure répartition des sessions entre les serveurs, mais le service TCP ne doit pas avoir besoin d’affinité de session.
 
-### Comment configurer un cluster SafeKit en mode <span class="notranslate farm-term" translate="no">farm</span> pour {{ .Get "app" }} ? {#safekit-farm-cluster-configuration}
+### Comment configurer un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit ? {#safekit-farm-cluster-configuration}
 
+![Console web SafeKit : configuration d’un cluster farm, avec équilibrage de charge réseau et adresse IP virtuelle](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-![Console Web SafeKit : Configuration du cluster pour l’équilibrage de charge du réseau {{ .Get "app" }} et la gestion des adresses IP virtuelles.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+Un **cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit** assure la haute disponibilité et la scalabilité des services. Tous les nœuds reçoivent le trafic entrant en même temps. Vous configurez :
 
+  * **Services en équilibrage de charge (onglet Macros) :** les services de l’application (par exemple Apache, IIS ou Nginx) qui s’exécutent sur tous les nœuds.
+  * **Réseaux de heartbeat :** ils détectent quand un nœud quitte la <span class="notranslate farm-term" translate="no">farm</span>. La charge est alors immédiatement répartie à nouveau.
+  * **Adresse IP virtuelle (VIP <span class="notranslate farm-term" translate="no">Farm</span>) :** contrairement à un cluster mirror, la VIP <span class="notranslate farm-term" translate="no">Farm</span> est partagée par tous les nœuds. Un algorithme de filtrage dans le noyau répartit le trafic réseau.
+  * **Règles d’équilibrage de charge :** la règle de répartition du trafic, basée sur l’adresse IP source ou sur le port.
+  * **Checkers :** ils surveillent l’application et la redémarrent automatiquement si un processus tombe en panne.
 
-Le **cluster SafeKit en mode <span class="notranslate farm-term" translate="no">farm</span>** est conçu pour la haute disponibilité et l’évolutivité des services. La configuration se concentre sur la distribution du trafic entrant sur les deux nœuds simultanément :
+### Comment surveiller un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit ? {#safekit-farm-cluster-monitoring}
 
-  * **Services à charge équilibrée (onglet Macros) :** Définissez les services d’application spécifiques (par exemple, Apache, IIS, Nginx) à maintenir actifs sur tous les nœuds.
-  * **Réseau(x) de pulsation cardiaque :** Chemin(s) de communication utilisé(s) pour détecter si un nœud a quitté la <span class="notranslate farm-term" translate="no">farm</span>, déclenchant une redistribution immédiate de la charge.
-  * **IP virtuelle (VIP <span class="notranslate farm-term" translate="no">Farm</span>) :** Contrairement à un cluster mirror, la VIP <span class="notranslate farm-term" translate="no">Farm</span> est partagée entre les nœuds à l’aide d’un algorithme de filtrage du noyau pour distribuer le trafic réseau.
-  * **Règles d’équilibrage de charge :** Définissez la politique de distribution du trafic en fonction de l’adresse IP source ou du port.
-  * **Checkers :** surveille l’état de l’application et déclenche un redémarrage automatique si une défaillance de processus est détectée.
+![Console web SafeKit : surveillance d’un cluster farm à 2 nœuds, avec les deux nœuds dans l’état UP et l’équilibrage de charge actif](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
+Dans un cluster <span class="notranslate farm-term" translate="no">farm</span>, tous les nœuds sont actifs (**actif-actif**) et se partagent la charge. Dans cet exemple, le cluster a 2 nœuds :
 
-### Comment surveiller un cluster SafeKit en mode <span class="notranslate farm-term" translate="no">farm</span> pour {{ .Get "app" }} ? {#safekit-farm-cluster-monitoring}
+  * **État UP (50 % sur chaque nœud) :** dans une <span class="notranslate farm-term" translate="no">farm</span> en bon état, les deux nœuds sont UP (50 %). Ils reçoivent et traitent tous les deux les requêtes des clients via l’adresse IP virtuelle partagée.
+  * **Rééquilibrage automatique :** si un nœud tombe en panne, la console montre l’autre nœud avec 100 % du trafic. Il n’y a pas de délai de failover, car l’autre nœud est déjà actif. Seule la détection de la panne prend quelques secondes.
+  * **Réintégration d’un nœud :** quand un nœud réparé redémarre, il passe de STOP à UP. Il reçoit alors automatiquement sa part de la charge. Aucune action de l’administrateur n’est nécessaire.
+  * **Pas de synchronisation de données :** un cluster <span class="notranslate farm-term" translate="no">farm</span> n’a pas d’état orange de resynchronisation. Les nœuds sont sans état, ou ils partagent une base de données back-end. Vous pouvez protéger cette base de données séparément avec un cluster mirror.
 
-
-![Console SafeKit : Surveillance d’un cluster en mode ferme à 2 nœuds montrant les deux nœuds {{ .Get "app" }} à l’état UP avec un équilibrage de charge actif.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-La surveillance d’un cluster en mode <span class="notranslate farm-term" translate="no">farm</span> offre une visibilité sur la nature **active-active** de l’infrastructure, où tous les nœuds contribuent aux performances de l’application (2 nœuds sont affichés dans cet exemple) :
-
-  * **État UP (50 % sur 2 nœuds) :** Dans une <span class="notranslate farm-term" translate="no">farm</span> saine, les deux nœuds sont à l’état « UP » (50 %), ce qui signifie qu’ils reçoivent et traitent activement les requêtes des clients via l’adresse IP virtuelle partagée.
-  * **Rééquilibrage automatique :** si un nœud tombe en panne, la console affiche visuellement le nœud restant qui prend 100 % du trafic. Il n’y a pas de délai de « basculement », car le nœud survivant est déjà actif (à l’exception d’un temps de détection de quelques secondes).
-  * **Insertion de nœud :** lorsqu’un nœud réparé est redémarré, il passe de l’état « STOP » à « UP » et commence automatiquement à recevoir sa partie de la charge sans intervention de l’administrateur.
-  * **Aucune synchronisation des données :** Notez que dans un cluster en mode <span class="notranslate farm-term" translate="no">farm</span>, il n’y a pas d’état de resynchronisation « Orange », car les nœuds sont censés être sans état ou partager une base de données dorsale (qui peut être protégée séparément dans un cluster mirror).
-
-
-Au-delà des simples icônes d’état, l’interface fournit une gestion des nœuds en un clic, vous permettant d’arrêter ou de démarrer manuellement un nœud pour une maintenance planifiée tandis que l’IP virtuelle partagée redistribue automatiquement le trafic sans interrompre l’activité de l’utilisateur.
+La console permet aussi d’arrêter ou de démarrer un nœud en un clic, pour une maintenance planifiée. L’adresse IP virtuelle partagée redistribue alors le trafic, et les utilisateurs ne sont pas interrompus.

@@ -8,7 +8,7 @@
 
 **{{ $app }} 向け SafeKit Hyper-V クラスター**
 
-## {{ $app }} 向け SafeKit：SAN 不要の 2 ノード Hyper-V クラスター {#safekit-hyperv-tco}
+## SafeKit：SAN 不要の 2 ノード Hyper-V クラスター {#safekit-hyperv-tco}
 
 **{{ $app }} 向け SafeKit** は、2 台の Hyper-V サーバーで高可用性を実現します。ソフトウェアのみのソリューションです。共有ストレージ、3 台目のサーバー、Active Directory は必要ありません。これにより、総所有コスト（TCO）を削減できます。
 
@@ -22,20 +22,100 @@ SafeKit は軽量なソフトウェアレイヤーです。従来の仮想化ス
 
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-hyper-v/">⚡ Hyper-V HA クラスターのクイックインストールガイド ></a>
 
-## 目次 {#toc}
+## SafeKit Hyper-V クラスターはどのように動作しますか？ {#safekit-hyperv-ha-how-it-works}
 
-  * [SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？](#safekit-hyperv-ha-cluster)
-  * [SafeKit Hyper-V クラスターはどのように動作しますか？](#safekit-hyperv-ha-how-it-works)
-  * [SafeKit 高可用性の制限事項](#safekit-ha-limitations)
-  * [比較：{{ $app }} 向け SafeKit とネイティブの Hyper-V クラスタリング](#safekit-hyperv-ha-comparison)
-  * [ビデオガイド：SafeKit Hyper-V クラスターの構成](#videoguide-safekit-hyperv-cluster)
-  * [🔍 SafeKit 高可用性ナビゲーションハブ](#hub)
+以下の手順では、1 つの mirror モジュール内の 1 つの VM について説明します。レプリケートされる各 VM は、それぞれ専用の mirror モジュールで動作します（最大 32 VM）。各モジュールのプライマリサーバーは、Hyper-V サーバー 1 と Hyper-V サーバー 2 のどちらでもかまいません。
+
+### 1. リアルタイムレプリケーションはどのように動作しますか？ {#safekit-hyperv-step1-replication}
+
+サーバー 1（PRIM）が VM を実行します。SafeKit は VM のファイル（仮想ハードディスクと VM 構成）をリアルタイムでレプリケートします。ネットワーク経由で送信されるのは、ファイルの変更部分だけです。
+
+![SafeKit クラスターにおける VM ファイルのバイトレベルのレプリケーション](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
+
+レプリケーションは[同期](/best-practises/synchronous-replication-vs-asynchronous-replication/)方式です。非同期レプリケーションとは異なり、障害時にデータは失われません。
+
+SafeKit で VM のフォルダーを設定するだけです。ディスク構成に関する前提条件はありません。フォルダーはシステムディスク上にあってもかまいません。
+
+### 2. 自動フェイルオーバー時には何が起こりますか？ {#safekit-hyperv-step2-failover}
+
+サーバー 1 に障害が発生すると、サーバー 2 が処理を引き継ぎます。SafeKit はサーバー 2 で VM を再起動します。SafeKit がレプリケートしているため、Hyper-V はサーバー 2 で最新の VM ファイルを使用できます。
+
+VM はサーバー 2 で動作し、ローカルのファイルを更新します。これらの更新はサーバー 1 にはレプリケートされなくなります。
+
+![SafeKit クラスターにおける VM のフェイルオーバー](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
+
+フェイルオーバー時間は、障害検出時間（デフォルトで 30 秒）に VM の再起動時間を加えたものです。
+
+### 3. 障害後、データはどのように再同期されますか？ {#safekit-hyperv-step3-failback}
+
+フェイルバックとは、問題を解決した後にサーバー 1 を再起動することです。SafeKit は VM のファイルを自動的に再同期します。
+
+![SafeKit クラスターにおけるフェイルバック](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
+
+フェイルバック中も VM は停止しません。VM はサーバー 2 で動作し続けます。
+
+### 4. クラスターはどのように通常運用に戻りますか？ {#safekit-hyperv-step4-normal}
+
+再同期の後、VM のファイルはステップ 1 と同じように再びミラーモードになります。クラスターは高可用性モードに戻ります。VM はサーバー 2 で動作し、SafeKit はファイルの更新をサーバー 1 にレプリケートします。
+
+![SafeKit クラスターにおける通常運用への復帰](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
+
+VM を再びサーバー 1 で実行するには、適切なタイミングで Web コンソールから手動で切り替えます。自動で切り替わるように構成することもできます。
+
+### SafeKit Hyper-V クラスターを構成するには？ {#safekit-mirror-cluster-configure}
+
+![SafeKit Web コンソール：VM レプリケーションと自動フェイルオーバーを備えた 2 ノード Hyper-V クラスターの構成](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
+
+**SafeKit Web コンソール**を使えば、構成は簡単です。わずかな手順で **SafeKit クラスター**を構築できます。
+
+  * `VM_PATH` に、VM ファイルがあるレプリケート対象フォルダーのルートパス（`D:/Repli-Hyper-V`）を入力します。
+  * `VM_NAME` に、VM の名前（`VM1`）を入力します。
+
+例：`VM1` と入力すると、SafeKit は `D:/Repli-Hyper-V/VM1/` をレプリケートし、Hyper-V コマンドで VM1 を自動的に再起動します。
+
+クラスターには、[ネットワークの孤立に対処するスプリットブレインチェッカー](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "ハートビートとスプリットブレイン防止に関する技術的な詳細")が含まれています。3 台目の監視サーバーや追加のハートビートネットワークは必要ありません。
+
+### SafeKit Hyper-V クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
+
+![SafeKit Web コンソール：PRIM と SECOND の状態とリアルタイムレプリケーションを表示した 2 ノード mirror クラスターの監視](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
+
+**SafeKit Web コンソール**には、クラスターの状態とデータ同期の進行状況がリアルタイムで表示されます。
+
+2 ノードのクラスターでは、コンソールに各サーバーの役割が表示されます。
+
+  * **PRIM（プライマリ）：** アクティブなサーバーです。VM を実行し、VM のファイルをローカルディスクに書き込み、セカンダリサーバーへリアルタイムでレプリケートします。
+  * **SECOND（セカンダリ）：** スタンバイのサーバーです。更新を同期的に受信し、プライマリサーバーに障害が発生したときに引き継ぐ準備ができています。
+  * **ALONE：** クラスターが 1 台のサーバーだけで動作しています（メンテナンス中や障害後など）。冗長性は一時的に失われています。
+  * **再同期：** 障害が発生したサーバーが再起動すると、バックグラウンドでデータが再同期される間、その状態はオレンジ色になります。VM は引き続き利用できます。
+
+**ワンクリック**で、プライマリの役割をもう一方のサーバーへ移すこともできます（計画メンテナンス時など）。ユーザーは作業を続けられます。
+
+複数の VM をレプリケートする場合、コンソールには VM ごとに PRIM/SECOND ウィジェットが表示されます。各 VM は個別にフェイルオーバーし、2 台のサーバー間で負荷を分散できます。
+
+{{ $.Page.RenderString "{{%  insert-safekit-usage-ja  %}}" }}
+
+## 比較：SafeKit とネイティブの Hyper-V クラスタリング {#safekit-hyperv-ha-comparison}
+
+| 機能 | SafeKit | Microsoft フェイルオーバークラスター | Hyper-V レプリカ |
+|---|---|---|---|
+| アーキテクチャ | シェアードナッシング（SAN 不要） | 共有ストレージ（SAN または S2D） | シェアードナッシング |
+| フェイルオーバー | 自動 | 自動 | 手動（高可用性ソリューションではない） |
+| レプリケーションの種類 | 同期（RPO = 0） | 同期（SAN 経由） | 非同期（データ損失あり） |
+| クォーラム | 不要（スプリットブレインチェッカーを内蔵） | 3 台目のサーバーまたはクラウド監視 | 不要 |
+| Active Directory | 不要 | 必要 | 不要 |
+| 導入 | 簡単（30 分未満） | 複雑（AD、ストレージ、クォーラム） | 中程度 |
+
+**まとめ：** SafeKit には、SAN、Active Directory、特別なクォーラム設定は必要ありません。あらゆるハードウェアで動作するシンプルな高可用性ソリューションです。TCO が低く、SafeKit はデータ損失なしの自動復旧により アプリケーションの可用性を維持します。
+
+## ビデオガイド：SafeKit Hyper-V クラスターの構成 {#videoguide-safekit-hyperv-cluster}
+
+{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-ja  %}}" }}
 
 ## SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？ {#safekit-hyperv-ha-cluster}
 
-### {{ $app }} 向け SafeKit Hyper-V ソリューションとは何ですか？ {#safekit-hyperv-ha-solution}
+### SafeKit Hyper-V ソリューションとは何ですか？ {#safekit-hyperv-ha-solution}
 
-SafeKit は、あらゆるブランドの 2 台のサーバーで {{ $app }} の高可用性を実現します。共有ストレージやクラスタリングの専門スキルは必要ありません。
+SafeKit は、あらゆるブランドの 2 台のサーバーで 高可用性を実現します。共有ストレージやクラスタリングの専門スキルは必要ありません。
 
 原理はシンプルです。
 
@@ -75,7 +155,7 @@ SafeKit に必要なのは最小限のインフラストラクチャだけで、
   * **運用コスト（OPEX）：** 保守のための特別なトレーニングや外部コンサルタントは必要ありません。
   * **CPU 数：** 価格は CPU やコアの数に依存しません。2 台のサーバー用の 2 つのライセンスで、複数の Hyper-V VM を保護できます。
 
-### SAN やクラスタリングのスキルがなくても {{ $app }} 向けの Hyper-V クラスターを構築できますか？ {#hyperv-cluster-without-clustering-skills}
+### SAN やクラスタリングのスキルがなくても Hyper-V クラスターを構築できますか？ {#hyperv-cluster-without-clustering-skills}
 
 はい。[クイックインストールガイド](/quick-install/safekit-quick-installation-guide-with-hyper-v/)で、Hyper-V クラスターを構築する方法を説明しています。SAN やクラスタリングのスキルは必要ありません。SafeKit には、フェイルオーバー時に VM をレプリケートして再起動する、すぐに使えるスクリプトが用意されています。このソリューションは、従来の仮想化スイートよりも導入と保守が簡単です。
 
@@ -91,92 +171,3 @@ SafeKit は **Windows と Linux** で動作します。次の対象に**同期�
 SafeKit は、Web サーバーなどのステートレスアプリケーション向けに、**負荷分散とフェイルオーバー**を備えた **farm クラスター**も提供しています。
 
 💡 [SafeKit 高可用性ソリューションの全リストを見る](/solutions/)
-
-## SafeKit Hyper-V クラスターはどのように動作しますか？ {#safekit-hyperv-ha-how-it-works}
-
-以下の手順では、1 つの mirror モジュール内の 1 つの VM について説明します。レプリケートされる各 VM は、それぞれ専用の mirror モジュールで動作します（最大 32 VM）。各モジュールのプライマリサーバーは、Hyper-V サーバー 1 と Hyper-V サーバー 2 のどちらでもかまいません。
-
-### 1. リアルタイムレプリケーションはどのように動作しますか？ {#safekit-hyperv-step1-replication}
-
-サーバー 1（PRIM）が VM を実行します。SafeKit は VM のファイル（仮想ハードディスクと VM 構成）をリアルタイムでレプリケートします。ネットワーク経由で送信されるのは、ファイルの変更部分だけです。
-
-![{{ $app }} 向け SafeKit クラスターにおける VM ファイルのバイトレベルのレプリケーション](/wp-content/uploads/2023/02/safekit-prim-second-300.png "w:300")
-
-レプリケーションは[同期](/best-practises/synchronous-replication-vs-asynchronous-replication/)方式です。非同期レプリケーションとは異なり、障害時にデータは失われません。
-
-SafeKit で VM のフォルダーを設定するだけです。ディスク構成に関する前提条件はありません。フォルダーはシステムディスク上にあってもかまいません。
-
-### 2. 自動フェイルオーバー時には何が起こりますか？ {#safekit-hyperv-step2-failover}
-
-サーバー 1 に障害が発生すると、サーバー 2 が処理を引き継ぎます。SafeKit はサーバー 2 で VM を再起動します。SafeKit がレプリケートしているため、Hyper-V はサーバー 2 で最新の VM ファイルを使用できます。
-
-VM はサーバー 2 で動作し、ローカルのファイルを更新します。これらの更新はサーバー 1 にはレプリケートされなくなります。
-
-![{{ $app }} 向け SafeKit クラスターにおける VM のフェイルオーバー](/wp-content/uploads/2023/02/safekit-stop-alone-300.png "w:300")
-
-フェイルオーバー時間は、障害検出時間（デフォルトで 30 秒）に VM の再起動時間を加えたものです。
-
-### 3. 障害後、データはどのように再同期されますか？ {#safekit-hyperv-step3-failback}
-
-フェイルバックとは、問題を解決した後にサーバー 1 を再起動することです。SafeKit は VM のファイルを自動的に再同期します。
-
-![{{ $app }} 向け SafeKit クラスターにおけるフェイルバック](/wp-content/uploads/2023/02/safekit-resynchro-alone-300.png "w:300")
-
-フェイルバック中も VM は停止しません。VM はサーバー 2 で動作し続けます。
-
-### 4. クラスターはどのように通常運用に戻りますか？ {#safekit-hyperv-step4-normal}
-
-再同期の後、VM のファイルはステップ 1 と同じように再びミラーモードになります。クラスターは高可用性モードに戻ります。VM はサーバー 2 で動作し、SafeKit はファイルの更新をサーバー 1 にレプリケートします。
-
-![{{ $app }} 向け SafeKit クラスターにおける通常運用への復帰](/wp-content/uploads/2023/02/safekit-second-prim-300.png "w:300")
-
-VM を再びサーバー 1 で実行するには、適切なタイミングで Web コンソールから手動で切り替えます。自動で切り替わるように構成することもできます。
-
-### {{ $app }} 向け SafeKit Hyper-V クラスターを構成するには？ {#safekit-mirror-cluster-configure}
-
-![SafeKit Web コンソール：VM レプリケーションと自動フェイルオーバーを備えた {{ $app }} 向け 2 ノード Hyper-V クラスターの構成](/wp-content/uploads/2024/03/19-module-hyperv-edit-config-1.png "w:694")
-
-**SafeKit Web コンソール**を使えば、構成は簡単です。わずかな手順で **{{ $app }} 向け SafeKit クラスター**を構築できます。
-
-  * `VM_PATH` に、VM ファイルがあるレプリケート対象フォルダーのルートパス（`D:/Repli-Hyper-V`）を入力します。
-  * `VM_NAME` に、VM の名前（`VM1`）を入力します。
-
-例：`VM1` と入力すると、SafeKit は `D:/Repli-Hyper-V/VM1/` をレプリケートし、Hyper-V コマンドで VM1 を自動的に再起動します。
-
-クラスターには、[ネットワークの孤立に対処するスプリットブレインチェッカー](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/> "ハートビートとスプリットブレイン防止に関する技術的な詳細")が含まれています。3 台目の監視サーバーや追加のハートビートネットワークは必要ありません。
-
-### {{ $app }} 向け SafeKit Hyper-V クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
-
-![SafeKit Web コンソール：PRIM と SECOND の状態とリアルタイムレプリケーションを表示した {{ $app }} 向け 2 ノード mirror クラスターの監視](/wp-content/uploads/2024/03/14-monitoring-prim-second.png "w:604")
-
-**SafeKit Web コンソール**には、クラスターの状態とデータ同期の進行状況がリアルタイムで表示されます。
-
-2 ノードのクラスターでは、コンソールに各サーバーの役割が表示されます。
-
-  * **PRIM（プライマリ）：** アクティブなサーバーです。VM を実行し、VM のファイルをローカルディスクに書き込み、セカンダリサーバーへリアルタイムでレプリケートします。
-  * **SECOND（セカンダリ）：** スタンバイのサーバーです。更新を同期的に受信し、プライマリサーバーに障害が発生したときに引き継ぐ準備ができています。
-  * **ALONE：** クラスターが 1 台のサーバーだけで動作しています（メンテナンス中や障害後など）。冗長性は一時的に失われています。
-  * **再同期：** 障害が発生したサーバーが再起動すると、バックグラウンドでデータが再同期される間、その状態はオレンジ色になります。VM は引き続き利用できます。
-
-**ワンクリック**で、プライマリの役割をもう一方のサーバーへ移すこともできます（計画メンテナンス時など）。ユーザーは作業を続けられます。
-
-複数の VM をレプリケートする場合、コンソールには VM ごとに PRIM/SECOND ウィジェットが表示されます。各 VM は個別にフェイルオーバーし、2 台のサーバー間で負荷を分散できます。
-
-{{ $.Page.RenderString "{{%  insert-safekit-usage-ja  %}}" }}
-
-## 比較：{{ $app }} 向け SafeKit とネイティブの Hyper-V クラスタリング {#safekit-hyperv-ha-comparison}
-
-| 機能 | {{ $app }} 向け SafeKit | Microsoft フェイルオーバークラスター | Hyper-V レプリカ |
-|---|---|---|---|
-| アーキテクチャ | シェアードナッシング（SAN 不要） | 共有ストレージ（SAN または S2D） | シェアードナッシング |
-| フェイルオーバー | 自動 | 自動 | 手動（高可用性ソリューションではない） |
-| レプリケーションの種類 | 同期（RPO = 0） | 同期（SAN 経由） | 非同期（データ損失あり） |
-| クォーラム | 不要（スプリットブレインチェッカーを内蔵） | 3 台目のサーバーまたはクラウド監視 | 不要 |
-| Active Directory | 不要 | 必要 | 不要 |
-| 導入 | 簡単（30 分未満） | 複雑（AD、ストレージ、クォーラム） | 中程度 |
-
-**まとめ：** SafeKit には、SAN、Active Directory、特別なクォーラム設定は必要ありません。あらゆるハードウェアで動作するシンプルな高可用性ソリューションです。TCO が低く、SafeKit はデータ損失なしの自動復旧により {{ $app }} の可用性を維持します。
-
-## ビデオガイド：SafeKit Hyper-V クラスターの構成 {#videoguide-safekit-hyperv-cluster}
-
-{{ $.Page.RenderString "{{%  insert-safekit-hyperv-video-ja  %}}" }}

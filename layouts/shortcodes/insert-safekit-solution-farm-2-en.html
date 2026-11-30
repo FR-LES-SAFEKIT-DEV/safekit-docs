@@ -7,11 +7,11 @@
 
 **SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB cluster for {{ $app }}**
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster: software load balancing and automatic failover for {{ $app }} {#safekit-farm-cluster-overview}
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster: software load balancing and automatic failover {#safekit-farm-cluster-overview}
 
 A SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster provides network load balancing (NLB) and automatic failover for {{ $app }}. It is a software-only solution: SafeKit runs directly on the application servers. You do not need a hardware load balancer, a proxy server or a multicast configuration.
 
-### What are the advantages of a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster for {{ $app }}? {#safekit-farm-cluster-advantages}
+### What are the advantages of a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster? {#safekit-farm-cluster-advantages}
 
   * **All-in-one software:** virtual IP, load balancing, automatic failover and automatic failback in one product.
   * **No special hardware:** a software solution for Windows and Linux replaces expensive hardware load balancers. System administrators can manage it. You do not need a network engineer.
@@ -19,68 +19,11 @@ A SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster
   * **<span class="notranslate farm-term" translate="no">Farm</span> and mirror clusters together:** you can combine a <span class="notranslate farm-term" translate="no">farm</span> cluster for the front-end servers (load balancing) with a mirror cluster for the back-end servers (synchronous replication).
   * **High availability for software vendors (OEM):** vendors can embed SafeKit in their application. They deliver a cluster-ready, software-only product, with no extra infrastructure.
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Quick installation guide: <span class="notranslate farm-term" translate="no">farm</span> cluster for {{ $app }} ></a>
-
-## Table of contents {#toc}
-
-  * [How does SafeKit implement network load balancing for {{ $app }}?](#safekit-farm-ha-cluster)
-  * [How does the SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster work for {{ $app }}?](#safekit-farm-cluster)
-  * [Comparison: SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster for {{ $app }} vs. hardware load balancers](#safekit-farm-ha-comparison)
-  * [Video guide: configuring a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster](#videoguide-safekit-farm-cluster)
-  * [🔍 SafeKit high availability navigation hub](#hub)
-
-## How does SafeKit implement network load balancing for {{ $app }}? {#safekit-farm-ha-cluster}
-
-### What is the SafeKit <span class="notranslate farm-term" translate="no">farm</span> solution for {{ $app }}? {#safekit-farm-nlb-solution}
-
-SafeKit provides network load balancing and high availability for {{ $app }} on two or more servers. You do not need a hardware load balancer or specific network skills.
-
-You define:
-
-  * a virtual IP address with load balancing rules,
-  * the names of the application services,
-  * the checkers that monitor the application.
-
-SafeKit then provides **network load balancing** and **automatic failover**. The service scales and stays available.
-
-### How does SafeKit simplify load balancing compared to hardware solutions? {#software-load-balancing-vs-hardware}
-
-SafeKit replaces the load balancing hardware with a **software-only solution**. You do not need a dedicated appliance: SafeKit runs directly on your **Windows or Linux** application servers.
-
-Software vendors can also offer **OEM high availability**: they integrate **SafeKit** in their application. They deliver a **cluster-ready, software-only solution** with built-in load balancing and failover.
-
-### What are the benefits of software load balancing for {{ $app }}? {#software-load-balancing-benefits}
-
-SafeKit replaces expensive hardware with software. The benefits are:
-
-  * **High performance:** SafeKit manages the traffic and the virtual IP (VIP) in the operating system kernel. You do not need extra network equipment.
-  * **Simple operations:** system administrators manage the cluster with one web console. They do not need a network certification.
-  * **Lower TCO:** you do not buy or maintain hardware load balancers. This reduces investment (CAPEX) and maintenance costs.
-
-### How does SafeKit monitoring differ from standard NLB health checks? {#application-monitoring-vs-nlb-health-checks}
-
-Standard load balancers use simple **pings** and port checks. They only check that the server is running. SafeKit includes **application checkers**: they check the processes of the application.
-
-SafeKit can therefore detect a failed application on a running server. It then **restarts the service automatically** or sends the traffic to another server. Standard NLB solutions cannot do this.
-
-### Can I set up a <span class="notranslate farm-term" translate="no">farm</span> cluster for {{ $app }} without clustering skills? {#farm-cluster-without-clustering-skills}
-
-Yes. The [quick installation guide]({{ .Get "guide" }}) explains how to set up a <span class="notranslate farm-term" translate="no">farm</span> cluster. You do not need network or clustering skills. The SafeKit **virtual IP** handles the load balancing. This solution is simpler to deploy and maintain than traditional NLB solutions.
-
-### Which other applications can SafeKit protect? {#supported-applications-and-environments}
-
-SafeKit runs **on Windows and Linux**. With mirror clusters, it also provides **synchronous real-time replication** and automatic failover for:
-
-  * **Virtual machines:** complete Hyper-V or KVM virtual machines.
-  * **Containers:** Docker, Podman and K3s (Kubernetes).
-  * **Data and services:** folders, services and databases.
-  * **Cloud:** applications that run in the cloud.
-
-💡 [See the full list of SafeKit high availability solutions](/solutions/)
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ Quick installation guide: <span class="notranslate farm-term" translate="no">farm</span> cluster ></a>
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-en app=%q  %%}}" (.Get "app")) }}
 
-## Comparison: SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster for {{ $app }} vs. hardware load balancers {#safekit-farm-ha-comparison}
+## Comparison: SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster vs. hardware load balancers {#safekit-farm-ha-comparison}
 
 | Feature | SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster (software) | Hardware load balancers |
 |---|---|---|
@@ -96,3 +39,52 @@ SafeKit runs **on Windows and Linux**. With mirror clusters, it also provides **
 ## Video guide: configuring a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-en  %}}" }}
+
+## How does SafeKit implement network load balancing for {{ $app }}? {#safekit-farm-ha-cluster}
+
+### What is the SafeKit <span class="notranslate farm-term" translate="no">farm</span> solution? {#safekit-farm-nlb-solution}
+
+SafeKit provides network load balancing and high availability on two or more servers. You do not need a hardware load balancer or specific network skills.
+
+You define:
+
+  * a virtual IP address with load balancing rules,
+  * the names of the application services,
+  * the checkers that monitor the application.
+
+SafeKit then provides **network load balancing** and **automatic failover**. The service scales and stays available.
+
+### How does SafeKit simplify load balancing compared to hardware solutions? {#software-load-balancing-vs-hardware}
+
+SafeKit replaces the load balancing hardware with a **software-only solution**. You do not need a dedicated appliance: SafeKit runs directly on your **Windows or Linux** application servers.
+
+Software vendors can also offer **OEM high availability**: they integrate **SafeKit** in their application. They deliver a **cluster-ready, software-only solution** with built-in load balancing and failover.
+
+### What are the benefits of software load balancing? {#software-load-balancing-benefits}
+
+SafeKit replaces expensive hardware with software. The benefits are:
+
+  * **High performance:** SafeKit manages the traffic and the virtual IP (VIP) in the operating system kernel. You do not need extra network equipment.
+  * **Simple operations:** system administrators manage the cluster with one web console. They do not need a network certification.
+  * **Lower TCO:** you do not buy or maintain hardware load balancers. This reduces investment (CAPEX) and maintenance costs.
+
+### How does SafeKit monitoring differ from standard NLB health checks? {#application-monitoring-vs-nlb-health-checks}
+
+Standard load balancers use simple **pings** and port checks. They only check that the server is running. SafeKit includes **application checkers**: they check the processes of the application.
+
+SafeKit can therefore detect a failed application on a running server. It then **restarts the service automatically** or sends the traffic to another server. Standard NLB solutions cannot do this.
+
+### Can I set up a <span class="notranslate farm-term" translate="no">farm</span> cluster without clustering skills? {#farm-cluster-without-clustering-skills}
+
+Yes. The [quick installation guide]({{ .Get "guide" }}) explains how to set up a <span class="notranslate farm-term" translate="no">farm</span> cluster. You do not need network or clustering skills. The SafeKit **virtual IP** handles the load balancing. This solution is simpler to deploy and maintain than traditional NLB solutions.
+
+### Which other applications can SafeKit protect? {#supported-applications-and-environments}
+
+SafeKit runs **on Windows and Linux**. With mirror clusters, it also provides **synchronous real-time replication** and automatic failover for:
+
+  * **Virtual machines:** complete Hyper-V or KVM virtual machines.
+  * **Containers:** Docker, Podman and K3s (Kubernetes).
+  * **Data and services:** folders, services and databases.
+  * **Cloud:** applications that run in the cloud.
+
+💡 [See the full list of SafeKit high availability solutions](/solutions/)

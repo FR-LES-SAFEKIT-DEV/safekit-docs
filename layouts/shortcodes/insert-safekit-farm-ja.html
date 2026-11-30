@@ -1,66 +1,55 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.14 | Translation LLM | 27 expressions */}}
-{{/* Shortcode: insert-safekit-farm-en — 8 instances in 8 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-farm-ja — 8 instances in 8 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "重要なアプリケーション" -}}
 
+## {{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターはどのように動作しますか？ {#safekit-farm-cluster}
 
+### <span class="notranslate farm-term" translate="no">farm</span> クラスターの仮想 IP アドレス {#virtual-ip-address-farm}
 
-## <span class="notranslate farm-term" translate="no">farm</span> モードの SafeKit クラスターは、{{ .Get "app" }} とどのように連携しますか？ {#safekit-farm-cluster}
+![SafeKit farm クラスターにおける {{ $app }} 向けのネットワーク負荷分散とフェイルオーバー](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
 
-### <span class="notranslate farm-term" translate="no">farm</span> モードクラスターの仮想 IP アドレス {#virtual-ip-address-farm}
+この図では、アプリケーションは 3 台のサーバーで動作しています。<span class="notranslate farm-term" translate="no">farm</span> クラスターには 2 台以上のサーバーを使用できます。ユーザーは仮想 IP アドレスに接続します。
 
+[仮想 IP アドレス](/best-practises/how-a-virtual-ip-address-works/)は、<span class="notranslate farm-term" translate="no">farm</span> クラスターの各サーバーでローカルに構成されます。仮想 IP アドレス宛ての受信トラフィックは、すべてのサーバーが受信します。各サーバーのカーネル内のネットワークフィルターが、トラフィックをサーバー間で分散します。
 
-![SafeKit クラスターによる {{ .Get "app" }}ネットワーク負荷分散とフェイルオーバーの実装方法](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
+SafeKit は、ハードウェアとソフトウェアの障害を検出します。障害が発生すると、ネットワークフィルターを再構成します。SafeKit には、構成可能なアプリケーションチェッカーと復旧スクリプトも用意されています。
 
+### ネットワークフィルターによる負荷分散 {#network-load-balancing}
 
-前の図では、{{ .Get "app" }} アプリケーションが 3 台のサーバーで実行されています（3 は例であり、2 台以上でもかまいません）。ユーザーは仮想 IP アドレスに接続されています。
+ネットワークフィルターの負荷分散アルゴリズムは、クライアントパケットの識別情報（クライアントの IP アドレスと TCP ポート）を使用します。各パケットを受け入れるのは、1 台のサーバー上の 1 つのフィルターだけです。ほかのサーバーのフィルターは、そのパケットを拒否します。
 
-[仮想 IP アドレスは](/ja/best-practises/how-a-virtual-ip-address-works/)、<span class="notranslate farm-term" translate="no">farm</span> モードクラスター内の各サーバーにローカルに設定されます。  
-仮想 IP アドレスへの入力トラフィックは、すべてのサーバーによって受信され、各サーバーのカーネル内のネットワークフィルターによってサーバー間で分割されます。
+サーバーがパケットを受け入れると、クライアントの要求への応答には、そのサーバーの CPU とメモリだけが使用されます。サーバーは応答をクライアントに直接送信します。
 
-SafeKit は、ハードウェアおよびソフトウェアの障害を検出し、障害発生時にネットワークフィルタを再構成し、設定可能なアプリケーションチェッカーとリカバリスクリプトを提供します。
+サーバーに障害が発生すると、<span class="notranslate farm-term" translate="no">farm</span> ハートビートプロトコルがフィルターを再構成します。トラフィックは残りのサーバー間で分散されます。
 
-### ネットワークフィルタにおける負荷分散 {#network-load-balancing}
+### ステートフルアプリケーションとステートレスアプリケーション {#stateful-stateless}
 
-ネットワークフィルタ内のネットワーク負荷分散アルゴリズムは、クライアントパケットの ID（クライアント IP アドレス、クライアント TCP ポート）に基づいています。クライアントパケット入力の ID に応じて、サーバー内の 1 つのフィルタのみがパケットを受け入れ、他のサーバー内の他のフィルタはそれを拒否します。
+**ステートフル**アプリケーションは、セッションアフィニティを使用します。クライアントのコンテキストは 1 台のサーバーに保存されます。そのため、クライアントはすべての TCP セッションで同じサーバーに接続する必要があります。この場合、負荷分散ルールはクライアントの IP アドレスに基づきます。同じクライアントは常に同じサーバーに接続し、異なるクライアントは <span class="notranslate farm-term" translate="no">farm</span> のサーバー間で分散されます。
 
-サーバー上のフィルターによってパケットが受け入れられると、クライアントの要求に応答する {{ .Get "app" }} アプリケーションによって、このサーバーの CPU とメモリのみが使用されます。出力メッセージは、アプリケーションサーバーからクライアントに直接送信されます。
+**ステートレス**アプリケーションは、セッションアフィニティを使用しません。セッション間でコンテキストがサーバーに保存されることはありません。そのため、クライアントは TCP セッションごとに <span class="notranslate farm-term" translate="no">farm</span> の異なるサーバーに接続できます。この場合、負荷分散ルールはクライアントの TCP セッションに基づきます。このルールでは、セッションがサーバー間で最も効率よく分散されます。ただし、TCP サービスがセッションアフィニティを必要としないことが条件です。
 
-サーバーに障害が発生した場合、<span class="notranslate farm-term" translate="no">farm</span> ハートビートプロトコルはネットワーク負荷分散クラスター内のフィルターを再構成し、残りの使用可能なサーバーへのトラフィックを再調整します。
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを構成するには？ {#safekit-farm-cluster-configuration}
 
-### ステートフルアプリケーションまたはステートレスアプリケーション {#stateful-stateless}
+![SafeKit Web コンソール：ネットワーク負荷分散と仮想 IP アドレスを備えた farm クラスターの構成](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-ステートフルな {{ .Get "app" }} では、セッションアフィニティが適用されます。同じクライアントは、サーバー上のコンテキストを取得するために、複数の TCP セッションで同じサーバーに接続する必要があります。この場合、SafeKit ロードバランシングルールはクライアントの IP アドレスに設定されます。したがって、同じクライアントは常に複数の TCP セッションで同じサーバーに接続されます。そして、異なるクライアントは <span class="notranslate farm-term" translate="no">farm</span> 内の異なるサーバーに分散されます。
+**SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター**は、サービスの高可用性とスケーラビリティを実現します。すべてのノードが受信トラフィックを同時に受け取ります。次の項目を構成します。
 
-ステートレスな {{ .Get "app" }} アプリケーションでは、セッションアフィニティはありません。同じクライアントが、複数の TCP セッションで <span class="notranslate farm-term" translate="no">farm</span> 内の異なるサーバーに接続される可能性があります。あるセッションから別のセッションへのコンテキストは、サーバー上にローカルに保存されません。この場合、SafeKit ロードバランシングルールは、TCP クライアントセッション ID で構成されます。この構成は、サーバー間でセッションを分散するのに最適ですが、セッションアフィニティのない TCP サービスが必要です。
+  * **負荷分散対象のサービス（Macros タブ）：** すべてのノードで動作するアプリケーションのサービス（Apache、IIS、Nginx など）。
+  * **ハートビートネットワーク：** ノードが <span class="notranslate farm-term" translate="no">farm</span> から離脱したことを検出します。負荷はすぐに再分散されます。
+  * **仮想 IP アドレス（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** mirror クラスターとは異なり、<span class="notranslate farm-term" translate="no">Farm</span> VIP はすべてのノードで共有されます。カーネル内のフィルタリングアルゴリズムが、ネットワークトラフィックを分散します。
+  * **負荷分散ルール：** 送信元 IP アドレスまたはポートに基づく、トラフィックの分散ルール。
+  * **チェッカー：** アプリケーションを監視し、プロセスに障害が発生した場合は自動的に再起動します。
 
-### {{ .Get "app" }} 向けに <span class="notranslate farm-term" translate="no">farm</span> モードで SafeKit クラスターを構成する方法 {#safekit-farm-cluster-configuration}
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを監視するには？ {#safekit-farm-cluster-monitoring}
 
+![SafeKit Web コンソール：2 ノードの farm クラスターの監視。両方のノードが UP 状態で、負荷分散が有効](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
-![SafeKit Web Console: {{ .Get "app" }}ネットワーク負荷分散と仮想 IP 管理のためのクラスター構成。](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+<span class="notranslate farm-term" translate="no">farm</span> クラスターでは、すべてのノードがアクティブ（**アクティブ/アクティブ**）で、負荷を分担します。この例では、クラスターは 2 ノードで構成されています。
 
+  * **UP 状態（各ノード 50%）：** 正常な <span class="notranslate farm-term" translate="no">farm</span> では、両方のノードが UP（50%）です。両方のノードが、共有の仮想 IP アドレスを通じてクライアントの要求を受信し、処理します。
+  * **自動再分散：** ノードに障害が発生すると、コンソールにはもう一方のノードがトラフィックの 100% を処理する様子が表示されます。もう一方のノードはすでにアクティブなので、フェイルオーバーの遅延はありません。障害の検出に数秒かかるだけです。
+  * **ノードの復帰：** 修復したノードを再起動すると、STOP から UP に移行します。その後、自動的に負荷の一部を受け取ります。管理者の操作は必要ありません。
+  * **データ同期なし：** <span class="notranslate farm-term" translate="no">farm</span> クラスターには、オレンジ色の再同期状態はありません。ノードはステートレスであるか、バックエンドデータベースを共有します。このデータベースは、mirror クラスターで別途保護できます。
 
-**<span class="notranslate farm-term" translate="no">farm</span> モードの SafeKit クラスターは**、サービスの高可用性とスケーラビリティを目的として設計されています。この構成では、両方のノードに同時に着信するトラフィックを分散することに重点を置いています
-
-  * **ロードバランシングサービス（マクロタブ）：** すべてのノードでアクティブに保つ特定のアプリケーションサービス（例：Apache、IIS、Nginx）を定義します。
-  * **ハートビートネットワーク：** ノードが <span class="notranslate farm-term" translate="no">farm</span> から離脱したかどうかを検出するために使用される通信パスで、負荷の即時再分配をトリガーします。
-  * **仮想 IP（<span class="notranslate farm-term" translate="no">Farm</span> VIP）：** mirror クラスターとは異なり、<span class="notranslate farm-term" translate="no">Farm</span> VIP はカーネルフィルタリングアルゴリズムを使用してネットワークトラフィックを分散し、ノード間で共有されます。
-  * **ロードバランシングルール：** 送信元 IP アドレスまたはポートに基づいてトラフィック分散ポリシーを定義します。
-  * **チェッカー：** アプリケーションの正常性を監視し、プロセスの障害が検出された場合は自動再起動をトリガーします。
-
-
-### {{ .Get "app" }} の <span class="notranslate farm-term" translate="no">farm</span> モードで SafeKit クラスターを監視する方法は？ {#safekit-farm-cluster-monitoring}
-
-
-![SafeKit コンソール：2 ノードのファームモードクラスターを監視。両方の {{ .Get "app" }} ノードが UP 状態で、アクティブなロードバランシングが有効になっていることを示しています。](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-<span class="notranslate farm-term" translate="no">farm</span> モードでクラスターを監視すると、インフラストラクチャの**アクティブ/アクティブな**性質を可視化できます。このモードでは、すべてのノードがアプリケーションのパフォーマンスに貢献します（この例では 2 つのノードが表示されます）
-
-  * **UP 状態 (2 ノードで 50%):** 正常な <span class="notranslate farm-term" translate="no">farm</span> では、両方のノードが「UP」(50%)状態にあり、共有仮想 IP を介してクライアント要求をアクティブに受信および処理していることを意味します。
-  * **自動リバランス：** 1 つのノードに障害が発生した場合、コンソールには残りのノードがトラフィックの 100% を引き受けていることが視覚的に表示されます。生き残ったノードはすでにアクティブであるため、「フェイルオーバー」による遅延はありません（数秒の検出時間を除く）。
-  * **ノード挿入：** 修復されたノードが再起動すると、「STOP」から「UP」に移行し、管理者の介入なしに自動的に負荷の一部を受信し始めます。
-  * **データ同期なし：**<span class="notranslate farm-term" translate="no">farm</span> モードクラスターでは、ノードはステートレスであるか、バックエンドデータベースを共有することが想定されているため、「オレンジ」の再同期状態はありません (バックエンドデータベースは mirror クラスターで個別に保護できます)。
-
-
-シンプルなステータスアイコンに加え、このインターフェースはワンクリックのノード管理を提供します。計画的なメンテナンスのためにノードを手動で停止または開始できる一方で、共有仮想 IP はユーザーの活動を中断することなく自動的にトラフィックを再分配します。
+コンソールでは、計画メンテナンスのためにノードをワンクリックで停止または起動することもできます。その場合、共有の仮想 IP アドレスがトラフィックを再分散するため、ユーザーの作業は中断されません。

@@ -7,11 +7,11 @@
 
 **{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">Farm</span> NLB クラスター**
 
-## SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター：{{ $app }} 向けのソフトウェア負荷分散と自動フェイルオーバー {#safekit-farm-cluster-overview}
+## SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター：ソフトウェア負荷分散と自動フェイルオーバー {#safekit-farm-cluster-overview}
 
 SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターは、{{ $app }} 向けにネットワーク負荷分散（NLB）と自動フェイルオーバーを提供します。ソフトウェアのみのソリューションです。SafeKit はアプリケーションサーバー上で直接動作します。ハードウェアロードバランサー、プロキシサーバー、マルチキャスト設定は必要ありません。
 
-### {{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターのメリットは何ですか？ {#safekit-farm-cluster-advantages}
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターのメリットは何ですか？ {#safekit-farm-cluster-advantages}
 
   * **オールインワンソフトウェア：** 仮想 IP、負荷分散、自動フェイルオーバー、自動フェイルバックを 1 つの製品で提供します。
   * **特別なハードウェアは不要：** Windows と Linux 向けのソフトウェアソリューションが、高価なハードウェアロードバランサーに代わります。システム管理者が管理できます。ネットワークエンジニアは必要ありません。
@@ -19,68 +19,11 @@ SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラス
   * **<span class="notranslate farm-term" translate="no">Farm</span> クラスターとミラークラスターの組み合わせ：** フロントエンドサーバー用の <span class="notranslate farm-term" translate="no">farm</span> クラスター（負荷分散）と、バックエンドサーバー用のミラークラスター（同期レプリケーション）を組み合わせることができます。
   * **ソフトウェアベンダー向けの高可用性（OEM）：** ベンダーは SafeKit を自社のアプリケーションに組み込めます。追加のインフラなしで、クラスター対応のソフトウェアのみの製品を提供できます。
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ クイックインストールガイド：{{ $app }} 向け <span class="notranslate farm-term" translate="no">farm</span> クラスター ></a>
-
-## 目次 {#toc}
-
-  * [SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？](#safekit-farm-ha-cluster)
-  * [{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターはどのように動作しますか？](#safekit-farm-cluster)
-  * [比較：{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターとハードウェアロードバランサー](#safekit-farm-ha-comparison)
-  * [ビデオガイド：SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの構成](#videoguide-safekit-farm-cluster)
-  * [🔍 SafeKit 高可用性ナビゲーションハブ](#hub)
-
-## SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？ {#safekit-farm-ha-cluster}
-
-### {{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> ソリューションとは何ですか？ {#safekit-farm-nlb-solution}
-
-SafeKit は、2 台以上のサーバーで {{ $app }} 向けのネットワーク負荷分散と高可用性を提供します。ハードウェアロードバランサーや特別なネットワークスキルは必要ありません。
-
-定義するのは次の項目です：
-
-  * 負荷分散ルールを持つ仮想 IP アドレス
-  * アプリケーションのサービス名
-  * アプリケーションを監視するチェッカー
-
-その後、SafeKit が**ネットワーク負荷分散**と**自動フェイルオーバー**を提供します。サービスはスケールし、利用可能な状態を維持します。
-
-### SafeKit は、ハードウェアソリューションと比べて負荷分散をどのように簡素化しますか？ {#software-load-balancing-vs-hardware}
-
-SafeKit は、負荷分散用のハードウェアを**ソフトウェアのみのソリューション**に置き換えます。専用アプライアンスは必要ありません。SafeKit は **Windows または Linux** のアプリケーションサーバー上で直接動作します。
-
-ソフトウェアベンダーは **OEM 高可用性**も提供できます。**SafeKit** を自社のアプリケーションに組み込み、負荷分散とフェイルオーバーを内蔵した**クラスター対応のソフトウェアのみのソリューション**を提供できます。
-
-### {{ $app }} 向けのソフトウェア負荷分散のメリットは何ですか？ {#software-load-balancing-benefits}
-
-SafeKit は高価なハードウェアをソフトウェアに置き換えます。メリットは次のとおりです。
-
-  * **高いパフォーマンス：** SafeKit は、オペレーティングシステムのカーネルでトラフィックと仮想 IP（VIP）を管理します。追加のネットワーク機器は必要ありません。
-  * **シンプルな運用：** システム管理者は 1 つの Web コンソールでクラスターを管理します。ネットワークの認定資格は必要ありません。
-  * **TCO の削減：** ハードウェアロードバランサーの購入や保守が不要です。これにより、投資（CAPEX）と保守コストを削減できます。
-
-### SafeKit の監視は、標準の NLB ヘルスチェックとどう違いますか？ {#application-monitoring-vs-nlb-health-checks}
-
-標準のロードバランサーは、単純な **ping** とポートチェックを使用します。サーバーが動作しているかどうかしか確認しません。SafeKit には**アプリケーションチェッカー**が含まれており、アプリケーションのプロセスを確認します。
-
-そのため SafeKit は、動作中のサーバー上で停止したアプリケーションを検出できます。その後、**サービスを自動的に再起動**するか、トラフィックを別のサーバーに送ります。標準の NLB ソリューションではこれができません。
-
-### クラスタリングのスキルがなくても、{{ $app }} 向けの <span class="notranslate farm-term" translate="no">farm</span> クラスターを構築できますか？ {#farm-cluster-without-clustering-skills}
-
-はい。[クイックインストールガイド]({{ .Get "guide" }})で <span class="notranslate farm-term" translate="no">farm</span> クラスターの構築方法を説明しています。ネットワークやクラスタリングのスキルは必要ありません。SafeKit の**仮想 IP** が負荷分散を処理します。このソリューションは、従来の NLB ソリューションよりも導入と保守が簡単です。
-
-### SafeKit はほかにどのようなアプリケーションを保護できますか？ {#supported-applications-and-environments}
-
-SafeKit は **Windows と Linux** で動作します。ミラークラスターでは、次の対象に**同期リアルタイムレプリケーション**と自動フェイルオーバーも提供します。
-
-  * **仮想マシン：** Hyper-V または KVM の仮想マシン全体。
-  * **コンテナー：** Docker、Podman、K3s（Kubernetes）。
-  * **データとサービス：** フォルダー、サービス、データベース。
-  * **クラウド：** クラウドで実行されるアプリケーション。
-
-💡 [SafeKit 高可用性ソリューションの全リストを見る](/solutions/)
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ クイックインストールガイド：<span class="notranslate farm-term" translate="no">farm</span> クラスター ></a>
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-ja app=%q  %%}}" (.Get "app")) }}
 
-## 比較：{{ $app }} 向け SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターとハードウェアロードバランサー {#safekit-farm-ha-comparison}
+## 比較：SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターとハードウェアロードバランサー {#safekit-farm-ha-comparison}
 
 | 機能 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター（ソフトウェア） | ハードウェアロードバランサー |
 |---|---|---|
@@ -96,3 +39,52 @@ SafeKit は **Windows と Linux** で動作します。ミラークラスター�
 ## ビデオガイド：SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターの構成 {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-ja  %}}" }}
+
+## SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？ {#safekit-farm-ha-cluster}
+
+### SafeKit <span class="notranslate farm-term" translate="no">farm</span> ソリューションとは何ですか？ {#safekit-farm-nlb-solution}
+
+SafeKit は、2 台以上のサーバーでネットワーク負荷分散と高可用性を提供します。ハードウェアロードバランサーや特別なネットワークスキルは必要ありません。
+
+定義するのは次の項目です：
+
+  * 負荷分散ルールを持つ仮想 IP アドレス
+  * アプリケーションのサービス名
+  * アプリケーションを監視するチェッカー
+
+その後、SafeKit が**ネットワーク負荷分散**と**自動フェイルオーバー**を提供します。サービスはスケールし、利用可能な状態を維持します。
+
+### SafeKit は、ハードウェアソリューションと比べて負荷分散をどのように簡素化しますか？ {#software-load-balancing-vs-hardware}
+
+SafeKit は、負荷分散用のハードウェアを**ソフトウェアのみのソリューション**に置き換えます。専用アプライアンスは必要ありません。SafeKit は **Windows または Linux** のアプリケーションサーバー上で直接動作します。
+
+ソフトウェアベンダーは **OEM 高可用性**も提供できます。**SafeKit** を自社のアプリケーションに組み込み、負荷分散とフェイルオーバーを内蔵した**クラスター対応のソフトウェアのみのソリューション**を提供できます。
+
+### ソフトウェア負荷分散のメリットは何ですか？ {#software-load-balancing-benefits}
+
+SafeKit は高価なハードウェアをソフトウェアに置き換えます。メリットは次のとおりです。
+
+  * **高いパフォーマンス：** SafeKit は、オペレーティングシステムのカーネルでトラフィックと仮想 IP（VIP）を管理します。追加のネットワーク機器は必要ありません。
+  * **シンプルな運用：** システム管理者は 1 つの Web コンソールでクラスターを管理します。ネットワークの認定資格は必要ありません。
+  * **TCO の削減：** ハードウェアロードバランサーの購入や保守が不要です。これにより、投資（CAPEX）と保守コストを削減できます。
+
+### SafeKit の監視は、標準の NLB ヘルスチェックとどう違いますか？ {#application-monitoring-vs-nlb-health-checks}
+
+標準のロードバランサーは、単純な **ping** とポートチェックを使用します。サーバーが動作しているかどうかしか確認しません。SafeKit には**アプリケーションチェッカー**が含まれており、アプリケーションのプロセスを確認します。
+
+そのため SafeKit は、動作中のサーバー上で停止したアプリケーションを検出できます。その後、**サービスを自動的に再起動**するか、トラフィックを別のサーバーに送ります。標準の NLB ソリューションではこれができません。
+
+### クラスタリングのスキルがなくても、<span class="notranslate farm-term" translate="no">farm</span> クラスターを構築できますか？ {#farm-cluster-without-clustering-skills}
+
+はい。[クイックインストールガイド]({{ .Get "guide" }})で <span class="notranslate farm-term" translate="no">farm</span> クラスターの構築方法を説明しています。ネットワークやクラスタリングのスキルは必要ありません。SafeKit の**仮想 IP** が負荷分散を処理します。このソリューションは、従来の NLB ソリューションよりも導入と保守が簡単です。
+
+### SafeKit はほかにどのようなアプリケーションを保護できますか？ {#supported-applications-and-environments}
+
+SafeKit は **Windows と Linux** で動作します。ミラークラスターでは、次の対象に**同期リアルタイムレプリケーション**と自動フェイルオーバーも提供します。
+
+  * **仮想マシン：** Hyper-V または KVM の仮想マシン全体。
+  * **コンテナー：** Docker、Podman、K3s（Kubernetes）。
+  * **データとサービス：** フォルダー、サービス、データベース。
+  * **クラウド：** クラウドで実行されるアプリケーション。
+
+💡 [SafeKit 高可用性ソリューションの全リストを見る](/solutions/)

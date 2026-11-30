@@ -7,11 +7,11 @@
 
 **مجموعة NLB من نوع <span class="notranslate farm-term" translate="no">Farm</span> من SafeKit لـ {{ $app }}**
 
-## مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي لـ {{ $app }} {#safekit-farm-cluster-overview}
+## مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي {#safekit-farm-cluster-overview}
 
 توفر مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit موازنة حمل الشبكة (NLB) وتجاوز الفشل التلقائي لـ {{ $app }}. وهي حل برمجي فقط: يعمل SafeKit مباشرةً على خوادم التطبيقات. لا تحتاج إلى موازن حمل مادي أو خادم وكيل أو تكوين بث متعدد.
 
-### ما مزايا مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit لـ {{ $app }}؟ {#safekit-farm-cluster-advantages}
+### ما مزايا مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit؟ {#safekit-farm-cluster-advantages}
 
   * **برنامج متكامل:** عنوان IP افتراضي، وموازنة الحمل، وتجاوز الفشل التلقائي، والاستعادة التلقائية في منتج واحد.
   * **لا حاجة إلى أجهزة خاصة:** يحل حل برمجي لنظامي Windows وLinux محل موازنات الحمل المادية المكلفة. يمكن لمسؤولي الأنظمة إدارته. لا تحتاج إلى مهندس شبكات.
@@ -19,68 +19,11 @@
   * **الجمع بين مجموعات <span class="notranslate farm-term" translate="no">Farm</span> ومجموعات mirror:** يمكنك الجمع بين مجموعة <span class="notranslate farm-term" translate="no">farm</span> للخوادم الأمامية (موازنة الحمل) ومجموعة mirror للخوادم الخلفية (النسخ المتماثل المتزامن).
   * **التوافر العالي لموردي البرامج (OEM):** يمكن للموردين تضمين SafeKit في تطبيقاتهم. ويقدمون منتجًا برمجيًا فقط وجاهزًا للتجميع، دون بنية تحتية إضافية.
 
-<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ دليل التثبيت السريع: مجموعة <span class="notranslate farm-term" translate="no">farm</span> لـ {{ $app }} ></a>
-
-## جدول المحتويات {#toc}
-
-  * [كيف ينفذ SafeKit موازنة حمل الشبكة لـ {{ $app }}؟](#safekit-farm-ha-cluster)
-  * [كيف تعمل مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit لـ {{ $app }}؟](#safekit-farm-cluster)
-  * [مقارنة: مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit لـ {{ $app }} مقابل موازنات الحمل المادية](#safekit-farm-ha-comparison)
-  * [دليل الفيديو: تكوين مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit](#videoguide-safekit-farm-cluster)
-  * [🔍 مركز التنقل للتوافر العالي في SafeKit](#hub)
-
-## كيف ينفذ SafeKit موازنة حمل الشبكة لـ {{ $app }}؟ {#safekit-farm-ha-cluster}
-
-### ما حل <span class="notranslate farm-term" translate="no">farm</span> من SafeKit لـ {{ $app }}؟ {#safekit-farm-nlb-solution}
-
-يوفر SafeKit موازنة حمل الشبكة والتوافر العالي لـ {{ $app }} على خادمين أو أكثر. لا تحتاج إلى موازن حمل مادي أو إلى مهارات شبكات خاصة.
-
-أنت تحدد:
-
-  * عنوان IP افتراضي مع قواعد موازنة الحمل،
-  * أسماء خدمات التطبيق،
-  * أدوات الفحص (checkers) التي تراقب التطبيق.
-
-ثم يوفر SafeKit **موازنة حمل الشبكة** و**تجاوز الفشل التلقائي**. وتتوسع الخدمة وتبقى متاحة.
-
-### كيف يبسّط SafeKit موازنة الحمل مقارنةً بالحلول المادية؟ {#software-load-balancing-vs-hardware}
-
-يستبدل SafeKit أجهزة موازنة الحمل **بحل برمجي فقط**. لا تحتاج إلى جهاز مخصص: يعمل SafeKit مباشرةً على خوادم تطبيقات **Windows أو Linux**.
-
-يمكن لموردي البرامج أيضًا تقديم **توافر عالٍ بنظام OEM**: فهم يدمجون **SafeKit** في تطبيقاتهم. ويقدمون **حلًا برمجيًا فقط وجاهزًا للتجميع** مع موازنة حمل وتجاوز فشل مدمجين.
-
-### ما مزايا موازنة الحمل البرمجية لـ {{ $app }}؟ {#software-load-balancing-benefits}
-
-يستبدل SafeKit الأجهزة المكلفة بالبرمجيات. والمزايا هي:
-
-  * **أداء عالٍ:** يدير SafeKit حركة المرور وعنوان IP الافتراضي (VIP) في نواة نظام التشغيل. لا تحتاج إلى معدات شبكات إضافية.
-  * **تشغيل بسيط:** يدير مسؤولو الأنظمة المجموعة من خلال وحدة تحكم ويب واحدة. ولا يحتاجون إلى شهادة في الشبكات.
-  * **تكلفة إجمالية أقل:** لا تشتري موازنات حمل مادية ولا تصونها. وهذا يقلل الاستثمار (CAPEX) وتكاليف الصيانة.
-
-### بمَ تختلف مراقبة SafeKit عن فحوصات سلامة NLB القياسية؟ {#application-monitoring-vs-nlb-health-checks}
-
-تستخدم موازنات الحمل القياسية **أوامر ping** بسيطة وفحوصات للمنافذ. وهي تتحقق فقط من أن الخادم يعمل. يتضمن SafeKit **أدوات فحص للتطبيقات**: فهي تفحص عمليات التطبيق.
-
-لذلك يستطيع SafeKit اكتشاف تطبيق متعطل على خادم يعمل. ثم **يعيد تشغيل الخدمة تلقائيًا** أو يرسل حركة المرور إلى خادم آخر. ولا تستطيع حلول NLB القياسية القيام بذلك.
-
-### هل يمكنني إعداد مجموعة <span class="notranslate farm-term" translate="no">farm</span> لـ {{ $app }} دون مهارات في التجميع؟ {#farm-cluster-without-clustering-skills}
-
-نعم. يشرح [دليل التثبيت السريع]({{ .Get "guide" }}) كيفية إعداد مجموعة <span class="notranslate farm-term" translate="no">farm</span>. لا تحتاج إلى مهارات في الشبكات أو التجميع. يتولى **عنوان IP الافتراضي** في SafeKit موازنة الحمل. وهذا الحل أبسط في النشر والصيانة من حلول NLB التقليدية.
-
-### ما التطبيقات الأخرى التي يمكن لـ SafeKit حمايتها؟ {#supported-applications-and-environments}
-
-يعمل SafeKit **على Windows وLinux**. ومع مجموعات mirror، يوفر أيضًا **النسخ المتماثل المتزامن في الوقت الفعلي** وتجاوز الفشل التلقائي لما يلي:
-
-  * **الأجهزة الافتراضية:** أجهزة Hyper-V أو KVM الافتراضية الكاملة.
-  * **الحاويات:** Docker و Podman و K3s (Kubernetes).
-  * **البيانات والخدمات:** المجلدات والخدمات وقواعد البيانات.
-  * **السحابة:** التطبيقات التي تعمل في السحابة.
-
-💡 [اطلع على القائمة الكاملة لحلول التوافر العالي من SafeKit](/solutions/)
+<a class="btn-quick-install" href="{{ .Get "guide" }}">⚡ دليل التثبيت السريع: مجموعة <span class="notranslate farm-term" translate="no">farm</span> ></a>
 
 {{ $.Page.RenderString (printf "{{%%  insert-safekit-farm-ar app=%q  %%}}" (.Get "app")) }}
 
-## مقارنة: مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit لـ {{ $app }} مقابل موازنات الحمل المادية {#safekit-farm-ha-comparison}
+## مقارنة: مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit مقابل موازنات الحمل المادية {#safekit-farm-ha-comparison}
 
 | الميزة | مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit (برمجية) | موازنات الحمل المادية |
 |---|---|---|
@@ -96,3 +39,52 @@
 ## دليل الفيديو: تكوين مجموعة <span class="notranslate farm-term" translate="no">farm</span> من SafeKit {#videoguide-safekit-farm-cluster}
 
 {{ $.Page.RenderString "{{%  insert-safekit-farm-video-ar  %}}" }}
+
+## كيف ينفذ SafeKit موازنة حمل الشبكة لـ {{ $app }}؟ {#safekit-farm-ha-cluster}
+
+### ما حل <span class="notranslate farm-term" translate="no">farm</span> من SafeKit؟ {#safekit-farm-nlb-solution}
+
+يوفر SafeKit موازنة حمل الشبكة والتوافر العالي على خادمين أو أكثر. لا تحتاج إلى موازن حمل مادي أو إلى مهارات شبكات خاصة.
+
+أنت تحدد:
+
+  * عنوان IP افتراضي مع قواعد موازنة الحمل،
+  * أسماء خدمات التطبيق،
+  * أدوات الفحص (checkers) التي تراقب التطبيق.
+
+ثم يوفر SafeKit **موازنة حمل الشبكة** و**تجاوز الفشل التلقائي**. وتتوسع الخدمة وتبقى متاحة.
+
+### كيف يبسّط SafeKit موازنة الحمل مقارنةً بالحلول المادية؟ {#software-load-balancing-vs-hardware}
+
+يستبدل SafeKit أجهزة موازنة الحمل **بحل برمجي فقط**. لا تحتاج إلى جهاز مخصص: يعمل SafeKit مباشرةً على خوادم تطبيقات **Windows أو Linux**.
+
+يمكن لموردي البرامج أيضًا تقديم **توافر عالٍ بنظام OEM**: فهم يدمجون **SafeKit** في تطبيقاتهم. ويقدمون **حلًا برمجيًا فقط وجاهزًا للتجميع** مع موازنة حمل وتجاوز فشل مدمجين.
+
+### ما مزايا موازنة الحمل البرمجية؟ {#software-load-balancing-benefits}
+
+يستبدل SafeKit الأجهزة المكلفة بالبرمجيات. والمزايا هي:
+
+  * **أداء عالٍ:** يدير SafeKit حركة المرور وعنوان IP الافتراضي (VIP) في نواة نظام التشغيل. لا تحتاج إلى معدات شبكات إضافية.
+  * **تشغيل بسيط:** يدير مسؤولو الأنظمة المجموعة من خلال وحدة تحكم ويب واحدة. ولا يحتاجون إلى شهادة في الشبكات.
+  * **تكلفة إجمالية أقل:** لا تشتري موازنات حمل مادية ولا تصونها. وهذا يقلل الاستثمار (CAPEX) وتكاليف الصيانة.
+
+### بمَ تختلف مراقبة SafeKit عن فحوصات سلامة NLB القياسية؟ {#application-monitoring-vs-nlb-health-checks}
+
+تستخدم موازنات الحمل القياسية **أوامر ping** بسيطة وفحوصات للمنافذ. وهي تتحقق فقط من أن الخادم يعمل. يتضمن SafeKit **أدوات فحص للتطبيقات**: فهي تفحص عمليات التطبيق.
+
+لذلك يستطيع SafeKit اكتشاف تطبيق متعطل على خادم يعمل. ثم **يعيد تشغيل الخدمة تلقائيًا** أو يرسل حركة المرور إلى خادم آخر. ولا تستطيع حلول NLB القياسية القيام بذلك.
+
+### هل يمكنني إعداد مجموعة <span class="notranslate farm-term" translate="no">farm</span> دون مهارات في التجميع؟ {#farm-cluster-without-clustering-skills}
+
+نعم. يشرح [دليل التثبيت السريع]({{ .Get "guide" }}) كيفية إعداد مجموعة <span class="notranslate farm-term" translate="no">farm</span>. لا تحتاج إلى مهارات في الشبكات أو التجميع. يتولى **عنوان IP الافتراضي** في SafeKit موازنة الحمل. وهذا الحل أبسط في النشر والصيانة من حلول NLB التقليدية.
+
+### ما التطبيقات الأخرى التي يمكن لـ SafeKit حمايتها؟ {#supported-applications-and-environments}
+
+يعمل SafeKit **على Windows وLinux**. ومع مجموعات mirror، يوفر أيضًا **النسخ المتماثل المتزامن في الوقت الفعلي** وتجاوز الفشل التلقائي لما يلي:
+
+  * **الأجهزة الافتراضية:** أجهزة Hyper-V أو KVM الافتراضية الكاملة.
+  * **الحاويات:** Docker و Podman و K3s (Kubernetes).
+  * **البيانات والخدمات:** المجلدات والخدمات وقواعد البيانات.
+  * **السحابة:** التطبيقات التي تعمل في السحابة.
+
+💡 [اطلع على القائمة الكاملة لحلول التوافر العالي من SafeKit](/solutions/)

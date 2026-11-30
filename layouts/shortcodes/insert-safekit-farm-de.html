@@ -1,66 +1,55 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.14 | Translation LLM | 24 expressions */}}
-{{/* Shortcode: insert-safekit-farm-en — 8 instances in 8 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-farm-de — 8 instances in 8 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "Ihre kritischen Anwendungen" -}}
 
+## Wie funktioniert der SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster für {{ $app }}? {#safekit-farm-cluster}
 
+### Virtuelle IP-Adresse in einem <span class="notranslate farm-term" translate="no">Farm</span>-Cluster {#virtual-ip-address-farm}
 
-## Wie funktioniert das SafeKit Cluster im <span class="notranslate farm-term" translate="no">farm</span>-Modus mit {{ .Get "app" }} ? {#safekit-farm-cluster}
+![Netzwerklastverteilung und Failover für {{ $app }} in einem SafeKit-Farm-Cluster](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
 
-### Virtuelle IP-Adresse in einem Cluster <span class="notranslate farm-term" translate="no">farm</span>-Modus {#virtual-ip-address-farm}
+In dieser Abbildung läuft die Anwendung auf 3 Servern. Ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster kann 2 oder mehr Server haben. Die Benutzer verbinden sich mit einer virtuellen IP-Adresse.
 
+Die [virtuelle IP-Adresse](/best-practises/how-a-virtual-ip-address-works/) wird lokal auf jedem Server des <span class="notranslate farm-term" translate="no">Farm</span>-Clusters konfiguriert. Alle Server empfangen den eingehenden Datenverkehr an die virtuelle IP-Adresse. Ein Netzwerkfilter im Kernel jedes Servers verteilt den Datenverkehr auf die Server.
 
-![Wie das SafeKit Cluster {{ .Get "app" }}-Netzwerk-Lastausgleich und Failover implementiert](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
-
-
-In der vorherigen Abbildung läuft die {{ .Get "app" }} Anwendung auf 3 Servern (3 ist ein Beispiel, es können auch 2 oder mehr sein). Die Benutzer sind mit einer virtuellen IP-Adresse verbunden.
-
-Die [virtuelle IP-Adresse](/de/best-practises/how-a-virtual-ip-address-works/) wird lokal auf jedem Server im <span class="notranslate farm-term" translate="no">farm</span>-Mode-Cluster konfiguriert.  
-Der eingehende Datenverkehr an die virtuelle IP-Adresse wird von allen Servern empfangen und von einem Netzwerkfilter im Kernel jedes Servers unter ihnen aufgeteilt.
-
-SafeKit erkennt Hardware- und Softwarefehler, konfiguriert Netzwerkfilter im Fehlerfall neu und bietet konfigurierbare Anwendungsprüfer und Wiederherstellungsskripte.
+SafeKit erkennt Hardware- und Softwareausfälle. Nach einem Ausfall konfiguriert es die Netzwerkfilter neu. SafeKit bietet außerdem Anwendungs-Checker und Wiederherstellungsskripte, die Sie konfigurieren können.
 
 ### Lastverteilung in einem Netzwerkfilter {#network-load-balancing}
 
-Der Algorithmus für den Netzwerklastenausgleich innerhalb des Netzwerkfilters basiert auf der Identität der Client-Pakete (Client-IP-Adresse, Client-TCP-Port). Abhängig von der Identität des Client-Paket-Eingangs akzeptiert nur ein Filter in einem Server das Paket; die anderen Filter in anderen Servern lehnen es ab.
+Der Lastverteilungsalgorithmus im Netzwerkfilter verwendet die Identität der Client-Pakete: die IP-Adresse und den TCP-Port des Clients. Für jedes Paket akzeptiert nur ein Filter auf einem Server das Paket. Die Filter auf den anderen Servern verwerfen es.
 
-Sobald ein Paket vom Filter auf einem Server akzeptiert wird, werden nur die CPU und der Arbeitsspeicher dieses Servers von der {{ .Get "app" }} Anwendung verwendet, die auf die Anfrage des Clients antwortet. Die Ausgabemeldungen werden direkt vom Anwendungsserver an den Client gesendet.
+Wenn ein Server ein Paket akzeptiert, werden nur die CPU und der Arbeitsspeicher dieses Servers verwendet, um die Client-Anfrage zu beantworten. Der Server sendet seine Antworten direkt an den Client.
 
-Wenn ein Server ausfällt, konfiguriert das <span class="notranslate farm-term" translate="no">farm</span> Heartbeat-Protokoll die Filter im Netzwerk-Lastenausgleichscluster neu, um den Datenverkehr auf den verbleibenden verfügbaren Servern neu auszubalancieren.
+Fällt ein Server aus, konfiguriert das <span class="notranslate farm-term" translate="no">Farm</span>-Heartbeat-Protokoll die Filter neu. Der Datenverkehr wird dann auf die verbleibenden Server verteilt.
 
 ### Zustandsbehaftete oder zustandslose Anwendungen {#stateful-stateless}
 
-Bei einer zustandsbehafteten {{ .Get "app" }} Anwendung besteht eine Sitzungsaffinität. Derselbe Client muss über mehrere TCP-Sitzungen mit demselben Server verbunden sein, um seinen Kontext auf dem Server abzurufen. In diesem Fall wird die SafeKit Lastverteilungsregel auf der Client-IP-Adresse konfiguriert. Somit ist derselbe Client immer über mehrere TCP-Sitzungen mit demselben Server verbunden. Und verschiedene Clients werden auf verschiedene Server in der <span class="notranslate farm-term" translate="no">farm</span> verteilt.
+Eine **zustandsbehaftete** Anwendung verwendet Sitzungsaffinität: Der Kontext eines Clients ist auf einem Server gespeichert. Der Client muss sich daher für alle seine TCP-Sitzungen mit demselben Server verbinden. In diesem Fall basiert die Lastverteilungsregel auf der IP-Adresse des Clients. Derselbe Client verbindet sich immer mit demselben Server, und verschiedene Clients werden auf die Server der <span class="notranslate farm-term" translate="no">Farm</span> verteilt.
 
-Bei einer zustandslosen {{ .Get "app" }} Anwendung gibt es keine Sitzungsaffinität. Derselbe Client kann über mehrere TCP-Sitzungen mit verschiedenen Servern in der <span class="notranslate farm-term" translate="no">farm</span> verbunden sein. Es wird kein Kontext lokal auf einem Server von einer Sitzung zur nächsten gespeichert. In diesem Fall wird die SafeKit Lastverteilungsregel auf der TCP-Client-Sitzungsidentität konfiguriert. Diese Konfiguration ist die beste für die Verteilung von Sitzungen zwischen Servern, erfordert jedoch einen TCP-Dienst ohne Sitzungsaffinität.
+Eine **zustandslose** Anwendung verwendet keine Sitzungsaffinität: Zwischen zwei Sitzungen wird kein Kontext auf einem Server gespeichert. Ein Client kann sich daher für verschiedene TCP-Sitzungen mit verschiedenen Servern der <span class="notranslate farm-term" translate="no">Farm</span> verbinden. In diesem Fall basiert die Lastverteilungsregel auf der TCP-Sitzung des Clients. Diese Regel verteilt die Sitzungen am besten auf die Server, aber der TCP-Dienst darf keine Sitzungsaffinität benötigen.
 
-### Wie konfiguriert man einen SafeKit Cluster im <span class="notranslate farm-term" translate="no">farm</span>-Modus für {{ .Get "app" }} ? {#safekit-farm-cluster-configuration}
+### Wie konfiguriert man einen SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster? {#safekit-farm-cluster-configuration}
 
+![SafeKit-Webkonsole: Konfiguration eines Farm-Clusters mit Netzwerklastverteilung und virtueller IP-Adresse](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-![SafeKit Web Console: Cluster-Konfiguration für das Lastausgleichsverfahren im {{ .Get "app" }} und die Verwaltung virtueller IPs.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+Ein **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster** bietet Hochverfügbarkeit und Skalierbarkeit von Diensten. Alle Knoten empfangen den eingehenden Datenverkehr gleichzeitig. Sie konfigurieren:
 
+  * **Dienste mit Lastverteilung (Registerkarte Macros):** die Dienste der Anwendung (zum Beispiel Apache, IIS oder Nginx), die auf allen Knoten laufen.
+  * **Heartbeat-Netzwerke:** Sie erkennen, wenn ein Knoten die <span class="notranslate farm-term" translate="no">Farm</span> verlässt. Die Last wird dann sofort neu verteilt.
+  * **Virtuelle IP-Adresse (<span class="notranslate farm-term" translate="no">Farm</span>-VIP):** Anders als bei einem Mirror-Cluster wird die <span class="notranslate farm-term" translate="no">Farm</span>-VIP von allen Knoten gemeinsam genutzt. Ein Filteralgorithmus im Kernel verteilt den Netzwerkverkehr.
+  * **Lastverteilungsregeln:** die Regel für die Verteilung des Datenverkehrs, basierend auf der Quell-IP-Adresse oder dem Port.
+  * **Checker:** Sie überwachen die Anwendung und starten sie automatisch neu, wenn ein Prozess ausfällt.
 
-Das **SafeKit Cluster im <span class="notranslate farm-term" translate="no">farm</span> Modus** ist für eine hohe Verfügbarkeit und Skalierbarkeit von Diensten ausgelegt. Die Konfiguration konzentriert sich auf die gleichzeitige Verteilung des eingehenden Datenverkehrs auf beide Knoten:
+### Wie überwacht man einen SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster? {#safekit-farm-cluster-monitoring}
 
-  * **Lastverteilungsdienste (Registerkarte „Makros“):** Definieren Sie die spezifischen Anwendungsdienste (z. B. Apache, IIS, Nginx), die auf allen Knoten aktiv bleiben sollen.
-  * **Heartbeat-Netzwerk(e):** Kommunikationspfad(e), die verwendet werden, um zu erkennen, ob ein Knoten die <span class="notranslate farm-term" translate="no">farm</span> verlassen hat, wodurch eine sofortige Umverteilung der Last ausgelöst wird.
-  * **Virtuelle IP (<span class="notranslate farm-term" translate="no">Farm</span> VIP):** Im Gegensatz zu einem Mirror-Cluster wird die <span class="notranslate farm-term" translate="no">Farm</span> VIP zwischen den Knoten unter Verwendung eines Kernel-Filteralgorithmus zur Verteilung des Netzwerkverkehrs gemeinsam genutzt.
-  * **Lastausgleichsregeln:** Definieren Sie die Richtlinie für die Datenverkehrsverteilung basierend auf der Quell-IP-Adresse oder dem Port.
-  * **Checkers:** Überwachen Sie den Zustand der Anwendung und lösen Sie einen automatischen Neustart aus, wenn ein Prozessfehler erkannt wird.
+![SafeKit-Webkonsole: Überwachung eines Farm-Clusters mit 2 Knoten, beide Knoten im Zustand UP mit aktiver Lastverteilung](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
+In einem <span class="notranslate farm-term" translate="no">Farm</span>-Cluster sind alle Knoten aktiv (**Aktiv-Aktiv**) und teilen sich die Last. In diesem Beispiel hat der Cluster 2 Knoten:
 
-### Wie überwacht man einen SafeKit Cluster im <span class="notranslate farm-term" translate="no">farm</span>-Modus für {{ .Get "app" }} ? {#safekit-farm-cluster-monitoring}
+  * **Zustand UP (50 % auf jedem Knoten):** In einer funktionierenden <span class="notranslate farm-term" translate="no">Farm</span> sind beide Knoten UP (50 %). Beide empfangen und verarbeiten Client-Anfragen über die gemeinsame virtuelle IP-Adresse.
+  * **Automatische Neuverteilung:** Fällt ein Knoten aus, zeigt die Konsole den anderen Knoten mit 100 % des Datenverkehrs. Es gibt keine Failover-Verzögerung, da der andere Knoten bereits aktiv ist. Nur die Erkennung des Ausfalls dauert einige Sekunden.
+  * **Wiederaufnahme eines Knotens:** Wenn ein reparierter Knoten neu startet, wechselt er von STOP zu UP. Er erhält dann automatisch seinen Anteil an der Last. Kein Eingriff des Administrators ist nötig.
+  * **Keine Datensynchronisation:** Ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster hat keinen orangefarbenen Resynchronisationszustand. Die Knoten sind zustandslos oder nutzen eine gemeinsame Back-End-Datenbank. Sie können diese Datenbank separat mit einem Mirror-Cluster schützen.
 
-
-![SafeKit Console: Überwachung eines Cluster-Systems im Farm-Modus mit 2 Knoten, das beide {{ .Get "app" }} Knoten im UP Zustand mit aktiver Lastverteilung anzeigt.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-Die Überwachung eines Clusters im <span class="notranslate farm-term" translate="no">farm</span> Modus bietet Transparenz über den **Active-Active-** Charakter der Infrastruktur, bei dem alle Knoten zur Leistung der Anwendung beitragen (in diesem Beispiel werden 2 Knoten angezeigt):
-
-  * **UP Status (50 % auf 2 Knoten):** In einer gesunden <span class="notranslate farm-term" translate="no">farm</span> befinden sich beide Knoten im Status „ UP “ (50 %), was bedeutet, dass beide aktiv Client-Anfragen über die gemeinsam genutzte virtuelle IP-Adresse empfangen und verarbeiten.
-  * **Automatische Neuausrichtung:** Wenn ein Knoten ausfällt, zeigt die Konsole visuell an, dass der verbleibende Knoten 100 % des Datenverkehrs übernimmt. Es gibt keine „Failover“-Verzögerung, da der überlebende Knoten bereits aktiv ist (abgesehen von einer Erkennungszeit von einigen Sekunden).
-  * **Knoteneinfügung:** Wenn ein reparierter Knoten neu gestartet wird, wechselt er von „ STOP “ zu „ UP “ und beginnt automatisch, ohne Eingreifen des Administrators, mit dem Empfang seines Teils der Last.
-  * **Keine Datensynchronisierung:** Beachten Sie, dass in einem Cluster <span class="notranslate farm-term" translate="no">farm</span>-Modus kein „orangener“ Resynchronisierungsstatus vorhanden ist, da die Knoten zustandslos sein oder eine Backend-Datenbank gemeinsam nutzen sollen (die in einem Mirror-Cluster separat geschützt werden kann).
-
-
-Über einfache Status-Symbole hinaus bietet die Benutzeroberfläche eine Ein-Klick-Knotenverwaltung, mit der Sie einen Knoten für geplante Wartungsarbeiten manuell stoppen oder starten können, während die gemeinsam genutzte virtuelle IP-Adresse den Datenverkehr automatisch neu verteilt, ohne die Benutzeraktivität zu unterbrechen.
+Mit der Konsole können Sie außerdem einen Knoten mit einem Klick stoppen oder starten, zum Beispiel für eine geplante Wartung. Die gemeinsame virtuelle IP-Adresse verteilt den Datenverkehr dann neu, und die Benutzer werden nicht unterbrochen.

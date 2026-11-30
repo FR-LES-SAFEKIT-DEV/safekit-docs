@@ -1,66 +1,55 @@
-{{/* translation: translate_md 2026-11-07.15 | glossaire 2026-11-07.14 | Translation LLM | 23 expressions */}}
-{{/* Shortcode: insert-safekit-farm-en — 8 instances in 8 files */}}
-{{/* Parameters: app */}}
+{{/* Shortcode: insert-safekit-farm-nl — 8 instances in 8 files */}}
+{{/* Parameters: app (optional; omitted or "" = generic text) */}}
 {{/* Source: content\_index.md */}}
+{{- $app := .Get "app" | default "uw kritieke applicaties" -}}
 
+## Hoe werkt het SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster voor {{ $app }}? {#safekit-farm-cluster}
 
+### Virtueel IP-adres in een <span class="notranslate farm-term" translate="no">Farm</span>-cluster {#virtual-ip-address-farm}
 
-## Hoe werkt het SafeKit cluster in <span class="notranslate farm-term" translate="no">farm</span> met {{ .Get "app" }} ? {#safekit-farm-cluster}
+![Netwerktaakverdeling en failover voor {{ $app }} in een SafeKit-farm-cluster](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
 
-### Virtueel IP-adres in een cluster in <span class="notranslate farm-term" translate="no">farm</span> {#virtual-ip-address-farm}
+In deze afbeelding draait de applicatie op 3 servers. Een <span class="notranslate farm-term" translate="no">Farm</span>-cluster kan 2 of meer servers hebben. Gebruikers maken verbinding met een virtueel IP-adres.
 
+Het [virtuele IP-adres](/best-practises/how-a-virtual-ip-address-works/) wordt lokaal geconfigureerd op elke server van het <span class="notranslate farm-term" translate="no">Farm</span>-cluster. Alle servers ontvangen het inkomende verkeer naar het virtuele IP-adres. Een netwerkfilter in de kernel van elke server verdeelt het verkeer over de servers.
 
-![Hoe het SafeKit cluster de taakverdeling en failover {{ .Get "app" }} netwerk implementeert](/wp-content/uploads/2023/02/safekit-up-up-up-300.png "w:300")
-
-
-In de vorige afbeelding wordt de {{ .Get "app" }} applicatie uitgevoerd op de 3 servers (3 is een voorbeeld, het kunnen er 2 of meer zijn). Gebruikers zijn verbonden met een virtueel IP-adres.
-
-Het [virtuele IP-adres](/nl/best-practises/how-a-virtual-ip-address-works/) wordt lokaal geconfigureerd op elke server in het cluster in de <span class="notranslate farm-term" translate="no">farm</span>.  
-Het inkomende verkeer naar het virtuele IP-adres wordt ontvangen door alle servers en over hen verdeeld door een netwerkfilter in de kernel van elke server.
-
-SafeKit detecteert hardware- en softwarefouten, reconfigureert netwerkfilters in geval van een storing en biedt configureerbare applicatiecontroleprogramma's en herstelscripts.
+SafeKit detecteert hardware- en softwarestoringen. Na een storing configureert het de netwerkfilters opnieuw. SafeKit biedt ook applicatiecheckers en herstelscripts die u kunt configureren.
 
 ### Taakverdeling in een netwerkfilter {#network-load-balancing}
 
-Het netwerkbelastingverdelingsalgoritme in het netwerkfilter is gebaseerd op de identiteit van de clientpakketten (client-IP-adres, client-TCP-poort). Afhankelijk van de identiteit van de clientpakketinvoer accepteert slechts één filter op een server het pakket; de andere filters op andere servers weigeren het.
+Het taakverdelingsalgoritme in het netwerkfilter gebruikt de identiteit van de clientpakketten: het IP-adres en de TCP-poort van de client. Voor elk pakket accepteert slechts één filter, op één server, het pakket. De filters op de andere servers weigeren het.
 
-Zodra een pakket door het filter op een server is geaccepteerd, worden alleen de CPU en het geheugen van deze server gebruikt door de {{ .Get "app" }} applicatie die reageert op het verzoek van de client. De uitvoerberichten worden rechtstreeks van de applicatieserver naar de client verzonden.
+Wanneer een server een pakket accepteert, worden alleen de CPU en het geheugen van die server gebruikt om de aanvraag van de client te beantwoorden. De server stuurt zijn antwoorden rechtstreeks naar de client.
 
-Als een server uitvalt, reconfigureert het <span class="notranslate farm-term" translate="no">farm</span> heartbeatprotocol de filters in het netwerkloadbalancingcluster om het verkeer opnieuw te verdelen over de resterende beschikbare servers.
+Als een server uitvalt, configureert het <span class="notranslate farm-term" translate="no">Farm</span>-heartbeatprotocol de filters opnieuw. Het verkeer wordt dan verdeeld over de resterende servers.
 
-### Toepassingen met of zonder status {#stateful-stateless}
+### Stateful of stateless applicaties {#stateful-stateless}
 
-Bij een stateful {{ .Get "app" }} applicatie is er sprake van sessieaffiniteit. Dezelfde client moet verbonden zijn met dezelfde server via meerdere TCP-sessies om de context op de server op te halen. In dit geval wordt de SafeKit taakverdelingsregel geconfigureerd op het IP-adres van de client. Zo is dezelfde client altijd verbonden met dezelfde server via meerdere TCP-sessies. En verschillende clients worden verdeeld over verschillende servers in de <span class="notranslate farm-term" translate="no">farm</span>.
+Een **stateful** applicatie gebruikt sessieaffiniteit: de context van een client wordt op één server opgeslagen. De client moet daarom voor al zijn TCP-sessies verbinding maken met dezelfde server. In dit geval is de taakverdelingsregel gebaseerd op het IP-adres van de client. Dezelfde client maakt altijd verbinding met dezelfde server, en verschillende clients worden verdeeld over de servers van de <span class="notranslate farm-term" translate="no">Farm</span>.
 
-Bij een stateless {{ .Get "app" }} applicatie is er geen sessieaffiniteit. Dezelfde client kan op meerdere TCP-sessies verbonden zijn met verschillende servers in de <span class="notranslate farm-term" translate="no">farm</span>. Er wordt geen context lokaal opgeslagen op een server van de ene sessie naar de andere. In dit geval wordt de SafeKit taakverdelingsregel geconfigureerd op de TCP-clientsessie-identiteit. Deze configuratie is de beste voor het verdelen van sessies tussen servers, maar vereist een TCP-service zonder sessieaffiniteit.
+Een **stateless** applicatie gebruikt geen sessieaffiniteit: tussen twee sessies wordt geen context op een server opgeslagen. Een client kan daarom voor verschillende TCP-sessies verbinding maken met verschillende servers van de <span class="notranslate farm-term" translate="no">Farm</span>. In dit geval is de taakverdelingsregel gebaseerd op de TCP-sessie van de client. Deze regel geeft de beste verdeling van de sessies over de servers, maar de TCP-service mag geen sessieaffiniteit nodig hebben.
 
-### Hoe configureer ik een SafeKit cluster in <span class="notranslate farm-term" translate="no">farm</span> voor {{ .Get "app" }} ? {#safekit-farm-cluster-configuration}
+### Hoe configureert u een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster? {#safekit-farm-cluster-configuration}
 
+![SafeKit-webconsole: configuratie van een farm-cluster, met netwerktaakverdeling en virtueel IP-adres](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
 
-![SafeKit Web Console: Clusterconfiguratie voor netwerklastverdeling {{ .Get "app" }} en virtueel IP-beheer.](/wp-content/uploads/2026/01/safekit-farm-cluster-config.png "w:966")
+Een **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster** biedt hoge beschikbaarheid en schaalbaarheid van services. Alle nodes ontvangen het inkomende verkeer tegelijk. U configureert:
 
+  * **Services met taakverdeling (tabblad Macros):** de services van de applicatie (bijvoorbeeld Apache, IIS of Nginx) die op alle nodes draaien.
+  * **Heartbeatnetwerken:** ze detecteren wanneer een node de <span class="notranslate farm-term" translate="no">Farm</span> verlaat. De belasting wordt dan meteen opnieuw verdeeld.
+  * **Virtueel IP-adres (<span class="notranslate farm-term" translate="no">Farm</span>-VIP):** anders dan bij een mirror-cluster wordt het <span class="notranslate farm-term" translate="no">Farm</span>-VIP door alle nodes gedeeld. Een filteralgoritme in de kernel verdeelt het netwerkverkeer.
+  * **Taakverdelingsregels:** de regel voor de verdeling van het verkeer, gebaseerd op het bron-IP-adres of de poort.
+  * **Checkers:** ze bewaken de applicatie en herstarten die automatisch als een proces uitvalt.
 
-Het **SafeKit cluster in <span class="notranslate farm-term" translate="no">farm</span>** is ontworpen voor hoge beschikbaarheid en schaalbaarheid van services. De configuratie richt zich op het distribueren van inkomend verkeer over beide knooppunten tegelijkertijd:
+### Hoe bewaakt u een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster? {#safekit-farm-cluster-monitoring}
 
-  * **Load Balanced Services (tabblad Macro's):** Definieer de specifieke applicatieservices (bijv. Apache, IIS, Nginx) die op alle knooppunten actief moeten blijven.
-  * **Heartbeat-netwerk(en):** Communicatiepad(en) die worden gebruikt om te detecteren of een knooppunt de <span class="notranslate farm-term" translate="no">farm</span> heeft verlaten, waardoor een onmiddellijke herverdeling van de belasting wordt geactiveerd.
-  * **Virtueel IP (<span class="notranslate farm-term" translate="no">Farm</span> VIP):** In tegenstelling tot een mirror-cluster wordt de <span class="notranslate farm-term" translate="no">Farm</span> VIP gedeeld tussen knooppunten met behulp van een kernel-filteralgoritme om het netwerkverkeer te verdelen.
-  * **Taakverdelingsregels:** definieer het verkeersdistributiebeleid op basis van het bron-IP-adres of de poort.
-  * **Checkers:** controleer de status van de toepassing en start deze automatisch opnieuw op als er een procesfout wordt gedetecteerd.
+![SafeKit-webconsole: bewaking van een farm-cluster met 2 nodes, met beide nodes in de status UP en actieve taakverdeling](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
 
+In een <span class="notranslate farm-term" translate="no">Farm</span>-cluster zijn alle nodes actief (**actief-actief**) en delen ze de belasting. In dit voorbeeld heeft het cluster 2 nodes:
 
-### Hoe monitor je een SafeKit cluster in <span class="notranslate farm-term" translate="no">farm</span> voor {{ .Get "app" }} ? {#safekit-farm-cluster-monitoring}
+  * **Status UP (50% op elke node):** in een gezonde <span class="notranslate farm-term" translate="no">Farm</span> zijn beide nodes UP (50%). Ze ontvangen en verwerken allebei clientaanvragen via het gedeelde virtuele IP-adres.
+  * **Automatische herverdeling:** als een node uitvalt, toont de console de andere node met 100% van het verkeer. Er is geen failoververtraging, omdat de andere node al actief is. Alleen de detectie van de storing duurt enkele seconden.
+  * **Terugkeer van een node:** wanneer een gerepareerde node opnieuw start, gaat hij van STOP naar UP. Daarna ontvangt hij automatisch zijn deel van de belasting. Er is geen actie van de beheerder nodig.
+  * **Geen gegevenssynchronisatie:** een <span class="notranslate farm-term" translate="no">Farm</span>-cluster heeft geen oranje hersynchronisatiestatus. De nodes zijn stateless, of ze delen een back-enddatabase. U kunt deze database apart beschermen met een mirror-cluster.
 
-
-![SafeKit Console: Monitoring van een cluster in farmmodus met 2 knooppunten, waarbij beide {{ .Get "app" }} knooppunten in UP status staan met actieve taakverdeling.](/wp-content/uploads/2026/01/safekit-farm-cluster-monitor.png "w:473")
-
-
-Het monitoren van een cluster in <span class="notranslate farm-term" translate="no">farm</span> modus biedt inzicht in de **Active-Active-** aard van de infrastructuur, waarbij alle knooppunten bijdragen aan de prestaties van de toepassing (in dit voorbeeld worden 2 knooppunten weergegeven):
-
-  * **UP status (50% op 2 knooppunten):** In een gezonde <span class="notranslate farm-term" translate="no">farm</span> bevinden beide knooppunten zich in de " UP "-status (50%), wat betekent dat ze beide actief clientverzoeken ontvangen en verwerken via het gedeelde virtuele IP-adres.
-  * **Automatische herverdeling:** Als één knooppunt uitvalt, toont de console visueel dat het resterende knooppunt 100% van het verkeer verwerkt. Er is geen "failover"-vertraging, aangezien het overgebleven knooppunt al actief is (afgezien van een detectietijd van een paar seconden).
-  * **Knooppuntinvoeging:** Wanneer een hersteld knooppunt opnieuw wordt gestart, gaat het van " STOP " naar " UP " en begint het automatisch met het ontvangen van zijn deel van de belasting zonder tussenkomst van de beheerder.
-  * **Geen gegevenssynchronisatie:** Merk op dat er in een cluster in <span class="notranslate farm-term" translate="no">farm</span> geen "oranje" resynchronisatiestatus is, aangezien knooppunten stateless zijn of een backend-database delen (die afzonderlijk kan worden beschermd in een mirror-cluster).
-
-
-Naast eenvoudige statuspictogrammen biedt de interface nodebeheer met één klik, waarmee u een node handmatig kunt stoppen of starten voor gepland onderhoud, terwijl het gedeelde virtuele IP-adres het verkeer automatisch opnieuw verdeelt zonder de gebruikersactiviteit te onderbreken.
+Met de console kunt u ook met één klik een node stoppen of starten, voor gepland onderhoud. Het gedeelde virtuele IP-adres verdeelt het verkeer dan opnieuw, en gebruikers worden niet onderbroken.
