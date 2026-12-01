@@ -21,7 +21,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 <a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Modulo Siemens Siveillance VMS ></a> 
 
 
-{{%  insert-safekit-solution-mirror-2-it app="Milestone XProtect" guide="/it/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/en/safekit-milestone-xprotect-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-it app="Milestone XProtect" guide="/it/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/it/safekit-milestone-xprotect-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-it  %}}
 

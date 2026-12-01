@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SafeKit 고가용성: 주요 이점, Nedap용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 다른 클러스터링 솔루션, 동영상 가이드: SafeKit mirror 클러스터 구성, SafeKit은 SAN 없이 Nedap용 고가용성 클러스터를 어떻게 구현합니까?, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-nedap-1024.jpg"
+image: "/images/ko/safekit-nedap-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Nedap"]
 # 자동 장애 조치를 지원하는 Nedap AEOS 이중화 {#nedap-aeos-redundancy-with-automatic-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-ko app="Nedap" guide="/ko/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/en/safekit-nedap-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ko app="Nedap" guide="/ko/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/ko/safekit-nedap-1024.jpg"  %}}
 
 {{%  insert-safekit-security-case-ko  %}}
 
