@@ -7,11 +7,13 @@ lang: "ko"
 topics: "SafeKit의 기능, 보호 수준 선택, 애플리케이션용 기성 모듈, 고객 사용 사례, 간단하고 예측 가능한 가격 책정, 고려해야 할 제한 사항, 세이프킷 비디오 라이브러리"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ko/safekit-mirror-farm-clusters.jpg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: Windows 및 Linux용 고가용성 소프트웨어 {#safekit-high-availability-software-for-windows-and-linux}
+
+![SafeKit Mirror 및 Farm 클러스터: 복제, 부하 분산 및 페일오버](/images/ko/safekit-mirror-farm-clusters.jpg)
 
 SafeKit은 두 대의 표준 서버를 SANless 고가용성 클러스터로 전환하여 애플리케이션을 계속 실행할 수 있도록 합니다. 실시간으로 데이터를 복제하고, 첫 번째 서버에 장애가 발생하면 두 번째 서버에서 애플리케이션을 다시 시작하며, 장애가 발생한 서버가 수리되면 자동으로 다시 통합합니다. 공유 스토리지나 클러스터 전문 지식 없이도 이미 보유하고 있는 서버에 설치할 수 있습니다.
 

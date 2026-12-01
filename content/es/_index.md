@@ -7,11 +7,13 @@ lang: "es"
 topics: "Qué hace SafeKit, Elija su nivel de protección, Módulos listos para usar con sus aplicaciones, Casos de uso de clientes, Precios sencillos y predecibles, Limitaciones a tener en cuenta, Videoteca de SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/es/safekit-mirror-farm-clusters.jpg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: software de alta disponibilidad para Windows y Linux {#safekit-high-availability-software-for-windows-and-linux}
+
+![Clústeres Mirror y Farm de SafeKit: replicación, balanceo de carga y failover](/images/es/safekit-mirror-farm-clusters.jpg)
 
 SafeKit convierte dos servidores estándar en un clúster de alta disponibilidad sin SAN que mantiene sus aplicaciones en funcionamiento. Replica sus datos en tiempo real, reinicia su aplicación en el segundo servidor si el primero falla y reintegra automáticamente el servidor fallido una vez reparado. Se instala en los servidores que ya tiene, sin necesidad de almacenamiento compartido ni experiencia en clústeres.
 
