@@ -6,7 +6,7 @@ category: "solutions"
 lang: "nl"
 topics: "Hoe het SafeKit mirror-cluster zonder SAN werkt met Podman, Hoe werkt het SafeKit mirror-cluster voor Podman?, Beperkingen van SafeKit-hoge beschikbaarheid, Vergelijking: SafeKit-cluster zonder SAN vs. traditionele Podman-HA, Vergelijking: SafeKit vs. open-source Linux HA (Pacemaker/Corosync/DRBD), Samenvatting: hoge beschikbaarheid voor Podman, FAQ: hoe implementeert SafeKit hoge beschikbaarheid voor Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/en/safekit-podman-5-1024.jpg"
+image: "/images/nl/safekit-podman-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Hoge beschikbaarheid voor Podman zonder gegevensverlies {#podman-high-availability-with-zero-data-loss}
 
-![Architectuur van het SafeKit-cluster voor hoge beschikbaarheid voor Podman: virtueel IP, automatische failover, automatische failback en realtime replicatie](/images/en/safekit-podman-5-1024.jpg "w:512")
+![Architectuur van het SafeKit-cluster voor hoge beschikbaarheid voor Podman: virtueel IP, automatische failover, automatische failback en realtime replicatie](/images/nl/safekit-podman-5-1024.jpg "w:512")
 
 **Hoge beschikbaarheid voor Podman-containers met de SafeKit-architectuur zonder SAN.**
 

@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Haute disponibilité SafeKit : principaux avantages, Comment fonctionne le cluster mirror SafeKit pour {{ $app }} ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit vs autres solutions de clustering, Guide vidéo : configurer un cluster mirror SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour {{ $app }} sans SAN ?, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/en/safekit-nedap-1024.jpg"
+image: "/images/fr/safekit-nedap-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Nedap"]
 # Redondance Nedap AEOS avec basculement automatique {#nedap-aeos-redundancy-with-automatic-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-fr app="Nedap" guide="/fr/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/en/safekit-nedap-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-fr app="Nedap" guide="/fr/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/fr/safekit-nedap-1024.jpg"  %}}
 
 {{%  insert-safekit-security-case-fr  %}}
 
