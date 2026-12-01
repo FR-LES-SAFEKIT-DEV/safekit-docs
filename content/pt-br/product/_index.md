@@ -7,11 +7,13 @@ lang: "pt-br"
 topics: "O que é SafeKit?, Por que um produto de alta disponibilidade SANless \"tudo em um\" é essencial?, Escolhendo sua estratégia de alta disponibilidade: HA de VM vs. HA de aplicação, Limitações SafeKit de Alta Disponibilidade, Videoteca SafeKit, Comparação do SafeKit com os Clusters Tradicionais de Alta Disponibilidade (HA), Pacotes de Software SafeKit HA - Versão 8.2, Sistemas operacionais e plataformas compatíveis, Chave de Avaliação SafeKit HA, Guias de configuração SafeKit para o seu cluster de alta disponibilidade, Suporte SafeKit, Treinamento e Certificação Gratuitos no SafeKit, Documentação de Marketing de Produto, Módulos de HA SafeKit e Guias de Instalação Rápida"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 53 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/pt-br/safekit-mirror-farm-clusters.jpg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: software de alta disponibilidade completo sem SAN {#safekit-all-in-one-high-availability-software-without-a-san}
+
+![Clusters Mirror e Farm SafeKit: replicação, balanceamento de carga e failover](/images/pt-br/safekit-mirror-farm-clusters.jpg)
 
 ## O que é SafeKit? {#what-is-safekit}
 

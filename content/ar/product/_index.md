@@ -7,11 +7,13 @@ lang: "ar"
 topics: "ما هو SafeKit؟, لماذا يُعد المنتج الشامل عالي التوافر الذي لا يحتاج إلى شبكة منطقة التخزين (SAN) ضروريًا؟, اختيار استراتيجية التوافر العالي: HA على مستوى الأجهزة الافتراضية مقابل التوافر HA على مستوى التطبيق, قيود التوافر العالي SafeKit, مكتبة فيديوهات SafeKit, مقارنة بين SafeKit وعناقيد التوافر العالي التقليدية (HA), حزم برامج SafeKit HA - الإصدار 8.2, أنظمة التشغيل والمنصات المدعومة, مفتاح تجربة SafeKit HA, أدلة تكوين SafeKit لمجموعة التوافر العالي (HA) الخاصة بك, دعم SafeKit, تدريب وشهادة مجانية على SafeKit, وثائق تسويق المنتج, وحدات SafeKit HA وأدلة التثبيت السريع"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ar/safekit-mirror-farm-clusters.jpg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: برنامج متكامل للتوافر العالي بدون SAN {#safekit-all-in-one-high-availability-software-without-a-san}
+
+![مجموعتا Mirror وFarm من SafeKit: النسخ المتماثل وموازنة الحمل وتجاوز الفشل](/images/ar/safekit-mirror-farm-clusters.jpg)
 
 ## ما هو SafeKit؟ {#what-is-safekit}
 

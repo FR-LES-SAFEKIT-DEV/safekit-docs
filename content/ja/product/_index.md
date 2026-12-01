@@ -7,11 +7,13 @@ lang: "ja"
 topics: "SafeKit とは？, オールインワンの SAN レス高可用性製品が不可欠な理由とは？, 高可用性戦略の選択：VM HA とアプリケーション HA, SafeKit High Availability の制限事項, SafeKit ビデオライブラリ, SafeKit と従来の高可用性 (HA) クラスターの比較, SafeKit HA ソフトウェアパッケージ - バージョン 8.2, サポートされているオペレーティングシステムとプラットフォーム, SafeKit HA トライアルキー, HA クラスター向け SafeKit 設定ガイド, SafeKit サポート, SafeKit の無料トレーニングと認定, 製品マーケティング資料, SafeKit HA モジュールとクイックインストールガイド"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ja/safekit-mirror-farm-clusters.jpg"
 schemaType: "WebPage"
 ---
 
 # SafeKit：SAN 不要のオールインワン高可用性ソフトウェア {#safekit-all-in-one-high-availability-software-without-a-san}
+
+![SafeKit Mirror と Farm クラスター：レプリケーション、負荷分散、フェイルオーバー](/images/ja/safekit-mirror-farm-clusters.jpg)
 
 ## SafeKit とは？ {#what-is-safekit}
 
