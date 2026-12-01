@@ -7,11 +7,13 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Kubernetes, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/Kubernetes, Instalação e configuração da solução SafeKit/Kubernetes em Linux (k3s.safe), Quais são os diferentes cenários em caso de isolamento de rede num cluster?, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/pt-pt/safekit-mirror-k3s-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: alta disponibilidade de Kubernetes K3s (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
+
+![Instalar SafeKit: alta disponibilidade de Kubernetes K3s (k3s.safe)](/images/pt-pt/safekit-mirror-k3s-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Kubernetes" mod="k3s"  %}}

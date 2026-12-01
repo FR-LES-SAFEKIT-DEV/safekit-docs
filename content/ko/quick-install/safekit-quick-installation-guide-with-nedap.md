@@ -7,11 +7,13 @@ lang: "ko"
 topics: "Nedap 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Nedap 솔루션 개요, Windows에 SafeKit/Nedap 솔루션 설치 (nedap.safe), SafeKit/Nedap 솔루션의 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/ko/safekit-nedap-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Nedap AEOS 고가용성 (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
+
+![SafeKit 설치: Nedap AEOS 고가용성 (nedap.safe)](/images/ko/safekit-nedap-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-ko app="Nedap" mod="nedap"  %}}

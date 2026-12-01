@@ -7,11 +7,13 @@ lang: "pt-pt"
 topics: "Antiga configuração passo a passo da solução SafeKit/Milestone XProtect"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/pt-pt/safekit-milestone-xprotect-1024-legacy.jpg"
 schemaType: "TechArticle"
 ---
 
 # Configuração SafeKit antiga para Milestone {#legacy-safekit-configuration-for-milestone}
+
+![Configuração SafeKit antiga para Milestone](/images/pt-pt/safekit-milestone-xprotect-1024-legacy.jpg)
 
 ## Antiga configuração passo a passo da solução SafeKit/Milestone XProtect {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

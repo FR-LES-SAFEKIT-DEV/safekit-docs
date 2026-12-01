@@ -7,11 +7,13 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para GCP, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/GCP, Instalação da solução SafeKit/GCP no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit/GCP, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/pt-pt/safekit-farm-gcp-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceamento de carga de Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+![Instalar SafeKit: balanceamento de carga de Google Cloud (farm.safe)](/images/pt-pt/safekit-farm-gcp-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-pt-pt app="GCP" mod="farm"  %}}

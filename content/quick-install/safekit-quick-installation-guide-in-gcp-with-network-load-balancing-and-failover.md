@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for GCP, SafeKit High Availability Limitations, Overview of the SafeKit / GCP solution, Installation of the SafeKit / GCP solution on Windows and Linux (farm.safe), Step by step configuration of the SafeKit / GCP solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/en/safekit-farm-gcp-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Google Cloud load balancing (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+![Install SafeKit for Google Cloud load balancing (farm.safe)](/images/en/safekit-farm-gcp-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-en app="GCP" mod="farm"  %}}

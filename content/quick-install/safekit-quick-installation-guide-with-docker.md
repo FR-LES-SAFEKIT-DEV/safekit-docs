@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Docker, SafeKit High Availability Limitations, Overview of the SafeKit / Docker solution, Installation of the SafeKit / Docker solution on Linux (mirror.safe), Step by step configuration of the SafeKit / Docker solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-docker-5-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Docker high availability (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
+
+![Install SafeKit for Docker high availability (mirror.safe)](/images/en/safekit-docker-5-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-en app="Docker" mod="mirror"  %}}

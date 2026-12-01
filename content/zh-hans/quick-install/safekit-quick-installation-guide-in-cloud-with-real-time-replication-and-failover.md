@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "Cloud 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit /云 mirror 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit / Cloud mirror 解决方案 (mirror.safe), SafeKit /Cloud mirror 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/zh-hans/safekit-cloud-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：云高可用（mirror.safe） {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+![安装 SafeKit：云高可用（mirror.safe）](/images/zh-hans/safekit-cloud-app-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Cloud" mod="mirror"  %}}

@@ -2,6 +2,7 @@
     document.addEventListener("click", function(event) {
         const target = event.target;
         const link = target.closest("a");
+        if (!link || !link.hasAttribute("href")) return;
         const path = link.pathname;
         const basename = path.substring(path.lastIndexOf('/') + 1);
 

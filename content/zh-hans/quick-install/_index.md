@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "SafeKit HA 模块和快速安装指南"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/zh-hans/safekit-mirror-farm-technical-guides.jpg"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit 快速安装指南 {#safekit-quick-installation-guides}
+
+![SafeKit 快速安装指南](/images/zh-hans/safekit-mirror-farm-technical-guides.jpg)
 
 
 {{%  insert-safekit-modules-zh-hans  %}}

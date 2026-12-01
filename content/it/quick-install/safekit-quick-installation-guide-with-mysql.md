@@ -7,11 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per MySQL, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/MySQL, Installazione della soluzione SafeKit/MySQL su Windows e Linux (mysql.safe), Configurazione passo-passo della soluzione SafeKit/MySQL Server, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mysql-solution, installation-of-the-safekit--mysql-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mysql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/it/safekit-mysql-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di MySQL (mysql.safe) {#install-safekit-for-mysql-high-availability-mysqlsafe}
+
+![Installa SafeKit per l’alta disponibilità di MySQL (mysql.safe)](/images/it/safekit-mysql-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-it app="MySQL" mod="mysql"  %}}

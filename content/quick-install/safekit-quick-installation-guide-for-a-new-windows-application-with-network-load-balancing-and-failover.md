@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Windows, SafeKit High Availability Limitations, Overview of the SafeKit / Windows solution, Installation of the SafeKit / Windows solution (farm.safe), Step by step configuration of the SafeKit / Windows solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/en/safekit-farm-windows-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Windows load balancing (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
+
+![Install SafeKit for Windows load balancing (farm.safe)](/images/en/safekit-farm-windows-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-en app="Windows" mod="farm"  %}}

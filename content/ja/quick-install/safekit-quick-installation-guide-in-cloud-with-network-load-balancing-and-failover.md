@@ -7,11 +7,13 @@ lang: "ja"
 topics: "Cloud の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit / Cloud ソリューションの概要, Windows および Linux への SafeKit /Cloud ソリューションのインストール (farm.safe), SafeKit / Cloud ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/ja/safekit-farm-cloud-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：クラウドの負荷分散（farm.safe） {#install-safekit-for-cloud-load-balancing-farmsafe}
+
+![SafeKit のインストール：クラウドの負荷分散（farm.safe）](/images/ja/safekit-farm-cloud-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-ja app="Cloud" mod="farm"  %}}

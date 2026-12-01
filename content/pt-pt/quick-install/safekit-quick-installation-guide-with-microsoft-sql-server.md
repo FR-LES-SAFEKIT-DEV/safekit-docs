@@ -7,11 +7,13 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Microsoft SQL Server, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/Microsoft SQL Server, Instalação da solução SafeKit/Microsoft SQL Server no Windows (sqlserver.safe), Configuração passo a passo da solução SafeKit/Microsoft SQL Server, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/pt-pt/safekit-sql-server-6-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: alta disponibilidade de SQL Server (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
+
+![Instalar SafeKit: alta disponibilidade de SQL Server (sqlserver.safe)](/images/pt-pt/safekit-sql-server-6-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Microsoft SQL Server" mod="sqlserver"  %}}

@@ -7,11 +7,13 @@ lang: "ko"
 topics: "AWS 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/AWS 솔루션 개요, Windows 및 Linux에 SafeKit/AWS 솔루션 설치 (farm.safe), SafeKit/AWS 솔루션 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/ko/safekit-farm-aws-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: AWS 부하 분산 (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
+
+![SafeKit 설치: AWS 부하 분산 (farm.safe)](/images/ko/safekit-farm-aws-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-ko app="AWS" mod="farm"  %}}

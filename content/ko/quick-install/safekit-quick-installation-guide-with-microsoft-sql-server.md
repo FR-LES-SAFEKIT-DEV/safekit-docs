@@ -7,11 +7,13 @@ lang: "ko"
 topics: "Microsoft SQL Server 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Microsoft SQL Server 솔루션 개요, Windows에 SafeKit/Microsoft SQL Server 솔루션 설치 (sqlserver.safe), SafeKit/Microsoft SQL Server 솔루션의 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/ko/safekit-sql-server-6-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: SQL Server 고가용성 (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
+
+![SafeKit 설치: SQL Server 고가용성 (sqlserver.safe)](/images/ko/safekit-sql-server-6-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-ko app="Microsoft SQL Server" mod="sqlserver"  %}}

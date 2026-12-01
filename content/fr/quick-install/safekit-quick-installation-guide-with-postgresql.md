@@ -7,11 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour PostgreSQL, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/PostgreSQL, Installation de la solution SafeKit/PostgreSQL sous Windows et Linux (postgresql.safe), Configuration pas à pas de la solution SafeKit/PostgreSQL, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--postgresql-solution, installation-of-the-safekit--postgresql-solution-on-windows-and-linux-postgresqlsafe, step-by-step-configuration-of-the-safekit--postgresql-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/fr/safekit-postgresql-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité PostgreSQL (postgresql.safe) {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
+
+![Installer SafeKit pour la haute disponibilité PostgreSQL (postgresql.safe)](/images/fr/safekit-postgresql-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-fr app="PostgreSQL" mod="postgresql.safe"  %}}

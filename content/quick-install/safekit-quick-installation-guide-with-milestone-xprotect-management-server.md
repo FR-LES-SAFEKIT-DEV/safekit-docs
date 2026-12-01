@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Milestone XProtect, SafeKit High Availability Limitations, Overview of the SafeKit / Milestone XProtect solution, Installation of the SafeKit / Milestone XProtect solution on Windows (milestone.safe), Step by step configuration of the SafeKit / Milestone XProtect solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-milestone-xprotect-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Milestone XProtect HA (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+![Install SafeKit for Milestone XProtect HA (milestone.safe)](/images/en/safekit-milestone-xprotect-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-en app="Milestone XProtect" mod="milestone"  %}}

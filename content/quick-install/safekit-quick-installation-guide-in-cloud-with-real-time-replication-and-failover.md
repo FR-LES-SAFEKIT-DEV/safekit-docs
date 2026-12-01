@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Cloud, SafeKit High Availability Limitations, Overview of the SafeKit / Cloud mirror solution, Installation of the SafeKit / Cloud mirror solution on Windows and Linux (mirror.safe), Step by step configuration of the SafeKit / Cloud mirror solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-cloud-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for cloud high availability (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+![Install SafeKit for cloud high availability (mirror.safe)](/images/en/safekit-cloud-app-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-en app="Cloud" mod="mirror"  %}}

@@ -7,11 +7,13 @@ lang: "ja"
 topics: "GCP の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/GCP ソリューションの概要, Windows および Linux への SafeKit/GCP ソリューションのインストール (farm.safe), SafeKit/GCP ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/ja/safekit-farm-gcp-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Google Cloud の負荷分散（farm.safe） {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+![SafeKit のインストール：Google Cloud の負荷分散（farm.safe）](/images/ja/safekit-farm-gcp-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-ja app="GCP" mod="farm"  %}}

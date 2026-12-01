@@ -7,11 +7,13 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para Cloud, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución mirror la nube de SafeKit, Instalación de la solución mirror SafeKit / Cloud en Windows y Linux (mirror.safe), Configuración paso a paso de la solución mirror SafeKit / Cloud, Demostración de la solución mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/es/safekit-cloud-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: alta disponibilidad en la nube (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+![Instalar SafeKit: alta disponibilidad en la nube (mirror.safe)](/images/es/safekit-cloud-app-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-es app="Cloud" mod="mirror"  %}}

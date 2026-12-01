@@ -7,11 +7,13 @@ lang: "ko"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/ko/safekit-milestone-xprotect-1024-migration.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit으로 Milestone 관리 서버 마이그레이션 {#migrating-the-milestone-management-server-with-safekit}
+
+![SafeKit으로 Milestone 관리 서버 마이그레이션](/images/ko/safekit-milestone-xprotect-1024-migration.jpg)
 
 ## Eviden SafeKit {#eviden-safekit}
 

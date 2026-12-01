@@ -7,11 +7,13 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Podman, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Podman-Lösung, Installation der SafeKit/Podman-Lösung unter Linux (mirror.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Podman-Lösung, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--podman-solution, installation-of-the-safekit--podman-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--podman-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/de/safekit-podman-5-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für Podman (mirror.safe) {#install-safekit-for-podman-high-availability-mirrorsafe}
+
+![SafeKit installieren: Hochverfügbarkeit für Podman (mirror.safe)](/images/de/safekit-podman-5-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-de app="Podman" mod="mirror"  %}}

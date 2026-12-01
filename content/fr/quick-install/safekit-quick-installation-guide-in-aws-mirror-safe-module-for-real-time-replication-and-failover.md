@@ -7,11 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour AWS, Limitations de la haute disponibilité SafeKit, Présentation de la solution mirror SafeKit/AWS, Installation de la solution mirror SafeKit/AWS sous Windows et Linux (mirror.safe), Configuration pas à pas de la solution mirror SafeKit/AWS, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/fr/safekit-aws-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité AWS (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
+
+![Installer SafeKit pour la haute disponibilité AWS (mirror.safe)](/images/fr/safekit-aws-app-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-fr app="AWS" mod="mirror"  %}}

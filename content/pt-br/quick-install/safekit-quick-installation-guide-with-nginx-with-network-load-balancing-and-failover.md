@@ -7,11 +7,13 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para NGINX, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/NGINX, Instalação da solução SafeKit/NGINX no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit/NGINX, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/pt-br/safekit-farm-nginx-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga de NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+![Instalar SafeKit para balanceamento de carga de NGINX (farm.safe)](/images/pt-br/safekit-farm-nginx-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-pt-br app="NGINX" mod="farm"  %}}

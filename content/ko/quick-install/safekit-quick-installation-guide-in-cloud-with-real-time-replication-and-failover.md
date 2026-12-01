@@ -7,11 +7,13 @@ lang: "ko"
 topics: "Cloud 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit / 클라우드 mirror 솔루션 개요, Windows 및 Linux에 SafeKit / Cloud mirror 솔루션 설치 (mirror.safe), SafeKit /클라우드 mirror 솔루션 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/ko/safekit-cloud-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: 클라우드 고가용성 (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+![SafeKit 설치: 클라우드 고가용성 (mirror.safe)](/images/ko/safekit-cloud-app-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-ko app="Cloud" mod="mirror"  %}}

@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Hyper-V, SafeKit High Availability Limitations, Overview of the SafeKit / Hyper-V solution, Installation of the SafeKit / Hyper-V solution on Windows (hyperv.safe), Step by step configuration of the SafeKit / Hyper-V solution, Demonstration of the SafeKit / Hyper-V solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-vm-repli-720-720-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Hyper-V high availability (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+![Install SafeKit for Hyper-V high availability (hyperv.safe)](/images/en/safekit-vm-repli-720-720-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-en app="Hyper-V" mod="hyperv"  %}}

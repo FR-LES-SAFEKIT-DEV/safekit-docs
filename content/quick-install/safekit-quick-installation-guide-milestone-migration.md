@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-milestone-xprotect-1024-migration.jpg"
 schemaType: "TechArticle"
 ---
 
 # Migrating the Milestone management server with SafeKit {#migrating-the-milestone-management-server-with-safekit}
+
+![Migrating the Milestone management server with SafeKit](/images/en/safekit-milestone-xprotect-1024-migration.jpg)
 
 ## Eviden SafeKit {#eviden-safekit}
 

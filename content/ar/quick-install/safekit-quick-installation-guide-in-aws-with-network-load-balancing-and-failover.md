@@ -7,11 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع AWS عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/AWS, تثبيت حل SafeKit/AWS على نظامي التشغيل Windows و Linux (farm.safe), تهيئة حل SafeKit/AWS خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/ar/safekit-farm-aws-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
+
+![تثبيت SafeKit لموازنة الحمل لـ AWS (farm.safe)](/images/ar/safekit-farm-aws-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-ar app="AWS" mod="farm"  %}}

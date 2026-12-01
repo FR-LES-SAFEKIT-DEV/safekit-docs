@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for AWS, SafeKit High Availability Limitations, Overview of the SafeKit / AWS solution, Installation of the SafeKit / AWS solution on Windows and Linux (farm.safe), Step by step configuration of the SafeKit / AWS solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/en/safekit-farm-aws-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for AWS load balancing (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
+
+![Install SafeKit for AWS load balancing (farm.safe)](/images/en/safekit-farm-aws-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-en app="AWS" mod="farm"  %}}

@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "Nedap 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Nedap 解决方案概述, 在 Windows 上安装 SafeKit/Nedap 解决方案 (nedap.safe), SafeKit/Nedap 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/zh-hans/safekit-nedap-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Nedap AEOS 高可用（nedap.safe） {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
+
+![安装 SafeKit：Nedap AEOS 高可用（nedap.safe）](/images/zh-hans/safekit-nedap-1024-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Nedap" mod="nedap"  %}}

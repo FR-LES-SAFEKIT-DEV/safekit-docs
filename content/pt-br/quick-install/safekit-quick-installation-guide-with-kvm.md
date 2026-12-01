@@ -7,11 +7,13 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para KVM, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/KVM, Instalação da solução SafeKit/KVM no Linux (kvm.safe), Configuração passo a passo da solução SafeKit/KVM, Demonstração de uma solução de alta disponibilidade em nível de máquina virtual"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/pt-br/safekit-kvm-repli-720-720-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para alta disponibilidade de KVM (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
+
+![Instalar SafeKit para alta disponibilidade de KVM (kvm.safe)](/images/pt-br/safekit-kvm-repli-720-720-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-pt-br app="KVM" mod="kvm"  %}}

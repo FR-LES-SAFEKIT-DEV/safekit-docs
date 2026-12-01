@@ -6,11 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "Old step by step configuration of the SafeKit / Milestone XProtect solution"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/en/safekit-milestone-xprotect-1024-legacy.jpg"
 schemaType: "TechArticle"
 ---
 
 # Legacy SafeKit configuration for Milestone {#legacy-safekit-configuration-for-milestone}
+
+![Legacy SafeKit configuration for Milestone](/images/en/safekit-milestone-xprotect-1024-legacy.jpg)
 
 ## Old step by step configuration of the SafeKit / Milestone XProtect solution {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

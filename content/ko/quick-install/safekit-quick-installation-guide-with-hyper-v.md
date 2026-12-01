@@ -7,11 +7,13 @@ lang: "ko"
 topics: "Hyper-V 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Hyper-V 솔루션 개요, Windows에 SafeKit/Hyper-V 솔루션 설치 (hyperv.safe), SafeKit/Hyper-V 솔루션 단계별 구성, SafeKit/Hyper-V 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/14-monitoring-prim-second.png"
+image: "/images/ko/safekit-vm-repli-720-720-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Hyper-V 고가용성 (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+![SafeKit 설치: Hyper-V 고가용성 (hyperv.safe)](/images/ko/safekit-vm-repli-720-720-install.jpg)
 
 
 {{%  insert-safekit-mirror-guide-ko app="Hyper-V" mod="hyperv"  %}}

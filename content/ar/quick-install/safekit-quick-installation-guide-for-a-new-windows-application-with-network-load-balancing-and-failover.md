@@ -7,11 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Windows عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Windows, تثبيت حل SafeKit/Windows (farm.safe), تهيئة حل SafeKit/Windows خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/ar/safekit-farm-windows-app-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ Windows (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
+
+![تثبيت SafeKit لموازنة الحمل لـ Windows (farm.safe)](/images/ar/safekit-farm-windows-app-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-ar app="Windows" mod="farm"  %}}

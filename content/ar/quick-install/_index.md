@@ -7,11 +7,13 @@ lang: "ar"
 topics: "وحدات SafeKit HA وأدلة التثبيت السريع"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ar/safekit-mirror-farm-technical-guides.jpg"
 schemaType: "CollectionPage"
 ---
 
 # أدلة التثبيت السريع لـ SafeKit {#safekit-quick-installation-guides}
+
+![أدلة التثبيت السريع لـ SafeKit](/images/ar/safekit-mirror-farm-technical-guides.jpg)
 
 
 {{%  insert-safekit-modules-ar  %}}

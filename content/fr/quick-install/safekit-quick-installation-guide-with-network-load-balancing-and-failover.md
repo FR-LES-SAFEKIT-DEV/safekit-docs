@@ -7,11 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Apache, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Apache, Installation de la solution SafeKit/Apache sous Windows et Linux (apachefarm.safe), Configuration pas à pas de la solution SafeKit/Apache, Démonstration de la solution farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/fr/safekit-farm-apache-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour l’équilibrage de charge Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+![Installer SafeKit pour l’équilibrage de charge Apache (apachefarm.safe)](/images/fr/safekit-farm-apache-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-fr app="Apache" mod="apache_farm"  %}}

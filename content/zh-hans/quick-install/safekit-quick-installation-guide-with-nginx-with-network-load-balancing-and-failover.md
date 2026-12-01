@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "NGINX 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/NGINX 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit/NGINX 解决方案 (farm.safe), SafeKit/NGINX 解决方案的分步配置, SafeKit farm 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/15-monitoring-up-up.png"
+image: "/images/zh-hans/safekit-farm-nginx-1024-install.jpg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：NGINX 负载均衡（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+![安装 SafeKit：NGINX 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-nginx-1024-install.jpg)
 
 
 {{%  insert-safekit-farm-guide-zh-hans app="NGINX" mod="farm"  %}}
