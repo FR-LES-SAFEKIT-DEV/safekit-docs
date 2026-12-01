@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/nedap-high-availability-synchro
 description: "Nedap AEOS high availability with SafeKit: two-node cluster with synchronous replication and automatic failover of access control, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?, SafeKit a recognized solution on the security market"
+topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Nedap?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Nedap without a SAN?, SafeKit a recognized solution on the security market"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 image: "/images/en/safekit-nedap-1024.jpg"
 schemaType: "TechArticle"

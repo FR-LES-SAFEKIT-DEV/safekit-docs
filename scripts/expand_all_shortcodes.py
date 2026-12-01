@@ -92,12 +92,52 @@ def extract_language(md_content, filename):
 NESTED_RENDERSTRING_PATTERN = re.compile(
     r'\{\{\s*\$\.Page\.RenderString\s*'
     r'(?:"((?:[^"\\]|\\.)*)"'
-    r'|\(printf\s+"((?:[^"\\]|\\.)*)"\s*((?:\(\.Get\s+"[^"]+"\)\s*)*)\))'
+    r'|\(printf\s+"((?:[^"\\]|\\.)*)"\s*'
+    r'((?:(?:\(\.Get\s+"[^"]+"\)|\$\w+)\s*)*)\))'
     r'\s*\}\}'
 )
 
+VARIABLE_DECLARATION = re.compile(
+    r'\{\{-?\s*\$(\w+)\s*:=\s*\.Get\s+"([^"]+)"'
+    r'(?:\s*\|\s*default\s+"([^"]*)")?\s*-?\}\}'
+)
+CLOUD_DEFAULT = re.compile(
+    r'\{\{-?\s*if\s+or\s+\(not\s+\$(\w+)\)\s+'
+    r'\(eq\s+\$\1\s+"Cloud"\)\s*-?\}\}'
+    r'\s*\{\{-?\s*\$\1\s*=\s*"([^"]*)"\s*-?\}\}'
+    r'\s*\{\{-?\s*end\s*-?\}\}'
+)
 
-def resolve_nested_renderstring_calls(template, args):
+
+def resolve_shortcode_variables(template, args):
+    variables = {}
+
+    def declaration(match):
+        variable, key, default = match.groups()
+        variables[variable] = args.get(key) or default or ""
+        return ""
+
+    template = VARIABLE_DECLARATION.sub(declaration, template)
+
+    def cloud_default(match):
+        variable, default = match.groups()
+        if variable not in variables:
+            return match.group(0)
+        if not variables[variable] or variables[variable] == "Cloud":
+            variables[variable] = default
+        return ""
+
+    template = CLOUD_DEFAULT.sub(cloud_default, template)
+    for variable, value in variables.items():
+        template = re.sub(
+            r"\{\{-?\s*\$" + re.escape(variable) + r"\s*-?\}\}",
+            lambda match: value,
+            template,
+        )
+    return template, variables
+
+
+def resolve_nested_renderstring_calls(template, args, variables):
     """Resolve {{ $.Page.RenderString ... }} calls found inside an
     already-loaded shortcode template into plain "{{%  name key="val"  %}}"
     syntax, so the next expansion pass picks them up normally.
@@ -114,11 +154,8 @@ def resolve_nested_renderstring_calls(template, args):
     {{%  %}}/{{<  >}} call) — the printf form in particular doesn't even
     start with a quote, so it was passed through completely untouched.
 
-    The printf form's (.Get "key") arguments can only be resolved here,
-    using the PARENT shortcode's own already-resolved `args` dict (the
-    nested call's own text never carries the actual value, only the key
-    name) — by the time a left-over RenderString call would reach a later
-    top-level pass, that context is gone.
+    Resolve (.Get "key") and $variable arguments in the parent shortcode's
+    context before the nested call is expanded.
     """
     def replacer(m):
         plain_str, fmt_str, get_args_raw = m.group(1), m.group(2), m.group(3)
@@ -129,12 +166,15 @@ def resolve_nested_renderstring_calls(template, args):
             return plain_str.replace('\\"', '"').replace('\\\\', '\\')
 
         # printf form: unescape, then substitute "%%" -> "%" and each
-        # "%q" slot -> the matching (.Get "key")'s resolved value (in the
-        # order the .Get calls appear), mirroring Go's printf/%q handling.
+        # "%q" slots receive the corresponding resolved argument.
         resolved = fmt_str.replace('\\"', '"').replace('\\\\', '\\')
         resolved = resolved.replace('%%', '\x00PERCENT\x00')
-        for key in re.findall(r'\.Get\s+"([^"]+)"', get_args_raw or ""):
-            val = args.get(key, "")
+        for key, variable in re.findall(
+            r'\(\.Get\s+"([^"]+)"\)|\$(\w+)', get_args_raw or ""
+        ):
+            if variable and variable not in variables:
+                raise ValueError(f"Unresolved shortcode variable: ${variable}")
+            val = variables[variable] if variable else args.get(key, "")
             quoted = '"' + val.replace('\\', '\\\\').replace('"', '\\"') + '"'
             resolved = resolved.replace('%q', quoted, 1)
         return resolved.replace('\x00PERCENT\x00', '%')
@@ -196,9 +236,11 @@ def expand_shortcode(match, shortcodes_dir):
     template = re.sub(r"\{\{/\*.*?\*/\}\}", "", template, flags=re.DOTALL)
     template = re.sub(r"<!--\s*(BEGIN|END)\s+INSERT:.*?-->", "", template)
 
+    template, variables = resolve_shortcode_variables(template, args)
+
     # Resolve any nested $.Page.RenderString(...) shortcode calls using
     # THIS shortcode's own resolved args, before they'd otherwise be lost.
-    template = resolve_nested_renderstring_calls(template, args)
+    template = resolve_nested_renderstring_calls(template, args, variables)
 
     for key, val in args.items():
         template = re.sub(

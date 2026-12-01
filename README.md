@@ -26,7 +26,9 @@ To update `title`, `topics`, and `hashpart` in content front matter using the
 expanded Markdown headings, run `python scripts/sync_headings_frontmatter.py`.
 Add `--dry-run` to preview changes. Expansion uses a temporary directory, does
 not modify `public/`, and follows the exporter's shortcode exclusions, including
-the SafeKit hub and four-buttons shortcodes.
+the SafeKit hub and four-buttons shortcodes. Shortcode parameters and their
+supported local defaults are resolved before headings are synchronized; an
+unresolved template expression in a heading is reported instead of being saved.
 
 ## Content
 

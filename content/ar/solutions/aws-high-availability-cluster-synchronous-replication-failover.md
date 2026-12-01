@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/aws-high-availability-cluste
 description: "التوفر العالي في AWS مع SafeKit: نسخ متزامن وتجاوز فشل تلقائي بين مثيلين Windows أو Linux، دون قرص سحابي مشترك."
 category: "solutions"
 lang: "ar"
-topics: "توافر عالٍ بدون مشاركة لـ {{ $app }}: بدون قرص مشترك ودون فقدان البيانات, كيف تعمل مجموعة mirror من SafeKit لـ {{ $app }}؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول HA/DR السحابية الأصلية, دليل الفيديو: تكوين مجموعة SafeKit mirror HA, الأسئلة الشائعة: كيف ينفذ SafeKit مجموعة توافر عالٍ بدون مشاركة لـ {{ $app }}؟"
+topics: "توافر عالٍ بدون مشاركة لـ AWS: بدون قرص مشترك ودون فقدان البيانات, كيف تعمل مجموعة mirror من SafeKit لـ AWS؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول HA/DR السحابية الأصلية, دليل الفيديو: تكوين مجموعة SafeKit mirror HA, الأسئلة الشائعة: كيف ينفذ SafeKit مجموعة توافر عالٍ بدون مشاركة لـ AWS؟"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/ar/safekit-aws-app-1024.jpg"

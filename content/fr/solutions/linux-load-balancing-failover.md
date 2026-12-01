@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/fr/solutions/linux-load-balancing-failove
 description: "Équilibrage de charge et haute disponibilité Linux avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique sur serveurs Linux standard."
 category: "solutions"
 lang: "fr"
-topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour {{ $app }} ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour {{ $app }} ?"
+topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour Linux ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour Linux ?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/fr/safekit-farm-linux-app-1024.jpg"

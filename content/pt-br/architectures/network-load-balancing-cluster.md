@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-br/architectures/network-load-balancin
 description: "Cluster farm SafeKit: balanceamento de carga de rede em um IP virtual com failover automático entre servidores Windows ou Linux, sem balanceador de carga de hardware."
 category: "architectures"
 lang: "pt-br"
-topics: "Cluster farm SafeKit: balanceamento de carga por software e failover automático, Como funciona o cluster farm SafeKit para {{ $app }}?, Comparação: cluster farm SafeKit e balanceadores de carga de hardware, Guia em vídeo: configurar um cluster farm SafeKit, Como o SafeKit implementa o balanceamento de carga de rede para {{ $app }}?"
+topics: "Cluster farm SafeKit: balanceamento de carga por software e failover automático, Como funciona o cluster farm SafeKit para aplicativos críticos?, Comparação: cluster farm SafeKit e balanceadores de carga de hardware, Guia em vídeo: configurar um cluster farm SafeKit, Como o SafeKit implementa o balanceamento de carga de rede para aplicativos críticos?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-farm-windows-or-linux-app-1024.jpg"

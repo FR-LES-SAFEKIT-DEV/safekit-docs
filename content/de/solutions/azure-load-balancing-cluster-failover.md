@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/azure-load-balancing-cluster
 description: "SafeKit-Farm-Cluster in Azure: Zustandsprüfungen der Anwendung für den Load Balancer von Azure, automatischer Neustart und Failover Ihrer Anwendung unter Windows oder Linux."
 category: "solutions"
 lang: "de"
-topics: "Cloud-Load-Balancer mit Anwendungsüberwachung und Selbstheilung, Wie funktioniert der SafeKit-Farm-Cluster in der Cloud?, Vergleich: SafeKit-Farm-Cluster lokal und in der Cloud, Videoanleitung: einen SafeKit-Farm-NLB-Cluster konfigurieren, FAQ: Wie implementiert SafeKit die Netzwerklastverteilung für {{ $app }}?"
+topics: "Cloud-Load-Balancer mit Anwendungsüberwachung und Selbstheilung, Wie funktioniert der SafeKit-Farm-Cluster in der Cloud?, Vergleich: SafeKit-Farm-Cluster lokal und in der Cloud, Videoanleitung: einen SafeKit-Farm-NLB-Cluster konfigurieren, FAQ: Wie implementiert SafeKit die Netzwerklastverteilung für Azure?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-farm-azure-app-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/oracle-high-availability-synchr
 description: "Oracle high availability with SafeKit: two-node cluster with synchronous replication and automatic failover on Windows or Linux, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
+topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Oracle?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Oracle without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-oracle-1024.jpg"
 schemaType: "TechArticle"

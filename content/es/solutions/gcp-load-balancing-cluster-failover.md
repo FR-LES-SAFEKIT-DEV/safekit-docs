@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/gcp-load-balancing-cluster-f
 description: "Clústeres farm SafeKit en Google Cloud: control de estado de la aplicación para el balanceador de carga de GCP, reinicio y conmutación automáticos en Windows o Linux."
 category: "solutions"
 lang: "es"
-topics: "Balanceador de carga cloud con supervisión de aplicaciones y autorreparación, ¿Cómo funciona el clúster farm de SafeKit en la nube?, Comparación: clúster farm de SafeKit on-premise frente a la nube, Guía en vídeo: configurar un clúster NLB Farm de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit el balanceo de carga de red para {{ $app }}?"
+topics: "Balanceador de carga cloud con supervisión de aplicaciones y autorreparación, ¿Cómo funciona el clúster farm de SafeKit en la nube?, Comparación: clúster farm de SafeKit on-premise frente a la nube, Guía en vídeo: configurar un clúster NLB Farm de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit el balanceo de carga de red para GCP?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/es/safekit-farm-gcp-app-1024.jpg"

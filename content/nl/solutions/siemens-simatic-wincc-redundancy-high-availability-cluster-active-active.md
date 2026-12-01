@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/solutions/siemens-simatic-wincc-redund
 description: "Hoge beschikbaarheid voor Siemens SIMATIC WinCC SCADA: SafeKit repliceert de virtuele Hyper-V-machine tussen twee servers met automatische failover, zonder SAN."
 category: "solutions"
 lang: "nl"
-topics: "SafeKit: Hyper-V-cluster met 2 nodes zonder SAN, Hoe werkt het SafeKit Hyper-V-cluster?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit en native Hyper-V-clustering, Videohandleiding: een SafeKit Hyper-V-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor {{ $app }} zonder SAN?, SafeKit een erkende oplossing op de SCADA-markt"
+topics: "SafeKit: Hyper-V-cluster met 2 nodes zonder SAN, Hoe werkt het SafeKit Hyper-V-cluster?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit en native Hyper-V-clustering, Videohandleiding: een SafeKit Hyper-V-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Siemens SIMATIC WinCC zonder SAN?, SafeKit een erkende oplossing op de SCADA-markt"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/nl/safekit-vm-repli-720-720.jpg"

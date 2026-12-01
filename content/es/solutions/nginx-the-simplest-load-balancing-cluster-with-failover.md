@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/nginx-the-simplest-load-bala
 description: "Equilibrio de carga y alta disponibilidad de NGINX con SafeKit: IP virtual, supervisión de la aplicación y conmutación por error automática en servidores estándar."
 category: "solutions"
 lang: "es"
-topics: "Clúster farm de SafeKit: balanceo de carga por software y failover automático, ¿Cómo funciona el clúster farm de SafeKit para {{ $app }}?, Comparación: clúster farm de SafeKit frente a balanceadores de carga hardware, Guía en vídeo: configurar un clúster farm de SafeKit, ¿Cómo implementa SafeKit el balanceo de carga de red para {{ $app }}?"
+topics: "Clúster farm de SafeKit: balanceo de carga por software y failover automático, ¿Cómo funciona el clúster farm de SafeKit para NGINX?, Comparación: clúster farm de SafeKit frente a balanceadores de carga hardware, Guía en vídeo: configurar un clúster farm de SafeKit, ¿Cómo implementa SafeKit el balanceo de carga de red para NGINX?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/es/safekit-farm-nginx-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/mysql-high-availability-sync
 description: "Alta disponibilidad de MySQL con SafeKit: clúster de dos nodos con replicación síncrona y conmutación por error automática en Windows o Linux, sin SAN."
 category: "solutions"
 lang: "es"
-topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para {{ $app }}?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para {{ $app }} sin SAN?"
+topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para MySQL?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para MySQL sin SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/es/safekit-mysql-1024.jpg"

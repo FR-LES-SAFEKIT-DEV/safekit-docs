@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/best-practises/alternative-always-on-s
 description: "Een alternatief voor SQL Server Always On voor Express- en Standard-edities: SafeKit voegt synchrone replicatie en failover toe, zonder SAN of Active Directory."
 category: "best-practises"
 lang: "nl"
-topics: "Alternatief voor Always On SQL Server voor Express- en Standard-edities, Hoe werkt het SafeKit mirror-cluster voor {{ $app }}?, Videogids: Een SafeKit HA-mirror-cluster configureren voor SQL Server"
+topics: "Alternatief voor Always On SQL Server voor Express- en Standard-edities, Hoe werkt het SafeKit mirror-cluster voor Microsoft SQL Server?, Videogids: Een SafeKit HA-mirror-cluster configureren voor SQL Server"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 49 expressions"
 image: "/images/en/safekit-mirror-cluster-config.png"

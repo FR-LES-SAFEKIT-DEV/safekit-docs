@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/best-practises/alternative-always-on-s
 description: "Una alternativa a SQL Server Always On para las ediciones Express y Standard: SafeKit añade replicación síncrona y conmutación por error, sin SAN ni Active Directory."
 category: "best-practises"
 lang: "es"
-topics: "Alternativa a la función Always On SQL Server para las ediciones Express y Standard, ¿Cómo funciona el clúster mirror de SafeKit para {{ $app }}?, Guía en vídeo: Configuración de un clúster mirror de alta disponibilidad SafeKit para SQL Server"
+topics: "Alternativa a la función Always On SQL Server para las ediciones Express y Standard, ¿Cómo funciona el clúster mirror de SafeKit para Microsoft SQL Server?, Guía en vídeo: Configuración de un clúster mirror de alta disponibilidad SafeKit para SQL Server"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 48 expressions"
 image: "/images/en/safekit-mirror-cluster-config.png"

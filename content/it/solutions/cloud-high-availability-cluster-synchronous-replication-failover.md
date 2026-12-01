@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/solutions/cloud-high-availability-clus
 description: "Alta disponibilità in qualsiasi cloud con SafeKit: replica sincrona e failover automatico tra due VM Windows o Linux, senza disco condiviso nel cloud."
 category: "solutions"
 lang: "it"
-topics: "Alta disponibilità shared-nothing per {{ $app }}: nessun disco condiviso e nessuna perdita di dati, Come funziona il cluster mirror SafeKit per {{ $app }}?, Limitazioni SafeKit High Availability, Confronto: SafeKit e le soluzioni HA/DR native del cloud, Video guida: configurare un cluster HA mirror SafeKit, FAQ: come implementa SafeKit un cluster ad alta disponibilità shared-nothing per {{ $app }}?"
+topics: "Alta disponibilità shared-nothing per il cloud: nessun disco condiviso e nessuna perdita di dati, Come funziona il cluster mirror SafeKit per il cloud?, Limitazioni SafeKit High Availability, Confronto: SafeKit e le soluzioni HA/DR native del cloud, Video guida: configurare un cluster HA mirror SafeKit, FAQ: come implementa SafeKit un cluster ad alta disponibilità shared-nothing per il cloud?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/it/safekit-cloud-app-1024.jpg"

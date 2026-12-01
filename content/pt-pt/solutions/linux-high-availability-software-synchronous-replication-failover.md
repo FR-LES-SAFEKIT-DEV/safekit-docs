@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-pt/solutions/linux-high-availability-s
 description: "Alta disponibilidade Linux com SafeKit: cluster de dois nós com replicação síncrona e failover automático da sua aplicação, sem SAN."
 category: "solutions"
 lang: "pt-pt"
-topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para {{ $app }}?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para {{ $app }} sem SAN?"
+topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Linux?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para Linux sem SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/pt-pt/safekit-linux-app-1024.jpg"

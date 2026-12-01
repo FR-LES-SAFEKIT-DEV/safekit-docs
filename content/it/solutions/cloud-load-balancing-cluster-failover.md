@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/solutions/cloud-load-balancing-cluster
 description: "Cluster farm SafeKit in qualsiasi cloud: controlli di stato applicativi per il bilanciatore cloud, riavvio e failover automatici della tua applicazione Windows o Linux."
 category: "solutions"
 lang: "it"
-topics: "Load balancer cloud con monitoraggio delle applicazioni e auto-riparazione, Come funziona il cluster farm SafeKit nel cloud?, Confronto: cluster farm SafeKit on-premise e nel cloud, Video guida: configurare un cluster NLB Farm SafeKit, FAQ: come implementa SafeKit il bilanciamento del carico di rete per {{ $app }}?"
+topics: "Load balancer cloud con monitoraggio delle applicazioni e auto-riparazione, Come funziona il cluster farm SafeKit nel cloud?, Confronto: cluster farm SafeKit on-premise e nel cloud, Video guida: configurare un cluster NLB Farm SafeKit, FAQ: come implementa SafeKit il bilanciamento del carico di rete per il cloud?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-farm-cloud-app-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/solutions/gcp-load-balancing-cluster-f
 description: "SafeKit farm-clusters in Google Cloud: health checks van de applicatie voor de GCP load balancer, automatische herstart en failover op Windows of Linux."
 category: "solutions"
 lang: "nl"
-topics: "Cloud-load balancer met applicatiebewaking en zelfherstel, Hoe werkt het SafeKit-farm-cluster in de cloud?, Vergelijking: SafeKit-farm-cluster on-premises versus in de cloud, Videogids: een SafeKit-Farm-NLB-cluster configureren, FAQ: hoe implementeert SafeKit netwerktaakverdeling voor {{ $app }}?"
+topics: "Cloud-load balancer met applicatiebewaking en zelfherstel, Hoe werkt het SafeKit-farm-cluster in de cloud?, Vergelijking: SafeKit-farm-cluster on-premises versus in de cloud, Videogids: een SafeKit-Farm-NLB-cluster configureren, FAQ: hoe implementeert SafeKit netwerktaakverdeling voor GCP?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/nl/safekit-farm-gcp-app-1024.jpg"

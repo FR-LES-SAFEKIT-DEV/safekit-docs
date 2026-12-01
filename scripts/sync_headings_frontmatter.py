@@ -122,6 +122,8 @@ def update_file(path, write, expanded_path):
     if any(UNEXPANDED_SHORTCODE.search(line) for line in expanded_body):
         raise ValueError(f"{path}: unexpanded shortcode in generated Markdown")
     headings = extract_headings(expanded_body)[2]
+    if any("{{" in text or "}}" in text for text, _ in headings):
+        raise ValueError(f"{path}: unresolved template expression in heading")
     if any(not anchor or "," in anchor for _, anchor in headings):
         raise ValueError(f"{path}: empty or invalid H2 anchor")
     title = source_headings[1][0] if source_headings[1] else None

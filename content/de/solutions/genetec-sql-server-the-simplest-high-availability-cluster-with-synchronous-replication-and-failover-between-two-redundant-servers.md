@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/genetec-sql-server-the-simpl
 description: "Hochverfügbarkeit für die Genetec SQL Server-Datenbank: SafeKit-Cluster mit zwei Knoten, synchroner Replikation und automatischem Failover, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für {{ $app }}?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für {{ $app }} ohne SAN?, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
+topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Genetec SQL?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Genetec SQL ohne SAN?, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-genetec-sql-1024.jpg"

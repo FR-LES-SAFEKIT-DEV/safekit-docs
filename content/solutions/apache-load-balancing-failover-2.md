@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/apache-load-balancing-failover-
 description: "Apache load balancing and high availability with SafeKit: virtual IP, application monitoring and automatic failover on standard servers, with no NLB hardware."
 category: "solutions"
 lang: "en"
-topics: "SafeKit farm cluster: software load balancing and automatic failover, How does the SafeKit farm cluster work for {{ $app }}?, Comparison: SafeKit farm cluster vs. hardware load balancers, Video guide: configuring a SafeKit farm cluster, How does SafeKit implement network load balancing for {{ $app }}?"
+topics: "SafeKit farm cluster: software load balancing and automatic failover, How does the SafeKit farm cluster work for Apache?, Comparison: SafeKit farm cluster vs. hardware load balancers, Video guide: configuring a SafeKit farm cluster, How does SafeKit implement network load balancing for Apache?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 image: "/images/en/safekit-farm-apache-1024.jpg"
 schemaType: "TechArticle"

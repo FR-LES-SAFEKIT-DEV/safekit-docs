@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/best-practises/microsoft-nlb-vmware-multi
 description: "An alternative to Microsoft NLB on VMware: SafeKit farm clusters balance load and fail over without multicast, static ARP entries or MAC spoofing."
 category: "best-practises"
 lang: "en"
-topics: "Microsoft NLB multicast mode, Microsoft NLB unicast mode, Alternative with SafeKit, How does the SafeKit farm cluster work for {{ $app }}?"
+topics: "Microsoft NLB multicast mode, Microsoft NLB unicast mode, Alternative with SafeKit, How does the SafeKit farm cluster work for Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-farm-cluster-config.png"
 schemaType: "TechArticle"

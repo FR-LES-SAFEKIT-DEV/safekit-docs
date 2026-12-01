@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/fr/solutions/aws-high-availability-cluste
 description: "Haute disponibilité dans AWS avec SafeKit : réplication synchrone et basculement automatique entre deux instances Windows ou Linux, sans disque partagé cloud."
 category: "solutions"
 lang: "fr"
-topics: "Haute disponibilité sans partage pour {{ $app }} : sans disque partagé et sans perte de données, Comment fonctionne le cluster mirror SafeKit pour {{ $app }} ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et les solutions HA/DR natives du cloud, Guide vidéo : configurer un cluster HA mirror SafeKit, FAQ : comment SafeKit met-il en œuvre un cluster de haute disponibilité sans partage pour {{ $app }} ?"
+topics: "Haute disponibilité sans partage pour AWS : sans disque partagé et sans perte de données, Comment fonctionne le cluster mirror SafeKit pour AWS ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et les solutions HA/DR natives du cloud, Guide vidéo : configurer un cluster HA mirror SafeKit, FAQ : comment SafeKit met-il en œuvre un cluster de haute disponibilité sans partage pour AWS ?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/fr/safekit-aws-app-1024.jpg"

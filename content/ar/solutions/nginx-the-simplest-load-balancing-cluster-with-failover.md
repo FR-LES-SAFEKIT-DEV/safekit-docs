@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/nginx-the-simplest-load-bala
 description: "موازنة أحمال NGINX وتوفر عالٍ مع SafeKit: عنوان IP افتراضي، ومراقبة التطبيقات، وتجاوز فشل تلقائي على خوادم قياسية."
 category: "solutions"
 lang: "ar"
-topics: "مجموعة farm من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي, كيف تعمل مجموعة farm من SafeKit لـ {{ $app }}؟, مقارنة: مجموعة farm من SafeKit مقابل موازنات الحمل المادية, دليل الفيديو: تكوين مجموعة farm من SafeKit, كيف ينفذ SafeKit موازنة حمل الشبكة لـ {{ $app }}؟"
+topics: "مجموعة farm من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي, كيف تعمل مجموعة farm من SafeKit لـ NGINX؟, مقارنة: مجموعة farm من SafeKit مقابل موازنات الحمل المادية, دليل الفيديو: تكوين مجموعة farm من SafeKit, كيف ينفذ SafeKit موازنة حمل الشبكة لـ NGINX؟"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/ar/safekit-farm-nginx-1024.jpg"

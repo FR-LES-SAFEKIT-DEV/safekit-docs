@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/hyper-v-replication-automatic-f
 description: "Hyper-V high availability without a SAN: SafeKit replicates virtual machines in real time between two servers and restarts them automatically on failure."
 category: "solutions"
 lang: "en"
-topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyper-V cluster work?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native Hyper-V clustering, Video guide: configuring a SafeKit Hyper-V cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
+topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyper-V cluster work?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native Hyper-V clustering, Video guide: configuring a SafeKit Hyper-V cluster, How does SafeKit implement a high availability cluster for without a SAN?"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster"
 image: "/images/en/safekit-vm-repli-720-720.jpg"
 schemaType: "TechArticle"

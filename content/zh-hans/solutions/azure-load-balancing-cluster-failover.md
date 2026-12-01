@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/azure-load-balancing-cl
 description: "Azure 中的 SafeKit farm 集群：为 Azure 负载均衡器提供应用健康检查，在 Windows 或 Linux 上自动重启并故障转移您的应用。"
 category: "solutions"
 lang: "zh-hans"
-topics: "具备应用监控和自我修复功能的云负载均衡器, SafeKit farm 集群在云中如何工作？, 比较：本地部署与云中的 SafeKit farm 集群, 视频指南：配置 SafeKit Farm NLB 集群, 常见问题：SafeKit 如何实现适用于 {{ $app }} 的网络负载均衡？"
+topics: "具备应用监控和自我修复功能的云负载均衡器, SafeKit farm 集群在云中如何工作？, 比较：本地部署与云中的 SafeKit farm 集群, 视频指南：配置 SafeKit Farm NLB 集群, 常见问题：SafeKit 如何实现适用于 Azure 的网络负载均衡？"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-farm-azure-app-1024.jpg"

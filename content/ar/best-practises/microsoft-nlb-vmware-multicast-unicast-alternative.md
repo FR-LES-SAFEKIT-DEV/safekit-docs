@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/best-practises/microsoft-nlb-vmware-mu
 description: "بديل لـ Microsoft NLB على VMware: توازن مجموعات farm في SafeKit الأحمال وتتجاوز الفشل دون بث متعدد أو إدخالات ARP ثابتة أو انتحال MAC."
 category: "best-practises"
 lang: "ar"
-topics: "وضع البث المتعدد Microsoft NLB, وضع البث الأحادي Microsoft NLB, بديل باستخدام SafeKit, كيف تعمل مجموعة farm من SafeKit لـ {{ $app }}؟"
+topics: "وضع البث المتعدد Microsoft NLB, وضع البث الأحادي Microsoft NLB, بديل باستخدام SafeKit, كيف تعمل مجموعة farm من SafeKit لـ Windows؟"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.5 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-farm-cluster-config.png"

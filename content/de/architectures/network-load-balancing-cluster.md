@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/architectures/network-load-balancing-c
 description: "SafeKit-Farm-Cluster: Netzwerk-Lastverteilung auf einer virtuellen IP mit automatischem Failover zwischen Windows- oder Linux-Servern, ohne Hardware-Load-Balancer."
 category: "architectures"
 lang: "de"
-topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für {{ $app }}?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für {{ $app }}?"
+topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für Ihre kritischen Anwendungen?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für Ihre kritischen Anwendungen?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-farm-windows-or-linux-app-1024.jpg"

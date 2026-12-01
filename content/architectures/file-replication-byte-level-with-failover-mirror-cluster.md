@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/architectures/file-replication-byte-level
 description: "SafeKit mirror cluster: byte-level synchronous file replication and automatic failover between two Windows or Linux servers, with no data loss and no SAN."
 category: "architectures"
 lang: "en"
-topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
+topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for your critical applications?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for your critical applications without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-mirror-windows-or-linux-app-1024.jpg"
 schemaType: "TechArticle"

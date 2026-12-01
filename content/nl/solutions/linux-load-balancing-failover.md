@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/solutions/linux-load-balancing-failove
 description: "Loadbalancing en hoge beschikbaarheid voor Linux met SafeKit: virtueel IP-adres, applicatiebewaking en automatische failover op standaard Linux-servers."
 category: "solutions"
 lang: "nl"
-topics: "SafeKit-Farm-cluster: softwarematige taakverdeling en automatische failover, Hoe werkt het SafeKit-Farm-cluster voor {{ $app }}?, Vergelijking: SafeKit-Farm-cluster en hardware-loadbalancers, Videogids: een SafeKit-Farm-cluster configureren, Hoe implementeert SafeKit netwerktaakverdeling voor {{ $app }}?"
+topics: "SafeKit-Farm-cluster: softwarematige taakverdeling en automatische failover, Hoe werkt het SafeKit-Farm-cluster voor Linux?, Vergelijking: SafeKit-Farm-cluster en hardware-loadbalancers, Videogids: een SafeKit-Farm-cluster configureren, Hoe implementeert SafeKit netwerktaakverdeling voor Linux?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/nl/safekit-farm-linux-app-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/best-practises/alternative-always
 description: "SQL Server Express 和 Standard 版的 Always On 替代方案：SafeKit 同步复制和故障转移，无需 SAN 或 AD。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "Express 和 Standard 版本 SQL Server Always On 的替代方案, 适用于 {{ $app }} 的 SafeKit mirror 集群如何工作？, 视频指南：为 SQL Server 配置 SafeKit HA mirror 集群"
+topics: "Express 和 Standard 版本 SQL Server Always On 的替代方案, 适用于 Microsoft SQL Server 的 SafeKit mirror 集群如何工作？, 视频指南：为 SQL Server 配置 SafeKit HA mirror 集群"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 51 expressions"
 image: "/images/en/safekit-mirror-cluster-config.png"

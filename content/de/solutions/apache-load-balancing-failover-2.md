@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/apache-load-balancing-failov
 description: "Lastverteilung und Hochverfügbarkeit für Apache mit SafeKit: virtuelle IP, Anwendungsüberwachung und automatisches Failover auf Standardservern, ohne NLB-Hardware."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für {{ $app }}?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für {{ $app }}?"
+topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für Apache?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für Apache?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/de/safekit-farm-apache-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/fr/solutions/siemens-desigo-cc-redundancy
 description: "Haute disponibilité pour Siemens Desigo CC : SafeKit réplique sa machine virtuelle Hyper-V en temps réel entre deux serveurs avec basculement automatique, sans SAN."
 category: "solutions"
 lang: "fr"
-topics: "SafeKit : cluster Hyper-V à 2 nœuds sans SAN, Comment fonctionne le cluster Hyper-V SafeKit ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et le clustering Hyper-V natif, Guide vidéo : configurer un cluster Hyper-V SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour {{ $app }} sans SAN ?, SafeKit une solution reconnue sur le marché de la sécurité"
+topics: "SafeKit : cluster Hyper-V à 2 nœuds sans SAN, Comment fonctionne le cluster Hyper-V SafeKit ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et le clustering Hyper-V natif, Guide vidéo : configurer un cluster Hyper-V SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour Siemens Desigo CC sans SAN ?, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/fr/safekit-vm-repli-720-720.jpg"

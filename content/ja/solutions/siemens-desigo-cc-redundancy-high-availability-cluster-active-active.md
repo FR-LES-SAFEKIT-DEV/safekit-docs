@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/siemens-desigo-cc-redundancy
 description: "Siemens Desigo CC の高可用性：SafeKit が Hyper-V 仮想マシンを 2 台のサーバー間でリアルタイムに複製し、自動フェイルオーバー。SAN 不要。"
 category: "solutions"
 lang: "ja"
-topics: "SafeKit：SAN 不要の 2 ノード Hyper-V クラスター, SafeKit Hyper-V クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブの Hyper-V クラスタリング, ビデオガイド：SafeKit Hyper-V クラスターの構成, SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？, SafeKit は、セキュリティ市場で認められたソリューションです"
+topics: "SafeKit：SAN 不要の 2 ノード Hyper-V クラスター, SafeKit Hyper-V クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブの Hyper-V クラスタリング, ビデオガイド：SafeKit Hyper-V クラスターの構成, SafeKit は SAN なしで Siemens Desigo CC 向けの高可用性クラスターをどのように実装しますか？, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/ja/safekit-vm-repli-720-720.jpg"

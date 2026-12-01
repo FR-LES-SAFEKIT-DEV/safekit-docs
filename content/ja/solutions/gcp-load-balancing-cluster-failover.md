@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/gcp-load-balancing-cluster-f
 description: "Google Cloud の SafeKit farm クラスター：GCP ロードバランサー向けヘルスチェック、Windows または Linux で自動再起動とフェイルオーバー。"
 category: "solutions"
 lang: "ja"
-topics: "アプリケーション監視と自己修復を備えたクラウドロードバランサー, SafeKit farm クラスターはクラウドでどのように動作しますか？, 比較：オンプレミスとクラウドの SafeKit farm クラスター, ビデオガイド：SafeKit Farm NLB クラスターの構成, FAQ：SafeKit は {{ $app }} 向けのネットワーク負荷分散をどのように実装しますか？"
+topics: "アプリケーション監視と自己修復を備えたクラウドロードバランサー, SafeKit farm クラスターはクラウドでどのように動作しますか？, 比較：オンプレミスとクラウドの SafeKit farm クラスター, ビデオガイド：SafeKit Farm NLB クラスターの構成, FAQ：SafeKit は GCP 向けのネットワーク負荷分散をどのように実装しますか？"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/ja/safekit-farm-gcp-app-1024.jpg"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/hyper-v-replication-automati
 description: "SAN 不要の Hyper-V 高可用性：SafeKit が 2 台のサーバー間で仮想マシンをリアルタイムにレプリケートし、障害時に自動で再起動します。"
 category: "solutions"
 lang: "ja"
-topics: "SafeKit：SAN 不要の 2 ノード Hyper-V クラスター, SafeKit Hyper-V クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブの Hyper-V クラスタリング, ビデオガイド：SafeKit Hyper-V クラスターの構成, SafeKit は SAN なしで {{ $app }} 向けの高可用性クラスターをどのように実装しますか？"
+topics: "SafeKit：SAN 不要の 2 ノード Hyper-V クラスター, SafeKit Hyper-V クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブの Hyper-V クラスタリング, ビデオガイド：SafeKit Hyper-V クラスターの構成, SafeKit は SAN なしで 向けの高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/ja/safekit-vm-repli-720-720.jpg"

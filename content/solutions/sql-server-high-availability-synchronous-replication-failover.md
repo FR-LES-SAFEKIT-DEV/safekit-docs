@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/sql-server-high-availability-sy
 description: "SQL Server high availability with SafeKit: two-node cluster with synchronous replication and automatic failover, for all editions, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for {{ $app }} without a SAN?"
+topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Microsoft SQL Server?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Microsoft SQL Server without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-sql-server-6-1024.jpg"
 schemaType: "TechArticle"

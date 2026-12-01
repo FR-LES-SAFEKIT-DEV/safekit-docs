@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/architectures/network-load-balanc
 description: "SafeKit farm 集群：基于虚拟 IP 的网络负载均衡，在 Windows 或 Linux 服务器间自动故障转移，无需硬件负载均衡器。"
 category: "architectures"
 lang: "zh-hans"
-topics: "SafeKit farm 集群：软件负载均衡和自动故障切换, 适用于 {{ $app }} 的 SafeKit farm 集群如何工作？, 比较：SafeKit farm 集群与硬件负载均衡器, 视频指南：配置 SafeKit farm 集群, SafeKit 如何为 {{ $app }} 实现网络负载均衡？"
+topics: "SafeKit farm 集群：软件负载均衡和自动故障切换, 适用于 关键应用程序 的 SafeKit farm 集群如何工作？, 比较：SafeKit farm 集群与硬件负载均衡器, 视频指南：配置 SafeKit farm 集群, SafeKit 如何为 关键应用程序 实现网络负载均衡？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-farm-windows-or-linux-app-1024.jpg"

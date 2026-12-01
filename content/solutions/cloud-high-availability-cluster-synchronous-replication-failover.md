@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/cloud-high-availability-cluster
 description: "High availability in any cloud with SafeKit: synchronous replication and automatic failover between two Windows or Linux VMs, with no cloud shared disk."
 category: "solutions"
 lang: "en"
-topics: "Shared-nothing high availability for {{ $app }}: no shared disk and no data loss, How does the SafeKit mirror cluster work for {{ $app }}?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native cloud HA/DR solutions, Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a shared-nothing high availability cluster for {{ $app }}?"
+topics: "Shared-nothing high availability for the cloud: no shared disk and no data loss, How does the SafeKit mirror cluster work for the cloud?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native cloud HA/DR solutions, Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a shared-nothing high availability cluster for the cloud?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-cloud-app-1024.jpg"
 schemaType: "TechArticle"

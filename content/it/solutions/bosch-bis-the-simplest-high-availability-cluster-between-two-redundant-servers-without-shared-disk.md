@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/solutions/bosch-bis-the-simplest-high-
 description: "Alta disponibilità per Bosch BIS: SafeKit replica la sua macchina virtuale Hyper-V in tempo reale tra due server con failover automatico, senza SAN."
 category: "solutions"
 lang: "it"
-topics: "SafeKit: cluster Hyper-V a 2 nodi senza SAN, Come funziona il cluster Hyper-V SafeKit?, Limitazioni SafeKit High Availability, Confronto: SafeKit e clustering Hyper-V nativo, Video guida: configurare un cluster Hyper-V SafeKit, Come implementa SafeKit un cluster di alta disponibilità per {{ $app }} senza SAN?, SafeKit una soluzione riconosciuta sul mercato della sicurezza"
+topics: "SafeKit: cluster Hyper-V a 2 nodi senza SAN, Come funziona il cluster Hyper-V SafeKit?, Limitazioni SafeKit High Availability, Confronto: SafeKit e clustering Hyper-V nativo, Video guida: configurare un cluster Hyper-V SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Bosch BIS senza SAN?, SafeKit una soluzione riconosciuta sul mercato della sicurezza"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/it/safekit-vm-repli-720-720.jpg"

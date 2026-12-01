@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-br/solutions/azure-load-balancing-clus
 description: "Clusters farm SafeKit no Azure: checagem de integridade da aplicação para o balanceador de carga Azure, reinício e failover automáticos da sua aplicação no Windows ou Linux."
 category: "solutions"
 lang: "pt-br"
-topics: "Balanceador de carga na nuvem com monitoramento de aplicativos e autorrecuperação, Como funciona o cluster farm SafeKit na nuvem?, Comparação: cluster farm SafeKit on-premises e na nuvem, Guia em vídeo: configurar um cluster NLB Farm SafeKit, FAQ: como o SafeKit implementa o balanceamento de carga de rede para {{ $app }}?"
+topics: "Balanceador de carga na nuvem com monitoramento de aplicativos e autorrecuperação, Como funciona o cluster farm SafeKit na nuvem?, Comparação: cluster farm SafeKit on-premises e na nuvem, Guia em vídeo: configurar um cluster NLB Farm SafeKit, FAQ: como o SafeKit implementa o balanceamento de carga de rede para Azure?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/pt-br/safekit-farm-azure-app-1024.jpg"

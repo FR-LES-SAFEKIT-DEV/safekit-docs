@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/milestone-xprotect-corporate
 description: "Hochverfügbarkeit für Milestone XProtect mit SafeKit: synchrone Replikation und automatisches Failover des Management Server und seiner SQL-Datenbank."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für {{ $app }}?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für {{ $app }} ohne SAN?, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
+topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Milestone XProtect?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Milestone XProtect ohne SAN?, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-milestone-xprotect-1024.jpg"

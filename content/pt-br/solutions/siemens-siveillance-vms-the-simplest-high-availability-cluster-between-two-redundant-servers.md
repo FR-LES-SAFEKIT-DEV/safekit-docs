@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-br/solutions/siemens-siveillance-vms-t
 description: "Alta disponibilidade do Siemens Siveillance VMS com SafeKit: o módulo SiveillanceVMS.safe oferece replicação em tempo real e failover em dois servidores."
 category: "solutions"
 lang: "pt-br"
-topics: "Guia de instalação rápida SafeKit com Siemens Siveillance VMS e SQL (módulo mirror SiveillanceVMS.safe), Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para {{ $app }}?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para {{ $app }} sem SAN?"
+topics: "Guia de instalação rápida SafeKit com Siemens Siveillance VMS e SQL (módulo mirror SiveillanceVMS.safe), Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Milestone XProtect?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para Milestone XProtect sem SAN?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/pt-br/safekit-windows-app-1024.jpg"
