@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Siemens Siveillance VMS 및 SQL을 사용한 SafeKit 빠른 설치 가이드(SiveillanceVMS.safe mirror 모듈), SafeKit 고가용성: 주요 이점, Milestone XProtect용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 다른 클러스터링 솔루션, 동영상 가이드: SafeKit mirror 클러스터 구성, SafeKit은 SAN 없이 Milestone XProtect용 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-windows-app-1024.jpg"
+image: "/images/ko/safekit-milestone-xprotect-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---

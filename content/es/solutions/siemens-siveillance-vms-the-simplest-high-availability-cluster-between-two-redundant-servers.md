@@ -7,7 +7,7 @@ lang: "es"
 topics: "Guía de instalación rápida SafeKit con Siemens Siveillance VMS y SQL (módulo mirror SiveillanceVMS.safe), Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para Milestone XProtect?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Milestone XProtect sin SAN?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-windows-app-1024.jpg"
+image: "/images/es/safekit-milestone-xprotect-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
