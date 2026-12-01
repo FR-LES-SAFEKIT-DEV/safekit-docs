@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Google Cloud 부하 분산 (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![SafeKit 설치: Google Cloud 부하 분산 (farm.safe)](/images/ko/safekit-farm-gcp-app-1024-install.jpg)
+![SafeKit 설치: Google Cloud 부하 분산 (farm.safe)](/images/ko/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="GCP" mod="farm"  %}}

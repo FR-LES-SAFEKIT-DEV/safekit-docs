@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ NGINX (farm.safe)](/images/ar/safekit-farm-nginx-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ NGINX (farm.safe)](/images/ar/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="NGINX" mod="farm"  %}}

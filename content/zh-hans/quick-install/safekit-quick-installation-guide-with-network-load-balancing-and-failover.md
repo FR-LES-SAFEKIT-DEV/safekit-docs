@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Apache 负载均衡（apache_farm.safe） {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![安装 SafeKit：Apache 负载均衡（apachefarm.safe）](/images/zh-hans/safekit-farm-apache-1024-install.jpg)
+![安装 SafeKit：Apache 负载均衡（apachefarm.safe）](/images/zh-hans/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-zh-hans app="Apache" mod="apache_farm"  %}}

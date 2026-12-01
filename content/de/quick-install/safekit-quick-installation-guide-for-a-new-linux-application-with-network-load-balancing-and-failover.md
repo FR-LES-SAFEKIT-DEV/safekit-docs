@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für Linux (farm.safe)](/images/de/safekit-farm-linux-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für Linux (farm.safe)](/images/de/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="Linux" mod="farm"  %}}

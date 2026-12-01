@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installa SafeKit per l’HA di Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![Installa SafeKit per l’HA di Milestone XProtect (milestone.safe)](/images/it/safekit-milestone-xprotect-1024-install.jpg)
+![Installa SafeKit per l’HA di Milestone XProtect (milestone.safe)](/images/it/safekit-milestone-xprotect-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Milestone XProtect" mod="milestone"  %}}

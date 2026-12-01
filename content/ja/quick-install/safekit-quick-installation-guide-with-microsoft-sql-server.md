@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：SQL Server の高可用性（sqlserver.safe） {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![SafeKit のインストール：SQL Server の高可用性（sqlserver.safe）](/images/ja/safekit-sql-server-6-1024-install.jpg)
+![SafeKit のインストール：SQL Server の高可用性（sqlserver.safe）](/images/ja/safekit-sql-server-6-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Microsoft SQL Server" mod="sqlserver"  %}}

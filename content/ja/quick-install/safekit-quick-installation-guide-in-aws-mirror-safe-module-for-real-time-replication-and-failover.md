@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：AWS の高可用性（mirror.safe） {#install-safekit-for-aws-high-availability-mirrorsafe}
 
-![SafeKit のインストール：AWS の高可用性（mirror.safe）](/images/ja/safekit-aws-app-1024-install.jpg)
+![SafeKit のインストール：AWS の高可用性（mirror.safe）](/images/ja/safekit-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="AWS" mod="mirror"  %}}

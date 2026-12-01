@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: alta disponibilidade de Nedap AEOS (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![Instalar SafeKit: alta disponibilidade de Nedap AEOS (nedap.safe)](/images/pt-pt/safekit-nedap-1024-install.jpg)
+![Instalar SafeKit: alta disponibilidade de Nedap AEOS (nedap.safe)](/images/pt-pt/safekit-nedap-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Nedap" mod="nedap"  %}}

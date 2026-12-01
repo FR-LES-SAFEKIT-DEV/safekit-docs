@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installa SafeKit per il bilanciamento del carico nel cloud (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![Installa SafeKit per il bilanciamento del carico nel cloud (farm.safe)](/images/it/safekit-farm-cloud-app-1024-install.jpg)
+![Installa SafeKit per il bilanciamento del carico nel cloud (farm.safe)](/images/it/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-it app="Cloud" mod="farm"  %}}

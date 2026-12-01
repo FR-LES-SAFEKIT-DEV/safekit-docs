@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe） {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe）](/images/ja/safekit-nedap-1024-install.jpg)
+![SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe）](/images/ja/safekit-nedap-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Nedap" mod="nedap"  %}}

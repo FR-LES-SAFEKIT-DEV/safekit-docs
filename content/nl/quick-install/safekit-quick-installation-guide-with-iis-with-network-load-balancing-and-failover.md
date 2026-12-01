@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # IIS: SafeKit installeren voor load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![IIS: SafeKit installeren voor load balancing (iisfarm.safe)](/images/nl/safekit-farm-iis-1024-install.jpg)
+![IIS: SafeKit installeren voor load balancing (iisfarm.safe)](/images/nl/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="IIS" mod="iis_farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: balanceo de carga de Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceo de carga de Linux (farm.safe)](/images/es/safekit-farm-linux-app-1024-install.jpg)
+![Instalar SafeKit: balanceo de carga de Linux (farm.safe)](/images/es/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="Linux" mod="farm"  %}}

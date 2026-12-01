@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for KVM high availability (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![Install SafeKit for KVM high availability (kvm.safe)](/images/en/safekit-kvm-repli-720-720-install.jpg)
+![Install SafeKit for KVM high availability (kvm.safe)](/images/en/safekit-kvm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="KVM" mod="kvm"  %}}

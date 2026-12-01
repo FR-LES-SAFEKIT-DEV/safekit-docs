@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：MySQL の高可用性（mysql.safe） {#install-safekit-for-mysql-high-availability-mysqlsafe}
 
-![SafeKit のインストール：MySQL の高可用性（mysql.safe）](/images/ja/safekit-mysql-1024-install.jpg)
+![SafeKit のインストール：MySQL の高可用性（mysql.safe）](/images/ja/safekit-mysql-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="MySQL" mod="mysql"  %}}

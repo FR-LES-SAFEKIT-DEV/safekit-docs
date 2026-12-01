@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Docker の高可用性（mirror.safe） {#install-safekit-for-docker-high-availability-mirrorsafe}
 
-![SafeKit のインストール：Docker の高可用性（mirror.safe）](/images/ja/safekit-docker-5-1024-install.jpg)
+![SafeKit のインストール：Docker の高可用性（mirror.safe）](/images/ja/safekit-docker-5-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Docker" mod="mirror"  %}}

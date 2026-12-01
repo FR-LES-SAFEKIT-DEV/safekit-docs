@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：クラウドの負荷分散（farm.safe） {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![SafeKit のインストール：クラウドの負荷分散（farm.safe）](/images/ja/safekit-farm-cloud-app-1024-install.jpg)
+![SafeKit のインストール：クラウドの負荷分散（farm.safe）](/images/ja/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Cloud" mod="farm"  %}}

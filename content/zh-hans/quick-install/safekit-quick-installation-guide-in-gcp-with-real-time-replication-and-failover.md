@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Google Cloud 高可用（mirror.safe） {#install-safekit-for-google-cloud-high-availability-mirrorsafe}
 
-![安装 SafeKit：Google Cloud 高可用（mirror.safe）](/images/zh-hans/safekit-gcp-app-1024-install.jpg)
+![安装 SafeKit：Google Cloud 高可用（mirror.safe）](/images/zh-hans/safekit-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="GCP" mod="mirror"  %}}

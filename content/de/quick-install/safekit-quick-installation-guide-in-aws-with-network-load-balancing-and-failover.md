@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für AWS (farm.safe)](/images/de/safekit-farm-aws-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für AWS (farm.safe)](/images/de/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="AWS" mod="farm"  %}}

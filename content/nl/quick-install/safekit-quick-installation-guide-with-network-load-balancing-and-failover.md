@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Apache: SafeKit installeren voor load balancing (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![Apache: SafeKit installeren voor load balancing (apachefarm.safe)](/images/nl/safekit-farm-apache-1024-install.jpg)
+![Apache: SafeKit installeren voor load balancing (apachefarm.safe)](/images/nl/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="Apache" mod="apache_farm"  %}}

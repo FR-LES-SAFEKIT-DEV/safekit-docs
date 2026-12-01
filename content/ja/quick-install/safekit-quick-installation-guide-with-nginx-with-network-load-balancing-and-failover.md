@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：NGINX の負荷分散（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![SafeKit のインストール：NGINX の負荷分散（farm.safe）](/images/ja/safekit-farm-nginx-1024-install.jpg)
+![SafeKit のインストール：NGINX の負荷分散（farm.safe）](/images/ja/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="NGINX" mod="farm"  %}}

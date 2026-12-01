@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Linux 고가용성 (mirror.safe) {#install-safekit-for-linux-high-availability-mirrorsafe}
 
-![SafeKit 설치: Linux 고가용성 (mirror.safe)](/images/ko/safekit-linux-app-1024-install.jpg)
+![SafeKit 설치: Linux 고가용성 (mirror.safe)](/images/ko/safekit-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Linux" mod="mirror"  %}}

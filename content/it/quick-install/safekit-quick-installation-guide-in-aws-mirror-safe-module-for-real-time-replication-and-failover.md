@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installa SafeKit per l’alta disponibilità di AWS (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
 
-![Installa SafeKit per l’alta disponibilità di AWS (mirror.safe)](/images/it/safekit-aws-app-1024-install.jpg)
+![Installa SafeKit per l’alta disponibilità di AWS (mirror.safe)](/images/it/safekit-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="AWS" mod="mirror"  %}}

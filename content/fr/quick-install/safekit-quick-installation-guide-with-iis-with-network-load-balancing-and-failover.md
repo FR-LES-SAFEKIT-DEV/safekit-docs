@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour l’équilibrage de charge IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![Installer SafeKit pour l’équilibrage de charge IIS (iisfarm.safe)](/images/fr/safekit-farm-iis-1024-install.jpg)
+![Installer SafeKit pour l’équilibrage de charge IIS (iisfarm.safe)](/images/fr/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-fr app="IIS" mod="iis_farm"  %}}

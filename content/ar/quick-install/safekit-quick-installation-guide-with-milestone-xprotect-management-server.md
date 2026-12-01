@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe)](/images/ar/safekit-milestone-xprotect-1024-install.jpg)
+![تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe)](/images/ar/safekit-milestone-xprotect-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Milestone XProtect" mod="milestone"  %}}

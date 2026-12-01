@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：クラウドの高可用性（mirror.safe） {#install-safekit-for-cloud-high-availability-mirrorsafe}
 
-![SafeKit のインストール：クラウドの高可用性（mirror.safe）](/images/ja/safekit-cloud-app-1024-install.jpg)
+![SafeKit のインストール：クラウドの高可用性（mirror.safe）](/images/ja/safekit-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Cloud" mod="mirror"  %}}

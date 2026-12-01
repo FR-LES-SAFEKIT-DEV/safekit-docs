@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # De Milestone-managementserver migreren met SafeKit {#migrating-the-milestone-management-server-with-safekit}
 
-![De Milestone-managementserver migreren met SafeKit](/images/nl/safekit-milestone-xprotect-1024-migration.jpg)
+![De Milestone-managementserver migreren met SafeKit](/images/nl/safekit-milestone-xprotect-1024-migration.jpg "w:512")
 
 ## Eviden SafeKit {#eviden-safekit}
 

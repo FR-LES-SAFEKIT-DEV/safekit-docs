@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: alta disponibilidade de Docker (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
 
-![Instalar SafeKit: alta disponibilidade de Docker (mirror.safe)](/images/pt-pt/safekit-docker-5-1024-install.jpg)
+![Instalar SafeKit: alta disponibilidade de Docker (mirror.safe)](/images/pt-pt/safekit-docker-5-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Docker" mod="mirror"  %}}

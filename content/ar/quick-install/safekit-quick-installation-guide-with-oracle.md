@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit للتوافر العالي لـ Oracle (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![تثبيت SafeKit للتوافر العالي لـ Oracle (oracle.safe)](/images/ar/safekit-oracle-1024-install.jpg)
+![تثبيت SafeKit للتوافر العالي لـ Oracle (oracle.safe)](/images/ar/safekit-oracle-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Oracle" mod="oracle"  %}}

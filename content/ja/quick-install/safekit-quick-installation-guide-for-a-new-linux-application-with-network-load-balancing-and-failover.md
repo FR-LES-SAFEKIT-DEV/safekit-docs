@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Linux の負荷分散（farm.safe） {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![SafeKit のインストール：Linux の負荷分散（farm.safe）](/images/ja/safekit-farm-linux-app-1024-install.jpg)
+![SafeKit のインストール：Linux の負荷分散（farm.safe）](/images/ja/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Linux" mod="farm"  %}}

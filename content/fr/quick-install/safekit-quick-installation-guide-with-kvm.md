@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour la haute disponibilité KVM (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![Installer SafeKit pour la haute disponibilité KVM (kvm.safe)](/images/fr/safekit-kvm-repli-720-720-install.jpg)
+![Installer SafeKit pour la haute disponibilité KVM (kvm.safe)](/images/fr/safekit-kvm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="KVM" mod="kvm"  %}}

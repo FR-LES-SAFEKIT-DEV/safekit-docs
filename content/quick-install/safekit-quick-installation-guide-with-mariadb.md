@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for MariaDB high availability (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
 
-![Install SafeKit for MariaDB high availability (mysql.safe)](/images/en/safekit-mariadb-1024-install.jpg)
+![Install SafeKit for MariaDB high availability (mysql.safe)](/images/en/safekit-mariadb-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="MariaDB" mod="mysql"  %}}

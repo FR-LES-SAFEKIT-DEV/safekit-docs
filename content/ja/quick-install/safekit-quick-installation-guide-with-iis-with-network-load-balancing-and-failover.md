@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：IIS の負荷分散（iis_farm.safe） {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![SafeKit のインストール：IIS の負荷分散（iisfarm.safe）](/images/ja/safekit-farm-iis-1024-install.jpg)
+![SafeKit のインストール：IIS の負荷分散（iisfarm.safe）](/images/ja/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="IIS" mod="iis_farm"  %}}

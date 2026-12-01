@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Windows 고가용성 (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![SafeKit 설치: Windows 고가용성 (mirror.safe)](/images/ko/safekit-windows-app-1024-install.jpg)
+![SafeKit 설치: Windows 고가용성 (mirror.safe)](/images/ko/safekit-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Windows" mod="mirror"  %}}

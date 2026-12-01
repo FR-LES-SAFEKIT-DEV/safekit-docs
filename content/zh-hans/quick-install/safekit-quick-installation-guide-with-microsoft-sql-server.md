@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：SQL Server 高可用（sqlserver.safe） {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![安装 SafeKit：SQL Server 高可用（sqlserver.safe）](/images/zh-hans/safekit-sql-server-6-1024-install.jpg)
+![安装 SafeKit：SQL Server 高可用（sqlserver.safe）](/images/zh-hans/safekit-sql-server-6-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Microsoft SQL Server" mod="sqlserver"  %}}

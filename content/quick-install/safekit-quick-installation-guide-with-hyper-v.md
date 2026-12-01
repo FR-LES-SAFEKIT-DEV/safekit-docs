@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Hyper-V high availability (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![Install SafeKit for Hyper-V high availability (hyperv.safe)](/images/en/safekit-vm-repli-720-720-install.jpg)
+![Install SafeKit for Hyper-V high availability (hyperv.safe)](/images/en/safekit-vm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Hyper-V" mod="hyperv"  %}}

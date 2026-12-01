@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Google Cloud (farm.safe)](/images/ar/safekit-farm-gcp-app-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ Google Cloud (farm.safe)](/images/ar/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="GCP" mod="farm"  %}}

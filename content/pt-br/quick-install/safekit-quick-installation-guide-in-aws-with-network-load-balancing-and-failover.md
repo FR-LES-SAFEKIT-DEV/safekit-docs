@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit para balanceamento de carga de AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![Instalar SafeKit para balanceamento de carga de AWS (farm.safe)](/images/pt-br/safekit-farm-aws-app-1024-install.jpg)
+![Instalar SafeKit para balanceamento de carga de AWS (farm.safe)](/images/pt-br/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-br app="AWS" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Milestone XProtect 고가용성 (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![SafeKit 설치: Milestone XProtect 고가용성 (milestone.safe)](/images/ko/safekit-milestone-xprotect-1024-install.jpg)
+![SafeKit 설치: Milestone XProtect 고가용성 (milestone.safe)](/images/ko/safekit-milestone-xprotect-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Milestone XProtect" mod="milestone"  %}}

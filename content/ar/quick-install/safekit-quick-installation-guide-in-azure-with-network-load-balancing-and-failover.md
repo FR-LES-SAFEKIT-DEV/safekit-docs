@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe)](/images/ar/safekit-farm-azure-app-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe)](/images/ar/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Azure" mod="farm"  %}}

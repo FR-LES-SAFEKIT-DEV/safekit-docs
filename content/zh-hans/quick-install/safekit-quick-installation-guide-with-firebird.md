@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Firebird 高可用（firebird.safe） {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![安装 SafeKit：Firebird 高可用（firebird.safe）](/images/zh-hans/safekit-firebird-1024-install.jpg)
+![安装 SafeKit：Firebird 高可用（firebird.safe）](/images/zh-hans/safekit-firebird-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Firebird" mod="firebird"  %}}

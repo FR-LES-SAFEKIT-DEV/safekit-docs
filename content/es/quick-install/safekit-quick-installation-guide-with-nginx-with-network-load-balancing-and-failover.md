@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: balanceo de carga de NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceo de carga de NGINX (farm.safe)](/images/es/safekit-farm-nginx-1024-install.jpg)
+![Instalar SafeKit: balanceo de carga de NGINX (farm.safe)](/images/es/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="NGINX" mod="farm"  %}}

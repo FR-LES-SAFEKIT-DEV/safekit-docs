@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit para alta disponibilidade de Windows (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![Instalar SafeKit para alta disponibilidade de Windows (mirror.safe)](/images/pt-br/safekit-windows-app-1024-install.jpg)
+![Instalar SafeKit para alta disponibilidade de Windows (mirror.safe)](/images/pt-br/safekit-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-br app="Windows" mod="mirror"  %}}

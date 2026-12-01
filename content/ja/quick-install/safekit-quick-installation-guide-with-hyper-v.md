@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Hyper-V の高可用性（hyperv.safe） {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![SafeKit のインストール：Hyper-V の高可用性（hyperv.safe）](/images/ja/safekit-vm-repli-720-720-install.jpg)
+![SafeKit のインストール：Hyper-V の高可用性（hyperv.safe）](/images/ja/safekit-vm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Hyper-V" mod="hyperv"  %}}

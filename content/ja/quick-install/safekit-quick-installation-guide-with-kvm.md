@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：KVM の高可用性（kvm.safe） {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![SafeKit のインストール：KVM の高可用性（kvm.safe）](/images/ja/safekit-kvm-repli-720-720-install.jpg)
+![SafeKit のインストール：KVM の高可用性（kvm.safe）](/images/ja/safekit-kvm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="KVM" mod="kvm"  %}}

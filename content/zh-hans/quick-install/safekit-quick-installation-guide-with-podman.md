@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Podman 高可用（mirror.safe） {#install-safekit-for-podman-high-availability-mirrorsafe}
 
-![安装 SafeKit：Podman 高可用（mirror.safe）](/images/zh-hans/safekit-podman-5-1024-install.jpg)
+![安装 SafeKit：Podman 高可用（mirror.safe）](/images/zh-hans/safekit-podman-5-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Podman" mod="mirror"  %}}

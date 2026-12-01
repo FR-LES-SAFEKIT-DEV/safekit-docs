@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für Windows (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für Windows (farm.safe)](/images/de/safekit-farm-windows-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für Windows (farm.safe)](/images/de/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="Windows" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "CollectionPage"
 
 # SafeKit 快速安装指南 {#safekit-quick-installation-guides}
 
-![SafeKit 快速安装指南](/images/zh-hans/safekit-mirror-farm-technical-guides.jpg)
+![SafeKit 快速安装指南](/images/zh-hans/safekit-mirror-farm-technical-guides.jpg "w:512")
 
 
 {{%  insert-safekit-modules-zh-hans  %}}

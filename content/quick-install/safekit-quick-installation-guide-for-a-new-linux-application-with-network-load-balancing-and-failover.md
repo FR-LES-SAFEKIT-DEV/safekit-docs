@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Linux load balancing (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Install SafeKit for Linux load balancing (farm.safe)](/images/en/safekit-farm-linux-app-1024-install.jpg)
+![Install SafeKit for Linux load balancing (farm.safe)](/images/en/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="Linux" mod="farm"  %}}

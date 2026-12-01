@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Firebird の高可用性（firebird.safe） {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![SafeKit のインストール：Firebird の高可用性（firebird.safe）](/images/ja/safekit-firebird-1024-install.jpg)
+![SafeKit のインストール：Firebird の高可用性（firebird.safe）](/images/ja/safekit-firebird-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Firebird" mod="firebird"  %}}

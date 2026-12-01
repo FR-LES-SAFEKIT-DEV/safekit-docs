@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：KVM 高可用（kvm.safe） {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![安装 SafeKit：KVM 高可用（kvm.safe）](/images/zh-hans/safekit-kvm-repli-720-720-install.jpg)
+![安装 SafeKit：KVM 高可用（kvm.safe）](/images/zh-hans/safekit-kvm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="KVM" mod="kvm"  %}}

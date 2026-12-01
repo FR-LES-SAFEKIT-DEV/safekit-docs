@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Nedap AEOS 高可用（nedap.safe） {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![安装 SafeKit：Nedap AEOS 高可用（nedap.safe）](/images/zh-hans/safekit-nedap-1024-install.jpg)
+![安装 SafeKit：Nedap AEOS 高可用（nedap.safe）](/images/zh-hans/safekit-nedap-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Nedap" mod="nedap"  %}}

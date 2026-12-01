@@ -13,7 +13,7 @@ schemaType: "CollectionPage"
 
 # Guías de instalación rápida de SafeKit {#safekit-quick-installation-guides}
 
-![Guías de instalación rápida de SafeKit](/images/es/safekit-mirror-farm-technical-guides.jpg)
+![Guías de instalación rápida de SafeKit](/images/es/safekit-mirror-farm-technical-guides.jpg "w:512")
 
 
 {{%  insert-safekit-modules-es  %}}

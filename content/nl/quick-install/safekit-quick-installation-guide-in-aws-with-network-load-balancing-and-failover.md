@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # AWS: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![AWS: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-aws-app-1024-install.jpg)
+![AWS: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="AWS" mod="farm"  %}}

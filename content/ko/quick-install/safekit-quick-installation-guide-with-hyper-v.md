@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Hyper-V 고가용성 (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![SafeKit 설치: Hyper-V 고가용성 (hyperv.safe)](/images/ko/safekit-vm-repli-720-720-install.jpg)
+![SafeKit 설치: Hyper-V 고가용성 (hyperv.safe)](/images/ko/safekit-vm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Hyper-V" mod="hyperv"  %}}

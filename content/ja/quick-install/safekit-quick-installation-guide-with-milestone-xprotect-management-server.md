@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe） {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe）](/images/ja/safekit-milestone-xprotect-1024-install.jpg)
+![SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe）](/images/ja/safekit-milestone-xprotect-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Milestone XProtect" mod="milestone"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Azure 高可用（mirror.safe） {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![安装 SafeKit：Azure 高可用（mirror.safe）](/images/zh-hans/safekit-azure-app-1024-install.jpg)
+![安装 SafeKit：Azure 高可用（mirror.safe）](/images/zh-hans/safekit-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Azure" mod="mirror"  %}}

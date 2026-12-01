@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit para balanceamento de carga de Windows (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![Instalar SafeKit para balanceamento de carga de Windows (farm.safe)](/images/pt-br/safekit-farm-windows-app-1024-install.jpg)
+![Instalar SafeKit para balanceamento de carga de Windows (farm.safe)](/images/pt-br/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-br app="Windows" mod="farm"  %}}

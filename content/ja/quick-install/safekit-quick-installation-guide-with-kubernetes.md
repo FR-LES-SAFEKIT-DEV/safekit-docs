@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）](/images/ja/safekit-mirror-k3s-1024-install.jpg)
+![SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）](/images/ja/safekit-mirror-k3s-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Kubernetes" mod="k3s"  %}}

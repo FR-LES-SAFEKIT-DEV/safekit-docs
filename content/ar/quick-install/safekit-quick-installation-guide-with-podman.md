@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit للتوافر العالي لـ Podman (mirror.safe) {#install-safekit-for-podman-high-availability-mirrorsafe}
 
-![تثبيت SafeKit للتوافر العالي لـ Podman (mirror.safe)](/images/ar/safekit-podman-5-1024-install.jpg)
+![تثبيت SafeKit للتوافر العالي لـ Podman (mirror.safe)](/images/ar/safekit-podman-5-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Podman" mod="mirror"  %}}

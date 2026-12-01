@@ -13,7 +13,7 @@ schemaType: "CollectionPage"
 
 # SafeKit クイックインストールガイド {#safekit-quick-installation-guides}
 
-![SafeKit クイックインストールガイド](/images/ja/safekit-mirror-farm-technical-guides.jpg)
+![SafeKit クイックインストールガイド](/images/ja/safekit-mirror-farm-technical-guides.jpg "w:512")
 
 
 {{%  insert-safekit-modules-ja  %}}

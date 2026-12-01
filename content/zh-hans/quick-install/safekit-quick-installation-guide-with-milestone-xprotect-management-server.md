@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Milestone XProtect 高可用（milestone.safe） {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![安装 SafeKit：Milestone XProtect 高可用（milestone.safe）](/images/zh-hans/safekit-milestone-xprotect-1024-install.jpg)
+![安装 SafeKit：Milestone XProtect 高可用（milestone.safe）](/images/zh-hans/safekit-milestone-xprotect-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Milestone XProtect" mod="milestone"  %}}

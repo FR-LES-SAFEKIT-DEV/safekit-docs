@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Azure high availability (mirror.safe) {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![Install SafeKit for Azure high availability (mirror.safe)](/images/en/safekit-azure-app-1024-install.jpg)
+![Install SafeKit for Azure high availability (mirror.safe)](/images/en/safekit-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Azure" mod="mirror"  %}}

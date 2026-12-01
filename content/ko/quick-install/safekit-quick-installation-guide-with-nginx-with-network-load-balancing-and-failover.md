@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: NGINX 부하 분산 (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![SafeKit 설치: NGINX 부하 분산 (farm.safe)](/images/ko/safekit-farm-nginx-1024-install.jpg)
+![SafeKit 설치: NGINX 부하 분산 (farm.safe)](/images/ko/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="NGINX" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Azure の高可用性（mirror.safe） {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![SafeKit のインストール：Azure の高可用性（mirror.safe）](/images/ja/safekit-azure-app-1024-install.jpg)
+![SafeKit のインストール：Azure の高可用性（mirror.safe）](/images/ja/safekit-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Azure" mod="mirror"  %}}

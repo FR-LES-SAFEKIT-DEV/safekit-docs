@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Podman の高可用性（mirror.safe） {#install-safekit-for-podman-high-availability-mirrorsafe}
 
-![SafeKit のインストール：Podman の高可用性（mirror.safe）](/images/ja/safekit-podman-5-1024-install.jpg)
+![SafeKit のインストール：Podman の高可用性（mirror.safe）](/images/ja/safekit-podman-5-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Podman" mod="mirror"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Hyper-V 高可用（hyperv.safe） {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![安装 SafeKit：Hyper-V 高可用（hyperv.safe）](/images/zh-hans/safekit-vm-repli-720-720-install.jpg)
+![安装 SafeKit：Hyper-V 高可用（hyperv.safe）](/images/zh-hans/safekit-vm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Hyper-V" mod="hyperv"  %}}

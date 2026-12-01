@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für NGINX (farm.safe)](/images/de/safekit-farm-nginx-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für NGINX (farm.safe)](/images/de/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="NGINX" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![SafeKit installieren: Lastverteilung für IIS (iisfarm.safe)](/images/de/safekit-farm-iis-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für IIS (iisfarm.safe)](/images/de/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="IIS" mod="iis_farm"  %}}

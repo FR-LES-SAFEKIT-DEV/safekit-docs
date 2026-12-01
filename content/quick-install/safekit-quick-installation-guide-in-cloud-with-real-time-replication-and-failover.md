@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for cloud high availability (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
 
-![Install SafeKit for cloud high availability (mirror.safe)](/images/en/safekit-cloud-app-1024-install.jpg)
+![Install SafeKit for cloud high availability (mirror.safe)](/images/en/safekit-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Cloud" mod="mirror"  %}}

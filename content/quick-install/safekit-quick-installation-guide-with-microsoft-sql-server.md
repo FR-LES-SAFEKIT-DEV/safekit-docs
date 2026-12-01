@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for SQL Server high availability (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![Install SafeKit for SQL Server high availability (sqlserver.safe)](/images/en/safekit-sql-server-6-1024-install.jpg)
+![Install SafeKit for SQL Server high availability (sqlserver.safe)](/images/en/safekit-sql-server-6-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Microsoft SQL Server" mod="sqlserver"  %}}

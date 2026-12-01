@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: SQL Server 고가용성 (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![SafeKit 설치: SQL Server 고가용성 (sqlserver.safe)](/images/ko/safekit-sql-server-6-1024-install.jpg)
+![SafeKit 설치: SQL Server 고가용성 (sqlserver.safe)](/images/ko/safekit-sql-server-6-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Microsoft SQL Server" mod="sqlserver"  %}}

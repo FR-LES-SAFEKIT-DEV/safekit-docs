@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung in der Cloud (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung in der Cloud (farm.safe)](/images/de/safekit-farm-cloud-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung in der Cloud (farm.safe)](/images/de/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="Cloud" mod="farm"  %}}

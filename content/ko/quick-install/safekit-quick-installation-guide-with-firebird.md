@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Firebird 고가용성 (firebird.safe) {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![SafeKit 설치: Firebird 고가용성 (firebird.safe)](/images/ko/safekit-firebird-1024-install.jpg)
+![SafeKit 설치: Firebird 고가용성 (firebird.safe)](/images/ko/safekit-firebird-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Firebird" mod="firebird"  %}}

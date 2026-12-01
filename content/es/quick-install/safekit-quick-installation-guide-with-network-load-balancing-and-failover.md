@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: balanceo de carga de Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![Instalar SafeKit: balanceo de carga de Apache (apachefarm.safe)](/images/es/safekit-farm-apache-1024-install.jpg)
+![Instalar SafeKit: balanceo de carga de Apache (apachefarm.safe)](/images/es/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="Apache" mod="apache_farm"  %}}

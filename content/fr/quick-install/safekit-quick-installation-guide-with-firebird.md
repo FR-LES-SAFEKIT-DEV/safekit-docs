@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour la haute disponibilité Firebird (firebird.safe) {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![Installer SafeKit pour la haute disponibilité Firebird (firebird.safe)](/images/fr/safekit-firebird-1024-install.jpg)
+![Installer SafeKit pour la haute disponibilité Firebird (firebird.safe)](/images/fr/safekit-firebird-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="Firebird" mod="firebird"  %}}

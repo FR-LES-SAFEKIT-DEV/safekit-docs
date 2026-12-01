@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Configuração SafeKit antiga para Milestone {#legacy-safekit-configuration-for-milestone}
 
-![Configuração SafeKit antiga para Milestone](/images/pt-pt/safekit-milestone-xprotect-1024-legacy.jpg)
+![Configuração SafeKit antiga para Milestone](/images/pt-pt/safekit-milestone-xprotect-1024-legacy.jpg "w:512")
 
 ## Antiga configuração passo a passo da solução SafeKit/Milestone XProtect {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

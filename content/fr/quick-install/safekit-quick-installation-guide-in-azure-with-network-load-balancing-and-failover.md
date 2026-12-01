@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour l’équilibrage de charge Azure (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![Installer SafeKit pour l’équilibrage de charge Azure (farm.safe)](/images/fr/safekit-farm-azure-app-1024-install.jpg)
+![Installer SafeKit pour l’équilibrage de charge Azure (farm.safe)](/images/fr/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-fr app="Azure" mod="farm"  %}}

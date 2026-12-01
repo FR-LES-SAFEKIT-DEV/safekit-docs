@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installa SafeKit per il bilanciamento del carico di IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![Installa SafeKit per il bilanciamento del carico di IIS (iisfarm.safe)](/images/it/safekit-farm-iis-1024-install.jpg)
+![Installa SafeKit per il bilanciamento del carico di IIS (iisfarm.safe)](/images/it/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-it app="IIS" mod="iis_farm"  %}}

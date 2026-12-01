@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: KVM 고가용성 (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-repli-720-720-install.jpg)
+![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-repli-720-720-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="KVM" mod="kvm"  %}}

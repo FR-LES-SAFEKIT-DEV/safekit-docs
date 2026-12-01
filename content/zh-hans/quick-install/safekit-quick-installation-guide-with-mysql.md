@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：MySQL 高可用（mysql.safe） {#install-safekit-for-mysql-high-availability-mysqlsafe}
 
-![安装 SafeKit：MySQL 高可用（mysql.safe）](/images/zh-hans/safekit-mysql-1024-install.jpg)
+![安装 SafeKit：MySQL 高可用（mysql.safe）](/images/zh-hans/safekit-mysql-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="MySQL" mod="mysql"  %}}

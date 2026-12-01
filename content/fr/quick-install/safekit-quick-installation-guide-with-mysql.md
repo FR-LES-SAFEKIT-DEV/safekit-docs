@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour la haute disponibilité MySQL (mysql.safe) {#install-safekit-for-mysql-high-availability-mysqlsafe}
 
-![Installer SafeKit pour la haute disponibilité MySQL (mysql.safe)](/images/fr/safekit-mysql-1024-install.jpg)
+![Installer SafeKit pour la haute disponibilité MySQL (mysql.safe)](/images/fr/safekit-mysql-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="MySQL" mod="mysql"  %}}

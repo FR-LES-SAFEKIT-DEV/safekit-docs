@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ AWS (farm.safe)](/images/ar/safekit-farm-aws-app-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ AWS (farm.safe)](/images/ar/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="AWS" mod="farm"  %}}

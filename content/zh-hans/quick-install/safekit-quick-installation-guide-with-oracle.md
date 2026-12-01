@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Oracle 高可用（oracle.safe） {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![安装 SafeKit：Oracle 高可用（oracle.safe）](/images/zh-hans/safekit-oracle-1024-install.jpg)
+![安装 SafeKit：Oracle 高可用（oracle.safe）](/images/zh-hans/safekit-oracle-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Oracle" mod="oracle"  %}}

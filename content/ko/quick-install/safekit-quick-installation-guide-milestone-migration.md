@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit으로 Milestone 관리 서버 마이그레이션 {#migrating-the-milestone-management-server-with-safekit}
 
-![SafeKit으로 Milestone 관리 서버 마이그레이션](/images/ko/safekit-milestone-xprotect-1024-migration.jpg)
+![SafeKit으로 Milestone 관리 서버 마이그레이션](/images/ko/safekit-milestone-xprotect-1024-migration.jpg "w:512")
 
 ## Eviden SafeKit {#eviden-safekit}
 

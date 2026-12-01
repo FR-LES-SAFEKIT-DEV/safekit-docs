@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Apache 부하 분산 (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![SafeKit 설치: Apache 부하 분산 (apachefarm.safe)](/images/ko/safekit-farm-apache-1024-install.jpg)
+![SafeKit 설치: Apache 부하 분산 (apachefarm.safe)](/images/ko/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="Apache" mod="apache_farm"  %}}

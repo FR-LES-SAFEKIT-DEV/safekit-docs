@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Windows 부하 분산 (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![SafeKit 설치: Windows 부하 분산 (farm.safe)](/images/ko/safekit-farm-windows-app-1024-install.jpg)
+![SafeKit 설치: Windows 부하 분산 (farm.safe)](/images/ko/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="Windows" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Nedap AEOS 고가용성 (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![SafeKit 설치: Nedap AEOS 고가용성 (nedap.safe)](/images/ko/safekit-nedap-1024-install.jpg)
+![SafeKit 설치: Nedap AEOS 고가용성 (nedap.safe)](/images/ko/safekit-nedap-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Nedap" mod="nedap"  %}}

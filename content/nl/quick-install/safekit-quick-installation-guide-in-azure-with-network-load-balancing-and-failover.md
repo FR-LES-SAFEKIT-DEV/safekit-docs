@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Azure: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![Azure: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-azure-app-1024-install.jpg)
+![Azure: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="Azure" mod="farm"  %}}

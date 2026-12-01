@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für Google Cloud (farm.safe)](/images/de/safekit-farm-gcp-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für Google Cloud (farm.safe)](/images/de/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="GCP" mod="farm"  %}}

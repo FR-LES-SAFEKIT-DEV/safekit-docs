@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Apache の負荷分散（apache_farm.safe） {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![SafeKit のインストール：Apache の負荷分散（apachefarm.safe）](/images/ja/safekit-farm-apache-1024-install.jpg)
+![SafeKit のインストール：Apache の負荷分散（apachefarm.safe）](/images/ja/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Apache" mod="apache_farm"  %}}

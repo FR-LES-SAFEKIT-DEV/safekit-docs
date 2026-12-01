@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Linux (farm.safe)](/images/ar/safekit-farm-linux-app-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ Linux (farm.safe)](/images/ar/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Linux" mod="farm"  %}}

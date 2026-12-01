@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Azure load balancing (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![Install SafeKit for Azure load balancing (farm.safe)](/images/en/safekit-farm-azure-app-1024-install.jpg)
+![Install SafeKit for Azure load balancing (farm.safe)](/images/en/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="Azure" mod="farm"  %}}

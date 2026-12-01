@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Google Cloud の負荷分散（farm.safe） {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![SafeKit のインストール：Google Cloud の負荷分散（farm.safe）](/images/ja/safekit-farm-gcp-app-1024-install.jpg)
+![SafeKit のインストール：Google Cloud の負荷分散（farm.safe）](/images/ja/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="GCP" mod="farm"  %}}

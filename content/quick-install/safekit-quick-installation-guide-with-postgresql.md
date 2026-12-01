@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for PostgreSQL high availability (postgresql.safe) {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
 
-![Install SafeKit for PostgreSQL high availability (postgresql.safe)](/images/en/safekit-postgresql-1024-install.jpg)
+![Install SafeKit for PostgreSQL high availability (postgresql.safe)](/images/en/safekit-postgresql-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="PostgreSQL" mod="postgresql.safe"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：Kubernetes K3s 高可用（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![安装 SafeKit：Kubernetes K3s 高可用（k3s.safe）](/images/zh-hans/safekit-mirror-k3s-1024-install.jpg)
+![安装 SafeKit：Kubernetes K3s 高可用（k3s.safe）](/images/zh-hans/safekit-mirror-k3s-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Kubernetes" mod="k3s"  %}}

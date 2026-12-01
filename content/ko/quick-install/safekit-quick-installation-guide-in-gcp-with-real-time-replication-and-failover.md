@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Google Cloud 고가용성 (mirror.safe) {#install-safekit-for-google-cloud-high-availability-mirrorsafe}
 
-![SafeKit 설치: Google Cloud 고가용성 (mirror.safe)](/images/ko/safekit-gcp-app-1024-install.jpg)
+![SafeKit 설치: Google Cloud 고가용성 (mirror.safe)](/images/ko/safekit-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="GCP" mod="mirror"  %}}

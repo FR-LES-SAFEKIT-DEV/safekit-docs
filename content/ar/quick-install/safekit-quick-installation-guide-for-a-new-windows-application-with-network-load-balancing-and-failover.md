@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ Windows (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Windows (farm.safe)](/images/ar/safekit-farm-windows-app-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ Windows (farm.safe)](/images/ar/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Windows" mod="farm"  %}}

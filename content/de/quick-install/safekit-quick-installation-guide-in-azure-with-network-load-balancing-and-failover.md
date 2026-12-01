@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für Azure (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![SafeKit installieren: Lastverteilung für Azure (farm.safe)](/images/de/safekit-farm-azure-app-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für Azure (farm.safe)](/images/de/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="Azure" mod="farm"  %}}

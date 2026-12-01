@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: 클라우드 부하 분산 (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![SafeKit 설치: 클라우드 부하 분산 (farm.safe)](/images/ko/safekit-farm-cloud-app-1024-install.jpg)
+![SafeKit 설치: 클라우드 부하 분산 (farm.safe)](/images/ko/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="Cloud" mod="farm"  %}}

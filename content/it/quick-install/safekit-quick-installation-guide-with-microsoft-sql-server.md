@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installa SafeKit per l’alta disponibilità di SQL Server (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![Installa SafeKit per l’alta disponibilità di SQL Server (sqlserver.safe)](/images/it/safekit-sql-server-6-1024-install.jpg)
+![Installa SafeKit per l’alta disponibilità di SQL Server (sqlserver.safe)](/images/it/safekit-sql-server-6-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Microsoft SQL Server" mod="sqlserver"  %}}

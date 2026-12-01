@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: alta disponibilidad de Kubernetes K3s (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![Instalar SafeKit: alta disponibilidad de Kubernetes K3s (k3s.safe)](/images/es/safekit-mirror-k3s-1024-install.jpg)
+![Instalar SafeKit: alta disponibilidad de Kubernetes K3s (k3s.safe)](/images/es/safekit-mirror-k3s-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-es app="Kubernetes" mod="k3s"  %}}

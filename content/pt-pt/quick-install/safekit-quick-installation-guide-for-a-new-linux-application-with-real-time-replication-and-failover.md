@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: alta disponibilidade de Linux (mirror.safe) {#install-safekit-for-linux-high-availability-mirrorsafe}
 
-![Instalar SafeKit: alta disponibilidade de Linux (mirror.safe)](/images/pt-pt/safekit-linux-app-1024-install.jpg)
+![Instalar SafeKit: alta disponibilidade de Linux (mirror.safe)](/images/pt-pt/safekit-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Linux" mod="mirror"  %}}

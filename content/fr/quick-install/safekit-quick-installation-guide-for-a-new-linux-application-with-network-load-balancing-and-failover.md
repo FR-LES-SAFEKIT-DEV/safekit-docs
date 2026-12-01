@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Installer SafeKit pour l’équilibrage de charge Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Installer SafeKit pour l’équilibrage de charge Linux (farm.safe)](/images/fr/safekit-farm-linux-app-1024-install.jpg)
+![Installer SafeKit pour l’équilibrage de charge Linux (farm.safe)](/images/fr/safekit-farm-linux-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-fr app="Linux" mod="farm"  %}}

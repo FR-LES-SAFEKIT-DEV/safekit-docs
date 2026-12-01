@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：NGINX 负载均衡（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![安装 SafeKit：NGINX 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-nginx-1024-install.jpg)
+![安装 SafeKit：NGINX 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-nginx-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-zh-hans app="NGINX" mod="farm"  %}}

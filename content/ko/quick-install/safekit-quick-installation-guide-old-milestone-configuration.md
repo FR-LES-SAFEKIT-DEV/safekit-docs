@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Milestone용 레거시 SafeKit 구성 {#legacy-safekit-configuration-for-milestone}
 
-![Milestone용 레거시 SafeKit 구성](/images/ko/safekit-milestone-xprotect-1024-legacy.jpg)
+![Milestone용 레거시 SafeKit 구성](/images/ko/safekit-milestone-xprotect-1024-legacy.jpg "w:512")
 
 ## SafeKit/Milestone XProtect 솔루션의 이전 단계별 구성 {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

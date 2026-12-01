@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Apache (apachefarm.safe)](/images/ar/safekit-farm-apache-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ Apache (apachefarm.safe)](/images/ar/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Apache" mod="apache_farm"  %}}

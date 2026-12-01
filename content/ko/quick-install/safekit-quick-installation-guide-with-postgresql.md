@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: PostgreSQL 고가용성 (postgresql.safe) {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
 
-![SafeKit 설치: PostgreSQL 고가용성 (postgresql.safe)](/images/ko/safekit-postgresql-1024-install.jpg)
+![SafeKit 설치: PostgreSQL 고가용성 (postgresql.safe)](/images/ko/safekit-postgresql-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="PostgreSQL" mod="postgresql.safe"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: alta disponibilidad de Azure (mirror.safe) {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![Instalar SafeKit: alta disponibilidad de Azure (mirror.safe)](/images/es/safekit-azure-app-1024-install.jpg)
+![Instalar SafeKit: alta disponibilidad de Azure (mirror.safe)](/images/es/safekit-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-es app="Azure" mod="mirror"  %}}

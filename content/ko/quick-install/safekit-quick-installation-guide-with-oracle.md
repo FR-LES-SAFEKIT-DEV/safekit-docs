@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: Oracle 고가용성 (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![SafeKit 설치: Oracle 고가용성 (oracle.safe)](/images/ko/safekit-oracle-1024-install.jpg)
+![SafeKit 설치: Oracle 고가용성 (oracle.safe)](/images/ko/safekit-oracle-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Oracle" mod="oracle"  %}}

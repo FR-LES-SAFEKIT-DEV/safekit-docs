@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Google Cloud: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![Google Cloud: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-gcp-app-1024-install.jpg)
+![Google Cloud: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="GCP" mod="farm"  %}}

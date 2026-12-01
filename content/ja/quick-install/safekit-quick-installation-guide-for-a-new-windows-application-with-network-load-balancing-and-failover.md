@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Windows の負荷分散（farm.safe） {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![SafeKit のインストール：Windows の負荷分散（farm.safe）](/images/ja/safekit-farm-windows-app-1024-install.jpg)
+![SafeKit のインストール：Windows の負荷分散（farm.safe）](/images/ja/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Windows" mod="farm"  %}}

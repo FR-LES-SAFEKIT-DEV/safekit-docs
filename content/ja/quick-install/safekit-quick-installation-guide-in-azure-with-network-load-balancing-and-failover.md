@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Azure の負荷分散（farm.safe） {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![SafeKit のインストール：Azure の負荷分散（farm.safe）](/images/ja/safekit-farm-azure-app-1024-install.jpg)
+![SafeKit のインストール：Azure の負荷分散（farm.safe）](/images/ja/safekit-farm-azure-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Azure" mod="farm"  %}}

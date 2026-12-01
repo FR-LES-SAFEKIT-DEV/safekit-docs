@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit installieren: Lastverteilung für Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![SafeKit installieren: Lastverteilung für Apache (apachefarm.safe)](/images/de/safekit-farm-apache-1024-install.jpg)
+![SafeKit installieren: Lastverteilung für Apache (apachefarm.safe)](/images/de/safekit-farm-apache-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-de app="Apache" mod="apache_farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：AWS の負荷分散（farm.safe） {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![SafeKit のインストール：AWS の負荷分散（farm.safe）](/images/ja/safekit-farm-aws-app-1024-install.jpg)
+![SafeKit のインストール：AWS の負荷分散（farm.safe）](/images/ja/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="AWS" mod="farm"  %}}

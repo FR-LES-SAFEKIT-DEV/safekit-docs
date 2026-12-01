@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Google Cloud: SafeKit installeren voor hoge beschikbaarheid (mirror.safe) {#install-safekit-for-google-cloud-high-availability-mirrorsafe}
 
-![Google Cloud: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-gcp-app-1024-install.jpg)
+![Google Cloud: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-nl app="GCP" mod="mirror"  %}}

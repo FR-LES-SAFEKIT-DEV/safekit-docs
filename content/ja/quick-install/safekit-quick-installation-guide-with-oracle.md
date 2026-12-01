@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit のインストール：Oracle の高可用性（oracle.safe） {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![SafeKit のインストール：Oracle の高可用性（oracle.safe）](/images/ja/safekit-oracle-1024-install.jpg)
+![SafeKit のインストール：Oracle の高可用性（oracle.safe）](/images/ja/safekit-oracle-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Oracle" mod="oracle"  %}}

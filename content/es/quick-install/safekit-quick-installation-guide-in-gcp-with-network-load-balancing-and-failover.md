@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # Instalar SafeKit: balanceo de carga de Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceo de carga de Google Cloud (farm.safe)](/images/es/safekit-farm-gcp-app-1024-install.jpg)
+![Instalar SafeKit: balanceo de carga de Google Cloud (farm.safe)](/images/es/safekit-farm-gcp-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="GCP" mod="farm"  %}}

@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: IIS 부하 분산 (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![SafeKit 설치: IIS 부하 분산 (iisfarm.safe)](/images/ko/safekit-farm-iis-1024-install.jpg)
+![SafeKit 설치: IIS 부하 분산 (iisfarm.safe)](/images/ko/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="IIS" mod="iis_farm"  %}}

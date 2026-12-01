@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit لموازنة الحمل لـ IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ IIS (iisfarm.safe)](/images/ar/safekit-farm-iis-1024-install.jpg)
+![تثبيت SafeKit لموازنة الحمل لـ IIS (iisfarm.safe)](/images/ar/safekit-farm-iis-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="IIS" mod="iis_farm"  %}}

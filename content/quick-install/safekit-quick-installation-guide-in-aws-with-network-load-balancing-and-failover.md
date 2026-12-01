@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for AWS load balancing (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![Install SafeKit for AWS load balancing (farm.safe)](/images/en/safekit-farm-aws-app-1024-install.jpg)
+![Install SafeKit for AWS load balancing (farm.safe)](/images/en/safekit-farm-aws-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="AWS" mod="farm"  %}}

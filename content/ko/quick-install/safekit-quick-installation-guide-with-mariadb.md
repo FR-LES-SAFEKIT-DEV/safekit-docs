@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SafeKit 설치: MariaDB 고가용성 (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
 
-![SafeKit 설치: MariaDB 고가용성 (mysql.safe)](/images/ko/safekit-mariadb-1024-install.jpg)
+![SafeKit 설치: MariaDB 고가용성 (mysql.safe)](/images/ko/safekit-mariadb-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="MariaDB" mod="mysql"  %}}

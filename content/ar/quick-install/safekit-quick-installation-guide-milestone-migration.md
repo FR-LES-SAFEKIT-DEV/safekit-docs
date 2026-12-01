@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # ترحيل خادم إدارة Milestone باستخدام SafeKit {#migrating-the-milestone-management-server-with-safekit}
 
-![ترحيل خادم إدارة Milestone باستخدام SafeKit](/images/ar/safekit-milestone-xprotect-1024-migration.jpg)
+![ترحيل خادم إدارة Milestone باستخدام SafeKit](/images/ar/safekit-milestone-xprotect-1024-migration.jpg "w:512")
 
 ## Eviden SafeKit {#eviden-safekit}
 

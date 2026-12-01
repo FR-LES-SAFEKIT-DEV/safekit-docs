@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
 
-![تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe)](/images/ar/safekit-cloud-app-1024-install.jpg)
+![تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe)](/images/ar/safekit-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Cloud" mod="mirror"  %}}

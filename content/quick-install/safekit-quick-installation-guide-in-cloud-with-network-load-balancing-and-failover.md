@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for cloud load balancing (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![Install SafeKit for cloud load balancing (farm.safe)](/images/en/safekit-farm-cloud-app-1024-install.jpg)
+![Install SafeKit for cloud load balancing (farm.safe)](/images/en/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="Cloud" mod="farm"  %}}

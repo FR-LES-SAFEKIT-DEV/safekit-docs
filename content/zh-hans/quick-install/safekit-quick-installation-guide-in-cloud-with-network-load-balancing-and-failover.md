@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 安装 SafeKit：云负载均衡（farm.safe） {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![安装 SafeKit：云负载均衡（farm.safe）](/images/zh-hans/safekit-farm-cloud-app-1024-install.jpg)
+![安装 SafeKit：云负载均衡（farm.safe）](/images/zh-hans/safekit-farm-cloud-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-zh-hans app="Cloud" mod="farm"  %}}

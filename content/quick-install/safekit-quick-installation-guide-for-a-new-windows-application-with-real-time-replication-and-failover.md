@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Windows high availability (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![Install SafeKit for Windows high availability (mirror.safe)](/images/en/safekit-windows-app-1024-install.jpg)
+![Install SafeKit for Windows high availability (mirror.safe)](/images/en/safekit-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Windows" mod="mirror"  %}}

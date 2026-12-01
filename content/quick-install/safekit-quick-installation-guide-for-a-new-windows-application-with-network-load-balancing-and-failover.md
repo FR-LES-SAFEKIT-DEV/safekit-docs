@@ -12,7 +12,7 @@ schemaType: "TechArticle"
 
 # Install SafeKit for Windows load balancing (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![Install SafeKit for Windows load balancing (farm.safe)](/images/en/safekit-farm-windows-app-1024-install.jpg)
+![Install SafeKit for Windows load balancing (farm.safe)](/images/en/safekit-farm-windows-app-1024-install.jpg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="Windows" mod="farm"  %}}
