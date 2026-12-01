@@ -6,7 +6,7 @@ category: "solutions"
 lang: "de"
 topics: "Einfache K3s-Hochverfügbarkeit: Warum SafeKit statt MetalLB und Longhorn?, Wie funktioniert der SafeKit-Mirror-Cluster mit Kubernetes K3s?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit vs. Standard-K3s-Stack (MetalLB und Longhorn), Videoanleitung: Konfiguration eines SafeKit-Mirror-HA-Clusters, FAQ: Wie implementiert SafeKit einen Kubernetes-K3s-Hochverfügbarkeitscluster?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/en/safekit-mirror-k3s-1024.jpg"
+image: "/images/de/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Kubernetes-K3s-Hochverfügbarkeit mit nur zwei Knoten {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![SafeKit-Architektur für K3s-Hochverfügbarkeit mit 2 Knoten: virtuelle IP, Echtzeitreplikation und automatisches Failover](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
+![SafeKit-Architektur für K3s-Hochverfügbarkeit mit 2 Knoten: virtuelle IP, Echtzeitreplikation und automatisches Failover](/images/de/safekit-mirror-k3s-1024.jpg "w:512")
 
 **Shared-Nothing-Hochverfügbarkeit (HA) für K3s-Cluster mit 2 Knoten**
 

@@ -6,7 +6,7 @@ category: "solutions"
 lang: "zh-hans"
 topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, SafeKit 高可用性的限制, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/en/safekit-mirror-k3s-1024.jpg"
+image: "/images/zh-hans/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # 仅需两个节点即可实现 Kubernetes K3s 高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![SafeKit 双节点 K3s 高可用性架构：虚拟 IP、实时复制和自动故障转移](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
+![SafeKit 双节点 K3s 高可用性架构：虚拟 IP、实时复制和自动故障转移](/images/zh-hans/safekit-mirror-k3s-1024.jpg "w:512")
 
 **适用于双节点 K3s 集群的无共享高可用性（HA）**
 

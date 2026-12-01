@@ -6,7 +6,7 @@ category: "solutions"
 lang: "de"
 topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
-image: "/images/en/safekit-docker-5-1024.jpg"
+image: "/images/de/safekit-docker-5-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Docker-Hochverfügbarkeit ohne Datenverlust {#docker-high-availability-with-zero-data-loss}
 
-![Architektur des SafeKit-Hochverfügbarkeitsclusters für Docker: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/images/en/safekit-docker-5-1024.jpg "w:512")
+![Architektur des SafeKit-Hochverfügbarkeitsclusters für Docker: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/images/de/safekit-docker-5-1024.jpg "w:512")
 
 **Hochverfügbarkeit für Docker-Container mit der SafeKit-Architektur ohne SAN.**
 

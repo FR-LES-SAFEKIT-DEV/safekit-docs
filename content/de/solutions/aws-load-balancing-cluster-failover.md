@@ -7,14 +7,14 @@ lang: "de"
 topics: "Cloud-Load-Balancer mit Anwendungsüberwachung und Selbstheilung, Wie funktioniert der SafeKit-Farm-Cluster in der Cloud?, Vergleich: SafeKit-Farm-Cluster lokal und in der Cloud, Videoanleitung: einen SafeKit-Farm-NLB-Cluster konfigurieren, FAQ: Wie implementiert SafeKit die Netzwerklastverteilung für AWS?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/en/safekit-farm-aws-app-1024.jpg"
+image: "/images/de/safekit-farm-aws-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # AWS: Lastverteilung mit automatischem Failover {#aws-load-balancing-with-automatic-failover}
 
 
-{{%  insert-safekit-solution-farm-cloud-de app="AWS" guide="/de/quick-install/safekit-quick-installation-guide-in-aws-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-aws-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-cloud-de app="AWS" guide="/de/quick-install/safekit-quick-installation-guide-in-aws-with-network-load-balancing-and-failover/" img="/images/de/safekit-farm-aws-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-de  %}}
 

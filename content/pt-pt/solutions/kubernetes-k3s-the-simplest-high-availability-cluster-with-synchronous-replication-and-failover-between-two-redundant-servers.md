@@ -6,7 +6,7 @@ category: "solutions"
 lang: "pt-pt"
 topics: "Alta disponibilidade simples para o K3s: porquê escolher o SafeKit em vez do MetalLB e do Longhorn?, Como funciona o cluster mirror SafeKit com o Kubernetes K3s?, Limitações da alta disponibilidade SafeKit, Comparação: SafeKit e a pilha padrão do K3s (MetalLB e Longhorn), Guia em vídeo: configuração de um cluster HA mirror SafeKit, Perguntas frequentes: como é que o SafeKit implementa um cluster de alta disponibilidade Kubernetes K3s?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/en/safekit-mirror-k3s-1024.jpg"
+image: "/images/pt-pt/safekit-mirror-k3s-1024.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # Alta disponibilidade do Kubernetes K3s com apenas dois nós {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![Arquitetura do SafeKit para alta disponibilidade do K3s com 2 nós: IP virtual, replicação em tempo real e failover automático](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
+![Arquitetura do SafeKit para alta disponibilidade do K3s com 2 nós: IP virtual, replicação em tempo real e failover automático](/images/pt-pt/safekit-mirror-k3s-1024.jpg "w:512")
 
 **Alta disponibilidade (HA) sem partilha para clusters K3s de 2 nós**
 

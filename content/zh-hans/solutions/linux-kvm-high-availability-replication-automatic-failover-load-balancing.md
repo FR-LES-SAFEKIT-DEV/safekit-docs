@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit：无需 SAN 的双节点 KVM 集群, SafeKit KVM 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与传统集群, 视频指南：配置 SafeKit KVM 集群, SafeKit 如何在没有 SAN 的情况下为 实现高可用性集群？"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/zh-hans/safekit-vm-repli-720-720.jpg"
+image: "/images/zh-hans/safekit-kvm-repli-720-720.jpg"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---
