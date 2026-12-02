@@ -1,0 +1,11 @@
+## 安全与合规 {#security-compliance}
+
+功能 | 详细信息
+---|---
+用户身份验证 | 支持本地账户、LDAP、证书（PKI）和 OpenID Connect。请参阅[用户指南](/zh-hans/resources/safekit-user-guide-82/#_User_Authentication_Setup)。
+用户角色 | 为用户分配 Admin、Control 或 Monitor 角色，以确定谁可以管理、操作或仅查看集群。请参阅[用户指南](/zh-hans/resources/safekit-user-guide-82/#_User_Authentication_Setup)。
+加密 | 除连接到 Web 控制台的通信外，SafeKit 通信默认加密。Web 控制台默认使用 HTTP，可按照[用户指南](/zh-hans/resources/safekit-user-guide-82/#Https)配置为使用 TLS 证书的 HTTPS。TCP 复制和分布式命令使用 TLS/SSL。UDP 流量（<span class="notranslate" translate="no">heartbeat</span> 消息和内部 safeadmin 协议）使用 AES-128-CBC 加密及 SHA-256。加密由 OpenSSL 库提供。Web 服务运行在 Apache 上。
+防火墙 | 安装期间，SafeKit 提供配置 Windows 防火墙和 Linux firewalld/iptables 的选项。默认通信端口列于[用户指南](/zh-hans/resources/safekit-user-guide-82/#Firewall)中。
+防病毒软件 | [用户指南](/zh-hans/resources/safekit-user-guide-82/#_Antivirus_settings_1)列出了应从防病毒扫描中排除的路径。
+主权 | SafeKit 由 Atos 集团旗下的 Eviden 在法国开发。它保护 Windows 和 Linux 应用程序，同时让您掌控自己的数据和服务器。SafeKit 可以帮助满足欧洲 NIS2 指令对业务连续性和灾难恢复的要求。
+第三方软件 | SafeKit 中包含的第三方组件、版本和许可证列表：[Linux 8.2.6.4](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.4-linux_ThirdParty_Software.txt)和 [Windows 8.2.6.5](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.5-windows_ThirdParty_Software.txt)。

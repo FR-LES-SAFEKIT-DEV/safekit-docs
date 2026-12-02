@@ -134,7 +134,7 @@ Kein dediziertes IT-Personal vor Ort | Das Failover erfolgt automatisch und erfo
 Kein gemeinsamer Speicher (SAN oder NAS) | Es werden nur lokale Datenträger benötigt. Ein gemeinsam genutzter Speicher ist nicht erforderlich.  
 Fernverwaltung | Verwalten Sie den Cluster über eine Webkonsole.  
 Begrenzte Hardware | Zwei Standardserver oder virtuelle Maschinen genügen. Es ist keine spezielle Hardware erforderlich.  
-Firewalls und Netzwerkadressübersetzung (NAT) | Ports können konfiguriert werden. Die Webkonsole verwendet HTTPS.  
+Firewalls und Netzwerkadressübersetzung (NAT) | Ports können konfiguriert werden. Die Webkonsole verwendet standardmäßig HTTP und kann für HTTPS konfiguriert werden.
 Disaster Recovery zwischen Standorten | Ein Mirror-Cluster kann zwei Standorte über ein zwischen ihnen erweitertes VLAN verbinden.  
 Integration durch Softwareanbieter | Softwarehersteller können SafeKit in ihre Produkte integrieren. Die Installation kann ohne Benutzerinteraktion ausgeführt und mit Skripten automatisiert werden.  
 Hunderte von SafeKit-Clustern an vielen Standorten | SafeKit ist für Organisationen mit vielen Niederlassungen konzipiert.  
@@ -168,17 +168,8 @@ Befehlszeilenschnittstelle | Verwenden Sie die Befehlszeilenschnittstelle, um Sk
 Protokollverwaltung | Jedes Modul und jedes Skript verfügt über eigene Protokolldateien. Das Support-Team verwendet Modul-<span class="notranslate farm-term" translate="no">snapshots</span>, um Probleme zu untersuchen.  
 Integration mit Monitoring-Tools | SafeKit zeichnet wichtige Cluster-Ereignisse im Windows Ereignisprotokoll oder Linux Syslog auf. Überwachungstools können diese Ereignisse erfassen und mit Standardregeln Warnmeldungen auslösen. Dies funktioniert mit Nagios, Zabbix, Splunk und SIEM-Tools ohne kundenspezifische Entwicklung.  
   
-## Sicherheit und Compliance {#security-compliance}
+{{%  insert-safekit-security-compliance-de  %}}
 
-Funktion | Details  
----|---  
-HTTPS | Die Webkonsole verwendet HTTPS mit TLS-Zertifikaten.  
-Benutzerauthentifizierung | Lokale Konten, LDAP, Zertifikate (PKI) und OpenID Connect  
-Benutzerrollen | Konfigurieren Sie Zugriffsrichtlinien für Administration, Steuerung und Überwachung.  
-Verschlüsselung | TCP-Verkehr verwendet TLS/SSL für die Replikation, die Webkonsole und verteilte Befehle. UDP-Verkehr verwendet AES-128-CBC-Verschlüsselung mit SHA256 für <span class="notranslate farm-term" translate="no">Heartbeat</span>-Nachrichten und für das interne Safeadmin-Protokoll. Die OpenSSL-Bibliothek bietet Verschlüsselung. Der Webdienst läuft auf Apache.  
-Antivirenprogramm | Die Dokumentation listet die Pfade auf, die von Antivirenscans ausgeschlossen werden sollen.  
-Souveränität | SafeKit wird in Frankreich von Eviden, einem Teil der Atos-Gruppe, entwickelt. Es schützt Windows und Linux Anwendungen, während Ihre Daten und Server bei Ihnen vor Ort bleiben. SafeKit kann dazu beitragen, die Anforderungen der europäischen NIS2 Richtlinie für Geschäftskontinuität und Notfallwiederherstellung zu erfüllen.
-  
 ## Lizenzierung {#licensing-model}
 
 Thema | Details  

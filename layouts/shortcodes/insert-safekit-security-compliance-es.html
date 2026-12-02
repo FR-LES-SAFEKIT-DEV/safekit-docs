@@ -1,0 +1,11 @@
+## Seguridad y cumplimiento {#security-compliance}
+
+Función | Detalles
+---|---
+Autenticación de usuarios | Cuentas locales, LDAP, certificados (PKI) y OpenID Connect. Consulte la [guía del usuario](/es/resources/safekit-user-guide-82/#_User_Authentication_Setup).
+Roles de usuario | Asigne los roles Admin, Control o Monitor para definir quién puede administrar, operar o solo consultar el clúster. Consulte la [guía del usuario](/es/resources/safekit-user-guide-82/#_User_Authentication_Setup).
+Cifrado | Las comunicaciones de SafeKit se cifran de forma predeterminada, salvo las conexiones a la consola web. La consola utiliza HTTP de forma predeterminada y puede configurarse para utilizar HTTPS con certificados TLS, como se describe en la [guía del usuario](/es/resources/safekit-user-guide-82/#Https). La replicación TCP y los comandos distribuidos utilizan TLS/SSL. El tráfico UDP (mensajes <span class="notranslate" translate="no">heartbeat</span> y protocolo interno safeadmin) utiliza cifrado AES-128-CBC con SHA-256. La biblioteca OpenSSL proporciona el cifrado. El servicio web se ejecuta en Apache.
+Cortafuegos | Durante la instalación, SafeKit ofrece configurar el Firewall de Windows y firewalld/iptables en Linux. Los puertos de comunicación predeterminados se indican en la [guía del usuario](/es/resources/safekit-user-guide-82/#Firewall).
+Antivirus | La [guía del usuario](/es/resources/safekit-user-guide-82/#_Antivirus_settings_1) enumera las rutas que deben excluirse de los análisis antivirus.
+Soberanía | SafeKit es desarrollado en Francia por Eviden, parte del grupo Atos. Protege las aplicaciones Windows y Linux mientras mantiene sus datos y servidores bajo su control. SafeKit puede ayudar a cumplir los requisitos de continuidad de negocio y recuperación ante desastres de la directiva europea NIS2.
+Software de terceros | Listas de los componentes de terceros, sus versiones y licencias incluidos en SafeKit: [Linux 8.2.6.4](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.4-linux_ThirdParty_Software.txt) y [Windows 8.2.6.5](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.5-windows_ThirdParty_Software.txt).

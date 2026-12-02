@@ -133,7 +133,7 @@ No dedicated IT staff on site | Failover is automatic and requires no manual act
 No shared storage (SAN or NAS) | Only local disks are needed. Shared storage is not required.  
 Remote management | Manage the cluster through a web console.  
 Limited hardware | Two standard servers or virtual machines are enough. No special hardware is required.  
-Firewalls and network address translation (NAT) | Ports can be configured. The web console uses HTTPS.  
+Firewalls and network address translation (NAT) | Ports can be configured. The web console uses HTTP by default and can be configured to use HTTPS.
 Disaster recovery between sites | A mirror cluster can connect two sites through a VLAN extended between them.  
 Integration by software publishers | Software publishers can include SafeKit in their products. Installation can run without user interaction and can be automated with scripts.  
 Hundreds of SafeKit clusters across many sites | SafeKit is designed for organizations with many branches.  
@@ -167,16 +167,7 @@ Command-line interface | Use the command-line interface to write scripts and aut
 Log management | Each module and script has its own log files. The support team uses module <span class="notranslate farm-term" translate="no">snapshots</span> to investigate problems.  
 Integration with monitoring tools | SafeKit records major cluster events in the Windows Event Log or Linux Syslog. Monitoring tools can collect these events and trigger alerts with standard rules. This works with Nagios, Zabbix, Splunk, and SIEM tools without custom development.  
   
-## Security and compliance {#security-compliance}
-
-Feature | Details  
----|---  
-HTTPS | The web console uses HTTPS with TLS certificates.  
-User authentication | Local accounts, LDAP, certificates (PKI), and OpenID Connect  
-User roles | Configure access policies for administration, control, and monitoring.  
-Encryption | TCP traffic uses TLS/SSL for replication, the web console, and distributed commands. UDP traffic uses AES-128-CBC encryption with SHA256 for <span class="notranslate farm-term" translate="no">heartbeat</span> messages and for the internal safeadmin protocol. The OpenSSL library provides encryption. The web service runs on Apache.  
-Antivirus | The documentation lists the paths to exclude from antivirus scans.  
-Sovereignty | SafeKit is developed in France by Eviden, part of the Atos Group. It protects Windows and Linux applications while keeping your data and servers on your premises. SafeKit can help meet the requirements of the European NIS2 Directive for business continuity and disaster recovery.
+{{%  insert-safekit-security-compliance-en  %}}
   
 ## Licensing {#licensing-model}
 

@@ -277,7 +277,13 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Topics: Overview, Product Identity, Supported Operating Systems & Platforms, Pre-Built Application Modules, Architecture & Deployment Model, RPO & RTO Capabilities, Edge & Distributed Deployment Suitability, Monitoring, Management & Alerting, Security & Compliance, Licensing Model, Support & Maintenance SLAs, Comparison vs. Alternatives, Quick Reference Links
 
 - [SafeKit Free Trial and Software Downloads: Windows and Linux Installers (Version 8.2)](https://safekit.eviden.com/resources/safekit-free-trial/)
-  Topics: Download SafeKit 8.2 packages: Windows Intel 64-bit EXE installer (includes Microsoft VC++ Redistributable) and MSI installer (without it), Linux Intel 64-bit BIN, and Linux ARM 64-bit BIN; free trial key, quick installation guides, user guide, release notes, support, training, and technical documentation
+  Topics: Download SafeKit 8.2 packages: Windows Intel 64-bit EXE installer (includes Microsoft VC++ Redistributable) and MSI installer (without it), Linux Intel 64-bit BIN, and Linux ARM 64-bit BIN; free trial key, quick installation guides, user guide, release notes, security and compliance (authentication, roles, encryption, firewall, antivirus, sovereignty, and third-party software), support, training, and technical documentation
+
+- [SafeKit 8.2.6.4 Third-Party Software for Linux](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.4-linux_ThirdParty_Software.txt)
+  Topics: Third-party components, versions, and licenses included with SafeKit for Linux
+
+- [SafeKit 8.2.6.5 Third-Party Software for Windows](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.5-windows_ThirdParty_Software.txt)
+  Topics: Third-party components, versions, and licenses included with SafeKit for Windows
 
 - [SafeKit High Availability Training: Free Online Certification Program](https://safekit.eviden.com/resources/safekit-on-line-training/)
   Topics: How to Access the Training Platform?, Get SafeKit 8 Training Materials

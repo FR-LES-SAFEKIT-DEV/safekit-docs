@@ -134,7 +134,7 @@ SafeKit 专为远程站点、分支机构和拥有多个分支机构的组织而
 无共享存储（SAN 或 NAS） | 仅需要本地磁盘，不需要共享存储。  
 远程管理 | 通过 Web 控制台管理集群。  
 硬件有限 | 两台标准服务器或虚拟机就足够了。不需要特殊的硬件。  
-防火墙和网络地址转换 (NAT) | 可以配置端口。Web 控制台使用 HTTPS。  
+防火墙和网络地址转换 (NAT) | 可以配置端口。Web 控制台默认使用 HTTP，也可配置为使用 HTTPS。
 站点间灾难恢复 | 一个 mirror 集群可以通过在两个站点之间扩展的 VLAN 进行连接。  
 软件发布商集成 | 软件发行商可以将 SafeKit 整合到他们的产品中。安装过程无需用户交互，并且可以通过脚本实现自动化。  
 SafeKit 集群已在众多站点上部署了数百个 | SafeKit 专为拥有众多分支机构的组织而设计。  
@@ -168,17 +168,8 @@ Web 控制台 | 通过 Web 应用程序或渐进式 Web 应用程序 (PWA) 配�
 日志管理 | 每个模块和脚本都有自己的日志文件。支持团队使用模块 <span class="notranslate farm-term" translate="no">snapshots</span> 来调查问题。  
 与监控工具集成 | SafeKit 将主要集群事件记录在 Windows 事件日志或 Linux Syslog 中。监控工具可以收集这些事件，并使用标准规则触发警报。这适用于 Nagios、Zabbix、Splunk 和 SIEM 工具，无需自定义开发。  
   
-## 安全与合规 {#security-compliance}
+{{%  insert-safekit-security-compliance-zh-hans  %}}
 
-特色 | 详情  
----|---  
-HTTPS | Web 控制台使用带有 TLS 证书的 HTTPS。  
-用户身份验证 | 本地帐户、LDAP、证书 (PKI) 和 OpenID Connect  
-用户角色 | 配置用于管理、控制和监控的访问策略。  
-加密 | TCP 流量使用 TLS/SSL 进行复制、Web 控制台和分布式命令。UDP 流量使用 AES-128-CBC 加密和 SHA256 进行<span class="notranslate farm-term" translate="no">心跳</span>消息和内部 safeadmin 协议。OpenSSL 库提供加密。Web 服务在 Apache 上运行。  
-杀毒软件 | 文档列出了要从防病毒扫描中排除的路径。  
-主权 | SafeKit 由 Atos 集团旗下的 Eviden 在法国开发。它可保护 Windows 和 Linux 应用程序 NIS2 SafeKit 对业务连续性和灾难恢复的要求。
-  
 ## 许可 {#licensing-model}
 
 主题 | 详情  

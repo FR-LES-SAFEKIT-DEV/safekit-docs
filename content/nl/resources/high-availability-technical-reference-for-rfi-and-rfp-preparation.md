@@ -134,7 +134,7 @@ Geen toegewijd IT-personeel ter plaatse | Failover is automatisch en vereist gee
 Geen gedeelde opslag (SAN of NAS) | Alleen lokale schijven zijn nodig. Gedeelde opslag is niet vereist.  
 Beheer op afstand | Beheer het cluster via een webconsole.  
 Beperkte hardware | Twee standaardservers of virtuele machines zijn voldoende. Er is geen speciale hardware vereist.  
-Firewalls en netwerkadresvertaling (NAT) | Poorten kunnen worden geconfigureerd. De webconsole maakt gebruik van HTTPS.  
+Firewalls en netwerkadresvertaling (NAT) | Poorten kunnen worden geconfigureerd. De webconsole gebruikt standaard HTTP en kan worden geconfigureerd voor HTTPS.
 Herstel na noodgevallen tussen locaties | Een mirror-cluster kan twee sites met elkaar verbinden via een VLAN dat tussen deze sites is uitgebreid.  
 Integratie door softwareleveranciers | Softwareleveranciers kunnen SafeKit in hun producten opnemen. De installatie kan zonder gebruikersinteractie worden uitgevoerd en kan met scripts worden geautomatiseerd.  
 Honderden SafeKit clusters op vele locaties | SafeKit is ontworpen voor organisaties met veel vestigingen.  
@@ -168,17 +168,8 @@ Opdrachtregelinterface | Gebruik de opdrachtregelinterface om scripts te schrijv
 Logbeheer | Elke module en elk script heeft zijn eigen logbestanden. Het ondersteuningsteam gebruikt <span class="notranslate farm-term" translate="no">snapshots</span> om problemen te onderzoeken.  
 Integratie met monitoringtools | SafeKit registreert belangrijke clustergebeurtenissen in het Windows gebeurtenislogboek of Linux Syslog. Monitoringtools kunnen deze gebeurtenissen verzamelen en waarschuwingen activeren met standaardregels. Dit werkt met Nagios, Zabbix, Splunk en SIEM-tools zonder aangepaste ontwikkeling.  
   
-## Beveiliging en naleving {#security-compliance}
+{{%  insert-safekit-security-compliance-nl  %}}
 
-Functie | Details  
----|---  
-HTTPS | De webconsole maakt gebruik van HTTPS met TLS-certificaten.  
-Gebruikersauthenticatie | Lokale accounts, LDAP, certificaten (PKI) en OpenID Connect  
-Gebruikersrollen | Configureer toegangsbeleid voor beheer, controle en monitoring.  
-Versleuteling | TCP-verkeer gebruikt TLS/SSL voor replicatie, de webconsole en gedistribueerde commando's. UDP-verkeer gebruikt AES-128-CBC-encryptie met SHA256 voor <span class="notranslate farm-term" translate="no">heartbeat</span>berichten en voor het interne safeadmin-protocol. De OpenSSL-bibliotheek biedt encryptie. De webservice draait op Apache.  
-Antivirus | De documentatie bevat de paden die moeten worden uitgesloten van antivirusscans.  
-Soevereiniteit | SafeKit wordt in Frankrijk ontwikkeld door Eviden, onderdeel van de Atos Group. Het beschermt Windows en Linux toepassingen, terwijl uw gegevens en servers op uw eigen locatie blijven. SafeKit kan helpen voldoen aan de vereisten van de Europese NIS2 richtlijn voor bedrijfscontinuïteit en herstel na noodgevallen.
-  
 ## Licentieverlening {#licensing-model}
 
 Onderwerp | Details  
