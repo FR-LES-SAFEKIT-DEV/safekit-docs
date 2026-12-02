@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # التوافر العالي للشركات متعددة الفروع {#high-availability-for-companies-with-many-branches}
 
-![استمرارية الأعمال عبر مواقع موزعة باستخدام SafeKit](/images/ar/business-continuity-everywhere-with-safekit.jpg "w:512")
+![استمرارية الأعمال عبر مواقع موزعة باستخدام SafeKit](/images/ar/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## استمرارية الأعمال في المؤسسات الموزعة {#business-continuity-in-a-distributed-enterprise}
 

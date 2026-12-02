@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Alta disponibilidade para empresas com muitas filiais {#high-availability-for-companies-with-many-branches}
 
-![Continuidade dos negócios em locais distribuídos com SafeKit](/images/pt-br/business-continuity-everywhere-with-safekit.jpg "w:512")
+![Continuidade dos negócios em locais distribuídos com SafeKit](/images/pt-br/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## Continuidade de negócios em uma empresa distribuída {#business-continuity-in-a-distributed-enterprise}
 

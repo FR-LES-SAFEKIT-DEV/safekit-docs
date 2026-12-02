@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 多数の拠点を持つ企業の高可用性 {#high-availability-for-companies-with-many-branches}
 
-![SafeKit による分散拠点の事業継続](/images/ja/business-continuity-everywhere-with-safekit.jpg "w:512")
+![SafeKit による分散拠点の事業継続](/images/ja/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## 分散型エンタープライズにおける事業継続性 {#business-continuity-in-a-distributed-enterprise}
 

@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
 
-![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/images/nl/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/images/nl/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
 

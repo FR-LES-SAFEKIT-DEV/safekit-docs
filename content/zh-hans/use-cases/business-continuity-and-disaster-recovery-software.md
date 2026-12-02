@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 业务连续性与灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
 
-![使用 SafeKit 简单的业务连续性和灾难恢复软件](/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![使用 SafeKit 简单的业务连续性和灾难恢复软件](/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## 业务连续性和灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
 

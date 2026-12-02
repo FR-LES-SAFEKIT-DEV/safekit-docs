@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Software di business continuity e disaster recovery {#business-continuity-and-disaster-recovery-software}
 
-![Software semplice per la continuità aziendale e il disaster recovery con SafeKit](/images/it/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![Software semplice per la continuità aziendale e il disaster recovery con SafeKit](/images/it/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## Software per la continuità aziendale e il disaster recovery {#business-continuity-and-disaster-recovery-software}
 

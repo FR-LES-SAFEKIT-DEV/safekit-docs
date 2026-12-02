@@ -12,7 +12,7 @@ schemaType: "Article"
 
 # Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
 
-![Business continuity and disaster recovery across two sites with SafeKit](/images/en/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![Business continuity and disaster recovery across two sites with SafeKit](/images/en/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
 

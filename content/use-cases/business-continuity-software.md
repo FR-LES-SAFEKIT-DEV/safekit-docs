@@ -12,7 +12,7 @@ schemaType: "Article"
 
 # High availability for companies with many branches {#high-availability-for-companies-with-many-branches}
 
-![Business continuity across distributed sites with SafeKit](/images/en/business-continuity-everywhere-with-safekit.jpg "w:512")
+![Business continuity across distributed sites with SafeKit](/images/en/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## Business continuity in a distributed enterprise {#business-continuity-in-a-distributed-enterprise}
 

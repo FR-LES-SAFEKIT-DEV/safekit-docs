@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # برنامج استمرارية الأعمال والتعافي من الكوارث {#business-continuity-and-disaster-recovery-software}
 
-![برنامج بسيط لاستمرارية الأعمال والتعافي من الكوارث مع SafeKit](/images/ar/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![برنامج بسيط لاستمرارية الأعمال والتعافي من الكوارث مع SafeKit](/images/ar/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## برامج استمرارية الأعمال والتعافي من الكوارث {#business-continuity-and-disaster-recovery-software}
 

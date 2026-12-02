@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 事業継続とディザスタリカバリのソフトウェア {#business-continuity-and-disaster-recovery-software}
 
-![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/images/ja/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/images/ja/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## 事業継続および災害復旧ソフトウェア {#business-continuity-and-disaster-recovery-software}
 

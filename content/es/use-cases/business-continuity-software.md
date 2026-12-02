@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Alta disponibilidad para empresas multisede {#high-availability-for-companies-with-many-branches}
 
-![Continuidad del negocio en sitios distribuidos con SafeKit](/images/es/business-continuity-everywhere-with-safekit.jpg "w:512")
+![Continuidad del negocio en sitios distribuidos con SafeKit](/images/es/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## Continuidad del negocio en una empresa distribuida {#business-continuity-in-a-distributed-enterprise}
 

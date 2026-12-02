@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 비즈니스 연속성 및 재해 복구 소프트웨어 {#business-continuity-and-disaster-recovery-software}
 
-![SafeKit을 이용한 간편한 비즈니스 연속성 및 재해 복구 소프트웨어](/images/ko/business-continuity-disaster-recovery-safekit.jpg "w:512")
+![SafeKit을 이용한 간편한 비즈니스 연속성 및 재해 복구 소프트웨어](/images/ko/business-continuity-disaster-recovery-safekit.jpg "w:768")
 
 ## 비즈니스 연속성 및 재해 복구 소프트웨어 {#business-continuity-and-disaster-recovery-software}
 

@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 지점이 많은 기업의 고가용성 {#high-availability-for-companies-with-many-branches}
 
-![SafeKit을 통한 분산 사이트의 비즈니스 연속성](/images/ko/business-continuity-everywhere-with-safekit.jpg "w:512")
+![SafeKit을 통한 분산 사이트의 비즈니스 연속성](/images/ko/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## 분산형 기업의 비즈니스 연속성 {#business-continuity-in-a-distributed-enterprise}
 

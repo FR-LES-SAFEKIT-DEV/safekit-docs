@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Hoge beschikbaarheid voor bedrijven met filialen {#high-availability-for-companies-with-many-branches}
 
-![Bedrijfscontinuïteit op verspreide locaties met SafeKit](/images/nl/business-continuity-everywhere-with-safekit.jpg "w:512")
+![Bedrijfscontinuïteit op verspreide locaties met SafeKit](/images/nl/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## Bedrijfscontinuïteit in een gedistribueerde onderneming {#business-continuity-in-a-distributed-enterprise}
 

@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # Hochverfügbarkeit für Firmen mit vielen Filialen {#high-availability-for-companies-with-many-branches}
 
-![Geschäftskontinuität an verteilten Standorten mit SafeKit](/images/de/business-continuity-everywhere-with-safekit.jpg "w:512")
+![Geschäftskontinuität an verteilten Standorten mit SafeKit](/images/de/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## Geschäftskontinuität in einem verteilten Unternehmen {#business-continuity-in-a-distributed-enterprise}
 

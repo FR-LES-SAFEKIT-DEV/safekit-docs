@@ -13,7 +13,7 @@ schemaType: "Article"
 
 # 多分支机构企业的高可用 {#high-availability-for-companies-with-many-branches}
 
-![通过 SafeKit 保障分布式站点的业务连续性](/images/zh-hans/business-continuity-everywhere-with-safekit.jpg "w:512")
+![通过 SafeKit 保障分布式站点的业务连续性](/images/zh-hans/business-continuity-everywhere-with-safekit.jpg "w:768")
 
 ## 分布式企业中的业务连续性 {#business-continuity-in-a-distributed-enterprise}
 
