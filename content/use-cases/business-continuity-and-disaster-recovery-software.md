@@ -6,11 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity and disaster recovery software"
 hashpart: "business-continuity-and-disaster-recovery-software"
-image: "/images/en/remote-datacenters.png"
+image: "/images/en/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
+
+![Business continuity and disaster recovery across two sites with SafeKit](/images/en/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
 

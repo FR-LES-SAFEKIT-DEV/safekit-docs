@@ -7,11 +7,13 @@ lang: "fr"
 topics: "Logiciel de continuité d’activité et de reprise après sinistre"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 58 expressions"
-image: "/images/en/remote-datacenters.png"
+image: "/images/fr/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Logiciel de continuité et de reprise d’activité {#business-continuity-and-disaster-recovery-software}
+
+![Logiciel simple de continuité d’activité et de reprise après sinistre avec SafeKit](/images/fr/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## Logiciel de continuité d’activité et de reprise après sinistre {#business-continuity-and-disaster-recovery-software}
 

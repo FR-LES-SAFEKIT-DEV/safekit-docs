@@ -7,11 +7,13 @@ lang: "pt-br"
 topics: "Software de continuidade de negócios e recuperação de desastres"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/images/en/remote-datacenters.png"
+image: "/images/pt-br/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Software de continuidade e recuperação de desastres {#business-continuity-and-disaster-recovery-software}
+
+![Software simples de continuidade de negócios e recuperação de desastres com SafeKit](/images/pt-br/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## Software de continuidade de negócios e recuperação de desastres {#business-continuity-and-disaster-recovery-software}
 

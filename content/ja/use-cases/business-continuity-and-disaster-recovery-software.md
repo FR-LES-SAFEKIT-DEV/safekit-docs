@@ -7,11 +7,13 @@ lang: "ja"
 topics: "事業継続および災害復旧ソフトウェア"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/images/en/remote-datacenters.png"
+image: "/images/ja/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # 事業継続とディザスタリカバリのソフトウェア {#business-continuity-and-disaster-recovery-software}
+
+![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/images/ja/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## 事業継続および災害復旧ソフトウェア {#business-continuity-and-disaster-recovery-software}
 

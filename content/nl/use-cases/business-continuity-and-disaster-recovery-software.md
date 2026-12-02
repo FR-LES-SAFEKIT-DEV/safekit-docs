@@ -7,11 +7,13 @@ lang: "nl"
 topics: "Software voor bedrijfscontinuïteit en noodherstel"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/images/en/remote-datacenters.png"
+image: "/images/nl/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
+
+![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/images/nl/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
 

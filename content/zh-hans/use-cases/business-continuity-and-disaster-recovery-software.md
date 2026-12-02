@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "业务连续性和灾难恢复软件"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/images/en/remote-datacenters.png"
+image: "/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg"
 schemaType: "Article"
 ---
 
 # 业务连续性与灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
+
+![使用 SafeKit 简单的业务连续性和灾难恢复软件](/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg "w:512")
 
 ## 业务连续性和灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
 
