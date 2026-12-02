@@ -7,13 +7,13 @@ lang: "ja"
 topics: "OEM 高可用性ユースケース"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/ja/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM 高可用性：SafeKit を自社ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 高可用性：SafeKit クラスタリングをソフトウェアに組み込む](/images/en/safekit-for-oem-512-512.jpg)
+![OEM 高可用性：SafeKit クラスタリングをソフトウェアに組み込む](/images/ja/safekit-for-oem-512-512.jpg)
 
 ## OEM 高可用性ユースケース {#the-oem-high-availability-use-case}
 

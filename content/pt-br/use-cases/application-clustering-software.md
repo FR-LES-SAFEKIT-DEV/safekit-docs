@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "O caso de uso de alta disponibilidade OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/pt-br/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # Alta disponibilidade OEM: integre o SafeKit ao seu software {#oem-high-availability-embed-safekit-in-your-software}
 
-![Alta Disponibilidade OEM: Incorporando o Agrupamento SafeKit ao Seu Software](/images/en/safekit-for-oem-512-512.jpg)
+![Alta Disponibilidade OEM: Incorporando o Agrupamento SafeKit ao Seu Software](/images/pt-br/safekit-for-oem-512-512.jpg)
 
 ## O caso de uso de alta disponibilidade OEM {#the-oem-high-availability-use-case}
 

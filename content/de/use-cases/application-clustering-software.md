@@ -7,13 +7,13 @@ lang: "de"
 topics: "Der OEM-Anwendungsfall für Hochverfügbarkeit"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/de/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM-Hochverfügbarkeit: SafeKit in Ihre Software einbetten {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM-Hochverfügbarkeit: SafeKit-Clustering in Ihre Software einbetten](/images/en/safekit-for-oem-512-512.jpg)
+![OEM-Hochverfügbarkeit: SafeKit-Clustering in Ihre Software einbetten](/images/de/safekit-for-oem-512-512.jpg)
 
 ## Der OEM-Anwendungsfall für Hochverfügbarkeit {#the-oem-high-availability-use-case}
 

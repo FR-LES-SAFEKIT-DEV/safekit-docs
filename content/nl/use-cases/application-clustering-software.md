@@ -7,13 +7,13 @@ lang: "nl"
 topics: "De OEM-usecase voor hoge beschikbaarheid"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/nl/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # OEM-hoge beschikbaarheid: integreer SafeKit in uw software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM Hoge beschikbaarheid: SafeKit Clustering in uw software integreren](/images/en/safekit-for-oem-512-512.jpg)
+![OEM Hoge beschikbaarheid: SafeKit Clustering in uw software integreren](/images/nl/safekit-for-oem-512-512.jpg)
 
 ## De OEM-usecase voor hoge beschikbaarheid {#the-oem-high-availability-use-case}
 

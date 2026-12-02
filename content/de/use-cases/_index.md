@@ -7,7 +7,7 @@ lang: "de"
 topics: "SafeKit-Anwendungsfälle"
 hashpart: "safekit-use-cases"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/de/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 

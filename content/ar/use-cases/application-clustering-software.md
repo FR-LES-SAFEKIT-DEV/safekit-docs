@@ -7,13 +7,13 @@ lang: "ar"
 topics: "حالة استخدام التوافر العالي OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/ar/safekit-for-oem-512-512.jpg"
 schemaType: "Article"
 ---
 
 # التوافر العالي لـ OEM: دمج SafeKit في برنامجك {#oem-high-availability-embed-safekit-in-your-software}
 
-![التوافر العالي OEM: تضمين تجميع SafeKit في برامجك](/images/en/safekit-for-oem-512-512.jpg)
+![التوافر العالي OEM: تضمين تجميع SafeKit في برامجك](/images/ar/safekit-for-oem-512-512.jpg)
 
 ## حالة استخدام التوافر العالي OEM {#the-oem-high-availability-use-case}
 
