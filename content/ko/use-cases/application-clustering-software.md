@@ -7,13 +7,13 @@ lang: "ko"
 topics: "OEM 고가용성 사용 사례"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
-image: "/images/ko/safekit-for-oem-512-512.jpg"
+image: "/images/ko/safekit-white-label-catalog.jpg"
 schemaType: "Article"
 ---
 
 # OEM 고가용성: 소프트웨어에 SafeKit 내장 {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 고가용성: 소프트웨어에 SafeKit 클러스터링 내장하기](/images/ko/safekit-for-oem-512-512.jpg)
+![OEM 고가용성: 소프트웨어에 SafeKit 클러스터링 내장하기](/images/ko/safekit-white-label-catalog.jpg "w:512")
 
 ## OEM 고가용성 사용 사례 {#the-oem-high-availability-use-case}
 

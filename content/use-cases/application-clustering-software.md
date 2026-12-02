@@ -6,13 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "The OEM high availability use case"
 hashpart: "the-oem-high-availability-use-case"
-image: "/images/en/safekit-for-oem-512-512.jpg"
+image: "/images/en/safekit-white-label-catalog.jpg"
 schemaType: "Article"
 ---
 
 # OEM high availability: embed SafeKit in your software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM High Availability: Embedding SafeKit Clustering into Your Software](/images/en/safekit-for-oem-512-512.jpg)
+![OEM High Availability: Embedding SafeKit Clustering into Your Software](/images/en/safekit-white-label-catalog.jpg "w:512")
 
 ## The OEM high availability use case {#the-oem-high-availability-use-case}
 

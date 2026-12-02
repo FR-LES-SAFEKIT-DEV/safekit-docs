@@ -19,8 +19,8 @@
 
 ## Use Cases
 
-- [Industry-Specific High Availability Use Cases](https://safekit.eviden.com/use-cases/)
-  Topics: SafeKit Use Cases
+- [SafeKit customer use cases](https://safekit.eviden.com/use-cases/)
+  Topics: SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM
 
 - [OEM High Availability: Embedding SafeKit Clustering into Your Software](https://safekit.eviden.com/use-cases/application-clustering-software/)
   Topics: The OEM high availability use case
