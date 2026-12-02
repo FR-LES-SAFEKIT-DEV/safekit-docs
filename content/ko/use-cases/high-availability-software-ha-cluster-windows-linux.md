@@ -7,13 +7,13 @@ lang: "ko"
 topics: "SafeKit 30초 엘리베이터 스피치"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ko/critical-applications-unavailable-ko.jpg"
 schemaType: "Article"
 ---
 
 # Windows 및 Linux용 고가용성 소프트웨어 {#high-availability-software-for-windows-and-linux}
 
-![고가용성 소프트웨어: SafeKit을 사용한 Windows 및 Linux 클러스터링](/images/en/safekit-icon-512x512-1.png)
+![중요 애플리케이션을 사용할 수 없어 곤란한 사용자](/images/ko/critical-applications-unavailable-ko.jpg "w:512")
 
 ## SafeKit 30초 엘리베이터 스피치 {#30-seconds-elevator-pitch-for-safekit}
 

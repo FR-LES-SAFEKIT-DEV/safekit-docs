@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Apresentação rápida de 30 segundos do SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/pt-pt/critical-applications-unavailable-pt-pt.jpg"
 schemaType: "Article"
 ---
 
 # Software de alta disponibilidade Windows e Linux {#high-availability-software-for-windows-and-linux}
 
-![Software de Alta Disponibilidade: Agrupamento de Servidores Windows e Linux com SafeKit](/images/en/safekit-icon-512x512-1.png)
+![Um utilizador perante aplicações críticas indisponíveis](/images/pt-pt/critical-applications-unavailable-pt-pt.jpg "w:512")
 
 ## Apresentação rápida de 30 segundos do SafeKit {#30-seconds-elevator-pitch-for-safekit}
 

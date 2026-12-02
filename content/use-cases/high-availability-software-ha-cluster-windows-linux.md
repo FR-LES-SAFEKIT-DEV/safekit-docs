@@ -6,13 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "30 seconds elevator pitch for SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/critical-applications-unavailable-en.jpg"
 schemaType: "Article"
 ---
 
 # High availability software for Windows and Linux {#high-availability-software-for-windows-and-linux}
 
-![High Availability Software: Windows and Linux Clustering with SafeKit](/images/en/safekit-icon-512x512-1.png)
+![A user facing unavailable critical applications](/images/en/critical-applications-unavailable-en.jpg "w:512")
 
 ## 30 seconds elevator pitch for SafeKit {#30-seconds-elevator-pitch-for-safekit}
 

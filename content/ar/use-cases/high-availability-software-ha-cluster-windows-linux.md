@@ -7,13 +7,13 @@ lang: "ar"
 topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ar/critical-applications-unavailable-ar.jpg"
 schemaType: "Article"
 ---
 
 # برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}
 
-![برامج التوافر العالي: تجميع خوادم Windows و Linux باستخدام SafeKit](/images/en/safekit-icon-512x512-1.png)
+![مستخدم يواجه توقف التطبيقات الحيوية](/images/ar/critical-applications-unavailable-ar.jpg "w:512")
 
 ## عرض تقديمي موجز لـ SafeKit في 30 ثانية {#30-seconds-elevator-pitch-for-safekit}
 

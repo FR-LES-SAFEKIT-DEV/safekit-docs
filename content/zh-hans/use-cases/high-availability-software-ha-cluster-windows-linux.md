@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "SafeKit 30 秒电梯演讲"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/zh-hans/critical-applications-unavailable-zh-hans.jpg"
 schemaType: "Article"
 ---
 
 # Windows/Linux 高可用性软件 {#high-availability-software-for-windows-and-linux}
 
-![高可用性软件：使用 SafeKit 实现 Windows 和 Linux 集群](/images/en/safekit-icon-512x512-1.png)
+![用户面对无法使用的关键应用程序](/images/zh-hans/critical-applications-unavailable-zh-hans.jpg "w:512")
 
 ## SafeKit 30 秒电梯演讲 {#30-seconds-elevator-pitch-for-safekit}
 
