@@ -2,6 +2,7 @@
 
 الميزة | التفاصيل
 ---|---
+حسابات الخدمات | في Windows، يعمل محرك SafeKit (safeadmin) بحساب LocalSystem وتعمل خدمة الويب (safewebserver) بالحساب الافتراضي NT SERVICE\safewebserver. في Linux، يعمل محرك SafeKit بحساب root وتعمل خدمة الويب بحساب المستخدم safekit غير الجذر. يمكن تشغيل خدمات التطبيقات تحت أي حساب.
 التشفير | تُشفّر اتصالات SafeKit بين الخوادم افتراضيًا (10.7 تشفير اتصالات وحدات التطبيقات - [دليل المستخدم](/ar/resources/safekit-user-guide-82/#_Encryption_of_application)). تستخدم وحدة التحكم على الويب HTTP افتراضيًا ويمكن تهيئتها لاستخدام HTTPS مع شهادات TLS (11. تأمين خدمة الويب SafeKit - [دليل المستخدم](/ar/resources/safekit-user-guide-82/#Https)). يستخدم النسخ المتماثل عبر TCP والأوامر الموزعة TLS/SSL. تستخدم حركة UDP (رسائل <span class="notranslate" translate="no">heartbeat</span> وبروتوكول safeadmin الداخلي) تشفير AES-128-CBC مع SHA-256. توفّر مكتبة OpenSSL التشفير، وتعمل خدمة الويب على Apache.
 مصادقة المستخدمين وأدوارهم | حسابات محلية وLDAP وشهادات (PKI) وOpenID Connect. أسند الأدوار Admin أو Control أو Monitor لتحديد من يمكنه إدارة المجموعة أو تشغيلها أو عرضها فقط (11.4 إعداد مصادقة المستخدم - [دليل المستخدم](/ar/resources/safekit-user-guide-82/#_User_Authentication_Setup)).
 جدار الحماية | أثناء التثبيت، يعرض SafeKit تهيئة جدار حماية Windows وfirewalld/iptables على Linux. منافذ الاتصال الافتراضية موثقة (10.2 خدمات SafeKit والعمليات الخلفية والاتصالات - [دليل المستخدم](/ar/resources/safekit-user-guide-82/#_SafeKit_services_and)).

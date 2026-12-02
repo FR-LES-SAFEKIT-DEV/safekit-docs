@@ -2,6 +2,7 @@
 
 功能 | 详细信息
 ---|---
+服务账户 | 在 Windows 上，SafeKit 引擎（safeadmin）以 LocalSystem 身份运行，Web 服务（safewebserver）以 NT SERVICE\safewebserver 虚拟账户运行。在 Linux 上，SafeKit 引擎以 root 身份运行，Web 服务以非 root 用户账户 safekit 运行。应用程序服务可以使用任何账户运行。
 加密 | 服务器之间的 SafeKit 通信默认加密（10.7 应用程序模块通信加密 - [用户指南](/zh-hans/resources/safekit-user-guide-82/#_Encryption_of_application)）。Web 控制台默认使用 HTTP，也可配置为使用 TLS 证书的 HTTPS（11. 保护 SafeKit Web 服务 - [用户指南](/zh-hans/resources/safekit-user-guide-82/#Https)）。TCP 复制和分布式命令使用 TLS/SSL。UDP 流量（<span class="notranslate" translate="no">heartbeat</span> 消息和内部 safeadmin 协议）使用 AES-128-CBC 加密及 SHA-256。加密由 OpenSSL 库提供。Web 服务运行在 Apache 上。
 用户身份验证和角色 | 支持本地账户、LDAP、证书（PKI）和 OpenID Connect。为用户分配 Admin、Control 或 Monitor 角色，以确定谁可以管理、操作或仅查看集群（11.4 用户身份验证设置 - [用户指南](/zh-hans/resources/safekit-user-guide-82/#_User_Authentication_Setup)）。
 防火墙 | 安装期间，SafeKit 提供配置 Windows 防火墙和 Linux firewalld/iptables 的选项。默认通信端口已记录在文档中（10.2 SafeKit 服务/守护进程与通信 - [用户指南](/zh-hans/resources/safekit-user-guide-82/#_SafeKit_services_and)）。
