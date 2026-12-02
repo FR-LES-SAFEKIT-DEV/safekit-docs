@@ -7,11 +7,13 @@ lang: "it"
 topics: "Continuità operativa in un’azienda distribuita"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 40 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/it/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Alta disponibilità per aziende con molte filiali {#high-availability-for-companies-with-many-branches}
+
+![Continuità operativa nei siti distribuiti con SafeKit](/images/it/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## Continuità operativa in un’azienda distribuita {#business-continuity-in-a-distributed-enterprise}
 

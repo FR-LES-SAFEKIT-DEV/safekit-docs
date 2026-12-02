@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "分布式企业中的业务连续性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/zh-hans/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # 多分支机构企业的高可用 {#high-availability-for-companies-with-many-branches}
+
+![通过 SafeKit 保障分布式站点的业务连续性](/images/zh-hans/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## 分布式企业中的业务连续性 {#business-continuity-in-a-distributed-enterprise}
 

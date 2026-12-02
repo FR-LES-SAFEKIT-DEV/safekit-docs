@@ -6,11 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity in a distributed enterprise"
 hashpart: "business-continuity-in-a-distributed-enterprise"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/en/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # High availability for companies with many branches {#high-availability-for-companies-with-many-branches}
+
+![Business continuity across distributed sites with SafeKit](/images/en/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## Business continuity in a distributed enterprise {#business-continuity-in-a-distributed-enterprise}
 

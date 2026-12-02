@@ -7,11 +7,13 @@ lang: "de"
 topics: "Geschäftskontinuität in einem verteilten Unternehmen"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 47 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/de/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Hochverfügbarkeit für Firmen mit vielen Filialen {#high-availability-for-companies-with-many-branches}
+
+![Geschäftskontinuität an verteilten Standorten mit SafeKit](/images/de/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## Geschäftskontinuität in einem verteilten Unternehmen {#business-continuity-in-a-distributed-enterprise}
 

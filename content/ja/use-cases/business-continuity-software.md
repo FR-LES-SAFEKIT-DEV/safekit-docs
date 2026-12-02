@@ -7,11 +7,13 @@ lang: "ja"
 topics: "分散型エンタープライズにおける事業継続性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/ja/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # 多数の拠点を持つ企業の高可用性 {#high-availability-for-companies-with-many-branches}
+
+![SafeKit による分散拠点の事業継続](/images/ja/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## 分散型エンタープライズにおける事業継続性 {#business-continuity-in-a-distributed-enterprise}
 

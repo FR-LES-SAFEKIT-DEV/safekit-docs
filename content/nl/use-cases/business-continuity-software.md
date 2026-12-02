@@ -7,11 +7,13 @@ lang: "nl"
 topics: "Bedrijfscontinuïteit in een gedistribueerde onderneming"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/nl/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Hoge beschikbaarheid voor bedrijven met filialen {#high-availability-for-companies-with-many-branches}
+
+![Bedrijfscontinuïteit op verspreide locaties met SafeKit](/images/nl/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## Bedrijfscontinuïteit in een gedistribueerde onderneming {#business-continuity-in-a-distributed-enterprise}
 

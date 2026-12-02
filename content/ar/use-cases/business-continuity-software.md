@@ -7,11 +7,13 @@ lang: "ar"
 topics: "استمرارية الأعمال في المؤسسات الموزعة"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 43 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/ar/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # التوافر العالي للشركات متعددة الفروع {#high-availability-for-companies-with-many-branches}
+
+![استمرارية الأعمال عبر مواقع موزعة باستخدام SafeKit](/images/ar/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## استمرارية الأعمال في المؤسسات الموزعة {#business-continuity-in-a-distributed-enterprise}
 

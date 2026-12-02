@@ -7,11 +7,13 @@ lang: "ko"
 topics: "분산형 기업의 비즈니스 연속성"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/images/en/distributed-enterprise-1.png"
+image: "/images/ko/business-continuity-everywhere-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # 지점이 많은 기업의 고가용성 {#high-availability-for-companies-with-many-branches}
+
+![SafeKit을 통한 분산 사이트의 비즈니스 연속성](/images/ko/business-continuity-everywhere-with-safekit.jpg "w:512")
 
 ## 분산형 기업의 비즈니스 연속성 {#business-continuity-in-a-distributed-enterprise}
 
