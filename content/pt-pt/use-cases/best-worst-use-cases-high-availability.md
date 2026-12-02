@@ -7,11 +7,13 @@ lang: "pt-pt"
 topics: "Melhores casos de uso, Limitações de Alta Disponibilidade SafeKit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/pt-pt/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # Melhores e piores casos de alta disponibilidade {#best-and-worst-use-cases-for-high-availability}
+
+![Casos de utilização do SafeKit: software OEM, locais edge e dois locais remotos](/images/pt-pt/safekit-best-use-cases.jpg "w:512")
 
 ## Melhores casos de uso {#best-use-cases}
 

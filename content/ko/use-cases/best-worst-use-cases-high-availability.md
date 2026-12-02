@@ -7,11 +7,13 @@ lang: "ko"
 topics: "최고의 사용 사례, SafeKit 고가용성 제한 사항"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/ko/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # 고가용성의 최적 및 최악 사용 사례 {#best-and-worst-use-cases-for-high-availability}
+
+![SafeKit 사용 사례: OEM 소프트웨어, 엣지 사이트 및 두 원격 사이트](/images/ko/safekit-best-use-cases.jpg "w:512")
 
 ## 최고의 사용 사례 {#best-use-cases}
 

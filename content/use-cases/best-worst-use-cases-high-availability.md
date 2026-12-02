@@ -6,11 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "Best use cases, SafeKit High Availability Limitations"
 hashpart: "best-use-cases, safekit-ha-limitations"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/en/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # Best and worst use cases for high availability {#best-and-worst-use-cases-for-high-availability}
+
+![SafeKit high availability use cases: OEM software, edge sites and two sites](/images/en/safekit-best-use-cases.jpg "w:512")
 
 ## Best use cases {#best-use-cases}
 

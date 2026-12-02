@@ -7,11 +7,13 @@ lang: "ar"
 topics: "أفضل حالات الاستخدام, قيود التوافر العالي SafeKit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 43 expressions"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/ar/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # أفضل وأسوأ حالات استخدام التوافر العالي {#best-and-worst-use-cases-for-high-availability}
+
+![حالات استخدام SafeKit: برمجيات OEM ومواقع الحافة وموقعان بعيدان](/images/ar/safekit-best-use-cases.jpg "w:512")
 
 ## أفضل حالات الاستخدام {#best-use-cases}
 

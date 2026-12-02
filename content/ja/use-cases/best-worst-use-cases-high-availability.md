@@ -7,11 +7,13 @@ lang: "ja"
 topics: "最適なユースケース, SafeKit High Availability の制限事項"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 49 expressions"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/ja/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # 高可用性のベストユースケースとワーストユースケース {#best-and-worst-use-cases-for-high-availability}
+
+![SafeKit の用途：OEM ソフトウェア、エッジ拠点、2 つの遠隔拠点](/images/ja/safekit-best-use-cases.jpg "w:512")
 
 ## 最適なユースケース {#best-use-cases}
 

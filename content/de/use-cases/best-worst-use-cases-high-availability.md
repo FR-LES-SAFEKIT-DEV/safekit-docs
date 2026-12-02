@@ -7,11 +7,13 @@ lang: "de"
 topics: "Beste Anwendungsfälle, Einschränkungen SafeKit Hochverfügbarkeit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 47 expressions"
-image: "/images/en/application-clustering-software-3.png"
+image: "/images/de/safekit-best-use-cases.jpg"
 schemaType: "Article"
 ---
 
 # Beste und schlechteste Anwendungsfälle für HA {#best-and-worst-use-cases-for-high-availability}
+
+![SafeKit-Anwendungsfälle: OEM-Software, Edge-Standorte und zwei entfernte Standorte](/images/de/safekit-best-use-cases.jpg "w:512")
 
 ## Beste Anwendungsfälle {#best-use-cases}
 
