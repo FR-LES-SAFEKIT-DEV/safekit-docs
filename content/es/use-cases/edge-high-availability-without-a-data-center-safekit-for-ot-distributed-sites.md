@@ -7,13 +7,13 @@ lang: "es"
 topics: "El desafío de la alta disponibilidad en el edge, Por qué SafeKit es la solución natural para la computación perimetral, Idoneidad para la implementación en el borde y distribuida, Por qué los entornos OT perimetrales son diferentes, Casos de uso ideales en el edge, Alta disponibilidad en el edge frente a los centros de datos: diferencias clave, Sistemas operativos y plataformas compatibles"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 48 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/es/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Alta disponibilidad en el edge sin centro de datos {#edge-high-availability-without-a-data-center}
 
-![SafeKit para la computación perimetral](/images/en/safekit-edge-512-512.jpg)
+![SafeKit para la computación perimetral](/images/es/edge-ha-with-safekit.jpg "w:512")
 
 ## El desafío de la alta disponibilidad en el edge {#the-edge-ha-challenge}
 

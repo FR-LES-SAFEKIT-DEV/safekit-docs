@@ -7,13 +7,13 @@ lang: "nl"
 topics: "De uitdaging van hoge beschikbaarheid aan de edge, Waarom SafeKit de natuurlijke keuze is voor edgecomputing, Geschiktheid voor implementatie op de edge en gedistribueerde implementatie, Waarom OT-omgevingen aan de edge anders zijn, Ideale gebruiksscenario's aan de edge, Edge versus datacenter: de belangrijkste verschillen op het gebied van hoge beschikbaarheid, Ondersteunde besturingssystemen en platforms"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/nl/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Hoge beschikbaarheid aan de edge zonder datacenter {#edge-high-availability-without-a-data-center}
 
-![SafeKit voor edgecomputing](/images/en/safekit-edge-512-512.jpg)
+![SafeKit voor edgecomputing](/images/nl/edge-ha-with-safekit.jpg "w:512")
 
 ## De uitdaging van hoge beschikbaarheid aan de edge {#the-edge-ha-challenge}
 

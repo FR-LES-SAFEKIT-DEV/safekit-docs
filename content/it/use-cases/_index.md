@@ -91,7 +91,7 @@ SafeKit garantisce la supervisione ininterrotta delle linee della metropolitana.
 I siti perimetrali spesso non dispongono di un data center né di competenze in materia di alta affidabilità (HA). Eppure la continuità operativa è fondamentale. SafeKit mantiene in funzione le applicazioni perimetrali. Esempi sono fabbriche, piattaforme petrolifere, navi, sicurezza degli edifici, controllo del traffico aereo, reti 5G, sanità e vendita al dettaglio.
 
 
-![SafeKit per Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit per Edge](/images/it/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit trasforma due server edge standard (di qualsiasi marca) in un cluster HA plug-and-play. Non necessita di storage condiviso né SAN. Un unico stack leggero offre replica in tempo reale e failover automatico. Può anche includere il bilanciamento del carico. È facile da installare e amministrare.

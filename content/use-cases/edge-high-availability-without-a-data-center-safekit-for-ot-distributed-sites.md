@@ -6,13 +6,13 @@ category: "use-cases"
 lang: "en"
 topics: "The high availability challenge at the edge, Why SafeKit is the natural fit for edge computing, Edge and distributed deployment suitability, Why edge OT environments are different, Ideal use cases at the edge, Edge vs. data center high availability: key differences, Supported operating systems and platforms"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/en/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Edge high availability without a data center {#edge-high-availability-without-a-data-center}
 
-![SafeKit for edge computing](/images/en/safekit-edge-512-512.jpg)
+![SafeKit for edge computing](/images/en/edge-ha-with-safekit.jpg "w:512")
 
 ## The high availability challenge at the edge {#the-edge-ha-challenge}
 

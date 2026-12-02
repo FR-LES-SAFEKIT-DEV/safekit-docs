@@ -91,7 +91,7 @@ SafeKit garante a supervisão ininterrupta das linhas de metrô. Os aplicativos 
 Os sites de borda geralmente não têm data center nem experiência em HA. No entanto, a continuidade dos negócios é fundamental. SafeKit mantém os aplicativos de borda em execução. Exemplos são fábricas, plataformas de petróleo, navios, segurança de edifícios, controle de tráfego aéreo, redes 5G, saúde e varejo.
 
 
-![SafeKit para Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit para Edge](/images/pt-br/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit transforma dois servidores de borda padrão (de qualquer marca) em um cluster de alta disponibilidade (HA) plug-and-play. Ele não precisa de armazenamento compartilhado nem SAN. Uma pilha leve oferece replicação em tempo real e failover automático. Ele também pode incluir balanceamento de carga. É fácil de instalar e administrar.

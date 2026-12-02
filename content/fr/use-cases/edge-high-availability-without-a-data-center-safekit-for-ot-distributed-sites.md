@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Le défi de la haute disponibilité en périphérie, Pourquoi SafeKit est la solution naturelle pour l’edge computing, Adéquation au déploiement en périphérie et distribué, Pourquoi les environnements OT en périphérie sont différents, Cas d’utilisation idéaux en périphérie, Haute disponibilité en périphérie vs. en centre de données : les principales différences, Systèmes d’exploitation et plateformes pris en charge"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/fr/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Haute disponibilité en périphérie sans datacenter {#edge-high-availability-without-a-data-center}
 
-![SafeKit pour l’edge computing](/images/en/safekit-edge-512-512.jpg)
+![SafeKit pour l’edge computing](/images/fr/edge-ha-with-safekit.jpg "w:512")
 
 ## Le défi de la haute disponibilité en périphérie {#the-edge-ha-challenge}
 

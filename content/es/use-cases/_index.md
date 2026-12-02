@@ -91,7 +91,7 @@ SafeKit garantiza la supervisión ininterrumpida de las líneas de metro. Las ap
 Los sitios perimetrales a menudo no tienen un centro de datos ni experiencia en alta disponibilidad. Sin embargo, la continuidad del negocio es fundamental. SafeKit mantiene las aplicaciones perimetrales en funcionamiento. Algunos ejemplos son fábricas, plataformas petrolíferas, barcos, seguridad de edificios, control del tráfico aéreo, redes 5G, atención médica y comercio minorista.
 
 
-![SafeKit para Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit para Edge](/images/es/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit convierte dos servidores perimetrales estándar (de cualquier marca) en un clúster de alta disponibilidad (HA) listo para usar. No necesita almacenamiento compartido ni SAN. Una pila ligera proporciona replicación en tiempo real y conmutación por error automática. También puede incluir equilibrio de carga. Es fácil de instalar y administrar.

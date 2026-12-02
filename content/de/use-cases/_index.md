@@ -91,7 +91,7 @@ SafeKit gewährleistet die ununterbrochene Überwachung von Metrolinien. OCC-Anw
 Edge-Standorte verfügen oft weder über ein Rechenzentrum noch über HA-Expertise. Dennoch ist die Geschäftskontinuität von entscheidender Bedeutung. SafeKit sorgt dafür, dass Edge-Anwendungen weiterlaufen. Beispiele hierfür sind Fabriken, Ölplattformen, Schiffe, Gebäudesicherheit, Flugsicherung, 5G-Netze, das Gesundheitswesen und der Einzelhandel.
 
 
-![SafeKit für Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit für Edge](/images/de/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit verwandelt zwei Standard-Edge-Server (beliebiger Marke) in einen Plug-and-Play-HA-Cluster. Es benötigt keinen gemeinsam genutzten Speicher und kein SAN. Ein schlanker Stack bietet Echtzeit-Replikation und automatische Failover-Funktion. Es kann auch Lastausgleich beinhalten. Es ist einfach zu installieren und zu verwalten.

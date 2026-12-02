@@ -90,7 +90,7 @@ SafeKit secures uninterrupted supervision of metro lines. OCC applications remai
 Edge sites often have no data center and no HA expertise. Yet business continuity is critical. SafeKit keeps edge applications running. Examples are factories, oil platforms, ships, building security, air traffic control, 5G networks, healthcare, and retail.
 
 
-![SafeKit for Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit for Edge](/images/en/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit turns two standard edge servers (any brand) into a plug-and-play HA cluster. It needs no shared storage and no SAN. One lightweight stack delivers real-time replication and automatic failover. It can also include load balancing. It is easy to install and administer.

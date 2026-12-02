@@ -7,13 +7,13 @@ lang: "ja"
 topics: "エッジにおける高可用性の課題, SafeKit がエッジコンピューティングに最適な理由, エッジおよび分散配置の適合性, エッジ OT 環境が異なる理由, エッジでの理想的なユースケース, エッジとデータセンターの高可用性：主な違い, サポートされているオペレーティングシステムとプラットフォーム"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/ja/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # データセンター不要のエッジ高可用性 {#edge-high-availability-without-a-data-center}
 
-![エッジコンピューティング向け SafeKit](/images/en/safekit-edge-512-512.jpg)
+![エッジコンピューティング向け SafeKit](/images/ja/edge-ha-with-safekit.jpg "w:512")
 
 ## エッジにおける高可用性の課題 {#the-edge-ha-challenge}
 

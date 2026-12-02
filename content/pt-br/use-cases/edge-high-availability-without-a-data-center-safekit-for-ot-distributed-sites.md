@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "O desafio da alta disponibilidade na borda, Por que SafeKit é a escolha natural para a computação de borda, Adequação para implantação em borda e distribuída, Por que os ambientes de OT de borda são diferentes, Casos de uso ideais na borda, Edge vs. data center: principais diferenças em alta disponibilidade, Sistemas operacionais e plataformas compatíveis"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/pt-br/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Alta disponibilidade no edge sem data center {#edge-high-availability-without-a-data-center}
 
-![SafeKit para computação de borda](/images/en/safekit-edge-512-512.jpg)
+![SafeKit para computação de borda](/images/pt-br/edge-ha-with-safekit.jpg "w:512")
 
 ## O desafio da alta disponibilidade na borda {#the-edge-ha-challenge}
 

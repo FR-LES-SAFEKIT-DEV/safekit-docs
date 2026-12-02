@@ -7,13 +7,13 @@ lang: "de"
 topics: "Die Herausforderung der Hochverfügbarkeit am Edge, Warum SafeKit die natürliche Wahl für Edge Computing ist, Eignung für Edge- und verteilte Bereitstellungen, Warum OT-Umgebungen am Netzwerkrand anders sind, Ideale Anwendungsfälle am Edge, Edge vs. Rechenzentrum: Hochverfügbarkeit – die wichtigsten Unterschiede, Unterstützte Betriebssysteme und Plattformen"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-edge-512-512.jpg"
+image: "/images/de/edge-ha-with-safekit.jpg"
 schemaType: "Article"
 ---
 
 # Edge-Hochverfügbarkeit ohne Rechenzentrum {#edge-high-availability-without-a-data-center}
 
-![SafeKit für Edge Computing](/images/en/safekit-edge-512-512.jpg)
+![SafeKit für Edge Computing](/images/de/edge-ha-with-safekit.jpg "w:512")
 
 ## Die Herausforderung der Hochverfügbarkeit am Edge {#the-edge-ha-challenge}
 

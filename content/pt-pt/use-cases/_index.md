@@ -91,7 +91,7 @@ SafeKit garante a supervisão ininterrupta das linhas de metro. As aplicações 
 Os locais de ponta (edge sites) geralmente não possuem um centro de dados nem experiência em alta disponibilidade (HA). No entanto, a continuidade do negócio é fundamental. SafeKit mantém as aplicações de ponta em funcionamento. Exemplos disso são fábricas, plataformas de petróleo, navios, segurança de edifícios, controlo de tráfego aéreo, redes 5G, saúde e retalho.
 
 
-![SafeKit para Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit para Edge](/images/pt-pt/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit transforma dois servidores de ponta padrão (de qualquer marca) num cluster de alta disponibilidade (HA) plug-and-play. Não necessita de armazenamento partilhado nem SAN. Uma pilha leve oferece replicação em tempo real e failover automático. Também pode incluir balanceamento de carga. É fácil de instalar e administrar.

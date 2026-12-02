@@ -91,7 +91,7 @@ SafeKit assure la supervision ininterrompue des lignes de métro. Les applicatio
 Les sites périphériques n’ont souvent pas de centre de données ni d’expertise en haute disponibilité. Pourtant, la continuité d’activité est essentielle. SafeKit assure le fonctionnement des applications périphériques. Exemples : usines, plateformes pétrolières, navires, sécurité des bâtiments, contrôle du trafic aérien, réseaux 5G, soins de santé et commerce de détail.
 
 
-![SafeKit pour Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit pour Edge](/images/fr/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit transforme deux serveurs edge standard (de n’importe quelle marque) en un cluster HA prêt à l’emploi. Il ne nécessite aucun stockage partagé ni SAN. Une pile légère assure la réplication en temps réel et le basculement automatique. Il peut également inclure l’équilibrage de charge. Il est facile à installer et à administrer.

@@ -91,7 +91,7 @@ SafeKit garandeert een ononderbroken toezicht op metrolijnen. OCC-toepassingen b
 Edge-locaties hebben vaak geen datacenter en geen HA-expertise. Toch is bedrijfscontinuïteit van cruciaal belang. SafeKit zorgt ervoor dat edge-toepassingen blijven draaien. Voorbeelden zijn fabrieken, olieplatforms, schepen, gebouwbeveiliging, luchtverkeersleiding, 5G-netwerken, gezondheidszorg en detailhandel.
 
 
-![SafeKit voor Edge](/images/en/safekit-edge-512-512.jpg)
+![SafeKit voor Edge](/images/nl/edge-ha-with-safekit.jpg "w:512")
 
 
 SafeKit verandert twee standaard edge-servers (elk merk) in een plug-and-play HA-cluster. Het heeft geen gedeelde opslag en geen SAN nodig. Eén lichtgewicht stack levert realtime replicatie en automatische failover. Het kan ook load balancing omvatten. Het is eenvoudig te installeren en te beheren.
