@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Alta disponibilidade no edge sem centro de dados {#edge-high-availability-without-a-data-center}
 
+![SafeKit para computação de ponta](/images/en/safekit-edge-512-512.jpg)
+
 ## O desafio da alta disponibilidade na periferia {#the-edge-ha-challenge}
 
 Os locais de computação de ponta (edge computing) geralmente não possuem um centro de dados nem experiência em alta disponibilidade. No entanto, a continuidade do negócio é fundamental para eles. Uma linha de produção de fábrica, uma plataforma de petróleo offshore, uma clínica hospitalar, uma loja de retalho ou um local de antena 5G não podem suportar tempo de inatividade. Mas esses locais não conseguem justificar o custo e a complexidade de um cluster de centro de dados tradicional.
@@ -20,9 +22,6 @@ Os locais de computação de ponta (edge computing) geralmente não possuem um c
 As soluções tradicionais de alta disponibilidade, como Microsoft Failover Cluster (WSFC), Pacemaker com Corosync ou VMware HA, foram concebidas para centros de dados. Requerem armazenamento partilhado (SAN ou NAS), hardware de cluster dedicado, pessoal de TI permanente e conhecimentos complexos de sistemas operativos. Nenhuma destas opções existe na periferia.
 
 SafeKit foi criado exatamente para preencher esta lacuna. Mantém as aplicações de ponta a funcionar em fábricas, plataformas de petróleo, navios, segurança de edifícios, controlo de tráfego aéreo, redes 5G, saúde, retalho e muito mais. Requer apenas dois servidores padrão ligados por uma LAN.
-
-
-![SafeKit para computação de ponta](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Por que SafeKit é a solução natural para a computação de ponta {#what-makes-safekit-the-natural-fit-for-edge}

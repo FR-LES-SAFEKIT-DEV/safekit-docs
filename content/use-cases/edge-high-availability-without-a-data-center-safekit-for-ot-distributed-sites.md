@@ -12,6 +12,8 @@ schemaType: "Article"
 
 # Edge high availability without a data center {#edge-high-availability-without-a-data-center}
 
+![SafeKit for edge computing](/images/en/safekit-edge-512-512.jpg)
+
 ## The high availability challenge at the edge {#the-edge-ha-challenge}
 
 Edge computing sites often have no data center and no high availability expertise. Yet business continuity is critical for them. A factory floor, an offshore oil platform, a hospital clinic, a retail store, or a 5G antenna site cannot afford downtime. But these sites cannot justify the cost and complexity of a traditional data center cluster.
@@ -19,9 +21,6 @@ Edge computing sites often have no data center and no high availability expertis
 Traditional high availability solutions, such as Microsoft Failover Cluster (WSFC), Pacemaker with Corosync, or VMware HA, were designed for data centers. They require shared storage (SAN or NAS), dedicated cluster hardware, permanent IT staff, and complex operating system expertise. None of these exist at the edge.
 
 SafeKit was built for exactly this gap. It keeps edge applications running in factories, oil platforms, ships, building security, air traffic control, 5G networks, healthcare, retail, and more. It needs only two standard servers connected by a LAN.
-
-
-![SafeKit for edge computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Why SafeKit is the natural fit for edge computing {#what-makes-safekit-the-natural-fit-for-edge}

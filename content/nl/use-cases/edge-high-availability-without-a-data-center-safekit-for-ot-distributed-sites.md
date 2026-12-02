@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Hoge beschikbaarheid aan de edge zonder datacenter {#edge-high-availability-without-a-data-center}
 
+![SafeKit voor edgecomputing](/images/en/safekit-edge-512-512.jpg)
+
 ## De uitdaging van hoge beschikbaarheid aan de edge {#the-edge-ha-challenge}
 
 Edgecomputinglocaties hebben vaak geen datacenter en geen expertise op het gebied van hoge beschikbaarheid. Toch is bedrijfscontinuïteit van cruciaal belang voor hen. Een fabrieksvloer, een offshore-olieplatform, een ziekenhuiskliniek, een winkel of een 5G-antennelocatie kan zich geen downtime veroorloven. Maar deze locaties kunnen de kosten en complexiteit van een traditioneel datacentercluster niet rechtvaardigen.
@@ -20,9 +22,6 @@ Edgecomputinglocaties hebben vaak geen datacenter en geen expertise op het gebie
 Traditionele oplossingen voor hoge beschikbaarheid, zoals Microsoft Failover Cluster (WSFC), Pacemaker met Corosync of VMware HA, zijn ontworpen voor datacenters. Ze vereisen gedeelde opslag (SAN of NAS), speciale clusterhardware, permanent IT-personeel en complexe expertise op het gebied van besturingssystemen. Geen van deze is aanwezig aan de edge.
 
 SafeKit is precies voor deze leemte ontwikkeld. Het zorgt ervoor dat edge-applicaties blijven draaien in fabrieken, op olieplatforms, schepen, gebouwbeveiliging, luchtverkeersleiding, 5G-netwerken, de gezondheidszorg, de detailhandel en meer. Het heeft slechts twee standaardservers nodig die via een LAN zijn verbonden.
-
-
-![SafeKit voor edgecomputing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Waarom SafeKit de natuurlijke keuze is voor edgecomputing {#what-makes-safekit-the-natural-fit-for-edge}

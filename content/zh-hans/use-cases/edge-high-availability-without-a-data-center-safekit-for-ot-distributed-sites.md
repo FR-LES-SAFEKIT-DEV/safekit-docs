@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # 无数据中心的边缘高可用 {#edge-high-availability-without-a-data-center}
 
+![用于边缘计算的 SafeKit](/images/en/safekit-edge-512-512.jpg)
+
 ## 边缘计算的高可用性挑战 {#the-edge-ha-challenge}
 
 边缘计算站点通常没有数据中心，也没有高可用性方面的专业知识。然而，业务连续性对它们至关重要。工厂车间、海上石油平台、医院诊所、零售店或 5G 天线站点都无法承受停机。但这些站点无法承受传统数据中心集群的成本和复杂性。
@@ -20,9 +22,6 @@ schemaType: "Article"
 传统的高可用性解决方案，如 Microsoft 故障转移群集 (WSFC)、带 Corosync 的 Pacemaker 或 VMware HA，都是为数据中心设计的。它们需要共享存储（SAN 或 NAS）、专用群集硬件、永久性 IT 人员和复杂的操作系统专业知识。这些在边缘都不存在。
 
 SafeKit 正是为弥补这一空白而生。它能让工厂、石油平台、船舶、楼宇安防、空中交通管制、5G 网络、医疗保健、零售等领域的边缘应用程序持续运行。它只需要两台通过 LAN 连接的标准服务器。
-
-
-![用于边缘计算的 SafeKit](/images/en/safekit-edge-512-512.jpg)
 
 
 ## 为什么 SafeKit 是边缘计算的天然之选 {#what-makes-safekit-the-natural-fit-for-edge}

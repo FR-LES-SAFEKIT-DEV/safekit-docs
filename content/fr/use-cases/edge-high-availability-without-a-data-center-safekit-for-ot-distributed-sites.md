@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Haute disponibilité en périphérie sans datacenter {#edge-high-availability-without-a-data-center}
 
+![SafeKit pour l’edge computing](/images/en/safekit-edge-512-512.jpg)
+
 ## Le défi de la haute disponibilité en périphérie {#the-edge-ha-challenge}
 
 Les sites de calcul en périphérie n’ont souvent pas de centre de données et ne possèdent pas d’expertise en matière de haute disponibilité. Pourtant, la continuité d’activité est essentielle pour eux. Une usine, une plateforme pétrolière offshore, une clinique hospitalière, un magasin de détail ou un site d’antenne 5G ne peuvent pas se permettre d’avoir des temps d’arrêt. Mais ces sites ne peuvent pas justifier le coût et la complexité d’un cluster de centre de données traditionnel.
@@ -20,9 +22,6 @@ Les sites de calcul en périphérie n’ont souvent pas de centre de données et
 Les solutions traditionnelles de haute disponibilité, telles que Microsoft Failover Cluster (WSFC), Pacemaker avec Corosync ou VMware HA, ont été conçues pour les centres de données. Elles nécessitent un stockage partagé (SAN ou NAS), du matériel de cluster dédié, un personnel informatique permanent et une expertise complexe en matière de systèmes d’exploitation. Aucune de ces conditions n’est réunie en périphérie.
 
 SafeKit a été conçu pour combler précisément cette lacune. Il assure le fonctionnement des applications en périphérie dans les usines, les plateformes pétrolières, les navires, la sécurité des bâtiments, le contrôle du trafic aérien, les réseaux 5G, les soins de santé, le commerce de détail, et bien plus encore. Il ne nécessite que deux serveurs standard connectés par un LAN.
-
-
-![SafeKit pour l’edge computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Pourquoi SafeKit est la solution naturelle pour l’edge computing {#what-makes-safekit-the-natural-fit-for-edge}

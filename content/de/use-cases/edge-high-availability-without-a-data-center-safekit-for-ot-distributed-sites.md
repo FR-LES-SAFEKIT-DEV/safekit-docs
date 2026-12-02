@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Edge-Hochverfügbarkeit ohne Rechenzentrum {#edge-high-availability-without-a-data-center}
 
+![SafeKit für Edge Computing](/images/en/safekit-edge-512-512.jpg)
+
 ## Die Herausforderung der Hochverfügbarkeit am Edge {#the-edge-ha-challenge}
 
 Edge-Computing-Standorte verfügen oft weder über ein Rechenzentrum noch über Fachwissen im Bereich Hochverfügbarkeit. Dennoch ist die Geschäftskontinuität für sie von entscheidender Bedeutung. Eine Fabrikhalle, eine Offshore-Ölplattform, eine Krankenhausstation, ein Einzelhandelsgeschäft oder ein 5G-Antennenstandort können sich keine Ausfallzeiten leisten. Diese Standorte können jedoch die Kosten und die Komplexität eines traditionellen Rechenzentrum-Clusters nicht rechtfertigen.
@@ -20,9 +22,6 @@ Edge-Computing-Standorte verfügen oft weder über ein Rechenzentrum noch über 
 Traditionelle Hochverfügbarkeitslösungen wie Microsoft Failover Cluster (WSFC), Pacemaker mit Corosync oder VMware HA wurden für Rechenzentren entwickelt. Sie erfordern gemeinsam genutzten Speicher (SAN oder NAS), dedizierte Cluster-Hardware, fest angestellte IT-Mitarbeiter und komplexes Betriebssystem-Know-how. Nichts davon ist am Edge vorhanden.
 
 SafeKit wurde genau für diese Lücke entwickelt. Es sorgt dafür, dass Edge-Anwendungen in Fabriken, auf Ölplattformen, Schiffen, in der Gebäudesicherheit, der Flugsicherung, 5G-Netzen, im Gesundheitswesen, im Einzelhandel und in vielen weiteren Bereichen weiterlaufen. Es werden lediglich zwei Standardserver benötigt, die über ein LAN verbunden sind.
-
-
-![SafeKit für Edge Computing](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Warum SafeKit die natürliche Wahl für Edge Computing ist {#what-makes-safekit-the-natural-fit-for-edge}

@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # 데이터 센터 없는 엣지 고가용성 {#edge-high-availability-without-a-data-center}
 
+![엣지 컴퓨팅용 SafeKit](/images/en/safekit-edge-512-512.jpg)
+
 ## 엣지에서의 고가용성 과제 {#the-edge-ha-challenge}
 
 엣지 컴퓨팅 사이트는 데이터 센터가 없거나 고가용성 전문 지식이 없는 경우가 많습니다. 하지만 이들에게 비즈니스 연속성은 매우 중요합니다. 공장, 해상 석유 플랫폼, 병원 진료소, 소매점 또는 5G 안테나 사이트는 가동 중단을 감당할 수 없습니다. 그러나 이러한 사이트들은 기존 데이터 센터 클러스터의 비용과 복잡성을 정당화할 수 없습니다.
@@ -20,9 +22,6 @@ schemaType: "Article"
 Microsoft 장애 조치 클러스터(WSFC), Corosync를 사용한 Pacemaker 또는 VMware HA와 같은 기존의 고가용성 솔루션은 데이터 센터용으로 설계되었습니다. 이러한 솔루션에는 공유 스토리지(SAN 또는 NAS), 전용 클러스터 하드웨어, 상주 IT 직원 및 복잡한 운영 체제 전문 지식이 필요합니다. 이러한 것들은 엣지 환경에는 존재하지 않습니다.
 
 SafeKit은 바로 이러한 간극을 메우기 위해 개발되었습니다. 이 솔루션은 공장, 석유 플랫폼, 선박, 건물 보안, 항공 교통 관제, 5G 네트워크, 의료, 소매 등 다양한 분야에서 엣지 애플리케이션을 계속 실행할 수 있도록 지원합니다. LAN으로 연결된 두 대의 표준 서버만 있으면 됩니다.
-
-
-![엣지 컴퓨팅용 SafeKit](/images/en/safekit-edge-512-512.jpg)
 
 
 ## SafeKit이 엣지 컴퓨팅에 자연스럽게 적합한 이유 {#what-makes-safekit-the-natural-fit-for-edge}

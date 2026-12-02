@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Alta disponibilidad en el edge sin centro de datos {#edge-high-availability-without-a-data-center}
 
+![SafeKit para la computación perimetral](/images/en/safekit-edge-512-512.jpg)
+
 ## El desafío de la alta disponibilidad en el edge {#the-edge-ha-challenge}
 
 Los sitios de computación perimetral a menudo no tienen un centro de datos ni experiencia en alta disponibilidad. Sin embargo, la continuidad del negocio es fundamental para ellos. Una planta de fabricación, una plataforma petrolífera en alta mar, una clínica hospitalaria, una tienda minorista o un sitio de antena 5G no pueden permitirse el tiempo de inactividad. Pero estos sitios no pueden justificar el costo y la complejidad de un clúster de centro de datos tradicional.
@@ -20,9 +22,6 @@ Los sitios de computación perimetral a menudo no tienen un centro de datos ni e
 Las soluciones tradicionales de alta disponibilidad, como Microsoft Failover Cluster (WSFC), Pacemaker con Corosync o VMware HA, fueron diseñadas para centros de datos. Requieren almacenamiento compartido (SAN o NAS), hardware de clúster dedicado, personal de TI permanente y conocimientos complejos del sistema operativo. Ninguno de estos existe en el edge.
 
 SafeKit fue creado precisamente para cubrir esta necesidad. Mantiene las aplicaciones perimetrales en funcionamiento en fábricas, plataformas petrolíferas, barcos, seguridad de edificios, control del tráfico aéreo, redes 5G, sanidad, comercio minorista y mucho más. Solo necesita dos servidores estándar conectados por una LAN.
-
-
-![SafeKit para la computación perimetral](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Por qué SafeKit es la solución natural para la computación perimetral {#what-makes-safekit-the-natural-fit-for-edge}

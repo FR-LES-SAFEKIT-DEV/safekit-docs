@@ -13,6 +13,8 @@ schemaType: "Article"
 
 # Alta disponibilidade no edge sem data center {#edge-high-availability-without-a-data-center}
 
+![SafeKit para computação de borda](/images/en/safekit-edge-512-512.jpg)
+
 ## O desafio da alta disponibilidade na borda {#the-edge-ha-challenge}
 
 Os locais de computação de borda geralmente não têm data center nem experiência em alta disponibilidade. No entanto, a continuidade dos negócios é fundamental para eles. Uma fábrica, uma plataforma de petróleo offshore, uma clínica hospitalar, uma loja de varejo ou um local de antena 5G não podem arcar com o tempo de inatividade. Mas esses locais não podem justificar o custo e a complexidade de um cluster de data center tradicional.
@@ -20,9 +22,6 @@ Os locais de computação de borda geralmente não têm data center nem experiê
 As soluções tradicionais de alta disponibilidade, como Microsoft Failover Cluster (WSFC), Pacemaker com Corosync ou VMware HA, foram projetadas para data centers. Elas exigem armazenamento compartilhado (SAN ou NAS), hardware de cluster dedicado, equipe de TI permanente e conhecimento complexo do sistema operacional. Nenhuma dessas condições existe na borda.
 
 SafeKit foi criado exatamente para preencher essa lacuna. Ele mantém os aplicativos de ponta funcionando em fábricas, plataformas de petróleo, navios, segurança predial, controle de tráfego aéreo, redes 5G, saúde, varejo e muito mais. Ele precisa apenas de dois servidores padrão conectados por uma LAN.
-
-
-![SafeKit para computação de borda](/images/en/safekit-edge-512-512.jpg)
 
 
 ## Por que SafeKit é a escolha natural para a computação de borda {#what-makes-safekit-the-natural-fit-for-edge}
