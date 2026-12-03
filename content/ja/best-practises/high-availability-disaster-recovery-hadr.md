@@ -7,11 +7,13 @@ lang: "ja"
 topics: "HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較, 目次, 同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス, 非同期 HADR：低速ネットワーク（WAN）を介したディザスタリカバリ, HADR とバックアップを組み合わせて、システム全体の耐障害性を高める方法, HADR アーキテクチャの比較：高速ネットワークと低速ネットワーク, ビデオガイド：SafeKit で HADR を実装する方法"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/ja/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit による高可用性とディザスタリカバリ {#high-availability-and-disaster-recovery-with-safekit}
+
+![高可用性（SafeKit）とバックアップが補完的な関係にある理由を示す技術図：SafeKit 同期レプリケーションによってハードウェア/ソフトウェアのフェイルオーバーを処理し、非同期バックアップはランサムウェアや論理エラーから保護します。](/images/ja/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 ## HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較 {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -20,12 +22,6 @@ SafeKit は、高価な共有ストレージを不要にする、柔軟なソフ
 帯域幅の狭い WAN の制約に対処するため、SafeKit は**バックアップおよびリカバリソリューション**と連携するように設計されています。これにより、組織は自動フェイルオーバーによって 24 時間 365 日の稼働時間を維持しながら、オフサイトの災害復旧のために履歴データを保護することができます。
 
 その結果、SafeKit によってハードウェアまたはソフトウェアの障害から環境が保護され、バックアップソリューションによって論理エラーやランサムウェアなどのサイバー脅威から保護されます。
-
-
-![高可用性（SafeKit）とバックアップが補完的な関係にある理由を示す技術図：SafeKit 同期レプリケーションによってハードウェア/ソフトウェアのフェイルオーバーを処理し、非同期バックアップはランサムウェアや論理エラーから保護します。](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**SafeKit による高可用性とバックアップによるディザスタリカバリ**
-
 ## 目次 {#table-of-contents}
 
   * [同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス](#synchronous-hadr-fast-network)

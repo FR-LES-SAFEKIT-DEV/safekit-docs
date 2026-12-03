@@ -7,11 +7,13 @@ lang: "pt-br"
 topics: "Replicação Síncrona SafeKit para HA vs. Replicação de Backup Assíncrona para DR, Índice, HADR Síncrono: Perda de Dados Zero em Redes Rápidas (LAN/VLAN), HADR assíncrono: recuperação de desastres em redes lentas (WAN), Como combinar HADR e backup para resiliência total do sistema, Comparação de Arquiteturas HADR: Redes Rápidas vs. Lentas, Guia em vídeo: Como implementar HADR com SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/pt-br/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilidade e recuperação de desastres com SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+
+![Um diagrama técnico que mostra por que a alta disponibilidade (SafeKit) e os backups são complementares: SafeKit lida com failover de hardware/software por meio de replicação síncrona, enquanto o backup assíncrono protege contra ransomware e erros lógicos.](/images/pt-br/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 ## Replicação Síncrona SafeKit para HA vs. Replicação de Backup Assíncrona para DR {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -20,12 +22,6 @@ SafeKit oferece uma **arquitetura flexível de Alta Disponibilidade e Recuperaç
 Para lidar com as restrições de WANs de menor largura de banda, SafeKit foi projetado para ser combinado com **soluções de backup e recuperação**. Isso permite que as organizações mantenham o tempo de atividade 24 horas por dia, 7 dias por semana, por meio failover automático, ao mesmo tempo em que protegem os dados históricos para recuperação de desastres fora do local.
 
 Consequentemente, o ambiente é protegido contra falhas de hardware ou software por meio do SafeKit e protegido contra erros lógicos e ameaças cibernéticas, como ransomware, por meio da solução de backup.
-
-
-![Um diagrama técnico que mostra por que a alta disponibilidade (SafeKit) e os backups são complementares: SafeKit lida com failover de hardware/software por meio de replicação síncrona, enquanto o backup assíncrono protege contra ransomware e erros lógicos.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**Alta disponibilidade com SafeKit e recuperação de desastres com backups**
-
 ## Índice {#table-of-contents}
 
   * [HADR Síncrono: Perda de Dados Zero em Redes Rápidas (LAN/VLAN)](#synchronous-hadr-fast-network)

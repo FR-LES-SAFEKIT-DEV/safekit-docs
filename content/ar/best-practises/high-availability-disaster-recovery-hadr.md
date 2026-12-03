@@ -7,11 +7,13 @@ lang: "ar"
 topics: "النسخ المتزامن الآمن لـ SafeKit للتوافر العالي مقابل النسخ الاحتياطي غير المتزامن للتعافي من الكوارث, جدول المحتويات, التوفر العالي للبيانات المتزامن (HADR): لا فقدان للبيانات عبر الشبكات السريعة (LAN/VLAN), التعافي من الكوارث غير المتزامن عبر الشبكات البطيئة (WAN), كيفية الجمع بين ميزة التوفر العالي والتعافي من الكوارث (HADR) والنسخ الاحتياطي لتحقيق المرونة الكاملة للنظام, مقارنة بين معماريات HADR: الشبكات السريعة مقابل الشبكات البطيئة, دليل الفيديو: كيفية تطبيق التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/ar/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # التوافر العالي والتعافي من الكوارث مع SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+
+![رسم بياني فني يوضح سبب كون التوافر العالي (SafeKit) والنسخ الاحتياطية مكملين لبعضهما البعض: يتولى SafeKit مهام تجاوز الفشل في الأجهزة/البرامج عبر النسخ المتماثل المتزامن، بينما تحمي النسخ الاحتياطية غير المتزامنة من برامج الفدية والأخطاء المنطقية.](/images/ar/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 ## النسخ المتزامن الآمن لـ SafeKit للتوافر العالي مقابل النسخ الاحتياطي غير المتزامن للتعافي من الكوارث {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -20,12 +22,6 @@ schemaType: "TechArticle"
 لمعالجة قيود الشبكات واسعة النطاق ذات النطاق الترددي المنخفض، تم تصميم SafeKit ليتم إقرانه **بحلول النسخ الاحتياطي والاسترداد**. يتيح ذلك للمؤسسات الحفاظ على وقت التشغيل على مدار الساعة طوال أيام الأسبوع من خلال تجاوز الفشل التلقائي مع تأمين البيانات التاريخية للاسترداد من الكوارث خارج الموقع.
 
 وبالتالي، تتم حماية البيئة من أعطال الأجهزة أو البرامج عبر SafeKit، وتأمينها ضد الأخطاء المنطقية والتهديدات السيبرانية مثل برامج الفدية من خلال حل النسخ الاحتياطي.
-
-
-![رسم بياني فني يوضح سبب كون التوافر العالي (SafeKit) والنسخ الاحتياطية مكملين لبعضهما البعض: يتولى SafeKit مهام تجاوز الفشل في الأجهزة/البرامج عبر النسخ المتماثل المتزامن، بينما تحمي النسخ الاحتياطية غير المتزامنة من برامج الفدية والأخطاء المنطقية.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**التوافر العالي باستخدام SafeKit والتعافي من الكوارث باستخدام النسخ الاحتياطية**
-
 ## جدول المحتويات {#table-of-contents}
 
   * [التوفر العالي للبيانات المتزامن (HADR): لا فقدان للبيانات عبر الشبكات السريعة (LAN/VLAN)](#synchronous-hadr-fast-network)

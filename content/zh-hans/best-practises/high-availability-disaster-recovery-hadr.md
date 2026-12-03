@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制, 目录, 同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失, 异步 HADR：通过慢速网络（广域网）进行灾难恢复, 如何结合 HADR 和备份实现全面的系统弹性, HADR 架构比较：快速网络与慢速网络, 视频指南：如何使用 SafeKit 实现 HADR"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/zh-hans/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # 使用 SafeKit 实现高可用与灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}
+
+![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/zh-hans/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 ## 用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制 {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -20,12 +22,6 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 为解决低带宽广域网的限制，SafeKit 的设计旨在与**备份和恢复解决方案**配合使用。这使组织能够通过自动故障转移来保持 24/7 全天候正常运行，同时保护历史数据以进行异地灾难恢复。
 
 因此，通过 SafeKit，环境可以免受硬件或软件故障的影响，并通过备份解决方案，可以防止逻辑错误和勒索软件等网络威胁。
-
-
-![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**使用 SafeKit 实现高可用性，通过备份实现灾难恢复**
-
 ## 目录 {#table-of-contents}
 
   * [同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失](#synchronous-hadr-fast-network)

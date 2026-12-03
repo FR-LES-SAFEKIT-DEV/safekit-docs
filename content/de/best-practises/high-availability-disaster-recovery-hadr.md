@@ -7,11 +7,13 @@ lang: "de"
 topics: "Synchrone SafeKit-Replikation für Hochverfügbarkeit (HA) vs. asynchrone Backup-Replikation für Notfallwiederherstellung (DR), Inhaltsverzeichnis, Synchrones HADR: Null Datenverlust über schnelle Netzwerke (LAN/VLAN), Asynchrones HADR: Disaster Recovery über langsame Netzwerke (WAN), HADR und Backup für vollständige Systemresilienz kombinieren, Vergleich von HADR-Architekturen: Schnelle vs. langsame Netzwerke, Videoanleitung: Implementierung von HADR mit SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/de/safekit-backup-3-nodes-5-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # Hochverfügbarkeit und Disaster Recovery mit SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+
+![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/images/de/safekit-backup-3-nodes-5-1024.jpg "w:512")
 
 ## Synchrone SafeKit-Replikation für Hochverfügbarkeit (HA) vs. asynchrone Backup-Replikation für Notfallwiederherstellung (DR) {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -20,12 +22,6 @@ SafeKit bietet eine flexible, softwarebasierte **Architektur für Hochverfügbar
 Um die Einschränkungen von WANs mit geringerer Bandbreite zu beheben, ist SafeKit für die Kombination mit **Backup- und Wiederherstellungslösungen** konzipiert. Dies ermöglicht es Unternehmen, eine 24/7-Verfügbarkeit durch automatisches Failover aufrechtzuerhalten und gleichzeitig historische Daten für die externe Notfallwiederherstellung zu sichern.
 
 Folglich wird die Umgebung durch SafeKit vor Hardware- oder Softwarefehlern geschützt und durch die Backup-Lösung vor logischen Fehlern und Cyber-Bedrohungen wie Ransomware gesichert.
-
-
-![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**Hochverfügbarkeit mit SafeKit und Notfallwiederherstellung mit Backups**
-
 ## Inhaltsverzeichnis {#table-of-contents}
 
   * [Synchrones HADR: Null Datenverlust über schnelle Netzwerke (LAN/VLAN)](#synchronous-hadr-fast-network)

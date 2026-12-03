@@ -12,6 +12,8 @@ schemaType: "TechArticle"
 
 # High availability and disaster recovery with SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
+![A technical diagram showing why High Availability (SafeKit) and Backups are complementary: SafeKit handles hardware/software failover via synchronous replication, while asynchronous backup protects against ransomware and logical errors.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
+
 ## Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
 SafeKit provides a flexible, software-based **High Availability and Disaster Recovery (HADR) architecture** that eliminates the need for expensive shared storage. By implementing **synchronous replication** across a stretched VLAN between Server 1 and Server 2, SafeKit ensures that your critical applications remain "live" and consistent between two redundant sites.
@@ -19,12 +21,6 @@ SafeKit provides a flexible, software-based **High Availability and Disaster Rec
 To address the constraints of lower-bandwidth WANs, SafeKit is designed to be paired with **backup and recovery solutions**. This allows organizations to maintain 24/7 uptime through automatic failover while securing historical data for offsite disaster recovery.
 
 Consequently, the environment is protected against hardware or software failures via SafeKit, and secured against logical errors and cyber threats like ransomware through the backup solution.
-
-
-![A technical diagram showing why High Availability (SafeKit) and Backups are complementary: SafeKit handles hardware/software failover via synchronous replication, while asynchronous backup protects against ransomware and logical errors.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
-
-**High availability with SafeKit and disaster recovery with backups**
-
 ## Table of Contents {#table-of-contents}
 
   * [Synchronous HADR: Zero Data Loss over Fast Networks (LAN/VLAN)](#synchronous-hadr-fast-network)
