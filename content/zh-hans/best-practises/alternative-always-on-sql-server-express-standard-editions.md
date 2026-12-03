@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "Express 和 Standard 版本 SQL Server Always On 的替代方案, 适用于 Microsoft SQL Server 的 SafeKit mirror 集群如何工作？, 视频指南：为 SQL Server 配置 SafeKit HA mirror 集群"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/zh-hans/sql-server-always-on-safekit-alternative.jpg"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard 的 Always On 替代方案 {#always-on-alternative-for-sql-server-standard}
+
+![SafeKit通过同步复制、虚拟IP和自动故障转移为SQL Server Express和Standard提供高可用性](/images/zh-hans/sql-server-always-on-safekit-alternative.jpg "w:728")
 
 ## Express 和 Standard 版本 SQL Server Always On 的替代方案 {#alternative-to-always-on-sql-server-for-express-and-standard-editions}
 

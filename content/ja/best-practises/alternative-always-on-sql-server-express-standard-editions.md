@@ -7,11 +7,13 @@ lang: "ja"
 topics: "Express および Standard Edition の Always On SQL Server 代替機能, Microsoft SQL Server 向け SafeKit mirror クラスターはどのように動作しますか？, ビデオガイド：SQL Server 用 SafeKit HA mirror クラスターの構成"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/ja/sql-server-always-on-safekit-alternative.jpg"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard の Always On 代替 {#always-on-alternative-for-sql-server-standard}
+
+![同期レプリケーション、仮想IP、自動フェイルオーバーによるSQL Server ExpressとStandardのSafeKit高可用性](/images/ja/sql-server-always-on-safekit-alternative.jpg "w:728")
 
 ## Express および Standard Edition の Always On SQL Server 代替機能 {#alternative-to-always-on-sql-server-for-express-and-standard-editions}
 
