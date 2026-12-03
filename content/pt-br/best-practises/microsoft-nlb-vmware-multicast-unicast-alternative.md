@@ -1,30 +1,57 @@
 ---
-title: "Alternativa ao Microsoft NLB para VMware"
+title: "Balanceamento de carga Microsoft NLB e alternativa SafeKit"
 canonical: "https://safekit.eviden.com/pt-br/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "Uma alternativa ao Microsoft NLB no VMware: os clusters farm SafeKit balanceiam a carga e fazem failover sem multicast, entradas ARP estáticas nem MAC spoofing."
+description: "O balanceamento Microsoft NLB pode exigir ajustes especiais de switches ou roteadores. O SafeKit dispensa esses ajustes na mesma rede de camada 2 e sub-rede IP."
 category: "best-practises"
 lang: "pt-br"
-topics: "Modo multicast Microsoft NLB, Modo unicast Microsoft NLB, Alternativa com SafeKit, Como funciona o cluster farm SafeKit para Windows?"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.5 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-cluster-config.png"
+topics: "Modo multicast do Microsoft NLB, Multicast do Microsoft NLB com IGMP, Modo unicast do Microsoft NLB, Alternativa com SafeKit, Como funciona o cluster farm SafeKit para Windows?"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+image: "/images/pt-br/microsoft-nlb-load-balancing-safekit-alternative.jpg"
 schemaType: "TechArticle"
 ---
 
-# Alternativa ao Microsoft NLB para VMware {#microsoft-nlb-alternative-for-vmware}
+# Balanceamento de carga Microsoft NLB e alternativa SafeKit {#microsoft-nlb-alternative-for-vmware}
 
-## Modo multicast Microsoft NLB {#microsoft-nlb-multicast-mode}
+![Requisitos de configuração de rede do Microsoft NLB comparados ao balanceamento de carga SafeKit na mesma rede de camada 2](/images/pt-br/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
 
-No modo multicast, você deve configurar manualmente a resolução ARP estática no switch ou roteador. Isso é necessário para cada porta conectada ao cluster. Para obter detalhes, consulte o artigo da base de conhecimento VMware [sobre a configuração do modo multicast do Network Load Balancing (NLB)](<https://knowledge.broadcom.com/external/article?articleNumber=414968>). Em um ambiente de rede desconhecido, a implantação do Microsoft NLB no modo multicast pode ser complexa e exigente.
+O Microsoft Network Load Balancing (NLB) distribui o tráfego de entrada entre servidores Windows por meio de um endereço IP virtual compartilhado. Ele oferece três modos de operação: **unicast**, **multicast** e **multicast com IGMP**. Cada modo tem requisitos de rede diferentes, tanto em servidores físicos quanto virtuais. Dependendo do modo e da infraestrutura de rede, o NLB exige uma configuração especial dos switches ou roteadores. Em contrapartida, o SafeKit não exige configuração especial dos switches ou roteadores, desde que todos os servidores do cluster compartilhem a mesma rede de camada 2 e sub-rede IP.
 
-## Modo unicast Microsoft NLB {#microsoft-nlb-unicast-mode}
+## Modo multicast do Microsoft NLB {#microsoft-nlb-multicast-mode}
 
-No modo unicast, você deve configurar o host ESXi/ESX para que ele não envie pacotes RARP quando uma de suas máquinas virtuais for ligada. Caso contrário, Microsoft NLB não funcionará corretamente com VMware. Para obter detalhes, consulte o artigo da base de conhecimento VMware [Microsoft NLB não funciona corretamente no modo Unicast](<https://knowledge.broadcom.com/external/article/344421/microsoft-nlb-not-working-properly-in-un.html>).
+No modo multicast, o NLB associa o endereço IP virtual do cluster a um endereço MAC multicast. Cada servidor mantém o endereço MAC de seu próprio adaptador de rede.
+
+A infraestrutura de rede deve ser configurada para entregar o tráfego a todos os nós do cluster:
+
+  * **Entrada ARP estática:** no roteador ou switch de camada 3 que encaminha o tráfego ao endereço IP virtual, associe esse endereço IP ao endereço MAC multicast do NLB.
+  * **Entradas estáticas de encaminhamento MAC:** nos switches, associe o endereço MAC multicast às portas que levam aos nós do cluster. Para servidores virtuais, inclua os uplinks dos hipervisores correspondentes.
+
+As entradas ARP associam endereços IP a endereços MAC; as entradas de encaminhamento MAC associam endereços MAC às portas dos switches. São configurações diferentes. Sem a configuração adequada, os switches podem inundar portas desnecessárias com tráfego ou descartar pacotes.
+
+## Multicast do Microsoft NLB com IGMP {#microsoft-nlb-igmp-multicast-mode}
+
+No modo multicast com IGMP, os nós NLB anunciam sua participação em um grupo multicast. Switches com **IGMP snooping** podem usar esses anúncios para identificar as portas que precisam receber o tráfego do cluster, em vez de depender de entradas estáticas de encaminhamento MAC configuradas manualmente.
+
+Esse modo exige equipamentos de rede compatíveis e um ambiente IGMP configurado corretamente. Ele não elimina automaticamente todos os requisitos de ARP ou roteamento: consulte as orientações do fabricante dos switches e roteadores.
+
+## Modo unicast do Microsoft NLB {#microsoft-nlb-unicast-mode}
+
+No modo unicast, o NLB substitui o endereço MAC de cada adaptador de rede voltado ao cluster por um endereço MAC comum ao cluster.
+
+Esse modo é simples de configurar, mas os switches não conseguem aprender uma única porta de destino para o tráfego do cluster da maneira habitual. Por isso, podem encaminhar esse tráfego a várias portas. Essa **inundação unicast (unicast flooding)** pode consumir largura de banda fora do cluster. Uma VLAN dedicada pode limitar seu impacto.
+
+Em ambientes virtuais, o switch virtual também deve oferecer suporte ao comportamento dos endereços MAC exigido pelo NLB. As configurações adicionais dependem do hipervisor; por exemplo, o Hyper-V exige falsificação de endereço MAC para essa configuração.
+
+Para conhecer os requisitos dos três modos, consulte a documentação da Microsoft [Configurar a infraestrutura de rede para dar suporte ao modo de operação do NLB](<https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/configure-network-to-support-nlb-operation-mode>).
 
 ## Alternativa com SafeKit {#alternative-with-safekit}
 
-SafeKit usa um [endereço IP virtual](</pt-br/best-practises/how-a-virtual-ip-address-works/>) que não requer nenhuma configuração de rede especial. Seu balanceamento de carga de rede funciona em qualquer ambiente. Isso é importante quando você implanta a solução em uma infraestrutura desconhecida: switches ou roteadores desconhecidos, servidores físicos ou servidores virtuais.
+O SafeKit oferece balanceamento de carga de rede por software e failover automático por meio de um [endereço IP virtual](</pt-br/best-practises/how-a-virtual-ip-address-works/>). A aplicação é executada em vários servidores, e os filtros de rede desses servidores distribuem as conexões de entrada.
 
+Ao contrário do modo multicast do Microsoft NLB, o SafeKit não exige configuração multicast nem entradas ARP estáticas para o cluster. Isso simplifica a implantação nas infraestruturas físicas e virtuais compatíveis.
+
+O SafeKit exige que todos os servidores do cluster estejam na mesma rede de camada 2 e sub-rede IP: uma LAN ou uma VLAN estendida entre locais remotos. Ele não exige configuração especial dos switches ou roteadores.
+
+Consulte [Testar o endereço IP virtual de um cluster farm SafeKit](</pt-br/best-practises/test-load-balancing-vip-farm/>) para verificar a distribuição das conexões e o redirecionamento do IP virtual quando o servidor distribuidor muda.
 
 {{%  insert-safekit-farm-pt-br app="Windows"  %}}
 

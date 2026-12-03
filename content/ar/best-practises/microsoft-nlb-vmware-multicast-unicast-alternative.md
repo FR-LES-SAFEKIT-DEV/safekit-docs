@@ -1,30 +1,57 @@
 ---
-title: "بديل Microsoft NLB لـ VMware"
+title: "موازنة الأحمال باستخدام Microsoft NLB وبديل SafeKit"
 canonical: "https://safekit.eviden.com/ar/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "بديل لـ Microsoft NLB على VMware: توازن مجموعات farm في SafeKit الأحمال وتتجاوز الفشل دون بث متعدد أو إدخالات ARP ثابتة أو انتحال MAC."
+description: "قد تتطلب موازنة الأحمال باستخدام Microsoft NLB إعدادات خاصة للمبدّلات أو الموجّهات. لا يحتاج SafeKit إليها ضمن شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما."
 category: "best-practises"
 lang: "ar"
-topics: "وضع البث المتعدد Microsoft NLB, وضع البث الأحادي Microsoft NLB, بديل باستخدام SafeKit, كيف تعمل مجموعة farm من SafeKit لـ Windows؟"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.5 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-farm-cluster-config.png"
+topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, كيف يعمل عنقود farm من SafeKit لنظام Windows؟"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+image: "/images/ar/microsoft-nlb-load-balancing-safekit-alternative.jpg"
 schemaType: "TechArticle"
 ---
 
-# بديل Microsoft NLB لـ VMware {#microsoft-nlb-alternative-for-vmware}
+# موازنة الأحمال باستخدام Microsoft NLB وبديل SafeKit {#microsoft-nlb-alternative-for-vmware}
 
-## وضع البث المتعدد Microsoft NLB {#microsoft-nlb-multicast-mode}
+![مقارنة متطلبات إعداد شبكة Microsoft NLB بموازنة الأحمال باستخدام SafeKit ضمن شبكة الطبقة 2 نفسها](/images/ar/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
 
-في وضع البث المتعدد، يجب عليك تكوين دقة ARP ثابتة يدويًا على المحول أو الموجه. وهذا مطلوب لكل منفذ متصل بالمجموعة. للحصول على التفاصيل، راجع مقالة قاعدة معارف VMware [حول تكوين وضع البث المتعدد لموازنة تحميل الشبكة (NLB)](<https://knowledge.broadcom.com/external/article?articleNumber=414968>). في بيئة شبكة غير معروفة، يمكن أن يكون نشر Microsoft NLB في وضع البث المتعدد معقدًا ومتطلبًا.
+يوزّع Microsoft Network Load Balancing ‏(NLB) حركة المرور الواردة بين خوادم Windows عبر عنوان IP افتراضي مشترك. ويدعم ثلاثة أوضاع تشغيل: **البث الأحادي** و**البث المتعدد** و**البث المتعدد مع IGMP**. لكل وضع متطلبات شبكة مختلفة، سواء كانت الخوادم فعلية أم افتراضية. وبحسب الوضع والبنية التحتية للشبكة، يتطلب NLB إعداداً خاصاً للمبدّلات أو الموجّهات. في المقابل، لا يتطلب SafeKit إعداداً خاصاً للمبدّلات أو الموجّهات، شريطة أن تشترك جميع خوادم العنقود في شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما.
 
-## وضع البث الأحادي Microsoft NLB {#microsoft-nlb-unicast-mode}
+## وضع البث المتعدد في Microsoft NLB {#microsoft-nlb-multicast-mode}
 
-في وضع البث الأحادي، يجب عليك تكوين مضيف ESXi/ESX بحيث لا يرسل حزم RARP عند تشغيل إحدى أجهزته الافتراضية. وإلا، فلن يعمل Microsoft NLB بشكل صحيح مع VMware. للحصول على التفاصيل، راجع مقالة قاعدة معارف VMware [Microsoft NLB لا يعمل بشكل صحيح في وضع البث الأحادي](<https://knowledge.broadcom.com/external/article/344421/microsoft-nlb-not-working-properly-in-un.html>).
+في وضع البث المتعدد، يربط NLB عنوان IP الافتراضي للعنقود بعنوان MAC للبث المتعدد. ويحتفظ كل خادم بعنوان MAC الخاص بمحوّل الشبكة لديه.
 
-## بديل باستخدام SafeKit {#alternative-with-safekit}
+يجب إعداد البنية التحتية للشبكة لإيصال حركة المرور إلى كل عقدة في العنقود:
 
-يستخدم SafeKit [عنوان IP ظاهريًا](</ar/best-practises/how-a-virtual-ip-address-works/>) لا يتطلب أي تهيئة خاصة للشبكة. ويعمل موازن تحميل الشبكة الخاص به في أي بيئة. وهذا أمر مهم عند نشر الحل في بنية تحتية غير معروفة: مثل المحولات أو الموجهات غير المعروفة، أو الخوادم المادية أو الخوادم الافتراضية.
+  * **إدخال ARP ثابت:** على الموجّه أو مبدّل الطبقة 3 الذي يوجّه حركة المرور إلى عنوان IP الافتراضي، اربط عنوان IP هذا بعنوان MAC للبث المتعدد الخاص بـ NLB.
+  * **إدخالات تمرير MAC ثابتة:** على المبدّلات، اربط عنوان MAC للبث المتعدد بالمنافذ المؤدية إلى عقد العنقود. وبالنسبة للخوادم الافتراضية، ضمّن وصلات الربط الصاعدة لمضيفات المحاكاة الافتراضية المعنية.
 
+تربط إدخالات ARP عناوين IP بعناوين MAC، بينما تربط إدخالات تمرير MAC عناوين MAC بمنافذ المبدّلات. وهما إعدادان مختلفان. ودون الإعداد المناسب، قد تُغرق المبدّلات منافذ غير ضرورية بحركة المرور أو تُسقط الحزم.
+
+## البث المتعدد مع IGMP في Microsoft NLB {#microsoft-nlb-igmp-multicast-mode}
+
+في وضع البث المتعدد مع IGMP، تعلن عقد NLB عضويتها في مجموعة بث متعدد. ويمكن للمبدّلات التي تدعم **IGMP snooping** استخدام هذه الإعلانات لتحديد المنافذ التي تحتاج إلى حركة مرور العنقود، بدلاً من الاعتماد على إدخالات تمرير MAC ثابتة تُعدّ يدوياً.
+
+يتطلب هذا الوضع معدات شبكة متوافقة وبيئة IGMP مُعدّة بشكل صحيح. وهو لا يلغي تلقائياً جميع متطلبات ARP أو التوجيه: راجع إرشادات الشركة المصنّعة للمبدّلات والموجّهات.
+
+## وضع البث الأحادي في Microsoft NLB {#microsoft-nlb-unicast-mode}
+
+في وضع البث الأحادي، يستبدل NLB عنوان MAC لكل محوّل شبكة متصل بالعنقود بعنوان MAC مشترك للعنقود.
+
+يسهل إعداد هذا الوضع، لكن المبدّلات لا تستطيع تعلّم منفذ وجهة واحد لحركة مرور العنقود بالطريقة المعتادة. ولذلك قد تمرّر حركة المرور هذه إلى عدة منافذ. وقد يستهلك **إغراق البث الأحادي (unicast flooding)** هذا عرض نطاق خارج العنقود. ويمكن لشبكة VLAN مخصّصة الحدّ من تأثيره.
+
+في البيئات الافتراضية، يجب أن يدعم المبدّل الافتراضي أيضاً سلوك عناوين MAC الذي يتطلبه NLB. وتعتمد الإعدادات الإضافية على برنامج المحاكاة الافتراضية؛ فعلى سبيل المثال، يتطلب Hyper-V انتحال عنوان MAC لهذا الإعداد.
+
+للاطلاع على متطلبات الأوضاع الثلاثة، راجع مستند Microsoft [إعداد البنية التحتية للشبكة لدعم وضع تشغيل NLB](<https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/configure-network-to-support-nlb-operation-mode>).
+
+## البديل باستخدام SafeKit {#alternative-with-safekit}
+
+يوفّر SafeKit موازنة أحمال الشبكة برمجياً وتجاوز الفشل تلقائياً عبر [عنوان IP افتراضي](</ar/best-practises/how-a-virtual-ip-address-works/>). ويعمل التطبيق على عدة خوادم، وتوزّع مرشّحات الشبكة على هذه الخوادم الاتصالات الواردة.
+
+بخلاف وضع البث المتعدد في Microsoft NLB، لا يتطلب SafeKit إعداد البث المتعدد أو إدخالات ARP ثابتة للعنقود. وهذا يبسّط النشر على البنى التحتية الفعلية والافتراضية المدعومة.
+
+يتطلب SafeKit أن تكون جميع خوادم العنقود ضمن شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما: شبكة LAN، أو شبكة VLAN ممتدة بين مواقع بعيدة. ولا يتطلب إعداداً خاصاً للمبدّلات أو الموجّهات.
+
+راجع [اختبار عنوان IP الافتراضي لعنقود farm من SafeKit](</ar/best-practises/test-load-balancing-vip-farm/>) للتحقق من توزيع الاتصالات وإعادة توجيه حركة عنوان IP الافتراضي عند تغيير خادم التوزيع.
 
 {{%  insert-safekit-farm-ar app="Windows"  %}}
 

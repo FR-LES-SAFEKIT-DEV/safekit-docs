@@ -1,30 +1,57 @@
 ---
-title: "Alternatief voor Microsoft NLB op VMware"
+title: "Microsoft NLB-loadbalancing en het SafeKit-alternatief"
 canonical: "https://safekit.eviden.com/nl/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "Een alternatief voor Microsoft NLB op VMware: SafeKit farm-clusters verdelen de belasting en voeren failover uit zonder multicast, statische ARP-vermeldingen of MAC-spoofing."
+description: "Microsoft NLB-loadbalancing kan speciale switch- of routerinstellingen vereisen. SafeKit heeft die niet nodig binnen hetzelfde laag 2-netwerk en IP-subnet."
 category: "best-practises"
 lang: "nl"
-topics: "Microsoft NLB-multicastmodus, Microsoft NLB unicast-modus, Alternatief met SafeKit, Hoe werkt het SafeKit-Farm-cluster voor Windows?"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.5 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-cluster-config.png"
+topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Hoe werkt het SafeKit-farmcluster voor Windows?"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+image: "/images/nl/microsoft-nlb-load-balancing-safekit-alternative.jpg"
 schemaType: "TechArticle"
 ---
 
-# Alternatief voor Microsoft NLB op VMware {#microsoft-nlb-alternative-for-vmware}
+# Microsoft NLB-loadbalancing en het SafeKit-alternatief {#microsoft-nlb-alternative-for-vmware}
+
+![Netwerkconfiguratievereisten van Microsoft NLB vergeleken met SafeKit-loadbalancing binnen hetzelfde laag 2-netwerk](/images/nl/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+
+Microsoft Network Load Balancing (NLB) verdeelt inkomend verkeer over Windows-servers via een gedeeld virtueel IP-adres. Het ondersteunt drie bedrijfsmodi: **unicast**, **multicast** en **multicast met IGMP**. Elke modus stelt andere netwerkeisen, ongeacht of de servers fysiek of virtueel zijn. Afhankelijk van de modus en de netwerkinfrastructuur vereist NLB een speciale configuratie van switches of routers. SafeKit vereist daarentegen geen speciale switch- of routerconfiguratie, mits alle clusterservers hetzelfde laag 2-netwerk en IP-subnet delen.
 
 ## Microsoft NLB-multicastmodus {#microsoft-nlb-multicast-mode}
 
-In de multicast-modus moet u de statische ARP-resolutie handmatig configureren op de switch of router. Dit is vereist voor elke poort die is aangesloten op het cluster. Raadpleeg voor meer informatie het VMware kennisbankartikel [over de configuratie van de multicast-modus van Network Load Balancing (NLB)](<https://knowledge.broadcom.com/external/article?articleNumber=414968>). In een onbekende netwerkomgeving kan het implementeren van Microsoft NLB in de multicast-modus complex en veeleisend zijn.
+In de multicastmodus koppelt NLB het virtuele IP-adres van het cluster aan een multicast-MAC-adres. Elke server behoudt het MAC-adres van zijn eigen netwerkadapter.
 
-## Microsoft NLB unicast-modus {#microsoft-nlb-unicast-mode}
+De netwerkinfrastructuur moet zo worden geconfigureerd dat het verkeer elk clusterknooppunt bereikt:
 
-In de unicastmodus moet u de ESXi/ESX-host zo configureren dat deze geen RARP-pakketten verzendt wanneer een van de virtuele machines wordt ingeschakeld. Anders werkt Microsoft NLB niet correct met VMware. Raadpleeg voor meer informatie het VMware kennisbankartikel [Microsoft NLB werkt niet correct in de unicastmodus](<https://knowledge.broadcom.com/external/article/344421/microsoft-nlb-not-working-properly-in-un.html>).
+  * **Statische ARP-vermelding:** koppel op de router of laag 3-switch die verkeer naar het virtuele IP-adres routeert dit IP-adres aan het multicast-MAC-adres van NLB.
+  * **Statische MAC-doorstuurvermeldingen:** koppel op de switches het multicast-MAC-adres aan de poorten die naar de clusterknooppunten leiden. Neem bij virtuele servers de uplinks van de betreffende hypervisors mee.
+
+ARP-vermeldingen koppelen IP-adressen aan MAC-adressen; MAC-doorstuurvermeldingen koppelen MAC-adressen aan switchpoorten. Dit zijn verschillende instellingen. Zonder de juiste configuratie kunnen switches onnodige poorten overspoelen met verkeer of pakketten laten vallen.
+
+## Microsoft NLB-multicast met IGMP {#microsoft-nlb-igmp-multicast-mode}
+
+In de IGMP-multicastmodus melden NLB-knooppunten hun lidmaatschap van een multicastgroep. Switches met **IGMP-snooping** kunnen deze meldingen gebruiken om de poorten te identificeren die clusterverkeer nodig hebben, in plaats van handmatig geconfigureerde statische MAC-doorstuurvermeldingen te gebruiken.
+
+Deze modus vereist compatibele netwerkapparatuur en een correct geconfigureerde IGMP-omgeving. Hij neemt niet automatisch alle ARP- of routeringsvereisten weg: raadpleeg de richtlijnen van de switch- en routerfabrikant.
+
+## Microsoft NLB-unicastmodus {#microsoft-nlb-unicast-mode}
+
+In de unicastmodus vervangt NLB het MAC-adres van elke clustergerichte netwerkadapter door een gemeenschappelijk cluster-MAC-adres.
+
+Deze modus is eenvoudig te configureren, maar switches kunnen niet op de gebruikelijke manier één bestemmingspoort voor het clusterverkeer leren. Daarom kunnen ze dat verkeer naar meerdere poorten doorsturen. Deze **unicast flooding** kan bandbreedte buiten het cluster verbruiken. Een afzonderlijk VLAN kan de gevolgen beperken.
+
+In virtuele omgevingen moet de virtuele switch ook het door NLB vereiste MAC-adresgedrag ondersteunen. Aanvullende instellingen zijn afhankelijk van de hypervisor; Hyper-V vereist bijvoorbeeld MAC-adresspoofing voor deze configuratie.
+
+Zie de Microsoft-documentatie [De netwerkinfrastructuur configureren ter ondersteuning van de NLB-bedrijfsmodus](<https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/configure-network-to-support-nlb-operation-mode>) voor de vereisten van alle drie de modi.
 
 ## Alternatief met SafeKit {#alternative-with-safekit}
 
-SafeKit gebruikt een [virtueel IP-adres](</nl/best-practises/how-a-virtual-ip-address-works/>) dat geen speciale netwerkconfiguratie vereist. De netwerkbelasting wordt in elke omgeving in evenwicht gehouden. Dit is belangrijk wanneer u de oplossing implementeert in een onbekende infrastructuur: onbekende switches of routers, fysieke servers of virtuele servers.
+SafeKit biedt softwarematige netwerkloadbalancing en automatische failover via een [virtueel IP-adres](</nl/best-practises/how-a-virtual-ip-address-works/>). De toepassing draait op meerdere servers en de netwerkfilters op die servers verdelen de inkomende verbindingen.
 
+In tegenstelling tot de multicastmodus van Microsoft NLB vereist SafeKit geen multicastconfiguratie of statische ARP-vermeldingen voor het cluster. Dit vereenvoudigt de implementatie op ondersteunde fysieke en virtuele infrastructuren.
+
+SafeKit vereist dat alle clusterservers zich in hetzelfde laag 2-netwerk en IP-subnet bevinden: een LAN of een VLAN dat tussen externe locaties is uitgebreid. Er is geen speciale switch- of routerconfiguratie nodig.
+
+Zie [Het virtuele IP-adres van een SafeKit-farmcluster testen](</nl/best-practises/test-load-balancing-vip-farm/>) om de verbindingsverdeling en de omleiding van het virtuele IP-adres bij een wisseling van de verdeelserver te controleren.
 
 {{%  insert-safekit-farm-nl app="Windows"  %}}
 
