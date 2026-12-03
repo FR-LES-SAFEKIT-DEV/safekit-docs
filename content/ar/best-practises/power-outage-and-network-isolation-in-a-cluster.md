@@ -7,12 +7,13 @@ lang: "ar"
 topics: "ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, ما هي السيناريوهات المختلفة في حالة انقطاع التيار الكهربائي في مجموعة؟"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 44 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/ar/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # انقطاع الكهرباء وعزل الشبكة في مجموعة {#power-outages-and-network-isolation-in-a-cluster}
 
+![عنقود SafeKit: تجاوز الفشل بعد انقطاع الكهرباء والحماية من split-brain عند عزل الشبكة](/images/ar/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-ar  %}}
  

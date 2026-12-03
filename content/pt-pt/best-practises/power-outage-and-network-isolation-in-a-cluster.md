@@ -7,12 +7,13 @@ lang: "pt-pt"
 topics: "Quais são os diferentes cenários em caso de isolamento de rede num cluster?, Quais são os diferentes cenários em caso de falha de energia num cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/pt-pt/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # Falhas de energia e isolamento de rede num cluster {#power-outages-and-network-isolation-in-a-cluster}
 
+![Cluster SafeKit: failover após falha de energia e proteção split-brain em caso de isolamento de rede](/images/pt-pt/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-pt-pt  %}}
  

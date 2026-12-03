@@ -6,12 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "What are the different scenarios in case of network isolation in a cluster?, What are the different scenarios in case of power outage in a cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/en/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # Power outages and network isolation in a cluster {#power-outages-and-network-isolation-in-a-cluster}
 
+![SafeKit cluster: failover after a power outage and split-brain protection during network isolation](/images/en/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-en  %}}
  

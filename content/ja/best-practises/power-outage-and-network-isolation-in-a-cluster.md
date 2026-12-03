@@ -7,12 +7,13 @@ lang: "ja"
 topics: "クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, クラスターで停電が発生した場合、どのようなシナリオが考えられますか？"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/ja/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # クラスターにおける停電とネットワーク分離 {#power-outages-and-network-isolation-in-a-cluster}
 
+![SafeKit クラスター：停電後のフェイルオーバーとネットワーク分離時のスプリットブレイン保護](/images/ja/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-ja  %}}
  

@@ -7,12 +7,13 @@ lang: "es"
 topics: "¿Cuáles son los diferentes escenarios en caso de aislamiento de red en un clúster?, ¿Cuáles son los diferentes escenarios en caso de un corte de energía en un clúster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 51 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/es/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # Cortes de energía y aislamiento de red en un clúster {#power-outages-and-network-isolation-in-a-cluster}
 
+![Clúster SafeKit: conmutación por error tras un corte eléctrico y protección split-brain ante el aislamiento de red](/images/es/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-es  %}}
  

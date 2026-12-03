@@ -7,12 +7,13 @@ lang: "fr"
 topics: "Quels sont les différents scénarios en cas d’isolement du réseau dans un cluster ?, Quels sont les différents scénarios en cas de panne de courant dans un cluster ?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 59 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/fr/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # Pannes de courant et isolement réseau en cluster {#power-outages-and-network-isolation-in-a-cluster}
 
+![Cluster SafeKit : basculement après une panne électrique et protection split-brain en cas d’isolement réseau](/images/fr/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-fr  %}}
  

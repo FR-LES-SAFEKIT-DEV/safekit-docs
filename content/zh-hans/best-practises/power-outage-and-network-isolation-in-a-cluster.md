@@ -7,12 +7,13 @@ lang: "zh-hans"
 topics: "集群中网络隔离的不同场景有哪些？, 集群断电时有哪些不同的情况？"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 54 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/zh-hans/cluster-power-outage-network-isolation.jpg"
 schemaType: "TechArticle"
 ---
 
 # 集群中的断电与网络隔离 {#power-outages-and-network-isolation-in-a-cluster}
 
+![SafeKit 集群：断电后的故障转移以及网络隔离时的脑裂保护](/images/zh-hans/cluster-power-outage-network-isolation.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-zh-hans  %}}
  
