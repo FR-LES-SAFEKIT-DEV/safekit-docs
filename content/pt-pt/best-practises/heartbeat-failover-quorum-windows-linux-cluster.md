@@ -7,12 +7,13 @@ lang: "pt-pt"
 topics: "Quais são os diferentes cenários em caso de isolamento de rede num cluster?, Como funcionam os heartbeats e failover num cluster Windows ou Linux?, Split brain e quórum com servidores em duas salas de computadores remotas, Quórum de cluster simples com o checker split-brain SafeKit"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 52 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/pt-pt/heartbeat-failover-quorum-cluster.jpg"
 schemaType: "TechArticle"
 ---
 
 # Heartbeat, failover e quórum num cluster {#heartbeat-failover-and-quorum-in-a-cluster}
 
+![Cluster SafeKit: heartbeats, failover e proteção split-brain](/images/pt-pt/heartbeat-failover-quorum-cluster.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-pt-pt  %}}
  

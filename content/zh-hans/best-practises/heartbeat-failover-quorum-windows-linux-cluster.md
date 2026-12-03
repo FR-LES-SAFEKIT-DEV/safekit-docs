@@ -7,12 +7,13 @@ lang: "zh-hans"
 topics: "集群中网络隔离的不同场景有哪些？, 在 Windows 或 Linux 集群中，心跳和故障转移是如何工作的？, 脑裂和仲裁，服务器位于两个远程机房, 使用 SafeKit 脑裂检测器实现简单的集群仲裁"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 54 expressions"
-image: "/images/en/quorum-with-remote-sites.png"
+image: "/images/zh-hans/heartbeat-failover-quorum-cluster.jpg"
 schemaType: "TechArticle"
 ---
 
 # 集群中的心跳、故障转移与仲裁 {#heartbeat-failover-and-quorum-in-a-cluster}
 
+![SafeKit 集群：心跳、故障转移与脑裂保护](/images/zh-hans/heartbeat-failover-quorum-cluster.jpg "w:512")
 
 {{%  insert-safekit-network-isolation-zh-hans  %}}
  
