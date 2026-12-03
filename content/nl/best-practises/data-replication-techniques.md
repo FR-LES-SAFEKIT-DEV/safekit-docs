@@ -7,20 +7,19 @@ lang: "nl"
 topics: "Datareplicatietechnieken op database- schijf- of bestandsniveau?, Vergelijkende tabellen tussen datareplicatietechnieken"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/en/data-replication-techniques.png"
+image: "/images/nl/data-replication-techniques.jpg"
 schemaType: "TechArticle"
 ---
 
 # Datareplicatietechnieken voor hoge beschikbaarheid {#data-replication-techniques-for-high-availability}
+
+![Datareplicatie op database-, schijf- en bestandsniveau met SafeKit](/images/nl/data-replication-techniques.jpg "w:728")
 
 ## Datareplicatietechnieken op database-, schijf- of bestandsniveau? {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 
 ### Overzicht {#overview}
 
 Dit artikel vergelijkt de voor- en nadelen van datareplicatietechnieken op database-, schijf- en bestandsniveau in clusters met hoge beschikbaarheid. Er wordt gekeken naar drie criteria: failover, failback en eenvoud van implementatie.
-
-
-![Technieken voor datareplicatie](/images/en/data-replication-techniques.png "w:128")
 
 
 De onderstaande vergelijkingstabellen lichten de datareplicatietechnieken die door SafeKit, een softwareproduct voor hoge beschikbaarheid, worden geïmplementeerd, in detail toe.

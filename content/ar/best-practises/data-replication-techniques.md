@@ -7,20 +7,19 @@ lang: "ar"
 topics: "تقنيات تكرار البيانات على مستوى قاعدة البيانات، أو مستوى القرص، أو مستوى الملف؟, جداول مقارنة بين تقنيات تكرار البيانات"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 44 expressions"
-image: "/images/en/data-replication-techniques.png"
+image: "/images/ar/data-replication-techniques.jpg"
 schemaType: "TechArticle"
 ---
 
 # تقنيات نسخ البيانات للتوافر العالي {#data-replication-techniques-for-high-availability}
+
+![تقنيات نسخ البيانات على مستوى قاعدة البيانات والقرص والملف مع SafeKit](/images/ar/data-replication-techniques.jpg "w:728")
 
 ## تقنيات تكرار البيانات على مستوى قاعدة البيانات، أو مستوى القرص، أو مستوى الملف؟ {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 
 ### نظرة عامة {#overview}
 
 تقارن هذه المقالة إيجابيات وسلبيات تقنيات تكرار البيانات على مستوى قاعدة البيانات ومستوى القرص ومستوى الملف في مجموعات التوافر العالي. وتنظر في ثلاثة معايير: تجاوز الفشل، الاسترجاع (failback)، وبساطة التنفيذ.
-
-
-![تقنيات تكرار البيانات](/images/en/data-replication-techniques.png "w:128")
 
 
 توضح جداول المقارنة أدناه بالتفصيل تقنيات تكرار البيانات التي ينفذها SafeKit، وهو منتج برمجي عالي التوافر.
