@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # 故障转移集群：SAN 与 NAS 对比 {#san-vs-nas-for-a-failover-cluster}
 
-![故障转移集群中 SAN 和 NAS 共享存储与 SafeKit 复制的比较](/images/zh-hans/san-vs-nas-failover-cluster.jpg "w:512")
+![故障转移集群中 SAN 和 NAS 共享存储与 SafeKit 复制的比较](/images/zh-hans/san-vs-nas-failover-cluster.jpg "w:728")
 
 ## SAN 或 NAS 共享存储：哪种更适合故障转移集群？ {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 

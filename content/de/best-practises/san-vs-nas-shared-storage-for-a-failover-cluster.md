@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SAN vs. NAS für einen Failover-Cluster {#san-vs-nas-for-a-failover-cluster}
 
-![SAN- und NAS-Speicher im Vergleich zur SafeKit-Replikation in einem Failover-Cluster](/images/de/san-vs-nas-failover-cluster.jpg "w:512")
+![SAN- und NAS-Speicher im Vergleich zur SafeKit-Replikation in einem Failover-Cluster](/images/de/san-vs-nas-failover-cluster.jpg "w:728")
 
 ## SAN- oder NAS-Gemeinsamspeicher: Was ist für einen Failover-Cluster einfacher? {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 

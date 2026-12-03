@@ -13,7 +13,7 @@ schemaType: "TechArticle"
 
 # SAN versus NAS voor een failovercluster {#san-vs-nas-for-a-failover-cluster}
 
-![Gedeelde SAN- en NAS-opslag vergeleken met SafeKit-replicatie in een failovercluster](/images/nl/san-vs-nas-failover-cluster.jpg "w:512")
+![Gedeelde SAN- en NAS-opslag vergeleken met SafeKit-replicatie in een failovercluster](/images/nl/san-vs-nas-failover-cluster.jpg "w:728")
 
 ## SAN- of NAS-gedeelde opslag: wat is eenvoudiger voor een failovercluster? {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 
