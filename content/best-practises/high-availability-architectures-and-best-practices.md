@@ -6,20 +6,19 @@ category: "best-practises"
 lang: "en"
 topics: "What are the high availability architectures and the best practices?, Comparative tables on high availability architectures and best practices"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/en/high-availability-architectures-and-best-practices.jpg"
 schemaType: "TechArticle"
 ---
 
 # High availability architectures and best practices {#high-availability-architectures-and-best-practices}
+
+![SafeKit mirror and farm high availability architectures with replication, failover and load balancing](/images/en/high-availability-architectures-and-best-practices.jpg "w:728")
 
 ## What are the high availability architectures and the best practices? {#what-are-the-high-availability-architectures-and-the-best-practices}
 
 ### Overview {#overview}
 
 This article explores the different high availability architectures and the best practices by giving the pros and cons of each architecture.
-
-
-![High availability architectures and best practices](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 The following comparative tables explain in detail the architecture and the best practices of SafeKit, a high availability software.

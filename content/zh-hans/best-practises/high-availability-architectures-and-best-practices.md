@@ -7,20 +7,19 @@ lang: "zh-hans"
 topics: "什么是高可用性架构和最佳实践？, 高可用性架构和最佳实践的比较表"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 54 expressions"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/zh-hans/high-availability-architectures-and-best-practices.jpg"
 schemaType: "TechArticle"
 ---
 
 # 高可用架构与最佳实践 {#high-availability-architectures-and-best-practices}
+
+![具有复制、故障转移和负载均衡功能的SafeKit mirror和farm高可用性架构](/images/zh-hans/high-availability-architectures-and-best-practices.jpg "w:728")
 
 ## 什么是高可用性架构和最佳实践？ {#what-are-the-high-availability-architectures-and-the-best-practices}
 
 ### 概述 {#overview}
 
 本文探讨了不同的高可用性架构，并通过列出每种架构的优缺点来介绍最佳实践。
-
-
-![高可用性架构和最佳实践](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 以下比较表详细解释了高可用性软件 SafeKit 的架构和最佳实践。

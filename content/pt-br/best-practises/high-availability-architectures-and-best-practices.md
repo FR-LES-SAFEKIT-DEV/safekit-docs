@@ -7,20 +7,19 @@ lang: "pt-br"
 topics: "Quais são as arquiteturas de alta disponibilidade e as melhores práticas?, Tabelas comparativas sobre arquiteturas de alta disponibilidade e melhores práticas"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/pt-br/high-availability-architectures-and-best-practices.jpg"
 schemaType: "TechArticle"
 ---
 
 # Arquiteturas e boas práticas de alta disponibilidade {#high-availability-architectures-and-best-practices}
+
+![Arquiteturas de alta disponibilidade SafeKit mirror e farm com replicação, failover e balanceamento de carga](/images/pt-br/high-availability-architectures-and-best-practices.jpg "w:728")
 
 ## Quais são as arquiteturas de alta disponibilidade e as melhores práticas? {#what-are-the-high-availability-architectures-and-the-best-practices}
 
 ### Visão geral {#overview}
 
 Este artigo explora as diferentes arquiteturas de alta disponibilidade e as melhores práticas, apresentando os prós e contras de cada uma.
-
-
-![Arquiteturas de alta disponibilidade e melhores práticas](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 As tabelas comparativas a seguir explicam em detalhes a arquitetura e as melhores práticas do SafeKit, um software de alta disponibilidade.
