@@ -13,6 +13,8 @@ schemaFaq: [{"question": "Does SafeKit send the full file over the network every
 
 # Synchronous vs. asynchronous replication {#synchronous-vs-asynchronous-replication}
 
+![Comparison diagram of synchronous vs asynchronous replication showing data loss risk during failover](/images/en/synchronous-asynchronous-replication-3-1024.jpg "w:512")
+
 ## Is Data Lost on Application Failover with Synchronous or Asynchronous Replication? {#data-loss-risk-synchronous-vs-asynchronous-failover}
 
 There is a significant difference between **synchronous replication vs. asynchronous replication**. Depending on the choice, you may experience data loss during an application failover. 
@@ -27,9 +29,6 @@ It is important to understand that these solutions are **complementary**. Synchr
 To help you choose the best architecture for your needs, this article explains the technical mechanisms and their impact on application failover.
 
 
-![Comparison diagram of synchronous vs asynchronous replication showing data loss risk during failover](/images/en/synchronous-asynchronous-replication-3-1024.jpg "w:512")
-
-**Comparison of synchronous and asynchronous replication impact on data loss during application failover.**
 
 
 {{%  insert-safekit-4-buttons-en  %}}
