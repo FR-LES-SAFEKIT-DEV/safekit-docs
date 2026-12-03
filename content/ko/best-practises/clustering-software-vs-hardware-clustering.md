@@ -7,20 +7,19 @@ lang: "ko"
 topics: "소프트웨어 클러스터링과 하드웨어 클러스터링의 차이점은 무엇인가요?, 소프트웨어 클러스터링 vs 하드웨어 클러스터링: 장단점"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/ko/software-clustering-vs-hardware-clustering.jpg"
 schemaType: "TechArticle"
 ---
 
 # 소프트웨어 vs. 하드웨어 클러스터링 {#software-clustering-vs-hardware-clustering}
+
+![SafeKit 소프트웨어 클러스터링과 하드웨어 클러스터링 및 하드웨어 부하 분산 비교](/images/ko/software-clustering-vs-hardware-clustering.jpg "w:728")
 
 ## 소프트웨어 클러스터링과 하드웨어 클러스터링의 차이점은 무엇인가요? {#difference-between-software-clustering-and-hardware-clustering}
 
 ### 개요 {#overview}
 
 이 글에서는 소프트웨어 클러스터링과 하드웨어 클러스터링의 장단점을 비교합니다. 데이터 복제, 공유 디스크, 부하 분산, 하드웨어 및 소프트웨어 필수 구성 요소, 클러스터 구성에 필요한 기술을 살펴봅니다.
-
-
-![소프트웨어 클러스터링 vs 하드웨어 클러스터링](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 아래 비교표는 하드웨어 클러스터링과 소프트웨어 클러스터링 제품인 SafeKit의 차이점을 자세히 설명합니다.

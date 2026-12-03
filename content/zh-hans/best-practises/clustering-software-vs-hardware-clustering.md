@@ -7,20 +7,19 @@ lang: "zh-hans"
 topics: "软件集群和硬件集群有什么区别？, 软件集群与硬件集群：优缺点"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 54 expressions"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/zh-hans/software-clustering-vs-hardware-clustering.jpg"
 schemaType: "TechArticle"
 ---
 
 # 软件集群与硬件集群对比 {#software-clustering-vs-hardware-clustering}
+
+![SafeKit软件集群与硬件集群及硬件负载均衡对比](/images/zh-hans/software-clustering-vs-hardware-clustering.jpg "w:728")
 
 ## 软件集群和硬件集群有什么区别？ {#difference-between-software-clustering-and-hardware-clustering}
 
 ### 概述 {#overview}
 
 本文比较了软件集群和硬件集群的优缺点。它探讨了数据复制、共享磁盘、负载平衡、硬件和软件先决条件以及配置集群所需的技能。
-
-
-![软件集群与硬件集群](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 下表详细解释了硬件集群和软件集群产品 SafeKit 之间的区别。

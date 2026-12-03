@@ -7,20 +7,19 @@ lang: "ja"
 topics: "ソフトウェアクラスタリングとハードウェアクラスタリングの違いは何ですか？, ソフトウェアクラスタリングとハードウェアクラスタリング：長所と短所"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/ja/software-clustering-vs-hardware-clustering.jpg"
 schemaType: "TechArticle"
 ---
 
 # ソフトウェアクラスタリングとハードウェアクラスタリングの比較 {#software-clustering-vs-hardware-clustering}
+
+![SafeKitのソフトウェアクラスタリングとハードウェアクラスタリングおよびハードウェア負荷分散の比較](/images/ja/software-clustering-vs-hardware-clustering.jpg "w:728")
 
 ## ソフトウェアクラスタリングとハードウェアクラスタリングの違いは何ですか？ {#difference-between-software-clustering-and-hardware-clustering}
 
 ### 概要 {#overview}
 
 この記事では、ソフトウェアクラスタリングとハードウェアクラスタリングの長所と短所を比較します。データレプリケーション、共有ディスク、ロードバランシング、ハードウェアとソフトウェアの前提条件、およびクラスターを構成するために必要なスキルについて説明します。
-
-
-![ソフトウェアクラスタリングとハードウェアクラスタリング](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 以下の比較表では、ハードウェアクラスタリングとソフトウェアクラスタリング製品である SafeKit との違いを詳しく説明します。

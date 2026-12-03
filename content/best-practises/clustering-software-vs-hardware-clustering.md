@@ -6,20 +6,19 @@ category: "best-practises"
 lang: "en"
 topics: "What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
-image: "/images/en/high-availability-architectures-and-best-practices.png"
+image: "/images/en/software-clustering-vs-hardware-clustering.jpg"
 schemaType: "TechArticle"
 ---
 
 # Software clustering vs. hardware clustering {#software-clustering-vs-hardware-clustering}
+
+![SafeKit software clustering compared with hardware clustering and hardware load balancing](/images/en/software-clustering-vs-hardware-clustering.jpg "w:728")
 
 ## What is the difference between software clustering and hardware clustering? {#difference-between-software-clustering-and-hardware-clustering}
 
 ### Overview {#overview}
 
 This article compares the pros and cons of software clustering and hardware clustering. It looks at data replication, shared disks, load balancing, hardware and software prerequisites, and the skills needed to configure the cluster.
-
-
-![Software clustering vs hardware clustering](/images/en/high-availability-architectures-and-best-practices.png "w:400")
 
 
 The comparison table below explains in detail the difference between hardware clustering and SafeKit, a software clustering product.
