@@ -7,20 +7,19 @@ lang: "de"
 topics: "Shared-Nothing-Architektur vs. Shared-Disk-Architektur für Hochverfügbarkeitscluster, Shared-Nothing-Architektur vs. Shared-Disk-Architektur: Vor- und Nachteile"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 54 expressions"
-image: "/images/en/file-replication-vs-shared-disk.png"
+image: "/images/de/shared-nothing-vs-shared-disk-architecture.jpg"
 schemaType: "TechArticle"
 ---
 
 # Shared-Nothing- vs. Shared-Disk-Architektur {#shared-nothing-vs-shared-disk-architecture}
+
+![SafeKit-Shared-Nothing-Architektur mit repliziertem lokalem Speicher im Vergleich zu einem Shared-Disk-Cluster](/images/de/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
 
 ## Shared-Nothing-Architektur vs. Shared-Disk-Architektur für Hochverfügbarkeitscluster {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 
 ### Übersicht {#overview}
 
 Dieser Artikel vergleicht zwei Architekturen für Hochverfügbarkeitscluster: die Shared-Nothing-Architektur und die Shared-Disk-Architektur. Er erläutert deren Vor- und Nachteile. Er behandelt Hardwarebeschränkungen, die Auswirkungen auf die Organisation von Anwendungsdaten, die Wiederherstellungszeit und die Einfachheit der Implementierung.
-
-
-![Shared-Nothing-Architektur vs. Shared-Disk-Architektur](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 Die folgenden Vergleichstabellen zeigen die Unterschiede zwischen einer Shared-Disk-Architektur und SafeKit. Dieses Software-Clustering-Produkt implementiert eine Shared-Nothing-Architektur.

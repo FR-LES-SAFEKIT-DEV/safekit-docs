@@ -6,20 +6,19 @@ category: "best-practises"
 lang: "en"
 topics: "Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
-image: "/images/en/file-replication-vs-shared-disk.png"
+image: "/images/en/shared-nothing-vs-shared-disk-architecture.jpg"
 schemaType: "TechArticle"
 ---
 
 # Shared-nothing vs. shared-disk architecture {#shared-nothing-vs-shared-disk-architecture}
+
+![SafeKit shared-nothing architecture with replicated local storage compared with a shared-disk cluster](/images/en/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
 
 ## Shared nothing architecture vs shared disk architecture for high availability clusters {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 
 ### Overview {#overview}
 
 This article compares two architectures for high availability clusters: the shared nothing architecture and the shared disk architecture. It explains their pros and cons. It covers hardware constraints, the impact on application data organization, recovery time and simplicity of implementation.
-
-
-![Shared nothing architecture vs shared disk architecture](/images/en/file-replication-vs-shared-disk.png "w:200")
 
 
 The comparison tables below detail the differences between a shared disk architecture and SafeKit. This software clustering product implements a shared nothing architecture.
