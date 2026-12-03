@@ -7,11 +7,13 @@ lang: "zh-hans"
 topics: "选择高可用性策略：虚拟机级 HA 与应用级 HA"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 54 expressions"
-image: "/images/en/vm-ha-4.png"
+image: "/images/zh-hans/vm-ha-vs-application-ha.jpg"
 schemaType: "TechArticle"
 ---
 
 # 虚拟机级 HA 与应用级 HA 对比 {#vm-ha-vs-application-ha}
+
+![SafeKit虚拟机级与应用级高可用性对比：复制数据和恢复范围](/images/zh-hans/vm-ha-vs-application-ha.jpg "w:728")
 
 {{%  insert-vm-vs-app-ha-zh-hans  %}}
 

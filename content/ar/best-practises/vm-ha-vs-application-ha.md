@@ -7,11 +7,13 @@ lang: "ar"
 topics: "اختيار استراتيجية التوافر العالي: HA على مستوى الأجهزة الافتراضية مقابل التوافر HA على مستوى التطبيق"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 44 expressions"
-image: "/images/en/vm-ha-4.png"
+image: "/images/ar/vm-ha-vs-application-ha.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA على مستوى VM مقابل HA على مستوى التطبيق {#vm-ha-vs-application-ha}
+
+![مقارنة التوافر العالي للآلة الافتراضية والتطبيق باستخدام SafeKit: البيانات المنسوخة ونطاق الاستعادة](/images/ar/vm-ha-vs-application-ha.jpg "w:728")
 
 {{%  insert-vm-vs-app-ha-ar  %}}
 

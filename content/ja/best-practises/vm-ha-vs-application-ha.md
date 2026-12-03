@@ -7,11 +7,13 @@ lang: "ja"
 topics: "高可用性戦略の選択：VM HA とアプリケーション HA"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/images/en/vm-ha-4.png"
+image: "/images/ja/vm-ha-vs-application-ha.jpg"
 schemaType: "TechArticle"
 ---
 
 # VM HA とアプリケーション HA の比較 {#vm-ha-vs-application-ha}
+
+![SafeKitのVM高可用性とアプリケーション高可用性の比較：複製データと復旧範囲](/images/ja/vm-ha-vs-application-ha.jpg "w:728")
 
 {{%  insert-vm-vs-app-ha-ja  %}}
 
