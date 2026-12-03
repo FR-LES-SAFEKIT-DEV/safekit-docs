@@ -7,7 +7,7 @@ lang: "it"
 topics: "Smart Console: alta disponibilità intuitiva e senza errori su desktop e dispositivi mobili, Indice, Come funziona un cluster mirror SafeKit con la console web?, Come funziona un cluster farm SafeKit con la console web?, Come monitorare più moduli e più cluster tramite la console web?, Come monitorare gli avvisi nella console e gestire le notifiche e-mail?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 41 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ La console web SafeKit sfrutta le funzionalità native del browser per inviare *
 
 Questo meccanismo avvisa immediatamente gli utenti in caso di eventi critici, migliorando la consapevolezza tempestiva dello stato del cluster e riducendo i tempi di risposta.
 
-### Video SafeKit: Console su smartphone (0:54) {#demo-console}
+### Video SafeKit: Console su smartphone (0:42) {#demo-console}
+
+  * 🎬 [Console su smartphone per la gestione del cluster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Come posso configurare gli avvisi e-mail automatici in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit registra automaticamente tutti **i principali eventi del cluster nei log
 
 Combinando gli avvisi PWA in tempo reale con il raggruppamento intelligente delle e-mail, SafeKit offre una strategia di notifica a più livelli per le operazioni mission-critical.
 
-### Video SafeKit: notifiche e-mail in caso di failover (1:04) {#demo-notifications}
+### Video SafeKit: notifiche e-mail in caso di failover (0:56) {#demo-notifications}
+
+  * 🎬 [Notifiche e-mail in caso di failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

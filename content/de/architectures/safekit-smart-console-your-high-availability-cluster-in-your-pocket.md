@@ -7,7 +7,7 @@ lang: "de"
 topics: "Smart Console: intuitive und fehlerfreie Hochverfügbarkeit auf Desktop und Mobilgeräten, Inhaltsverzeichnis, Wie funktioniert ein SafeKit-Mirror-Cluster mit der Webkonsole?, Wie funktioniert ein SafeKit-Farm-Cluster mit der Webkonsole?, Wie kann man mehrere Module und mehrere Cluster über die Webkonsole überwachen?, Wie können Warnmeldungen in der Konsole überwacht und E-Mail-Benachrichtigungen verwaltet werden?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ Die SafeKit-Webkonsole nutzt native Browserfunktionen, um **sofortige Benachrich
 
 Dieser Mechanismus benachrichtigt Benutzer sofort über kritische Ereignisse, wodurch das Bewusstsein für den Cluster-Status verbessert und die Reaktionszeiten verkürzt werden.
 
-### SafeKit-Video: Konsole auf dem Smartphone (0:54) {#demo-console}
+### SafeKit-Video: Konsole auf dem Smartphone (0:42) {#demo-console}
+
+  * 🎬 [Smartphone-Konsole zur Clusterverwaltung](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Wie kann ich in SafeKit automatisierte E-Mail-Benachrichtigungen einrichten? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit protokolliert automatisch alle **wichtigen Cluster-Ereignisse in den Sys
 
 Durch die Kombination von Echtzeit-PWA-Benachrichtigungen mit intelligenter E-Mail-Gruppierung bietet SafeKit eine mehrschichtige Benachrichtigungsstrategie für geschäftskritische Vorgänge.
 
-### SafeKit-Video: E-Mail-Benachrichtigungen bei Failover (1:04) {#demo-notifications}
+### SafeKit-Video: E-Mail-Benachrichtigungen bei Failover (0:56) {#demo-notifications}
+
+  * 🎬 [E-Mail-Benachrichtigungen bei Failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Smart Console : haute disponibilité intuitive et sans erreur sur ordinateur et mobile, Table des matières, Comment un cluster mirror SafeKit fonctionne-t-il avec la console web ?, Comment fonctionne un cluster farm SafeKit avec la console web ?, Comment surveiller plusieurs modules et plusieurs clusters via la console web ?, Comment surveiller les alertes dans la console et gérer les notifications par e-mail ?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 59 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ La console Web SafeKit exploite les capacités natives du navigateur pour émett
 
 Ce mécanisme alerte immédiatement les utilisateurs en cas d’événements critiques, ce qui améliore la connaissance rapide de l’état du cluster et réduit les temps de réponse.
 
-### Vidéo SafeKit : Console sur smartphone (0:54) {#demo-console}
+### Vidéo SafeKit : Console sur smartphone (0:42) {#demo-console}
+
+  * 🎬 [Console sur smartphone pour la gestion du cluster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Comment configurer des alertes e-mail automatiques dans SafeKit ? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit enregistre automatiquement tous **les événements majeurs du cluster da
 
 En combinant les alertes PWA en temps réel avec un regroupement intelligent des e-mails, SafeKit offre une stratégie de notification à plusieurs niveaux pour les opérations critiques.
 
-### Vidéo SafeKit : Notifications par e-mail en cas de basculement (1:04) {#demo-notifications}
+### Vidéo SafeKit : Notifications par e-mail en cas de basculement (0:56) {#demo-notifications}
+
+  * 🎬 [Notifications par e-mail en cas de basculement](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

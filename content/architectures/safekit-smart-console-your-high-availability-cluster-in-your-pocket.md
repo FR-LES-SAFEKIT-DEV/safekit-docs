@@ -6,7 +6,7 @@ category: "architectures"
 lang: "en"
 topics: "Smart Console: intuitive and error-free high availability on desktop and mobile, Table of contents, How does a SafeKit mirror cluster work with the web console?, How does a SafeKit farm cluster work with the web console?, How to monitor multiple modules and multiple clusters via the web console?, How to monitor alerts in the console and manage email notifications?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -142,8 +142,9 @@ The SafeKit web console leverages native browser capabilities to emit **instant 
 
 This mechanism alerts users immediately about critical events, enhancing prompt awareness of cluster status and reducing response times.
 
-### SafeKit Video: Console on Smartphone (0:54) {#demo-console}
+### SafeKit Video: Console on Smartphone (0:42) {#demo-console}
 
+  * 🎬 [Console on Smartphone for Cluster Management](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 ### How can I set up automated email alerts in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
 
@@ -156,8 +157,9 @@ SafeKit automatically logs all **major cluster events into the system logs**, en
 
 By combining real-time PWA alerts with intelligent email grouping, SafeKit provides a multi-layered notification strategy for mission-critical operations.
 
-### SafeKit Video: Email Notifications on Failover (1:04) {#demo-notifications}
+### SafeKit Video: Email Notifications on Failover (0:56) {#demo-notifications}
 
+  * 🎬 [Email Notifications on Failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 {{%  insert-safekit-hub-en  %}}

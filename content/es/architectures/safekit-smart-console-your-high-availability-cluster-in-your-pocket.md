@@ -7,7 +7,7 @@ lang: "es"
 topics: "Smart Console: alta disponibilidad intuitiva y sin errores en ordenadores de sobremesa y dispositivos móviles, Índice, ¿Cómo funciona un clúster mirror SafeKit con la consola web?, ¿Cómo funciona un clúster farm SafeKit con la consola web?, ¿Cómo supervisar varios módulos y varios clústeres a través de la consola web?, ¿Cómo supervisar las alertas en la consola y gestionar las notificaciones por correo electrónico?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ La consola web SafeKit aprovecha las capacidades nativas del navegador para emit
 
 Este mecanismo alerta a los usuarios de inmediato sobre eventos críticos, lo que mejora el conocimiento oportuno del estado del clúster y reduce los tiempos de respuesta.
 
-### Vídeo SafeKit: Consola en el smartphone (0:54) {#demo-console}
+### Vídeo SafeKit: Consola en el smartphone (0:42) {#demo-console}
+
+  * 🎬 [Consola en el smartphone para gestionar el clúster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### ¿Cómo puedo configurar alertas de correo electrónico automáticas en SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit registra automáticamente todos **los eventos importantes del clúster e
 
 Al combinar las alertas PWA en tiempo real con la agrupación inteligente de correos electrónicos, SafeKit proporciona una estrategia de notificación multicapa para operaciones de misión crítica.
 
-### Vídeo SafeKit: Notificaciones por correo electrónico en caso de conmutación por error (1:04) {#demo-notifications}
+### Vídeo SafeKit: Notificaciones por correo electrónico en caso de conmutación por error (0:56) {#demo-notifications}
+
+  * 🎬 [Notificaciones por correo electrónico en caso de conmutación por error](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

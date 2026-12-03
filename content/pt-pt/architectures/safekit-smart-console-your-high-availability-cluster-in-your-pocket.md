@@ -7,7 +7,7 @@ lang: "pt-pt"
 topics: "Smart Console: alta disponibilidade intuitiva e sem erros em computadores e dispositivos móveis, Índice, Como funciona um cluster mirror SafeKit com a consola web?, Como funciona um cluster farm SafeKit com a consola web?, Como monitorizar vários módulos e vários clusters através da consola web?, Como monitorizar os alertas na consola e gerir as notificações por e-mail?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ A consola web SafeKit utiliza as capacidades nativas do navegador para emitir **
 
 Este mecanismo alerta os utilizadores imediatamente sobre eventos críticos, melhorando a perceção imediata do estado do cluster e reduzindo os tempos de resposta.
 
-### Vídeo SafeKit: Consola no Smartphone (0:54) {#demo-console}
+### Vídeo SafeKit: Consola no Smartphone (0:42) {#demo-console}
+
+  * 🎬 [Consola no smartphone para gestão do cluster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Como posso configurar alertas de e-mail automáticos no SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit regista automaticamente todos **os principais eventos do cluster nos reg
 
 Ao combinar alertas PWA em tempo real com agrupamento inteligente de e-mails, SafeKit oferece uma estratégia de notificação em várias camadas para operações de missão crítica.
 
-### Vídeo SafeKit: Notificações por e-mail em caso de failover (1:04) {#demo-notifications}
+### Vídeo SafeKit: Notificações por e-mail em caso de failover (0:56) {#demo-notifications}
+
+  * 🎬 [Notificações por e-mail em caso de failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

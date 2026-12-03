@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Smart Console: alta disponibilidade intuitiva e sem erros em computadores e dispositivos móveis, Índice, Como funciona um cluster mirror SafeKit com o console da web?, Como funciona um cluster farm SafeKit com o console da web?, Como monitorar vários módulos e vários clusters através do console da web?, Como monitorar alertas no console e gerenciar notificações por e-mail?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ O console web SafeKit aproveita os recursos nativos do navegador para emitir **n
 
 Este mecanismo alerta os usuários imediatamente sobre eventos críticos, aumentando a conscientização rápida sobre o status do cluster e reduzindo os tempos de resposta.
 
-### Vídeo SafeKit: Console no Smartphone (0:54) {#demo-console}
+### Vídeo SafeKit: Console no Smartphone (0:42) {#demo-console}
+
+  * 🎬 [Console no smartphone para gerenciamento do cluster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Como posso configurar alertas de e-mail automáticos no SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit registra automaticamente todos **os principais eventos do cluster nos lo
 
 Ao combinar alertas PWA em tempo real com o agrupamento inteligente de e-mails, SafeKit oferece uma estratégia de notificação em várias camadas para operações de missão crítica.
 
-### Vídeo SafeKit: Notificações por e-mail em caso de failover (1:04) {#demo-notifications}
+### Vídeo SafeKit: Notificações por e-mail em caso de failover (0:56) {#demo-notifications}
+
+  * 🎬 [Notificações por e-mail em caso de failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

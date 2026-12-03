@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "Smart Console：在台式机和移动设备上实现直观且无差错的高可用性, 目录, SafeKit mirror 集群如何与 Web 控制台配合使用？, SafeKit farm 集群如何与 Web 控制台配合使用？, 如何通过 Web 控制台监控多个模块和多个集群？, 如何在控制台中监控警报并管理电子邮件通知？"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ SafeKit Web 控制台利用原生浏览器功能，在模块状态发生变化�
 
 此机制可立即向用户发出关键事件警报，从而提高对集群状态的即时感知并缩短响应时间。
 
-### SafeKit 视频：智能手机上的控制台 (0:54) {#demo-console}
+### SafeKit 视频：智能手机上的控制台 (0:42) {#demo-console}
+
+  * 🎬 [用于集群管理的智能手机控制台](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### 如何在 SafeKit 中设置自动电子邮件警报？ {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit 自动将所有**主要集群事件记录到系统日志中**，从而�
 
 SafeKit 将实时 PWA 警报与智能电子邮件分组相结合，为关键任务操作提供多层通知策略。
 
-### SafeKit 视频：故障转移时的电子邮件通知 (1:04) {#demo-notifications}
+### SafeKit 视频：故障转移时的电子邮件通知 (0:56) {#demo-notifications}
+
+  * 🎬 [故障转移时的电子邮件通知](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

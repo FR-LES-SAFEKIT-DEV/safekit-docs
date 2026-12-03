@@ -7,7 +7,7 @@ lang: "ko"
 topics: "Smart Console: 데스크톱 및 모바일에서 직관적이고 오류 없는 고가용성 제공, 목차, SafeKit mirror 클러스터가 웹 콘솔과 어떻게 연동되나요?, SafeKit farm 클러스터가 웹 콘솔과 어떻게 연동되나요?, 웹 콘솔을 통해 여러 모듈과 여러 클러스터를 모니터링하는 방법은 무엇인가요?, 콘솔에서 경고를 모니터링하고 이메일 알림을 관리하는 방법"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ SafeKit 웹 콘솔은 기본 브라우저 기능을 활용하여 모듈 상태�
 
 이 메커니즘은 중요한 이벤트 발생 시 사용자에게 즉시 알림으로써 클러스터 상태에 대한 신속한 인식을 높이고 응답 시간을 단축합니다.
 
-### SafeKit 동영상: 스마트폰 콘솔 (0:54) {#demo-console}
+### SafeKit 동영상: 스마트폰 콘솔 (0:42) {#demo-console}
+
+  * 🎬 [클러스터 관리를 위한 스마트폰 콘솔](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### SafeKit에서 자동 이메일 알림을 설정하려면 어떻게 해야 하나요? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit은 모든 **주요 클러스터 이벤트를 시스템 로그에** 자�
 
 SafeKit은 실시간 PWA 알림과 지능형 이메일 그룹화를 결합하여 미션 크리티컬 운영을 위한 다계층 알림 전략을 제공합니다.
 
-### SafeKit 동영상: 장애 조치 시 이메일 알림 (1:04) {#demo-notifications}
+### SafeKit 동영상: 장애 조치 시 이메일 알림 (0:56) {#demo-notifications}
+
+  * 🎬 [장애 조치 시 이메일 알림](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

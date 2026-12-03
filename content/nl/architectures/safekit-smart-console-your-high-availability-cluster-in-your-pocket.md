@@ -7,7 +7,7 @@ lang: "nl"
 topics: "Smart Console: intuïtieve en foutloze hoge beschikbaarheid op desktop en mobiel, Inhoudsopgave, Hoe werkt een SafeKit mirror-cluster met de webconsole?, Hoe werkt een SafeKit farm-cluster met de webconsole?, Hoe kan ik meerdere modules en clusters via de webconsole monitoren?, Hoe kunt u waarschuwingen in de console controleren en e-mailmeldingen beheren?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ De SafeKit-webconsole maakt gebruik van de mogelijkheden van de browser om **dir
 
 Dit mechanisme waarschuwt gebruikers onmiddellijk voor kritieke gebeurtenissen, waardoor ze sneller op de hoogte zijn van de clusterstatus en de reactietijden worden verkort.
 
-### SafeKit-video: Console op smartphone (0:54) {#demo-console}
+### SafeKit-video: Console op smartphone (0:42) {#demo-console}
+
+  * 🎬 [Smartphoneconsole voor clusterbeheer](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### Hoe kan ik geautomatiseerde e-mailwaarschuwingen instellen in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit logt automatisch alle **belangrijke clustergebeurtenissen in de systeeml
 
 Door realtime PWA-waarschuwingen te combineren met intelligente e-mailgroepering, biedt SafeKit een gelaagde meldingsstrategie voor bedrijfskritieke processen.
 
-### SafeKit-video: E-mailmeldingen bij failover (1:04) {#demo-notifications}
+### SafeKit-video: E-mailmeldingen bij failover (0:56) {#demo-notifications}
+
+  * 🎬 [E-mailmeldingen bij failover](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

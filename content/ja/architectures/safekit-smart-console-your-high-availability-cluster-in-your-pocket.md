@@ -7,7 +7,7 @@ lang: "ja"
 topics: "Smart Console：デスクトップとモバイルで直感的かつエラーのない高可用性を実現, 目次, SafeKit mirror クラスターはウェブコンソールとどのように連携しますか？, SafeKit farm クラスターは、ウェブコンソールとどのように連携しますか？, Web コンソールで複数のモジュールと複数のクラスターを監視するにはどうすればよいですか？, コンソールでアラートを監視し、メール通知を管理する方法"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ SafeKit ウェブコンソールは、ネイティブブラウザの機能を活
 
 このメカニズムは、重要なイベントについてユーザーに即座に警告し、クラスターの状態を迅速に認識させ、対応時間を短縮します。
 
-### SafeKit ビデオ：スマートフォンでのコンソール操作 (0:54) {#demo-console}
+### SafeKit ビデオ：スマートフォンでのコンソール操作 (0:42) {#demo-console}
+
+  * 🎬 [クラスター管理用スマートフォンコンソール](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### SafeKit で自動メールアラートを設定するにはどうすればよいですか？ {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ SafeKit は、すべての**主要なクラスターイベントをシステム�
 
 SafeKit は、リアルタイムの PWA アラートとインテリジェントなメールグループ化を組み合わせることで、ミッションクリティカルな運用に対応する多層的な通知戦略を提供します。
 
-### SafeKit ビデオ：フェイルオーバー時のメール通知 (1:04) {#demo-notifications}
+### SafeKit ビデオ：フェイルオーバー時のメール通知 (0:56) {#demo-notifications}
+
+  * 🎬 [フェイルオーバー時のメール通知](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 

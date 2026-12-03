@@ -7,7 +7,7 @@ lang: "ar"
 topics: "Smart Console: سهولة الاستخدام وتوافر عالٍ خالٍ من الأخطاء على أجهزة الكمبيوتر المكتبية والهواتف المحمولة, جدول المحتويات, كيف تعمل مجموعة mirror SafeKit مع وحدة التحكم بالويب؟, كيف تعمل مجموعة SafeKit farm مع وحدة التحكم بالويب؟, كيفية مراقبة وحدات نمطية متعددة ومجموعات متعددة عبر وحدة التحكم على الويب؟, كيفية مراقبة التنبيهات في وحدة التحكم وإدارة إشعارات البريد الإلكتروني؟"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-mirror-cluster-config.png"
+image: "/images/en/safekit-hyperv-console-4.jpg"
 schemaType: "TechArticle"
 ---
 
@@ -143,7 +143,9 @@ schemaType: "TechArticle"
 
 تُنبّه هذه الآلية المستخدمين فورًا بالأحداث الهامة، مما يعزز الوعي الفوري بحالة المجموعة ويقلل من أوقات الاستجابة.
 
-### فيديو SafeKit: وحدة التحكم على الهاتف الذكي (0:54) {#demo-console}
+### فيديو SafeKit: وحدة التحكم على الهاتف الذكي (0:42) {#demo-console}
+
+  * 🎬 [وحدة التحكم على الهاتف الذكي لإدارة العنقود](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
 
 
 ### كيف يمكنني إعداد تنبيهات البريد الإلكتروني التلقائية في SafeKit؟ {#how-can-i-set-up-automated-email-alerts-in-safekit}
@@ -157,7 +159,9 @@ schemaType: "TechArticle"
 
 من خلال الجمع بين تنبيهات PWA في الوقت الفعلي وتجميع رسائل البريد الإلكتروني الذكي، يوفر SafeKit استراتيجية إشعارات متعددة الطبقات للعمليات بالغة الأهمية.
 
-### فيديو SafeKit: إشعارات البريد الإلكتروني عند تجاوز الفشل (1:04) {#demo-notifications}
+### فيديو SafeKit: إشعارات البريد الإلكتروني عند تجاوز الفشل (0:56) {#demo-notifications}
+
+  * 🎬 [إشعارات البريد الإلكتروني عند تجاوز الفشل](https://www.youtube.com/watch?v=arSUU45_AJs&t=0s) (0:56)
 
 
 
