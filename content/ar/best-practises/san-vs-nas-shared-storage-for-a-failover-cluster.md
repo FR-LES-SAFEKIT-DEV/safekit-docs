@@ -7,11 +7,13 @@ lang: "ar"
 topics: "التخزين المشترك من نوع SAN أو NAS: أيهما أبسط لمجموعة تجاوز الفشل؟"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 44 expressions"
-image: "/images/en/raw-disk-shared-storage.png"
+image: "/images/ar/san-vs-nas-failover-cluster.jpg"
 schemaType: "TechArticle"
 ---
 
 # SAN مقابل NAS لمجموعة تجاوز الفشل {#san-vs-nas-for-a-failover-cluster}
+
+![مقارنة تخزين SAN وNAS المشترك مع النسخ المتطابق لـ SafeKit في عنقود تجاوز الفشل](/images/ar/san-vs-nas-failover-cluster.jpg "w:512")
 
 ## التخزين المشترك من نوع SAN أو NAS: أيهما أبسط لمجموعة تجاوز الفشل؟ {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 
