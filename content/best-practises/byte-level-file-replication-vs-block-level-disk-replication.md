@@ -6,20 +6,19 @@ category: "best-practises"
 lang: "en"
 topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
-image: "/images/en/file-replication-vs-disk-replication.png"
+image: "/images/en/file-replication-vs-disk-replication.jpg"
 schemaType: "TechArticle"
 ---
 
 # File replication vs. disk replication for HA {#file-replication-vs-disk-replication-for-ha}
+
+![Byte-level file replication with SafeKit compared with block-level disk replication](/images/en/file-replication-vs-disk-replication.jpg "w:728")
 
 ## Byte-level file replication vs block-level disk replication in a high availability cluster {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 
 ### Overview {#overview}
 
 This article compares the pros and cons of byte-level file replication and block-level disk replication in a high availability cluster. It looks at four criteria: the volume of replicated data, the impact on application data organization, the recovery time and the simplicity of implementation.
-
-
-![Byte-level file replication vs block-level disk replication](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 The comparison table below explains in detail the byte-level file replication implemented by SafeKit. SafeKit is a high availability software product.

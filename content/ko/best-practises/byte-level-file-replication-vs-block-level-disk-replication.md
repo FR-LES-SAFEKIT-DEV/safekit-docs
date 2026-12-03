@@ -7,20 +7,19 @@ lang: "ko"
 topics: "고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교, 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
-image: "/images/en/file-replication-vs-disk-replication.png"
+image: "/images/ko/file-replication-vs-disk-replication.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
+
+![바이트 수준 파일 복제 vs 블록 수준 디스크 복제](/images/ko/file-replication-vs-disk-replication.jpg "w:728")
 
 ## 고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교 {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 
 ### 개요 {#overview}
 
 이 글에서는 고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점을 비교합니다. 복제 데이터의 양, 애플리케이션 데이터 구성에 미치는 영향, 복구 시간, 구현의 단순성이라는 네 가지 기준을 살펴봅니다.
-
-
-![바이트 수준 파일 복제 vs 블록 수준 디스크 복제](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 아래 비교표는 SafeKit에서 구현한 바이트 수준 파일 복제에 대해 자세히 설명합니다. SafeKit은 고가용성 소프트웨어 제품입니다.

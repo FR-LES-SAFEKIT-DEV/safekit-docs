@@ -7,20 +7,19 @@ lang: "ja"
 topics: "高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較, バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの長所と短所"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
-image: "/images/en/file-replication-vs-disk-replication.png"
+image: "/images/ja/file-replication-vs-disk-replication.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA のファイルレプリケーションとディスクレプリケーションの比較 {#file-replication-vs-disk-replication-for-ha}
+
+![バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーション](/images/ja/file-replication-vs-disk-replication.jpg "w:728")
 
 ## 高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較 {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 
 ### 概要 {#overview}
 
 この記事では高可用性クラスターにおけるバイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの長所と短所を比較します。レプリケートされるデータの量、アプリケーションデータの構成への影響、リカバリ時間、および実装の簡素さという 4 つの基準について検討します。
-
-
-![バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーション](/images/en/file-replication-vs-disk-replication.png "w:200")
 
 
 以下の比較表では、SafeKit によって実装されるバイトレベルのファイルレプリケーションについて詳しく説明します。SafeKit は高可用性ソフトウェア製品です。
