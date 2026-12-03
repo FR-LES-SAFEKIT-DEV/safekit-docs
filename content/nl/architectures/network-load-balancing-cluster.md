@@ -7,14 +7,14 @@ lang: "nl"
 topics: "SafeKit-Farm-cluster: softwarematige taakverdeling en automatische failover, Hoe werkt het SafeKit-Farm-cluster voor uw kritieke applicaties?, Vergelijking: SafeKit-Farm-cluster en hardware-loadbalancers, Videogids: een SafeKit-Farm-cluster configureren, Hoe implementeert SafeKit netwerktaakverdeling voor uw kritieke applicaties?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-windows-or-linux-app-1024.jpg"
+image: "/images/nl/safekit-farm-windows-or-linux-app-1024.jpg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit farm-cluster: netwerk-load balancing en failover {#safekit-farm-cluster-network-load-balancing-and-failover}
 
 
-{{%  insert-safekit-solution-farm-2-nl app="" guide="/nl/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-nl app="" guide="/nl/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/nl/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
 
 {{%  insert-safekit-hub-nl  %}}
 
