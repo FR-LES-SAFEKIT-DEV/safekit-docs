@@ -6,11 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA cluster vs. fault-tolerant system {#ha-cluster-vs-fault-tolerant-system}
+
+![SafeKit high availability cluster compared with a fault-tolerant system: application restart versus uninterrupted hardware failover](/images/en/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## What is the difference between high availability and fault tolerance? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

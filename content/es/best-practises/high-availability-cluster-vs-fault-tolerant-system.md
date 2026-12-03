@@ -7,11 +7,13 @@ lang: "es"
 topics: "¿Cuál es la diferencia entre alta disponibilidad y tolerancia a fallos?, Ventajas y desventajas de la alta disponibilidad y la tolerancia a fallos"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/es/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # Clúster HA vs. sistema tolerante a fallos {#ha-cluster-vs-fault-tolerant-system}
+
+![Clúster de alta disponibilidad SafeKit frente a un sistema tolerante a fallos: reinicio de la aplicación o conmutación de hardware sin interrupción](/images/es/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## ¿Cuál es la diferencia entre alta disponibilidad y tolerancia a fallos? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

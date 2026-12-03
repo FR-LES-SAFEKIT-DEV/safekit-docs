@@ -7,11 +7,13 @@ lang: "fr"
 topics: "Quelle est la différence entre la haute disponibilité et la tolérance aux pannes ?, Avantages et inconvénients de la haute disponibilité et de la tolérance aux pannes"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 59 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/fr/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # Cluster HA ou système tolérant aux pannes {#ha-cluster-vs-fault-tolerant-system}
+
+![Cluster de haute disponibilité SafeKit comparé à un système tolérant aux pannes : redémarrage applicatif ou basculement matériel sans interruption](/images/fr/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## Quelle est la différence entre la haute disponibilité et la tolérance aux pannes ? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

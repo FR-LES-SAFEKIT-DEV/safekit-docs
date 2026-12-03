@@ -7,11 +7,13 @@ lang: "de"
 topics: "Was ist der Unterschied zwischen Hochverfügbarkeit und Fehlertoleranz?, Vor- und Nachteile von Hochverfügbarkeit und Fehlertoleranz"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/de/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA-Cluster vs. fehlertolerantes System {#ha-cluster-vs-fault-tolerant-system}
+
+![SafeKit-Hochverfügbarkeitscluster im Vergleich zu einem fehlertoleranten System: Anwendungsneustart versus unterbrechungsfreies Hardware-Failover](/images/de/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## Was ist der Unterschied zwischen Hochverfügbarkeit und Fehlertoleranz? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

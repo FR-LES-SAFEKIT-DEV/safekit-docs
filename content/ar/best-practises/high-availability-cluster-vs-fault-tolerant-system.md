@@ -7,11 +7,13 @@ lang: "ar"
 topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ar/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}
+
+![مقارنة مجموعة التوافر العالي SafeKit بنظام متسامح مع الأعطال: إعادة تشغيل التطبيق مقابل تجاوز فشل الأجهزة دون انقطاع](/images/ar/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## ما الفرق بين التوافر العالي وتحمل الأخطاء؟ {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

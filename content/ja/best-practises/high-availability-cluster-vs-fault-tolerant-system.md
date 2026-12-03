@@ -7,11 +7,13 @@ lang: "ja"
 topics: "高可用性とフォールトトレランスの違いは何ですか？, 高可用性とフォールトトレランスの長所と短所"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/ja/high-availability-cluster-vs-fault-tolerant-system.jpg"
 schemaType: "TechArticle"
 ---
 
 # HA クラスターとフォールトトレラントシステムの比較 {#ha-cluster-vs-fault-tolerant-system}
+
+![SafeKit高可用性クラスターとフォールトトレラントシステムの比較：アプリケーションの再起動とハードウェア障害時の無停止切り替え](/images/ja/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
 
 ## 高可用性とフォールトトレランスの違いは何ですか？ {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 
