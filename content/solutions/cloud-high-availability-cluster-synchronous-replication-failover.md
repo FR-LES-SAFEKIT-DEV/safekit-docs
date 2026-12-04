@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "Shared-nothing high availability for the cloud: no shared disk and no data loss, How does the SafeKit mirror cluster work for the cloud?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native cloud HA/DR solutions, Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a shared-nothing high availability cluster for the cloud?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/images/en/safekit-cloud-app-1024.jpg"
+image: "/images/en/safekit-cloud-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Cloud high availability with zero data loss {#cloud-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-cloud-en app="Cloud" guide="/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/" img="/images/en/safekit-cloud-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-cloud-en app="Cloud" guide="/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/" img="/images/en/safekit-cloud-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

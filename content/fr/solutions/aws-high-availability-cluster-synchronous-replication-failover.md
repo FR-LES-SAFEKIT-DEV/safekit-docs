@@ -7,14 +7,14 @@ lang: "fr"
 topics: "Haute disponibilité sans partage pour AWS : sans disque partagé et sans perte de données, Comment fonctionne le cluster mirror SafeKit pour AWS ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et les solutions HA/DR natives du cloud, Guide vidéo : configurer un cluster HA mirror SafeKit, FAQ : comment SafeKit met-il en œuvre un cluster de haute disponibilité sans partage pour AWS ?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/fr/safekit-aws-app-1024.jpg"
+image: "/images/fr/safekit-aws-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Haute disponibilité AWS sans perte de données {#aws-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-cloud-fr app="AWS" guide="/fr/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover/" img="/images/fr/safekit-aws-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-cloud-fr app="AWS" guide="/fr/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover/" img="/images/fr/safekit-aws-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-fr  %}}
 

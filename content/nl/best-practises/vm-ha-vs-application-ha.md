@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Uw strategie voor hoge beschikbaarheid kiezen: VM-HA versus applicatie-HA"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/images/nl/vm-ha-vs-application-ha.jpg"
+image: "/images/nl/vm-ha-vs-application-ha.svg"
 schemaType: "TechArticle"
 ---
 
 # VM-HA versus applicatie-HA {#vm-ha-vs-application-ha}
 
-![SafeKit-hoge beschikbaarheid voor VM’s vergeleken met applicaties: gerepliceerde gegevens en herstelbereik](/images/nl/vm-ha-vs-application-ha.jpg "w:728")
+![SafeKit-hoge beschikbaarheid voor VM’s vergeleken met applicaties: gerepliceerde gegevens en herstelbereik](/images/nl/vm-ha-vs-application-ha.svg "w:728")
 
 {{%  insert-vm-vs-app-ha-nl  %}}
 

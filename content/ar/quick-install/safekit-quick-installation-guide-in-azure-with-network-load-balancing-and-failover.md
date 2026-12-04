@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Azure عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Azure, تثبيت حل SafeKit/Azure على نظامي التشغيل Windows و Linux (farm.safe), تهيئة حل SafeKit/Azure خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-solution, installation-of-the-safekit--azure-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--azure-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-azure-app-1024-install.jpg"
+image: "/images/ar/safekit-farm-azure-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe)](/images/ar/safekit-farm-azure-app-1024-install.jpg "w:512")
+![تثبيت SafeKit لموازنة الحمل لـ Azure (farm.safe)](/images/ar/safekit-farm-azure-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Azure" mod="farm"  %}}

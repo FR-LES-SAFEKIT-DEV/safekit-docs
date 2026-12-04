@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Cloud عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit / Cloud mirror, تثبيت حل mirror SafeKit / Cloud على نظامي التشغيل Windows و Linux (mirror.safe), إعداد حل mirror SafeKit / Cloud خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-cloud-app-1024-install.jpg"
+image: "/images/ar/safekit-cloud-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
 
-![تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe)](/images/ar/safekit-cloud-app-1024-install.jpg "w:512")
+![تثبيت SafeKit للتوافر العالي في السحابة (mirror.safe)](/images/ar/safekit-cloud-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Cloud" mod="mirror"  %}}

@@ -7,13 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per GCP, Limitazioni SafeKit High Availability, Panoramica della soluzione mirror SafeKit/GCP, Installazione della soluzione mirror SafeKit/GCP su Windows e Linux (mirror.safe), Configurazione passo-passo della soluzione mirror SafeKit/GCP, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-mirror-solution, installation-of-the-safekit--gcp-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--gcp-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-gcp-app-1024-install.jpg"
+image: "/images/it/safekit-gcp-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Google Cloud (mirror.safe) {#install-safekit-for-google-cloud-high-availability-mirrorsafe}
 
-![Installa SafeKit per l’alta disponibilità di Google Cloud (mirror.safe)](/images/it/safekit-gcp-app-1024-install.jpg "w:512")
+![Installa SafeKit per l’alta disponibilità di Google Cloud (mirror.safe)](/images/it/safekit-gcp-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="GCP" mod="mirror"  %}}

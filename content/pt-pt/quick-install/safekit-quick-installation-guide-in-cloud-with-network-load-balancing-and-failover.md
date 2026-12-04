@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Cloud, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit / Cloud, Instalação da solução SafeKit / Cloud no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit / Cloud, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-pt/safekit-farm-cloud-app-1024-install.jpg"
+image: "/images/pt-pt/safekit-farm-cloud-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceamento de carga na cloud (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceamento de carga na cloud (farm.safe)](/images/pt-pt/safekit-farm-cloud-app-1024-install.jpg "w:512")
+![Instalar SafeKit: balanceamento de carga na cloud (farm.safe)](/images/pt-pt/safekit-farm-cloud-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-pt app="Cloud" mod="farm"  %}}

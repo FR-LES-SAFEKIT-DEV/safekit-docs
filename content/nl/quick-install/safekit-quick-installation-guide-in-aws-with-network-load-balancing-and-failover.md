@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor AWS, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/AWS-oplossing, Installatie van de SafeKit/AWS-oplossing op Windows en Linux (farm.safe), Stapsgewijze configuratie van de SafeKit/AWS-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-aws-app-1024-install.jpg"
+image: "/images/nl/safekit-farm-aws-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # AWS: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![AWS: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-aws-app-1024-install.jpg "w:512")
+![AWS: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-aws-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="AWS" mod="farm"  %}}

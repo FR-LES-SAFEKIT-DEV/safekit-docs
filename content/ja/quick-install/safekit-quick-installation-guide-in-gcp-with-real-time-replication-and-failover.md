@@ -7,13 +7,13 @@ lang: "ja"
 topics: "GCP の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/GCP mirror ソリューションの概要, Windows および Linux への SafeKit/GCP mirror ソリューションのインストール (mirror.safe), SafeKit/GCP mirror ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-mirror-solution, installation-of-the-safekit--gcp-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--gcp-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-gcp-app-1024-install.jpg"
+image: "/images/ja/safekit-gcp-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Google Cloud の高可用性（mirror.safe） {#install-safekit-for-google-cloud-high-availability-mirrorsafe}
 
-![SafeKit のインストール：Google Cloud の高可用性（mirror.safe）](/images/ja/safekit-gcp-app-1024-install.jpg "w:512")
+![SafeKit のインストール：Google Cloud の高可用性（mirror.safe）](/images/ja/safekit-gcp-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="GCP" mod="mirror"  %}}

@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title description" lang="nl" xml:lang="nl">
+  <title id="title">SAN of NAS voor een failovercluster</title>
+  <desc id="description">SAN en iSCSI delen blokopslag; SMB en NFS delen bestandsopslag. Gelijktijdige toegang door twee actieve knooppunten kan respectievelijk het bestandssysteem of de applicatiegegevens beschadigen. SafeKit repliceert afzonderlijke lokale schijven in realtime zonder beschadiging van gedeelde opslag.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; text-anchor: middle; }
+      .title { font-size: 34px; font-weight: 700; }
+      .head { font-size: 30px; font-weight: 700; fill: white; }
+      .label { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 20px; }
+      .wire { fill: none; stroke: #0876d4; stroke-width: 4; }
+    </style>
+    <g id="server">
+      <rect width="115" height="140" rx="10" fill="#134d86" stroke="#082d60" stroke-width="3" />
+      <path d="M17 25h81M17 45h81M17 65h81" stroke="#91c9f4" stroke-width="7" stroke-linecap="round" />
+      <circle cx="92" cy="117" r="6" fill="#20a8e8" />
+    </g>
+    <g id="disk">
+      <path d="M0 16v95c0 20 100 20 100 0V16" fill="#134d86" stroke="#082d60" stroke-width="3" />
+      <ellipse cx="50" cy="16" rx="50" ry="16" fill="#77b8ef" stroke="#082d60" stroke-width="3" />
+      <path d="M0 48c0 20 100 20 100 0M0 80c0 20 100 20 100 0" fill="none" stroke="#77b8ef" stroke-width="4" />
+    </g>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
+  </defs>
+  <rect width="1440" height="1050" fill="white" />
+  <text x="720" y="58" class="title"><tspan x="720" dy="0">SAN of NAS voor een failovercluster</tspan></text>
+  <rect x="20" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <rect x="495" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <rect x="970" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <path d="M35 112h420v90H35zM510 112h420v90H510zM985 112h420v90H985z" fill="#19538f" />
+  <text x="245" y="170" class="head">SAN / iSCSI</text>
+  <text x="720" y="170" class="head">NAS SMB / NFS</text>
+  <text x="1195" y="170" class="head">SafeKit</text>
+  <g class="label">
+    <text x="130" y="260"><tspan x="130" dy="0">Cluster-</tspan><tspan x="130" dy="1.25em">knooppunt 1</tspan></text><text x="360" y="260"><tspan x="360" dy="0">Cluster-</tspan><tspan x="360" dy="1.25em">knooppunt 2</tspan></text>
+    <text x="605" y="260"><tspan x="605" dy="0">Cluster-</tspan><tspan x="605" dy="1.25em">knooppunt 1</tspan></text><text x="835" y="260"><tspan x="835" dy="0">Cluster-</tspan><tspan x="835" dy="1.25em">knooppunt 2</tspan></text>
+    <text x="1080" y="260"><tspan x="1080" dy="0">Cluster-</tspan><tspan x="1080" dy="1.25em">knooppunt 1</tspan></text><text x="1310" y="260"><tspan x="1310" dy="0">Cluster-</tspan><tspan x="1310" dy="1.25em">knooppunt 2</tspan></text>
+  </g>
+  <use href="#server" x="72" y="330" /><use href="#server" x="302" y="330" />
+  <use href="#server" x="547" y="330" /><use href="#server" x="777" y="330" />
+  <use href="#server" x="1022" y="330" /><use href="#server" x="1252" y="330" />
+  <path d="M130 470v70h230v-70M245 540v65M605 470v70h230v-70M720 540v65M1080 470v135M1310 470v135" class="wire" />
+  <use href="#disk" x="195" y="605" />
+  <rect x="605" y="620" width="230" height="100" rx="10" fill="#134d86" stroke="#082d60" stroke-width="3" />
+  <path d="M625 640h28v60h-28zM672 640h28v60h-28zM719 640h28v60h-28zM766 640h28v60h-28z" fill="#77b8ef" />
+  <use href="#disk" x="1030" y="605" /><use href="#disk" x="1260" y="605" />
+  <path d="M1140 665h105" class="wire" marker-end="url(#arrow)" />
+  <text x="1195" y="545" class="detail"><tspan x="1195" dy="0">Realtime-</tspan><tspan x="1195" dy="1.25em">replicatie</tspan></text>
+  <text x="245" y="780" class="label"><tspan x="245" dy="0">Gedeelde blokopslag</tspan></text>
+  <text x="720" y="780" class="label"><tspan x="720" dy="0">Gedeelde bestandsopslag</tspan></text>
+  <text x="1080" y="780" class="detail"><tspan x="1080" dy="0">Lokale schijf 1</tspan></text>
+  <text x="1310" y="780" class="detail"><tspan x="1310" dy="0">Lokale schijf 2</tspan></text>
+  <rect x="35" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+  <rect x="510" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+  <rect x="985" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+  <text x="245" y="875" class="label"><tspan x="245" dy="0">2 actieve knooppunten</tspan></text>
+  <text x="720" y="875" class="label"><tspan x="720" dy="0">2 actieve knooppunten</tspan></text>
+  <text x="1195" y="875" class="label"><tspan x="1195" dy="0">2 actieve knooppunten</tspan></text>
+  <text x="245" y="925" class="label" style="fill:#c32b34"><tspan x="245" dy="0">Beschadiging van</tspan><tspan x="245" dy="1.25em">het bestandssysteem</tspan></text>
+  <text x="720" y="925" class="label" style="fill:#bc5900"><tspan x="720" dy="0">Beschadiging van</tspan><tspan x="720" dy="1.25em">applicatiegegevens</tspan></text>
+  <text x="1195" y="925" class="label" style="fill:#16834a"><tspan x="1195" dy="0">Geen beschadiging</tspan><tspan x="1195" dy="1.25em">van gedeelde opslag</tspan></text>
+</svg>

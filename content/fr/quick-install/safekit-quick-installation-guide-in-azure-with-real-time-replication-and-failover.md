@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Azure, Limitations de la haute disponibilité SafeKit, Présentation de la solution mirror SafeKit/Azure, Installation de la solution mirror SafeKit/Azure sous Windows et Linux (mirror.safe), Configuration pas à pas de la solution mirror SafeKit/Azure, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-mirror-solution, installation-of-the-safekit--azure-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--azure-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-azure-app-1024-install.jpg"
+image: "/images/fr/safekit-azure-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité Azure (mirror.safe) {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![Installer SafeKit pour la haute disponibilité Azure (mirror.safe)](/images/fr/safekit-azure-app-1024-install.jpg "w:512")
+![Installer SafeKit pour la haute disponibilité Azure (mirror.safe)](/images/fr/safekit-azure-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="Azure" mod="mirror"  %}}

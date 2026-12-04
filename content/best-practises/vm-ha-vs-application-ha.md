@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "Choosing Your High Availability Strategy: VM HA vs. Application HA"
 hashpart: "safekit-ha-redundancy-choices"
-image: "/images/en/vm-ha-vs-application-ha.jpg"
+image: "/images/en/vm-ha-vs-application-ha.svg"
 schemaType: "TechArticle"
 ---
 
 # VM HA vs. application HA {#vm-ha-vs-application-ha}
 
-![SafeKit VM high availability compared with application high availability: replicated data and recovery scope](/images/en/vm-ha-vs-application-ha.jpg "w:728")
+![SafeKit VM high availability compared with application high availability: replicated data and recovery scope](/images/en/vm-ha-vs-application-ha.svg "w:728")
 
 {{%  insert-vm-vs-app-ha-en  %}}
 

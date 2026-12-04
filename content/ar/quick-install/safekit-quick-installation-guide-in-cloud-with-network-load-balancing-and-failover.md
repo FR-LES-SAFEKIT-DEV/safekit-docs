@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Cloud عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit / Cloud, تثبيت حل SafeKit / Cloud على نظامي التشغيل Windows و Linux (farm.safe), تهيئة حل SafeKit / Cloud خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-cloud-app-1024-install.jpg"
+image: "/images/ar/safekit-farm-cloud-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل في السحابة (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل في السحابة (farm.safe)](/images/ar/safekit-farm-cloud-app-1024-install.jpg "w:512")
+![تثبيت SafeKit لموازنة الحمل في السحابة (farm.safe)](/images/ar/safekit-farm-cloud-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Cloud" mod="farm"  %}}

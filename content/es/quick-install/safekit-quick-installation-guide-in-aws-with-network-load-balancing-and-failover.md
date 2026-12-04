@@ -7,13 +7,13 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para AWS, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/AWS, Instalación de la solución SafeKit/AWS en Windows y Linux (farm.safe), Configuración paso a paso de la solución SafeKit/AWS, Demostración de la solución farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-farm-aws-app-1024-install.jpg"
+image: "/images/es/safekit-farm-aws-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceo de carga de AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceo de carga de AWS (farm.safe)](/images/es/safekit-farm-aws-app-1024-install.jpg "w:512")
+![Instalar SafeKit: balanceo de carga de AWS (farm.safe)](/images/es/safekit-farm-aws-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="AWS" mod="farm"  %}}

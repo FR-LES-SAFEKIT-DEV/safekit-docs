@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "Cloud load balancer with application monitoring and self-healing, How does the SafeKit farm cluster work in the cloud?, Comparison: SafeKit farm cluster on premises vs. in the cloud, Video guide: configuring a SafeKit Farm NLB cluster, FAQ: how does SafeKit implement network load balancing for GCP?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
-image: "/images/en/safekit-farm-gcp-app-1024.jpg"
+image: "/images/en/safekit-farm-gcp-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Google Cloud load balancing with automatic failover {#google-cloud-load-balancing-with-automatic-failover}
 
 
-{{%  insert-safekit-solution-farm-cloud-en app="GCP" guide="/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-gcp-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-cloud-en app="GCP" guide="/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-gcp-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

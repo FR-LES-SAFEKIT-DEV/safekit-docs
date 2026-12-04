@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for AWS, SafeKit High Availability Limitations, Overview of the SafeKit / AWS mirror solution, Installation of the SafeKit / AWS mirror solution on Windows and Linux (mirror.safe), Step by step configuration of the SafeKit / AWS mirror solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-aws-app-1024-install.jpg"
+image: "/images/en/safekit-aws-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for AWS high availability (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
 
-![Install SafeKit for AWS high availability (mirror.safe)](/images/en/safekit-aws-app-1024-install.jpg "w:512")
+![Install SafeKit for AWS high availability (mirror.safe)](/images/en/safekit-aws-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="AWS" mod="mirror"  %}}

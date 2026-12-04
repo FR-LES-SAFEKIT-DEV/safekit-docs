@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Stockage partagé SAN ou NAS : lequel est le plus simple pour un cluster de basculement ?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 59 expressions"
-image: "/images/fr/san-vs-nas-failover-cluster.jpg"
+image: "/images/fr/san-vs-nas-failover-cluster.svg"
 schemaType: "TechArticle"
 ---
 
 # SAN ou NAS pour un cluster de basculement {#san-vs-nas-for-a-failover-cluster}
 
-![Comparaison des stockages partagés SAN et NAS avec la réplication SafeKit dans un cluster de basculement](/images/fr/san-vs-nas-failover-cluster.jpg "w:728")
+![Comparaison des stockages partagés SAN et NAS avec la réplication SafeKit dans un cluster de basculement](/images/fr/san-vs-nas-failover-cluster.svg "w:728")
 
 ## Stockage partagé SAN ou NAS : lequel est le plus simple pour un cluster de basculement ? {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 

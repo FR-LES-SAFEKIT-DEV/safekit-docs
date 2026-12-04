@@ -7,13 +7,13 @@ lang: "ko"
 topics: "Azure 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Azure 솔루션 개요, Windows 및 Linux에 SafeKit/Azure 솔루션 설치 (farm.safe), SafeKit/Azure 솔루션 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-solution, installation-of-the-safekit--azure-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--azure-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-farm-azure-app-1024-install.jpg"
+image: "/images/ko/safekit-farm-azure-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Azure 부하 분산 (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![SafeKit 설치: Azure 부하 분산 (farm.safe)](/images/ko/safekit-farm-azure-app-1024-install.jpg "w:512")
+![SafeKit 설치: Azure 부하 분산 (farm.safe)](/images/ko/safekit-farm-azure-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="Azure" mod="farm"  %}}

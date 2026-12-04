@@ -7,13 +7,13 @@ lang: "ja"
 topics: "SAN と NAS の共有ストレージ：フェイルオーバークラスターにはどちらがシンプルですか？"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/images/ja/san-vs-nas-failover-cluster.jpg"
+image: "/images/ja/san-vs-nas-failover-cluster.svg"
 schemaType: "TechArticle"
 ---
 
 # フェイルオーバークラスターにおける SAN と NAS の比較 {#san-vs-nas-for-a-failover-cluster}
 
-![フェイルオーバークラスターにおける SAN・NAS の共有ストレージと SafeKit レプリケーションの比較](/images/ja/san-vs-nas-failover-cluster.jpg "w:728")
+![フェイルオーバークラスターにおける SAN・NAS の共有ストレージと SafeKit レプリケーションの比較](/images/ja/san-vs-nas-failover-cluster.svg "w:728")
 
 ## SAN と NAS の共有ストレージ：フェイルオーバークラスターにはどちらがシンプルですか？ {#what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster}
 

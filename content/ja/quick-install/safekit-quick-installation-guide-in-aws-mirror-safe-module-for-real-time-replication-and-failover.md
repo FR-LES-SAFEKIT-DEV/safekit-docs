@@ -7,13 +7,13 @@ lang: "ja"
 topics: "AWS の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/AWS mirror ソリューションの概要, Windows および Linux への SafeKit/AWS mirror ソリューションのインストール (mirror.safe), SafeKit/AWS mirror ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-aws-app-1024-install.jpg"
+image: "/images/ja/safekit-aws-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：AWS の高可用性（mirror.safe） {#install-safekit-for-aws-high-availability-mirrorsafe}
 
-![SafeKit のインストール：AWS の高可用性（mirror.safe）](/images/ja/safekit-aws-app-1024-install.jpg "w:512")
+![SafeKit のインストール：AWS の高可用性（mirror.safe）](/images/ja/safekit-aws-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="AWS" mod="mirror"  %}}

@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Azure, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/Azure, Instalação da solução SafeKit/Azure em Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit/Azure, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-solution, installation-of-the-safekit--azure-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--azure-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-pt/safekit-farm-azure-app-1024-install.jpg"
+image: "/images/pt-pt/safekit-farm-azure-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceamento de carga de Azure (farm.safe) {#install-safekit-for-azure-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceamento de carga de Azure (farm.safe)](/images/pt-pt/safekit-farm-azure-app-1024-install.jpg "w:512")
+![Instalar SafeKit: balanceamento de carga de Azure (farm.safe)](/images/pt-pt/safekit-farm-azure-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-pt app="Azure" mod="farm"  %}}

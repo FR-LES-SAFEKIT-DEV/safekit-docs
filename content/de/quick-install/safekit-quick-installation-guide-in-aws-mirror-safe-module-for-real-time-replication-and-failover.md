@@ -7,13 +7,13 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für AWS, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/AWS mirror, Installation der SafeKit/AWS mirror unter Windows und Linux (mirror.safe), Schritt-für-Schritt-Konfiguration der SafeKit/AWS mirror, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-aws-app-1024-install.jpg"
+image: "/images/de/safekit-aws-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für AWS (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
 
-![SafeKit installieren: Hochverfügbarkeit für AWS (mirror.safe)](/images/de/safekit-aws-app-1024-install.jpg "w:512")
+![SafeKit installieren: Hochverfügbarkeit für AWS (mirror.safe)](/images/de/safekit-aws-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-de app="AWS" mod="mirror"  %}}

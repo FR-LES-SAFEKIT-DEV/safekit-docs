@@ -7,13 +7,13 @@ lang: "ko"
 topics: "고가용성 전략 선택: VM HA와 애플리케이션 HA 중 어떤 것을 선택해야 할까요?"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/images/ko/vm-ha-vs-application-ha.jpg"
+image: "/images/ko/vm-ha-vs-application-ha.svg"
 schemaType: "TechArticle"
 ---
 
 # VM HA vs. 애플리케이션 HA {#vm-ha-vs-application-ha}
 
-![SafeKit VM 고가용성과 애플리케이션 고가용성 비교: 복제 데이터와 복구 범위](/images/ko/vm-ha-vs-application-ha.jpg "w:728")
+![SafeKit VM 고가용성과 애플리케이션 고가용성 비교: 복제 데이터와 복구 범위](/images/ko/vm-ha-vs-application-ha.svg "w:728")
 
 {{%  insert-vm-vs-app-ha-ko  %}}
 

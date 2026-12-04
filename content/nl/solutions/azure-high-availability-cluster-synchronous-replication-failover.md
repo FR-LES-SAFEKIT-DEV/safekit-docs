@@ -7,14 +7,14 @@ lang: "nl"
 topics: "Shared-nothing hoge beschikbaarheid voor Azure: geen gedeelde schijf en geen gegevensverlies, Hoe werkt het SafeKit mirror-cluster voor Azure?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus native HA/DR-oplossingen in de cloud, Videogids: een SafeKit mirror HA-cluster configureren, FAQ: hoe implementeert SafeKit een shared-nothing-cluster met hoge beschikbaarheid voor Azure?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/nl/safekit-azure-app-1024.jpg"
+image: "/images/nl/safekit-azure-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Azure: hoge beschikbaarheid zonder dataverlies {#azure-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-cloud-nl app="Azure" guide="/nl/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover/" img="/images/nl/safekit-azure-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-cloud-nl app="Azure" guide="/nl/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover/" img="/images/nl/safekit-azure-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-nl  %}}
 

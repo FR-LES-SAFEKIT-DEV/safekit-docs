@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Escolher a sua estratégia de alta disponibilidade: HA de VM vs. HA de aplicação"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 52 expressions"
-image: "/images/pt-pt/vm-ha-vs-application-ha.jpg"
+image: "/images/pt-pt/vm-ha-vs-application-ha.svg"
 schemaType: "TechArticle"
 ---
 
 # HA de VM vs. HA de aplicação {#vm-ha-vs-application-ha}
 
-![Alta disponibilidade de VM e de aplicação com SafeKit: dados replicados e âmbito da recuperação](/images/pt-pt/vm-ha-vs-application-ha.jpg "w:728")
+![Alta disponibilidade de VM e de aplicação com SafeKit: dados replicados e âmbito da recuperação](/images/pt-pt/vm-ha-vs-application-ha.svg "w:728")
 
 {{%  insert-vm-vs-app-ha-pt-pt  %}}
 

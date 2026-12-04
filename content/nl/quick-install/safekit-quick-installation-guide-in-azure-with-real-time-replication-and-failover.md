@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Azure, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Azure mirror, Installatie van de SafeKit/Azure mirror op Windows en Linux (mirror.safe), Stapsgewijze configuratie van de SafeKit/Azure mirror, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-mirror-solution, installation-of-the-safekit--azure-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--azure-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-azure-app-1024-install.jpg"
+image: "/images/nl/safekit-azure-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Azure: SafeKit installeren voor hoge beschikbaarheid (mirror.safe) {#install-safekit-for-azure-high-availability-mirrorsafe}
 
-![Azure: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-azure-app-1024-install.jpg "w:512")
+![Azure: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-azure-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-nl app="Azure" mod="mirror"  %}}
