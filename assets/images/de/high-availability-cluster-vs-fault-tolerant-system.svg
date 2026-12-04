@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="950" viewBox="0 0 1280 950" role="img" aria-labelledby="title description" lang="de" xml:lang="de">
+  <title id="title">HA-Cluster vs. fehlertolerantes System</title>
+  <desc id="description">Vergleich eines SafeKit-Hochverfügbarkeitsclusters mit einem fehlertoleranten System. SafeKit repliziert Daten synchron zwischen Standardservern, virtuellen Maschinen oder Cloud-Instanzen und startet die Anwendung nach einem Hardware- oder Softwareausfall automatisch neu. In diesem Beispiel dauert die Wiederherstellung etwa eine Minute; synchrone Replikation verhindert Datenverlust. Ein fehlertolerantes System synchronisiert die Ausführung mit spezieller Hardware oder einem Hypervisor und arbeitet nach einem Hardwareausfall ohne Neustart weiter; Softwarefehler können beide Kopien betreffen.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
+      .title { font-size: 35px; font-weight: 700; }
+      .subtitle { font-size: 21px; }
+      .section { font-size: 19px; font-weight: 700; }
+      .product { font-size: 26px; font-weight: 700; fill: #1762b3; }
+      .label { font-size: 19px; font-weight: 700; }
+      .detail { font-size: 17px; font-weight: 700; }
+      .small { font-size: 15px; font-weight: 700; }
+      .blue { fill: #1762b3; }
+      .teal { fill: #087c83; }
+      .white { fill: #fff; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3" />
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3" />
+      <circle cx="90" cy="38" r="4" fill="#20a05a" />
+    </g>
+    <g id="database">
+      <path d="M1 7c0-4 10-7 23-7s23 3 23 7v29c0 4-10 7-23 7S1 40 1 36z" fill="#d8eafa" stroke="#2462a2" stroke-width="3" />
+      <ellipse cx="24" cy="7" rx="23" ry="7" fill="#aad2f1" stroke="#2462a2" stroke-width="3" />
+      <path d="M1 21c0 4 10 7 23 7s23-3 23-7" fill="none" stroke="#2462a2" stroke-width="3" />
+    </g>
+  </defs>
+  <rect width="1280" height="950" fill="#fff" />
+  <text class="title" x="640" y="57" text-anchor="middle">HA-Cluster vs. fehlertolerantes System</text>
+  <text class="subtitle" x="640" y="94" text-anchor="middle">Anwendungsneustart oder unterbrechungsfreies Hardware-Failover?</text>
+
+  <rect x="20" y="125" width="1240" height="380" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <text class="section" x="44" y="179">HA-Cluster</text>
+  <text class="product" x="44" y="215">SafeKit</text>
+  <path d="M255 149v332M910 149v332" stroke="#c4dced" stroke-width="2" />
+
+  <text class="small blue" x="590" y="159" text-anchor="middle">Automatisches Failover</text>
+  <path d="M429 190C495 167 685 167 751 190m0 0-11-2m11 2-6-10" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="337" y="205" width="165" height="40" rx="7" fill="#20a05a" />
+  <text class="detail white" x="419" y="231" text-anchor="middle">Anwendung</text>
+  <rect x="678" y="205" width="165" height="40" rx="7" fill="#e6f5eb" stroke="#20a05a" stroke-width="3" stroke-dasharray="7 5" />
+  <text class="detail" x="760" y="231" text-anchor="middle">Anwendung</text>
+  <rect x="337" y="254" width="165" height="74" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <rect x="678" y="254" width="165" height="74" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <text class="label" x="419" y="280" text-anchor="middle">OS</text>
+  <text class="label" x="760" y="280" text-anchor="middle">OS</text>
+  <rect x="350" y="289" width="139" height="27" rx="5" fill="#1762b3" />
+  <rect x="691" y="289" width="139" height="27" rx="5" fill="#1762b3" />
+  <text class="small white" x="419" y="308" text-anchor="middle">SafeKit</text>
+  <text class="small white" x="760" y="308" text-anchor="middle">SafeKit</text>
+  <use href="#server" x="363" y="340" />
+  <use href="#server" x="704" y="340" />
+  <text class="small blue" x="590" y="427" text-anchor="middle">Synchrone Replikation</text>
+  <use href="#database" x="513" y="352" />
+  <use href="#database" x="620" y="352" />
+  <path d="M571 375h39m-39 0 8-6m-8 6 8 6m31-6-8-6m8 6-8 6" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="detail" x="419" y="427" text-anchor="middle">Server 1</text>
+  <text class="detail" x="760" y="427" text-anchor="middle">Server 2</text>
+  <text class="detail" x="590" y="469" text-anchor="middle">Standardserver, VMs oder Cloud</text>
+
+  <path d="M1105 191A30 30 0 1 0 1114 212m-7 7 7-7 7 7" fill="none" stroke="#368de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="label" x="1085" y="282" text-anchor="middle">Anwendung neu starten</text>
+  <text class="detail" x="1085" y="321" text-anchor="middle">Wiederherstellung: ca. 1 Minute</text>
+  <text class="detail" x="1085" y="354" text-anchor="middle">Kein Datenverlust</text>
+  <text class="small blue" x="1085" y="434" text-anchor="middle">Hardware- und Softwareausfälle</text>
+
+  <rect x="20" y="525" width="1240" height="380" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
+  <text class="section" x="44" y="579">Fehlertolerantes</text>
+  <text class="section" x="44" y="614">System</text>
+  <path d="M255 549v332M910 549v332" stroke="#bce4e4" stroke-width="2" />
+  <rect x="337" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <rect x="678" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <text class="detail white" x="419" y="616" text-anchor="middle">Anwendung</text>
+  <text class="detail white" x="760" y="616" text-anchor="middle">Anwendung</text>
+  <rect x="337" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <rect x="678" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <text class="label" x="419" y="678" text-anchor="middle">OS</text>
+  <text class="label" x="760" y="678" text-anchor="middle">OS</text>
+  <text class="small teal" x="590" y="655" text-anchor="middle">Synchronisation auf</text>
+  <text class="small teal" x="590" y="678" text-anchor="middle">Befehlsebene</text>
+  <path d="M512 696h155m-155 0 9-7m-9 7 9 7m146-7-9-7m9 7-9 7" fill="none" stroke="#20a6a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#server" x="363" y="716" />
+  <use href="#server" x="704" y="716" />
+  <text class="detail" x="419" y="802" text-anchor="middle">Primär</text>
+  <text class="detail" x="760" y="802" text-anchor="middle">Sekundär</text>
+  <text class="detail" x="590" y="856" text-anchor="middle">Spezielle Hardware oder Hypervisor</text>
+
+  <path d="M1058 606c-20-26-50-21-50 2 0 23 30 28 50 2 20-26 50-21 50 2 0 23-30 28-50 2z" fill="none" stroke="#20a6a8" stroke-width="7" stroke-linecap="round" />
+  <text class="label" x="1085" y="681" text-anchor="middle">Ohne Neustart fortfahren</text>
+  <text class="detail" x="1085" y="721" text-anchor="middle">Keine Unterbrechung bei</text>
+  <text class="detail" x="1085" y="749" text-anchor="middle">Hardwareausfall</text>
+  <text class="detail" x="1085" y="785" text-anchor="middle">Kein Datenverlust</text>
+  <text class="small teal" x="1085" y="850" text-anchor="middle" style="font-size:14px">Softwarefehler können beide Kopien betreffen</text>
+</svg>

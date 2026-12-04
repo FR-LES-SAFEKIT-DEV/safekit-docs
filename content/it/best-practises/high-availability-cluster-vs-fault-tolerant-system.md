@@ -7,13 +7,13 @@ lang: "it"
 topics: "Qual è la differenza tra alta disponibilità e tolleranza ai guasti?, Vantaggi e svantaggi dell’alta disponibilità e della tolleranza ai guasti"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 41 expressions"
-image: "/images/it/high-availability-cluster-vs-fault-tolerant-system.jpg"
+image: "/images/it/high-availability-cluster-vs-fault-tolerant-system.svg"
 schemaType: "TechArticle"
 ---
 
 # Cluster HA vs. sistema fault-tolerant {#ha-cluster-vs-fault-tolerant-system}
 
-![Cluster ad alta disponibilità SafeKit e sistema fault-tolerant a confronto: riavvio dell’applicazione o failover hardware senza interruzioni](/images/it/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
+![Cluster ad alta disponibilità SafeKit e sistema fault-tolerant a confronto: riavvio dell’applicazione o failover hardware senza interruzioni](/images/it/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 
 ## Qual è la differenza tra alta disponibilità e tolleranza ai guasti? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

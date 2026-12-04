@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Wat is het verschil tussen hoge beschikbaarheid en fouttolerantie?, Voor- en nadelen van hoge beschikbaarheid en fouttolerantie"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
-image: "/images/nl/high-availability-cluster-vs-fault-tolerant-system.jpg"
+image: "/images/nl/high-availability-cluster-vs-fault-tolerant-system.svg"
 schemaType: "TechArticle"
 ---
 
 # HA-cluster versus fouttolerant systeem {#ha-cluster-vs-fault-tolerant-system}
 
-![SafeKit-cluster voor hoge beschikbaarheid vergeleken met een fouttolerant systeem: applicatieherstart versus hardwarefailover zonder onderbreking](/images/nl/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
+![SafeKit-cluster voor hoge beschikbaarheid vergeleken met een fouttolerant systeem: applicatieherstart versus hardwarefailover zonder onderbreking](/images/nl/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 
 ## Wat is het verschil tussen hoge beschikbaarheid en fouttolerantie? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 

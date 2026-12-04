@@ -7,13 +7,13 @@ lang: "ko"
 topics: "고가용성과 내결함성의 차이점은 무엇인가요?, 고가용성 및 내결함성의 장단점"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
-image: "/images/ko/high-availability-cluster-vs-fault-tolerant-system.jpg"
+image: "/images/ko/high-availability-cluster-vs-fault-tolerant-system.svg"
 schemaType: "TechArticle"
 ---
 
 # HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}
 
-![SafeKit 고가용성 클러스터와 내결함성 시스템 비교: 애플리케이션 재시작과 하드웨어 장애 시 무중단 전환](/images/ko/high-availability-cluster-vs-fault-tolerant-system.jpg "w:728")
+![SafeKit 고가용성 클러스터와 내결함성 시스템 비교: 애플리케이션 재시작과 하드웨어 장애 시 무중단 전환](/images/ko/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 
 ## 고가용성과 내결함성의 차이점은 무엇인가요? {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 
