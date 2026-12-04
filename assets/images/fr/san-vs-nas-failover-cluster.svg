@@ -28,7 +28,9 @@
   <rect x="20" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
   <rect x="495" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
   <rect x="970" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <path d="M35 112h420v90H35zM510 112h420v90H510zM985 112h420v90H985z" fill="#19538f" />
+  <rect x="35" y="122" width="420" height="80" rx="14" fill="#19538f" />
+  <rect x="510" y="122" width="420" height="80" rx="14" fill="#19538f" />
+  <rect x="985" y="122" width="420" height="80" rx="14" fill="#19538f" />
   <text x="245" y="170" class="head">SAN / iSCSI</text>
   <text x="720" y="170" class="head">NAS SMB / NFS</text>
   <text x="1195" y="170" class="head">SafeKit</text>
@@ -59,5 +61,5 @@
   <text x="1195" y="875" class="label"><tspan x="1195" dy="0">2 nœuds actifs</tspan></text>
   <text x="245" y="925" class="label" style="fill:#c32b34"><tspan x="245" dy="0">Corruption du</tspan><tspan x="245" dy="1.25em">système de fichiers</tspan></text>
   <text x="720" y="925" class="label" style="fill:#bc5900"><tspan x="720" dy="0">Corruption des</tspan><tspan x="720" dy="1.25em">données applicatives</tspan></text>
-  <text x="1195" y="925" class="label" style="fill:#16834a"><tspan x="1195" dy="0">Sans corruption</tspan><tspan x="1195" dy="1.25em">de stockage partagé</tspan></text>
+  <text x="1195" y="938" class="label" style="fill:#16834a"><tspan x="1195" dy="0">Sans corruption</tspan></text>
 </svg>
