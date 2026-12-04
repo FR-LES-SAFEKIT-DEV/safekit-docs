@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="1140" viewBox="0 0 728 1140" role="img" aria-labelledby="title description" lang="pt-pt" xml:lang="pt-pt">
+  <title id="title">Clustering de software — Clustering de hardware — Equilíbrio de carga por hardware</title>
+  <desc id="description">O SafeKit oferece replicação, comutação e equilíbrio de carga em servidores standard. O clustering de hardware requer armazenamento dedicado; o equilíbrio de carga por hardware requer equipamento dedicado.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #082d60; }
+      .heading { font-size: 32px; font-weight: 700; }
+      .label { font-size: 22px; font-weight: 700; }
+      .note { font-size: 24px; }
+      .wire { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="server-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#115694" />
+      <stop offset="1" stop-color="#082d60" />
+    </linearGradient>
+    <symbol id="server" viewBox="0 0 48 76">
+      <rect x="1" y="1" width="46" height="72" rx="7" fill="url(#server-fill)" />
+      <path d="M12 16H36M12 26H36M12 36H36" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+      <circle cx="24" cy="57" r="4" fill="#fff" />
+      <path d="M9 73V76M39 73V76" stroke="#082d60" stroke-width="4" />
+    </symbol>
+    <symbol id="folder" viewBox="0 0 64 50">
+      <path d="M2 8Q2 2 8 2H25L33 10H56Q62 10 62 16V44Q62 48 56 48H8Q2 48 2 42Z" fill="#0876d4" />
+      <path d="M8 18H56" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+    </symbol>
+    <symbol id="check" viewBox="0 0 28 28">
+      <circle cx="14" cy="14" r="14" fill="#079353" />
+      <path d="M7 14L12 19L21 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#079353" />
+    </marker>
+    <marker id="orange-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#e66b0a" />
+    </marker>
+  </defs>
+
+  <rect width="728" height="1140" fill="#fff" />
+
+  <rect x="8" y="8" width="712" height="344" rx="18" fill="#f4fbf7" stroke="#079353" stroke-width="3" />
+  <text x="32" y="58" class="heading" data-label="0">Clustering de software</text>
+  <rect x="570" y="28" width="126" height="42" rx="10" fill="#079353" />
+  <text x="633" y="57" text-anchor="middle" style="font-size:26px;font-weight:700;fill:#fff" data-label="1">SafeKit</text>
+  <path d="M32 84H696" stroke="#c6e5d5" stroke-width="2" />
+
+  <use href="#folder" x="60" y="153" width="60" height="48" />
+  <use href="#folder" x="168" y="153" width="60" height="48" />
+  <path d="M130 177H157" class="wire" stroke="#079353" marker-start="url(#green-arrow)" marker-end="url(#green-arrow)" />
+  <text x="144" y="242" class="label" text-anchor="middle" data-label="2">Replicação</text>
+
+  <use href="#server" x="296" y="139" width="48" height="76" />
+  <use href="#server" x="384" y="139" width="48" height="76" />
+  <path d="M320 127C340 94 383 94 408 127" class="wire" stroke="#079353" marker-end="url(#green-arrow)" />
+  <text x="364" y="242" class="label" text-anchor="middle" data-label="3">Comutação</text>
+
+  <use href="#server" x="496" y="130" width="38" height="60" />
+  <use href="#server" x="565" y="130" width="38" height="60" />
+  <use href="#server" x="634" y="130" width="38" height="60" />
+  <path d="M515 193V207H653V193M584 193V207" class="wire" stroke="#079353" />
+  <circle cx="584" cy="207" r="9" fill="#fff" stroke="#079353" stroke-width="4" />
+  <text x="584" y="242" class="label" text-anchor="middle" data-label="4"><tspan x="584" y="242">Equilíbrio</tspan> <tspan x="584" y="268">de carga</tspan></text>
+
+  <use href="#check" x="32" y="279" width="28" height="28" />
+  <text x="74" y="301" class="note" data-label="5">Servidores standard, VMs ou cloud</text>
+  <use href="#check" x="32" y="315" width="28" height="28" />
+  <text x="74" y="337" class="note" data-label="6">Sem hardware dedicado</text>
+
+  <rect x="8" y="376" width="712" height="352" rx="18" fill="#f4f9fe" stroke="#0876d4" stroke-width="3" />
+  <text x="32" y="426" class="heading" data-label="7">Clustering de hardware</text>
+  <path d="M32 450H696" stroke="#c8ddf3" stroke-width="2" />
+
+  <text x="228" y="486" class="label" text-anchor="middle" data-label="8">Ativo</text>
+  <text x="500" y="486" class="label" text-anchor="middle" data-label="9">Em espera</text>
+  <use href="#server" x="199" y="499" width="58" height="92" />
+  <use href="#server" x="471" y="499" width="58" height="92" />
+  <path d="M228 591L303 623M500 591L425 623" class="wire" stroke="#0876d4" />
+  <rect x="282" y="602" width="164" height="54" rx="8" fill="#0876d4" />
+  <rect x="292" y="612" width="144" height="14" rx="3" fill="#d9edff" />
+  <rect x="292" y="634" width="144" height="12" rx="3" fill="#d9edff" />
+  <circle cx="415" cy="619" r="3" fill="#082d60" />
+  <circle cx="425" cy="619" r="3" fill="#082d60" />
+  <circle cx="415" cy="640" r="3" fill="#082d60" />
+  <circle cx="425" cy="640" r="3" fill="#082d60" />
+  <text x="364" y="684" class="label" text-anchor="middle" data-label="10">Armazenamento dedicado</text>
+  <text x="364" y="717" class="note" text-anchor="middle" data-label="11">Conhecimentos de armazenamento e SO</text>
+
+  <rect x="8" y="752" width="712" height="380" rx="18" fill="#fff8f1" stroke="#e66b0a" stroke-width="3" />
+  <text x="32" y="802" class="heading" data-label="12">Equilíbrio de carga por hardware</text>
+  <path d="M32 826H696" stroke="#f4d9bd" stroke-width="2" />
+
+  <text x="364" y="864" class="label" text-anchor="middle" data-label="13">Equipamento dedicado</text>
+  <rect x="282" y="880" width="164" height="44" rx="8" fill="#e66b0a" />
+  <path d="M296 892H432" stroke="#ffcb99" stroke-width="3" />
+  <g fill="#fff">
+    <rect x="296" y="898" width="13" height="12" rx="2" />
+    <rect x="315" y="898" width="13" height="12" rx="2" />
+    <rect x="334" y="898" width="13" height="12" rx="2" />
+    <rect x="353" y="898" width="13" height="12" rx="2" />
+    <circle cx="401" cy="904" r="3" />
+    <circle cx="414" cy="904" r="3" />
+    <circle cx="427" cy="904" r="3" />
+  </g>
+  <path d="M364 927V948H184V975" class="wire" stroke="#e66b0a" marker-end="url(#orange-arrow)" />
+  <path d="M364 948V975" class="wire" stroke="#e66b0a" marker-end="url(#orange-arrow)" />
+  <path d="M364 948H544V975" class="wire" stroke="#e66b0a" marker-end="url(#orange-arrow)" />
+  <use href="#server" x="155" y="986" width="58" height="92" />
+  <use href="#server" x="335" y="986" width="58" height="92" />
+  <use href="#server" x="515" y="986" width="58" height="92" />
+  <text x="364" y="1112" class="note" text-anchor="middle" data-label="14">Conhecimentos de redes</text>
+</svg>

@@ -7,13 +7,13 @@ lang: "ar"
 topics: "ما الفرق بين تجميع البرمجيات وتجميع الأجهزة؟, تجميع البرمجيات مقابل تجميع الأجهزة: الإيجابيات والسلبيات"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 44 expressions"
-image: "/images/ar/software-clustering-vs-hardware-clustering.jpg"
+image: "/images/ar/software-clustering-vs-hardware-clustering.svg"
 schemaType: "TechArticle"
 ---
 
 # التجميع البرمجي مقابل التجميع المادي {#software-clustering-vs-hardware-clustering}
 
-![مقارنة التجميع البرمجي باستخدام SafeKit بالتجميع المادي وموازنة الحمل بالأجهزة](/images/ar/software-clustering-vs-hardware-clustering.jpg "w:728")
+![مقارنة التجميع البرمجي باستخدام SafeKit بالتجميع المادي وموازنة الحمل بالأجهزة](/images/ar/software-clustering-vs-hardware-clustering.svg "w:728")
 
 ## ما الفرق بين تجميع البرمجيات وتجميع الأجهزة؟ {#difference-between-software-clustering-and-hardware-clustering}
 

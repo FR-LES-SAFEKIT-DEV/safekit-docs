@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "软件集群和硬件集群有什么区别？, 软件集群与硬件集群：优缺点"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/software-clustering-vs-hardware-clustering.jpg"
+image: "/images/zh-hans/software-clustering-vs-hardware-clustering.svg"
 schemaType: "TechArticle"
 ---
 
 # 软件集群与硬件集群对比 {#software-clustering-vs-hardware-clustering}
 
-![SafeKit软件集群与硬件集群及硬件负载均衡对比](/images/zh-hans/software-clustering-vs-hardware-clustering.jpg "w:728")
+![SafeKit软件集群与硬件集群及硬件负载均衡对比](/images/zh-hans/software-clustering-vs-hardware-clustering.svg "w:728")
 
 ## 软件集群和硬件集群有什么区别？ {#difference-between-software-clustering-and-hardware-clustering}
 

@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Wat is het verschil tussen softwareclustering en hardwareclustering?, Softwareclustering versus hardwareclustering: voor- en nadelen"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/images/nl/software-clustering-vs-hardware-clustering.jpg"
+image: "/images/nl/software-clustering-vs-hardware-clustering.svg"
 schemaType: "TechArticle"
 ---
 
 # Softwareclustering versus hardwareclustering {#software-clustering-vs-hardware-clustering}
 
-![SafeKit-softwareclustering vergeleken met hardwareclustering en hardwarematige taakverdeling](/images/nl/software-clustering-vs-hardware-clustering.jpg "w:728")
+![SafeKit-softwareclustering vergeleken met hardwareclustering en hardwarematige taakverdeling](/images/nl/software-clustering-vs-hardware-clustering.svg "w:728")
 
 ## Wat is het verschil tussen softwareclustering en hardwareclustering? {#difference-between-software-clustering-and-hardware-clustering}
 

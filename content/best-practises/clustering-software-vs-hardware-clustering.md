@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
-image: "/images/en/software-clustering-vs-hardware-clustering.jpg"
+image: "/images/en/software-clustering-vs-hardware-clustering.svg"
 schemaType: "TechArticle"
 ---
 
 # Software clustering vs. hardware clustering {#software-clustering-vs-hardware-clustering}
 
-![SafeKit software clustering compared with hardware clustering and hardware load balancing](/images/en/software-clustering-vs-hardware-clustering.jpg "w:728")
+![SafeKit software clustering compared with hardware clustering and hardware load balancing](/images/en/software-clustering-vs-hardware-clustering.svg "w:728")
 
 ## What is the difference between software clustering and hardware clustering? {#difference-between-software-clustering-and-hardware-clustering}
 

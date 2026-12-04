@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Quelle est la différence entre le clustering logiciel et le clustering matériel ?, Clustering logiciel ou clustering matériel : avantages et inconvénients"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 59 expressions"
-image: "/images/fr/software-clustering-vs-hardware-clustering.jpg"
+image: "/images/fr/software-clustering-vs-hardware-clustering.svg"
 schemaType: "TechArticle"
 ---
 
 # Clustering logiciel ou clustering matériel {#software-clustering-vs-hardware-clustering}
 
-![Clustering logiciel SafeKit comparé au clustering matériel et à l’équilibrage de charge matériel](/images/fr/software-clustering-vs-hardware-clustering.jpg "w:728")
+![Clustering logiciel SafeKit comparé au clustering matériel et à l’équilibrage de charge matériel](/images/fr/software-clustering-vs-hardware-clustering.svg "w:728")
 
 ## Quelle est la différence entre le clustering logiciel et le clustering matériel ? {#difference-between-software-clustering-and-hardware-clustering}
 
