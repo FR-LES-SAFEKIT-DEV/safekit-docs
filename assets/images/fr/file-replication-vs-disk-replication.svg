@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="910" viewBox="0 0 1100 910" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
+  <title id="title">Réplication de fichiers ou de disques</title>
+  <desc id="description">Comparaison de la réplication de fichiers à l’octet avec SafeKit et de la réplication de disques par bloc. SafeKit réplique les octets modifiés dans les dossiers sélectionnés sans déplacer les données. La réplication de disques copie les blocs modifiés, y compris les métadonnées du système de fichiers, et nécessite un volume répliqué. La réplication synchrone évite la perte de données au basculement.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
+      .title { font-size: 36px; font-weight: 700; }
+      .section { font-size: 22px; font-weight: 700; }
+      .product { font-size: 22px; font-weight: 700; fill: #1762b3; }
+      .label { font-size: 22px; font-weight: 700; }
+      .detail { font-size: 18px; font-weight: 700; }
+      .arrow-label { font-size: 19px; font-weight: 700; }
+      .green { fill: #16834a; }
+      .orange { fill: #c8510c; }
+      .small { font-size: 22px; font-weight: 700; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="98" height="112" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="12" y="13" width="74" height="17" rx="4" fill="#c6def4" />
+      <rect x="12" y="39" width="74" height="17" rx="4" fill="#c6def4" />
+      <rect x="12" y="65" width="74" height="17" rx="4" fill="#c6def4" />
+      <circle cx="74" cy="94" r="5" fill="#2aa65a" />
+    </g>
+    <g id="file">
+      <path d="M1 1h32l14 14v41H1z" fill="#fff" stroke="#2462a2" stroke-width="3" stroke-linejoin="round" />
+      <path d="M33 1v14h14" fill="none" stroke="#2462a2" stroke-width="3" stroke-linejoin="round" />
+      <path d="M10 26h26M10 34h26M10 42h17" stroke="#86b2d8" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="disk">
+      <path d="M0 13c0-7 19-13 42-13s42 6 42 13v63c0 7-19 13-42 13S0 83 0 76z" fill="#d8eafa" stroke="#2462a2" stroke-width="3" />
+      <ellipse cx="42" cy="13" rx="42" ry="13" fill="#a8d1f2" stroke="#2462a2" stroke-width="3" />
+      <path d="M0 34c0 7 19 13 42 13s42-6 42-13M0 55c0 7 19 13 42 13s42-6 42-13" fill="none" stroke="#2462a2" stroke-width="3" />
+    </g>
+    <g id="folder">
+      <path d="M2 7h20l6 7h30a4 4 0 0 1 4 4v30a4 4 0 0 1-4 4H2a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z" fill="#cbe3f8" stroke="#2462a2" stroke-width="3" stroke-linejoin="round" />
+    </g>
+    <marker id="green-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l12 6-12 6z" fill="#20a05a" />
+    </marker>
+    <marker id="orange-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0l12 6-12 6z" fill="#f17420" />
+    </marker>
+  </defs>
+
+  <rect width="1100" height="910" fill="#fff" />
+  <text class="title" x="550" y="63" text-anchor="middle">Réplication de fichiers ou de disques</text>
+
+  <rect x="20" y="100" width="1060" height="340" rx="16" fill="#f8fcf9" stroke="#22a35a" stroke-width="3" />
+  <text class="section" x="43" y="153">Réplication de fichiers</text>
+  <text class="section" x="43" y="188">à l’octet</text>
+  <text class="product" x="43" y="229">SafeKit</text>
+
+  <use href="#server" x="285" y="178" />
+  <use href="#server" x="680" y="178" />
+  <use href="#file" x="310" y="302" />
+  <use href="#file" x="705" y="302" />
+  <rect x="321" y="340" width="17" height="6" rx="2" fill="#22a35a" />
+  <rect x="716" y="340" width="17" height="6" rx="2" fill="#22a35a" />
+  <text class="label" x="334" y="404" text-anchor="middle">Serveur A</text>
+  <text class="label" x="729" y="404" text-anchor="middle">Serveur B</text>
+  <text class="arrow-label green" x="532" y="200" text-anchor="middle">Octets modifiés</text>
+  <text class="arrow-label green" x="532" y="229" text-anchor="middle">dans les fichiers</text>
+  <path d="M405 263H657" fill="none" stroke="#20a05a" stroke-width="9" marker-end="url(#green-arrow)" />
+
+  <path d="M816 139v261" stroke="#c7d9e8" stroke-width="2" />
+  <use href="#folder" x="906" y="173" />
+  <text class="detail" x="946" y="267" text-anchor="middle">Choisir les dossiers</text>
+  <text class="detail" x="946" y="302" text-anchor="middle">Garder les données en place</text>
+
+  <rect x="20" y="460" width="1060" height="340" rx="16" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
+  <text class="section" x="43" y="513">Réplication de disques</text>
+  <text class="section" x="43" y="548">par bloc</text>
+
+  <use href="#server" x="285" y="515" />
+  <use href="#server" x="680" y="515" />
+  <use href="#disk" x="292" y="638" />
+  <use href="#disk" x="687" y="638" />
+  <text class="label" x="334" y="768" text-anchor="middle">Serveur A</text>
+  <text class="label" x="729" y="768" text-anchor="middle">Serveur B</text>
+  <text class="arrow-label orange" x="532" y="539" text-anchor="middle">Blocs modifiés + métadonnées</text>
+  <text class="arrow-label orange" x="532" y="568" text-anchor="middle">du système de fichiers</text>
+  <path d="M405 602H657" fill="none" stroke="#f17420" stroke-width="9" marker-end="url(#orange-arrow)" />
+  <rect x="495" y="625" width="20" height="20" rx="3" fill="#f17420" />
+  <text class="small" x="532" y="642" text-anchor="middle">+</text>
+  <rect x="549" y="625" width="20" height="20" rx="3" fill="#8050b5" />
+
+  <path d="M816 499v261" stroke="#c7d9e8" stroke-width="2" />
+  <use href="#disk" x="904" y="515" />
+  <text class="detail" x="946" y="648" text-anchor="middle">Utiliser un volume</text>
+  <text class="detail" x="946" y="676" text-anchor="middle">répliqué</text>
+  <text class="detail" x="946" y="719" text-anchor="middle">Reconfigurer</text>
+  <text class="detail" x="946" y="747" text-anchor="middle">l’application</text>
+
+  <path d="M169 838l22-8 22 8v17c0 15-9 24-22 30-13-6-22-15-22-30z" fill="#1b65ad" />
+  <path d="M181 855l7 7 14-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="label" x="232" y="862">Réplication synchrone : aucune perte de données au basculement</text>
+</svg>

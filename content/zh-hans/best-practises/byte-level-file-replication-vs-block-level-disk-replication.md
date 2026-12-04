@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "高可用性集群中的字节级文件复制与块级磁盘复制, 字节级文件复制与块级磁盘复制的优缺点"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/file-replication-vs-disk-replication.jpg"
+image: "/images/zh-hans/file-replication-vs-disk-replication.svg"
 schemaType: "TechArticle"
 ---
 
 # HA 文件复制与磁盘复制对比 {#file-replication-vs-disk-replication-for-ha}
 
-![字节级文件复制与块级磁盘复制](/images/zh-hans/file-replication-vs-disk-replication.jpg "w:728")
+![字节级文件复制与块级磁盘复制](/images/zh-hans/file-replication-vs-disk-replication.svg "w:728")
 
 ## 高可用性集群中的字节级文件复制与块级磁盘复制 {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 

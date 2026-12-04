@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "Replicação de arquivos em nível de byte versus replicação de disco em nível de bloco em um cluster de alta disponibilidade, Prós e contras da replicação de arquivos em nível de byte versus replicação de disco em nível de bloco"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
-image: "/images/pt-br/file-replication-vs-disk-replication.jpg"
+image: "/images/pt-br/file-replication-vs-disk-replication.svg"
 schemaType: "TechArticle"
 ---
 
 # Replicação de arquivos vs. de disco para HA {#file-replication-vs-disk-replication-for-ha}
 
-![Replicação de arquivos em nível de byte versus replicação de disco em nível de bloco](/images/pt-br/file-replication-vs-disk-replication.jpg "w:728")
+![Replicação de arquivos em nível de byte versus replicação de disco em nível de bloco](/images/pt-br/file-replication-vs-disk-replication.svg "w:728")
 
 ## Replicação de arquivos em nível de byte versus replicação de disco em nível de bloco em um cluster de alta disponibilidade {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 

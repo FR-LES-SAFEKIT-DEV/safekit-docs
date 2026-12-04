@@ -7,13 +7,13 @@ lang: "ko"
 topics: "고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교, 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
-image: "/images/ko/file-replication-vs-disk-replication.jpg"
+image: "/images/ko/file-replication-vs-disk-replication.svg"
 schemaType: "TechArticle"
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
 
-![바이트 수준 파일 복제 vs 블록 수준 디스크 복제](/images/ko/file-replication-vs-disk-replication.jpg "w:728")
+![바이트 수준 파일 복제 vs 블록 수준 디스크 복제](/images/ko/file-replication-vs-disk-replication.svg "w:728")
 
 ## 고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교 {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 

@@ -7,13 +7,13 @@ lang: "ar"
 topics: "نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة في مجموعة عالية التوفر, إيجابيات وسلبيات تكرار الملفات على مستوى البايت مقابل تكرار الأقراص على مستوى الكتلة"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 44 expressions"
-image: "/images/ar/file-replication-vs-disk-replication.jpg"
+image: "/images/ar/file-replication-vs-disk-replication.svg"
 schemaType: "TechArticle"
 ---
 
 # نسخ الملفات مقابل نسخ الأقراص لـ HA {#file-replication-vs-disk-replication-for-ha}
 
-![نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة](/images/ar/file-replication-vs-disk-replication.jpg "w:728")
+![نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة](/images/ar/file-replication-vs-disk-replication.svg "w:728")
 
 ## نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة في مجموعة عالية التوفر {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 

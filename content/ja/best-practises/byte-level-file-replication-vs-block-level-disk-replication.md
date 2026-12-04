@@ -7,13 +7,13 @@ lang: "ja"
 topics: "高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較, バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの長所と短所"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
-image: "/images/ja/file-replication-vs-disk-replication.jpg"
+image: "/images/ja/file-replication-vs-disk-replication.svg"
 schemaType: "TechArticle"
 ---
 
 # HA のファイルレプリケーションとディスクレプリケーションの比較 {#file-replication-vs-disk-replication-for-ha}
 
-![バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーション](/images/ja/file-replication-vs-disk-replication.jpg "w:728")
+![バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーション](/images/ja/file-replication-vs-disk-replication.svg "w:728")
 
 ## 高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較 {#byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster}
 
