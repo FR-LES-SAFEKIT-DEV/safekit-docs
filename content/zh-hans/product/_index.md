@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "什么是 SafeKit？, 为什么一体化无共享存储高可用性产品至关重要？, 选择高可用性策略：虚拟机级 HA 与应用级 HA, SafeKit 高可用性限制, SafeKit 视频库, SafeKit 与传统高可用性 (HA) 集群的比较, SafeKit HA 软件包 - 8.2 版, 支持的操作系统和平台, SafeKit HA 试用密钥, SafeKit 高可用性集群配置指南, 安全与合规, SafeKit 支持, SafeKit 免费培训和认证, 产品营销文档, SafeKit HA 模块和快速安装指南"
 hashpart: "what-is-safekit, all-in-one-sanless-ha, safekit-ha-redundancy-choices, safekit-ha-limitations, safekit-video-library, safekit-ha-comparison, -safekits-ha-software-packages---version-82, supported-operating-systems-platforms, -safekits-ha-trial-key, config-guides-heading, security-compliance, support, -free-training-and-certification-on-safekit, ℹ-product-marketing-documentation, safekit-ha-application-modules"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.4 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/safekit-mirror-farm-technical.jpg"
+image: "/images/zh-hans/safekit-mirror-farm-technical.svg"
 schemaType: "WebPage"
 ---
 
 # SafeKit：无需 SAN 的一体化高可用性软件 {#safekit-all-in-one-high-availability-software-without-a-san}
 
-![SafeKit Mirror 和 Farm 集群：复制、负载均衡和故障切换](/images/zh-hans/safekit-mirror-farm-technical.jpg)
+![SafeKit Mirror 和 Farm 集群：复制、负载均衡和故障切换](/images/zh-hans/safekit-mirror-farm-technical.svg)
 
 ## 什么是 SafeKit？ {#what-is-safekit}
 

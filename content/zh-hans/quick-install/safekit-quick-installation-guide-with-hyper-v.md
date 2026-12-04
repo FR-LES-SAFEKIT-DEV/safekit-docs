@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "Hyper-V 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Hyper-V 解决方案概述, 在 Windows 上安装 SafeKit/Hyper-V 解决方案 (hyperv.safe), SafeKit/Hyper-V 解决方案的分步配置, SafeKit/Hyper-V 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-vm-repli-720-720-install.jpg"
+image: "/images/zh-hans/safekit-vm-repli-720-720-install.svg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Hyper-V 高可用（hyperv.safe） {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![安装 SafeKit：Hyper-V 高可用（hyperv.safe）](/images/zh-hans/safekit-vm-repli-720-720-install.jpg "w:512")
+![安装 SafeKit：Hyper-V 高可用（hyperv.safe）](/images/zh-hans/safekit-vm-repli-720-720-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Hyper-V" mod="hyperv"  %}}

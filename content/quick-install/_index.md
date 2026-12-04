@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "SafeKit HA Modules & Quick Installation Guides"
 hashpart: "safekit-ha-application-modules"
-image: "/images/en/safekit-mirror-farm-technical-guides.jpg"
+image: "/images/en/safekit-mirror-farm-technical-guides.svg"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit quick installation guides {#safekit-quick-installation-guides}
 
-![SafeKit quick installation guides](/images/en/safekit-mirror-farm-technical-guides.jpg "w:512")
+![SafeKit quick installation guides](/images/en/safekit-mirror-farm-technical-guides.svg "w:512")
 
 
 {{%  insert-safekit-modules-en  %}}

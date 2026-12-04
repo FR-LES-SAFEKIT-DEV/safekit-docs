@@ -6,7 +6,7 @@ category: "solutions"
 lang: "en"
 topics: "Discover SafeKit in Microsoft Azure, Discover SafeKit in Google GCP, Discover SafeKit in Amazon AWS, Other cloud solutions with Eviden SafeKit"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
-image: "/images/en/safekit-cloud-orange.png"
+image: "/images/en/safekit-cloud-orange.svg"
 schemaType: "TechArticle"
 ---
 

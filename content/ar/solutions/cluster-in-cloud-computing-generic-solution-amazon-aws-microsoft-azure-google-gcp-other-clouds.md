@@ -7,7 +7,7 @@ lang: "ar"
 topics: "اكتشف SafeKit في Microsoft Azure, اكتشف SafeKit في Google GCP, اكتشف SafeKit في Amazon AWS, حلول سحابية أخرى مع Eviden SafeKit"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-cloud-orange.png"
+image: "/images/en/safekit-cloud-orange.svg"
 schemaType: "TechArticle"
 ---
 

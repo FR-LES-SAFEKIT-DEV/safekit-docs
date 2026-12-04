@@ -7,13 +7,13 @@ lang: "it"
 topics: "Moduli HA SafeKit e guide rapide all’installazione"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-mirror-farm-technical-guides.jpg"
+image: "/images/it/safekit-mirror-farm-technical-guides.svg"
 schemaType: "CollectionPage"
 ---
 
 # Guide di installazione rapida di SafeKit {#safekit-quick-installation-guides}
 
-![Guide di installazione rapida di SafeKit](/images/it/safekit-mirror-farm-technical-guides.jpg "w:512")
+![Guide di installazione rapida di SafeKit](/images/it/safekit-mirror-farm-technical-guides.svg "w:512")
 
 
 {{%  insert-safekit-modules-it  %}}

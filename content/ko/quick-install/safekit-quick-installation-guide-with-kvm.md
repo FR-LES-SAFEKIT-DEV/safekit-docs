@@ -7,13 +7,13 @@ lang: "ko"
 topics: "KVM 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/KVM 솔루션 개요, Linux에 SafeKit/KVM 솔루션 설치 (kvm.safe), SafeKit/KVM 솔루션 단계별 구성, VM 수준의 고가용성 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-kvm-repli-720-720-install.jpg"
+image: "/images/ko/safekit-kvm-repli-720-720-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: KVM 고가용성 (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
 
-![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-repli-720-720-install.jpg "w:512")
+![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-repli-720-720-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="KVM" mod="kvm"  %}}

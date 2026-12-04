@@ -7,7 +7,7 @@ lang: "es"
 topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para Genetec SQL?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Genetec SQL sin SAN?, SafeKit una solución reconocida en el mercado de la seguridad"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-genetec-sql-1024.jpg"
+image: "/images/es/safekit-genetec-sql-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Genetec SQL"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Genetec SQL"]
 # Alta disponibilidad de Genetec SQL Server sin pérdida de datos {#genetec-sql-server-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-es app="Genetec SQL" guide="/es/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/es/safekit-genetec-sql-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-es app="Genetec SQL" guide="/es/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/es/safekit-genetec-sql-1024.svg"  %}}
 
 {{%  insert-safekit-security-case-es  %}}
 

@@ -7,7 +7,7 @@ lang: "de"
 topics: "SafeKit: KVM-Cluster mit 2 Knoten ohne SAN, Wie funktioniert der SafeKit-KVM-Cluster?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit und traditionelles Clustering, Videoanleitung: einen SafeKit-KVM-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für ohne SAN?"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-kvm-repli-720-720.jpg"
+image: "/images/de/safekit-kvm-repli-720-720.svg"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---

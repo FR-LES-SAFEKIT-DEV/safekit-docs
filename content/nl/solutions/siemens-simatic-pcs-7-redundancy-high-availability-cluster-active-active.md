@@ -7,7 +7,7 @@ lang: "nl"
 topics: "SafeKit: Hyper-V-cluster met 2 nodes zonder SAN, Hoe werkt het SafeKit Hyper-V-cluster?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit en native Hyper-V-clustering, Videohandleiding: een SafeKit Hyper-V-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Siemens SIMATIC PCS7 zonder SAN?, SafeKit een erkende oplossing op de SCADA-markt"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/nl/safekit-vm-repli-720-720.jpg"
+image: "/images/nl/safekit-vm-repli-720-720.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC PCS7"]
 ---

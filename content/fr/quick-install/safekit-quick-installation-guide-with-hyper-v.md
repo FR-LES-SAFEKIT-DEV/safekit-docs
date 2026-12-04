@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Hyper-V, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Hyper-V, Installation de la solution SafeKit/Hyper-V sous Windows (hyperv.safe), Configuration pas à pas de la solution SafeKit/Hyper-V, Démonstration de la solution SafeKit/Hyper-V"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-vm-repli-720-720-install.jpg"
+image: "/images/fr/safekit-vm-repli-720-720-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité Hyper-V (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
 
-![Installer SafeKit pour la haute disponibilité Hyper-V (hyperv.safe)](/images/fr/safekit-vm-repli-720-720-install.jpg "w:512")
+![Installer SafeKit pour la haute disponibilité Hyper-V (hyperv.safe)](/images/fr/safekit-vm-repli-720-720-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="Hyper-V" mod="hyperv"  %}}
