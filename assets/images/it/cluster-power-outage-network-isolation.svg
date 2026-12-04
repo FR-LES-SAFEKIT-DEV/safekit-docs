@@ -43,7 +43,7 @@
   <text class="label" x="438" y="679" text-anchor="middle">Nodo 2: attivo</text>
   <rect x="835" y="264" width="130" height="54" rx="10" fill="#b9d9f4" stroke="#1b5b9e" stroke-width="3" />
   <text class="label" x="900" y="300" text-anchor="middle">Testimone</text>
-  <path d="M842 320L755 420M960 320l85 100" fill="none" stroke-width="4" stroke-linecap="round" stroke="#28a34a" />
+  <path d="M960 320l85 100" fill="none" stroke-width="4" stroke-linecap="round" stroke="#28a34a" />
   <path d="M842 320L755 420" fill="none" stroke="#e43f3a" stroke-width="5" stroke-dasharray="9 7" />
   <path d="M792 363l20 20m0-20-20 20" fill="none" stroke="#e43f3a" stroke-width="5" />
   <use href="#server" x="675" y="420" />
