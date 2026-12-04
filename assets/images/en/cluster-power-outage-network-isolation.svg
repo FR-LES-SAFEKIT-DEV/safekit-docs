@@ -37,7 +37,7 @@
   <circle cx="438" cy="542" r="28" fill="#22a35a"/>
   <path d="M425 542l9 9 18-20" fill="none" stroke="#fff" stroke-width="5"/>
   <rect x="67" y="647" width="190" height="48" rx="24" fill="#e0e8ee"/>
-  <rect x="343" y="647" width="190" height="48" rx="24" fill="#d0f0d9"/>
+  <rect x="333" y="647" width="210" height="48" rx="24" fill="#d0f0d9"/>
   <text class="label" x="162" y="679" text-anchor="middle">Node 1: OFF</text>
   <text class="label" x="438" y="679" text-anchor="middle">Node 2: ACTIVE</text>
   <rect x="835" y="264" width="130" height="54" rx="10" fill="#b9d9f4" stroke="#1b5b9e" stroke-width="3"/>
@@ -55,7 +55,7 @@
   <circle cx="1053" cy="542" r="28" fill="#22a35a"/>
   <path d="M1040 542l9 9 18-20" fill="none" stroke="#fff" stroke-width="5"/>
   <rect x="653" y="647" width="190" height="48" rx="24" fill="#fff0bd"/>
-  <rect x="958" y="647" width="190" height="48" rx="24" fill="#d0f0d9"/>
+  <rect x="948" y="647" width="210" height="48" rx="24" fill="#d0f0d9"/>
   <text class="label" x="748" y="679" text-anchor="middle">Node 1: WAIT</text>
   <text class="label" x="1053" y="679" text-anchor="middle">Node 2: ACTIVE</text>
   <text class="detail" x="900" y="768" text-anchor="middle">Split-brain checker configured</text>

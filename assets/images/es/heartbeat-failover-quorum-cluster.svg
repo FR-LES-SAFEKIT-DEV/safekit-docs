@@ -82,7 +82,7 @@
   <path d="M548 397h100m0 0-11-8m11 8-11 8" fill="none" stroke="#2088b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
   <text class="label" x="494" y="485" text-anchor="middle">Nodo 1</text>
   <text class="label" x="705" y="485" text-anchor="middle">Nodo 2</text>
-  <rect x="434" y="501" width="120" height="34" rx="17" fill="#778a9c" />
+  <rect x="424" y="501" width="140" height="34" rx="17" fill="#778a9c" />
   <rect x="645" y="501" width="120" height="34" rx="17" fill="#21a05a" />
   <text class="badge" x="494" y="524" text-anchor="middle">DESCONECTADO</text>
   <text class="badge" x="705" y="524" text-anchor="middle">PRIMARIO</text>

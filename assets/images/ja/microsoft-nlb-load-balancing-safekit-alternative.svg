@@ -26,7 +26,7 @@
   <rect x="510" y="90" width="470" height="655" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
   <text class="heading" x="255" y="140" text-anchor="middle">Microsoft NLB</text>
   <text class="heading" x="745" y="140" text-anchor="middle">SafeKit</text>
-  <rect x="176" y="184" width="158" height="46" rx="7" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+  <rect x="165" y="184" width="180" height="46" rx="7" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
   <text class="detail" x="255" y="214" text-anchor="middle">ネットワークスイッチ</text>
   <path d="M255 230v30M255 260l-134 50M255 260v50M255 260l134 50" fill="none" stroke="#368de0" stroke-width="3" />
   <use href="#server" x="81" y="312" />
