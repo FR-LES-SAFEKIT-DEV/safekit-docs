@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Linux, SafeKit High Availability Limitations, Overview of the SafeKit / Linux solution, Installation of the SafeKit / Linux solution (mirror.safe), Step by step configuration of the SafeKit / Linux solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-linux-app-1024-install.jpg"
+image: "/images/en/safekit-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Linux high availability (mirror.safe) {#install-safekit-for-linux-high-availability-mirrorsafe}
 
-![Install SafeKit for Linux high availability (mirror.safe)](/images/en/safekit-linux-app-1024-install.jpg "w:512")
+![Install SafeKit for Linux high availability (mirror.safe)](/images/en/safekit-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Linux" mod="mirror"  %}}

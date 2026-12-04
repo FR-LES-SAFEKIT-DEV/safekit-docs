@@ -7,13 +7,13 @@ lang: "de"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-milestone-xprotect-1024-migration.jpg"
+image: "/images/de/safekit-milestone-xprotect-1024-migration.svg"
 schemaType: "TechArticle"
 ---
 
 # Migration des Milestone-Management-Servers mit SafeKit {#migrating-the-milestone-management-server-with-safekit}
 
-![Migration des Milestone-Management-Servers mit SafeKit](/images/de/safekit-milestone-xprotect-1024-migration.jpg "w:512")
+![Migration des Milestone-Management-Servers mit SafeKit](/images/de/safekit-milestone-xprotect-1024-migration.svg "w:512")
 
 ## Eviden SafeKit {#eviden-safekit}
 

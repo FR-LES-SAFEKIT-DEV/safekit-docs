@@ -7,13 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Firebird, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Firebird, Installazione della soluzione SafeKit/Firebird su Windows e Linux (firebird.safe), Configurazione passo-passo della soluzione SafeKit/Firebird, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--firebird-solution, installation-of-the-safekit--firebird-solution-on-windows-and-linux-firebirdsafe, step-by-step-configuration-of-the-safekit--firebird-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-firebird-1024-install.jpg"
+image: "/images/it/safekit-firebird-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Firebird (firebird.safe) {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![Installa SafeKit per l’alta disponibilità di Firebird (firebird.safe)](/images/it/safekit-firebird-1024-install.jpg "w:512")
+![Installa SafeKit per l’alta disponibilità di Firebird (firebird.safe)](/images/it/safekit-firebird-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Firebird" mod="firebird"  %}}

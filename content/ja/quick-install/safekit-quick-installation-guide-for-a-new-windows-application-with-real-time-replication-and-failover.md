@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Windows の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Windows ソリューションの概要, SafeKit/Windows ソリューションへのインストール (mirror.safe), SafeKit/Windows ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-windows-app-1024-install.jpg"
+image: "/images/ja/safekit-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Windows の高可用性（mirror.safe） {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![SafeKit のインストール：Windows の高可用性（mirror.safe）](/images/ja/safekit-windows-app-1024-install.jpg "w:512")
+![SafeKit のインストール：Windows の高可用性（mirror.safe）](/images/ja/safekit-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Windows" mod="mirror"  %}}

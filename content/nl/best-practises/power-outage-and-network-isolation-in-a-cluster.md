@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Wat zijn de verschillende scenario's in geval van netwerkisolatie in een cluster?, Wat zijn de verschillende scenario's in geval van een stroomstoring in een cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/images/nl/cluster-power-outage-network-isolation.jpg"
+image: "/images/nl/cluster-power-outage-network-isolation.svg"
 schemaType: "TechArticle"
 ---
 
 # Stroomuitval en netwerkisolatie in een cluster {#power-outages-and-network-isolation-in-a-cluster}
 
-![SafeKit-cluster: failover na stroomuitval en split-brainbeveiliging bij netwerkisolatie](/images/nl/cluster-power-outage-network-isolation.jpg "w:512")
+![SafeKit-cluster: failover na stroomuitval en split-brainbeveiliging bij netwerkisolatie](/images/nl/cluster-power-outage-network-isolation.svg "w:512")
 
 {{%  insert-safekit-network-isolation-nl  %}}
  

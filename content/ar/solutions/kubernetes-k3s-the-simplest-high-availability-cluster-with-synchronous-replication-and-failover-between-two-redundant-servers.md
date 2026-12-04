@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ar"
 topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, حدود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/ar/safekit-mirror-k3s-1024.jpg"
+image: "/images/ar/safekit-mirror-k3s-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # التوافر العالي لـ Kubernetes K3s بعقدتين فقط {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![بنية SafeKit للتوافر العالي لـ K3s بعقدتين: IP افتراضي، نسخ في الوقت الفعلي وتجاوز فشل تلقائي](/images/ar/safekit-mirror-k3s-1024.jpg "w:512")
+![بنية SafeKit للتوافر العالي لـ K3s بعقدتين: IP افتراضي، نسخ في الوقت الفعلي وتجاوز فشل تلقائي](/images/ar/safekit-mirror-k3s-1024.svg "w:512")
 
 **توافر عالٍ (HA) بدون مشاركة لمجموعات K3s من عقدتين**
 

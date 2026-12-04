@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor MariaDB, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/MariaDB-oplossing, Installatie van de SafeKit/MariaDB-oplossing op Windows en Linux (mysql.safe), Stapsgewijze configuratie van de SafeKit/MariaDB-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mariadb-solution, installation-of-the-safekit--mariadb-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mariadb-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-mariadb-1024-install.jpg"
+image: "/images/nl/safekit-mariadb-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # MariaDB: SafeKit installeren voor hoge beschikbaarheid (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
 
-![MariaDB: SafeKit installeren voor hoge beschikbaarheid (mysql.safe)](/images/nl/safekit-mariadb-1024-install.jpg "w:512")
+![MariaDB: SafeKit installeren voor hoge beschikbaarheid (mysql.safe)](/images/nl/safekit-mariadb-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-nl app="MariaDB" mod="mysql"  %}}

@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "Windows 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Windows 解决方案概述, 安装 SafeKit/Windows 解决方案 (farm.safe), SafeKit/Windows 解决方案的分步配置, SafeKit farm 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-farm-windows-app-1024-install.jpg"
+image: "/images/zh-hans/safekit-farm-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Windows 负载均衡（farm.safe） {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![安装 SafeKit：Windows 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-windows-app-1024-install.jpg "w:512")
+![安装 SafeKit：Windows 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-zh-hans app="Windows" mod="farm"  %}}

@@ -7,13 +7,13 @@ lang: "es"
 topics: "¿Cómo implementar servidores redundantes activos/pasivos con replicación en tiempo real y conmutación por error?, ¿Cómo implementar servidores redundantes activos/activos con equilibrio de carga de red y conmutación por error?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 51 expressions"
-image: "/images/es/redundant-servers-with-software-only.jpg"
+image: "/images/es/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # Cómo crear servidores redundantes solo con software {#how-to-set-up-redundant-servers-with-software-only}
 
-![Servidores redundantes con SafeKit en Windows y Linux: replicación y conmutación activo/pasivo o balanceo de sesiones TCP activo/activo](/images/es/redundant-servers-with-software-only.jpg "w:728")
+![Servidores redundantes con SafeKit en Windows y Linux: replicación y conmutación activo/pasivo o balanceo de sesiones TCP activo/activo](/images/es/redundant-servers-with-software-only.svg "w:728")
 
 ## ¿Cómo implementar servidores redundantes activos/pasivos con replicación en tiempo real y conmutación por error? {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

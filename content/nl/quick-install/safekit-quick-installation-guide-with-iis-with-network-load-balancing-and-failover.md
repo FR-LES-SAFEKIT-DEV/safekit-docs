@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor IIS, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/IIS-oplossing, Installatie van de SafeKit/IIS-oplossing op Windows (iisfarm.safe), Stapsgewijze configuratie van de SafeKit/IIS-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-iis-1024-install.jpg"
+image: "/images/nl/safekit-farm-iis-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # IIS: SafeKit installeren voor load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![IIS: SafeKit installeren voor load balancing (iisfarm.safe)](/images/nl/safekit-farm-iis-1024-install.jpg "w:512")
+![IIS: SafeKit installeren voor load balancing (iisfarm.safe)](/images/nl/safekit-farm-iis-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="IIS" mod="iis_farm"  %}}

@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Windows, SafeKit High Availability Limitations, Overview of the SafeKit / Windows solution, Installation on the SafeKit / Windows solutions (mirror.safe), Step by step configuration of the SafeKit / Windows solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-windows-app-1024-install.jpg"
+image: "/images/en/safekit-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Windows high availability (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![Install SafeKit for Windows high availability (mirror.safe)](/images/en/safekit-windows-app-1024-install.jpg "w:512")
+![Install SafeKit for Windows high availability (mirror.safe)](/images/en/safekit-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Windows" mod="mirror"  %}}

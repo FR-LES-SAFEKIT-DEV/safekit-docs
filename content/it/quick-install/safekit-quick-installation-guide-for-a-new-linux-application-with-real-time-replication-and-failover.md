@@ -7,13 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Linux, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Linux, Installazione della soluzione SafeKit/Linux (mirror.safe), Configurazione passo-passo della soluzione SafeKit/Linux, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-linux-app-1024-install.jpg"
+image: "/images/it/safekit-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Linux (mirror.safe) {#install-safekit-for-linux-high-availability-mirrorsafe}
 
-![Installa SafeKit per l’alta disponibilità di Linux (mirror.safe)](/images/it/safekit-linux-app-1024-install.jpg "w:512")
+![Installa SafeKit per l’alta disponibilità di Linux (mirror.safe)](/images/it/safekit-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Linux" mod="mirror"  %}}

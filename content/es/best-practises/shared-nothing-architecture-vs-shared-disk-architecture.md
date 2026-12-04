@@ -7,13 +7,13 @@ lang: "es"
 topics: "Arquitectura sin recursos compartidos frente a arquitectura de disco compartido para clústeres de alta disponibilidad, Arquitectura sin recursos compartidos frente a arquitectura de disco compartido: ventajas y desventajas"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 51 expressions"
-image: "/images/es/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/es/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # Sin recursos compartidos vs. disco compartido {#shared-nothing-vs-shared-disk-architecture}
 
-![Arquitectura SafeKit sin recursos compartidos con almacenamiento local replicado frente a un cluster de disco compartido](/images/es/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![Arquitectura SafeKit sin recursos compartidos con almacenamiento local replicado frente a un cluster de disco compartido](/images/es/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## Arquitectura sin recursos compartidos frente a arquitectura de disco compartido para clústeres de alta disponibilidad {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

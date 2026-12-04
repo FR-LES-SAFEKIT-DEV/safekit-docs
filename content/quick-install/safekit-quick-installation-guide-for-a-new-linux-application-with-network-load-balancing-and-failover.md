@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Linux, SafeKit High Availability Limitations, Overview of the SafeKit / Linux solution, Installation of the SafeKit / Linux solution (farm.safe), Step by step configuration of the SafeKit / Linux solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-linux-app-1024-install.jpg"
+image: "/images/en/safekit-farm-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Linux load balancing (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Install SafeKit for Linux load balancing (farm.safe)](/images/en/safekit-farm-linux-app-1024-install.jpg "w:512")
+![Install SafeKit for Linux load balancing (farm.safe)](/images/en/safekit-farm-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="Linux" mod="farm"  %}}

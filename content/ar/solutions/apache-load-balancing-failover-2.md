@@ -7,7 +7,7 @@ lang: "ar"
 topics: "مجموعة farm من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي, كيف تعمل مجموعة farm من SafeKit لـ Apache؟, مقارنة: مجموعة farm من SafeKit مقابل موازنات الحمل المادية, دليل الفيديو: تكوين مجموعة farm من SafeKit, كيف ينفذ SafeKit موازنة حمل الشبكة لـ Apache؟"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-farm-apache-1024.jpg"
+image: "/images/ar/safekit-farm-apache-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Apache"]
 # موازنة حمل وتجاوز فشل مدمجان لـ Apache {#built-in-load-balancing-and-failover-for-apache}
 
 
-{{%  insert-safekit-solution-farm-2-ar app="Apache" guide="/ar/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ar/safekit-farm-apache-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ar app="Apache" guide="/ar/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ar/safekit-farm-apache-1024.svg"  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

@@ -7,13 +7,13 @@ lang: "ja"
 topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/ja/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/ja/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}
 
-![ローカルストレージを複製するSafeKitのシェアードナッシング構成と共有ディスククラスタの比較](/images/ja/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![ローカルストレージを複製するSafeKitのシェアードナッシング構成と共有ディスククラスタの比較](/images/ja/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## 高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, SafeKit High Availability Limitations, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn), Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a Kubernetes K3s high availability cluster?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/en/safekit-mirror-k3s-1024.jpg"
+image: "/images/en/safekit-mirror-k3s-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 ---
 
 # Kubernetes K3s high availability with just two nodes {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![SafeKit architecture for 2-node K3s high availability: virtual IP, real-time replication and automatic failover](/images/en/safekit-mirror-k3s-1024.jpg "w:512")
+![SafeKit architecture for 2-node K3s high availability: virtual IP, real-time replication and automatic failover](/images/en/safekit-mirror-k3s-1024.svg "w:512")
 
 **Shared-nothing high availability (HA) for 2-node K3s clusters**
 

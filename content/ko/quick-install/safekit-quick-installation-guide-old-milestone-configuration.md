@@ -7,13 +7,13 @@ lang: "ko"
 topics: "SafeKit/Milestone XProtect 솔루션의 이전 단계별 구성"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-milestone-xprotect-1024-legacy.jpg"
+image: "/images/ko/safekit-milestone-xprotect-1024-legacy.svg"
 schemaType: "TechArticle"
 ---
 
 # Milestone용 레거시 SafeKit 구성 {#legacy-safekit-configuration-for-milestone}
 
-![Milestone용 레거시 SafeKit 구성](/images/ko/safekit-milestone-xprotect-1024-legacy.jpg "w:512")
+![Milestone용 레거시 SafeKit 구성](/images/ko/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 
 ## SafeKit/Milestone XProtect 솔루션의 이전 단계별 구성 {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

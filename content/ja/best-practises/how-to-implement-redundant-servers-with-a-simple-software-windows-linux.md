@@ -7,13 +7,13 @@ lang: "ja"
 topics: "リアルタイムレプリケーションとフェイルオーバーを用いたアクティブ/パッシブ冗長サーバーの実装方法, ネットワーク負荷分散とフェイルオーバーを用いたアクティブ/アクティブ冗長サーバーを実装する方法は？"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 52 expressions"
-image: "/images/ja/redundant-servers-with-software-only.jpg"
+image: "/images/ja/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # ソフトウェアだけで冗長サーバーを構築する方法 {#how-to-set-up-redundant-servers-with-software-only}
 
-![WindowsおよびLinux向けSafeKitによる冗長サーバー：アクティブ／パッシブ構成の複製とフェイルオーバー、またはアクティブ／アクティブ構成のTCPセッション負荷分散](/images/ja/redundant-servers-with-software-only.jpg "w:728")
+![WindowsおよびLinux向けSafeKitによる冗長サーバー：アクティブ／パッシブ構成の複製とフェイルオーバー、またはアクティブ／アクティブ構成のTCPセッション負荷分散](/images/ja/redundant-servers-with-software-only.svg "w:728")
 
 ## リアルタイムレプリケーションとフェイルオーバーを用いたアクティブ/パッシブ冗長サーバーの実装方法 {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

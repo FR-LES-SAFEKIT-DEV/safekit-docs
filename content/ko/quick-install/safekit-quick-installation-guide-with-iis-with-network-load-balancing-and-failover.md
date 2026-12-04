@@ -7,13 +7,13 @@ lang: "ko"
 topics: "IIS 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/IIS 솔루션 개요, Windows에 SafeKit/IIS 솔루션 설치 (iisfarm.safe), SafeKit/IIS 솔루션의 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-farm-iis-1024-install.jpg"
+image: "/images/ko/safekit-farm-iis-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: IIS 부하 분산 (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![SafeKit 설치: IIS 부하 분산 (iisfarm.safe)](/images/ko/safekit-farm-iis-1024-install.jpg "w:512")
+![SafeKit 설치: IIS 부하 분산 (iisfarm.safe)](/images/ko/safekit-farm-iis-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="IIS" mod="iis_farm"  %}}

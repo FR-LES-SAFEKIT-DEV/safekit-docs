@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Windows?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Windows without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/images/en/safekit-windows-app-1024.jpg"
+image: "/images/en/safekit-windows-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Windows high availability with zero data loss {#windows-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-en app="Windows" guide="/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/images/en/safekit-windows-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-en app="Windows" guide="/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/images/en/safekit-windows-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

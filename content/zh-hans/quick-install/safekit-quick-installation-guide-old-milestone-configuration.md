@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "SafeKit/Milestone XProtect 解决方案的旧版分步配置"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-milestone-xprotect-1024-legacy.jpg"
+image: "/images/zh-hans/safekit-milestone-xprotect-1024-legacy.svg"
 schemaType: "TechArticle"
 ---
 
 # Milestone 的旧版 SafeKit 配置 {#legacy-safekit-configuration-for-milestone}
 
-![Milestone 的旧版 SafeKit 配置](/images/zh-hans/safekit-milestone-xprotect-1024-legacy.jpg "w:512")
+![Milestone 的旧版 SafeKit 配置](/images/zh-hans/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 
 ## SafeKit/Milestone XProtect 解决方案的旧版分步配置 {#old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution}
 

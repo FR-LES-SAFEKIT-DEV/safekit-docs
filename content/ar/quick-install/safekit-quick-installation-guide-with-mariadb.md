@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع MariaDB عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/MariaDB, تثبيت حل SafeKit/MariaDB على نظامي التشغيل Windows و Linux (mysql.safe), إعداد حل SafeKit/MariaDB خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mariadb-solution, installation-of-the-safekit--mariadb-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mariadb-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-mariadb-1024-install.jpg"
+image: "/images/ar/safekit-mariadb-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ MariaDB (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
 
-![تثبيت SafeKit للتوافر العالي لـ MariaDB (mysql.safe)](/images/ar/safekit-mariadb-1024-install.jpg "w:512")
+![تثبيت SafeKit للتوافر العالي لـ MariaDB (mysql.safe)](/images/ar/safekit-mariadb-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="MariaDB" mod="mysql"  %}}

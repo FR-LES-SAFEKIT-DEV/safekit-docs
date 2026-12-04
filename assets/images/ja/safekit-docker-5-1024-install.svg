@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="810" viewBox="0 0 512 810" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+  <title id="title">インストールガイド — SafeKit mirrorクラスター — Docker</title>
+  <desc id="description">Dockerの高可用性. クライアントは仮想IPを介してプライマリサーバーへ接続します。SafeKitはアプリケーションデータをリアルタイムでセカンダリサーバーへ同期レプリケーションします。障害時にはアプリケーションと仮想IPがセカンダリへ切り替わり、復旧後は自動フェイルバックできます。共有ストレージ不要の2台構成です。</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #082d60; }
+      .title { font-size: 26px; font-weight: 700; }
+      .subtitle { font-size: 19px; }
+      .label { font-size: 18px; font-weight: 700; }
+      .small { font-size: 17px; }
+      .wire { fill: none; stroke: #0876d4; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="server-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#155b9c" />
+      <stop offset="1" stop-color="#082d60" />
+    </linearGradient>
+    <symbol id="client" viewBox="0 0 64 54">
+      <rect x="4" y="3" width="56" height="37" rx="3" fill="#e1f1ff" stroke="#082d60" stroke-width="3" />
+      <circle cx="32" cy="15" r="6" fill="#0876d4" />
+      <path d="M20 33C20 22 44 22 44 33Z" fill="#0876d4" />
+      <path d="M1 46H63M32 40V46" stroke="#082d60" stroke-width="3" stroke-linecap="round" />
+    </symbol>
+    <symbol id="server" viewBox="0 0 112 180">
+      <rect x="2" y="2" width="108" height="174" rx="10" fill="url(#server-fill)" stroke="#082d60" stroke-width="3" />
+      <path d="M18 22H94M18 34H94M18 46H94" fill="none" stroke="#a8d8ff" stroke-width="4" stroke-linecap="round" />
+      <circle cx="56" cy="63" r="5" fill="#fff" />
+      <rect x="15" y="82" width="82" height="50" rx="5" fill="none" stroke="#fff" stroke-width="3" />
+      <path d="M15 94H97M26 104H86M26 115H72" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+      <circle cx="24" cy="88" r="2" fill="#fff" />
+      <circle cx="31" cy="88" r="2" fill="#fff" />
+      <circle cx="38" cy="88" r="2" fill="#fff" />
+    </symbol>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#0876d4" />
+    </marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#079353" />
+    </marker>
+  </defs>
+
+  <g transform="translate(0 50)"><rect width="512" height="760" fill="#fff" />
+  <text x="256" y="41" text-anchor="middle" class="title">SafeKit mirrorクラスター</text>
+  <text x="256" y="72" text-anchor="middle" class="subtitle" style="font-size:14px">Dockerの高可用性</text>
+
+  <use href="#client" x="125" y="91" width="64" height="54" />
+  <use href="#client" x="224" y="91" width="64" height="54" />
+  <use href="#client" x="323" y="91" width="64" height="54" />
+  <path d="M157 144V160H355V144M256 145V181" class="wire" />
+  <rect x="176" y="183" width="160" height="43" rx="21" fill="#0876d4" />
+  <text x="256" y="211" text-anchor="middle" style="font-size:21px;font-weight:700;fill:#fff">仮想IP</text>
+
+  <path d="M196 228L110 279" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M316 228L402 279" class="wire" stroke-dasharray="6 6" marker-end="url(#blue-arrow)" />
+  <rect x="39" y="284" width="142" height="34" rx="17" fill="#079353" />
+  <text x="110" y="307" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">プライマリ</text>
+  <rect x="331" y="284" width="142" height="34" rx="17" fill="#687c90" />
+  <text x="402" y="307" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">セカンダリ</text>
+
+  <use href="#server" x="54" y="327" width="112" height="180" />
+  <use href="#server" x="346" y="327" width="112" height="180" />
+  <text x="110" y="483" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff" direction="ltr">Docker</text>
+  <text x="402" y="483" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff" direction="ltr">Docker</text>
+
+  <text x="256" y="366" text-anchor="middle" class="label" style="fill:#079353">リアルタイム</text>
+  <text x="256" y="390" text-anchor="middle" class="label" style="fill:#079353">同期</text>
+  <text x="256" y="414" text-anchor="middle" class="label" style="fill:#079353">レプリケーション</text>
+  <path d="M180 438H330" fill="none" stroke="#079353" stroke-width="5" marker-end="url(#green-arrow)" />
+  <text x="256" y="465" text-anchor="middle" class="small">データ損失なし</text>
+
+  <text x="110" y="534" text-anchor="middle" class="label">サーバー1</text>
+  <text x="402" y="534" text-anchor="middle" class="label">サーバー2</text>
+  <text x="256" y="560" text-anchor="middle" class="label">自動フェイルオーバー</text>
+  <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
+  <text x="256" y="641" text-anchor="middle" class="label">自動フェイルバック</text>
+
+  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="708" text-anchor="middle" class="label">2台のサーバー · 共有ストレージ不要</text>
+</g><rect width="512" height="50" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">インストールガイド</text></svg>

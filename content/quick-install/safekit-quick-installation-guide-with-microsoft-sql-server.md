@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Microsoft SQL Server, SafeKit High Availability Limitations, Overview of the SafeKit / Microsoft SQL Server solution, Installation of the SafeKit / Microsoft SQL Server solution on Windows (sqlserver.safe), Step by step configuration of the SafeKit / Microsoft SQL Server solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-sql-server-6-1024-install.jpg"
+image: "/images/en/safekit-sql-server-6-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for SQL Server high availability (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![Install SafeKit for SQL Server high availability (sqlserver.safe)](/images/en/safekit-sql-server-6-1024-install.jpg "w:512")
+![Install SafeKit for SQL Server high availability (sqlserver.safe)](/images/en/safekit-sql-server-6-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Microsoft SQL Server" mod="sqlserver"  %}}

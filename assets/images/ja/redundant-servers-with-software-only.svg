@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
+  <title id="title">ソフトウェアだけでサーバーを冗長化</title>
+  <desc id="description">SafeKit mirrorは稼働／待機の2台、仮想IP、同期ファイル複製、自動フェイルオーバーを使用します。復旧後に障害サーバーを再同期します。SafeKit farmは稼働中のサーバーにTCPセッションを分散し、障害後の新規セッションを利用可能なサーバーへ送り、復旧サーバーを自動的に再統合します。いずれもオンプレミスやクラウドの物理・仮想サーバーで動作します。</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
+      .title { font-size: 31px; font-weight: 700; }
+      .subtitle { font-size: 22px; font-weight: 700; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 700; }
+      .small { font-size: 15px; font-weight: 700; }
+      .white { fill: #fff; }
+      .green { fill: #16834a; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="90" height="100" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="10" y="11" width="70" height="17" rx="3" fill="#bddbf3" />
+      <rect x="10" y="37" width="70" height="17" rx="3" fill="#bddbf3" />
+      <rect x="10" y="63" width="70" height="17" rx="3" fill="#bddbf3" />
+      <circle cx="73" cy="89" r="5" fill="#20a05a" />
+    </g>
+  </defs>
+  <rect width="1200" height="950" fill="#fff" />
+  <text class="title" x="600" y="53" text-anchor="middle">ソフトウェアだけでサーバーを冗長化</text>
+  <text class="subtitle" x="600" y="88" text-anchor="middle">WindowsとLinux向けSafeKit</text>
+  <rect x="20" y="112" width="1160" height="370" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="20" y="500" width="1160" height="370" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <text class="heading" x="43" y="165">mirrorクラスター</text>
+  <text class="label" x="43" y="198">稼働 / 待機</text>
+  <text class="heading" x="43" y="553">farmクラスター</text>
+  <text class="label" x="43" y="586">稼働 / 稼働</text>
+  <path d="M248 135v322M898 135v322M248 523v322M898 523v322" stroke="#c7ddea" stroke-width="2" />
+  <rect x="475" y="132" width="155" height="38" rx="8" fill="#1762b3" />
+  <text class="label white" x="552" y="158" text-anchor="middle">仮想IP</text>
+  <path d="M475 163l-100 35m255-35 104 35" fill="none" stroke="#368de0" stroke-width="3" />
+  <rect x="302" y="211" width="146" height="35" rx="6" fill="#20a05a" />
+  <rect x="661" y="211" width="146" height="35" rx="6" fill="#e6f5eb" stroke="#20a05a" stroke-width="2" stroke-dasharray="6 4" />
+  <text class="small white" x="375" y="234" text-anchor="middle">アプリ</text>
+  <text class="small" x="734" y="234" text-anchor="middle">アプリ</text>
+  <use href="#server" x="330" y="258" />
+  <use href="#server" x="689" y="258" />
+  <text class="small" x="375" y="387" text-anchor="middle">プライマリ</text>
+  <text class="small" x="734" y="387" text-anchor="middle">セカンダリ</text>
+  <text class="small" x="555" y="283" text-anchor="middle" style="font-size:14px">ファイルの同期複製</text>
+  <path d="M438 305h230m0 0-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="small" x="555" y="442" text-anchor="middle">共有ディスク不要</text>
+  <text class="label" x="1038" y="185" text-anchor="middle">自動フェイルオーバー</text>
+  <text class="small" x="1038" y="232" text-anchor="middle">セカンダリで</text>
+  <text class="small" x="1038" y="258" text-anchor="middle">アプリを再起動</text>
+  <text class="small" x="1038" y="323" text-anchor="middle">仮想IPはアプリと</text>
+  <text class="small" x="1038" y="349" text-anchor="middle">ともに移動</text>
+  <text class="small" x="1038" y="414" text-anchor="middle" style="font-size:14px">自動再同期</text>
+  <rect x="475" y="520" width="155" height="38" rx="8" fill="#1762b3" />
+  <text class="label white" x="552" y="546" text-anchor="middle">仮想IP</text>
+  <path d="M552 558v27m0 0-156 39m156-39v39m0-39 156 39" fill="none" stroke="#22a35a" stroke-width="3" />
+  <text class="small green" x="746" y="588" text-anchor="middle">TCPセッションの負荷分散</text>
+  <use href="#server" x="330" y="642" />
+  <use href="#server" x="507" y="642" />
+  <use href="#server" x="684" y="642" />
+  <text class="small" x="375" y="770" text-anchor="middle">稼働中</text>
+  <text class="small" x="552" y="770" text-anchor="middle">稼働中</text>
+  <text class="small" x="729" y="770" text-anchor="middle">稼働中</text>
+  <text class="small" x="552" y="828" text-anchor="middle">同じフロントエンドアプリ</text>
+  <text class="small" x="1038" y="585" text-anchor="middle">障害サーバーを除外</text>
+  <text class="small" x="1038" y="650" text-anchor="middle">新規セッションを</text>
+  <text class="small" x="1038" y="676" text-anchor="middle">利用可能なサーバーへ</text>
+  <text class="small" x="1038" y="741" text-anchor="middle">復旧したサーバーを</text>
+  <text class="small" x="1038" y="767" text-anchor="middle">自動的に再統合</text>
+  <text class="label" x="600" y="922" text-anchor="middle">物理・仮想サーバー · オンプレミスまたはクラウド</text>
+</svg>

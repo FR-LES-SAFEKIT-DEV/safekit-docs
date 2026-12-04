@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Linux, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Linux, Instalação da solução SafeKit/Linux (farm.safe), Configuração passo a passo da solução SafeKit/Linux, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-farm-linux-app-1024-install.jpg"
+image: "/images/pt-br/safekit-farm-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga de Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Instalar SafeKit para balanceamento de carga de Linux (farm.safe)](/images/pt-br/safekit-farm-linux-app-1024-install.jpg "w:512")
+![Instalar SafeKit para balanceamento de carga de Linux (farm.safe)](/images/pt-br/safekit-farm-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-br app="Linux" mod="farm"  %}}

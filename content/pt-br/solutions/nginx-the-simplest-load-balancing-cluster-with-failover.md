@@ -7,7 +7,7 @@ lang: "pt-br"
 topics: "Cluster farm SafeKit: balanceamento de carga por software e failover automático, Como funciona o cluster farm SafeKit para NGINX?, Comparação: cluster farm SafeKit e balanceadores de carga de hardware, Guia em vídeo: configurar um cluster farm SafeKit, Como o SafeKit implementa o balanceamento de carga de rede para NGINX?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-br/safekit-farm-nginx-1024.jpg"
+image: "/images/pt-br/safekit-farm-nginx-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["NGINX"]
 # NGINX: balanceamento de carga e failover integrados {#built-in-load-balancing-and-failover-for-nginx}
 
 
-{{%  insert-safekit-solution-farm-2-pt-br app="NGINX" guide="/pt-br/quick-install/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/" img="/images/pt-br/safekit-farm-nginx-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-pt-br app="NGINX" guide="/pt-br/quick-install/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/" img="/images/pt-br/safekit-farm-nginx-1024.svg"  %}}
 
 {{%  insert-safekit-hub-pt-br  %}}
 

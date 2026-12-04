@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "Firebird 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Firebird 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit/Firebird 解决方案 (firebird.safe), SafeKit/Firebird 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--firebird-solution, installation-of-the-safekit--firebird-solution-on-windows-and-linux-firebirdsafe, step-by-step-configuration-of-the-safekit--firebird-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-firebird-1024-install.jpg"
+image: "/images/zh-hans/safekit-firebird-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Firebird 高可用（firebird.safe） {#install-safekit-for-firebird-high-availability-firebirdsafe}
 
-![安装 SafeKit：Firebird 高可用（firebird.safe）](/images/zh-hans/safekit-firebird-1024-install.jpg "w:512")
+![安装 SafeKit：Firebird 高可用（firebird.safe）](/images/zh-hans/safekit-firebird-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Firebird" mod="firebird"  %}}

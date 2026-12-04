@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Apache, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Apache-oplossing, Installatie van de SafeKit/Apache-oplossing op Windows en Linux (apachefarm.safe), Stapsgewijze configuratie van de SafeKit/Apache-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-apache-1024-install.jpg"
+image: "/images/nl/safekit-farm-apache-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Apache: SafeKit installeren voor load balancing (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![Apache: SafeKit installeren voor load balancing (apachefarm.safe)](/images/nl/safekit-farm-apache-1024-install.jpg "w:512")
+![Apache: SafeKit installeren voor load balancing (apachefarm.safe)](/images/nl/safekit-farm-apache-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="Apache" mod="apache_farm"  %}}

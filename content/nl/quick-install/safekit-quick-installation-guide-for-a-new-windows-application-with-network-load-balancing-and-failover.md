@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Windows, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Windows oplossing, Installatie van de SafeKit/Windows-oplossing (farm.safe), Stapsgewijze configuratie van de SafeKit/Windows-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-windows-app-1024-install.jpg"
+image: "/images/nl/safekit-farm-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Windows: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![Windows: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-windows-app-1024-install.jpg "w:512")
+![Windows: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-nl app="Windows" mod="farm"  %}}

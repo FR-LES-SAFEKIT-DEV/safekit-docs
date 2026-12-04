@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ar"
 topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman, كيف تعمل مجموعة mirror من SafeKit لـ Podman؟, حدود التوافر العالي في SafeKit, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Podman, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/ar/safekit-podman-5-1024.jpg"
+image: "/images/ar/safekit-podman-5-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # التوافر العالي لـ Podman دون فقدان البيانات {#podman-high-availability-with-zero-data-loss}
 
-![بنية مجموعة التوافر العالي SafeKit لـ Podman: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/images/ar/safekit-podman-5-1024.jpg "w:512")
+![بنية مجموعة التوافر العالي SafeKit لـ Podman: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/images/ar/safekit-podman-5-1024.svg "w:512")
 
 **التوافر العالي لحاويات Podman مع بنية SafeKit دون SAN.**
 

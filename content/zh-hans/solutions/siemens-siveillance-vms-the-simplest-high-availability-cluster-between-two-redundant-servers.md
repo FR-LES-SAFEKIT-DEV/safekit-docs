@@ -7,7 +7,7 @@ lang: "zh-hans"
 topics: "SafeKit 快速安装指南，适用于 Siemens Siveillance VMS 和 SQL（SiveillanceVMS.safe mirror 模块）, SafeKit 高可用性：主要优势, 适用于 Milestone XProtect 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Milestone XProtect 实现高可用性集群？"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/zh-hans/safekit-milestone-xprotect-1024.jpg"
+image: "/images/zh-hans/safekit-milestone-xprotect-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
@@ -21,7 +21,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 <a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 模块 ></a> 
 
 
-{{%  insert-safekit-solution-mirror-2-zh-hans app="Milestone XProtect" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/zh-hans/safekit-milestone-xprotect-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-zh-hans app="Milestone XProtect" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/zh-hans/safekit-milestone-xprotect-1024.svg"  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

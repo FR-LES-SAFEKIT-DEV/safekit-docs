@@ -7,13 +7,13 @@ lang: "it"
 topics: "Come implementare server ridondanti attivi/passivi con replica in tempo reale e failover?, Come implementare server ridondanti attivi/attivi con bilanciamento del carico di rete e failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 41 expressions"
-image: "/images/it/redundant-servers-with-software-only.jpg"
+image: "/images/it/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # Come creare server ridondanti solo via software {#how-to-set-up-redundant-servers-with-software-only}
 
-![Server ridondanti con SafeKit su Windows e Linux: replica e failover attivo/passivo oppure bilanciamento delle sessioni TCP attivo/attivo](/images/it/redundant-servers-with-software-only.jpg "w:728")
+![Server ridondanti con SafeKit su Windows e Linux: replica e failover attivo/passivo oppure bilanciamento delle sessioni TCP attivo/attivo](/images/it/redundant-servers-with-software-only.svg "w:728")
 
 ## Come implementare server ridondanti attivi/passivi con replica in tempo reale e failover? {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

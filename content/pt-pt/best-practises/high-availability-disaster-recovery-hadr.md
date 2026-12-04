@@ -7,13 +7,13 @@ lang: "pt-pt"
 topics: "Replicação Síncrona SafeKit para Alta Disponibilidade (HA) vs. Replicação Assíncrona de Backup para Recuperação de Desastres (DR), Índice, HADR Síncrono: Perda de Dados Zero em Redes Rápidas (LAN/VLAN), HADR assíncrono: Recuperação de desastres em redes lentas (WAN), Como combinar HADR e cópias de segurança para uma resiliência total do sistema, Comparação de Arquiteturas HADR: Redes Rápidas vs. Lentas, Guia em Vídeo: Como Implementar HADR com SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/pt-pt/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/pt-pt/safekit-backup-3-nodes-5-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilidade e recuperação de desastres com SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
-![Um diagrama técnico que mostra por que a Alta Disponibilidade (SafeKit) e as Cópias de Segurança são complementares: SafeKit lida com failover de hardware/software através de replicação síncrona, enquanto a cópia de segurança assíncrona protege contra ransomware e erros lógicos.](/images/pt-pt/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Um diagrama técnico que mostra por que a Alta Disponibilidade (SafeKit) e as Cópias de Segurança são complementares: SafeKit lida com failover de hardware/software através de replicação síncrona, enquanto a cópia de segurança assíncrona protege contra ransomware e erros lógicos.](/images/pt-pt/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Replicação Síncrona SafeKit para Alta Disponibilidade (HA) vs. Replicação Assíncrona de Backup para Recuperação de Desastres (DR) {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 

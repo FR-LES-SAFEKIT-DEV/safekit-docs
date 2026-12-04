@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para IIS, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/IIS, Instalação da solução SafeKit/IIS no Windows (iisfarm.safe), Configuração passo a passo da solução SafeKit/IIS, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-farm-iis-1024-install.jpg"
+image: "/images/pt-br/safekit-farm-iis-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga de IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![Instalar SafeKit para balanceamento de carga de IIS (iisfarm.safe)](/images/pt-br/safekit-farm-iis-1024-install.jpg "w:512")
+![Instalar SafeKit para balanceamento de carga de IIS (iisfarm.safe)](/images/pt-br/safekit-farm-iis-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-pt-br app="IIS" mod="iis_farm"  %}}

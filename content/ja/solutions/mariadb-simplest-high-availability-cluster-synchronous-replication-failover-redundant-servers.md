@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit 高可用性：主なメリット, MariaDB 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで MariaDB 向けの高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ja/safekit-mariadb-1024.jpg"
+image: "/images/ja/safekit-mariadb-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["MariaDB"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["MariaDB"]
 # MariaDB の高可用性（データ損失ゼロ） {#mariadb-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-ja app="MariaDB" guide="/ja/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/ja/safekit-mariadb-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ja app="MariaDB" guide="/ja/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/ja/safekit-mariadb-1024.svg"  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 

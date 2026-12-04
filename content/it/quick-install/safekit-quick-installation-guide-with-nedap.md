@@ -7,13 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Nedap, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Nedap, Installazione della soluzione SafeKit/Nedap su Windows (nedap.safe), Configurazione passo-passo della soluzione SafeKit/Nedap, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-nedap-1024-install.jpg"
+image: "/images/it/safekit-nedap-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Nedap AEOS (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![Installa SafeKit per l’alta disponibilità di Nedap AEOS (nedap.safe)](/images/it/safekit-nedap-1024-install.jpg "w:512")
+![Installa SafeKit per l’alta disponibilità di Nedap AEOS (nedap.safe)](/images/it/safekit-nedap-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Nedap" mod="nedap"  %}}

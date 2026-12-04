@@ -7,7 +7,7 @@ lang: "ja"
 topics: "SafeKit farm クラスター：ソフトウェア負荷分散と自動フェイルオーバー, NGINX 向け SafeKit farm クラスターはどのように動作しますか？, 比較：SafeKit farm クラスターとハードウェアロードバランサー, ビデオガイド：SafeKit farm クラスターの構成, SafeKit は NGINX 向けのネットワーク負荷分散をどのように実装しますか？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ja/safekit-farm-nginx-1024.jpg"
+image: "/images/ja/safekit-farm-nginx-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["NGINX"]
 # NGINX 向け組み込み型の負荷分散とフェイルオーバー {#built-in-load-balancing-and-failover-for-nginx}
 
 
-{{%  insert-safekit-solution-farm-2-ja app="NGINX" guide="/ja/quick-install/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/" img="/images/ja/safekit-farm-nginx-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-ja app="NGINX" guide="/ja/quick-install/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/" img="/images/ja/safekit-farm-nginx-1024.svg"  %}}
 
 {{%  insert-safekit-hub-ja  %}}
 

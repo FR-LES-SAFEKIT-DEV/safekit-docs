@@ -7,14 +7,14 @@ lang: "it"
 topics: "Cluster farm SafeKit: bilanciamento del carico software e failover automatico, Come funziona il cluster farm SafeKit per Windows?, Confronto: cluster farm SafeKit e load balancer hardware, Video guida: configurare un cluster farm SafeKit, Come implementa SafeKit il bilanciamento del carico di rete per Windows?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/it/safekit-farm-windows-app-1024.jpg"
+image: "/images/it/safekit-farm-windows-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Bilanciamento del carico e failover integrati per Windows {#built-in-load-balancing-and-failover-for-windows}
 
 
-{{%  insert-safekit-solution-farm-2-it app="Windows" guide="/it/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/it/safekit-farm-windows-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-it app="Windows" guide="/it/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/it/safekit-farm-windows-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-it  %}}
 

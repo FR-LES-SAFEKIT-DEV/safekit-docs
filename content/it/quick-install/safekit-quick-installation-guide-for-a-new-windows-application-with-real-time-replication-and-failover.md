@@ -7,13 +7,13 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Windows, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Windows, Installazione sulle soluzioni SafeKit/Windows (mirror.safe), Configurazione passo-passo della soluzione SafeKit/Windows, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-windows-app-1024-install.jpg"
+image: "/images/it/safekit-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Windows (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![Installa SafeKit per l’alta disponibilità di Windows (mirror.safe)](/images/it/safekit-windows-app-1024-install.jpg "w:512")
+![Installa SafeKit per l’alta disponibilità di Windows (mirror.safe)](/images/it/safekit-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-it app="Windows" mod="mirror"  %}}

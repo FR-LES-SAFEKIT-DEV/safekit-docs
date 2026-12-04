@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "Windows 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Windows 解决方案概述, 在 SafeKit/Windows 解决方案上安装 (mirror.safe), SafeKit/Windows 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-windows-app-1024-install.jpg"
+image: "/images/zh-hans/safekit-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Windows 高可用（mirror.safe） {#install-safekit-for-windows-high-availability-mirrorsafe}
 
-![安装 SafeKit：Windows 高可用（mirror.safe）](/images/zh-hans/safekit-windows-app-1024-install.jpg "w:512")
+![安装 SafeKit：Windows 高可用（mirror.safe）](/images/zh-hans/safekit-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Windows" mod="mirror"  %}}

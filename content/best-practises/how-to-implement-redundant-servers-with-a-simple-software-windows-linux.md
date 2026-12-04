@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "How to implement active/passive redundant servers with real-time replication and failover?, How to implement active/active redundant servers with network load balancing and failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
-image: "/images/en/redundant-servers-with-software-only.jpg"
+image: "/images/en/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # How to set up redundant servers with software only {#how-to-set-up-redundant-servers-with-software-only}
 
-![Redundant servers with SafeKit on Windows and Linux: active/passive replication and failover, or active/active TCP session load balancing](/images/en/redundant-servers-with-software-only.jpg "w:728")
+![Redundant servers with SafeKit on Windows and Linux: active/passive replication and failover, or active/active TCP session load balancing](/images/en/redundant-servers-with-software-only.svg "w:728")
 
 ## How to implement active/passive redundant servers with real-time replication and failover? {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

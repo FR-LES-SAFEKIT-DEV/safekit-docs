@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Apache عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Apache, تثبيت حل SafeKit/Apache على نظامي Windows و Linux (apachefarm.safe), إعداد حل SafeKit/Apache خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-apache-1024-install.jpg"
+image: "/images/ar/safekit-farm-apache-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
 
-![تثبيت SafeKit لموازنة الحمل لـ Apache (apachefarm.safe)](/images/ar/safekit-farm-apache-1024-install.jpg "w:512")
+![تثبيت SafeKit لموازنة الحمل لـ Apache (apachefarm.safe)](/images/ar/safekit-farm-apache-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ar app="Apache" mod="apache_farm"  %}}

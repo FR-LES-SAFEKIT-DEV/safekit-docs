@@ -7,13 +7,13 @@ lang: "it"
 topics: "Architettura shared-nothing vs. architettura a disco condiviso per cluster ad alta disponibilità, Architettura shared-nothing vs. architettura a disco condiviso: pro e contro"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 41 expressions"
-image: "/images/it/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/it/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # Architettura shared-nothing vs. a disco condiviso {#shared-nothing-vs-shared-disk-architecture}
 
-![Architettura SafeKit shared-nothing con storage locale replicato rispetto a un cluster a disco condiviso](/images/it/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![Architettura SafeKit shared-nothing con storage locale replicato rispetto a un cluster a disco condiviso](/images/it/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## Architettura shared-nothing vs. architettura a disco condiviso per cluster ad alta disponibilità {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

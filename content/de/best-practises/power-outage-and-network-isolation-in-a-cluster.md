@@ -7,13 +7,13 @@ lang: "de"
 topics: "Welche verschiedenen Szenarien gibt es bei Netzwerktrennung in einem Cluster?, Welche verschiedenen Szenarien gibt es bei einem Stromausfall in einem Cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 54 expressions"
-image: "/images/de/cluster-power-outage-network-isolation.jpg"
+image: "/images/de/cluster-power-outage-network-isolation.svg"
 schemaType: "TechArticle"
 ---
 
 # Stromausfälle und Netzwerkisolierung im Cluster {#power-outages-and-network-isolation-in-a-cluster}
 
-![SafeKit-Cluster: Failover nach Stromausfall und Split-Brain-Schutz bei Netzwerkisolierung](/images/de/cluster-power-outage-network-isolation.jpg "w:512")
+![SafeKit-Cluster: Failover nach Stromausfall und Split-Brain-Schutz bei Netzwerkisolierung](/images/de/cluster-power-outage-network-isolation.svg "w:512")
 
 {{%  insert-safekit-network-isolation-de  %}}
  

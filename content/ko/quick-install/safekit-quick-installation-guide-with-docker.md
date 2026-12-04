@@ -7,13 +7,13 @@ lang: "ko"
 topics: "Docker 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Docker 솔루션 개요, Linux에 SafeKit/Docker 솔루션 설치 (mirror.safe), SafeKit/Docker 솔루션 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-docker-5-1024-install.jpg"
+image: "/images/ko/safekit-docker-5-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Docker 고가용성 (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
 
-![SafeKit 설치: Docker 고가용성 (mirror.safe)](/images/ko/safekit-docker-5-1024-install.jpg "w:512")
+![SafeKit 설치: Docker 고가용성 (mirror.safe)](/images/ko/safekit-docker-5-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Docker" mod="mirror"  %}}

@@ -7,7 +7,7 @@ lang: "de"
 topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für IIS?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für IIS?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-farm-iis-1024.jpg"
+image: "/images/de/safekit-farm-iis-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["IIS"]
 # IIS: integrierte Lastverteilung und Failover {#built-in-load-balancing-and-failover-for-iis}
 
 
-{{%  insert-safekit-solution-farm-2-de app="IIS" guide="/de/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/" img="/images/de/safekit-farm-iis-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-de app="IIS" guide="/de/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/" img="/images/de/safekit-farm-iis-1024.svg"  %}}
 
 {{%  insert-safekit-hub-de  %}}
 

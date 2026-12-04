@@ -7,7 +7,7 @@ lang: "es"
 topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para PostgreSQL?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para PostgreSQL sin SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-postgresql-1024.jpg"
+image: "/images/es/safekit-postgresql-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["PostgreSQL"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["PostgreSQL"]
 # Alta disponibilidad de PostgreSQL sin pérdida de datos {#postgresql-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-es app="PostgreSQL" guide="/es/quick-install/safekit-quick-installation-guide-with-postgresql/" img="/images/es/safekit-postgresql-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-es app="PostgreSQL" guide="/es/quick-install/safekit-quick-installation-guide-with-postgresql/" img="/images/es/safekit-postgresql-1024.svg"  %}}
 
 {{%  insert-safekit-hub-es  %}}
 

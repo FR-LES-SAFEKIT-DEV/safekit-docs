@@ -6,14 +6,14 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit farm cluster: software load balancing and automatic failover, How does the SafeKit farm cluster work for Windows?, Comparison: SafeKit farm cluster vs. hardware load balancers, Video guide: configuring a SafeKit farm cluster, How does SafeKit implement network load balancing for Windows?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
-image: "/images/en/safekit-farm-windows-app-1024.jpg"
+image: "/images/en/safekit-farm-windows-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Built-in load balancing and failover for Windows {#built-in-load-balancing-and-failover-for-windows}
 
 
-{{%  insert-safekit-solution-farm-2-en app="Windows" guide="/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-windows-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-en app="Windows" guide="/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-windows-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

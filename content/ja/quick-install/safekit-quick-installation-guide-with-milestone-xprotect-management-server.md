@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Milestone XProtect の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Milestone XProtect ソリューションの概要, Windows への SafeKit/Milestone XProtect ソリューションのインストール (milestone.safe), SafeKit/Milestone XProtect ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-milestone-xprotect-1024-install.jpg"
+image: "/images/ja/safekit-milestone-xprotect-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe） {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe）](/images/ja/safekit-milestone-xprotect-1024-install.jpg "w:512")
+![SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe）](/images/ja/safekit-milestone-xprotect-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Milestone XProtect" mod="milestone"  %}}

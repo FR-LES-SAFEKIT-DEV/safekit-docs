@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Kubernetes の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Kubernetes ソリューションの概要, Linux (k3s.safe) への SafeKit/Kubernetes ソリューションのインストールと設定, クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-mirror-k3s-1024-install.jpg"
+image: "/images/ja/safekit-mirror-k3s-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）](/images/ja/safekit-mirror-k3s-1024-install.jpg "w:512")
+![SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）](/images/ja/safekit-mirror-k3s-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Kubernetes" mod="k3s"  %}}

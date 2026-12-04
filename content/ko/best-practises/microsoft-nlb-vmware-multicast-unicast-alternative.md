@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "ko"
 topics: "Microsoft NLB 멀티캐스트 모드, IGMP를 사용하는 Microsoft NLB 멀티캐스트, Microsoft NLB 유니캐스트 모드, SafeKit 대안, Windows용 SafeKit farm 클러스터는 어떻게 작동합니까?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/ko/microsoft-nlb-load-balancing-safekit-alternative.jpg"
+image: "/images/ko/microsoft-nlb-load-balancing-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB 부하 분산과 SafeKit 대안 {#microsoft-nlb-alternative-for-vmware}
 
-![Microsoft NLB의 네트워크 설정 요구 사항과 동일한 계층 2 네트워크에서 작동하는 SafeKit 부하 분산 비교](/images/ko/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+![Microsoft NLB의 네트워크 설정 요구 사항과 동일한 계층 2 네트워크에서 작동하는 SafeKit 부하 분산 비교](/images/ko/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing(NLB)은 공유 가상 IP 주소를 통해 들어오는 트래픽을 Windows 서버 간에 분산합니다. **유니캐스트**, **멀티캐스트**, **IGMP 멀티캐스트**의 세 가지 작동 모드를 지원합니다. 물리 서버와 가상 서버 모두 모드에 따라 네트워크 요구 사항이 다릅니다. 모드와 네트워크 인프라에 따라 NLB에는 스위치나 라우터의 특수 설정이 필요합니다. 반면 SafeKit은 모든 클러스터 서버가 동일한 계층 2 네트워크와 IP 서브넷을 공유하면 스위치나 라우터의 특수 설정이 필요하지 않습니다.
 

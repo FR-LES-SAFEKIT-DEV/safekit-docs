@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Shared-nothing-architectuur versus architectuur met gedeelde schijf voor high-availability-clusters, Shared-nothing-architectuur versus architectuur met gedeelde schijf: voor- en nadelen"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/nl/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/nl/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # Shared-nothing- versus shared-disk-architectuur {#shared-nothing-vs-shared-disk-architecture}
 
-![SafeKit-shared-nothing-architectuur met gerepliceerde lokale opslag vergeleken met een shared-diskcluster](/images/nl/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![SafeKit-shared-nothing-architectuur met gerepliceerde lokale opslag vergeleken met een shared-diskcluster](/images/nl/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## Shared-nothing-architectuur versus architectuur met gedeelde schijf voor high-availability-clusters {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

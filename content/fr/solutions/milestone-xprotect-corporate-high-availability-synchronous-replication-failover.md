@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Haute disponibilité SafeKit : principaux avantages, Comment fonctionne le cluster mirror SafeKit pour Milestone XProtect ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit vs autres solutions de clustering, Guide vidéo : configurer un cluster mirror SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour Milestone XProtect sans SAN ?, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/fr/safekit-milestone-xprotect-1024.jpg"
+image: "/images/fr/safekit-milestone-xprotect-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Milestone XProtect"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["Milestone XProtect"]
 # Redondance Milestone XProtect avec basculement automatique {#milestone-xprotect-redundancy-with-automatic-failover}
 
 
-{{%  insert-safekit-solution-mirror-2-fr app="Milestone XProtect" guide="/fr/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/fr/safekit-milestone-xprotect-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-fr app="Milestone XProtect" guide="/fr/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/fr/safekit-milestone-xprotect-1024.svg"  %}}
 
 {{%  insert-safekit-security-case-fr  %}}
 

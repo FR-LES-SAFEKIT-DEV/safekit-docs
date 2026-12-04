@@ -7,13 +7,13 @@ lang: "ar"
 topics: "دليل التثبيت السريع Milestone XProtect عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Milestone XProtect, تثبيت حل SafeKit/Milestone XProtect على Windows (milestone.safe), إعداد حل SafeKit/Milestone XProtect خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-milestone-xprotect-1024-install.jpg"
+image: "/images/ar/safekit-milestone-xprotect-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe)](/images/ar/safekit-milestone-xprotect-1024-install.jpg "w:512")
+![تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe)](/images/ar/safekit-milestone-xprotect-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ar app="Milestone XProtect" mod="milestone"  %}}

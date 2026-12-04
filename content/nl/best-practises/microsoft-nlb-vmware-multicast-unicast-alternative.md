@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "nl"
 topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Hoe werkt het SafeKit-farmcluster voor Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/nl/microsoft-nlb-load-balancing-safekit-alternative.jpg"
+image: "/images/nl/microsoft-nlb-load-balancing-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB-loadbalancing en het SafeKit-alternatief {#microsoft-nlb-alternative-for-vmware}
 
-![Netwerkconfiguratievereisten van Microsoft NLB vergeleken met SafeKit-loadbalancing binnen hetzelfde laag 2-netwerk](/images/nl/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+![Netwerkconfiguratievereisten van Microsoft NLB vergeleken met SafeKit-loadbalancing binnen hetzelfde laag 2-netwerk](/images/nl/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing (NLB) verdeelt inkomend verkeer over Windows-servers via een gedeeld virtueel IP-adres. Het ondersteunt drie bedrijfsmodi: **unicast**, **multicast** en **multicast met IGMP**. Elke modus stelt andere netwerkeisen, ongeacht of de servers fysiek of virtueel zijn. Afhankelijk van de modus en de netwerkinfrastructuur vereist NLB een speciale configuratie van switches of routers. SafeKit vereist daarentegen geen speciale switch- of routerconfiguratie, mits alle clusterservers hetzelfde laag 2-netwerk en IP-subnet delen.
 

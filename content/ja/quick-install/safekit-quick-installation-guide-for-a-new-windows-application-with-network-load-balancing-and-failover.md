@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Windows の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Windows ソリューションの概要, SafeKit/Windows ソリューション (farm.safe) のインストール, SafeKit/Windows ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-windows-app-1024-install.jpg"
+image: "/images/ja/safekit-farm-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Windows の負荷分散（farm.safe） {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![SafeKit のインストール：Windows の負荷分散（farm.safe）](/images/ja/safekit-farm-windows-app-1024-install.jpg "w:512")
+![SafeKit のインストール：Windows の負荷分散（farm.safe）](/images/ja/safekit-farm-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Windows" mod="farm"  %}}

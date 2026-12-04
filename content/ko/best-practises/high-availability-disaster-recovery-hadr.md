@@ -7,13 +7,13 @@ lang: "ko"
 topics: "HA를 위한 동기식 SafeKit 복제와 DR을 위한 비동기식 백업 복제, 목차, 동기식 HADR: 고속 네트워크(LAN/VLAN)를 통한 제로 데이터 손실, 비동기 HADR: 느린 네트워크(WAN)를 통한 재해 복구, HADR과 백업을 결합하여 완벽한 시스템 복원력을 확보하는 방법, HADR 아키텍처 비교: 고속 네트워크 vs. 저속 네트워크, 동영상 가이드: SafeKit을 사용하여 HADR을 구현하는 방법"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/ko/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/ko/safekit-backup-3-nodes-5-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit을 활용한 고가용성 및 재해 복구 {#high-availability-and-disaster-recovery-with-safekit}
 
-![고가용성(SafeKit)과 백업이 상호 보완적인 이유를 보여주는 기술 다이어그램: SafeKit의 동기 복제를 통해 하드웨어/소프트웨어 장애 조치를 처리하는 반면, 비동기 백업은 랜섬웨어 및 논리적 오류로부터 보호합니다.](/images/ko/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![고가용성(SafeKit)과 백업이 상호 보완적인 이유를 보여주는 기술 다이어그램: SafeKit의 동기 복제를 통해 하드웨어/소프트웨어 장애 조치를 처리하는 반면, 비동기 백업은 랜섬웨어 및 논리적 오류로부터 보호합니다.](/images/ko/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## HA를 위한 동기식 SafeKit 복제와 DR을 위한 비동기식 백업 복제 {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 

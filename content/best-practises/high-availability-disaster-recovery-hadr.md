@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR, Table of Contents, Synchronous HADR: Zero Data Loss over Fast Networks (LAN/VLAN), Asynchronous HADR: Disaster Recovery over Slow Networks (WAN), How to Combine HADR and Backup for Total System Resilience, Comparison of HADR Architectures: Fast vs. Slow Networks, Video Guide: How to Implement HADR with SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-image: "/images/en/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/en/safekit-backup-3-nodes-5-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # High availability and disaster recovery with SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
-![A technical diagram showing why High Availability (SafeKit) and Backups are complementary: SafeKit handles hardware/software failover via synchronous replication, while asynchronous backup protects against ransomware and logical errors.](/images/en/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![A technical diagram showing why High Availability (SafeKit) and Backups are complementary: SafeKit handles hardware/software failover via synchronous replication, while asynchronous backup protects against ransomware and logical errors.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 

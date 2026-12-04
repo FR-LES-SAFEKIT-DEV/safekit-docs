@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description" lang="es" xml:lang="es">
+  <title id="title">Alta disponibilidad y recuperación ante desastres</title>
+  <desc id="description">SafeKit replica datos de forma síncrona entre los servidores 1 y 2 para alta disponibilidad. Una solución de copia independiente de SafeKit realiza una copia asíncrona al servidor 3 por WAN para recuperación ante desastres.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
+      .title { font-size: 29px; font-weight: 700; }
+      .heading { font-size: 17px; font-weight: 700; }
+      .label { font-size: 22px; font-weight: 700; }
+      .detail { font-size: 17px; font-weight: 700; }
+      .blue { fill: #1762b3; }
+      .green { fill: #16834a; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="104" height="118" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="12" y="12" width="80" height="18" rx="4" fill="#bddbf3" />
+      <rect x="12" y="41" width="80" height="18" rx="4" fill="#bddbf3" />
+      <rect x="12" y="70" width="80" height="18" rx="4" fill="#bddbf3" />
+      <circle cx="85" cy="104" r="5" fill="#20a05a" />
+    </g>
+  </defs>
+  <rect width="1000" height="720" fill="#fff" />
+  <text class="title" x="500" y="57" text-anchor="middle">Alta disponibilidad y recuperación ante desastres</text>
+  <rect x="25" y="100" width="600" height="425" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="665" y="100" width="310" height="425" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <text class="heading" x="325" y="145" text-anchor="middle">Alta disponibilidad SafeKit</text>
+  <text class="heading" x="820" y="145" text-anchor="middle">Recuperación ante desastres</text>
+  <use href="#server" x="95" y="235" />
+  <use href="#server" x="440" y="235" />
+  <use href="#server" x="768" y="235" />
+  <text class="label" x="147" y="391" text-anchor="middle">Servidor 1</text>
+  <text class="label" x="492" y="391" text-anchor="middle">Servidor 2</text>
+  <text class="label" x="820" y="391" text-anchor="middle">Servidor 3</text>
+  <text class="detail blue" x="320" y="226" text-anchor="middle">Replicación síncrona</text>
+  <path d="M215 294h207m-207 0 10-7m-10 7 10 7m197-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="detail" x="325" y="468" text-anchor="middle">Alta disponibilidad y conmutación automática</text>
+  <text class="detail green" x="820" y="468" text-anchor="middle">Copia remota</text>
+  <path d="M565 338C617 338 655 338 747 338m0 0-11-8m11 8-11 8" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="565" y="180" width="182" height="70" rx="8" fill="#fff" />
+  <text class="detail green" x="656" y="206" text-anchor="middle" style="font-size:15px">Copia asíncrona</text>
+  <text class="detail green" x="656" y="231" text-anchor="middle" style="font-size:15px">a través de WAN</text>
+  <rect x="100" y="570" width="800" height="112" rx="12" fill="#eef6fb" />
+  <text class="heading" x="500" y="613" text-anchor="middle">Solución de copias independiente</text>
+  <text class="detail" x="500" y="648" text-anchor="middle">La copia asíncrona no la proporciona SafeKit</text>
+</svg>

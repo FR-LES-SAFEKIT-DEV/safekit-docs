@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ko"
 topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/ko/safekit-mirror-k3s-1024.jpg"
+image: "/images/ko/safekit-mirror-k3s-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # 단 2개 노드로 구현하는 Kubernetes K3s 고가용성 {#kubernetes-k3s-high-availability-with-just-two-nodes}
 
-![2노드 K3s 고가용성을 위한 SafeKit 아키텍처: 가상 IP, 실시간 복제, 자동 페일오버](/images/ko/safekit-mirror-k3s-1024.jpg "w:512")
+![2노드 K3s 고가용성을 위한 SafeKit 아키텍처: 가상 IP, 실시간 복제, 자동 페일오버](/images/ko/safekit-mirror-k3s-1024.svg "w:512")
 
 **2노드 K3s 클러스터를 위한 비공유(shared-nothing) 고가용성(HA)**
 

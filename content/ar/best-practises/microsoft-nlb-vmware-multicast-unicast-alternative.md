@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "ar"
 topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, كيف يعمل عنقود farm من SafeKit لنظام Windows؟"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/ar/microsoft-nlb-load-balancing-safekit-alternative.jpg"
+image: "/images/ar/microsoft-nlb-load-balancing-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # موازنة الأحمال باستخدام Microsoft NLB وبديل SafeKit {#microsoft-nlb-alternative-for-vmware}
 
-![مقارنة متطلبات إعداد شبكة Microsoft NLB بموازنة الأحمال باستخدام SafeKit ضمن شبكة الطبقة 2 نفسها](/images/ar/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+![مقارنة متطلبات إعداد شبكة Microsoft NLB بموازنة الأحمال باستخدام SafeKit ضمن شبكة الطبقة 2 نفسها](/images/ar/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 يوزّع Microsoft Network Load Balancing ‏(NLB) حركة المرور الواردة بين خوادم Windows عبر عنوان IP افتراضي مشترك. ويدعم ثلاثة أوضاع تشغيل: **البث الأحادي** و**البث المتعدد** و**البث المتعدد مع IGMP**. لكل وضع متطلبات شبكة مختلفة، سواء كانت الخوادم فعلية أم افتراضية. وبحسب الوضع والبنية التحتية للشبكة، يتطلب NLB إعداداً خاصاً للمبدّلات أو الموجّهات. في المقابل، لا يتطلب SafeKit إعداداً خاصاً للمبدّلات أو الموجّهات، شريطة أن تشترك جميع خوادم العنقود في شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما.
 

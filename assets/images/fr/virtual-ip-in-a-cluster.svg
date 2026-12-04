@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
+  <title id="title">IP virtuelle dans un cluster SafeKit</title>
+  <desc id="description">Deux usages de l’IP virtuelle SafeKit. Dans un cluster mirror, les clients utilisent une IP virtuelle liée au serveur actif ; au basculement, elle passe au serveur de secours. Dans un cluster farm, les clients utilisent une IP virtuelle qui répartit les connexions entre serveurs actifs.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
+      .title { font-size: 32px; font-weight: 700; }
+      .heading { font-size: 21px; font-weight: 700; fill: #fff; }
+      .label { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 21px; font-weight: 700; }
+      .white { fill: #fff; }
+      .blue { fill: #1762b3; }
+    </style>
+    <g id="client">
+      <rect x="0" y="0" width="64" height="43" rx="4" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <path d="M32 43v11M17 54h30" fill="none" stroke="#2462a2" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="server">
+      <rect x="0" y="0" width="98" height="100" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="12" y="12" width="74" height="17" rx="4" fill="#bddbf3" />
+      <rect x="12" y="37" width="74" height="17" rx="4" fill="#bddbf3" />
+      <rect x="12" y="62" width="74" height="17" rx="4" fill="#bddbf3" />
+      <circle cx="78" cy="89" r="5" fill="#20a05a" />
+    </g>
+    <g id="server-standby">
+      <rect x="0" y="0" width="98" height="100" rx="9" fill="#f1f5f8" stroke="#839db5" stroke-width="3" />
+      <rect x="12" y="12" width="74" height="17" rx="4" fill="#d2e0eb" />
+      <rect x="12" y="37" width="74" height="17" rx="4" fill="#d2e0eb" />
+      <rect x="12" y="62" width="74" height="17" rx="4" fill="#d2e0eb" />
+      <circle cx="78" cy="89" r="5" fill="#8ca7b8" />
+    </g>
+  </defs>
+  <rect width="1000" height="800" fill="#fff" />
+  <text class="title" x="500" y="57" text-anchor="middle">IP virtuelle dans un cluster SafeKit</text>
+  <rect x="20" y="95" width="470" height="680" rx="15" fill="#f6faff" stroke="#b7d5eb" stroke-width="3" />
+  <rect x="510" y="95" width="470" height="680" rx="15" fill="#f6faff" stroke="#b7d5eb" stroke-width="3" />
+  <rect x="37" y="111" width="436" height="57" rx="8" fill="#1762b3" />
+  <rect x="527" y="111" width="436" height="57" rx="8" fill="#1762b3" />
+  <text class="heading" x="255" y="148" text-anchor="middle">MIRROR — BASCULEMENT</text>
+  <text class="heading" x="745" y="148" text-anchor="middle">FARM — ÉQUILIBRAGE</text>
+  <use href="#client" x="103" y="215" />
+  <use href="#client" x="223" y="215" />
+  <use href="#client" x="343" y="215" />
+  <use href="#client" x="593" y="215" />
+  <use href="#client" x="713" y="215" />
+  <use href="#client" x="833" y="215" />
+  <path d="M135 275l75 70m-8-10 8 10-12-3M255 275v70m-7-10 7 10 7-10M375 275l-75 70m12-3-12 3 8-10M625 275l75 70m-8-10 8 10-12-3M745 275v70m-7-10 7 10 7-10M865 275l-75 70m12-3-12 3 8-10" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="168" y="356" width="174" height="52" rx="26" fill="#168b85" />
+  <rect x="658" y="356" width="174" height="52" rx="26" fill="#168b85" />
+  <text class="label white" x="255" y="390" text-anchor="middle">IP virtuelle</text>
+  <text class="label white" x="745" y="390" text-anchor="middle">IP virtuelle</text>
+  <path d="M205 409v98m-7-10 7 10 7-10M745 409v40m0 0-115 42v17m-7-10 7 10 7-10m108-59 115 42v17m-7-10 7 10 7-10" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="detail blue" x="315" y="466" text-anchor="middle">Basculement</text>
+  <path d="M248 492c40-24 92-24 132 0m0 0-11-2m11 2-5-10" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#server" x="156" y="516" />
+  <use href="#server-standby" x="333" y="516" />
+  <use href="#server" x="581" y="516" />
+  <use href="#server" x="811" y="516" />
+  <text class="label" x="205" y="666" text-anchor="middle">Actif</text>
+  <text class="label" x="382" y="666" text-anchor="middle">Secours</text>
+  <text class="label" x="630" y="666" text-anchor="middle">Actif</text>
+  <text class="label" x="860" y="666" text-anchor="middle">Actif</text>
+</svg>

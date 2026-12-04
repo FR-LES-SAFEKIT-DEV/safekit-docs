@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
+  <title id="title">断电与网络隔离</title>
+  <desc id="description">两个集群场景：节点1断电后，应用程序故障转移到节点2。在配置了脑裂检查器的网络隔离场景中，节点1无法连接见证节点并进入等待状态，而节点2可以连接见证节点并运行应用程序。</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
+      .title { font-size: 34px; font-weight: 700; }
+      .heading { font-size: 27px; font-weight: 700; fill: #fff; }
+      .label { font-size: 19px; font-weight: 700; }
+      .detail { font-size: 19px; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="145" height="195" rx="12" fill="#e5f1fb" stroke="#1b5b9e" stroke-width="4" />
+      <rect x="15" y="18" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <rect x="15" y="64" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <rect x="15" y="110" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <circle cx="119" cy="170" r="7" fill="#1e9e54" />
+    </g>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L10 5 0 10z" fill="#2462a2" />
+    </marker>
+  </defs>
+  <rect width="1200" height="880" fill="#fff" />
+  <text class="title" x="600" y="65" text-anchor="middle">断电与网络隔离</text>
+  <rect x="20" y="105" width="560" height="735" rx="16" fill="#f7fbff" stroke="#c4dff4" stroke-width="3" />
+  <rect x="620" y="105" width="560" height="735" rx="16" fill="#f7fbff" stroke="#c4dff4" stroke-width="3" />
+  <rect x="38" y="123" width="524" height="74" rx="10" fill="#19538f" />
+  <rect x="638" y="123" width="524" height="74" rx="10" fill="#19538f" />
+  <text class="heading" x="300" y="170" text-anchor="middle">断电</text>
+  <text class="heading" x="900" y="170" text-anchor="middle">网络隔离</text>
+  <text class="label" x="300" y="325" text-anchor="middle">故障转移</text>
+  <path d="M190 395Q300 280 410 395" fill="none" stroke="#2462a2" stroke-width="5" marker-end="url(#arrow)" />
+  <use href="#server" x="90" y="420" opacity=".55" />
+  <use href="#server" x="365" y="420" />
+  <circle cx="162" cy="542" r="28" fill="#df3c36" />
+  <path d="M168 520l-16 25h11l-6 18 18-27h-11z" fill="#fff" />
+  <circle cx="438" cy="542" r="28" fill="#22a35a" />
+  <path d="M425 542l9 9 18-20" fill="none" stroke="#fff" stroke-width="5" />
+  <rect x="67" y="647" width="190" height="48" rx="24" fill="#e0e8ee" />
+  <rect x="343" y="647" width="190" height="48" rx="24" fill="#d0f0d9" />
+  <text class="label" x="162" y="679" text-anchor="middle">节点1：关闭</text>
+  <text class="label" x="438" y="679" text-anchor="middle">节点2：活动</text>
+  <rect x="835" y="264" width="130" height="54" rx="10" fill="#b9d9f4" stroke="#1b5b9e" stroke-width="3" />
+  <text class="label" x="900" y="300" text-anchor="middle">见证节点</text>
+  <path d="M842 320L755 420M960 320l85 100" fill="none" stroke-width="4" stroke-linecap="round" stroke="#28a34a" />
+  <path d="M842 320L755 420" fill="none" stroke="#e43f3a" stroke-width="5" stroke-dasharray="9 7" />
+  <path d="M792 363l20 20m0-20-20 20" fill="none" stroke="#e43f3a" stroke-width="5" />
+  <use href="#server" x="675" y="420" />
+  <use href="#server" x="980" y="420" />
+  <path d="M825 517h150" fill="none" stroke="#e43f3a" stroke-width="5" stroke-dasharray="10 8" />
+  <path d="M889 505l24 24m0-24-24 24" fill="none" stroke="#e43f3a" stroke-width="5" />
+  <circle cx="748" cy="542" r="28" fill="#e8aa16" />
+  <circle cx="748" cy="542" r="15" fill="none" stroke="#fff" stroke-width="4" />
+  <path d="M748 531v12l9 5" fill="none" stroke="#fff" stroke-width="4" />
+  <circle cx="1053" cy="542" r="28" fill="#22a35a" />
+  <path d="M1040 542l9 9 18-20" fill="none" stroke="#fff" stroke-width="5" />
+  <rect x="653" y="647" width="190" height="48" rx="24" fill="#fff0bd" />
+  <rect x="958" y="647" width="190" height="48" rx="24" fill="#d0f0d9" />
+  <text class="label" x="748" y="679" text-anchor="middle">节点1：WAIT</text>
+  <text class="label" x="1053" y="679" text-anchor="middle">节点2：活动</text>
+  <text class="detail" x="900" y="768" text-anchor="middle">已配置脑裂检查器</text>
+</svg>

@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "Kubernetes 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Kubernetes 解决方案概述, 在 Linux 上安装和配置 SafeKit/Kubernetes 解决方案 (k3s.safe), 集群中网络隔离的不同场景有哪些？, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-mirror-k3s-1024-install.jpg"
+image: "/images/zh-hans/safekit-mirror-k3s-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Kubernetes K3s 高可用（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![安装 SafeKit：Kubernetes K3s 高可用（k3s.safe）](/images/zh-hans/safekit-mirror-k3s-1024-install.jpg "w:512")
+![安装 SafeKit：Kubernetes K3s 高可用（k3s.safe）](/images/zh-hans/safekit-mirror-k3s-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Kubernetes" mod="k3s"  %}}

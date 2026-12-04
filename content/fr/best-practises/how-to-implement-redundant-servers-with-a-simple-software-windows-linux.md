@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Comment mettre en œuvre des serveurs redondants actifs/passifs avec réplication en temps réel et basculement ?, Comment mettre en œuvre des serveurs redondants actifs/actifs avec équilibrage de charge réseau et basculement ?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 59 expressions"
-image: "/images/fr/redundant-servers-with-software-only.jpg"
+image: "/images/fr/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # Comment créer des serveurs redondants par logiciel {#how-to-set-up-redundant-servers-with-software-only}
 
-![Serveurs redondants avec SafeKit sous Windows et Linux : réplication et basculement actif/passif, ou répartition des sessions TCP actif/actif](/images/fr/redundant-servers-with-software-only.jpg "w:728")
+![Serveurs redondants avec SafeKit sous Windows et Linux : réplication et basculement actif/passif, ou répartition des sessions TCP actif/actif](/images/fr/redundant-servers-with-software-only.svg "w:728")
 
 ## Comment mettre en œuvre des serveurs redondants actifs/passifs avec réplication en temps réel et basculement ? {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

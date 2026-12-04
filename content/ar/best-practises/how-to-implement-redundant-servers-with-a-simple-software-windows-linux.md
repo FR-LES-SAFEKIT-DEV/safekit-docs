@@ -7,13 +7,13 @@ lang: "ar"
 topics: "كيفية تطبيق خوادم احتياطية نشطة/خاملة مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل؟, كيفية تطبيق خوادم احتياطية نشطة/نشطة مع موازنة تحميل الشبكة وتجاوز الفشل؟"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 44 expressions"
-image: "/images/ar/redundant-servers-with-software-only.jpg"
+image: "/images/ar/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # كيفية إعداد خوادم مكررة ببرنامج فقط {#how-to-set-up-redundant-servers-with-software-only}
 
-![خوادم مكررة مع SafeKit على Windows وLinux: النسخ وتجاوز الفشل بنمط نشط واحتياطي، أو موازنة حمل جلسات TCP بنمط نشط ونشط](/images/ar/redundant-servers-with-software-only.jpg "w:728")
+![خوادم مكررة مع SafeKit على Windows وLinux: النسخ وتجاوز الفشل بنمط نشط واحتياطي، أو موازنة حمل جلسات TCP بنمط نشط ونشط](/images/ar/redundant-servers-with-software-only.svg "w:728")
 
 ## كيفية تطبيق خوادم احتياطية نشطة/خاملة مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل؟ {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

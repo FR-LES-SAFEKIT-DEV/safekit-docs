@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Linux, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Linux, Installation de la solution SafeKit/Linux (farm.safe), Configuration pas à pas de la solution SafeKit/Linux, Démonstration de la solution farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-farm-linux-app-1024-install.jpg"
+image: "/images/fr/safekit-farm-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour l’équilibrage de charge Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![Installer SafeKit pour l’équilibrage de charge Linux (farm.safe)](/images/fr/safekit-farm-linux-app-1024-install.jpg "w:512")
+![Installer SafeKit pour l’équilibrage de charge Linux (farm.safe)](/images/fr/safekit-farm-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-fr app="Linux" mod="farm"  %}}

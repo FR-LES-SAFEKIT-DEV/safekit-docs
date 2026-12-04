@@ -7,13 +7,13 @@ lang: "ko"
 topics: "고가용성 클러스터를 위한 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처, 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처: 장단점"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/ko/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/ko/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # 비공유(shared-nothing) vs. 공유 디스크 아키텍처 {#shared-nothing-vs-shared-disk-architecture}
 
-![복제된 로컬 스토리지를 사용하는 SafeKit 비공유 아키텍처와 공유 디스크 클러스터 비교](/images/ko/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![복제된 로컬 스토리지를 사용하는 SafeKit 비공유 아키텍처와 공유 디스크 클러스터 비교](/images/ko/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## 고가용성 클러스터를 위한 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처 {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

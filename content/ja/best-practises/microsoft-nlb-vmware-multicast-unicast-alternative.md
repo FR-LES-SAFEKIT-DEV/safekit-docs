@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "ja"
 topics: "Microsoft NLB のマルチキャストモード, Microsoft NLB の IGMP マルチキャスト, Microsoft NLB のユニキャストモード, SafeKit による代替, Windows 向け SafeKit farm クラスターはどのように動作しますか？"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/ja/microsoft-nlb-load-balancing-safekit-alternative.jpg"
+image: "/images/ja/microsoft-nlb-load-balancing-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB の負荷分散と SafeKit による代替 {#microsoft-nlb-alternative-for-vmware}
 
-![Microsoft NLB のネットワーク設定要件と、同じレイヤー 2 ネットワークで動作する SafeKit の負荷分散の比較](/images/ja/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+![Microsoft NLB のネットワーク設定要件と、同じレイヤー 2 ネットワークで動作する SafeKit の負荷分散の比較](/images/ja/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing（NLB）は、共有の仮想 IP アドレスを介して、受信トラフィックを Windows サーバー間で分散します。**ユニキャスト**、**マルチキャスト**、**IGMP マルチキャスト**の 3 つの動作モードをサポートしています。物理サーバーでも仮想サーバーでも、モードごとにネットワーク要件が異なります。モードとネットワーク構成によっては、NLB にスイッチやルーターの特別な設定が必要です。一方、SafeKit は、すべてのクラスターサーバーが同じレイヤー 2 ネットワークと IP サブネットを共有していれば、スイッチやルーターの特別な設定は不要です。
 

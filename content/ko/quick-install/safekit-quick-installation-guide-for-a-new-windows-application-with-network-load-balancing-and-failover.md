@@ -7,13 +7,13 @@ lang: "ko"
 topics: "Windows 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Windows 솔루션 개요, SafeKit/Windows 솔루션(farm.safe) 설치, SafeKit/Windows 솔루션 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-farm-windows-app-1024-install.jpg"
+image: "/images/ko/safekit-farm-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Windows 부하 분산 (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![SafeKit 설치: Windows 부하 분산 (farm.safe)](/images/ko/safekit-farm-windows-app-1024-install.jpg "w:512")
+![SafeKit 설치: Windows 부하 분산 (farm.safe)](/images/ko/safekit-farm-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ko app="Windows" mod="farm"  %}}

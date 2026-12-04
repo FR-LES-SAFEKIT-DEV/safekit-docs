@@ -7,13 +7,13 @@ lang: "ja"
 topics: "NGINX の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/NGINX ソリューションの概要, Windows および Linux への SafeKit/NGINX ソリューションのインストール (farm.safe), SafeKit/NGINX ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-nginx-1024-install.jpg"
+image: "/images/ja/safekit-farm-nginx-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：NGINX の負荷分散（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![SafeKit のインストール：NGINX の負荷分散（farm.safe）](/images/ja/safekit-farm-nginx-1024-install.jpg "w:512")
+![SafeKit のインストール：NGINX の負荷分散（farm.safe）](/images/ja/safekit-farm-nginx-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="NGINX" mod="farm"  %}}

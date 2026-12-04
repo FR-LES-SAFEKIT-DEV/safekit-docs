@@ -7,7 +7,7 @@ lang: "fr"
 topics: "Haute disponibilité SafeKit : principaux avantages, Comment fonctionne le cluster mirror SafeKit pour MariaDB ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit vs autres solutions de clustering, Guide vidéo : configurer un cluster mirror SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour MariaDB sans SAN ?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/fr/safekit-mariadb-1024.jpg"
+image: "/images/fr/safekit-mariadb-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["MariaDB"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["MariaDB"]
 # Haute disponibilité MariaDB sans perte de données {#mariadb-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-fr app="MariaDB" guide="/fr/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/fr/safekit-mariadb-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-fr app="MariaDB" guide="/fr/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/fr/safekit-mariadb-1024.svg"  %}}
 
 {{%  insert-safekit-hub-fr  %}}
 

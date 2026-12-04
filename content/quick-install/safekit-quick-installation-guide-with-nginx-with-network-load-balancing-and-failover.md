@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for NGINX, SafeKit High Availability Limitations, Overview of the SafeKit / NGINX solution, Installation of the SafeKit / NGINX solution on Windows and Linux (farm.safe), Step by step configuration of the SafeKit / NGINX solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-nginx-1024-install.jpg"
+image: "/images/en/safekit-farm-nginx-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for NGINX load balancing (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
 
-![Install SafeKit for NGINX load balancing (farm.safe)](/images/en/safekit-farm-nginx-1024-install.jpg "w:512")
+![Install SafeKit for NGINX load balancing (farm.safe)](/images/en/safekit-farm-nginx-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="NGINX" mod="farm"  %}}

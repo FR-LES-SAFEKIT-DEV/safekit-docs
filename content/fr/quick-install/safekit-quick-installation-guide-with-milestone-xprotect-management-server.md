@@ -7,13 +7,13 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Milestone XProtect, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Milestone XProtect, Installation de la solution SafeKit/Milestone XProtect sous Windows (milestone.safe), Configuration pas à pas de la solution SafeKit/Milestone XProtect, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-milestone-xprotect-1024-install.jpg"
+image: "/images/fr/safekit-milestone-xprotect-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit : HA pour Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
 
-![Installer SafeKit : HA pour Milestone XProtect (milestone.safe)](/images/fr/safekit-milestone-xprotect-1024-install.jpg "w:512")
+![Installer SafeKit : HA pour Milestone XProtect (milestone.safe)](/images/fr/safekit-milestone-xprotect-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-fr app="Milestone XProtect" mod="milestone"  %}}

@@ -7,7 +7,7 @@ lang: "es"
 topics: "Clúster farm de SafeKit: balanceo de carga por software y failover automático, ¿Cómo funciona el clúster farm de SafeKit para IIS?, Comparación: clúster farm de SafeKit frente a balanceadores de carga hardware, Guía en vídeo: configurar un clúster farm de SafeKit, ¿Cómo implementa SafeKit el balanceo de carga de red para IIS?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-farm-iis-1024.jpg"
+image: "/images/es/safekit-farm-iis-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["IIS"]
 # Balanceo de carga y failover integrados para IIS {#built-in-load-balancing-and-failover-for-iis}
 
 
-{{%  insert-safekit-solution-farm-2-es app="IIS" guide="/es/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/" img="/images/es/safekit-farm-iis-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-es app="IIS" guide="/es/quick-install/safekit-quick-installation-guide-with-iis-with-network-load-balancing-and-failover/" img="/images/es/safekit-farm-iis-1024.svg"  %}}
 
 {{%  insert-safekit-hub-es  %}}
 

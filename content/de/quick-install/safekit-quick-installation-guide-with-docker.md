@@ -7,13 +7,13 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Docker, Einschränkungen SafeKit Hochverfügbarkeit, Überblick über die SafeKit/Docker-Lösung, Installation der SafeKit/Docker-Lösung unter Linux (mirror.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Docker-Lösung, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-docker-5-1024-install.jpg"
+image: "/images/de/safekit-docker-5-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für Docker (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
 
-![SafeKit installieren: Hochverfügbarkeit für Docker (mirror.safe)](/images/de/safekit-docker-5-1024-install.jpg "w:512")
+![SafeKit installieren: Hochverfügbarkeit für Docker (mirror.safe)](/images/de/safekit-docker-5-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-de app="Docker" mod="mirror"  %}}

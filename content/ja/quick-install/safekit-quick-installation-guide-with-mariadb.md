@@ -7,13 +7,13 @@ lang: "ja"
 topics: "MariaDB の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/MariaDB ソリューションの概要, Windows および Linux への SafeKit/MariaDB ソリューションのインストール (mysql.safe), SafeKit/MariaDB ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mariadb-solution, installation-of-the-safekit--mariadb-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mariadb-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-mariadb-1024-install.jpg"
+image: "/images/ja/safekit-mariadb-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：MariaDB の高可用性（mysql.safe） {#install-safekit-for-mariadb-high-availability-mysqlsafe}
 
-![SafeKit のインストール：MariaDB の高可用性（mysql.safe）](/images/ja/safekit-mariadb-1024-install.jpg "w:512")
+![SafeKit のインストール：MariaDB の高可用性（mysql.safe）](/images/ja/safekit-mariadb-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="MariaDB" mod="mysql"  %}}

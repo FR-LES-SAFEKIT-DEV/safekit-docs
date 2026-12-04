@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Oracle, SafeKit High Availability Limitations, Overview of the SafeKit / Oracle solution, Installation of the SafeKit / Oracle solution on Windows and Linux (oracle.safe), Step by step configuration of the SafeKit / Oracle solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-oracle-1024-install.jpg"
+image: "/images/en/safekit-oracle-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Oracle high availability (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![Install SafeKit for Oracle high availability (oracle.safe)](/images/en/safekit-oracle-1024-install.jpg "w:512")
+![Install SafeKit for Oracle high availability (oracle.safe)](/images/en/safekit-oracle-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-en app="Oracle" mod="oracle"  %}}

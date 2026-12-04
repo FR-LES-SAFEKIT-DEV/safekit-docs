@@ -7,13 +7,13 @@ lang: "ja"
 topics: "IIS の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/IIS ソリューションの概要, Windows への SafeKit/IIS ソリューションのインストール (iisfarm.safe), SafeKit/IIS ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-iis-1024-install.jpg"
+image: "/images/ja/safekit-farm-iis-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：IIS の負荷分散（iis_farm.safe） {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![SafeKit のインストール：IIS の負荷分散（iisfarm.safe）](/images/ja/safekit-farm-iis-1024-install.jpg "w:512")
+![SafeKit のインストール：IIS の負荷分散（iisfarm.safe）](/images/ja/safekit-farm-iis-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="IIS" mod="iis_farm"  %}}

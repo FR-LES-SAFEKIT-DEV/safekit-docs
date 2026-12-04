@@ -7,14 +7,14 @@ lang: "it"
 topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per Linux?, Limitazioni SafeKit High Availability, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Linux senza SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/it/safekit-linux-app-1024.jpg"
+image: "/images/it/safekit-linux-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilità per Linux senza perdita di dati {#linux-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-it app="Linux" guide="/it/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/images/it/safekit-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-it app="Linux" guide="/it/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/images/it/safekit-linux-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-it  %}}
 

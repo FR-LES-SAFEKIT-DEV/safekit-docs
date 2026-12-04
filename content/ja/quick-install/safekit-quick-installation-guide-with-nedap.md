@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Nedap の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Nedap ソリューションの概要, Windows への SafeKit/Nedap ソリューションのインストール (nedap.safe), SafeKit/Nedap ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-nedap-1024-install.jpg"
+image: "/images/ja/safekit-nedap-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe） {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
 
-![SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe）](/images/ja/safekit-nedap-1024-install.jpg "w:512")
+![SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe）](/images/ja/safekit-nedap-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Nedap" mod="nedap"  %}}

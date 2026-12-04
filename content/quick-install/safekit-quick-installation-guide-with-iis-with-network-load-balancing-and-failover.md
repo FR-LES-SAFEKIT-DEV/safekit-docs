@@ -6,13 +6,13 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for IIS, SafeKit High Availability Limitations, Overview of the SafeKit / IIS solution, Installation of the SafeKit / IIS solution on Windows (iisfarm.safe), Step by step configuration of the SafeKit / IIS solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-iis-1024-install.jpg"
+image: "/images/en/safekit-farm-iis-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for IIS load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
 
-![Install SafeKit for IIS load balancing (iisfarm.safe)](/images/en/safekit-farm-iis-1024-install.jpg "w:512")
+![Install SafeKit for IIS load balancing (iisfarm.safe)](/images/en/safekit-farm-iis-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-en app="IIS" mod="iis_farm"  %}}

@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "it"
 topics: "Modalità multicast di Microsoft NLB, Multicast di Microsoft NLB con IGMP, Modalità unicast di Microsoft NLB, Alternativa con SafeKit, Come funziona il cluster farm SafeKit per Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/it/microsoft-nlb-load-balancing-safekit-alternative.jpg"
+image: "/images/it/microsoft-nlb-load-balancing-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # Bilanciamento del carico Microsoft NLB e alternativa SafeKit {#microsoft-nlb-alternative-for-vmware}
 
-![Requisiti di configurazione di rete di Microsoft NLB a confronto con il bilanciamento del carico SafeKit sulla stessa rete di livello 2](/images/it/microsoft-nlb-load-balancing-safekit-alternative.jpg "w:512")
+![Requisiti di configurazione di rete di Microsoft NLB a confronto con il bilanciamento del carico SafeKit sulla stessa rete di livello 2](/images/it/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing (NLB) distribuisce il traffico in ingresso tra server Windows tramite un indirizzo IP virtuale condiviso. Supporta tre modalità operative: **unicast**, **multicast** e **multicast con IGMP**. Ogni modalità ha requisiti di rete diversi, sia per i server fisici sia per quelli virtuali. A seconda della modalità e dell’infrastruttura di rete, NLB richiede una configurazione speciale di switch o router. SafeKit, invece, non richiede alcuna configurazione speciale di switch o router, purché tutti i server del cluster condividano la stessa rete di livello 2 e sottorete IP.
 

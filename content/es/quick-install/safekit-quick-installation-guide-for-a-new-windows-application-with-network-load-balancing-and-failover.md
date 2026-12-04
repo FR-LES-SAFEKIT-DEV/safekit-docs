@@ -7,13 +7,13 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para Windows, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/Windows, Instalación de la solución SafeKit/Windows (farm.safe), Configuración paso a paso de la solución SafeKit/Windows, Demostración de la solución farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-farm-windows-app-1024-install.jpg"
+image: "/images/es/safekit-farm-windows-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceo de carga de Windows (farm.safe) {#install-safekit-for-windows-load-balancing-farmsafe}
 
-![Instalar SafeKit: balanceo de carga de Windows (farm.safe)](/images/es/safekit-farm-windows-app-1024-install.jpg "w:512")
+![Instalar SafeKit: balanceo de carga de Windows (farm.safe)](/images/es/safekit-farm-windows-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-es app="Windows" mod="farm"  %}}

@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制, 目录, 同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失, 异步 HADR：通过慢速网络（广域网）进行灾难恢复, 如何结合 HADR 和备份实现全面的系统弹性, HADR 架构比较：快速网络与慢速网络, 视频指南：如何使用 SafeKit 实现 HADR"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/zh-hans/safekit-backup-3-nodes-5-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # 使用 SafeKit 实现高可用与灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}
 
-![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/zh-hans/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/zh-hans/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## 用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制 {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 

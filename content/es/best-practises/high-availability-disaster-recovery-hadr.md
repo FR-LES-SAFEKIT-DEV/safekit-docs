@@ -7,13 +7,13 @@ lang: "es"
 topics: "Replicación síncrona SafeKit para alta disponibilidad (HA) frente a replicación asíncrona de copias de seguridad para recuperación ante desastres (DR), Índice, HADR síncrono: cero pérdida de datos en redes rápidas (LAN/VLAN), HADR asíncrono: recuperación ante desastres en redes lentas (WAN), Cómo combinar HADR y copias de seguridad para lograr una resiliencia total del sistema, Comparación de las arquitecturas HADR: redes rápidas frente a redes lentas, Guía en vídeo: Cómo implementar HADR con SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 51 expressions"
-image: "/images/es/safekit-backup-3-nodes-5-1024.jpg"
+image: "/images/es/safekit-backup-3-nodes-5-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilidad y recuperación de desastres con SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
-![Un diagrama técnico que muestra por qué la alta disponibilidad (SafeKit) y las copias de seguridad son complementarias: SafeKit gestiona la conmutación por error de hardware/software mediante la replicación síncrona, mientras que la copia de seguridad asíncrona protege contra el ransomware y los errores lógicos.](/images/es/safekit-backup-3-nodes-5-1024.jpg "w:512")
+![Un diagrama técnico que muestra por qué la alta disponibilidad (SafeKit) y las copias de seguridad son complementarias: SafeKit gestiona la conmutación por error de hardware/software mediante la replicación síncrona, mientras que la copia de seguridad asíncrona protege contra el ransomware y los errores lógicos.](/images/es/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Replicación síncrona SafeKit para alta disponibilidad (HA) frente a replicación asíncrona de copias de seguridad para recuperación ante desastres (DR) {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 

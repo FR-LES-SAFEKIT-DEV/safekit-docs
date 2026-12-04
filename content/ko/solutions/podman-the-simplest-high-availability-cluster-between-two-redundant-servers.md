@@ -6,7 +6,7 @@ category: "solutions"
 lang: "ko"
 topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식, Podman용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Podman 고가용성 요약, FAQ: SafeKit은 Podman의 고가용성을 어떻게 구현합니까?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/ko/safekit-podman-5-1024.jpg"
+image: "/images/ko/safekit-podman-5-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
@@ -14,7 +14,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 # 데이터 손실 없는 Podman 고가용성 {#podman-high-availability-with-zero-data-loss}
 
-![Podman용 SafeKit 고가용성 클러스터 아키텍처: 가상 IP, 자동 페일오버, 자동 페일백, 실시간 복제](/images/ko/safekit-podman-5-1024.jpg "w:512")
+![Podman용 SafeKit 고가용성 클러스터 아키텍처: 가상 IP, 자동 페일오버, 자동 페일백, 실시간 복제](/images/ko/safekit-podman-5-1024.svg "w:512")
 
 **SafeKit의 SAN 불필요 아키텍처를 사용한 Podman 컨테이너의 고가용성.**
 

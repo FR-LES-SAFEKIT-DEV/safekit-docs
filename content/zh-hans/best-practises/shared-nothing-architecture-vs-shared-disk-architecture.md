@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "无共享架构与共享磁盘架构在高可用性集群中的比较, 无共享架构与共享磁盘架构：优缺点"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/shared-nothing-vs-shared-disk-architecture.jpg"
+image: "/images/zh-hans/shared-nothing-vs-shared-disk-architecture.svg"
 schemaType: "TechArticle"
 ---
 
 # 无共享与共享磁盘架构对比 {#shared-nothing-vs-shared-disk-architecture}
 
-![使用本地存储复制的SafeKit无共享架构与共享磁盘集群对比](/images/zh-hans/shared-nothing-vs-shared-disk-architecture.jpg "w:728")
+![使用本地存储复制的SafeKit无共享架构与共享磁盘集群对比](/images/zh-hans/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 
 ## 无共享架构与共享磁盘架构在高可用性集群中的比较 {#shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters}
 

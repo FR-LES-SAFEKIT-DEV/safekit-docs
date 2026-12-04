@@ -7,13 +7,13 @@ lang: "ko"
 topics: "Kubernetes 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Kubernetes 솔루션 개요, Linux에 SafeKit/Kubernetes 솔루션 설치 및 구성(k3s.safe), 클러스터에서 네트워크가 고립될 경우 발생할 수 있는 다양한 시나리오는 무엇인가요?, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-mirror-k3s-1024-install.jpg"
+image: "/images/ko/safekit-mirror-k3s-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Kubernetes K3s 고가용성 (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
 
-![SafeKit 설치: Kubernetes K3s 고가용성 (k3s.safe)](/images/ko/safekit-mirror-k3s-1024-install.jpg "w:512")
+![SafeKit 설치: Kubernetes K3s 고가용성 (k3s.safe)](/images/ko/safekit-mirror-k3s-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ko app="Kubernetes" mod="k3s"  %}}

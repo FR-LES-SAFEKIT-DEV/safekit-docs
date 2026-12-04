@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Hoe implementeer je actieve/passieve redundante servers met realtime replicatie en failover?, Hoe implementeer je actieve/actieve redundante servers met netwerktaakverdeling en failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 52 expressions"
-image: "/images/nl/redundant-servers-with-software-only.jpg"
+image: "/images/nl/redundant-servers-with-software-only.svg"
 schemaType: "TechArticle"
 ---
 
 # Redundante servers opzetten met alleen software {#how-to-set-up-redundant-servers-with-software-only}
 
-![Redundante servers met SafeKit op Windows en Linux: actief/passief-replicatie en failover of actief/actief-verdeling van TCP-sessies](/images/nl/redundant-servers-with-software-only.jpg "w:728")
+![Redundante servers met SafeKit op Windows en Linux: actief/passief-replicatie en failover of actief/actief-verdeling van TCP-sessies](/images/nl/redundant-servers-with-software-only.svg "w:728")
 
 ## Hoe implementeer je actieve/passieve redundante servers met realtime replicatie en failover? {#how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover}
 

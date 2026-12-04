@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Linux の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Linux ソリューションの概要, SafeKit/Linux ソリューション (farm.safe) のインストール, SafeKit/Linux ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-linux-app-1024-install.jpg"
+image: "/images/ja/safekit-farm-linux-app-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Linux の負荷分散（farm.safe） {#install-safekit-for-linux-load-balancing-farmsafe}
 
-![SafeKit のインストール：Linux の負荷分散（farm.safe）](/images/ja/safekit-farm-linux-app-1024-install.jpg "w:512")
+![SafeKit のインストール：Linux の負荷分散（farm.safe）](/images/ja/safekit-farm-linux-app-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-farm-guide-ja app="Linux" mod="farm"  %}}

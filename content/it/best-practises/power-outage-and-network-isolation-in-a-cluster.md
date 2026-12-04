@@ -7,13 +7,13 @@ lang: "it"
 topics: "Quali sono i diversi scenari in caso di isolamento della rete in un cluster?, Quali sono i diversi scenari in caso di interruzione di corrente in un cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 41 expressions"
-image: "/images/it/cluster-power-outage-network-isolation.jpg"
+image: "/images/it/cluster-power-outage-network-isolation.svg"
 schemaType: "TechArticle"
 ---
 
 # Blackout e isolamento di rete in un cluster {#power-outages-and-network-isolation-in-a-cluster}
 
-![Cluster SafeKit: failover dopo un blackout e protezione split-brain in caso di isolamento di rete](/images/it/cluster-power-outage-network-isolation.jpg "w:512")
+![Cluster SafeKit: failover dopo un blackout e protezione split-brain in caso di isolamento di rete](/images/it/cluster-power-outage-network-isolation.svg "w:512")
 
 {{%  insert-safekit-network-isolation-it  %}}
  

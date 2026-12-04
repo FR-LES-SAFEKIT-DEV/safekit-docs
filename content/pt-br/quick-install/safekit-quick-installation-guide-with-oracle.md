@@ -7,13 +7,13 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Oracle, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Oracle, Instalação da solução SafeKit/Oracle no Windows e Linux (oracle.safe), Configuração passo a passo da solução SafeKit/Oracle, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-oracle-1024-install.jpg"
+image: "/images/pt-br/safekit-oracle-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para alta disponibilidade de Oracle (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![Instalar SafeKit para alta disponibilidade de Oracle (oracle.safe)](/images/pt-br/safekit-oracle-1024-install.jpg "w:512")
+![Instalar SafeKit para alta disponibilidade de Oracle (oracle.safe)](/images/pt-br/safekit-oracle-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-br app="Oracle" mod="oracle"  %}}

@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Microsoft SQL Server, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Microsoft SQL Server oplossing, Installatie van de SafeKit/Microsoft SQL Server-oplossing op Windows (sqlserver.safe), Stapsgewijze configuratie van de SafeKit/Microsoft SQL Server oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-sql-server-6-1024-install.jpg"
+image: "/images/nl/safekit-sql-server-6-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SQL Server: SafeKit installeren voor hoge beschikbaarheid (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
 
-![SQL Server: SafeKit installeren voor hoge beschikbaarheid (sqlserver.safe)](/images/nl/safekit-sql-server-6-1024-install.jpg "w:512")
+![SQL Server: SafeKit installeren voor hoge beschikbaarheid (sqlserver.safe)](/images/nl/safekit-sql-server-6-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-nl app="Microsoft SQL Server" mod="sqlserver"  %}}

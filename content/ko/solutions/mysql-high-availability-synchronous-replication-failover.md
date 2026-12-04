@@ -7,7 +7,7 @@ lang: "ko"
 topics: "SafeKit 고가용성: 주요 이점, MySQL용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 다른 클러스터링 솔루션, 동영상 가이드: SafeKit mirror 클러스터 구성, SafeKit은 SAN 없이 MySQL용 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-mysql-1024.jpg"
+image: "/images/ko/safekit-mysql-1024.svg"
 schemaType: "TechArticle"
 schemaApplications: ["MySQL"]
 ---
@@ -15,7 +15,7 @@ schemaApplications: ["MySQL"]
 # 데이터 손실 없는 MySQL 고가용성 {#mysql-high-availability-with-zero-data-loss}
 
 
-{{%  insert-safekit-solution-mirror-2-ko app="MySQL" guide="/ko/quick-install/safekit-quick-installation-guide-with-mysql/" img="/images/ko/safekit-mysql-1024.jpg"  %}}
+{{%  insert-safekit-solution-mirror-2-ko app="MySQL" guide="/ko/quick-install/safekit-quick-installation-guide-with-mysql/" img="/images/ko/safekit-mysql-1024.svg"  %}}
 
 {{%  insert-safekit-hub-ko  %}}
 

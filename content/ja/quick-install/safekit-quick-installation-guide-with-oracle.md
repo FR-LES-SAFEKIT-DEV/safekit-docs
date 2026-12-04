@@ -7,13 +7,13 @@ lang: "ja"
 topics: "Oracle の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Oracle ソリューションの概要, Windows および Linux への SafeKit/Oracle ソリューションのインストール (oracle.safe), SafeKit/Oracle ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-oracle-1024-install.jpg"
+image: "/images/ja/safekit-oracle-1024-install.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Oracle の高可用性（oracle.safe） {#install-safekit-for-oracle-high-availability-oraclesafe}
 
-![SafeKit のインストール：Oracle の高可用性（oracle.safe）](/images/ja/safekit-oracle-1024-install.jpg "w:512")
+![SafeKit のインストール：Oracle の高可用性（oracle.safe）](/images/ja/safekit-oracle-1024-install.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Oracle" mod="oracle"  %}}
