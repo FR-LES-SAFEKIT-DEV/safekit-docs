@@ -83,9 +83,10 @@
   <text class="detail" x="602" y="715" text-anchor="middle">Servidores de aplicaciones disponibles</text>
   <use href="#globe" x="1046" y="515" />
   <text class="label" x="1046" y="576" text-anchor="middle">Servicios web</text>
-  <use href="#check" x="960" y="630" />
+  <use href="#check" x="960" y="649" />
   <text class="detail" x="990" y="622">Nuevas sesiones a</text>
-  <text class="detail" x="990" y="649">servidores disponibles</text>
+  <text class="detail" x="990" y="649">servidores</text>
+  <text class="detail" x="990" y="676">disponibles</text>
 
   <path d="M30 780h360M810 780h360" stroke="#a9cce9" stroke-width="2" />
   <text class="section-small" x="600" y="788" text-anchor="middle">Buenas prácticas</text>
