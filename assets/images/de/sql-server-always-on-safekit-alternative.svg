@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="978" viewBox="0 0 728 978" lang="de" xml:lang="de" role="img" aria-labelledby="title description">
+  <title id="title">SafeKit-Hochverfügbarkeit für SQL Server Express und Standard mit synchroner Replikation, virtueller IP und automatischem Failover</title>
+  <desc id="description">Der Client greift über eine virtuelle IP auf den aktiven SQL Server zu. SafeKit repliziert Daten, Protokolle und weitere Dateien synchron auf den passiven Server. Bei einem Ausfall verschiebt SafeKit die virtuelle IP und startet dort die Dienste neu. Zwei Server, kein gemeinsamer Speicher und kein Active Directory.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #082d60; }
+      .heading { font-size: 30px; font-weight: 700; }
+      .label { font-size: 22px; font-weight: 700; }
+      .note { font-size: 24px; }
+      .wire { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="server-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#115694" />
+      <stop offset="1" stop-color="#082d60" />
+    </linearGradient>
+    <symbol id="server" viewBox="0 0 136 152">
+      <rect x="2" y="2" width="132" height="148" rx="12" fill="url(#server-fill)" stroke="#082d60" stroke-width="3" />
+      <path d="M28 25H108M28 39H108M28 53H108" stroke="#a8d8ff" stroke-width="5" stroke-linecap="round" />
+      <circle cx="68" cy="72" r="5" fill="#fff" />
+      <rect x="7" y="88" width="122" height="36" rx="6" fill="#fff" />
+    </symbol>
+    <symbol id="database" viewBox="0 0 64 66">
+      <path d="M4 14V51C4 68 60 68 60 51V14" fill="#0876d4" stroke="#082d60" stroke-width="3" />
+      <ellipse cx="32" cy="14" rx="28" ry="11" fill="#d9edff" stroke="#082d60" stroke-width="3" />
+      <path d="M4 33C4 49 60 49 60 33" fill="none" stroke="#082d60" stroke-width="3" />
+    </symbol>
+    <symbol id="folder" viewBox="0 0 68 62">
+      <path d="M3 11Q3 5 9 5H28L36 14H57Q63 14 63 20V53H3Z" fill="#d9edff" stroke="#0876d4" stroke-width="3" />
+      <path d="M14 25H65L55 55H4Z" fill="#0876d4" stroke="#082d60" stroke-width="3" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="check" viewBox="0 0 28 28">
+      <circle cx="14" cy="14" r="14" fill="#079353" />
+      <path d="M7 14L12 19L21 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#0876d4" />
+    </marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#079353" />
+    </marker>
+  </defs>
+
+  <rect width="728" height="978" fill="#fff" />
+  <text x="364" y="44" text-anchor="middle" class="heading">Hochverfügbarkeit für SQL Server mit SafeKit</text>
+  <text x="364" y="80" text-anchor="middle" class="note">Express- und Standard-Editionen</text>
+
+  <rect x="328" y="116" width="72" height="54" rx="5" fill="#f4f9fe" stroke="#0876d4" stroke-width="3" />
+  <circle cx="364" cy="135" r="7" fill="none" stroke="#0876d4" stroke-width="3" />
+  <path d="M351 155C351 140 377 140 377 155ZM364 171V181M347 183H381" class="wire" stroke="#0876d4" />
+  <text x="500" y="151" text-anchor="middle" class="label">Client</text>
+  <path d="M364 185V210" class="wire" stroke="#0876d4" />
+
+  <rect x="274" y="214" width="180" height="46" rx="23" fill="#0876d4" />
+  <text x="364" y="244" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#fff">Virtuelle IP</text>
+  <path d="M364 261V303H150V330" class="wire" stroke="#0876d4" marker-end="url(#blue-arrow)" />
+  <path d="M364 303H578V330" class="wire" stroke="#0876d4" stroke-dasharray="8 8" marker-end="url(#blue-arrow)" />
+  <text x="150" y="289" text-anchor="middle" class="label">Normaler Datenverkehr</text>
+  <text x="548" y="289" text-anchor="middle" class="label">Automatisches Failover</text>
+
+  <rect x="24" y="350" width="252" height="432" rx="18" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <rect x="452" y="350" width="252" height="432" rx="18" fill="#f4f9fe" stroke="#c8ddf3" stroke-width="2" />
+  <rect x="90" y="366" width="120" height="38" rx="19" fill="#079353" />
+  <text x="150" y="392" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#fff">Aktiv</text>
+  <rect x="518" y="366" width="120" height="38" rx="19" fill="#0876d4" />
+  <text x="578" y="392" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#fff">Passiv</text>
+
+  <use href="#server" x="82" y="413" width="136" height="152" />
+  <text x="150" y="526" text-anchor="middle" class="label">SQL Server</text>
+  <use href="#server" x="510" y="413" width="136" height="152" />
+  <text x="578" y="526" text-anchor="middle" class="label">SQL Server</text>
+  <text x="150" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
+  <text x="578" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
+
+  <text x="364" y="440" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">Echtzeit</text>
+  <text x="364" y="470" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">synchron</text>
+  <text x="364" y="500" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">Replikation</text>
+  <path d="M232 532H496" fill="none" stroke="#079353" stroke-width="7" marker-end="url(#green-arrow)" />
+
+  <path d="M150 604V630M90 646V630H210V646" class="wire" stroke="#0876d4" />
+  <path d="M578 604V630M518 646V630H638V646" class="wire" stroke="#0876d4" />
+  <use href="#database" x="58" y="652" width="64" height="66" />
+  <use href="#folder" x="176" y="655" width="68" height="62" />
+  <use href="#database" x="486" y="652" width="64" height="66" />
+  <use href="#folder" x="604" y="655" width="68" height="62" />
+  <text x="90" y="747" text-anchor="middle" class="label"><tspan x="90" y="742">Daten</tspan> <tspan x="90" y="766">+ Protokolle</tspan></text>
+  <text x="210" y="747" text-anchor="middle" class="label"><tspan x="210" y="742">Weitere</tspan> <tspan x="210" y="766">Dateien</tspan></text>
+  <text x="518" y="747" text-anchor="middle" class="label"><tspan x="518" y="742">Daten</tspan> <tspan x="518" y="766">+ Protokolle</tspan></text>
+  <text x="638" y="747" text-anchor="middle" class="label"><tspan x="638" y="742">Weitere</tspan> <tspan x="638" y="766">Dateien</tspan></text>
+
+  <rect x="24" y="790" width="680" height="160" rx="18" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <use href="#check" x="48" y="810" width="28" height="28" />
+  <text x="92" y="833" class="note">2 Server</text>
+  <use href="#check" x="48" y="855" width="28" height="28" />
+  <text x="92" y="878" class="note">Kein gemeinsamer Speicher</text>
+  <use href="#check" x="48" y="900" width="28" height="28" />
+  <text x="92" y="923" class="note">Kein Active Directory</text>
+</svg>

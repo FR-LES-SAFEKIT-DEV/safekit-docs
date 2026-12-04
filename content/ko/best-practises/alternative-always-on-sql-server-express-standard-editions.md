@@ -7,13 +7,13 @@ lang: "ko"
 topics: "Express 및 Standard 에디션용 Always On SQL Server의 대안, Microsoft SQL Server용 SafeKit mirror 클러스터는 어떻게 작동합니까?, 비디오 가이드: SQL Server용 SafeKit HA mirror 클러스터를 구성"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 50 expressions"
-image: "/images/ko/sql-server-always-on-safekit-alternative.jpg"
+image: "/images/ko/sql-server-always-on-safekit-alternative.svg"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard용 Always On 대안 {#always-on-alternative-for-sql-server-standard}
 
-![동기식 복제, 가상 IP 및 자동 장애 조치를 통한 SQL Server Express 및 Standard용 SafeKit 고가용성](/images/ko/sql-server-always-on-safekit-alternative.jpg "w:728")
+![동기식 복제, 가상 IP 및 자동 장애 조치를 통한 SQL Server Express 및 Standard용 SafeKit 고가용성](/images/ko/sql-server-always-on-safekit-alternative.svg "w:728")
 
 ## Express 및 Standard 에디션용 Always On SQL Server의 대안 {#alternative-to-always-on-sql-server-for-express-and-standard-editions}
 
