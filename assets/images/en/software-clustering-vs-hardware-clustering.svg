@@ -46,7 +46,8 @@
 
   <use href="#folder" x="60" y="153" width="60" height="48" />
   <use href="#folder" x="168" y="153" width="60" height="48" />
-  <path d="M130 177H157" class="wire" stroke="#079353" marker-start="url(#green-arrow)" marker-end="url(#green-arrow)" />
+  <path d="M134 177H154" class="wire" stroke="#079353" />
+  <path d="M124 177l13-8v16zM164 177l-13-8v16z" fill="#079353" />
   <text x="144" y="242" class="label" text-anchor="middle" data-label="2">Replication</text>
 
   <use href="#server" x="296" y="139" width="48" height="76" />
