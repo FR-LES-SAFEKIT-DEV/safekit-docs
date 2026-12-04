@@ -7,13 +7,13 @@ lang: "ar"
 topics: "ماذا يفعل SafeKit؟, اختر مستوى الحماية الخاص بك, وحدات جاهزة لتطبيقاتك, حالات استخدام العملاء, أسعار بسيطة ويمكن التنبؤ بها, القيود التي يجب مراعاتها, مكتبة فيديوهات SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 44 expressions"
-image: "/images/ar/safekit-mirror-farm-clusters.jpg"
+image: "/images/ar/safekit-mirror-farm-clusters.svg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: برنامج التوافر العالي لـ Windows و Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![مجموعتا Mirror وFarm من SafeKit: النسخ المتماثل وموازنة الحمل وتجاوز الفشل](/images/ar/safekit-mirror-farm-clusters.jpg)
+![مجموعتا Mirror وFarm من SafeKit: النسخ المتماثل وموازنة الحمل وتجاوز الفشل](/images/ar/safekit-mirror-farm-clusters.svg)
 
 يحوّل SafeKit خادمين قياسيين إلى مجموعة عالية التوافر خالية من شبكة التخزين (SANless) تحافظ على تشغيل تطبيقاتك. فهو ينسخ بياناتك في الوقت الفعلي، ويعيد تشغيل تطبيقك على الخادم الثاني إذا تعطل الأول، ويعيد دمج الخادم المعطل تلقائيًا بمجرد إصلاحه. يمكنك تثبيته على الخوادم الموجودة لديك بالفعل، دون الحاجة إلى تخزين مشترك أو خبرة في المجموعات.
 

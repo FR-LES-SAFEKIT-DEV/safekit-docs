@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="728" height="800" viewBox="0 0 728 800" lang="es" xml:lang="es" role="img" aria-labelledby="title description">
+  <title id="title">Clústeres Mirror y Farm de SafeKit: replicación, balanceo de carga y failover</title>
+  <desc id="description">Un clúster Mirror replica datos de forma síncrona desde el servidor activo al servidor en espera y conmuta si hay un fallo. Un clúster Farm distribuye las sesiones de los clientes entre servidores activos y redirige las sesiones nuevas a los servidores disponibles si uno falla.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #082d60; }
+      .heading { font-size: 30px; font-weight: 700; }
+      .label { font-size: 23px; font-weight: 700; }
+      .note { font-size: 24px; }
+      .wire { fill: none; stroke: #0876d4; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="server-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#115694" />
+      <stop offset="1" stop-color="#082d60" />
+    </linearGradient>
+    <symbol id="server" viewBox="0 0 72 102">
+      <rect x="2" y="2" width="68" height="96" rx="9" fill="url(#server-fill)" stroke="#082d60" stroke-width="2" />
+      <path d="M16 21H56M16 34H56M16 47H56" stroke="#d9edff" stroke-width="5" stroke-linecap="round" />
+      <circle cx="36" cy="74" r="5" fill="#fff" />
+    </symbol>
+    <symbol id="clients" viewBox="0 0 180 56">
+      <rect x="5" y="5" width="64" height="39" rx="3" fill="#d9edff" stroke="#082d60" stroke-width="3" />
+      <path d="M1 50H74M37 44V50" stroke="#082d60" stroke-width="4" stroke-linecap="round" />
+      <rect x="91" y="3" width="34" height="47" rx="4" fill="#d9edff" stroke="#082d60" stroke-width="3" />
+      <circle cx="108" cy="44" r="2" fill="#082d60" />
+      <rect x="145" y="9" width="28" height="41" rx="4" fill="#d9edff" stroke="#082d60" stroke-width="3" />
+      <circle cx="159" cy="44" r="2" fill="#082d60" />
+    </symbol>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#0876d4" />
+    </marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#079353" />
+    </marker>
+  </defs>
+
+  <rect width="728" height="800" fill="#fff" />
+
+  <rect x="8" y="8" width="712" height="376" rx="18" fill="#f4fbf7" stroke="#079353" stroke-width="3" />
+  <text x="32" y="52" class="heading">Clúster Mirror de SafeKit</text>
+  <text x="32" y="86" class="note">Replicación y conmutación</text>
+  <path d="M32 101H696" fill="none" stroke="#c6e5d5" stroke-width="2" />
+
+  <use href="#clients" x="274" y="112" width="180" height="56" />
+  <text x="491" y="148" text-anchor="middle" class="label">Clientes</text>
+  <path d="M364 170V193H170V215" class="wire" marker-end="url(#blue-arrow)" />
+
+  <rect x="108" y="215" width="124" height="36" rx="18" fill="#079353" />
+  <text x="170" y="240" text-anchor="middle" style="font-size:23px;font-weight:700;fill:#fff">Activo</text>
+  <rect x="496" y="215" width="124" height="36" rx="18" fill="#0876d4" />
+  <text x="558" y="240" text-anchor="middle" style="font-size:23px;font-weight:700;fill:#fff">En espera</text>
+  <use href="#server" x="134" y="257" width="72" height="102" />
+  <use href="#server" x="522" y="257" width="72" height="102" />
+
+  <text x="364" y="292" text-anchor="middle" class="label" style="fill:#079353">Replicación</text>
+  <text x="364" y="321" text-anchor="middle" class="label" style="fill:#079353">en tiempo real</text>
+  <path d="M229 340H489" fill="none" stroke="#079353" stroke-width="6" marker-end="url(#green-arrow)" />
+
+  <rect x="8" y="408" width="712" height="384" rx="18" fill="#f4f9fe" stroke="#0876d4" stroke-width="3" />
+  <text x="32" y="452" class="heading">Clúster Farm de SafeKit</text>
+  <text x="32" y="486" class="note">Equilibrio de carga y conmutación</text>
+  <path d="M32 501H696" fill="none" stroke="#c8ddf3" stroke-width="2" />
+
+  <use href="#clients" x="274" y="512" width="180" height="56" />
+  <text x="491" y="548" text-anchor="middle" class="label">Clientes</text>
+  <path d="M364 570V590H150V614M364 590V614M364 590H578V614" class="wire" />
+  <path d="M150 602V614M364 602V614M578 602V614" class="wire" marker-end="url(#blue-arrow)" />
+
+  <rect x="98" y="616" width="104" height="34" rx="17" fill="#079353" />
+  <rect x="312" y="616" width="104" height="34" rx="17" fill="#079353" />
+  <rect x="526" y="616" width="104" height="34" rx="17" fill="#079353" />
+  <text x="150" y="640" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#fff">Activo</text>
+  <text x="364" y="640" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#fff">Activo</text>
+  <text x="578" y="640" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#fff">Activo</text>
+  <use href="#server" x="114" y="658" width="72" height="102" />
+  <use href="#server" x="328" y="658" width="72" height="102" />
+  <use href="#server" x="542" y="658" width="72" height="102" />
+</svg>

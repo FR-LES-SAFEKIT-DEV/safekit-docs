@@ -7,13 +7,13 @@ lang: "ja"
 topics: "SafeKit の機能, 保護レベルの選択, アプリケーション向けの既製モジュール, 顧客のユースケース, シンプルで分かりやすい料金体系, 考慮すべき制限事項, SafeKit ビデオライブラリ"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/ja/safekit-mirror-farm-clusters.jpg"
+image: "/images/ja/safekit-mirror-farm-clusters.svg"
 schemaType: "WebPage"
 ---
 
 # SafeKit：Windows と Linux 向け高可用性ソフトウェア {#safekit-high-availability-software-for-windows-and-linux}
 
-![SafeKit Mirror と Farm クラスター：レプリケーション、負荷分散、フェイルオーバー](/images/ja/safekit-mirror-farm-clusters.jpg)
+![SafeKit Mirror と Farm クラスター：レプリケーション、負荷分散、フェイルオーバー](/images/ja/safekit-mirror-farm-clusters.svg)
 
 SafeKit は、2 台の標準サーバーを SAN 不要の高可用性クラスターに変え、アプリケーションを稼働させ続けます。データをリアルタイムで複製し、最初のサーバーに障害が発生した場合は 2 台目のサーバーでアプリケーションを再起動し、障害が発生したサーバーが修復されると自動的に再統合します。共有ストレージやクラスターの専門知識は不要で、既存のサーバーにインストールできます。
 

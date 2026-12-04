@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "SafeKit 功能, 选择您的保护级别, 适用于您应用程序的现成模块, 客户用例, 简单且可预测的定价, 需要考虑的局限性, SafeKit 视频库"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/safekit-mirror-farm-clusters.jpg"
+image: "/images/zh-hans/safekit-mirror-farm-clusters.svg"
 schemaType: "WebPage"
 ---
 
 # SafeKit：Windows 与 Linux 高可用性软件 {#safekit-high-availability-software-for-windows-and-linux}
 
-![SafeKit Mirror 和 Farm 集群：复制、负载均衡和故障切换](/images/zh-hans/safekit-mirror-farm-clusters.jpg)
+![SafeKit Mirror 和 Farm 集群：复制、负载均衡和故障切换](/images/zh-hans/safekit-mirror-farm-clusters.svg)
 
 SafeKit 将两台标准服务器变成一个无共享存储的高可用性集群，使您的应用程序保持运行。它实时复制您的数据，如果第一台服务器出现故障，则在第二台服务器上重新启动您的应用程序，并在修复后自动重新集成故障服务器。您可以在已有的服务器上安装它，无需共享存储，也无需集群专业知识。
 

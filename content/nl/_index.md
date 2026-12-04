@@ -7,13 +7,13 @@ lang: "nl"
 topics: "Wat SafeKit doet, Kies uw beschermingsniveau, Kant-en-klare modules voor uw applicaties, Gebruiksscenario's van klanten, Eenvoudige en voorspelbare prijzen, Beperkingen om rekening mee te houden, SafeKit-videobibliotheek"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 53 expressions"
-image: "/images/nl/safekit-mirror-farm-clusters.jpg"
+image: "/images/nl/safekit-mirror-farm-clusters.svg"
 schemaType: "WebPage"
 ---
 
 # SafeKit: software voor hoge beschikbaarheid op Windows en Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![SafeKit Mirror- en Farm-clusters: replicatie, taakverdeling en failover](/images/nl/safekit-mirror-farm-clusters.jpg)
+![SafeKit Mirror- en Farm-clusters: replicatie, taakverdeling en failover](/images/nl/safekit-mirror-farm-clusters.svg)
 
 SafeKit verandert twee standaardservers in een SANless-cluster met hoge beschikbaarheid dat uw applicaties blijft draaien. Het repliceert uw gegevens in realtime, start uw applicatie opnieuw op de tweede server als de eerste uitvalt, en integreert de uitgevallen server automatisch opnieuw zodra deze is gerepareerd. U installeert het op de servers die u al heeft, zonder gedeelde opslag en zonder dat er clusterkennis vereist is.
 
