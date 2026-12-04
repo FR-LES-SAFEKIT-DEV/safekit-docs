@@ -36,7 +36,7 @@
   <text class="label" x="55" y="505">单播：共享 MAC</text>
   <text class="label" x="55" y="554">多播：静态 ARP / MAC</text>
   <text class="label" x="55" y="603">IGMP：交换机支持</text>
-  <text class="detail" x="255" y="679" text-anchor="middle">可能需要特殊网络配置</text>
+  <text class="detail" x="255" y="679" text-anchor="middle">需要特殊网络配置</text>
   <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3" />
   <text class="label white" x="745" y="214" text-anchor="middle">虚拟 IP</text>
   <path d="M745 230v30M745 260l-134 50M745 260v50M745 260l134 50" fill="none" stroke="#368de0" stroke-width="3" />

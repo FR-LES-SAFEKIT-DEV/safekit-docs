@@ -36,7 +36,7 @@
   <text class="label" x="55" y="505">ユニキャスト：共通MAC</text>
   <text class="label" x="55" y="554">マルチキャスト：静的ARP / MAC</text>
   <text class="label" x="55" y="603">IGMP：スイッチ対応</text>
-  <text class="detail" x="255" y="679" text-anchor="middle">特別なネットワーク設定が必要な場合あり</text>
+  <text class="detail" x="255" y="679" text-anchor="middle">特別なネットワーク設定が必要</text>
   <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3" />
   <text class="label white" x="745" y="214" text-anchor="middle">仮想IP</text>
   <path d="M745 230v30M745 260l-134 50M745 260v50M745 260l134 50" fill="none" stroke="#368de0" stroke-width="3" />
