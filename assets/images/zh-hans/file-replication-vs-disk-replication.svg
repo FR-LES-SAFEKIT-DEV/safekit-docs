@@ -25,7 +25,7 @@
     <g id="file">
       <path d="M1 1h32l14 14v41H1z" fill="#fff" stroke="#2462a2" stroke-width="3" stroke-linejoin="round" />
       <path d="M33 1v14h14" fill="none" stroke="#2462a2" stroke-width="3" stroke-linejoin="round" />
-      <path d="M10 26h26M10 34h26M10 42h17" stroke="#86b2d8" stroke-width="3" stroke-linecap="round" />
+      <path d="M10 26h26" stroke="#86b2d8" stroke-width="3" stroke-linecap="round" />
     </g>
     <g id="disk">
       <path d="M0 13c0-7 19-13 42-13s42 6 42 13v63c0 7-19 13-42 13S0 83 0 76z" fill="#d8eafa" stroke="#2462a2" stroke-width="3" />
@@ -55,13 +55,20 @@
   <use href="#server" x="680" y="178" />
   <use href="#file" x="310" y="302" />
   <use href="#file" x="705" y="302" />
-  <rect x="321" y="340" width="17" height="6" rx="2" fill="#22a35a" />
-  <rect x="716" y="340" width="17" height="6" rx="2" fill="#22a35a" />
+  <rect x="317" y="333" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="330" y="333" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="343" y="333" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="712" y="333" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="725" y="333" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="738" y="333" width="10" height="10" rx="2" fill="#22a35a" />
   <text class="label" x="334" y="404" text-anchor="middle">服务器 A</text>
   <text class="label" x="729" y="404" text-anchor="middle">服务器 B</text>
   <text class="arrow-label green" x="532" y="200" text-anchor="middle">文件内</text>
   <text class="arrow-label green" x="532" y="229" text-anchor="middle">修改的字节</text>
   <path d="M405 263H657" fill="none" stroke="#20a05a" stroke-width="9" marker-end="url(#green-arrow)" />
+  <rect x="511" y="285" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="527" y="285" width="10" height="10" rx="2" fill="#22a35a" />
+  <rect x="543" y="285" width="10" height="10" rx="2" fill="#22a35a" />
 
   <path d="M816 139v261" stroke="#c7d9e8" stroke-width="2" />
   <use href="#folder" x="906" y="173" />
@@ -81,9 +88,15 @@
   <text class="arrow-label orange" x="532" y="539" text-anchor="middle">修改的磁盘块</text>
   <text class="arrow-label orange" x="532" y="568" text-anchor="middle">+ 文件系统元数据</text>
   <path d="M405 602H657" fill="none" stroke="#f17420" stroke-width="9" marker-end="url(#orange-arrow)" />
-  <rect x="495" y="625" width="20" height="20" rx="3" fill="#f17420" />
-  <text class="small" x="532" y="642" text-anchor="middle">+</text>
-  <rect x="549" y="625" width="20" height="20" rx="3" fill="#8050b5" />
+  <rect x="511" y="625" width="10" height="10" rx="2" fill="#f17420" />
+  <rect x="527" y="625" width="10" height="10" rx="2" fill="#f17420" />
+  <rect x="543" y="625" width="10" height="10" rx="2" fill="#8050b5" />
+  <rect x="300" y="666" width="10" height="10" rx="2" fill="#f17420" />
+  <rect x="354" y="688" width="10" height="10" rx="2" fill="#8050b5" />
+  <rect x="329" y="710" width="10" height="10" rx="2" fill="#f17420" />
+  <rect x="695" y="666" width="10" height="10" rx="2" fill="#f17420" />
+  <rect x="749" y="688" width="10" height="10" rx="2" fill="#8050b5" />
+  <rect x="724" y="710" width="10" height="10" rx="2" fill="#f17420" />
 
   <path d="M816 499v261" stroke="#c7d9e8" stroke-width="2" />
   <use href="#disk" x="904" y="515" />
