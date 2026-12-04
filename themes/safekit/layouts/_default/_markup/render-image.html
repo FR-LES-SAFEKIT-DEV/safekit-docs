@@ -7,7 +7,7 @@
 {{- end -}}
 {{- if not $img -}}
 <img src="{{ $dest | safeURL }}" alt="{{ .Text }}" loading="lazy" decoding="async">
-{{- else if or (eq $img.MediaType.SubType "svg+xml") (eq $img.MediaType.SubType "gif") -}}
+{{- else if or (eq $img.MediaType.Type "image/svg+xml") (eq $img.MediaType.Type "image/gif") -}}
 {{- /* SVG/GIF: serve as-is, Hugo's raster resize doesn't apply (or breaks animation) */ -}}
 <img src="{{ $img.RelPermalink }}" alt="{{ .Text }}" loading="lazy" decoding="async">
 {{- else -}}
