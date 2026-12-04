@@ -70,9 +70,9 @@
   <rect x="244" y="501" width="132" height="34" rx="17" fill="#1288a9" />
   <text class="badge" x="99" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">أساسي</text>
   <text class="badge" x="310" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ثانوي</text>
-  <use href="#active" x="99" y="586" />
-  <text class="detail" x="99" y="638" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعمل التطبيق</text>
-  <text class="detail" x="99" y="664" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">هنا</text>
+  <use href="#active" x="120" y="431" />
+  <text class="detail" x="99" y="589" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعمل التطبيق</text>
+  <text class="detail" x="99" y="615" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">هنا</text>
 
   <use href="#server-offline" x="453" y="338" />
   <use href="#server" x="664" y="338" />
@@ -102,8 +102,8 @@
   <text class="badge" x="889" y="524" text-anchor="middle">WAIT</text>
   <text class="badge" x="1100" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ALONE / نشط</text>
   <path d="M894 555l61 107" fill="none" stroke="#d94141" stroke-width="4" stroke-dasharray="8 7" />
-  <path d="M916 588l17 17m0-17-17 17" stroke="#d94141" stroke-width="4" stroke-linecap="round" />
-  <path d="M1092 555l-59 107m0 0 4-13m-4 13 13-5" fill="none" stroke="#21a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M916.5 600.5l16 16m0-16-16 16" stroke="#d94141" stroke-width="4" stroke-linecap="round" />
+  <path d="M1092 555L1033 662M1045 654.8L1033 662L1032.7 648" fill="none" stroke="#21a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
   <text class="detail green" x="1108" y="610">Ping</text>
   <use href="#router" x="940" y="669" />
   <text class="label" x="995" y="762" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الشاهد</text>
