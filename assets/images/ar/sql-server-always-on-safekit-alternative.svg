@@ -72,9 +72,9 @@
   <text x="150" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
   <text x="578" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
 
-  <text x="364" y="440" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353" direction="rtl" unicode-bidi="plaintext">في الوقت الحقيقي</text>
+  <text x="364" y="440" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353" direction="rtl" unicode-bidi="plaintext">نسخ متماثل</text>
   <text x="364" y="470" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353" direction="rtl" unicode-bidi="plaintext">متزامن</text>
-  <text x="364" y="500" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353" direction="rtl" unicode-bidi="plaintext">نسخ متماثل</text>
+  <text x="364" y="500" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353" direction="rtl" unicode-bidi="plaintext">في الوقت الحقيقي</text>
   <path d="M232 532H496" fill="none" stroke="#079353" stroke-width="7" marker-end="url(#green-arrow)" />
 
   <path d="M150 604V630M90 646V630H210V646" class="wire" stroke="#0876d4" />

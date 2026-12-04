@@ -7,14 +7,14 @@ lang: "zh-hans"
 topics: "SafeKit farm 集群：软件负载均衡和自动故障切换, 适用于 关键应用程序 的 SafeKit farm 集群如何工作？, 比较：SafeKit farm 集群与硬件负载均衡器, 视频指南：配置 SafeKit farm 集群, SafeKit 如何为 关键应用程序 实现网络负载均衡？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/safekit-farm-windows-or-linux-app-1024.jpg"
+image: "/images/zh-hans/safekit-farm-windows-or-linux-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群：网络负载均衡与故障转移 {#safekit-farm-cluster-network-load-balancing-and-failover}
 
 
-{{%  insert-safekit-solution-farm-2-zh-hans app="" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/zh-hans/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-zh-hans app="" guide="/zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/zh-hans/safekit-farm-windows-or-linux-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

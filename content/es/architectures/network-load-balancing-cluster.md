@@ -7,14 +7,14 @@ lang: "es"
 topics: "Clúster farm de SafeKit: balanceo de carga por software y failover automático, ¿Cómo funciona el clúster farm de SafeKit para sus aplicaciones críticas?, Comparación: clúster farm de SafeKit frente a balanceadores de carga hardware, Guía en vídeo: configurar un clúster farm de SafeKit, ¿Cómo implementa SafeKit el balanceo de carga de red para sus aplicaciones críticas?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 51 expressions"
-image: "/images/es/safekit-farm-windows-or-linux-app-1024.jpg"
+image: "/images/es/safekit-farm-windows-or-linux-app-1024.svg"
 schemaType: "TechArticle"
 ---
 
 # Clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit: balanceo de carga de red y failover {#safekit-farm-cluster-network-load-balancing-and-failover}
 
 
-{{%  insert-safekit-solution-farm-2-es app="" guide="/es/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/es/safekit-farm-windows-or-linux-app-1024.jpg"  %}}
+{{%  insert-safekit-solution-farm-2-es app="" guide="/es/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/es/safekit-farm-windows-or-linux-app-1024.svg"  %}}
 
 {{%  insert-safekit-hub-es  %}}
 

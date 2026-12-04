@@ -72,8 +72,8 @@
   <text x="150" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
   <text x="578" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
 
-  <text x="364" y="440" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">Realtime</text>
-  <text x="364" y="470" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">synchrone</text>
+  <text x="364" y="440" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">Synchrone</text>
+  <text x="364" y="470" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">realtime</text>
   <text x="364" y="500" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#079353">replicatie</text>
   <path d="M232 532H496" fill="none" stroke="#079353" stroke-width="7" marker-end="url(#green-arrow)" />
 
