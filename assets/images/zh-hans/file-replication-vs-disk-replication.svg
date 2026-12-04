@@ -73,7 +73,8 @@
   <path d="M816 139v261" stroke="#c7d9e8" stroke-width="2" />
   <use href="#folder" x="906" y="173" />
   <text class="detail" x="946" y="267" text-anchor="middle">选择目录</text>
-  <text class="detail" x="946" y="302" text-anchor="middle">数据保留在原位置</text>
+  <text class="detail" x="946" y="295" text-anchor="middle">以便复制</text>
+  <text class="detail" x="946" y="337" text-anchor="middle">数据保留在原位置</text>
 
   <rect x="20" y="460" width="1060" height="340" rx="16" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="section" x="43" y="513">磁盘复制</text>

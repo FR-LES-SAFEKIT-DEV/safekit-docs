@@ -73,7 +73,8 @@
   <path d="M816 139v261" stroke="#c7d9e8" stroke-width="2" />
   <use href="#folder" x="906" y="173" />
   <text class="detail" x="946" y="267" text-anchor="middle">Seleccionar directorios</text>
-  <text class="detail" x="946" y="302" text-anchor="middle">Conservar datos en su lugar</text>
+  <text class="detail" x="946" y="295" text-anchor="middle">para replicar</text>
+  <text class="detail" x="946" y="337" text-anchor="middle">Conservar datos en su lugar</text>
 
   <rect x="20" y="460" width="1060" height="340" rx="16" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="section" x="43" y="513">Replicación de discos</text>
