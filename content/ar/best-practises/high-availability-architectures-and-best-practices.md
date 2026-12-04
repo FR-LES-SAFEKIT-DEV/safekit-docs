@@ -7,13 +7,13 @@ lang: "ar"
 topics: "ما هي معماريات التوافر العالي وأفضل الممارسات؟, جداول مقارنة حول معماريات التوافر العالي وأفضل الممارسات"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 44 expressions"
-image: "/images/ar/high-availability-architectures-and-best-practices.jpg"
+image: "/images/ar/high-availability-architectures-and-best-practices.svg"
 schemaType: "TechArticle"
 ---
 
 # بنيات التوافر العالي وأفضل الممارسات {#high-availability-architectures-and-best-practices}
 
-![بنيات mirror وfarm للتوافر العالي باستخدام SafeKit مع النسخ وتجاوز الفشل وموازنة الحمل](/images/ar/high-availability-architectures-and-best-practices.jpg "w:728")
+![بنيات mirror وfarm للتوافر العالي باستخدام SafeKit مع النسخ وتجاوز الفشل وموازنة الحمل](/images/ar/high-availability-architectures-and-best-practices.svg "w:728")
 
 ## ما هي معماريات التوافر العالي وأفضل الممارسات؟ {#what-are-the-high-availability-architectures-and-the-best-practices}
 

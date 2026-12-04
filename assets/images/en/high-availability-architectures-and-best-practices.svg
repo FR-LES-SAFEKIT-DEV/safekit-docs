@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="925" viewBox="0 0 1200 925" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+  <title id="title">High availability architectures with SafeKit</title>
+  <desc id="description">Comparison of SafeKit mirror and farm clusters. For a backend database, a mirror cluster uses a virtual IP, synchronous replication between local databases, and automatic failover to a standby server. For frontend web services, a farm cluster balances connections across available application servers and redirects new sessions when a server fails. High availability practices include application monitoring, synchronous replication, RPO and RTO planning, and split-brain protection.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
+      .title { font-size: 41px; font-weight: 700; }
+      .subtitle { font-size: 27px; font-weight: 700; }
+      .section { font-size: 31px; font-weight: 700; }
+      .section-small { font-size: 25px; font-weight: 700; }
+      .label { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 20px; font-weight: 700; }
+      .small { font-size: 18px; font-weight: 700; }
+      .white { fill: #fff; }
+      .blue { fill: #1762b3; }
+      .green { fill: #16834a; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4"/>
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4"/>
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4"/>
+      <circle cx="68" cy="15" r="3" fill="#20a05a"/>
+    </g>
+    <g id="database">
+      <path d="M1 9c0-5 13-9 30-9s30 4 30 9v35c0 5-13 9-30 9S1 49 1 44z" fill="#d8eafa" stroke="#2462a2" stroke-width="3"/>
+      <ellipse cx="31" cy="9" rx="30" ry="9" fill="#aad2f1" stroke="#2462a2" stroke-width="3"/>
+      <path d="M1 26c0 5 13 9 30 9s30-4 30-9" fill="none" stroke="#2462a2" stroke-width="3"/>
+    </g>
+    <g id="globe">
+      <circle cx="0" cy="0" r="32" fill="#fff" stroke="#2462a2" stroke-width="3"/>
+      <ellipse cx="0" cy="0" rx="13" ry="32" fill="none" stroke="#2462a2" stroke-width="3"/>
+      <path d="M-32 0h64M-27-16h54M-27 16h54" fill="none" stroke="#2462a2" stroke-width="3"/>
+    </g>
+    <g id="check">
+      <circle cx="0" cy="0" r="16" fill="#20a05a"/>
+      <path d="M-8 0l6 6 11-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect width="1200" height="925" fill="#fff"/>
+  <text class="title" x="600" y="55" text-anchor="middle">High availability architectures</text>
+  <text class="subtitle" x="600" y="94" text-anchor="middle">Mirror and farm clusters with SafeKit</text>
+
+  <rect x="20" y="125" width="1160" height="302" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3"/>
+  <text class="section" x="45" y="260">Backend</text>
+  <text class="section-small" x="45" y="295">Mirror cluster</text>
+  <path d="M251 151v252M910 151v252" stroke="#c4dced" stroke-width="2"/>
+
+  <rect x="526" y="143" width="152" height="38" rx="9" fill="#1762b3"/>
+  <text class="detail white" x="602" y="168" text-anchor="middle">Virtual IP</text>
+  <path d="M526 173l-126 31v18m0 0-7-8m7 8 7-8" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M678 173l71 18v31m0 0-7-8m7 8 7-8" fill="none" stroke="#1762b3" stroke-width="3" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="small blue" x="800" y="159" text-anchor="middle">Automatic failover</text>
+  <use href="#server" x="356" y="229"/>
+  <use href="#server" x="705" y="229"/>
+  <text class="detail" x="400" y="325" text-anchor="middle">Active</text>
+  <text class="detail" x="749" y="325" text-anchor="middle">Standby</text>
+  <use href="#database" x="369" y="340"/>
+  <use href="#database" x="718" y="340"/>
+  <text class="small green" x="575" y="350" text-anchor="middle">Synchronous replication</text>
+  <path d="M446 374h258m-258 0 9-7m-9 7 9 7m249-7-9-7m9 7-9 7" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="small" x="400" y="414" text-anchor="middle">Local database</text>
+  <text class="small" x="749" y="414" text-anchor="middle">Local database</text>
+  <use href="#database" x="1015" y="170"/>
+  <text class="label" x="1046" y="260" text-anchor="middle">Databases</text>
+  <use href="#check" x="960" y="322"/>
+  <text class="detail" x="990" y="315">Restart on the</text>
+  <text class="detail" x="990" y="342">standby server</text>
+
+  <rect x="20" y="448" width="1160" height="290" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="section" x="45" y="575">Frontend</text>
+  <text class="section-small" x="45" y="610">Farm cluster</text>
+  <path d="M251 474v240M910 474v240" stroke="#c9e8d6" stroke-width="2"/>
+  <rect x="526" y="464" width="152" height="38" rx="9" fill="#1762b3"/>
+  <text class="detail white" x="602" y="489" text-anchor="middle">Virtual IP</text>
+  <circle cx="602" cy="538" r="11" fill="#fff" stroke="#1762b3" stroke-width="4"/>
+  <path d="M602 502v25M591 542l-184 54m0 0 8-9m-8 9 12 3M602 549v47m0 0-7-9m7 9 7-9M613 542l184 54m0 0-12 3m12-3-8-9" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="detail blue" x="742" y="542" text-anchor="middle">Load balancing</text>
+  <use href="#server" x="363" y="608"/>
+  <use href="#server" x="558" y="608"/>
+  <use href="#server" x="753" y="608"/>
+  <text class="detail" x="602" y="715" text-anchor="middle">Available application servers</text>
+  <use href="#globe" x="1046" y="515"/>
+  <text class="label" x="1046" y="576" text-anchor="middle">Web services</text>
+  <use href="#check" x="960" y="630"/>
+  <text class="detail" x="990" y="622">New sessions to</text>
+  <text class="detail" x="990" y="649">available servers</text>
+
+  <path d="M30 780h360M810 780h360" stroke="#a9cce9" stroke-width="2"/>
+  <text class="section-small" x="600" y="788" text-anchor="middle">Best practices</text>
+  <circle cx="65" cy="849" r="25" fill="#fff" stroke="#1762b3" stroke-width="3"/>
+  <path d="M46 849h9l5-12 6 25 6-16h10" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="detail" x="103" y="843">Application</text>
+  <text class="detail" x="103" y="868">monitoring</text>
+  <use href="#database" x="317" y="821"/>
+  <text class="detail" x="393" y="843">Synchronous</text>
+  <text class="detail" x="393" y="868">replication</text>
+  <circle cx="651" cy="849" r="25" fill="#fff" stroke="#1762b3" stroke-width="3"/>
+  <path d="M651 832v17l11 8" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="detail" x="690" y="856">RPO / RTO</text>
+  <path d="M940 827l24-8 24 8v17c0 16-9 25-24 32-15-7-24-16-24-32z" fill="#eaf3fc" stroke="#1762b3" stroke-width="3"/>
+  <path d="M952 847l8 8 16-17" fill="none" stroke="#1762b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="detail" x="1004" y="843">Split-brain</text>
+  <text class="detail" x="1004" y="868">protection</text>
+</svg>

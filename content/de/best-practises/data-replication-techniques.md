@@ -7,13 +7,13 @@ lang: "de"
 topics: "Datenreplikationstechniken auf Datenbankebene Festplattenebene oder Dateiebene?, Vergleichstabellen zwischen Datenreplikationstechniken"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 54 expressions"
-image: "/images/de/data-replication-techniques.jpg"
+image: "/images/de/data-replication-techniques.svg"
 schemaType: "TechArticle"
 ---
 
 # Datenreplikationstechniken für Hochverfügbarkeit {#data-replication-techniques-for-high-availability}
 
-![Datenreplikation auf Datenbank-, Festplatten- und Dateiebene mit SafeKit](/images/de/data-replication-techniques.jpg "w:728")
+![Datenreplikation auf Datenbank-, Festplatten- und Dateiebene mit SafeKit](/images/de/data-replication-techniques.svg "w:728")
 
 ## Datenreplikationstechniken auf Datenbankebene, Festplattenebene oder Dateiebene? {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 

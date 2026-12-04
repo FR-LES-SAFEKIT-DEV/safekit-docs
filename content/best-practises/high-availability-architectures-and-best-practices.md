@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "What are the high availability architectures and the best practices?, Comparative tables on high availability architectures and best practices"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
-image: "/images/en/high-availability-architectures-and-best-practices.jpg"
+image: "/images/en/high-availability-architectures-and-best-practices.svg"
 schemaType: "TechArticle"
 ---
 
 # High availability architectures and best practices {#high-availability-architectures-and-best-practices}
 
-![SafeKit mirror and farm high availability architectures with replication, failover and load balancing](/images/en/high-availability-architectures-and-best-practices.jpg "w:728")
+![SafeKit mirror and farm high availability architectures with replication, failover and load balancing](/images/en/high-availability-architectures-and-best-practices.svg "w:728")
 
 ## What are the high availability architectures and the best practices? {#what-are-the-high-availability-architectures-and-the-best-practices}
 

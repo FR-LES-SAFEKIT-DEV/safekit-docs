@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "什么是高可用性架构和最佳实践？, 高可用性架构和最佳实践的比较表"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/high-availability-architectures-and-best-practices.jpg"
+image: "/images/zh-hans/high-availability-architectures-and-best-practices.svg"
 schemaType: "TechArticle"
 ---
 
 # 高可用架构与最佳实践 {#high-availability-architectures-and-best-practices}
 
-![具有复制、故障转移和负载均衡功能的SafeKit mirror和farm高可用性架构](/images/zh-hans/high-availability-architectures-and-best-practices.jpg "w:728")
+![具有复制、故障转移和负载均衡功能的SafeKit mirror和farm高可用性架构](/images/zh-hans/high-availability-architectures-and-best-practices.svg "w:728")
 
 ## 什么是高可用性架构和最佳实践？ {#what-are-the-high-availability-architectures-and-the-best-practices}
 

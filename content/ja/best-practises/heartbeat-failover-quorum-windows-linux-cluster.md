@@ -7,13 +7,13 @@ lang: "ja"
 topics: "クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, Windows または Linux クラスターにおけるハートビートとフェイルオーバーの仕組みを教えてください。, 2 つのリモートコンピュータールームにあるサーバーによるスプリットブレインとクォーラム, SafeKit スプリットブレインチェッカーによるシンプルなクラスタークォーラム"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 52 expressions"
-image: "/images/ja/heartbeat-failover-quorum-cluster.jpg"
+image: "/images/ja/heartbeat-failover-quorum-cluster.svg"
 schemaType: "TechArticle"
 ---
 
 # クラスターのハートビート、フェイルオーバー、クォーラム {#heartbeat-failover-and-quorum-in-a-cluster}
 
-![SafeKit クラスター：ハートビート、フェイルオーバー、スプリットブレイン保護](/images/ja/heartbeat-failover-quorum-cluster.jpg "w:512")
+![SafeKit クラスター：ハートビート、フェイルオーバー、スプリットブレイン保護](/images/ja/heartbeat-failover-quorum-cluster.svg "w:512")
 
 {{%  insert-safekit-network-isolation-ja  %}}
  

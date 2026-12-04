@@ -7,13 +7,13 @@ lang: "ja"
 topics: "高可用性アーキテクチャとベストプラクティスとは何ですか？, 高可用性アーキテクチャとベストプラクティスに関する比較表"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/images/ja/high-availability-architectures-and-best-practices.jpg"
+image: "/images/ja/high-availability-architectures-and-best-practices.svg"
 schemaType: "TechArticle"
 ---
 
 # 高可用性アーキテクチャとベストプラクティス {#high-availability-architectures-and-best-practices}
 
-![複製、フェイルオーバー、負荷分散を備えたSafeKitのmirrorおよびfarm高可用性アーキテクチャ](/images/ja/high-availability-architectures-and-best-practices.jpg "w:728")
+![複製、フェイルオーバー、負荷分散を備えたSafeKitのmirrorおよびfarm高可用性アーキテクチャ](/images/ja/high-availability-architectures-and-best-practices.svg "w:728")
 
 ## 高可用性アーキテクチャとベストプラクティスとは何ですか？ {#what-are-the-high-availability-architectures-and-the-best-practices}
 

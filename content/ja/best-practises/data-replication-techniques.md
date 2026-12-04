@@ -7,13 +7,13 @@ lang: "ja"
 topics: "データベースレベル、ディスクレベル、ファイルレベルのデータレプリケーション技術とは？, データレプリケーション技術の比較表"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/ja/data-replication-techniques.jpg"
+image: "/images/ja/data-replication-techniques.svg"
 schemaType: "TechArticle"
 ---
 
 # 高可用性のためのデータレプリケーション技術 {#data-replication-techniques-for-high-availability}
 
-![データベース、ディスク、ファイルレベルのデータ複製とSafeKit](/images/ja/data-replication-techniques.jpg "w:728")
+![データベース、ディスク、ファイルレベルのデータ複製とSafeKit](/images/ja/data-replication-techniques.svg "w:728")
 
 ## データベースレベル、ディスクレベル、ファイルレベルのデータレプリケーション技術とは？ {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 

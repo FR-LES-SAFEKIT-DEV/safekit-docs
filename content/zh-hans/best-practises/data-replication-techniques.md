@@ -7,13 +7,13 @@ lang: "zh-hans"
 topics: "数据库级、磁盘级还是文件级的数据复制技术？, 数据复制技术对比表"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/data-replication-techniques.jpg"
+image: "/images/zh-hans/data-replication-techniques.svg"
 schemaType: "TechArticle"
 ---
 
 # 高可用数据复制技术 {#data-replication-techniques-for-high-availability}
 
-![数据库级、磁盘级和文件级数据复制与SafeKit](/images/zh-hans/data-replication-techniques.jpg "w:728")
+![数据库级、磁盘级和文件级数据复制与SafeKit](/images/zh-hans/data-replication-techniques.svg "w:728")
 
 ## 数据库级、磁盘级还是文件级的数据复制技术？ {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 

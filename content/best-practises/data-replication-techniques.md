@@ -6,13 +6,13 @@ category: "best-practises"
 lang: "en"
 topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
-image: "/images/en/data-replication-techniques.jpg"
+image: "/images/en/data-replication-techniques.svg"
 schemaType: "TechArticle"
 ---
 
 # Data replication techniques for high availability {#data-replication-techniques-for-high-availability}
 
-![Data replication techniques at database, disk and file level with SafeKit](/images/en/data-replication-techniques.jpg "w:728")
+![Data replication techniques at database, disk and file level with SafeKit](/images/en/data-replication-techniques.svg "w:728")
 
 ## Data replication techniques at database level, disk level or file level? {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 

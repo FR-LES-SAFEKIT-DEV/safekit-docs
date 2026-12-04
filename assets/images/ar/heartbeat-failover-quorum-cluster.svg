@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar">
+  <title id="title">نبضات المراقبة وتجاوز الفشل والنصاب في عنقود SafeKit</title>
+  <desc id="description">ثلاث حالات لعنقود mirror من SafeKit: التشغيل العادي مع تبادل نبضات المراقبة، وتجاوز الفشل بعد تعطل الخادم الأساسي، وعزل الشبكة باستخدام فاحص split-brain. في مثال العزل تصبح العقدة التي تصل إلى الشاهد نشطة في حالة ALONE وتنتظر الأخرى في حالة WAIT. إذا لم تصل أي منهما إلى الشاهد تنتظر العقدتان. يُفحص الشاهد عند فقدان جميع نبضات المراقبة، ولا يلزم قرص نصاب أو خادم نصاب ثالث.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Tahoma, sans-serif; fill: #102d54; }
+      .title { font-size: 35px; font-weight: 700; }
+      .heading { font-size: 23px; font-weight: 700; }
+      .subheading { font-size: 15px; font-weight: 700; }
+      .label { font-size: 21px; font-weight: 700; }
+      .detail { font-size: 18px; font-weight: 700; }
+      .badge { font-size: 15px; font-weight: 700; fill: #fff; }
+      .note { font-size: 23px; font-weight: 700; }
+      .green { fill: #16834a; }
+      .red { fill: #c93737; }
+    </style>
+    <g id="server">
+      <rect x="0" y="0" width="82" height="106" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <rect x="11" y="12" width="60" height="16" rx="4" fill="#bfdcf4" />
+      <rect x="11" y="37" width="60" height="16" rx="4" fill="#bfdcf4" />
+      <rect x="11" y="62" width="60" height="16" rx="4" fill="#bfdcf4" />
+      <circle cx="65" cy="93" r="5" fill="#2aa65a" />
+    </g>
+    <g id="server-offline">
+      <rect x="0" y="0" width="82" height="106" rx="9" fill="#eef1f4" stroke="#8292a3" stroke-width="3" />
+      <rect x="11" y="12" width="60" height="16" rx="4" fill="#ccd6df" />
+      <rect x="11" y="37" width="60" height="16" rx="4" fill="#ccd6df" />
+      <rect x="11" y="62" width="60" height="16" rx="4" fill="#ccd6df" />
+      <circle cx="65" cy="93" r="5" fill="#98a5b0" />
+    </g>
+    <g id="active">
+      <circle cx="0" cy="0" r="23" fill="#21a05a" stroke="#fff" stroke-width="4" />
+      <path d="M-6-11L11 0-6 11z" fill="#fff" />
+    </g>
+    <g id="failed">
+      <circle cx="0" cy="0" r="23" fill="#da4141" stroke="#fff" stroke-width="4" />
+      <path d="M-8-8L8 8M8-8L-8 8" stroke="#fff" stroke-width="4" stroke-linecap="round" />
+    </g>
+    <g id="waiting">
+      <circle cx="0" cy="0" r="23" fill="#e7a127" stroke="#fff" stroke-width="4" />
+      <path d="M0-12v13l9 6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="router">
+      <rect x="0" y="10" width="110" height="44" rx="12" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
+      <path d="M14 32h82M55 15v34M14 32l8-6m-8 6 8 6m74-6-8-6m8 6-8 6M55 15l-6 7m6-7 6 7m-6 27-6-7m6 7 6-7" fill="none" stroke="#2462a2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </defs>
+
+  <rect width="1200" height="1000" fill="#fff" />
+  <text class="title" x="600" y="69" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نبضات المراقبة وتجاوز الفشل والنصاب</text>
+  <text class="title" x="600" y="120" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">في عنقود SafeKit</text>
+
+  <rect x="20" y="165" width="370" height="700" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
+  <rect x="415" y="165" width="370" height="700" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
+  <rect x="810" y="165" width="370" height="700" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
+  <text class="heading" x="205" y="213" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">حالة عادية</text>
+  <text class="heading" x="600" y="213" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تعطل الخادم</text>
+  <text class="heading" x="995" y="205" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">عزل الشبكة</text>
+  <text class="subheading" x="995" y="232" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">(فاحص split-brain)</text>
+  <path d="M42 252h326M437 252h326M832 252h326" stroke="#c7ddea" stroke-width="2" />
+
+  <use href="#server" x="58" y="338" />
+  <use href="#server" x="269" y="338" />
+  <text class="detail" x="205" y="362" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نبضات المراقبة</text>
+  <path d="M154 385h101m-101 0 9-7m-9 7 9 7m92-7-9-7m9 7-9 7M154 410h101m-101 0 9-7m-9 7 9 7m92-7-9-7m9 7-9 7" fill="none" stroke="#2088b6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="label" x="99" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 1</text>
+  <text class="label" x="310" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 2</text>
+  <rect x="39" y="501" width="120" height="34" rx="17" fill="#21a05a" />
+  <rect x="244" y="501" width="132" height="34" rx="17" fill="#1288a9" />
+  <text class="badge" x="99" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">أساسي</text>
+  <text class="badge" x="310" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ثانوي</text>
+  <use href="#active" x="99" y="586" />
+  <text class="detail" x="99" y="638" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعمل التطبيق</text>
+  <text class="detail" x="99" y="664" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">هنا</text>
+
+  <use href="#server-offline" x="453" y="338" />
+  <use href="#server" x="664" y="338" />
+  <use href="#failed" x="515" y="431" />
+  <use href="#active" x="726" y="431" />
+  <text class="detail" x="600" y="362" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تجاوز الفشل</text>
+  <path d="M548 397h100m0 0-11-8m11 8-11 8" fill="none" stroke="#2088b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="label" x="494" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 1</text>
+  <text class="label" x="705" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 2</text>
+  <rect x="434" y="501" width="120" height="34" rx="17" fill="#778a9c" />
+  <rect x="645" y="501" width="120" height="34" rx="17" fill="#21a05a" />
+  <text class="badge" x="494" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">متوقف</text>
+  <text class="badge" x="705" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">أساسي</text>
+  <text class="detail" x="705" y="589" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعمل التطبيق</text>
+  <text class="detail" x="705" y="615" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">هنا</text>
+
+  <use href="#server" x="848" y="338" />
+  <use href="#server" x="1059" y="338" />
+  <use href="#waiting" x="910" y="431" />
+  <use href="#active" x="1121" y="431" />
+  <path d="M943 383h104M943 408h104" fill="none" stroke="#d94141" stroke-width="4" stroke-dasharray="8 6" />
+  <path d="M985 375l20 16m0-16-20 16M985 400l20 16m0-16-20 16" stroke="#d94141" stroke-width="4" stroke-linecap="round" />
+  <text class="label" x="889" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 1</text>
+  <text class="label" x="1100" y="485" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">العقدة 2</text>
+  <rect x="829" y="501" width="120" height="34" rx="17" fill="#e7a127" />
+  <rect x="1024" y="501" width="152" height="34" rx="17" fill="#21a05a" />
+  <text class="badge" x="889" y="524" text-anchor="middle">WAIT</text>
+  <text class="badge" x="1100" y="524" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ALONE / نشط</text>
+  <path d="M894 555l61 107" fill="none" stroke="#d94141" stroke-width="4" stroke-dasharray="8 7" />
+  <path d="M916 588l17 17m0-17-17 17" stroke="#d94141" stroke-width="4" stroke-linecap="round" />
+  <path d="M1092 555l-59 107m0 0 4-13m-4 13 13-5" fill="none" stroke="#21a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="detail green" x="1108" y="610">Ping</text>
+  <use href="#router" x="940" y="669" />
+  <text class="label" x="995" y="762" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الشاهد</text>
+  <text class="detail" x="995" y="788" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">(الموجّه)</text>
+  <text class="subheading" x="995" y="831" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تعذر الوصول إلى الشاهد: WAIT / WAIT</text>
+
+  <rect x="20" y="888" width="1160" height="90" rx="14" fill="#eaf3fb" />
+  <text class="note" x="600" y="925" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">لا قرص نصاب ولا خادم نصاب ثالث</text>
+  <text class="detail" x="600" y="955" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يُفحص الشاهد عند فقدان جميع نبضات المراقبة</text>
+</svg>

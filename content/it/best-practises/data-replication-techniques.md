@@ -7,13 +7,13 @@ lang: "it"
 topics: "Tecniche di replica dei dati a livello di database a livello di disco o a livello di file?, Tabelle comparative tra le tecniche di replica dei dati"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 41 expressions"
-image: "/images/it/data-replication-techniques.jpg"
+image: "/images/it/data-replication-techniques.svg"
 schemaType: "TechArticle"
 ---
 
 # Tecniche di replica dei dati per l’HA {#data-replication-techniques-for-high-availability}
 
-![Replica dei dati a livello di database, disco e file con SafeKit](/images/it/data-replication-techniques.jpg "w:728")
+![Replica dei dati a livello di database, disco e file con SafeKit](/images/it/data-replication-techniques.svg "w:728")
 
 ## Tecniche di replica dei dati a livello di database, a livello di disco o a livello di file? {#data-replication-techniques-at-database-level-disk-level-or-file-level}
 

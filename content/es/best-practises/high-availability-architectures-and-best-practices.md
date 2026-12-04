@@ -7,13 +7,13 @@ lang: "es"
 topics: "¿Cuáles son las arquitecturas de alta disponibilidad y las mejores prácticas?, Tablas comparativas sobre arquitecturas de alta disponibilidad y mejores prácticas"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 51 expressions"
-image: "/images/es/high-availability-architectures-and-best-practices.jpg"
+image: "/images/es/high-availability-architectures-and-best-practices.svg"
 schemaType: "TechArticle"
 ---
 
 # Arquitecturas y buenas prácticas de HA {#high-availability-architectures-and-best-practices}
 
-![Arquitecturas de alta disponibilidad SafeKit con clusters mirror y farm, replicación, conmutación y equilibrio de carga](/images/es/high-availability-architectures-and-best-practices.jpg "w:728")
+![Arquitecturas de alta disponibilidad SafeKit con clusters mirror y farm, replicación, conmutación y equilibrio de carga](/images/es/high-availability-architectures-and-best-practices.svg "w:728")
 
 ## ¿Cuáles son las arquitecturas de alta disponibilidad y las mejores prácticas? {#what-are-the-high-availability-architectures-and-the-best-practices}
 
