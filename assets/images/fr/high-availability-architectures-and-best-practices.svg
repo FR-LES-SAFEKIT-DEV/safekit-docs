@@ -3,6 +3,7 @@
   <title id="title">Architectures haute disponibilité — Clusters mirror et farm avec SafeKit</title>
   <desc id="description">Comparaison des clusters mirror et farm SafeKit. Pour une base de données backend, le cluster mirror utilise une IP virtuelle, une réplication synchrone entre bases locales et un basculement automatique vers le serveur de secours. Pour les services web frontend, le cluster farm répartit les connexions entre serveurs applicatifs disponibles et redirige les nouvelles sessions en cas de panne. Les bonnes pratiques incluent la surveillance des applications, la réplication synchrone, la planification du RPO et du RTO et la protection split-brain.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,10 +18,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="85" height="69" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#4c97e4" />
       <circle cx="68" cy="15" r="3" fill="#20a05a" />
     </g>
     <g id="database">

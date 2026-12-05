@@ -3,6 +3,7 @@
   <title id="title">بنيات التوافر العالي — عناقيد mirror وfarm باستخدام SafeKit</title>
   <desc id="description">مقارنة بين عناقيد mirror وfarm من SafeKit. لقاعدة بيانات الخلفية يستخدم عنقود mirror عنوان IP افتراضيًا ونسخًا متزامنًا بين قواعد البيانات المحلية وتجاوز فشل تلقائيًا إلى الخادم الاحتياطي. ولخدمات الويب الأمامية يوزع عنقود farm الاتصالات بين خوادم التطبيقات المتاحة ويعيد توجيه الجلسات الجديدة عند تعطل خادم. تشمل أفضل الممارسات مراقبة التطبيقات والنسخ المتزامن وتخطيط RPO وRTO والحماية من split-brain.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Tahoma, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,10 +18,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="85" height="69" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#4c97e4" />
       <circle cx="68" cy="15" r="3" fill="#20a05a" />
     </g>
     <g id="database">

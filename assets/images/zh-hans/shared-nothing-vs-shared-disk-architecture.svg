@@ -3,6 +3,7 @@
   <title id="title">无共享架构与共享磁盘架构</title>
   <desc id="description">比较两种高可用架构。SafeKit使用标准网络在活动与待机服务器的本地存储之间同步复制，无需共享存储。共享磁盘集群将两台服务器连接到包含应用程序数据的外部共享存储。在这两个示例中，故障转移都会在另一台服务器上重新启动应用程序。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
       .title { font-size: 30px; font-weight: 700; }
@@ -12,10 +13,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="90" height="95" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="11" y="10" width="68" height="16" rx="3" fill="#bddbf3" />
-      <rect x="11" y="35" width="68" height="16" rx="3" fill="#bddbf3" />
-      <rect x="11" y="60" width="68" height="16" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="87" height="92" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="10" width="68" height="16" rx="3" fill="#4c97e4" />
+      <rect x="11" y="35" width="68" height="16" rx="3" fill="#4c97e4" />
+      <rect x="11" y="60" width="68" height="16" rx="3" fill="#4c97e4" />
       <circle cx="73" cy="85" r="4" fill="#20a05a" />
     </g>
     <g id="disk">

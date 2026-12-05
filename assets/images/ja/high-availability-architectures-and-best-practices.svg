@@ -3,6 +3,7 @@
   <title id="title">高可用性アーキテクチャ — SafeKitのmirrorとfarmクラスター</title>
   <desc id="description">SafeKitのmirrorクラスターとfarmクラスターを比較します。バックエンドのデータベース向けmirrorクラスターは、仮想IP、ローカルデータベース間の同期複製、待機サーバーへの自動フェイルオーバーを使用します。フロントエンドのWebサービス向けfarmクラスターは、利用可能なアプリケーションサーバーへ接続を分散し、障害時には新規セッションを振り分けます。ベストプラクティスにはアプリケーション監視、同期複製、RPOとRTOの計画、スプリットブレイン対策が含まれます。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,10 +18,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="85" height="69" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#4c97e4" />
       <circle cx="68" cy="15" r="3" fill="#20a05a" />
     </g>
     <g id="database">

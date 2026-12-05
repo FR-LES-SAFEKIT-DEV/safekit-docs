@@ -3,6 +3,7 @@
   <title id="title">Hochverfügbarkeitsarchitekturen — Mirror- und Farm-Cluster mit SafeKit</title>
   <desc id="description">Vergleich von SafeKit-Mirror- und Farm-Clustern. Für eine Backend-Datenbank verwendet der Mirror-Cluster eine virtuelle IP, synchrone Replikation zwischen lokalen Datenbanken und automatisches Failover auf den Standby-Server. Für Frontend-Webdienste verteilt der Farm-Cluster Verbindungen auf verfügbare Anwendungsserver und leitet bei einem Ausfall neue Sitzungen um. Bewährte Verfahren umfassen Anwendungsüberwachung, synchrone Replikation, RPO- und RTO-Planung und Split-Brain-Schutz.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,10 +18,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="85" height="69" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#4c97e4" />
       <circle cx="68" cy="15" r="3" fill="#20a05a" />
     </g>
     <g id="database">

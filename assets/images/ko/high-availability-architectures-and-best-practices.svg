@@ -3,6 +3,7 @@
   <title id="title">고가용성 아키텍처 — SafeKit의 mirror 및 farm 클러스터</title>
   <desc id="description">SafeKit mirror 및 farm 클러스터를 비교합니다. 백엔드 데이터베이스용 mirror 클러스터는 가상 IP, 로컬 데이터베이스 간 동기 복제, 대기 서버로의 자동 장애 조치를 사용합니다. 프런트엔드 웹 서비스용 farm 클러스터는 사용 가능한 애플리케이션 서버에 연결을 분산하고 장애 시 새 세션을 다른 서버로 보냅니다. 모범 사례에는 애플리케이션 모니터링, 동기 복제, RPO 및 RTO 계획, 스플릿 브레인 방지가 포함됩니다.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Malgun Gothic', 'Noto Sans KR', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,10 +18,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="88" height="72" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="9" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="30" width="68" height="13" rx="3" fill="#bfdcf4" />
-      <rect x="10" y="51" width="68" height="13" rx="3" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="85" height="69" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="9" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="30" width="68" height="13" rx="3" fill="#4c97e4" />
+      <rect x="10" y="51" width="68" height="13" rx="3" fill="#4c97e4" />
       <circle cx="68" cy="15" r="3" fill="#20a05a" />
     </g>
     <g id="database">

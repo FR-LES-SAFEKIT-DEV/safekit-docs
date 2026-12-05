@@ -3,6 +3,7 @@
   <title id="title">心跳、故障转移与仲裁 在 SafeKit 集群中</title>
   <desc id="description">SafeKit mirror集群的三个示例：通过心跳正常运行；主服务器故障后进行故障转移；使用脑裂检测器处理网络隔离。在隔离示例中，能访问见证地址的节点以ALONE状态运行，另一节点处于WAIT状态。若两个节点都无法访问见证地址，双方均等待。所有心跳丢失时才检查见证地址；无需仲裁磁盘或第三台仲裁服务器。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .red { fill: #c93737; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="82" height="106" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="11" y="12" width="60" height="16" rx="4" fill="#bfdcf4" />
-      <rect x="11" y="37" width="60" height="16" rx="4" fill="#bfdcf4" />
-      <rect x="11" y="62" width="60" height="16" rx="4" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="79" height="103" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="12" width="60" height="16" rx="4" fill="#4c97e4" />
+      <rect x="11" y="37" width="60" height="16" rx="4" fill="#4c97e4" />
+      <rect x="11" y="62" width="60" height="16" rx="4" fill="#4c97e4" />
       <circle cx="65" cy="93" r="5" fill="#2aa65a" />
     </g>
     <g id="server-offline">

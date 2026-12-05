@@ -3,6 +3,7 @@
   <title id="title">데이터 복제 기술</title>
   <desc id="description">로컬 스토리지를 가진 서버 간의 세 가지 복제 기술을 비교합니다. 데이터베이스 복제는 트랜잭션 로그를 전송하지만 다른 애플리케이션 파일은 복제하지 않습니다. 디스크 복제는 블록을 복사하며 애플리케이션 데이터를 복제 디스크에 저장해야 합니다. SafeKit은 데이터를 이동하지 않고 선택한 파일의 변경 사항을 복제합니다. 동기 복제는 장애 조치 시 데이터 손실을 방지합니다.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Malgun Gothic', 'Noto Sans KR', sans-serif; fill: #102d54; }
       .title { font-size: 38px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="75" height="79" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="10" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="29" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="48" width="55" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="72" height="76" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="10" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="29" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="48" width="55" height="12" rx="3" fill="#4c97e4" />
       <circle cx="58" cy="69" r="4" fill="#2aa65a" />
     </g>
     <g id="database">

@@ -2,6 +2,7 @@
   <title id="title">Heartbeat, failover and quorum in a SafeKit cluster</title>
   <desc id="description">Three examples of a SafeKit mirror cluster: normal operation with heartbeats between the primary and secondary nodes; failover after the primary server fails; and network isolation with the split-brain checker. In the isolation example, the node that can reach the witness becomes active in ALONE state, and the other waits. If neither node can reach the witness, both wait. The witness is tested when all heartbeats are lost; no quorum disk or third quorum server is required.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 41px; font-weight: 700; }
@@ -15,10 +16,10 @@
       .red { fill: #c93737; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="82" height="106" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
-      <rect x="11" y="12" width="60" height="16" rx="4" fill="#bfdcf4"/>
-      <rect x="11" y="37" width="60" height="16" rx="4" fill="#bfdcf4"/>
-      <rect x="11" y="62" width="60" height="16" rx="4" fill="#bfdcf4"/>
+      <rect x="1.5" y="1.5" width="79" height="103" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="12" width="60" height="16" rx="4" fill="#4c97e4"/>
+      <rect x="11" y="37" width="60" height="16" rx="4" fill="#4c97e4"/>
+      <rect x="11" y="62" width="60" height="16" rx="4" fill="#4c97e4"/>
       <circle cx="65" cy="93" r="5" fill="#2aa65a"/>
     </g>
     <g id="server-offline">

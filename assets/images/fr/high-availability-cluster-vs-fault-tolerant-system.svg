@@ -3,6 +3,7 @@
   <title id="title">Cluster HA ou système tolérant aux pannes</title>
   <desc id="description">Comparaison d’un cluster haute disponibilité SafeKit et d’un système tolérant aux pannes. SafeKit réplique les données de façon synchrone entre serveurs standard, machines virtuelles ou instances cloud et redémarre automatiquement l’application après une panne matérielle ou logicielle. La reprise dure environ une minute dans cet exemple et la réplication synchrone évite la perte de données. Un système tolérant aux pannes synchronise l’exécution avec du matériel ou un hyperviseur spécialisé et poursuit sans redémarrage après une panne matérielle ; une panne logicielle peut affecter les deux copies.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,9 +18,9 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3" />
-      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="109" height="52" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#4c97e4" />
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#4c97e4" />
       <circle cx="90" cy="38" r="4" fill="#20a05a" />
     </g>
     <g id="database">

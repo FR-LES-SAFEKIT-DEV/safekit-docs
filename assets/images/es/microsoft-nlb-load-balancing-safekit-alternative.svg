@@ -3,6 +3,7 @@
   <title id="title">Microsoft NLB y la alternativa SafeKit</title>
   <desc id="description">Microsoft NLB usa modos unicast o multicast que pueden requerir configuración del switch o del router según el modo. El equilibrio de carga por software de SafeKit usa una IP virtual en la misma red de capa 2 y subred IP, sin configuración especial del switch o router.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 31px; font-weight: 700; }
@@ -13,10 +14,10 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="80" height="92" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="10" width="60" height="15" rx="3" fill="#bddbf3" />
-      <rect x="10" y="33" width="60" height="15" rx="3" fill="#bddbf3" />
-      <rect x="10" y="56" width="60" height="15" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="77" height="89" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="10" width="60" height="15" rx="3" fill="#4c97e4" />
+      <rect x="10" y="33" width="60" height="15" rx="3" fill="#4c97e4" />
+      <rect x="10" y="56" width="60" height="15" rx="3" fill="#4c97e4" />
       <circle cx="64" cy="81" r="4" fill="#20a05a" />
     </g>
   </defs>

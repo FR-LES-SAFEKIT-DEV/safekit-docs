@@ -3,6 +3,7 @@
   <title id="title">IP virtuale in un cluster SafeKit</title>
   <desc id="description">Due usi dell’IP virtuale SafeKit: in un cluster mirror i client usano un IP virtuale sul server attivo, che passa al server di standby durante il failover. In un cluster farm un IP virtuale distribuisce le connessioni tra server attivi.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 32px; font-weight: 700; }
@@ -17,10 +18,10 @@
       <path d="M32 43v11M17 54h30" fill="none" stroke="#2462a2" stroke-width="3" stroke-linecap="round" />
     </g>
     <g id="server">
-      <rect x="0" y="0" width="98" height="100" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="12" width="74" height="17" rx="4" fill="#bddbf3" />
-      <rect x="12" y="37" width="74" height="17" rx="4" fill="#bddbf3" />
-      <rect x="12" y="62" width="74" height="17" rx="4" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="95" height="97" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="12" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="37" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="62" width="74" height="17" rx="4" fill="#4c97e4" />
       <circle cx="78" cy="89" r="5" fill="#20a05a" />
     </g>
     <g id="server-standby">

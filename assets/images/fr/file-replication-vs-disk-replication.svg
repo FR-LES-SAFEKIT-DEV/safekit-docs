@@ -3,6 +3,7 @@
   <title id="title">Réplication de fichiers ou de disques</title>
   <desc id="description">Comparaison de la réplication de fichiers à l’octet avec SafeKit et de la réplication de disques par bloc. SafeKit réplique les octets modifiés dans les dossiers sélectionnés sans déplacer les données. La réplication de disques copie les blocs modifiés, y compris les métadonnées du système de fichiers, et nécessite un volume répliqué. La réplication synchrone évite la perte de données au basculement.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 36px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .small { font-size: 22px; font-weight: 700; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="98" height="112" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="13" width="74" height="17" rx="4" fill="#c6def4" />
-      <rect x="12" y="39" width="74" height="17" rx="4" fill="#c6def4" />
-      <rect x="12" y="65" width="74" height="17" rx="4" fill="#c6def4" />
+      <rect x="1.5" y="1.5" width="95" height="109" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="13" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="39" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="65" width="74" height="17" rx="4" fill="#4c97e4" />
       <circle cx="74" cy="94" r="5" fill="#2aa65a" />
     </g>
     <g id="file">

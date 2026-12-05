@@ -3,6 +3,7 @@
   <title id="title">عنقود HA مقابل نظام متسامح مع الأعطال</title>
   <desc id="description">مقارنة بين عنقود توافر عالٍ من SafeKit ونظام متسامح مع الأعطال. ينسخ SafeKit البيانات تزامنيًا بين خوادم عادية أو أجهزة افتراضية أو مثيلات سحابية ويعيد تشغيل التطبيق تلقائيًا بعد عطل في الأجهزة أو البرمجيات. تستغرق الاستعادة نحو دقيقة في هذا المثال ويمنع النسخ المتزامن فقدان البيانات. يزامن النظام المتسامح مع الأعطال التنفيذ باستخدام أجهزة أو برنامج افتراضية متخصص ويستمر دون إعادة التشغيل بعد عطل الأجهزة؛ وقد يؤثر العطل البرمجي في النسختين.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Tahoma, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,9 +18,9 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3" />
-      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="109" height="52" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#4c97e4" />
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#4c97e4" />
       <circle cx="90" cy="38" r="4" fill="#20a05a" />
     </g>
     <g id="database">

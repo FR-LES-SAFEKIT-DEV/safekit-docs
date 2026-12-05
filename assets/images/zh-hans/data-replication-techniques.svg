@@ -3,6 +3,7 @@
   <title id="title">数据复制技术</title>
   <desc id="description">比较具有本地存储的服务器之间的三种复制技术。数据库级复制传输事务日志，但不复制其他应用文件。磁盘级复制复制磁盘块，要求将应用数据放在复制磁盘上。SafeKit无需移动数据即可复制所选文件内的更改。同步复制可避免故障转移时的数据丢失。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
       .title { font-size: 38px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="75" height="79" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="10" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="29" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="48" width="55" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="72" height="76" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="10" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="29" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="48" width="55" height="12" rx="3" fill="#4c97e4" />
       <circle cx="58" cy="69" r="4" fill="#2aa65a" />
     </g>
     <g id="database">

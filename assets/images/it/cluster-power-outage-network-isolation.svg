@@ -3,6 +3,7 @@
   <title id="title">Interruzione di corrente e isolamento di rete</title>
   <desc id="description">Due scenari di cluster: dopo l’interruzione di corrente del nodo 1, l’applicazione passa al nodo 2. In caso di isolamento di rete con checker split-brain configurato, il nodo 1 non può raggiungere il testimone e attende, mentre il nodo 2 può raggiungerlo ed esegue l’applicazione.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 34px; font-weight: 700; }
@@ -11,10 +12,10 @@
       .detail { font-size: 19px; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="145" height="195" rx="12" fill="#e5f1fb" stroke="#1b5b9e" stroke-width="4" />
-      <rect x="15" y="18" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="64" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="110" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <rect x="2" y="2" width="141" height="191" rx="14" fill="url(#sf)" stroke="#082d60" stroke-width="4" />
+      <rect x="15" y="18" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="64" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="110" width="115" height="35" rx="5" fill="#4c97e4" />
       <circle cx="119" cy="170" r="7" fill="#1e9e54" />
     </g>
     <marker id="arrow" markerWidth="6" markerHeight="6" refX="7" refY="5" viewBox="0 0 10 10" orient="auto" markerUnits="strokeWidth">

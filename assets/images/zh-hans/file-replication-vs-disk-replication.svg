@@ -3,6 +3,7 @@
   <title id="title">文件复制与磁盘复制对比</title>
   <desc id="description">比较SafeKit的字节级文件复制与块级磁盘复制。SafeKit复制所选目录中修改的字节，无需移动数据。磁盘复制会复制修改的磁盘块，包括文件系统元数据，并需要复制卷。同步复制可避免故障转移时的数据丢失。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
       .title { font-size: 36px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .small { font-size: 22px; font-weight: 700; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="98" height="112" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="13" width="74" height="17" rx="4" fill="#c6def4" />
-      <rect x="12" y="39" width="74" height="17" rx="4" fill="#c6def4" />
-      <rect x="12" y="65" width="74" height="17" rx="4" fill="#c6def4" />
+      <rect x="1.5" y="1.5" width="95" height="109" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="13" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="39" width="74" height="17" rx="4" fill="#4c97e4" />
+      <rect x="12" y="65" width="74" height="17" rx="4" fill="#4c97e4" />
       <circle cx="74" cy="94" r="5" fill="#2aa65a" />
     </g>
     <g id="file">

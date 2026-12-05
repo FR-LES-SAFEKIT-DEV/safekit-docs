@@ -3,6 +3,7 @@
   <title id="title">정전과 네트워크 격리</title>
   <desc id="description">두 가지 클러스터 시나리오: 노드 1의 정전 후 애플리케이션이 노드 2로 장애 조치됩니다. 스플릿 브레인 검사기가 구성된 네트워크 격리 상황에서 노드 1은 감시 대상에 연결할 수 없어 대기하고, 노드 2는 연결할 수 있어 애플리케이션을 실행합니다.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Malgun Gothic', 'Noto Sans KR', sans-serif; fill: #102d54; }
       .title { font-size: 34px; font-weight: 700; }
@@ -11,10 +12,10 @@
       .detail { font-size: 19px; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="145" height="195" rx="12" fill="#e5f1fb" stroke="#1b5b9e" stroke-width="4" />
-      <rect x="15" y="18" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="64" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="110" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <rect x="2" y="2" width="141" height="191" rx="14" fill="url(#sf)" stroke="#082d60" stroke-width="4" />
+      <rect x="15" y="18" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="64" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="110" width="115" height="35" rx="5" fill="#4c97e4" />
       <circle cx="119" cy="170" r="7" fill="#1e9e54" />
     </g>
     <marker id="arrow" markerWidth="6" markerHeight="6" refX="7" refY="5" viewBox="0 0 10 10" orient="auto" markerUnits="strokeWidth">

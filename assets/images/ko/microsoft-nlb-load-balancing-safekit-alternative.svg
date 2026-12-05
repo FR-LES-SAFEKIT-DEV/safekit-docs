@@ -3,6 +3,7 @@
   <title id="title">Microsoft NLB와 SafeKit 대안</title>
   <desc id="description">Microsoft NLB는 유니캐스트 또는 멀티캐스트 모드를 사용하며 모드에 따라 스위치나 라우터 설정이 필요할 수 있습니다. SafeKit 소프트웨어 부하 분산은 동일한 레이어 2 네트워크와 IP 서브넷의 가상 IP를 사용하며 스위치나 라우터의 특별한 설정이 필요하지 않습니다.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Malgun Gothic', 'Noto Sans KR', sans-serif; fill: #102d54; }
       .title { font-size: 31px; font-weight: 700; }
@@ -13,10 +14,10 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="80" height="92" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="10" width="60" height="15" rx="3" fill="#bddbf3" />
-      <rect x="10" y="33" width="60" height="15" rx="3" fill="#bddbf3" />
-      <rect x="10" y="56" width="60" height="15" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="77" height="89" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="10" width="60" height="15" rx="3" fill="#4c97e4" />
+      <rect x="10" y="33" width="60" height="15" rx="3" fill="#4c97e4" />
+      <rect x="10" y="56" width="60" height="15" rx="3" fill="#4c97e4" />
       <circle cx="64" cy="81" r="4" fill="#20a05a" />
     </g>
   </defs>

@@ -3,6 +3,7 @@
   <title id="title">Arquitetura sem partilha vs. disco partilhado</title>
   <desc id="description">Comparação de duas arquiteturas de alta disponibilidade. O SafeKit usa uma rede padrão e replicação síncrona entre os armazenamentos locais dos servidores ativo e em espera, sem armazenamento partilhado. Um cluster de disco partilhado liga ambos os servidores ao armazenamento externo com os dados da aplicação. Nos dois exemplos, a comutação reinicia a aplicação no outro servidor.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 30px; font-weight: 700; }
@@ -12,10 +13,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="90" height="95" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="11" y="10" width="68" height="16" rx="3" fill="#bddbf3" />
-      <rect x="11" y="35" width="68" height="16" rx="3" fill="#bddbf3" />
-      <rect x="11" y="60" width="68" height="16" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="87" height="92" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="10" width="68" height="16" rx="3" fill="#4c97e4" />
+      <rect x="11" y="35" width="68" height="16" rx="3" fill="#4c97e4" />
+      <rect x="11" y="60" width="68" height="16" rx="3" fill="#4c97e4" />
       <circle cx="73" cy="85" r="4" fill="#20a05a" />
     </g>
     <g id="disk">

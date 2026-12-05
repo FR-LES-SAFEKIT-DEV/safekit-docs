@@ -2,6 +2,7 @@
   <title id="title">HA cluster vs. fault-tolerant system</title>
   <desc id="description">Comparison of a SafeKit high-availability cluster and a fault-tolerant system. SafeKit synchronously replicates data between standard servers, virtual machines or cloud instances and automatically restarts the application after a hardware or software failure. Recovery takes approximately one minute in this example and synchronous replication avoids data loss. A fault-tolerant system synchronizes execution using specialized hardware or a hypervisor, continuing without restarting after a hardware failure; software faults can affect both synchronized copies.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 41px; font-weight: 700; }
@@ -16,9 +17,9 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
-      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3"/>
-      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3"/>
+      <rect x="1.5" y="1.5" width="109" height="52" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#4c97e4"/>
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#4c97e4"/>
       <circle cx="90" cy="38" r="4" fill="#20a05a"/>
     </g>
     <g id="database">

@@ -3,6 +3,7 @@
   <title id="title">HAクラスターと耐障害システムの比較</title>
   <desc id="description">SafeKit高可用性クラスターと耐障害システムの比較です。SafeKitは標準サーバー、仮想マシンまたはクラウドインスタンス間でデータを同期複製し、ハードウェアやソフトウェアの障害後にアプリケーションを自動的に再起動します。この例では復旧に約1分かかり、同期複製によりデータ損失を防ぎます。耐障害システムは専用ハードウェアまたはハイパーバイザーで実行を同期し、ハードウェア障害後も再起動せず継続します。ソフトウェア障害は両方のコピーに影響する可能性があります。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,9 +18,9 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3" />
-      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="109" height="52" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#4c97e4" />
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#4c97e4" />
       <circle cx="90" cy="38" r="4" fill="#20a05a" />
     </g>
     <g id="database">

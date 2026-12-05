@@ -3,6 +3,7 @@
   <title id="title">Tecniche di replica dei dati</title>
   <desc id="description">Confronto tra tre tecniche di replica tra server con storage locale. La replica del database trasferisce i log delle transazioni, ma non gli altri file applicativi. La replica del disco copia i blocchi e richiede i dati applicativi sul disco replicato. SafeKit replica le modifiche nei file selezionati senza spostare i dati. La replica sincrona evita la perdita di dati al failover.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 38px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="75" height="79" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="10" y="10" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="29" width="55" height="12" rx="3" fill="#bddbf3" />
-      <rect x="10" y="48" width="55" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="72" height="76" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="10" y="10" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="29" width="55" height="12" rx="3" fill="#4c97e4" />
+      <rect x="10" y="48" width="55" height="12" rx="3" fill="#4c97e4" />
       <circle cx="58" cy="69" r="4" fill="#2aa65a" />
     </g>
     <g id="database">

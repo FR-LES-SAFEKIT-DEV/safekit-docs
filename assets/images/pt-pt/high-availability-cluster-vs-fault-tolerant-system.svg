@@ -3,6 +3,7 @@
   <title id="title">Cluster HA vs. sistema tolerante a falhas</title>
   <desc id="description">Comparação entre um cluster de alta disponibilidade SafeKit e um sistema tolerante a falhas. O SafeKit replica dados de forma síncrona entre servidores padrão, máquinas virtuais ou instâncias cloud e reinicia automaticamente a aplicação após uma falha de hardware ou software. Neste exemplo a recuperação demora cerca de um minuto e a replicação síncrona evita perda de dados. Um sistema tolerante a falhas sincroniza a execução com hardware ou hipervisor especializado e continua sem reiniciar após falha de hardware; falhas de software podem afetar ambas as cópias.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -17,9 +18,9 @@
       .white { fill: #fff; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="112" height="55" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="12" y="10" width="88" height="12" rx="3" fill="#bddbf3" />
-      <rect x="12" y="32" width="88" height="12" rx="3" fill="#bddbf3" />
+      <rect x="1.5" y="1.5" width="109" height="52" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="12" y="10" width="88" height="12" rx="3" fill="#4c97e4" />
+      <rect x="12" y="32" width="88" height="12" rx="3" fill="#4c97e4" />
       <circle cx="90" cy="38" r="4" fill="#20a05a" />
     </g>
     <g id="database">

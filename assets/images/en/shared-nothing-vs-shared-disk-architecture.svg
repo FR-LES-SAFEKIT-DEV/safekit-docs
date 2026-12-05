@@ -2,6 +2,7 @@
   <title id="title">Shared-nothing vs. shared-disk architecture</title>
   <desc id="description">Comparison of two high-availability architectures. SafeKit uses a standard network and synchronous replication between local storage on an active and a standby server, with no shared storage. A shared-disk cluster connects both servers to external shared storage containing application data. In both examples failover restarts the application on the other server.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; }
       .title { font-size: 37px; font-weight: 700; }
@@ -11,10 +12,10 @@
       .green { fill: #16834a; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="90" height="95" rx="8" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
-      <rect x="11" y="10" width="68" height="16" rx="3" fill="#bddbf3"/>
-      <rect x="11" y="35" width="68" height="16" rx="3" fill="#bddbf3"/>
-      <rect x="11" y="60" width="68" height="16" rx="3" fill="#bddbf3"/>
+      <rect x="1.5" y="1.5" width="87" height="92" rx="11" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="10" width="68" height="16" rx="3" fill="#4c97e4"/>
+      <rect x="11" y="35" width="68" height="16" rx="3" fill="#4c97e4"/>
+      <rect x="11" y="60" width="68" height="16" rx="3" fill="#4c97e4"/>
       <circle cx="73" cy="85" r="4" fill="#20a05a"/>
     </g>
     <g id="disk">
@@ -39,7 +40,7 @@
   <use href="#disk" x="646" y="267"/>
   <text class="detail" x="377" y="344" text-anchor="middle">Local storage</text>
   <text class="detail" x="675" y="344" text-anchor="middle">Local storage</text>
-  <text class="detail green" x="526" y="258" text-anchor="middle">Synchronous replication</text>
+  <text class="detail green" x="526" y="258" text-anchor="middle" style="font-size:14px">Synchronous replication</text>
   <path d="M423 294h199m0 0-10-7m10 7-10 7" fill="none" stroke="#22a35a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <text class="detail" x="880" y="209" text-anchor="middle">Standard network</text>
   <text class="detail" x="880" y="247" text-anchor="middle">No shared storage</text>

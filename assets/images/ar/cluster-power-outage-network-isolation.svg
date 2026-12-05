@@ -3,6 +3,7 @@
   <title id="title">انقطاع الكهرباء وعزل الشبكة</title>
   <desc id="description">حالتان لعنقود: بعد انقطاع الكهرباء عن العقدة 1 ينتقل التطبيق إلى العقدة 2. عند عزل الشبكة مع إعداد فاحص انقسام الدماغ، لا تستطيع العقدة 1 الوصول إلى الشاهد فتنتظر، بينما تستطيع العقدة 2 الوصول إليه وتشغّل التطبيق.</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, Tahoma, sans-serif; fill: #102d54; }
       .title { font-size: 34px; font-weight: 700; }
@@ -11,10 +12,10 @@
       .detail { font-size: 19px; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="145" height="195" rx="12" fill="#e5f1fb" stroke="#1b5b9e" stroke-width="4" />
-      <rect x="15" y="18" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="64" width="115" height="35" rx="5" fill="#b9d9f4" />
-      <rect x="15" y="110" width="115" height="35" rx="5" fill="#b9d9f4" />
+      <rect x="2" y="2" width="141" height="191" rx="14" fill="url(#sf)" stroke="#082d60" stroke-width="4" />
+      <rect x="15" y="18" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="64" width="115" height="35" rx="5" fill="#4c97e4" />
+      <rect x="15" y="110" width="115" height="35" rx="5" fill="#4c97e4" />
       <circle cx="119" cy="170" r="7" fill="#1e9e54" />
     </g>
     <marker id="arrow" markerWidth="6" markerHeight="6" refX="7" refY="5" viewBox="0 0 10 10" orient="auto" markerUnits="strokeWidth">

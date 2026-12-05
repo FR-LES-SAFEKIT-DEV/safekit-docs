@@ -3,6 +3,7 @@
   <title id="title">ハートビート、フェイルオーバー、クォーラム SafeKitクラスターの場合</title>
   <desc id="description">SafeKit mirrorクラスターの3つの例です。ハートビートを交換する通常動作、プライマリサーバーの障害後のフェイルオーバー、スプリットブレインチェッカーを使うネットワーク分断です。分断の例では、ウィットネスに到達できるノードがALONE状態で稼働し、もう一方はWAIT状態になります。両方とも到達できない場合は両方が待機します。全ハートビートを失ったときにウィットネスを確認し、クォーラムディスクや第3のクォーラムサーバーは不要です。</desc>
   <defs>
+    <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
@@ -16,10 +17,10 @@
       .red { fill: #c93737; }
     </style>
     <g id="server">
-      <rect x="0" y="0" width="82" height="106" rx="9" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-      <rect x="11" y="12" width="60" height="16" rx="4" fill="#bfdcf4" />
-      <rect x="11" y="37" width="60" height="16" rx="4" fill="#bfdcf4" />
-      <rect x="11" y="62" width="60" height="16" rx="4" fill="#bfdcf4" />
+      <rect x="1.5" y="1.5" width="79" height="103" rx="12" fill="url(#sf)" stroke="#082d60" stroke-width="3" />
+      <rect x="11" y="12" width="60" height="16" rx="4" fill="#4c97e4" />
+      <rect x="11" y="37" width="60" height="16" rx="4" fill="#4c97e4" />
+      <rect x="11" y="62" width="60" height="16" rx="4" fill="#4c97e4" />
       <circle cx="65" cy="93" r="5" fill="#2aa65a" />
     </g>
     <g id="server-offline">
