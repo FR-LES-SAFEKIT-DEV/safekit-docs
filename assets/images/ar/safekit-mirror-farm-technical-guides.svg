@@ -9,8 +9,8 @@
   </defs>
   <rect width="500" height="1076" fill="#fff" />
   <path d="M0 76V14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V76Z" fill="#1d3f73"/>
-  <g transform="translate(365,38)" fill="none" stroke="#fff"><circle r="9" stroke-width="6"/><circle r="15" stroke-width="7" stroke-dasharray="6.9 5.9"/></g>
-  <text x="291" y="50" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#fff">أدلة التثبيت</text>
+  <g transform="translate(149,38)" fill="none" stroke="#fff"><circle r="9" stroke-width="6"/><circle r="15" stroke-width="7" stroke-dasharray="6.9 5.9"/></g>
+  <text x="275" y="50" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#fff">أدلة التثبيت</text>
   <g transform="translate(0,76)">
   <g transform="translate(10,10)">
   <rect x="1.5" y="1.5" width="477" height="477" rx="14" fill="#fff" stroke="#0876d4" stroke-width="3"/>
