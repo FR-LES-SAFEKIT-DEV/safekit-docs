@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1615" viewBox="0 0 600 1615" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
   <title id="title">Power outage and network isolation</title>
   <desc id="description">Two cluster scenarios: after node 1 loses power, the application fails over to node 2. In a network isolation with a configured split-brain checker, node 1 cannot reach the witness and waits, while node 2 can reach the witness and runs the application.</desc>
   <defs>
@@ -21,14 +21,11 @@
       <path d="M0 0L10 5 0 10z" fill="#2462a2"/>
     </marker>
   </defs>
-  <rect width="1200" height="880" fill="#fff"/>
-  <text class="title" x="600" y="65" text-anchor="middle">Power outage and network isolation</text>
+  <rect width="600" height="1615" fill="#fff"/>
+  <text class="title" style="font-size:30px" x="300" y="65" text-anchor="middle">Power outage and network isolation</text>
   <rect x="20" y="105" width="560" height="735" rx="16" fill="#f7fbff" stroke="#c4dff4" stroke-width="3"/>
-  <rect x="620" y="105" width="560" height="735" rx="16" fill="#f7fbff" stroke="#c4dff4" stroke-width="3"/>
   <rect x="38" y="123" width="524" height="74" rx="10" fill="#19538f"/>
-  <rect x="638" y="123" width="524" height="74" rx="10" fill="#19538f"/>
   <text class="heading" x="300" y="170" text-anchor="middle">Power outage</text>
-  <text class="heading" x="900" y="170" text-anchor="middle">Network isolation</text>
   <text class="label" x="300" y="325" text-anchor="middle">Failover</text>
   <path d="M185 395Q312 275 430 396" fill="none" stroke="#2462a2" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
   <use href="#server" x="90" y="420" opacity=".55"/>
@@ -41,6 +38,10 @@
   <rect x="333" y="647" width="210" height="48" rx="24" fill="#d0f0d9"/>
   <text class="label" x="162" y="679" text-anchor="middle">Node 1: OFF</text>
   <text class="label" x="438" y="679" text-anchor="middle">Node 2: ACTIVE</text>
+<g transform="translate(-600,755)">
+  <rect x="620" y="105" width="560" height="735" rx="16" fill="#f7fbff" stroke="#c4dff4" stroke-width="3"/>
+  <rect x="638" y="123" width="524" height="74" rx="10" fill="#19538f"/>
+  <text class="heading" x="900" y="170" text-anchor="middle">Network isolation</text>
   <rect x="835" y="264" width="130" height="54" rx="10" fill="#b9d9f4" stroke="#1b5b9e" stroke-width="3"/>
   <text class="label" x="900" y="300" text-anchor="middle">Witness</text>
   <path d="M960 320l85 100" fill="none" stroke-width="4" stroke-linecap="round" stroke="#28a34a"/>
@@ -60,4 +61,5 @@
   <text class="label" x="748" y="679" text-anchor="middle">Node 1: WAIT</text>
   <text class="label" x="1053" y="679" text-anchor="middle">Node 2: ACTIVE</text>
   <text class="detail" x="900" y="768" text-anchor="middle">Split-brain checker configured</text>
+</g>
 </svg>
