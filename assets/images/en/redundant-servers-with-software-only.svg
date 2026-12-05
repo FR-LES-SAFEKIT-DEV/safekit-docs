@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1366" viewBox="135 0 840 1366" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
   <title id="title">Redundant servers with software only</title>
   <desc id="description">SafeKit mirror uses two servers in active/passive mode, a virtual IP, synchronous file replication and automatic failover. After recovery the failed server is resynchronized. SafeKit farm distributes TCP sessions across active servers; new sessions use available servers after a failure, and a recovered server rejoins automatically. Both work with physical or virtual servers on premises or in the cloud.</desc>
   <defs>
@@ -21,16 +21,16 @@
       <circle cx="73" cy="89" r="5" fill="#20a05a"/>
     </g>
   </defs>
-  <rect width="1200" height="950" fill="#fff"/>
-  <text class="title" x="600" y="53" text-anchor="middle">Redundant servers with software only</text>
-  <text class="subtitle" x="600" y="88" text-anchor="middle">SafeKit on Windows and Linux</text>
-  <rect x="20" y="112" width="1160" height="370" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3"/>
-  <rect x="20" y="500" width="1160" height="370" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
-  <text class="heading" x="43" y="165">Mirror cluster</text>
-  <text class="label" x="43" y="198">Active / passive</text>
-  <text class="heading" x="43" y="553">Farm cluster</text>
-  <text class="label" x="43" y="586">Active / active</text>
-  <path d="M248 135v322M898 135v322M248 523v322M898 523v322" stroke="#c7ddea" stroke-width="2"/>
+  <rect x="135" width="840" height="1366" fill="#fff"/>
+  <text class="title" style="font-size:32px" x="555" y="53" text-anchor="middle">Redundant servers with software only</text>
+  <text class="subtitle" x="555" y="88" text-anchor="middle">SafeKit on Windows and Linux</text>
+  <rect x="155" y="112" width="800" height="589" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3"/>
+  <rect x="155" y="717" width="800" height="583" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="heading" x="555" y="156" text-anchor="middle">Mirror cluster</text>
+  <text class="label" x="555" y="186" text-anchor="middle">Active / passive</text>
+  <text class="heading" x="555" y="761" text-anchor="middle">Farm cluster</text>
+  <text class="label" x="555" y="791" text-anchor="middle">Active / active</text>
+  <g transform="translate(0,80)">
   <rect x="475" y="132" width="155" height="38" rx="8" fill="#1762b3"/>
   <text class="label white" x="552" y="158" text-anchor="middle">Virtual IP</text>
   <path d="M475 163l-100 35m255-35 104 35" fill="none" stroke="#368de0" stroke-width="3"/>
@@ -44,13 +44,8 @@
   <text class="small" x="734" y="387" text-anchor="middle">Secondary</text>
   <text class="small" x="555" y="283" text-anchor="middle">Synchronous file replication</text>
   <path d="M438 305h230m0 0-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text class="small" x="555" y="442" text-anchor="middle">No shared disk</text>
-  <text class="label" x="1038" y="185" text-anchor="middle">Automatic failover</text>
-  <text class="small" x="1038" y="232" text-anchor="middle">Application restarts</text>
-  <text class="small" x="1038" y="258" text-anchor="middle">on the secondary</text>
-  <text class="small" x="1038" y="323" text-anchor="middle">Virtual IP moves</text>
-  <text class="small" x="1038" y="349" text-anchor="middle">with the application</text>
-  <text class="small" x="1038" y="414" text-anchor="middle">Automatic resynchronization</text>
+  </g>
+  <g transform="translate(0,297)">
   <rect x="475" y="520" width="155" height="38" rx="8" fill="#1762b3"/>
   <text class="label white" x="552" y="546" text-anchor="middle">Virtual IP</text>
   <path d="M552 558v27m0 0-156 39m156-39v39m0-39 156 39" fill="none" stroke="#22a35a" stroke-width="3"/>
@@ -61,11 +56,18 @@
   <text class="small" x="375" y="770" text-anchor="middle">Active</text>
   <text class="small" x="552" y="770" text-anchor="middle">Active</text>
   <text class="small" x="729" y="770" text-anchor="middle">Active</text>
-  <text class="small" x="552" y="828" text-anchor="middle">Same front-end application</text>
-  <text class="small" x="1038" y="585" text-anchor="middle">Failed server excluded</text>
-  <text class="small" x="1038" y="650" text-anchor="middle">New sessions use</text>
-  <text class="small" x="1038" y="676" text-anchor="middle">available servers</text>
-  <text class="small" x="1038" y="741" text-anchor="middle">Recovered server rejoins</text>
-  <text class="small" x="1038" y="767" text-anchor="middle">automatically</text>
-  <text class="label" x="600" y="922" text-anchor="middle">Physical or virtual servers · on premises or in the cloud</text>
+  </g>
+  <text class="label" x="555" y="1340" text-anchor="middle">Physical or virtual servers</text>
+  <text class="label" x="555" y="510" text-anchor="middle">Automatic failover</text>
+  <text class="label" x="555" y="546" text-anchor="middle">Application restarts on the secondary</text>
+  <text class="label" x="555" y="582" text-anchor="middle">Virtual IP moves with the application</text>
+  <text class="label" x="555" y="618" text-anchor="middle">Automatic resynchronization</text>
+  <rect x="180" y="636" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <text class="label" x="555" y="664" text-anchor="middle">No shared disk</text>
+  <text class="label" x="555" y="1109" text-anchor="middle">Failed server excluded</text>
+  <text class="label" x="555" y="1145" text-anchor="middle">New sessions use available servers</text>
+  <text class="label" x="555" y="1181" text-anchor="middle">Recovered server rejoins automatically</text>
+  <rect x="180" y="1235" width="750" height="42" rx="10" fill="#fff" stroke="#22a35a" stroke-width="2.5" />
+  <text class="label" x="555" y="1217" text-anchor="middle">Same front-end application</text>
+  <text class="label" x="555" y="1263" text-anchor="middle">No load balancer or proxy</text>
 </svg>

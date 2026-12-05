@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1366" viewBox="135 0 840 1366" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar">
   <title id="title">خوادم زائدة باستخدام البرمجيات فقط</title>
   <desc id="description">يستخدم SafeKit mirror خادمين بنمط نشط واحتياطي، وعنوان IP افتراضيًا، ونسخًا متزامنًا للملفات وتجاوز فشل تلقائيًا. بعد التعافي يعاد تزامن الخادم المتعطل. يوزع SafeKit farm جلسات TCP بين الخوادم النشطة؛ وبعد العطل تستخدم الجلسات الجديدة الخوادم المتاحة ويعود الخادم المتعافي تلقائيًا. يعمل كلاهما على خوادم مادية أو افتراضية محليًا أو في السحابة.</desc>
   <defs>
@@ -7,10 +7,10 @@
     <style>
       text { font-family: Arial, Tahoma, sans-serif; fill: #102d54; }
       .title { font-size: 31px; font-weight: 700; }
-      .subtitle { font-size: 22px; font-weight: 700; }
-      .heading { font-size: 21px; font-weight: 700; }
-      .label { font-size: 17px; font-weight: 700; }
-      .small { font-size: 15px; font-weight: 700; }
+      .subtitle { font-size: 25px; font-weight: 700; }
+      .heading { font-size: 26px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .small { font-size: 18px; font-weight: 700; }
       .white { fill: #fff; }
       .green { fill: #16834a; }
     </style>
@@ -22,16 +22,16 @@
       <circle cx="73" cy="89" r="5" fill="#20a05a" />
     </g>
   </defs>
-  <rect width="1200" height="950" fill="#fff" />
-  <text class="title" x="600" y="53" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خوادم زائدة باستخدام البرمجيات فقط</text>
-  <text class="subtitle" x="600" y="88" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">SafeKit على Windows وLinux</text>
-  <rect x="20" y="112" width="1160" height="370" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-  <rect x="20" y="500" width="1160" height="370" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <text class="heading" x="230" y="165" direction="rtl" unicode-bidi="plaintext" text-anchor="start">عنقود mirror</text>
-  <text class="label" x="230" y="198" direction="rtl" unicode-bidi="plaintext" text-anchor="start">نشط / احتياطي</text>
-  <text class="heading" x="230" y="553" direction="rtl" unicode-bidi="plaintext" text-anchor="start">عنقود farm</text>
-  <text class="label" x="230" y="586" direction="rtl" unicode-bidi="plaintext" text-anchor="start">نشط / نشط</text>
-  <path d="M248 135v322M898 135v322M248 523v322M898 523v322" stroke="#c7ddea" stroke-width="2" />
+  <rect x="135" width="840" height="1366" fill="#fff" />
+  <text class="title" style="font-size:32px" x="555" y="53" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خوادم زائدة باستخدام البرمجيات فقط</text>
+  <text class="subtitle" x="555" y="88" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">SafeKit على Windows وLinux</text>
+  <rect x="155" y="112" width="800" height="589" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="155" y="717" width="800" height="583" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <text class="heading" x="555" y="156" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">عنقود mirror</text>
+  <text class="label" x="555" y="186" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نشط / احتياطي</text>
+  <text class="heading" x="555" y="761" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">عنقود farm</text>
+  <text class="label" x="555" y="791" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نشط / نشط</text>
+  <g transform="translate(0,80)">
   <rect x="475" y="132" width="155" height="38" rx="8" fill="#1762b3" />
   <text class="label white" x="552" y="158" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">IP افتراضي</text>
   <path d="M475 163l-100 35m255-35 104 35" fill="none" stroke="#368de0" stroke-width="3" />
@@ -43,15 +43,10 @@
   <use href="#server" x="689" y="258" />
   <text class="small" x="375" y="387" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">أساسي</text>
   <text class="small" x="734" y="387" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ثانوي</text>
-  <text class="small" x="555" y="283" text-anchor="middle" style="font-size:14px" direction="rtl" unicode-bidi="plaintext">نسخ متزامن للملفات</text>
+  <text class="small" x="555" y="283" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نسخ متزامن للملفات</text>
   <path d="M438 305h230m0 0-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="small" x="555" y="442" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">دون قرص مشترك</text>
-  <text class="label" x="1038" y="185" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تجاوز فشل تلقائي</text>
-  <text class="small" x="1038" y="232" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يُعاد تشغيل التطبيق</text>
-  <text class="small" x="1038" y="258" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">على الخادم الثانوي</text>
-  <text class="small" x="1038" y="323" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ينتقل IP الافتراضي</text>
-  <text class="small" x="1038" y="349" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">مع التطبيق</text>
-  <text class="small" x="1038" y="414" text-anchor="middle" style="font-size:14px" direction="rtl" unicode-bidi="plaintext">إعادة مزامنة تلقائية</text>
+  </g>
+  <g transform="translate(0,297)">
   <rect x="475" y="520" width="155" height="38" rx="8" fill="#1762b3" />
   <text class="label white" x="552" y="546" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">IP افتراضي</text>
   <path d="M552 558v27m0 0-156 39m156-39v39m0-39 156 39" fill="none" stroke="#22a35a" stroke-width="3" />
@@ -62,11 +57,18 @@
   <text class="small" x="375" y="770" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نشط</text>
   <text class="small" x="552" y="770" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نشط</text>
   <text class="small" x="729" y="770" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نشط</text>
-  <text class="small" x="552" y="828" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نفس تطبيق الواجهة الأمامية</text>
-  <text class="small" x="1038" y="585" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">استبعاد الخادم المتعطل</text>
-  <text class="small" x="1038" y="650" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الجلسات الجديدة إلى</text>
-  <text class="small" x="1038" y="676" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الخوادم المتاحة</text>
-  <text class="small" x="1038" y="741" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعود الخادم المتعافي</text>
-  <text class="small" x="1038" y="767" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تلقائيًا</text>
-  <text class="label" x="600" y="922" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خوادم مادية أو افتراضية · محليًا أو في السحابة</text>
+  </g>
+  <text class="label" x="555" y="1340" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">خوادم مادية أو افتراضية</text>
+  <text class="label" x="555" y="510" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">تجاوز فشل تلقائي</text>
+  <text class="label" x="555" y="546" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يُعاد تشغيل التطبيق على الخادم الثانوي</text>
+  <text class="label" x="555" y="582" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">ينتقل IP الافتراضي مع التطبيق</text>
+  <text class="label" x="555" y="618" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">إعادة مزامنة تلقائية</text>
+  <rect x="180" y="636" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <text class="label" x="555" y="664" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">دون قرص مشترك</text>
+  <text class="label" x="555" y="1109" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">استبعاد الخادم المتعطل</text>
+  <text class="label" x="555" y="1145" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">الجلسات الجديدة إلى الخوادم المتاحة</text>
+  <text class="label" x="555" y="1181" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">يعود الخادم المتعافي تلقائيًا</text>
+  <rect x="180" y="1235" width="750" height="42" rx="10" fill="#fff" stroke="#22a35a" stroke-width="2.5" />
+  <text class="label" x="555" y="1217" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">نفس تطبيق الواجهة الأمامية</text>
+  <text class="label" x="555" y="1263" text-anchor="middle" direction="rtl" unicode-bidi="plaintext">دون موازن حمل أو وكيل</text>
 </svg>
