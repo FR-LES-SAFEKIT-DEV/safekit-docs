@@ -44,7 +44,7 @@
   <text x="256" y="41" text-anchor="middle" class="title">Cluster farm SafeKit</text>
   <text x="256" y="69" text-anchor="middle" class="subtitle" style="font-size:16px"><tspan x="256" dy="0">Répartition de charge et basculement</tspan><tspan x="256" dy="1.25em">dans Google Cloud</tspan></text>
 
-  <g transform="translate(0 30)"><rect x="32" y="300" width="448" height="245" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
+  <g transform="translate(0 30)"><rect x="32" y="300" width="448" height="316" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
   <use href="#client" x="224" y="91" width="64" height="54" />
   <use href="#client" x="323" y="91" width="64" height="54" />
   <path d="M157 144V160H355V144M256 145V181" class="wire" />
@@ -63,8 +63,8 @@
 
   <use href="#server" x="54" y="351" width="112" height="180" />
   <use href="#server" x="346" y="351" width="112" height="180" />
-  <text x="110" y="507" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#fff">Application</text>
-  <text x="402" y="507" text-anchor="middle" style="font-size:17px;font-weight:700;fill:#fff">Application</text>
+  <text x="110" y="507" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Application</text>
+  <text x="402" y="507" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Application</text>
   <text x="110" y="557" text-anchor="middle" class="label">Serveur 1</text>
   <text x="402" y="557" text-anchor="middle" class="label">Serveur 2</text>
 

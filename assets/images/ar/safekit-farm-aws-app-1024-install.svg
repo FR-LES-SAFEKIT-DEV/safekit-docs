@@ -44,7 +44,7 @@
   <text x="256" y="41" text-anchor="middle" class="title" direction="rtl" unicode-bidi="plaintext">عنقود farm من SafeKit</text>
   <text x="256" y="69" text-anchor="middle" class="subtitle" direction="rtl" unicode-bidi="plaintext" style="font-size:16px"><tspan x="256" dy="0">موازنة الحمل وتجاوز الفشل</tspan><tspan x="256" dy="1.25em">في AWS</tspan></text>
 
-  <g transform="translate(0 30)"><rect x="32" y="300" width="448" height="245" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
+  <g transform="translate(0 30)"><rect x="32" y="300" width="448" height="316" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
   <use href="#client" x="224" y="91" width="64" height="54" />
   <use href="#client" x="323" y="91" width="64" height="54" />
   <path d="M157 144V160H355V144M256 145V181" class="wire" />
@@ -83,4 +83,4 @@
   <text x="435" y="722" class="small" direction="rtl" unicode-bidi="plaintext" text-anchor="start" style="font-size:15px"><tspan x="435" dy="0">يستخدم موازن الحمل السحابي</tspan></text>
   <use href="#check" x="446" y="736" width="24" height="24" />
   <text x="435" y="755" class="small" direction="rtl" unicode-bidi="plaintext" text-anchor="start">خادمان أو أكثر</text>
-</g></g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" fill="#fff" style="font-size:22px" direction="rtl" unicode-bidi="plaintext"><tspan x="256" dy="0">دليل التثبيت</tspan></text></svg>
+</g></g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#fff" direction="rtl" unicode-bidi="plaintext"><tspan x="256" dy="0">دليل التثبيت</tspan></text></svg>

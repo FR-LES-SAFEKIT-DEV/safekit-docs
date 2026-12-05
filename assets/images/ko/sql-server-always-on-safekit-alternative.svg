@@ -66,9 +66,9 @@
   <text x="578" y="392" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#fff">대기</text>
 
   <use href="#server" x="82" y="413" width="136" height="152" />
-  <text x="150" y="526" text-anchor="middle" class="label">SQL Server</text>
+  <text x="150" y="526" text-anchor="middle" class="label" style="font-size:20px">SQL Server</text>
   <use href="#server" x="510" y="413" width="136" height="152" />
-  <text x="578" y="526" text-anchor="middle" class="label">SQL Server</text>
+  <text x="578" y="526" text-anchor="middle" class="label" style="font-size:20px">SQL Server</text>
   <text x="150" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
   <text x="578" y="590" text-anchor="middle" style="font-size:24px;font-weight:700">SafeKit</text>
 

@@ -63,8 +63,8 @@
 
   <use href="#server" x="54" y="351" width="112" height="180" />
   <use href="#server" x="346" y="351" width="112" height="180" />
-  <text x="110" y="507" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff">Windows application</text>
-  <text x="402" y="507" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#fff">Windows application</text>
+  <text x="110" y="503" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff"><tspan x="110" dy="0">Windows</tspan><tspan x="110" dy="17">application</tspan></text>
+  <text x="402" y="503" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff"><tspan x="402" dy="0">Windows</tspan><tspan x="402" dy="17">application</tspan></text>
   <text x="110" y="557" text-anchor="middle" class="label">Server 1</text>
   <text x="402" y="557" text-anchor="middle" class="label">Server 2</text>
 
