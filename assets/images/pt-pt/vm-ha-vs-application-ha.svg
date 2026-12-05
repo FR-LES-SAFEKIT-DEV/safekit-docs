@@ -14,7 +14,7 @@
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
   </defs>
   <rect x="295" width="660" height="1295" fill="white" />
-  <text x="625" y="46" class="title"><tspan x="625" dy="0">Alta disponibilidade de VM ou de aplicação</tspan></text>
+  <text x="625" y="46" class="title" style="font-size:28px"><tspan x="625" dy="0">Alta disponibilidade de VM ou de aplicação</tspan></text>
   <text x="625" y="87" class="heading"><tspan x="625" dy="0">Duas abordagens com o SafeKit</tspan></text>
   <rect x="315" y="120" width="620" height="520" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
   <rect x="315" y="660" width="620" height="520" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
