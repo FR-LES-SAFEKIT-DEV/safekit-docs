@@ -68,21 +68,21 @@
   <text class="label" x="590" y="643" text-anchor="middle">ハードウェア・ソフトウェア障害</text>
   <text class="section" x="590" y="792" text-anchor="middle">耐障害システム</text>
   <g transform="translate(0,238)">
-  <rect x="337" y="590" width="165" height="40" rx="7" fill="#20a05a" />
-  <rect x="678" y="590" width="165" height="40" rx="7" fill="#20a05a" />
-  <text class="detail white" x="419" y="616" text-anchor="middle">アプリ</text>
-  <text class="detail white" x="760" y="616" text-anchor="middle">アプリ</text>
-  <rect x="337" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
-  <rect x="678" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
-  <text class="label" x="419" y="678" text-anchor="middle">OS</text>
-  <text class="label" x="760" y="678" text-anchor="middle">OS</text>
+  <rect x="317" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <rect x="698" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <text class="detail white" x="399" y="616" text-anchor="middle">アプリ</text>
+  <text class="detail white" x="780" y="616" text-anchor="middle">アプリ</text>
+  <rect x="317" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <rect x="698" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <text class="label" x="399" y="678" text-anchor="middle">OS</text>
+  <text class="label" x="780" y="678" text-anchor="middle">OS</text>
   <text class="small teal" x="590" y="655" text-anchor="middle">命令レベルの</text>
   <text class="small teal" x="590" y="678" text-anchor="middle">同期</text>
-  <path d="M512 696h155m-155 0 9-7m-9 7 9 7m146-7-9-7m9 7-9 7" fill="none" stroke="#20a6a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <use href="#server" x="363" y="716" />
-  <use href="#server" x="704" y="716" />
-  <text class="detail" x="419" y="802" text-anchor="middle">プライマリ</text>
-  <text class="detail" x="760" y="802" text-anchor="middle">セカンダリ</text>
+  <path d="M492 696h195m-195 0 9-7m-9 7 9 7m186-7-9-7m9 7-9 7" fill="none" stroke="#20a6a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#server" x="343" y="716" />
+  <use href="#server" x="724" y="716" />
+  <text class="detail" x="399" y="802" text-anchor="middle">プライマリ</text>
+  <text class="detail" x="780" y="802" text-anchor="middle">セカンダリ</text>
   </g>
   <text class="label" x="590" y="1090" text-anchor="middle">再起動せずに継続</text>
   <text class="label" x="590" y="1126" text-anchor="middle">ハードウェア障害時も中断なし</text>

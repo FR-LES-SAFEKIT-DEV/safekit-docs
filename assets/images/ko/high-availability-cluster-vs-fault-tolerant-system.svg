@@ -68,21 +68,21 @@
   <text class="label" x="590" y="643" text-anchor="middle">하드웨어 및 소프트웨어 장애</text>
   <text class="section" x="590" y="792" text-anchor="middle">내결함성 시스템</text>
   <g transform="translate(0,238)">
-  <rect x="337" y="590" width="165" height="40" rx="7" fill="#20a05a" />
-  <rect x="678" y="590" width="165" height="40" rx="7" fill="#20a05a" />
-  <text class="detail white" x="419" y="616" text-anchor="middle">애플리케이션</text>
-  <text class="detail white" x="760" y="616" text-anchor="middle">애플리케이션</text>
-  <rect x="337" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
-  <rect x="678" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
-  <text class="label" x="419" y="678" text-anchor="middle">OS</text>
-  <text class="label" x="760" y="678" text-anchor="middle">OS</text>
+  <rect x="317" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <rect x="698" y="590" width="165" height="40" rx="7" fill="#20a05a" />
+  <text class="detail white" x="399" y="616" text-anchor="middle">애플리케이션</text>
+  <text class="detail white" x="780" y="616" text-anchor="middle">애플리케이션</text>
+  <rect x="317" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <rect x="698" y="639" width="165" height="62" rx="7" fill="#eaf3fc" stroke="#368de0" stroke-width="3" />
+  <text class="label" x="399" y="678" text-anchor="middle">OS</text>
+  <text class="label" x="780" y="678" text-anchor="middle">OS</text>
   <text class="small teal" x="590" y="655" text-anchor="middle">명령어 수준</text>
   <text class="small teal" x="590" y="678" text-anchor="middle">동기화</text>
-  <path d="M512 696h155m-155 0 9-7m-9 7 9 7m146-7-9-7m9 7-9 7" fill="none" stroke="#20a6a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <use href="#server" x="363" y="716" />
-  <use href="#server" x="704" y="716" />
-  <text class="detail" x="419" y="802" text-anchor="middle">주 서버</text>
-  <text class="detail" x="760" y="802" text-anchor="middle">보조 서버</text>
+  <path d="M492 696h195m-195 0 9-7m-9 7 9 7m186-7-9-7m9 7-9 7" fill="none" stroke="#20a6a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#server" x="343" y="716" />
+  <use href="#server" x="724" y="716" />
+  <text class="detail" x="399" y="802" text-anchor="middle">주 서버</text>
+  <text class="detail" x="780" y="802" text-anchor="middle">보조 서버</text>
   </g>
   <text class="label" x="590" y="1090" text-anchor="middle">재시작 없이 계속 실행</text>
   <text class="label" x="590" y="1126" text-anchor="middle">하드웨어 장애 시 중단 없음</text>
