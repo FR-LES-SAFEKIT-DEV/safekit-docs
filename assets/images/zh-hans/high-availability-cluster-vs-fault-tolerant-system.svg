@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1300" viewBox="170 0 840 1300" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1300" viewBox="270 0 640 1300" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
   <title id="title">HA 集群与容错系统对比</title>
   <desc id="description">比较SafeKit高可用集群与容错系统。SafeKit在标准服务器、虚拟机或云实例之间同步复制数据，并在硬件或软件故障后自动重新启动应用程序。此示例中恢复约需一分钟，同步复制可避免数据丢失。容错系统通过专用硬件或虚拟机监控程序同步执行，在硬件故障后无需重启即可继续运行；软件故障可能同时影响两个副本。</desc>
   <defs>
@@ -7,12 +7,12 @@
     <style>
       text { font-family: Arial, 'Microsoft YaHei', 'Noto Sans SC', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
-      .subtitle { font-size: 21px; }
-      .section { font-size: 19px; font-weight: 700; }
+      .subtitle { font-size: 22px; }
+      .section { font-size: 29px; font-weight: 700; }
       .product { font-size: 26px; font-weight: 700; fill: #1762b3; }
-      .label { font-size: 19px; font-weight: 700; }
-      .detail { font-size: 17px; font-weight: 700; }
-      .small { font-size: 15px; font-weight: 700; }
+      .label { font-size: 22px; font-weight: 700; }
+      .detail { font-size: 20px; font-weight: 700; }
+      .small { font-size: 18px; font-weight: 700; }
       .blue { fill: #1762b3; }
       .teal { fill: #087c83; }
       .white { fill: #fff; }
@@ -29,11 +29,11 @@
       <path d="M1 21c0 4 10 7 23 7s23-3 23-7" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect x="170" width="840" height="1300" fill="#fff" />
-  <text class="title" style="font-size:36px" x="590" y="57" text-anchor="middle">HA 集群与容错系统对比</text>
+  <rect x="270" width="640" height="1300" fill="#fff" />
+  <text class="title" style="font-size:30px" x="590" y="57" text-anchor="middle">HA 集群与容错系统对比</text>
   <text class="subtitle" x="590" y="94" text-anchor="middle">重新启动应用程序，还是硬件故障时无中断切换？</text>
-  <rect x="190" y="125" width="800" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-  <rect x="190" y="748" width="800" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
+  <rect x="290" y="125" width="600" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="290" y="748" width="600" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
   <text class="section" x="590" y="169" text-anchor="middle">HA 集群<tspan class="product" style="font-size:29px">SafeKit</tspan></text>
   <g transform="translate(0,58)">
   <text class="small blue" x="590" y="159" text-anchor="middle">自动故障转移</text>
@@ -63,7 +63,7 @@
   <text class="label" x="590" y="535" text-anchor="middle">重新启动应用程序</text>
   <text class="label" x="590" y="571" text-anchor="middle">恢复时间：约 1 分钟</text>
   <text class="label" x="590" y="607" text-anchor="middle">无数据丢失</text>
-  <rect x="215" y="661" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <rect x="315" y="661" width="550" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
   <text class="label" x="590" y="689" text-anchor="middle">标准服务器、虚拟机或云</text>
   <text class="label" x="590" y="643" text-anchor="middle">硬件和软件故障</text>
   <text class="section" x="590" y="792" text-anchor="middle">容错系统</text>
@@ -87,7 +87,7 @@
   <text class="label" x="590" y="1090" text-anchor="middle">无需重启即可继续运行</text>
   <text class="label" x="590" y="1126" text-anchor="middle">硬件故障时不中断</text>
   <text class="label" x="590" y="1162" text-anchor="middle">无数据丢失</text>
-  <rect x="215" y="1216" width="750" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
+  <rect x="315" y="1216" width="550" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
   <text class="label" x="590" y="1244" text-anchor="middle">专用硬件或虚拟机监控程序</text>
   <text class="label" x="590" y="1198" text-anchor="middle">软件故障可能同时影响两个副本</text>
 </svg>

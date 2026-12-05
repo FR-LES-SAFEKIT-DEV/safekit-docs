@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="960" viewBox="116 0 820 960" role="img" aria-labelledby="title description" lang="de" xml:lang="de">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1022" viewBox="246 0 560 1022" role="img" aria-labelledby="title description" lang="de" xml:lang="de">
   <title id="title">Shared-Nothing vs. Shared-Disk</title>
   <desc id="description">Vergleich zweier Hochverfügbarkeitsarchitekturen. SafeKit nutzt ein Standardnetzwerk und synchrone Replikation zwischen lokalen Speichern des aktiven und des Standby-Servers ohne gemeinsamen Speicher. Ein Shared-Disk-Cluster verbindet beide Server mit externem gemeinsamem Speicher für Anwendungsdaten. In beiden Beispielen startet das Failover die Anwendung auf dem anderen Server neu.</desc>
   <defs>
@@ -25,10 +25,11 @@
       <path d="M1 24c0 5 12 8 28 8s28-3 28-8" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect x="116" width="820" height="960" fill="#fff" />
-  <text class="title" style="font-size:32px" x="526" y="56" text-anchor="middle">Shared-Nothing vs. Shared-Disk</text>
-  <rect x="136" y="90" width="780" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <rect x="136" y="505" width="780" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
+  <rect x="246" width="560" height="1022" fill="#fff" />
+  <text class="title" style="font-size:28px" x="526" y="60" text-anchor="middle">Shared-Nothing vs. Shared-Disk</text>
+  <g transform="translate(0,34)">
+  <rect x="266" y="90" width="520" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <rect x="266" y="505" width="520" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="heading" x="526" y="132" text-anchor="middle">Shared-Nothing SafeKit</text>
   <text class="heading" x="526" y="547" text-anchor="middle">Shared-Disk</text>
   <g transform="translate(0,46)">
@@ -56,5 +57,7 @@
   </g>
   <text class="detail" x="526" y="830" text-anchor="middle">Externer gemeinsamer Speicher</text>
   <text class="detail" x="526" y="862" text-anchor="middle">Anwendungsdaten auf gemeinsamer Festplatte</text>
-  <text class="label" x="526" y="936" text-anchor="middle">Automatisches Failover: Neustart auf dem anderen Server</text>
+  <text class="label" x="526" y="936" text-anchor="middle">Automatisches Failover:</text>
+  <text class="label" x="526" y="964" text-anchor="middle">Neustart auf dem anderen Server</text>
+  </g>
 </svg>

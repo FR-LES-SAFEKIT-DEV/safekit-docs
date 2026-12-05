@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="960" viewBox="116 0 820 960" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1022" viewBox="246 0 560 1022" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
   <title id="title">无共享架构与共享磁盘架构</title>
   <desc id="description">比较两种高可用架构。SafeKit使用标准网络在活动与待机服务器的本地存储之间同步复制，无需共享存储。共享磁盘集群将两台服务器连接到包含应用程序数据的外部共享存储。在这两个示例中，故障转移都会在另一台服务器上重新启动应用程序。</desc>
   <defs>
@@ -25,10 +25,11 @@
       <path d="M1 24c0 5 12 8 28 8s28-3 28-8" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect x="116" width="820" height="960" fill="#fff" />
-  <text class="title" style="font-size:32px" x="526" y="56" text-anchor="middle">无共享架构与共享磁盘架构</text>
-  <rect x="136" y="90" width="780" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <rect x="136" y="505" width="780" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
+  <rect x="246" width="560" height="1022" fill="#fff" />
+  <text class="title" style="font-size:28px" x="526" y="60" text-anchor="middle">无共享架构与共享磁盘架构</text>
+  <g transform="translate(0,34)">
+  <rect x="266" y="90" width="520" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <rect x="266" y="505" width="520" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="heading" x="526" y="132" text-anchor="middle">无共享SafeKit</text>
   <text class="heading" x="526" y="547" text-anchor="middle">共享磁盘</text>
   <g transform="translate(0,46)">
@@ -57,4 +58,5 @@
   <text class="detail" x="526" y="830" text-anchor="middle">外部共享存储</text>
   <text class="detail" x="526" y="862" text-anchor="middle">应用程序数据位于共享磁盘上</text>
   <text class="label" x="526" y="936" text-anchor="middle">自动故障转移：在另一台服务器上重新启动</text>
+  </g>
 </svg>

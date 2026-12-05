@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1300" viewBox="170 0 840 1300" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1300" viewBox="270 0 640 1300" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
   <title id="title">HAクラスターと耐障害システムの比較</title>
   <desc id="description">SafeKit高可用性クラスターと耐障害システムの比較です。SafeKitは標準サーバー、仮想マシンまたはクラウドインスタンス間でデータを同期複製し、ハードウェアやソフトウェアの障害後にアプリケーションを自動的に再起動します。この例では復旧に約1分かかり、同期複製によりデータ損失を防ぎます。耐障害システムは専用ハードウェアまたはハイパーバイザーで実行を同期し、ハードウェア障害後も再起動せず継続します。ソフトウェア障害は両方のコピーに影響する可能性があります。</desc>
   <defs>
@@ -7,12 +7,12 @@
     <style>
       text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
       .title { font-size: 35px; font-weight: 700; }
-      .subtitle { font-size: 21px; }
-      .section { font-size: 19px; font-weight: 700; }
+      .subtitle { font-size: 22px; }
+      .section { font-size: 29px; font-weight: 700; }
       .product { font-size: 26px; font-weight: 700; fill: #1762b3; }
-      .label { font-size: 19px; font-weight: 700; }
-      .detail { font-size: 17px; font-weight: 700; }
-      .small { font-size: 15px; font-weight: 700; }
+      .label { font-size: 22px; font-weight: 700; }
+      .detail { font-size: 20px; font-weight: 700; }
+      .small { font-size: 18px; font-weight: 700; }
       .blue { fill: #1762b3; }
       .teal { fill: #087c83; }
       .white { fill: #fff; }
@@ -29,11 +29,11 @@
       <path d="M1 21c0 4 10 7 23 7s23-3 23-7" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect x="170" width="840" height="1300" fill="#fff" />
-  <text class="title" style="font-size:36px" x="590" y="57" text-anchor="middle">HAクラスターと耐障害システムの比較</text>
+  <rect x="270" width="640" height="1300" fill="#fff" />
+  <text class="title" style="font-size:30px" x="590" y="57" text-anchor="middle">HAクラスターと耐障害システムの比較</text>
   <text class="subtitle" x="590" y="94" text-anchor="middle">アプリの再起動か、ハードウェア障害時の無停止切り替えか</text>
-  <rect x="190" y="125" width="800" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-  <rect x="190" y="748" width="800" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
+  <rect x="290" y="125" width="600" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="290" y="748" width="600" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
   <text class="section" x="590" y="169" text-anchor="middle">HAクラスター<tspan class="product" style="font-size:29px">SafeKit</tspan></text>
   <g transform="translate(0,58)">
   <text class="small blue" x="590" y="159" text-anchor="middle">自動フェイルオーバー</text>
@@ -63,7 +63,7 @@
   <text class="label" x="590" y="535" text-anchor="middle">アプリケーションを再起動</text>
   <text class="label" x="590" y="571" text-anchor="middle">復旧：約1分</text>
   <text class="label" x="590" y="607" text-anchor="middle">データ損失なし</text>
-  <rect x="215" y="661" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <rect x="315" y="661" width="550" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
   <text class="label" x="590" y="689" text-anchor="middle">標準サーバー、VM、クラウド</text>
   <text class="label" x="590" y="643" text-anchor="middle">ハードウェア・ソフトウェア障害</text>
   <text class="section" x="590" y="792" text-anchor="middle">耐障害システム</text>
@@ -87,7 +87,7 @@
   <text class="label" x="590" y="1090" text-anchor="middle">再起動せずに継続</text>
   <text class="label" x="590" y="1126" text-anchor="middle">ハードウェア障害時も中断なし</text>
   <text class="label" x="590" y="1162" text-anchor="middle">データ損失なし</text>
-  <rect x="215" y="1216" width="750" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
+  <rect x="315" y="1216" width="550" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
   <text class="label" x="590" y="1244" text-anchor="middle">専用ハードウェアまたはハイパーバイザー</text>
   <text class="label" x="590" y="1198" text-anchor="middle">ソフトウェア障害は両方に影響する可能性</text>
 </svg>

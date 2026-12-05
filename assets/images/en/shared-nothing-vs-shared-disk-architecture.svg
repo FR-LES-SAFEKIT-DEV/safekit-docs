@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="960" viewBox="116 0 820 960" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1022" viewBox="246 0 560 1022" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
   <title id="title">Shared-nothing vs. shared-disk architecture</title>
   <desc id="description">Comparison of two high-availability architectures. SafeKit uses a standard network and synchronous replication between local storage on an active and a standby server, with no shared storage. A shared-disk cluster connects both servers to external shared storage containing application data. In both examples failover restarts the application on the other server.</desc>
   <defs>
@@ -24,10 +24,12 @@
       <path d="M1 24c0 5 12 8 28 8s28-3 28-8" fill="none" stroke="#2462a2" stroke-width="3"/>
     </g>
   </defs>
-  <rect x="116" width="820" height="960" fill="#fff" />
-  <text class="title" style="font-size:32px" x="526" y="56" text-anchor="middle">Shared-nothing vs. shared-disk architecture</text>
-  <rect x="136" y="90" width="780" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <rect x="136" y="505" width="780" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
+  <rect x="246" width="560" height="1022" fill="#fff" />
+  <text class="title" style="font-size:28px" x="526" y="40" text-anchor="middle">Shared-nothing vs.</text>
+<text class="title" style="font-size:28px" x="526" y="78" text-anchor="middle">shared-disk architecture</text>
+  <g transform="translate(0,34)">
+  <rect x="266" y="90" width="520" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <rect x="266" y="505" width="520" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="heading" x="526" y="132" text-anchor="middle">Shared-nothing SafeKit</text>
   <text class="heading" x="526" y="547" text-anchor="middle">Shared-disk</text>
   <g transform="translate(0,46)">
@@ -55,5 +57,7 @@
   </g>
   <text class="detail" x="526" y="830" text-anchor="middle">External shared storage</text>
   <text class="detail" x="526" y="862" text-anchor="middle">Application data on the shared disk</text>
-  <text class="label" x="526" y="936" text-anchor="middle">Automatic failover: restart on the other server</text>
+  <text class="label" x="526" y="936" text-anchor="middle">Automatic failover:</text>
+  <text class="label" x="526" y="964" text-anchor="middle">restart on the other server</text>
+  </g>
 </svg>

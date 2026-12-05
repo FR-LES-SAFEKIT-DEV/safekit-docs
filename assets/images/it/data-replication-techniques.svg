@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1476" viewBox="0 0 560 1476" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
   <title id="title">Tecniche di replica dei dati</title>
   <desc id="description">Confronto tra tre tecniche di replica tra server con storage locale. La replica del database trasferisce i log delle transazioni, ma non gli altri file applicativi. La replica del disco copia i blocchi e richiede i dati applicativi sul disco replicato. SafeKit replica le modifiche nei file selezionati senza spostare i dati. La replica sincrona evita la perdita di dati al failover.</desc>
   <defs>
@@ -44,73 +44,66 @@
       <path d="M35 1v14h14M11 29h27M11 38h27M11 47h19" fill="none" stroke="#52789a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </defs>
-
-  <rect width="1200" height="950" fill="#fff" />
-  <text class="title" x="600" y="64" text-anchor="middle">Tecniche di replica dei dati</text>
-
-  <rect x="20" y="100" width="1160" height="235" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3" />
-  <text class="section blue" x="45" y="208">Livello</text>
-  <text class="section blue" x="45" y="244">database</text>
-  <use href="#server" x="293" y="122" />
-  <use href="#server" x="663" y="122" />
-  <path d="M330 203v10M700 203v10" stroke="#2462a2" stroke-width="3" />
-  <use href="#database" x="295" y="214" />
-  <use href="#database" x="665" y="214" />
-  <text class="label" x="330" y="303" text-anchor="middle">Server A</text>
-  <text class="label" x="700" y="303" text-anchor="middle">Server B</text>
-  <text class="small" x="330" y="325" text-anchor="middle">(storage locale)</text>
-  <text class="small" x="700" y="325" text-anchor="middle">(storage locale)</text>
-  <text class="detail blue" x="515" y="181" text-anchor="middle">Log delle transazioni</text>
-  <path d="M403 207H627M403 207l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M790 122v190" stroke="#c4dced" stroke-width="2" />
-  <use href="#database" x="855" y="145" />
-  <use href="#file" x="1035" y="145" />
-  <text class="detail" x="890" y="247" text-anchor="middle">Solo il</text>
-  <text class="detail" x="890" y="273" text-anchor="middle">database</text>
-  <text class="detail" x="1060" y="247" text-anchor="middle">Altri file</text>
-  <text class="detail" x="1060" y="273" text-anchor="middle">non replicati</text>
-
-  <rect x="20" y="350" width="1160" height="235" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
-  <text class="section orange" x="45" y="458">Livello</text>
-  <text class="section orange" x="45" y="494">disco</text>
-  <use href="#server" x="293" y="372" />
-  <use href="#server" x="663" y="372" />
-  <path d="M330 453v10M700 453v10" stroke="#2462a2" stroke-width="3" />
-  <use href="#disk" x="293" y="464" />
-  <use href="#disk" x="663" y="464" />
-  <text class="label" x="330" y="553" text-anchor="middle">Server A</text>
-  <text class="label" x="700" y="553" text-anchor="middle">Server B</text>
-  <text class="small" x="330" y="575" text-anchor="middle">(storage locale)</text>
-  <text class="small" x="700" y="575" text-anchor="middle">(storage locale)</text>
-  <text class="detail orange" x="515" y="431" text-anchor="middle">Blocchi del disco</text>
-  <path d="M403 457H627M403 457l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#f17420" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M790 372v190" stroke="#f0d1b9" stroke-width="2" />
-  <use href="#disk" x="936" y="386" />
-  <text class="detail" x="973" y="497" text-anchor="middle">Spostare i dati sul disco</text>
-  <text class="detail" x="973" y="525" text-anchor="middle">e riconfigurare</text>
-  <text class="detail" x="973" y="553" text-anchor="middle">l’applicazione</text>
-
-  <rect x="20" y="600" width="1160" height="235" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <text class="section green" x="45" y="700">Livello</text>
-  <text class="section green" x="45" y="736">file</text>
-  <text class="product blue" x="45" y="778">SafeKit</text>
-  <use href="#server" x="293" y="622" />
-  <use href="#server" x="663" y="622" />
-  <path d="M330 703v10M700 703v10" stroke="#2462a2" stroke-width="3" />
-  <use href="#folder" x="286" y="714" />
-  <use href="#folder" x="656" y="714" />
-  <text class="label" x="330" y="803" text-anchor="middle">Server A</text>
-  <text class="label" x="700" y="803" text-anchor="middle">Server B</text>
-  <text class="small" x="330" y="825" text-anchor="middle">(storage locale)</text>
-  <text class="small" x="700" y="825" text-anchor="middle">(storage locale)</text>
-  <text class="detail green" x="515" y="681" text-anchor="middle">Modifiche nei file</text>
-  <path d="M403 707H627M403 707l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#22a35a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M790 622v190" stroke="#c9e8d6" stroke-width="2" />
-  <use href="#folder" x="930" y="636" />
-  <text class="detail" x="973" y="747" text-anchor="middle">Replicare i dati sul posto</text>
-  <text class="detail" x="973" y="775" text-anchor="middle">senza riconfigurazione</text>
-
-  <path d="M188 867l21-8 21 8v17c0 14-8 23-21 29-13-6-21-15-21-29z" fill="#1b65ad" />
-  <path d="M199 884l7 7 13-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="label" x="250" y="890">Replica sincrona: nessuna perdita di dati al failover</text>
+  <rect width="560" height="1476" fill="#fff"/>
+  <text class="title" style="font-size:32px" x="280" y="55" text-anchor="middle">Tecniche di replica dei dati</text>
+  <rect x="20" y="90" width="520" height="393" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3"/>
+  <text class="section blue" x="280" y="134" text-anchor="middle">Livello database</text>
+  <g transform="translate(-235,38)">
+    <use href="#server" x="293" y="122" />
+    <use href="#server" x="663" y="122" />
+    <path d="M330 203v10M700 203v10" stroke="#2462a2" stroke-width="3" />
+    <use href="#database" x="295" y="214" />
+    <use href="#database" x="665" y="214" />
+    <text class="label" x="330" y="303" text-anchor="middle">Server A</text>
+    <text class="label" x="700" y="303" text-anchor="middle">Server B</text>
+    <text class="small" x="330" y="325" text-anchor="middle">(storage locale)</text>
+    <text class="small" x="700" y="325" text-anchor="middle">(storage locale)</text>
+    <text class="detail blue" x="515" y="181" text-anchor="middle">Log delle transazioni</text>
+    <path d="M403 207H627M403 207l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <rect x="45" y="383" width="470" height="80" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5"/>
+  <text class="detail" x="280" y="415" text-anchor="middle">Solo il database</text>
+  <text class="detail" x="280" y="445" text-anchor="middle">Altri file non replicati</text>
+  <rect x="20" y="503" width="520" height="393" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3"/>
+  <text class="section orange" x="280" y="547" text-anchor="middle">Livello disco</text>
+  <g transform="translate(-235,201)">
+    <use href="#server" x="293" y="372" />
+    <use href="#server" x="663" y="372" />
+    <path d="M330 453v10M700 453v10" stroke="#2462a2" stroke-width="3" />
+    <use href="#disk" x="293" y="464" />
+    <use href="#disk" x="663" y="464" />
+    <text class="label" x="330" y="553" text-anchor="middle">Server A</text>
+    <text class="label" x="700" y="553" text-anchor="middle">Server B</text>
+    <text class="small" x="330" y="575" text-anchor="middle">(storage locale)</text>
+    <text class="small" x="700" y="575" text-anchor="middle">(storage locale)</text>
+    <text class="detail orange" x="515" y="431" text-anchor="middle">Blocchi del disco</text>
+    <path d="M403 457H627M403 457l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#f17420" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <rect x="45" y="796" width="470" height="80" rx="10" fill="#fff" stroke="#f17420" stroke-width="2.5"/>
+  <text class="detail" x="280" y="828" text-anchor="middle">Spostare i dati sul disco</text>
+  <text class="detail" x="280" y="858" text-anchor="middle">e riconfigurare l’applicazione</text>
+  <rect x="20" y="916" width="520" height="393" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="section green" x="280" y="960" text-anchor="middle">Livello file <tspan class="product blue">SafeKit</tspan></text>
+  <g transform="translate(-235,364)">
+    <use href="#server" x="293" y="622" />
+    <use href="#server" x="663" y="622" />
+    <path d="M330 703v10M700 703v10" stroke="#2462a2" stroke-width="3" />
+    <use href="#folder" x="286" y="714" />
+    <use href="#folder" x="656" y="714" />
+    <text class="label" x="330" y="803" text-anchor="middle">Server A</text>
+    <text class="label" x="700" y="803" text-anchor="middle">Server B</text>
+    <text class="small" x="330" y="825" text-anchor="middle">(storage locale)</text>
+    <text class="small" x="700" y="825" text-anchor="middle">(storage locale)</text>
+    <text class="detail green" x="515" y="681" text-anchor="middle">Modifiche nei file</text>
+    <path d="M403 707H627M403 707l10-7m-10 7 10 7m214-7-10-7m10 7-10 7" fill="none" stroke="#22a35a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <rect x="45" y="1209" width="470" height="80" rx="10" fill="#fff" stroke="#22a35a" stroke-width="2.5"/>
+  <text class="detail" x="280" y="1241" text-anchor="middle">Replicare i dati sul posto</text>
+  <text class="detail" x="280" y="1271" text-anchor="middle">senza riconfigurazione</text>
+  <g transform="translate(71,480)">
+    <path d="M188 867l21-8 21 8v17c0 14-8 23-21 29-13-6-21-15-21-29z" fill="#1b65ad" />
+    <path d="M199 884l7 7 13-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text class="detail" x="280" y="1423" text-anchor="middle">Replica sincrona:</text>
+  <text class="detail" x="280" y="1451" text-anchor="middle">nessuna perdita di dati al failover</text>
 </svg>

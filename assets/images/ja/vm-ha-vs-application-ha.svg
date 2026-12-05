@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="790" height="1260" viewBox="290 0 790 1260" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="1295" viewBox="295 0 660 1295" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
   <title id="title">VMの高可用性とアプリケーションの高可用性</title><desc id="description">SafeKitはハイパーバイザー間でVM全体のファイルを複製してフェイルオーバー後にVMを再起動するか、アプリケーションデータだけを複製して稼働中のOS上でアプリケーションを再起動できます。</desc>
   <defs>
     <style>
@@ -13,47 +13,47 @@
     <g id="host"><rect width="185" height="55" rx="10" fill="#134d86" /><path d="M18 18h50M18 35h50" stroke="white" stroke-width="4" /><circle cx="158" cy="27" r="6" fill="white" /></g>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
   </defs>
-  <rect x="290" width="790" height="1260" fill="white" />
-  <text x="685" y="46" class="title"><tspan x="685" dy="0">VMの高可用性とアプリケーションの高可用性</tspan></text>
-  <text x="685" y="87" class="heading"><tspan x="685" dy="0">SafeKitの2つの方式</tspan></text>
-  <rect x="310" y="120" width="750" height="520" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="310" y="660" width="750" height="520" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
-  <text x="685" y="162" class="heading">VMのHA</text>
-  <text x="685" y="562" class="label">復旧：VMを再起動</text>
-  <rect x="335" y="580" width="700" height="40" rx="10" fill="#fff" stroke="#0876d4" stroke-width="2.5" />
-  <text x="685" y="607" class="label">Hyper-V / KVM</text>
+  <rect x="295" width="660" height="1295" fill="white" />
+  <text x="625" y="46" class="title"><tspan x="625" dy="0">VMの高可用性とアプリケーションの高可用性</tspan></text>
+  <text x="625" y="87" class="heading"><tspan x="625" dy="0">SafeKitの2つの方式</tspan></text>
+  <rect x="315" y="120" width="620" height="520" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <rect x="315" y="660" width="620" height="520" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
+  <text x="625" y="162" class="heading">VMのHA</text>
+  <text x="625" y="562" class="label">復旧：VMを再起動</text>
+  <rect x="335" y="580" width="580" height="40" rx="10" fill="#fff" stroke="#0876d4" stroke-width="2.5" />
+  <text x="625" y="607" class="label">Hyper-V / KVM</text>
   
   <g transform="translate(0,50)">
   <rect x="335" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-width="3" />
-  <rect x="825" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-dasharray="8 6" stroke-width="3" />
-  <text x="440" y="180" class="label">VM</text><text x="930" y="180" class="label">VM</text>
-  <rect x="345" y="190" width="190" height="48" rx="7" fill="#c6efdc" /><rect x="835" y="190" width="190" height="48" rx="7" fill="#c6efdc" />
-  <rect x="345" y="245" width="190" height="48" rx="7" fill="#d2e8fc" /><rect x="835" y="245" width="190" height="48" rx="7" fill="#d2e8fc" />
-  <text x="440" y="220" class="label"><tspan x="440" dy="0">アプリ</tspan></text><text x="930" y="220" class="label"><tspan x="930" dy="0">アプリ</tspan></text>
-  <text x="440" y="276" class="label"><tspan x="440" dy="0">ゲストOS</tspan></text><text x="930" y="276" class="label"><tspan x="930" dy="0">ゲストOS</tspan></text>
-  <text x="685" y="340" class="small"><tspan x="685" dy="0">VMファイル：OSとアプリ</tspan></text>
-  <path d="M480 365h410" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-  <use href="#host" x="347" y="395" /><use href="#host" x="837" y="395" />
-  <text x="440" y="477" class="label"><tspan x="440" dy="0">ハイパーバイザー1</tspan></text><text x="930" y="477" class="label"><tspan x="930" dy="0">ハイパーバイザー2</tspan></text>
+  <rect x="705" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-dasharray="8 6" stroke-width="3" />
+  <text x="440" y="180" class="label">VM</text><text x="810" y="180" class="label">VM</text>
+  <rect x="345" y="190" width="190" height="48" rx="7" fill="#c6efdc" /><rect x="715" y="190" width="190" height="48" rx="7" fill="#c6efdc" />
+  <rect x="345" y="245" width="190" height="48" rx="7" fill="#d2e8fc" /><rect x="715" y="245" width="190" height="48" rx="7" fill="#d2e8fc" />
+  <text x="440" y="220" class="label"><tspan x="440" dy="0">アプリ</tspan></text><text x="810" y="220" class="label"><tspan x="810" dy="0">アプリ</tspan></text>
+  <text x="440" y="276" class="label"><tspan x="440" dy="0">ゲストOS</tspan></text><text x="810" y="276" class="label"><tspan x="810" dy="0">ゲストOS</tspan></text>
+  <text x="625" y="340" class="small"><tspan x="625" dy="0">VMファイル：OSとアプリ</tspan></text>
+  <path d="M480 365h290" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <use href="#host" x="347" y="395" /><use href="#host" x="717" y="395" />
+  <text x="440" y="477" class="label"><tspan x="440" dy="0">ハイパーバイザー1</tspan></text><text x="810" y="477" class="label"><tspan x="810" dy="0">ハイパーバイザー2</tspan></text>
   </g>
-  <text x="685" y="702" class="heading">アプリのHA</text>
+  <text x="625" y="702" class="heading">アプリのHA</text>
   <g transform="translate(0,175)">
   <rect x="335" y="565" width="210" height="60" rx="10" fill="#c6efdc" />
-  <rect x="825" y="565" width="210" height="60" rx="10" fill="#e5f7ed" stroke="#15955c" stroke-width="3" stroke-dasharray="8 6" />
-  <text x="440" y="602" class="label"><tspan x="440" dy="0">アプリ</tspan></text><text x="930" y="602" class="label"><tspan x="930" dy="0">アプリ</tspan></text>
-  <rect x="335" y="637" width="210" height="100" rx="10" fill="#d2e8fc" /><rect x="825" y="637" width="210" height="100" rx="10" fill="#d2e8fc" />
-  <text x="440" y="670" class="label"><tspan x="440" dy="0">OS</tspan></text><text x="930" y="670" class="label"><tspan x="930" dy="0">OS</tspan></text>
-  <text x="440" y="713" class="label">SafeKit</text><text x="930" y="713" class="label">SafeKit</text>
-  <text x="685" y="765" class="small"><tspan x="685" dy="0">アプリケーションデータのみ</tspan></text>
-  <path d="M480 792h410" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
-  <use href="#host" x="347" y="815" /><use href="#host" x="837" y="815" />
-  <text x="440" y="897" class="label"><tspan x="440" dy="0">サーバー1</tspan></text><text x="930" y="897" class="label"><tspan x="930" dy="0">サーバー2</tspan></text>
-  <text x="685" y="927" class="label">復旧：アプリケーションを再起動</text>
-  <rect x="335" y="945" width="700" height="40" rx="10" fill="#fff" stroke="#15955c" stroke-width="2.5" />
-  <text x="685" y="972" class="label">物理・仮想・クラウド</text>
+  <rect x="705" y="565" width="210" height="60" rx="10" fill="#e5f7ed" stroke="#15955c" stroke-width="3" stroke-dasharray="8 6" />
+  <text x="440" y="602" class="label"><tspan x="440" dy="0">アプリ</tspan></text><text x="810" y="602" class="label"><tspan x="810" dy="0">アプリ</tspan></text>
+  <rect x="335" y="637" width="210" height="100" rx="10" fill="#d2e8fc" /><rect x="705" y="637" width="210" height="100" rx="10" fill="#d2e8fc" />
+  <text x="440" y="670" class="label"><tspan x="440" dy="0">OS</tspan></text><text x="810" y="670" class="label"><tspan x="810" dy="0">OS</tspan></text>
+  <text x="440" y="713" class="label">SafeKit</text><text x="810" y="713" class="label">SafeKit</text>
+  <text x="625" y="765" class="small"><tspan x="625" dy="0">アプリケーションデータのみ</tspan></text>
+  <path d="M480 792h290" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <use href="#host" x="347" y="815" /><use href="#host" x="717" y="815" />
+  <text x="440" y="897" class="label"><tspan x="440" dy="0">サーバー1</tspan></text><text x="810" y="897" class="label"><tspan x="810" dy="0">サーバー2</tspan></text>
+  <text x="625" y="927" class="label">復旧：アプリケーションを再起動</text>
+  <rect x="335" y="945" width="580" height="40" rx="10" fill="#fff" stroke="#15955c" stroke-width="2.5" />
+  <text x="625" y="972" class="label">物理・仮想・クラウド</text>
   
   
   </g>
-  <text x="685" y="1230" class="heading"><tspan x="685" dy="0">両方式ともレプリケーションと自動フェイルオーバー</tspan></text>
-  <text x="685" y="527" class="label">SafeKit</text>
+  <text x="625" y="1230" class="heading"><tspan x="625" dy="0">両方式ともレプリケーションと自動フェイルオーバー</tspan></text>
+  <text x="625" y="527" class="label">SafeKit</text>
 </svg>

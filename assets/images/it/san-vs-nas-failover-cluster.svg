@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="2870" viewBox="0 0 490 2870" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
   <title id="title">SAN o NAS per un cluster di failover</title>
   <desc id="description">SAN e iSCSI condividono blocchi, SMB e NFS file. L’accesso simultaneo di due nodi attivi può corrompere rispettivamente il file system o i dati applicativi. SafeKit replica dischi locali separati in tempo reale, senza corruzione dello storage condiviso.</desc>
   <defs>
     <style>
       text { font-family: Arial, Helvetica, sans-serif; fill: #102d54; text-anchor: middle; }
-      .title { font-size: 34px; font-weight: 700; }
+      .title { font-size: 28px; font-weight: 700; }
       .head { font-size: 30px; font-weight: 700; fill: white; }
       .label { font-size: 23px; font-weight: 700; }
       .detail { font-size: 20px; }
@@ -23,43 +23,62 @@
     </g>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
   </defs>
-  <rect width="1440" height="1050" fill="white" />
-  <text x="720" y="58" class="title"><tspan x="720" dy="0">SAN o NAS per un cluster di failover</tspan></text>
-  <rect x="20" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="495" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="970" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="35" y="122" width="420" height="80" rx="14" fill="#19538f" />
-  <rect x="510" y="122" width="420" height="80" rx="14" fill="#19538f" />
-  <rect x="985" y="122" width="420" height="80" rx="14" fill="#19538f" />
-  <text x="245" y="170" class="head">SAN / iSCSI</text>
-  <text x="720" y="170" class="head">NAS SMB / NFS</text>
-  <text x="1195" y="170" class="head">SafeKit</text>
-  <g class="label">
-    <text x="130" y="260"><tspan x="130" dy="0">Nodo 1</tspan><tspan x="130" dy="1.25em">del cluster</tspan></text><text x="360" y="260"><tspan x="360" dy="0">Nodo 2</tspan><tspan x="360" dy="1.25em">del cluster</tspan></text>
-    <text x="605" y="260"><tspan x="605" dy="0">Nodo 1</tspan><tspan x="605" dy="1.25em">del cluster</tspan></text><text x="835" y="260"><tspan x="835" dy="0">Nodo 2</tspan><tspan x="835" dy="1.25em">del cluster</tspan></text>
-    <text x="1080" y="260"><tspan x="1080" dy="0">Nodo 1</tspan><tspan x="1080" dy="1.25em">del cluster</tspan></text><text x="1310" y="260"><tspan x="1310" dy="0">Nodo 2</tspan><tspan x="1310" dy="1.25em">del cluster</tspan></text>
+  <rect width="490" height="2870" fill="white" />
+  <text class="title"><tspan x="245" y="40">SAN o NAS per un</tspan><tspan x="245" y="78">cluster di failover</tspan></text>
+  <g transform="translate(0,0)">
+    <rect x="20" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+    <rect x="35" y="122" width="420" height="80" rx="14" fill="#19538f" />
+    <text x="245" y="170" class="head">SAN / iSCSI</text>
+    <text class="label" x="130" y="260"><tspan x="130" dy="0">Nodo 1</tspan><tspan x="130" dy="1.25em">del cluster</tspan></text>
+    <text class="label" x="360" y="260"><tspan x="360" dy="0">Nodo 2</tspan><tspan x="360" dy="1.25em">del cluster</tspan></text>
+    <use href="#server" x="72" y="330" />
+    <use href="#server" x="302" y="330" />
+    <path d="M130 470v70h230v-70" class="wire" />
+    <path d="M245 540v65" class="wire" />
+    <use href="#disk" x="195" y="605" />
+    <text x="245" y="780" class="label"><tspan x="245" dy="0">Storage a blocchi condiviso</tspan></text>
+    <rect x="35" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+    <text x="245" y="875" class="label"><tspan x="245" dy="0">2 nodi attivi</tspan></text>
+    <text x="245" y="925" class="label" style="fill:#c32b34"><tspan x="245" dy="0">Corruzione del</tspan><tspan x="245" dy="1.25em">file system</tspan></text>
   </g>
-  <use href="#server" x="72" y="330" /><use href="#server" x="302" y="330" />
-  <use href="#server" x="547" y="330" /><use href="#server" x="777" y="330" />
-  <use href="#server" x="1022" y="330" /><use href="#server" x="1252" y="330" />
-  <path d="M130 470v70h230v-70M245 540v65M605 470v70h230v-70M720 540v65M1080 470v135M1310 470v135" class="wire" />
-  <use href="#disk" x="195" y="605" />
-  <rect x="605" y="620" width="230" height="100" rx="10" fill="#134d86" stroke="#082d60" stroke-width="3" />
-  <path d="M625 640h28v60h-28zM672 640h28v60h-28zM719 640h28v60h-28zM766 640h28v60h-28z" fill="#77b8ef" />
-  <use href="#disk" x="1030" y="605" /><use href="#disk" x="1260" y="605" />
-  <path d="M1140 665h105" class="wire" marker-end="url(#arrow)" />
-  <text x="1195" y="545" class="detail"><tspan x="1195" dy="0">Replica</tspan><tspan x="1195" dy="1.25em">in tempo reale</tspan></text>
-  <text x="245" y="780" class="label"><tspan x="245" dy="0">Storage a blocchi condiviso</tspan></text>
-  <text x="720" y="780" class="label"><tspan x="720" dy="0">Storage di file condiviso</tspan></text>
-  <text x="1080" y="780" class="detail"><tspan x="1080" dy="0">Disco locale 1</tspan></text>
-  <text x="1310" y="780" class="detail"><tspan x="1310" dy="0">Disco locale 2</tspan></text>
-  <rect x="35" y="835" width="420" height="155" rx="15" fill="#e1effb" />
-  <rect x="510" y="835" width="420" height="155" rx="15" fill="#e1effb" />
-  <rect x="985" y="835" width="420" height="155" rx="15" fill="#e1effb" />
-  <text x="245" y="875" class="label"><tspan x="245" dy="0">2 nodi attivi</tspan></text>
-  <text x="720" y="875" class="label"><tspan x="720" dy="0">2 nodi attivi</tspan></text>
-  <text x="1195" y="875" class="label"><tspan x="1195" dy="0">2 nodi attivi</tspan></text>
-  <text x="245" y="925" class="label" style="fill:#c32b34"><tspan x="245" dy="0">Corruzione del</tspan><tspan x="245" dy="1.25em">file system</tspan></text>
-  <text x="720" y="925" class="label" style="fill:#bc5900"><tspan x="720" dy="0">Corruzione dei</tspan><tspan x="720" dy="1.25em">dati applicativi</tspan></text>
-  <text x="1195" y="938" class="label" style="fill:#16834a"><tspan x="1195" dy="0">Nessuna corruzione</tspan></text>
+  <g transform="translate(-475,920)">
+    <rect x="495" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+    <rect x="510" y="122" width="420" height="80" rx="14" fill="#19538f" />
+    <text x="720" y="170" class="head">NAS SMB / NFS</text>
+    <text class="label" x="605" y="260"><tspan x="605" dy="0">Nodo 1</tspan><tspan x="605" dy="1.25em">del cluster</tspan></text>
+    <text class="label" x="835" y="260"><tspan x="835" dy="0">Nodo 2</tspan><tspan x="835" dy="1.25em">del cluster</tspan></text>
+    <use href="#server" x="547" y="330" />
+    <use href="#server" x="777" y="330" />
+    <path d="M605 470v70h230v-70" class="wire" />
+    <path d="M720 540v65" class="wire" />
+    <rect x="605" y="620" width="230" height="100" rx="10" fill="#134d86" stroke="#082d60" stroke-width="3" />
+    <path d="M625 640h28v60h-28z" fill="#77b8ef" />
+    <path d="M672 640h28v60h-28z" fill="#77b8ef" />
+    <path d="M719 640h28v60h-28z" fill="#77b8ef" />
+    <path d="M766 640h28v60h-28z" fill="#77b8ef" />
+    <text x="720" y="780" class="label"><tspan x="720" dy="0">Storage di file condiviso</tspan></text>
+    <rect x="510" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+    <text x="720" y="875" class="label"><tspan x="720" dy="0">2 nodi attivi</tspan></text>
+    <text x="720" y="925" class="label" style="fill:#bc5900"><tspan x="720" dy="0">Corruzione dei</tspan><tspan x="720" dy="1.25em">dati applicativi</tspan></text>
+  </g>
+  <g transform="translate(-950,1840)">
+    <rect x="970" y="110" width="450" height="900" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+    <rect x="985" y="122" width="420" height="80" rx="14" fill="#19538f" />
+    <text x="1195" y="170" class="head">SafeKit</text>
+    <text class="label" x="1080" y="260"><tspan x="1080" dy="0">Nodo 1</tspan><tspan x="1080" dy="1.25em">del cluster</tspan></text>
+    <text class="label" x="1310" y="260"><tspan x="1310" dy="0">Nodo 2</tspan><tspan x="1310" dy="1.25em">del cluster</tspan></text>
+    <use href="#server" x="1022" y="330" />
+    <use href="#server" x="1252" y="330" />
+    <path d="M1080 470v135" class="wire" />
+    <path d="M1310 470v135" class="wire" />
+    <use href="#disk" x="1030" y="605" />
+    <use href="#disk" x="1260" y="605" />
+    <path d="M1140 665h105" class="wire" marker-end="url(#arrow)" />
+    <text x="1195" y="545" class="detail"><tspan x="1195" dy="0">Replica</tspan><tspan x="1195" dy="1.25em">in tempo reale</tspan></text>
+    <text x="1080" y="780" class="detail"><tspan x="1080" dy="0">Disco locale 1</tspan></text>
+    <text x="1310" y="780" class="detail"><tspan x="1310" dy="0">Disco locale 2</tspan></text>
+    <rect x="985" y="835" width="420" height="155" rx="15" fill="#e1effb" />
+    <text x="1195" y="875" class="label"><tspan x="1195" dy="0">2 nodi attivi</tspan></text>
+    <text x="1195" y="938" class="label" style="fill:#16834a"><tspan x="1195" dy="0">Nessuna corruzione</tspan></text>
+  </g>
 </svg>

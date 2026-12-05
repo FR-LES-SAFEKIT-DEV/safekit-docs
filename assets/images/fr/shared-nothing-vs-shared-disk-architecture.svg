@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="960" viewBox="116 0 820 960" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1022" viewBox="246 0 560 1022" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
   <title id="title">Architecture sans partage ou à disque partagé</title>
   <desc id="description">Comparaison de deux architectures haute disponibilité. SafeKit utilise un réseau standard et une réplication synchrone entre les stockages locaux du serveur actif et du serveur de secours, sans stockage partagé. Un cluster à disque partagé relie les deux serveurs à un stockage externe contenant les données applicatives. Dans les deux exemples, le basculement redémarre l’application sur l’autre serveur.</desc>
   <defs>
@@ -25,10 +25,12 @@
       <path d="M1 24c0 5 12 8 28 8s28-3 28-8" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect x="116" width="820" height="960" fill="#fff" />
-  <text class="title" style="font-size:32px" x="526" y="56" text-anchor="middle">Architecture sans partage ou à disque partagé</text>
-  <rect x="136" y="90" width="780" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <rect x="136" y="505" width="780" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
+  <rect x="246" width="560" height="1022" fill="#fff" />
+  <text class="title" style="font-size:28px" x="526" y="40" text-anchor="middle">Architecture sans partage</text>
+<text class="title" style="font-size:28px" x="526" y="78" text-anchor="middle">ou à disque partagé</text>
+  <g transform="translate(0,34)">
+  <rect x="266" y="90" width="520" height="395" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+  <rect x="266" y="505" width="520" height="385" rx="15" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
   <text class="heading" x="526" y="132" text-anchor="middle">Sans partage SafeKit</text>
   <text class="heading" x="526" y="547" text-anchor="middle">Disque partagé</text>
   <g transform="translate(0,46)">
@@ -56,5 +58,7 @@
   </g>
   <text class="detail" x="526" y="830" text-anchor="middle">Stockage externe partagé</text>
   <text class="detail" x="526" y="862" text-anchor="middle">Données applicatives sur le disque partagé</text>
-  <text class="label" x="526" y="936" text-anchor="middle">Basculement automatique : redémarrage sur l’autre serveur</text>
+  <text class="label" x="526" y="936" text-anchor="middle">Basculement automatique :</text>
+  <text class="label" x="526" y="964" text-anchor="middle">redémarrage sur l’autre serveur</text>
+  </g>
 </svg>
