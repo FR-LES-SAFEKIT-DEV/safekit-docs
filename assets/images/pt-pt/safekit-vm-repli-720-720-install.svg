@@ -8,7 +8,7 @@
     <marker id="as-b" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
   </defs>
   <rect width="720" height="775" fill="#fff"/>
-  <rect width="720" height="55" fill="#1d3f73"/>
+  <path d="M0 55V14A14 14 0 0 1 14 0H706A14 14 0 0 1 720 14V55Z" fill="#1d3f73"/>
   <g transform="translate(198,28)" fill="none" stroke="#fff"><circle r="9" stroke-width="6"/><circle r="15" stroke-width="7" stroke-dasharray="6.9 5.9"/></g>
   <text x="374" y="37" text-anchor="middle" style="font-size:26.0px;font-weight:700;fill:#fff">Guia de instalação</text>
   <g transform="translate(0,55)">
