@@ -8,8 +8,21 @@
 {{- if not $img -}}
 <img src="{{ $dest | safeURL }}" alt="{{ .Text }}" loading="lazy" decoding="async">
 {{- else if or (eq $img.MediaType.Type "image/svg+xml") (eq $img.MediaType.Type "image/gif") -}}
-{{- /* SVG/GIF: serve as-is, Hugo's raster resize doesn't apply (or breaks animation) */ -}}
-<img src="{{ $img.RelPermalink }}" alt="{{ .Text }}" loading="lazy" decoding="async">
+{{- /* SVG/GIF: serve as-is, Hugo's raster resize doesn't apply (or breaks animation).
+       width/height reserve the space (no layout shift); the first image of the page
+       is the likely LCP element, so it is not lazy-loaded. */ -}}
+{{- $w := 0 -}}
+{{- $h := 0 -}}
+{{- if eq $img.MediaType.Type "image/svg+xml" -}}
+  {{- with findRESubmatch `viewBox="[-\d.]+[ ,]+[-\d.]+[ ,]+([\d.]+)[ ,]+([\d.]+)"` $img.Content 1 -}}
+    {{- $w = int (float (index (index . 0) 1)) -}}
+    {{- $h = int (float (index (index . 0) 2)) -}}
+  {{- end -}}
+{{- else if reflect.IsImageResource $img -}}
+  {{- $w = $img.Width -}}
+  {{- $h = $img.Height -}}
+{{- end -}}
+<img src="{{ $img.RelPermalink }}"{{ if and $w $h }} width="{{ $w }}" height="{{ $h }}"{{ end }} alt="{{ .Text }}"{{ if eq .Ordinal 0 }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
 {{- else -}}
   {{- $quality := 82 -}}
   {{- $fallbackWidth := 900 -}}
