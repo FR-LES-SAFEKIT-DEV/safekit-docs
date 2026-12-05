@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="910" viewBox="0 0 1100 910" role="img" aria-labelledby="title description" lang="es" xml:lang="es">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1340" viewBox="0 0 560 1340" role="img" aria-labelledby="title description" lang="es" xml:lang="es">
   <title id="title">Replicación de archivos vs. de discos</title>
   <desc id="description">Comparación de la replicación de archivos a nivel de byte con SafeKit y la replicación de discos a nivel de bloque. SafeKit replica los bytes modificados en los directorios seleccionados sin mover los datos. La replicación de discos copia los bloques modificados, incluidos los metadatos del sistema de archivos, y requiere un volumen replicado. La replicación síncrona evita la pérdida de datos durante la conmutación.</desc>
   <defs>
@@ -44,70 +44,61 @@
     </marker>
   </defs>
 
-  <rect width="1100" height="910" fill="#fff" />
-  <text class="title" x="550" y="63" text-anchor="middle">Replicación de archivos vs. de discos</text>
-
-  <rect x="20" y="100" width="1060" height="340" rx="16" fill="#f8fcf9" stroke="#22a35a" stroke-width="3" />
-  <text class="section" x="43" y="153">Replicación de archivos</text>
-  <text class="section" x="43" y="188">a nivel de byte</text>
-  <text class="product" x="43" y="229">SafeKit</text>
-
-  <use href="#server" x="285" y="178" />
-  <use href="#server" x="680" y="178" />
-  <use href="#file" x="310" y="302" />
-  <use href="#file" x="705" y="302" />
-  <rect x="317" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="330" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="343" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="712" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="725" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="738" y="333" width="10" height="10" rx="2" fill="#22a35a" />
-  <text class="label" x="334" y="404" text-anchor="middle">Servidor A</text>
-  <text class="label" x="729" y="404" text-anchor="middle">Servidor B</text>
-  <text class="arrow-label green" x="532" y="200" text-anchor="middle">Bytes modificados</text>
-  <text class="arrow-label green" x="532" y="229" text-anchor="middle">en los archivos</text>
-  <path d="M405 263H657" fill="none" stroke="#20a05a" stroke-width="9" marker-end="url(#green-arrow)" />
-  <rect x="511" y="285" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="527" y="285" width="10" height="10" rx="2" fill="#22a35a" />
-  <rect x="543" y="285" width="10" height="10" rx="2" fill="#22a35a" />
-
-  <path d="M816 139v261" stroke="#c7d9e8" stroke-width="2" />
-  <use href="#folder" x="906" y="173" />
-  <text class="detail" x="946" y="267" text-anchor="middle">Seleccionar directorios</text>
-  <text class="detail" x="946" y="295" text-anchor="middle">para replicar</text>
-  <text class="detail" x="946" y="337" text-anchor="middle">Conservar datos en su lugar</text>
-
-  <rect x="20" y="460" width="1060" height="340" rx="16" fill="#fffaf6" stroke="#f17420" stroke-width="3" />
-  <text class="section" x="43" y="513">Replicación de discos</text>
-  <text class="section" x="43" y="548">a nivel de bloque</text>
-
-  <use href="#server" x="285" y="515" />
-  <use href="#server" x="680" y="515" />
-  <use href="#disk" x="292" y="638" />
-  <use href="#disk" x="687" y="638" />
-  <text class="label" x="334" y="768" text-anchor="middle">Servidor A</text>
-  <text class="label" x="729" y="768" text-anchor="middle">Servidor B</text>
-  <text class="arrow-label orange" x="532" y="539" text-anchor="middle">Bloques modificados + metadatos</text>
-  <text class="arrow-label orange" x="532" y="568" text-anchor="middle">del sistema de archivos</text>
-  <path d="M405 602H657" fill="none" stroke="#f17420" stroke-width="9" marker-end="url(#orange-arrow)" />
-  <rect x="511" y="625" width="10" height="10" rx="2" fill="#f17420" />
-  <rect x="527" y="625" width="10" height="10" rx="2" fill="#f17420" />
-  <rect x="543" y="625" width="10" height="10" rx="2" fill="#8050b5" />
-  <rect x="300" y="666" width="10" height="10" rx="2" fill="#f17420" />
-  <rect x="354" y="688" width="10" height="10" rx="2" fill="#8050b5" />
-  <rect x="329" y="710" width="10" height="10" rx="2" fill="#f17420" />
-  <rect x="695" y="666" width="10" height="10" rx="2" fill="#f17420" />
-  <rect x="749" y="688" width="10" height="10" rx="2" fill="#8050b5" />
-  <rect x="724" y="710" width="10" height="10" rx="2" fill="#f17420" />
-
-  <path d="M816 499v261" stroke="#c7d9e8" stroke-width="2" />
-  <use href="#disk" x="904" y="515" />
-  <text class="detail" x="946" y="648" text-anchor="middle">Usar un volumen</text>
-  <text class="detail" x="946" y="676" text-anchor="middle">replicado</text>
-  <text class="detail" x="946" y="719" text-anchor="middle">Reconfigurar</text>
-  <text class="detail" x="946" y="747" text-anchor="middle">la aplicación</text>
-
-  <path d="M169 838l22-8 22 8v17c0 15-9 24-22 30-13-6-22-15-22-30z" fill="#1b65ad" />
-  <path d="M181 855l7 7 14-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="label" x="232" y="862">Replicación síncrona: sin pérdida de datos al conmutar</text>
-</svg>
+  <rect width="560" height="1340" fill="#fff"/>
+  <text class="title" x="280" y="55" text-anchor="middle" style="font-size:27px">Replicación de archivos vs. de discos</text>
+  <rect x="20" y="90" width="520" height="530" rx="16" fill="#f8fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="section" x="280" y="135" text-anchor="middle" style="font-size:22px">Replicación de archivos</text>
+  <text class="section" x="280" y="170" text-anchor="middle" style="font-size:22px">a nivel de byte</text>
+  <text class="product" x="280" y="208" text-anchor="middle" style="font-size:22px">SafeKit</text>
+  <use href="#server" x="60" y="230"/>
+  <use href="#file" x="85" y="354"/>
+  <rect x="92" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="105" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="118" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <use href="#server" x="402" y="230"/>
+  <use href="#file" x="427" y="354"/>
+  <rect x="434" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="447" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="460" y="385" width="10" height="10" rx="2" fill="#22a35a"/>
+  <text class="label" x="109" y="456" text-anchor="middle" style="font-size:22px">Servidor A</text>
+  <text class="label" x="451" y="456" text-anchor="middle" style="font-size:22px">Servidor B</text>
+  <text class="arrow-label green" x="281" y="252" text-anchor="middle" style="font-size:19px">Bytes modificados</text>
+  <text class="arrow-label green" x="281" y="281" text-anchor="middle" style="font-size:19px">en los archivos</text>
+  <path d="M172 315H392" fill="none" stroke="#20a05a" stroke-width="9" marker-end="url(#green-arrow)"/>
+  <rect x="260" y="337" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="276" y="337" width="10" height="10" rx="2" fill="#22a35a"/>
+  <rect x="292" y="337" width="10" height="10" rx="2" fill="#22a35a"/>
+  <path d="M60 485H500" stroke="#c7d9e8" stroke-width="2"/>
+  <text class="detail" x="280" y="520" text-anchor="middle" style="font-size:18px">Seleccionar directorios</text>
+  <text class="detail" x="280" y="548" text-anchor="middle" style="font-size:18px">para replicar</text>
+  <text class="detail" x="280" y="588" text-anchor="middle" style="font-size:18px">Conservar datos en su lugar</text>
+  <rect x="20" y="640" width="520" height="550" rx="16" fill="#fffaf6" stroke="#f17420" stroke-width="3"/>
+  <text class="section" x="280" y="685" text-anchor="middle" style="font-size:22px">Replicación de discos</text>
+  <text class="section" x="280" y="720" text-anchor="middle" style="font-size:22px">a nivel de bloque</text>
+  <use href="#server" x="60" y="750"/>
+  <use href="#disk" x="67" y="873"/>
+  <rect x="75" y="901" width="10" height="10" rx="2" fill="#f17420"/>
+  <rect x="129" y="923" width="10" height="10" rx="2" fill="#8050b5"/>
+  <rect x="104" y="945" width="10" height="10" rx="2" fill="#f17420"/>
+  <use href="#server" x="402" y="750"/>
+  <use href="#disk" x="409" y="873"/>
+  <rect x="417" y="901" width="10" height="10" rx="2" fill="#f17420"/>
+  <rect x="471" y="923" width="10" height="10" rx="2" fill="#8050b5"/>
+  <rect x="446" y="945" width="10" height="10" rx="2" fill="#f17420"/>
+  <text class="label" x="109" y="986" text-anchor="middle" style="font-size:22px">Servidor A</text>
+  <text class="label" x="451" y="986" text-anchor="middle" style="font-size:22px">Servidor B</text>
+  <text class="arrow-label orange" x="281" y="772" text-anchor="middle" style="font-size:13px">Bloques modificados + metadatos</text>
+  <text class="arrow-label orange" x="281" y="801" text-anchor="middle" style="font-size:19px">del sistema de archivos</text>
+  <path d="M172 835H392" fill="none" stroke="#f17420" stroke-width="9" marker-end="url(#orange-arrow)"/>
+  <rect x="260" y="857" width="10" height="10" rx="2" fill="#f17420"/>
+  <rect x="276" y="857" width="10" height="10" rx="2" fill="#f17420"/>
+  <rect x="292" y="857" width="10" height="10" rx="2" fill="#8050b5"/>
+  <path d="M60 1015H500" stroke="#c7d9e8" stroke-width="2"/>
+  <text class="detail" x="280" y="1060" text-anchor="middle" style="font-size:18px">Usar un volumen</text>
+  <text class="detail" x="280" y="1088" text-anchor="middle" style="font-size:18px">replicado</text>
+  <text class="detail" x="280" y="1128" text-anchor="middle" style="font-size:18px">Reconfigurar</text>
+  <text class="detail" x="280" y="1156" text-anchor="middle" style="font-size:18px">la aplicación</text>
+  <g transform="translate(89,370)"><path d="M169 838l22-8 22 8v17c0 15-9 24-22 30-13-6-22-15-22-30z" fill="#1b65ad"/><path d="M181 855l7 7 14-16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="label" x="280" y="1280" text-anchor="middle" style="font-size:22px">Replicación síncrona:</text>
+  <text class="label" x="280" y="1310" text-anchor="middle" style="font-size:22px">sin pérdida de datos al conmutar</text>
+  </svg>
