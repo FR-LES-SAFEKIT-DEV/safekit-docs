@@ -65,7 +65,9 @@
   <use href="#clients" x="274" y="512" width="180" height="56" />
   <text x="491" y="548" text-anchor="middle" class="label">クライアント</text>
   <path d="M364 570V590H150V614M364 590V614M364 590H578V614" class="wire" />
-  <path d="M150 602V614M364 602V614M578 602V614" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M150 602V614" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M364 602V614" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M578 602V614" class="wire" marker-end="url(#blue-arrow)" />
 
   <rect x="98" y="616" width="104" height="34" rx="17" fill="#079353" />
   <rect x="312" y="616" width="104" height="34" rx="17" fill="#079353" />

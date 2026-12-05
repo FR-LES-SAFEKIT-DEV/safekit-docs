@@ -53,7 +53,8 @@
 
   <text x="256" y="261" text-anchor="middle" class="label">Equilíbrio de carga por software</text>
   <path d="M256 273V286H110V304M256 286H402V304" class="wire" />
-  <path d="M110 294V304M402 294V304" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M110 294V304" class="wire" marker-end="url(#blue-arrow)" />
+  <path d="M402 294V304" class="wire" marker-end="url(#blue-arrow)" />
 
   <rect x="64" y="308" width="92" height="34" rx="17" fill="#079353" />
   <rect x="356" y="308" width="92" height="34" rx="17" fill="#079353" />

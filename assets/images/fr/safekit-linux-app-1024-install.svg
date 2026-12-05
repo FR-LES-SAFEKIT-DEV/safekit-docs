@@ -77,4 +77,4 @@
 
   <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
   <text x="256" y="708" text-anchor="middle" class="label">2 serveurs · Sans stockage partagé</text>
-</g><rect width="512" height="50" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">Guide d’installation</text></svg>
+</g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">Guide d’installation</text></svg>

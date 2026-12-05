@@ -77,4 +77,4 @@
 
   <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
   <text x="256" y="697" text-anchor="middle" class="label" style="font-size:15px"><tspan x="256" dy="0">IP virtual pelo balanceador da nuvem</tspan><tspan x="256" dy="1.25em">2 servidores · Sem armazenamento compartilhado</tspan></text>
-</g></g><rect width="512" height="50" fill="#19538f" /><text x="256" y="33" text-anchor="middle" fill="#fff" style="font-size:22px"><tspan x="256" dy="0">Guia de instalação</tspan></text></svg>
+</g></g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" fill="#fff" style="font-size:22px"><tspan x="256" dy="0">Guia de instalação</tspan></text></svg>
