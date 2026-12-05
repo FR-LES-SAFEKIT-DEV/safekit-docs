@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="2000" viewBox="0 0 500 2000" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="1490" viewBox="0 0 500 1490" role="img" aria-labelledby="title description" lang="ja" xml:lang="ja">
   <title id="title">ハートビート、フェイルオーバー、クォーラム SafeKitクラスターの場合</title>
   <desc id="description">SafeKit mirrorクラスターの3つの例です。ハートビートを交換する通常動作、プライマリサーバーの障害後のフェイルオーバー、スプリットブレインチェッカーを使うネットワーク分断です。分断の例では、ウィットネスに到達できるノードがALONE状態で稼働し、もう一方はWAIT状態になります。両方とも到達できない場合は両方が待機します。全ハートビートを失ったときにウィットネスを確認し、クォーラムディスクや第3のクォーラムサーバーは不要です。</desc>
   <defs>
@@ -47,7 +47,7 @@
       <path d="M14 32h82M55 15v34M14 32l8-6m-8 6 8 6m74-6-8-6m8 6-8 6M55 15l-6 7m6-7 6 7m-6 27-6-7m6 7 6-7" fill="none" stroke="#2462a2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </defs>
-  <rect width="500" height="2000" fill="#fff" />
+  <rect width="500" height="1490" fill="#fff" />
   <text class="title" style="font-size:28px" x="250" y="55" text-anchor="middle">ハートビート、フェイルオーバー、クォーラム</text>
   <text class="title" style="font-size:28px" x="250" y="95" text-anchor="middle">SafeKitクラスターの場合</text>
   <g transform="translate(45,-25)">
@@ -68,26 +68,7 @@
     <text class="detail" x="99" y="589" text-anchor="middle">アプリケーション</text>
     <text class="detail" x="99" y="615" text-anchor="middle">がここで稼働</text>
   </g>
-  <g transform="translate(-350,485)">
-    <rect x="415" y="165" width="370" height="490" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
-    <text class="heading" x="600" y="213" text-anchor="middle">サーバー障害</text>
-    <path d="M437 252h326" stroke="#c7ddea" stroke-width="2" />
-    <use href="#server-offline" x="453" y="338" />
-    <use href="#server" x="664" y="338" />
-    <use href="#failed" x="515" y="431" />
-    <use href="#active" x="726" y="431" />
-    <text class="detail" x="600" y="362" text-anchor="middle">切り替え</text>
-    <path d="M548 397h100m0 0-11-8m11 8-11 8" fill="none" stroke="#2088b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-    <text class="label" x="494" y="485" text-anchor="middle">ノード1</text>
-    <text class="label" x="705" y="485" text-anchor="middle">ノード2</text>
-    <rect x="434" y="501" width="120" height="34" rx="17" fill="#778a9c" />
-    <rect x="645" y="501" width="120" height="34" rx="17" fill="#21a05a" />
-    <text class="badge" x="494" y="524" text-anchor="middle">停止</text>
-    <text class="badge" x="705" y="524" text-anchor="middle">プライマリ</text>
-    <text class="detail" x="705" y="589" text-anchor="middle">アプリケーション</text>
-    <text class="detail" x="705" y="615" text-anchor="middle">がここで稼働</text>
-  </g>
-  <g transform="translate(-745,995)">
+  <g transform="translate(-745,485)">
     <rect x="810" y="165" width="370" height="700" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
     <text class="heading" x="995" y="205" text-anchor="middle">ネットワーク分断</text>
     <text class="subheading" x="995" y="232" text-anchor="middle">（スプリットブレインチェッカー）</text>
@@ -113,7 +94,7 @@
     <text class="detail" x="995" y="788" text-anchor="middle">（ルーター）</text>
     <text class="subheading" x="995" y="831" text-anchor="middle">両方到達不可：WAIT / WAIT</text>
   </g>
-  <rect x="20" y="1884" width="460" height="90" rx="14" fill="#eaf3fb" />
-  <text class="note" style="font-size:21px" x="250" y="1921" text-anchor="middle">クォーラムディスクや第3のクォーラムサーバーは不要</text>
-  <text class="detail" style="font-size:17px" x="250" y="1951" text-anchor="middle">全ハートビート喪失時にウィットネスを確認</text>
+  <rect x="20" y="1374" width="460" height="90" rx="14" fill="#eaf3fb" />
+  <text class="note" style="font-size:17px" x="250" y="1411" text-anchor="middle">クォーラムディスクや第3のクォーラムサーバーは不要</text>
+  <text class="detail" style="font-size:17px" x="250" y="1441" text-anchor="middle">全ハートビート喪失時にウィットネスを確認</text>
 </svg>

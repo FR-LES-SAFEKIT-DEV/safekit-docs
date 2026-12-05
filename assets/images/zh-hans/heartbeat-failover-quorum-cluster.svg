@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="2000" viewBox="0 0 500 2000" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="1490" viewBox="0 0 500 1490" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
   <title id="title">心跳、故障转移与仲裁 在 SafeKit 集群中</title>
   <desc id="description">SafeKit mirror集群的三个示例：通过心跳正常运行；主服务器故障后进行故障转移；使用脑裂检测器处理网络隔离。在隔离示例中，能访问见证地址的节点以ALONE状态运行，另一节点处于WAIT状态。若两个节点都无法访问见证地址，双方均等待。所有心跳丢失时才检查见证地址；无需仲裁磁盘或第三台仲裁服务器。</desc>
   <defs>
@@ -47,7 +47,7 @@
       <path d="M14 32h82M55 15v34M14 32l8-6m-8 6 8 6m74-6-8-6m8 6-8 6M55 15l-6 7m6-7 6 7m-6 27-6-7m6 7 6-7" fill="none" stroke="#2462a2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </defs>
-  <rect width="500" height="2000" fill="#fff" />
+  <rect width="500" height="1490" fill="#fff" />
   <text class="title" style="font-size:28px" x="250" y="55" text-anchor="middle">心跳、故障转移与仲裁</text>
   <text class="title" style="font-size:28px" x="250" y="95" text-anchor="middle">在 SafeKit 集群中</text>
   <g transform="translate(45,-25)">
@@ -68,26 +68,7 @@
     <text class="detail" x="99" y="589" text-anchor="middle">应用程序</text>
     <text class="detail" x="99" y="615" text-anchor="middle">在此运行</text>
   </g>
-  <g transform="translate(-350,485)">
-    <rect x="415" y="165" width="370" height="490" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
-    <text class="heading" x="600" y="213" text-anchor="middle">服务器故障</text>
-    <path d="M437 252h326" stroke="#c7ddea" stroke-width="2" />
-    <use href="#server-offline" x="453" y="338" />
-    <use href="#server" x="664" y="338" />
-    <use href="#failed" x="515" y="431" />
-    <use href="#active" x="726" y="431" />
-    <text class="detail" x="600" y="362" text-anchor="middle">故障转移</text>
-    <path d="M548 397h100m0 0-11-8m11 8-11 8" fill="none" stroke="#2088b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-    <text class="label" x="494" y="485" text-anchor="middle">节点 1</text>
-    <text class="label" x="705" y="485" text-anchor="middle">节点 2</text>
-    <rect x="434" y="501" width="120" height="34" rx="17" fill="#778a9c" />
-    <rect x="645" y="501" width="120" height="34" rx="17" fill="#21a05a" />
-    <text class="badge" x="494" y="524" text-anchor="middle">离线</text>
-    <text class="badge" x="705" y="524" text-anchor="middle">主节点</text>
-    <text class="detail" x="705" y="589" text-anchor="middle">应用程序</text>
-    <text class="detail" x="705" y="615" text-anchor="middle">在此运行</text>
-  </g>
-  <g transform="translate(-745,995)">
+  <g transform="translate(-745,485)">
     <rect x="810" y="165" width="370" height="700" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
     <text class="heading" x="995" y="205" text-anchor="middle">网络隔离</text>
     <text class="subheading" x="995" y="232" text-anchor="middle">（脑裂检测器）</text>
@@ -113,7 +94,7 @@
     <text class="detail" x="995" y="788" text-anchor="middle">（路由器）</text>
     <text class="subheading" x="995" y="831" text-anchor="middle">均无法访问见证地址：WAIT / WAIT</text>
   </g>
-  <rect x="20" y="1884" width="460" height="90" rx="14" fill="#eaf3fb" />
-  <text class="note" style="font-size:21px" x="250" y="1921" text-anchor="middle">无需仲裁磁盘或第三台仲裁服务器</text>
-  <text class="detail" style="font-size:17px" x="250" y="1951" text-anchor="middle">所有心跳丢失时检查见证地址</text>
+  <rect x="20" y="1374" width="460" height="90" rx="14" fill="#eaf3fb" />
+  <text class="note" style="font-size:21px" x="250" y="1411" text-anchor="middle">无需仲裁磁盘或第三台仲裁服务器</text>
+  <text class="detail" style="font-size:17px" x="250" y="1441" text-anchor="middle">所有心跳丢失时检查见证地址</text>
 </svg>
