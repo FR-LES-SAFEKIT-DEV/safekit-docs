@@ -35,7 +35,7 @@
       <text class="item" x="90" y="39" text-anchor="middle">1</text>
       <text class="item" x="90" y="86" text-anchor="middle">2</text>
     </g>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="6.5" markerHeight="6.5" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
       <path d="M0 0L10 5 0 10z" fill="#1b5b9e" />
     </marker>
     <g id="failure"><circle r="30" fill="#e33139" /><path d="M6-23l-18 25h12l-7 22L15-6H3z" fill="#fff" /></g>
@@ -50,7 +50,9 @@
   <use href="#server" x="870" y="115" />
   <use href="#success" x="1020" y="245" />
   <path d="M555 191h270" stroke="#1b5b9e" stroke-width="4" marker-end="url(#arrow)" />
-  <text class="label" x="690" y="172" text-anchor="middle">RTO</text>
+  <circle cx="690" cy="191" r="22" fill="#fff" stroke="#1b5b9e" stroke-width="4" />
+  <path d="M690 177v14l9 6" fill="none" stroke="#1b5b9e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text class="label" x="690" y="152" text-anchor="middle">RTO</text>
   <path d="M25 310h1150M25 635h1150" stroke="#9bb9d3" stroke-width="2" />
   <text class="heading" x="45" y="410">RPO = 0</text>
   <text class="label" x="45" y="455">无数据丢失</text>
