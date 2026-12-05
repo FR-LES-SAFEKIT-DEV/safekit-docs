@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="780" viewBox="0 0 1000 780" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1525" viewBox="0 0 510 1525" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
   <title id="title">Microsoft NLB and the SafeKit alternative</title>
   <desc id="description">Comparison of network requirements. Microsoft NLB uses unicast or multicast modes and may require switch or router configuration depending on the mode. SafeKit software load balancing uses a virtual IP on the same Layer 2 network and IP subnet and does not require special switch or router configuration.</desc>
   <defs>
@@ -20,31 +20,36 @@
       <circle cx="64" cy="81" r="4" fill="#20a05a"/>
     </g>
   </defs>
-  <rect width="1000" height="780" fill="#fff"/>
-  <text class="title" x="500" y="55" text-anchor="middle">Microsoft NLB and the SafeKit alternative</text>
-  <rect x="20" y="90" width="470" height="655" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3"/>
-  <rect x="510" y="90" width="470" height="655" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
-  <text class="heading" x="255" y="140" text-anchor="middle">Microsoft NLB</text>
-  <text class="heading" x="745" y="140" text-anchor="middle">SafeKit</text>
-  <rect x="176" y="184" width="158" height="46" rx="7" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
-  <text class="detail" x="255" y="214" text-anchor="middle">Network switch</text>
-  <path d="M255 230v30M255 260l-134 50M255 260v50M255 260l134 50" fill="none" stroke="#368de0" stroke-width="3"/>
-  <use href="#server" x="81" y="312"/>
-  <use href="#server" x="215" y="312"/>
-  <use href="#server" x="349" y="312"/>
-  <text class="detail" x="255" y="457" text-anchor="middle">Depending on the mode:</text>
-  <text class="label" x="55" y="505">Unicast: shared MAC</text>
-  <text class="label" x="55" y="554">Multicast: static ARP / MAC</text>
-  <text class="label" x="55" y="603">IGMP: switch support</text>
-  <text class="detail" x="255" y="679" text-anchor="middle">Special network setup required</text>
-  <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3"/>
-  <text class="label white" x="745" y="214" text-anchor="middle">Virtual IP</text>
-  <path d="M745 230v30M745 260l-134 50M745 260v50M745 260l134 50" fill="none" stroke="#368de0" stroke-width="3"/>
-  <use href="#server" x="571" y="312"/>
-  <use href="#server" x="705" y="312"/>
-  <use href="#server" x="839" y="312"/>
-  <text class="label" x="745" y="465" text-anchor="middle">Same Layer 2 network</text>
-  <text class="label" x="745" y="497" text-anchor="middle">and IP subnet</text>
-  <text class="detail green" x="745" y="601" text-anchor="middle">No special switch or router setup</text>
-  <text class="detail" x="745" y="679" text-anchor="middle">Software load balancing</text>
+  <rect width="510" height="1525" fill="#fff"/>
+  <text class="title" x="255" text-anchor="middle" y="45" style="font-size:34px">Microsoft NLB and the</text>
+<text class="title" x="255" text-anchor="middle" y="88" style="font-size:34px">SafeKit alternative</text>
+  <g transform="translate(0,50)">
+    <rect x="20" y="90" width="470" height="655" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3"/>
+    <text class="heading" x="255" y="140" text-anchor="middle" style="font-size:30px">Microsoft NLB</text>
+    <rect x="176" y="184" width="158" height="46" rx="7" fill="#eaf3fc" stroke="#2462a2" stroke-width="3"/>
+    <text class="detail" x="255" y="214" text-anchor="middle" style="font-size:20px">Network switch</text>
+    <path d="M255 230v30M255 260l-134 50M255 260v50M255 260l134 50" fill="none" stroke="#368de0" stroke-width="3"/>
+    <use href="#server" x="81" y="312"/>
+    <use href="#server" x="215" y="312"/>
+    <use href="#server" x="349" y="312"/>
+    <text class="detail" x="255" y="457" text-anchor="middle" style="font-size:20px">Depending on the mode:</text>
+    <text class="label" x="55" y="505" style="font-size:21px">Unicast: shared MAC</text>
+    <text class="label" x="55" y="554" style="font-size:21px">Multicast: static ARP / MAC</text>
+    <text class="label" x="55" y="603" style="font-size:21px">IGMP: switch support</text>
+    <text class="detail" x="255" y="679" text-anchor="middle" style="font-size:20px">Special network setup required</text>
+  </g>
+  <g transform="translate(-490,745)">
+    <rect x="510" y="90" width="470" height="655" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+    <text class="heading" x="745" y="140" text-anchor="middle" style="font-size:30px">SafeKit</text>
+    <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3"/>
+    <text class="label white" x="745" y="214" text-anchor="middle" style="font-size:21px">Virtual IP</text>
+    <path d="M745 230v30M745 260l-134 50M745 260v50M745 260l134 50" fill="none" stroke="#368de0" stroke-width="3"/>
+    <use href="#server" x="571" y="312"/>
+    <use href="#server" x="705" y="312"/>
+    <use href="#server" x="839" y="312"/>
+    <text class="label" x="745" y="465" text-anchor="middle" style="font-size:21px">Same Layer 2 network</text>
+    <text class="label" x="745" y="497" text-anchor="middle" style="font-size:21px">and IP subnet</text>
+    <text class="detail green" x="745" y="601" text-anchor="middle" style="font-size:20px">No special switch or router setup</text>
+    <text class="detail" x="745" y="679" text-anchor="middle" style="font-size:20px">Software load balancing</text>
+  </g>
 </svg>
