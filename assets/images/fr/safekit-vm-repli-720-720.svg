@@ -46,7 +46,7 @@
   <rect x="518" y="422" width="44" height="32" rx="3" fill="none" stroke="#fff" stroke-width="3"/><rect x="533" y="428" width="14" height="8" fill="#fff"/><rect x="533" y="439" width="14" height="8" fill="#fff"/>
   <text x="360" y="386" text-anchor="middle" style="font-size:18.0px;font-weight:700;fill:#082d60">Réplication synchrone</text>
   <text x="360" y="407" text-anchor="middle" style="font-size:18.0px;font-weight:700;fill:#082d60">en temps réel</text>
-  <path d="M246 420H474" fill="none" stroke="#0876d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)" marker-start="url(#as-b)"/>
+  <path d="M262 420H458" fill="none" stroke="#0876d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)" marker-start="url(#as-b)"/>
   <text x="360" y="452" text-anchor="middle" style="font-size:17.0px;font-weight:400;fill:#5f6f86">zéro perte de données</text>
   <text x="180" y="536" text-anchor="middle" style="font-size:19.0px;font-weight:700;fill:#082d60">Serveur Hyper-V 1</text>
   <text x="540" y="536" text-anchor="middle" style="font-size:19.0px;font-weight:700;fill:#082d60">Serveur Hyper-V 2</text>
@@ -54,6 +54,6 @@
   <text x="360" y="566" text-anchor="middle" style="font-size:15.7px;font-weight:700;fill:#082d60">automatique des VM</text>
   <path d="M250 580Q360 612 470 580" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
   <path d="M470 598Q360 640 250 598" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
-  <text x="360" y="686" text-anchor="middle" style="font-size:18.0px;font-weight:400;fill:#5f6f86">Sans SAN · 2 serveurs seulement · Actif-actif</text>
+  <rect x="60" y="655" width="600" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2"/><text x="360" y="688" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#082d60">Sans SAN · 2 serveurs seulement · Actif-actif</text>
   </g>
 </svg>

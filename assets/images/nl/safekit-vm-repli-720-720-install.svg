@@ -57,6 +57,6 @@
   <text x="360" y="568" text-anchor="middle" style="font-size:17.0px;font-weight:700;fill:#082d60">VM-failover</text>
   <path d="M250 580Q360 612 470 580" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
   <path d="M470 598Q360 640 250 598" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
-  <text x="360" y="686" text-anchor="middle" style="font-size:18.0px;font-weight:400;fill:#5f6f86">Geen SAN · slechts 2 servers · Actief-actief</text>
+  <rect x="60" y="655" width="600" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2"/><text x="360" y="688" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#082d60">Geen SAN · slechts 2 servers · Actief-actief</text>
   </g>
 </svg>
