@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1525" viewBox="0 0 510 1525" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar">
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1435" viewBox="0 0 510 1435" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar">
   <title id="title">Microsoft NLB وبديل SafeKit</title>
   <desc id="description">يستخدم Microsoft NLB أوضاع unicast أو multicast التي قد تتطلب إعداد المبدّل أو الموجّه حسب الوضع. تستخدم موازنة SafeKit البرمجية عنوان IP افتراضيًا على نفس شبكة الطبقة الثانية وشبكة IP الفرعية دون إعداد خاص للمبدّل أو الموجّه.</desc>
   <defs>
@@ -21,7 +21,7 @@
       <circle cx="64" cy="81" r="4" fill="#20a05a" />
     </g>
   </defs>
-  <rect width="510" height="1525" fill="#fff"/>
+  <rect width="510" height="1435" fill="#fff"/>
   <text class="title" x="255" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" y="65" style="font-size:34px">Microsoft NLB وبديل SafeKit</text>
   <g transform="translate(0,50)">
     <rect x="20" y="90" width="470" height="655" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
@@ -36,10 +36,11 @@
     <text class="label" x="455" y="505" direction="rtl" unicode-bidi="plaintext" text-anchor="start" style="font-size:21px">Unicast: عنوان MAC مشترك</text>
     <text class="label" x="455" y="554" direction="rtl" unicode-bidi="plaintext" text-anchor="start" style="font-size:21px">Multicast: ARP / MAC ثابت</text>
     <text class="label" x="455" y="603" direction="rtl" unicode-bidi="plaintext" text-anchor="start" style="font-size:21px">IGMP: دعم المبدّل</text>
+    <rect x="26" y="647" width="458" height="46" rx="9" fill="#fff4e5" stroke="#e08a2c" stroke-width="2.5"/>
     <text class="detail" x="255" y="679" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:20px">يتطلب إعدادًا خاصًا للشبكة</text>
   </g>
   <g transform="translate(-490,745)">
-    <rect x="510" y="90" width="470" height="655" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+    <rect x="510" y="90" width="470" height="575" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
     <text class="heading" x="745" y="140" text-anchor="middle" style="font-size:30px">SafeKit</text>
     <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3" />
     <text class="label white" x="745" y="214" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:21px">IP افتراضي</text>
@@ -49,7 +50,8 @@
     <use href="#server" x="839" y="312" />
     <text class="label" x="745" y="465" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:21px">نفس شبكة الطبقة الثانية</text>
     <text class="label" x="745" y="497" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:21px">وشبكة IP الفرعية</text>
-    <text class="detail green" x="745" y="601" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:20px">دون إعداد خاص للمبدّل أو الموجّه</text>
-    <text class="detail" x="745" y="679" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:20px">موازنة حمل برمجية</text>
+    <rect x="516" y="588" width="458" height="46" rx="9" fill="#e6f5ec" stroke="#22a35a" stroke-width="2.5"/>
+    <text class="detail green" x="745" y="620" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:20px">دون إعداد خاص للمبدّل أو الموجّه</text>
+    <text class="detail" x="745" y="548" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" style="font-size:20px">موازنة حمل برمجية</text>
   </g>
 </svg>

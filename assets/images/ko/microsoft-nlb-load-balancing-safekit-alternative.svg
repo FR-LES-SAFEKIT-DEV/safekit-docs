@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1525" viewBox="0 0 510 1525" role="img" aria-labelledby="title description" lang="ko" xml:lang="ko">
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="1435" viewBox="0 0 510 1435" role="img" aria-labelledby="title description" lang="ko" xml:lang="ko">
   <title id="title">Microsoft NLB와 SafeKit 대안</title>
   <desc id="description">Microsoft NLB는 유니캐스트 또는 멀티캐스트 모드를 사용하며 모드에 따라 스위치나 라우터 설정이 필요할 수 있습니다. SafeKit 소프트웨어 부하 분산은 동일한 레이어 2 네트워크와 IP 서브넷의 가상 IP를 사용하며 스위치나 라우터의 특별한 설정이 필요하지 않습니다.</desc>
   <defs>
@@ -21,7 +21,7 @@
       <circle cx="64" cy="81" r="4" fill="#20a05a" />
     </g>
   </defs>
-  <rect width="510" height="1525" fill="#fff"/>
+  <rect width="510" height="1435" fill="#fff"/>
   <text class="title" x="255" text-anchor="middle" y="45" style="font-size:34px">Microsoft NLB</text>
 <text class="title" x="255" text-anchor="middle" y="88" style="font-size:34px">와 SafeKit 대안</text>
   <g transform="translate(0,50)">
@@ -37,10 +37,11 @@
     <text class="label" x="55" y="505" style="font-size:21px">유니캐스트: 공유 MAC</text>
     <text class="label" x="55" y="554" style="font-size:21px">멀티캐스트: 정적 ARP / MAC</text>
     <text class="label" x="55" y="603" style="font-size:21px">IGMP: 스위치 지원</text>
+    <rect x="26" y="647" width="458" height="46" rx="9" fill="#fff4e5" stroke="#e08a2c" stroke-width="2.5"/>
     <text class="detail" x="255" y="679" text-anchor="middle" style="font-size:20px">특별한 네트워크 설정 필요</text>
   </g>
   <g transform="translate(-490,745)">
-    <rect x="510" y="90" width="470" height="655" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
+    <rect x="510" y="90" width="470" height="575" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
     <text class="heading" x="745" y="140" text-anchor="middle" style="font-size:30px">SafeKit</text>
     <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3" />
     <text class="label white" x="745" y="214" text-anchor="middle" style="font-size:21px">가상 IP</text>
@@ -50,7 +51,8 @@
     <use href="#server" x="839" y="312" />
     <text class="label" x="745" y="465" text-anchor="middle" style="font-size:21px">동일한 레이어 2 네트워크</text>
     <text class="label" x="745" y="497" text-anchor="middle" style="font-size:21px">및 IP 서브넷</text>
-    <text class="detail green" x="745" y="601" text-anchor="middle" style="font-size:20px">스위치나 라우터의 특별한 설정 불필요</text>
-    <text class="detail" x="745" y="679" text-anchor="middle" style="font-size:20px">소프트웨어 부하 분산</text>
+    <rect x="516" y="588" width="458" height="46" rx="9" fill="#e6f5ec" stroke="#22a35a" stroke-width="2.5"/>
+    <text class="detail green" x="745" y="620" text-anchor="middle" style="font-size:20px">스위치나 라우터의 특별한 설정 불필요</text>
+    <text class="detail" x="745" y="548" text-anchor="middle" style="font-size:20px">소프트웨어 부하 분산</text>
   </g>
 </svg>
