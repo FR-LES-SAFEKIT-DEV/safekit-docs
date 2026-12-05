@@ -48,8 +48,8 @@
     </g>
   </defs>
   <rect width="500" height="1490" fill="#fff" />
-  <text class="title" style="font-size:28px" x="250" y="55" text-anchor="middle">ハートビート、フェイルオーバー、クォーラム</text>
-  <text class="title" style="font-size:28px" x="250" y="95" text-anchor="middle">SafeKitクラスターの場合</text>
+  <text class="title" style="font-size:23px" x="250" y="55" text-anchor="middle">ハートビート、フェイルオーバー、クォーラム</text>
+  <text class="title" style="font-size:23px" x="250" y="90" text-anchor="middle">SafeKitクラスターの場合</text>
   <g transform="translate(45,-25)">
     <rect x="20" y="165" width="370" height="490" rx="16" fill="#f8fbfe" stroke="#a9cce9" stroke-width="3" />
     <text class="heading" x="205" y="213" text-anchor="middle">通常</text>

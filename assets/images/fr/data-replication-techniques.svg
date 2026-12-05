@@ -45,7 +45,7 @@
     </g>
   </defs>
   <rect width="560" height="1476" fill="#fff"/>
-  <text class="title" style="font-size:32px" x="280" y="55" text-anchor="middle">Techniques de réplication des données</text>
+  <text class="title" style="font-size:27px" x="280" y="55" text-anchor="middle">Techniques de réplication des données</text>
   <rect x="20" y="90" width="520" height="393" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3"/>
   <text class="section blue" x="280" y="134" text-anchor="middle">Niveau base de données</text>
   <g transform="translate(-235,38)">
