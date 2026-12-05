@@ -55,5 +55,5 @@
   <text x="620" y="622" text-anchor="middle" style="font-size:25.0px;font-weight:700;fill:#082d60">サーバー 2</text>
   <text x="400" y="616" text-anchor="middle" style="font-size:21.0px;font-weight:700;fill:#082d60">自動フェイルオーバー</text>
   <path d="M270 632Q400 664 528 636" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
-  <text x="400" y="722" text-anchor="middle" style="font-size:20.0px;font-weight:400;fill:#5f6f86">共有ストレージ不要 · サーバー2台のみ</text>
+  <rect x="100" y="688" width="600" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2"/><text x="400" y="722" text-anchor="middle" style="font-size:20px;font-weight:700;fill:#082d60">共有ストレージ不要 · サーバー2台のみ</text>
 </svg>
