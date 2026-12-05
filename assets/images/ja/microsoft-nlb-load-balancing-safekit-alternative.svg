@@ -6,10 +6,10 @@
     <linearGradient id="sf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#115694" /><stop offset="1" stop-color="#082d60" /></linearGradient>
     <style>
       text { font-family: Arial, 'Yu Gothic', 'Noto Sans JP', sans-serif; fill: #102d54; }
-      .title { font-size: 31px; font-weight: 700; }
-      .heading { font-size: 30px; font-weight: 700; }
-      .label { font-size: 18px; font-weight: 700; }
-      .detail { font-size: 17px; font-weight: 700; }
+      .title { font-size:23px; font-weight: 700; }
+      .heading { font-size:22px; font-weight: 700; }
+      .label { font-size:14px; font-weight: 700; }
+      .detail { font-size:13px; font-weight: 700; }
       .green { fill: #16834a; }
       .white { fill: #fff; }
     </style>
@@ -22,37 +22,37 @@
     </g>
   </defs>
   <rect width="510" height="1435" fill="#fff"/>
-  <text class="title" x="255" text-anchor="middle" y="45" style="font-size:34px">Microsoft NLB</text>
-<text class="title" x="255" text-anchor="middle" y="88" style="font-size:34px">とSafeKitの代替案</text>
+  <text class="title" x="255" text-anchor="middle" y="45" style="font-size:26px">Microsoft NLB</text>
+<text class="title" x="255" text-anchor="middle" y="88" style="font-size:26px">とSafeKitの代替案</text>
   <g transform="translate(0,50)">
     <rect x="20" y="90" width="470" height="655" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-    <text class="heading" x="255" y="140" text-anchor="middle" style="font-size:30px">Microsoft NLB</text>
+    <text class="heading" x="255" y="140" text-anchor="middle" style="font-size:22px">Microsoft NLB</text>
     <rect x="165" y="184" width="180" height="46" rx="7" fill="#eaf3fc" stroke="#2462a2" stroke-width="3" />
-    <text class="detail" x="255" y="214" text-anchor="middle" style="font-size:15px">ネットワークスイッチ</text>
+    <text class="detail" x="255" y="214" text-anchor="middle" style="font-size:11px">ネットワークスイッチ</text>
     <path d="M255 230v30M255 260l-134 50M255 260v50M255 260l134 50" fill="none" stroke="#368de0" stroke-width="3" />
     <use href="#server" x="81" y="312" />
     <use href="#server" x="215" y="312" />
     <use href="#server" x="349" y="312" />
-    <text class="detail" x="255" y="457" text-anchor="middle" style="font-size:20px">モードに応じて：</text>
-    <text class="label" x="55" y="505" style="font-size:21px">ユニキャスト：共通MAC</text>
-    <text class="label" x="55" y="554" style="font-size:21px">マルチキャスト：静的ARP / MAC</text>
-    <text class="label" x="55" y="603" style="font-size:21px">IGMP：スイッチ対応</text>
+    <text class="detail" x="255" y="457" text-anchor="middle" style="font-size:15px">モードに応じて：</text>
+    <text class="label" x="55" y="505" style="font-size:16px">ユニキャスト：共通MAC</text>
+    <text class="label" x="55" y="554" style="font-size:16px">マルチキャスト：静的ARP / MAC</text>
+    <text class="label" x="55" y="603" style="font-size:16px">IGMP：スイッチ対応</text>
     <rect x="26" y="647" width="458" height="46" rx="9" fill="#fff4e5" stroke="#e08a2c" stroke-width="2.5"/>
-    <text class="detail" x="255" y="679" text-anchor="middle" style="font-size:20px">特別なネットワーク設定が必要</text>
+    <text class="detail" x="255" y="679" text-anchor="middle" style="font-size:15px">特別なネットワーク設定が必要</text>
   </g>
   <g transform="translate(-490,745)">
     <rect x="510" y="90" width="470" height="575" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-    <text class="heading" x="745" y="140" text-anchor="middle" style="font-size:30px">SafeKit</text>
+    <text class="heading" x="745" y="140" text-anchor="middle" style="font-size:22px">SafeKit</text>
     <rect x="665" y="184" width="160" height="46" rx="8" fill="#1762b3" />
-    <text class="label white" x="745" y="214" text-anchor="middle" style="font-size:21px">仮想IP</text>
+    <text class="label white" x="745" y="214" text-anchor="middle" style="font-size:16px">仮想IP</text>
     <path d="M745 230v30M745 260l-134 50M745 260v50M745 260l134 50" fill="none" stroke="#368de0" stroke-width="3" />
     <use href="#server" x="571" y="312" />
     <use href="#server" x="705" y="312" />
     <use href="#server" x="839" y="312" />
-    <text class="label" x="745" y="465" text-anchor="middle" style="font-size:21px">同一のレイヤー2ネットワーク</text>
-    <text class="label" x="745" y="497" text-anchor="middle" style="font-size:21px">およびIPサブネット</text>
+    <text class="label" x="745" y="465" text-anchor="middle" style="font-size:16px">同一のレイヤー2ネットワーク</text>
+    <text class="label" x="745" y="497" text-anchor="middle" style="font-size:16px">およびIPサブネット</text>
     <rect x="516" y="588" width="458" height="46" rx="9" fill="#e6f5ec" stroke="#22a35a" stroke-width="2.5"/>
-    <text class="detail green" x="745" y="620" text-anchor="middle" style="font-size:20px">スイッチやルーターの特別な設定不要</text>
-    <text class="detail" x="745" y="548" text-anchor="middle" style="font-size:20px">ソフトウェア負荷分散</text>
+    <text class="detail green" x="745" y="620" text-anchor="middle" style="font-size:15px">スイッチやルーターの特別な設定不要</text>
+    <text class="detail" x="745" y="548" text-anchor="middle" style="font-size:15px">ソフトウェア負荷分散</text>
   </g>
 </svg>
