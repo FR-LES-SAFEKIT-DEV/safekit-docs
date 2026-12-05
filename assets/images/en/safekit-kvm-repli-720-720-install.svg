@@ -49,7 +49,7 @@
   <rect x="518" y="422" width="44" height="32" rx="3" fill="none" stroke="#fff" stroke-width="3"/><rect x="533" y="428" width="14" height="8" fill="#fff"/><rect x="533" y="439" width="14" height="8" fill="#fff"/>
   <text x="360" y="386" text-anchor="middle" style="font-size:18.0px;font-weight:700;fill:#082d60">Real-time synchronous</text>
   <text x="360" y="407" text-anchor="middle" style="font-size:18.0px;font-weight:700;fill:#082d60">replication</text>
-  <path d="M246 420H474" fill="none" stroke="#0876d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)" marker-start="url(#as-b)"/>
+  <path d="M262 420H458" fill="none" stroke="#0876d4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)" marker-start="url(#as-b)"/>
   <text x="360" y="452" text-anchor="middle" style="font-size:17.0px;font-weight:400;fill:#5f6f86">zero data loss</text>
   <text x="180" y="536" text-anchor="middle" style="font-size:19.0px;font-weight:700;fill:#082d60">Linux KVM server 1</text>
   <text x="540" y="536" text-anchor="middle" style="font-size:19.0px;font-weight:700;fill:#082d60">Linux KVM server 2</text>
