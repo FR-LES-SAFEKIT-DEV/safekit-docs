@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1000" viewBox="280 0 1220 1000" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="1340" viewBox="290 0 790 1340" role="img" aria-labelledby="title description" lang="it" xml:lang="it">
   <title id="title">Alta disponibilità di VM o applicazioni</title><desc id="description">SafeKit può replicare tutti i file della VM tra hypervisor e riavviare la VM dopo il failover, oppure replicare solo i dati applicativi e riavviare l’applicazione su un sistema operativo già in esecuzione.</desc>
   <defs>
     <style>
@@ -13,14 +13,17 @@
     <g id="host"><rect width="185" height="55" rx="10" fill="#134d86" /><path d="M18 18h50M18 35h50" stroke="white" stroke-width="4" /><circle cx="158" cy="27" r="6" fill="white" /></g>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
   </defs>
-  <rect x="280" width="1220" height="1000" fill="white" />
-  <text x="890" y="46" class="title"><tspan x="890" dy="0">Alta disponibilità di VM o applicazioni</tspan></text>
-  <text x="890" y="87" class="heading"><tspan x="890" dy="0">Due approcci con SafeKit</tspan></text>
-  <rect x="300" y="120" width="1180" height="390" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="300" y="530" width="1180" height="390" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
-  <path d="M1100 140v350M1100 550v350" class="wire" />
-  <text x="1290" y="170" class="heading"><tspan x="1290" dy="0">HA delle VM</tspan></text>
-  <text x="1290" y="590" class="heading"><tspan x="1290" dy="0">HA delle</tspan><tspan x="1290" dy="1.25em">applicazioni</tspan></text>
+  <rect x="290" width="790" height="1340" fill="white" />
+  <text x="685" y="46" class="title"><tspan x="685" dy="0">Alta disponibilità di VM o applicazioni</tspan></text>
+  <text x="685" y="87" class="heading"><tspan x="685" dy="0">Due approcci con SafeKit</tspan></text>
+  <rect x="310" y="120" width="750" height="560" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <rect x="310" y="700" width="750" height="560" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
+  <text x="685" y="162" class="heading">HA delle VM</text>
+  <text x="685" y="562" class="label">Ripristino: riavviare la VM</text>
+  <rect x="335" y="620" width="700" height="40" rx="10" fill="#fff" stroke="#0876d4" stroke-width="2.5" />
+  <text x="685" y="647" class="label">Hyper-V / KVM</text>
+  
+  <g transform="translate(0,50)">
   <rect x="335" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-width="3" />
   <rect x="825" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-dasharray="8 6" stroke-width="3" />
   <text x="440" y="180" class="label">VM</text><text x="930" y="180" class="label">VM</text>
@@ -32,8 +35,9 @@
   <path d="M480 365h410" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
   <use href="#host" x="347" y="395" /><use href="#host" x="837" y="395" />
   <text x="440" y="477" class="label"><tspan x="440" dy="0">Hypervisor 1</tspan></text><text x="930" y="477" class="label"><tspan x="930" dy="0">Hypervisor 2</tspan></text>
-  <text x="1290" y="270" class="heading"><tspan x="1290" dy="0">Ripristino:</tspan><tspan x="1290" dy="1.25em">riavviare la VM</tspan></text>
-  <text x="1290" y="430" class="label">Hyper-V / KVM</text>
+  </g>
+  <text x="685" y="742" class="heading">HA delle applicazioni</text>
+  <g transform="translate(0,215)">
   <rect x="335" y="565" width="210" height="60" rx="10" fill="#c6efdc" />
   <rect x="825" y="565" width="210" height="60" rx="10" fill="#e5f7ed" stroke="#15955c" stroke-width="3" stroke-dasharray="8 6" />
   <text x="440" y="602" class="label"><tspan x="440" dy="0">Applicazione</tspan></text><text x="930" y="602" class="label"><tspan x="930" dy="0">Applicazione</tspan></text>
@@ -44,8 +48,12 @@
   <path d="M480 792h410" class="wire" marker-start="url(#arrow)" marker-end="url(#arrow)" />
   <use href="#host" x="347" y="815" /><use href="#host" x="837" y="815" />
   <text x="440" y="897" class="label"><tspan x="440" dy="0">Server 1</tspan></text><text x="930" y="897" class="label"><tspan x="930" dy="0">Server 2</tspan></text>
-  <text x="1290" y="680" class="heading"><tspan x="1290" dy="0">Ripristino:</tspan><tspan x="1290" dy="1.25em">riavviare</tspan><tspan x="1290" dy="1.25em">l’applicazione</tspan></text>
-  <text x="1290" y="850" class="label"><tspan x="1290" dy="0">Fisico, virtuale</tspan><tspan x="1290" dy="1.25em">o cloud</tspan></text>
-  <text x="890" y="970" class="heading"><tspan x="890" dy="0">Entrambi gli approcci: replica e failover automatico</tspan></text>
-  <text x="685" y="477" class="label">SafeKit</text>
+  <text x="685" y="932" class="label">Ripristino: riavviare l’applicazione</text>
+  <rect x="335" y="990" width="700" height="40" rx="10" fill="#fff" stroke="#15955c" stroke-width="2.5" />
+  <text x="685" y="1017" class="label">Fisico, virtuale o cloud</text>
+  
+  
+  </g>
+  <text x="685" y="1310" class="heading"><tspan x="685" dy="0">Entrambi gli approcci: replica e failover automatico</tspan></text>
+  <text x="685" y="527" class="label">SafeKit</text>
 </svg>
