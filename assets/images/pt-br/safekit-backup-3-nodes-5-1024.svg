@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description" lang="pt-br" xml:lang="pt-br">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1010" viewBox="0 0 560 1010" role="img" aria-labelledby="title description" lang="pt-br" xml:lang="pt-br">
   <title id="title">Alta disponibilidade e recuperação de desastres</title>
   <desc id="description">O SafeKit replica dados de modo síncrono entre os servidores 1 e 2 para alta disponibilidade. Uma solução de backup separada do SafeKit realiza backup assíncrono para o servidor 3 por uma WAN para recuperação de desastres.</desc>
   <defs>
@@ -21,27 +21,26 @@
       <circle cx="85" cy="104" r="5" fill="#20a05a" />
     </g>
   </defs>
-  <rect width="1000" height="720" fill="#fff" />
-  <text class="title" x="500" y="57" text-anchor="middle">Alta disponibilidade e recuperação de desastres</text>
-  <rect x="25" y="100" width="600" height="425" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3" />
-  <rect x="665" y="100" width="310" height="425" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3" />
-  <text class="heading" x="325" y="145" text-anchor="middle">Alta disponibilidade SafeKit</text>
-  <text class="heading" x="820" y="145" text-anchor="middle">Recuperação de desastres</text>
-  <use href="#server" x="95" y="235" />
-  <use href="#server" x="440" y="235" />
-  <use href="#server" x="768" y="235" />
-  <text class="label" x="147" y="391" text-anchor="middle">Servidor 1</text>
-  <text class="label" x="492" y="391" text-anchor="middle">Servidor 2</text>
-  <text class="label" x="820" y="391" text-anchor="middle">Servidor 3</text>
-  <text class="detail blue" x="320" y="226" text-anchor="middle">Replicação síncrona</text>
-  <path d="M215 294h207m-207 0 10-7m-10 7 10 7m197-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="detail" x="325" y="468" text-anchor="middle">Alta disponibilidade e failover automático</text>
-  <text class="detail green" x="820" y="468" text-anchor="middle">Backup remoto</text>
-  <path d="M565 338C617 338 655 338 747 338m0 0-11-8m11 8-11 8" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-  <rect x="565" y="180" width="182" height="70" rx="8" fill="#fff" />
-  <text class="detail green" x="656" y="206" text-anchor="middle" style="font-size:15px">Backup assíncrono</text>
-  <text class="detail green" x="656" y="231" text-anchor="middle" style="font-size:15px">pela WAN</text>
-  <rect x="100" y="570" width="800" height="112" rx="12" fill="#eef6fb" />
-  <text class="heading" x="500" y="613" text-anchor="middle">Solução de backup separada</text>
-  <text class="detail" x="500" y="648" text-anchor="middle">O backup assíncrono não é fornecido pelo SafeKit</text>
-</svg>
+  <rect width="560" height="1010" fill="#fff"/>
+  <text class="title" x="280" y="55" text-anchor="middle" style="font-size:21px">Alta disponibilidade e recuperação de desastres</text>
+  <rect x="20" y="90" width="520" height="345" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3"/>
+  <text class="heading" x="280" y="135" text-anchor="middle" style="font-size:25px">Alta disponibilidade SafeKit</text>
+  <text class="detail blue" x="280" y="192" text-anchor="middle" style="font-size:20px">Replicação síncrona</text>
+  <use href="#server" x="60" y="210"/>
+  <use href="#server" x="396" y="210"/>
+  <path d="M172 269h216m-216 0 10-7m-10 7 10 7m206-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label" x="112" y="366" text-anchor="middle" style="font-size:22px">Servidor 1</text>
+  <text class="label" x="448" y="366" text-anchor="middle" style="font-size:22px">Servidor 2</text>
+  <text class="detail" x="280" y="410" text-anchor="middle" style="font-size:20px">Alta disponibilidade e failover automático</text>
+  <text class="detail green" x="280" y="468" text-anchor="middle" style="font-size:20px">Backup assíncrono</text>
+  <text class="detail green" x="280" y="493" text-anchor="middle" style="font-size:20px">pela WAN</text>
+  <path d="M280 507V557m0 0-8-11m8 11 8-11" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="570" width="520" height="285" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="heading" x="280" y="615" text-anchor="middle" style="font-size:25px">Recuperação de desastres</text>
+  <use href="#server" x="228" y="635"/>
+  <text class="label" x="280" y="791" text-anchor="middle" style="font-size:22px">Servidor 3</text>
+  <text class="detail green" x="280" y="835" text-anchor="middle" style="font-size:20px">Backup remoto</text>
+  <rect x="20" y="875" width="520" height="112" rx="12" fill="#eef6fb"/>
+  <text class="heading" x="280" y="918" text-anchor="middle" style="font-size:25px">Solução de backup separada</text>
+  <text class="detail" x="280" y="953" text-anchor="middle" style="font-size:19px">O backup assíncrono não é fornecido pelo SafeKit</text>
+  </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1010" viewBox="0 0 560 1010" role="img" aria-labelledby="title description" lang="en" xml:lang="en">
   <title id="title">High availability and disaster recovery</title>
   <desc id="description">SafeKit synchronously replicates data between servers 1 and 2 for high availability. A separate backup solution, not SafeKit, provides asynchronous backup to server 3 over a WAN for disaster recovery.</desc>
   <defs>
@@ -20,27 +20,26 @@
       <circle cx="85" cy="104" r="5" fill="#20a05a"/>
     </g>
   </defs>
-  <rect width="1000" height="720" fill="#fff"/>
-  <text class="title" x="500" y="57" text-anchor="middle">High availability and disaster recovery</text>
-  <rect x="25" y="100" width="600" height="425" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3"/>
-  <rect x="665" y="100" width="310" height="425" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
-  <text class="heading" x="325" y="145" text-anchor="middle">SafeKit high availability</text>
-  <text class="heading" x="820" y="145" text-anchor="middle">Disaster recovery</text>
-  <use href="#server" x="95" y="235"/>
-  <use href="#server" x="440" y="235"/>
-  <use href="#server" x="768" y="235"/>
-  <text class="label" x="147" y="391" text-anchor="middle">Server 1</text>
-  <text class="label" x="492" y="391" text-anchor="middle">Server 2</text>
-  <text class="label" x="820" y="391" text-anchor="middle">Server 3</text>
-  <text class="detail blue" x="320" y="226" text-anchor="middle">Synchronous replication</text>
-  <path d="M215 294h207m-207 0 10-7m-10 7 10 7m197-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text class="detail" x="325" y="468" text-anchor="middle">High availability and automatic failover</text>
-  <text class="detail green" x="820" y="468" text-anchor="middle">Remote backup</text>
-  <path d="M565 338C617 338 655 338 747 338m0 0-11-8m11 8-11 8" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="565" y="180" width="182" height="70" rx="8" fill="#fff"/>
-  <text class="detail green" x="656" y="206" text-anchor="middle">Asynchronous</text>
-  <text class="detail green" x="656" y="231" text-anchor="middle">backup over WAN</text>
-  <rect x="100" y="570" width="800" height="112" rx="12" fill="#eef6fb"/>
-  <text class="heading" x="500" y="613" text-anchor="middle">Separate backup solution</text>
-  <text class="detail" x="500" y="648" text-anchor="middle">Asynchronous backup is not provided by SafeKit</text>
-</svg>
+  <rect width="560" height="1010" fill="#fff"/>
+  <text class="title" x="280" y="55" text-anchor="middle" style="font-size:27px">High availability and disaster recovery</text>
+  <rect x="20" y="90" width="520" height="345" rx="15" fill="#f7fbff" stroke="#368de0" stroke-width="3"/>
+  <text class="heading" x="280" y="135" text-anchor="middle" style="font-size:25px">SafeKit high availability</text>
+  <text class="detail blue" x="280" y="192" text-anchor="middle" style="font-size:17px">Synchronous replication</text>
+  <use href="#server" x="60" y="210"/>
+  <use href="#server" x="396" y="210"/>
+  <path d="M172 269h216m-216 0 10-7m-10 7 10 7m206-7-10-7m10 7-10 7" fill="none" stroke="#368de0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label" x="112" y="366" text-anchor="middle" style="font-size:22px">Server 1</text>
+  <text class="label" x="448" y="366" text-anchor="middle" style="font-size:22px">Server 2</text>
+  <text class="detail" x="280" y="410" text-anchor="middle" style="font-size:20px">High availability and automatic failover</text>
+  <text class="detail green" x="280" y="468" text-anchor="middle" style="font-size:20px">Asynchronous</text>
+  <text class="detail green" x="280" y="493" text-anchor="middle" style="font-size:20px">backup over WAN</text>
+  <path d="M280 507V557m0 0-8-11m8 11 8-11" fill="none" stroke="#20a05a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="570" width="520" height="285" rx="15" fill="#f7fcf9" stroke="#22a35a" stroke-width="3"/>
+  <text class="heading" x="280" y="615" text-anchor="middle" style="font-size:25px">Disaster recovery</text>
+  <use href="#server" x="228" y="635"/>
+  <text class="label" x="280" y="791" text-anchor="middle" style="font-size:22px">Server 3</text>
+  <text class="detail green" x="280" y="835" text-anchor="middle" style="font-size:20px">Remote backup</text>
+  <rect x="20" y="875" width="520" height="112" rx="12" fill="#eef6fb"/>
+  <text class="heading" x="280" y="918" text-anchor="middle" style="font-size:25px">Separate backup solution</text>
+  <text class="detail" x="280" y="953" text-anchor="middle" style="font-size:19px">Asynchronous backup is not provided by SafeKit</text>
+  </svg>
