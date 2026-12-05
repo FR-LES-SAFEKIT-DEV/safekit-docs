@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="950" viewBox="0 0 1280 950" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1300" viewBox="170 0 840 1300" role="img" aria-labelledby="title description" lang="zh-hans" xml:lang="zh-hans">
   <title id="title">HA 集群与容错系统对比</title>
   <desc id="description">比较SafeKit高可用集群与容错系统。SafeKit在标准服务器、虚拟机或云实例之间同步复制数据，并在硬件或软件故障后自动重新启动应用程序。此示例中恢复约需一分钟，同步复制可避免数据丢失。容错系统通过专用硬件或虚拟机监控程序同步执行，在硬件故障后无需重启即可继续运行；软件故障可能同时影响两个副本。</desc>
   <defs>
@@ -29,17 +29,16 @@
       <path d="M1 21c0 4 10 7 23 7s23-3 23-7" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect width="1280" height="950" fill="#fff" />
-  <text class="title" x="640" y="57" text-anchor="middle">HA 集群与容错系统对比</text>
-  <text class="subtitle" x="640" y="94" text-anchor="middle">重新启动应用程序，还是硬件故障时无中断切换？</text>
-
-  <rect x="20" y="125" width="1240" height="380" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-  <text class="section" x="44" y="179">HA 集群</text>
-  <text class="product" x="44" y="215">SafeKit</text>
-  <path d="M255 149v332M910 149v332" stroke="#c4dced" stroke-width="2" />
-
+  <rect x="170" width="840" height="1300" fill="#fff" />
+  <text class="title" style="font-size:36px" x="590" y="57" text-anchor="middle">HA 集群与容错系统对比</text>
+  <text class="subtitle" x="590" y="94" text-anchor="middle">重新启动应用程序，还是硬件故障时无中断切换？</text>
+  <rect x="190" y="125" width="800" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="190" y="748" width="800" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
+  <text class="section" x="590" y="169" text-anchor="middle">HA 集群<tspan class="product" style="font-size:29px">SafeKit</tspan></text>
+  <g transform="translate(0,58)">
   <text class="small blue" x="590" y="159" text-anchor="middle">自动故障转移</text>
-  <path d="M429 190C495 167 685 167 751 190m0 0-11-2m11 2-6-10" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M429 190C495 167 685 167 751 190" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M751 190l-11.7-13.6m11.7 13.6-17.7 3.4" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="337" y="205" width="165" height="40" rx="7" fill="#20a05a" />
   <text class="detail white" x="419" y="231" text-anchor="middle">应用程序</text>
   <rect x="678" y="205" width="165" height="40" rx="7" fill="#e6f5eb" stroke="#20a05a" stroke-width="3" stroke-dasharray="7 5" />
@@ -60,18 +59,15 @@
   <path d="M571 375h39m-39 0 8-6m-8 6 8 6m31-6-8-6m8 6-8 6" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   <text class="detail" x="419" y="427" text-anchor="middle">服务器 1</text>
   <text class="detail" x="760" y="427" text-anchor="middle">服务器 2</text>
-  <text class="detail" x="590" y="469" text-anchor="middle">标准服务器、虚拟机或云</text>
-
-  <path d="M1105 191A30 30 0 1 0 1114 212m-7 7 7-7 7 7" fill="none" stroke="#368de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="label" x="1085" y="282" text-anchor="middle">重新启动应用程序</text>
-  <text class="detail" x="1085" y="321" text-anchor="middle">恢复时间：约 1 分钟</text>
-  <text class="detail" x="1085" y="354" text-anchor="middle">无数据丢失</text>
-  <text class="small blue" x="1085" y="434" text-anchor="middle">硬件和软件故障</text>
-
-  <rect x="20" y="525" width="1240" height="380" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
-  <text class="section" x="44" y="579">容错</text>
-  <text class="section" x="44" y="614">系统</text>
-  <path d="M255 549v332M910 549v332" stroke="#bce4e4" stroke-width="2" />
+  </g>
+  <text class="label" x="590" y="535" text-anchor="middle">重新启动应用程序</text>
+  <text class="label" x="590" y="571" text-anchor="middle">恢复时间：约 1 分钟</text>
+  <text class="label" x="590" y="607" text-anchor="middle">无数据丢失</text>
+  <rect x="215" y="661" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <text class="label" x="590" y="689" text-anchor="middle">标准服务器、虚拟机或云</text>
+  <text class="label" x="590" y="643" text-anchor="middle">硬件和软件故障</text>
+  <text class="section" x="590" y="792" text-anchor="middle">容错系统</text>
+  <g transform="translate(0,238)">
   <rect x="337" y="590" width="165" height="40" rx="7" fill="#20a05a" />
   <rect x="678" y="590" width="165" height="40" rx="7" fill="#20a05a" />
   <text class="detail white" x="419" y="616" text-anchor="middle">应用程序</text>
@@ -87,12 +83,11 @@
   <use href="#server" x="704" y="716" />
   <text class="detail" x="419" y="802" text-anchor="middle">主节点</text>
   <text class="detail" x="760" y="802" text-anchor="middle">备用节点</text>
-  <text class="detail" x="590" y="856" text-anchor="middle">专用硬件或虚拟机监控程序</text>
-
-  <path d="M1058 606c-20-26-50-21-50 2 0 23 30 28 50 2 20-26 50-21 50 2 0 23-30 28-50 2z" fill="none" stroke="#20a6a8" stroke-width="7" stroke-linecap="round" />
-  <text class="label" x="1085" y="681" text-anchor="middle">无需重启即可继续运行</text>
-  <text class="detail" x="1085" y="721" text-anchor="middle">硬件故障时</text>
-  <text class="detail" x="1085" y="749" text-anchor="middle">不中断</text>
-  <text class="detail" x="1085" y="785" text-anchor="middle">无数据丢失</text>
-  <text class="small teal" x="1085" y="850" text-anchor="middle" style="font-size:14px">软件故障可能同时影响两个副本</text>
+  </g>
+  <text class="label" x="590" y="1090" text-anchor="middle">无需重启即可继续运行</text>
+  <text class="label" x="590" y="1126" text-anchor="middle">硬件故障时不中断</text>
+  <text class="label" x="590" y="1162" text-anchor="middle">无数据丢失</text>
+  <rect x="215" y="1216" width="750" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
+  <text class="label" x="590" y="1244" text-anchor="middle">专用硬件或虚拟机监控程序</text>
+  <text class="label" x="590" y="1198" text-anchor="middle">软件故障可能同时影响两个副本</text>
 </svg>

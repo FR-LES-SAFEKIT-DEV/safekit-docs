@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="950" viewBox="0 0 1280 950" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="1300" viewBox="170 0 840 1300" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
   <title id="title">Cluster HA ou système tolérant aux pannes</title>
   <desc id="description">Comparaison d’un cluster haute disponibilité SafeKit et d’un système tolérant aux pannes. SafeKit réplique les données de façon synchrone entre serveurs standard, machines virtuelles ou instances cloud et redémarre automatiquement l’application après une panne matérielle ou logicielle. La reprise dure environ une minute dans cet exemple et la réplication synchrone évite la perte de données. Un système tolérant aux pannes synchronise l’exécution avec du matériel ou un hyperviseur spécialisé et poursuit sans redémarrage après une panne matérielle ; une panne logicielle peut affecter les deux copies.</desc>
   <defs>
@@ -29,17 +29,16 @@
       <path d="M1 21c0 4 10 7 23 7s23-3 23-7" fill="none" stroke="#2462a2" stroke-width="3" />
     </g>
   </defs>
-  <rect width="1280" height="950" fill="#fff" />
-  <text class="title" x="640" y="57" text-anchor="middle">Cluster HA ou système tolérant aux pannes</text>
-  <text class="subtitle" x="640" y="94" text-anchor="middle">Redémarrage applicatif ou basculement matériel sans interruption ?</text>
-
-  <rect x="20" y="125" width="1240" height="380" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
-  <text class="section" x="44" y="179">Cluster HA</text>
-  <text class="product" x="44" y="215">SafeKit</text>
-  <path d="M255 149v332M910 149v332" stroke="#c4dced" stroke-width="2" />
-
+  <rect x="170" width="840" height="1300" fill="#fff" />
+  <text class="title" style="font-size:36px" x="590" y="57" text-anchor="middle">Cluster HA ou système tolérant aux pannes</text>
+  <text class="subtitle" x="590" y="94" text-anchor="middle">Redémarrage applicatif ou basculement matériel sans interruption ?</text>
+  <rect x="190" y="125" width="800" height="601" rx="15" fill="#f8fbff" stroke="#368de0" stroke-width="3" />
+  <rect x="190" y="748" width="800" height="533" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
+  <text class="section" x="590" y="169" text-anchor="middle">Cluster HA <tspan class="product" style="font-size:29px">SafeKit</tspan></text>
+  <g transform="translate(0,58)">
   <text class="small blue" x="590" y="159" text-anchor="middle">Basculement automatique</text>
-  <path d="M429 190C495 167 685 167 751 190m0 0-11-2m11 2-6-10" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M429 190C495 167 685 167 751 190" fill="none" stroke="#368de0" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M751 190l-11.7-13.6m11.7 13.6-17.7 3.4" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   <rect x="337" y="205" width="165" height="40" rx="7" fill="#20a05a" />
   <text class="detail white" x="419" y="231" text-anchor="middle">Application</text>
   <rect x="678" y="205" width="165" height="40" rx="7" fill="#e6f5eb" stroke="#20a05a" stroke-width="3" stroke-dasharray="7 5" />
@@ -60,18 +59,15 @@
   <path d="M571 375h39m-39 0 8-6m-8 6 8 6m31-6-8-6m8 6-8 6" fill="none" stroke="#368de0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
   <text class="detail" x="419" y="427" text-anchor="middle">Serveur 1</text>
   <text class="detail" x="760" y="427" text-anchor="middle">Serveur 2</text>
-  <text class="detail" x="590" y="469" text-anchor="middle">Serveurs standard, VM ou cloud</text>
-
-  <path d="M1105 191A30 30 0 1 0 1114 212m-7 7 7-7 7 7" fill="none" stroke="#368de0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-  <text class="label" x="1085" y="282" text-anchor="middle">Redémarrer l’application</text>
-  <text class="detail" x="1085" y="321" text-anchor="middle">Reprise : environ 1 minute</text>
-  <text class="detail" x="1085" y="354" text-anchor="middle">Aucune perte de données</text>
-  <text class="small blue" x="1085" y="434" text-anchor="middle">Pannes matérielles et logicielles</text>
-
-  <rect x="20" y="525" width="1240" height="380" rx="15" fill="#f7fcfc" stroke="#20a6a8" stroke-width="3" />
-  <text class="section" x="44" y="579">Système tolérant</text>
-  <text class="section" x="44" y="614">aux pannes</text>
-  <path d="M255 549v332M910 549v332" stroke="#bce4e4" stroke-width="2" />
+  </g>
+  <text class="label" x="590" y="535" text-anchor="middle">Redémarrer l’application</text>
+  <text class="label" x="590" y="571" text-anchor="middle">Reprise : environ 1 minute</text>
+  <text class="label" x="590" y="607" text-anchor="middle">Aucune perte de données</text>
+  <rect x="215" y="661" width="750" height="42" rx="10" fill="#fff" stroke="#368de0" stroke-width="2.5" />
+  <text class="label" x="590" y="689" text-anchor="middle">Serveurs standard, VM ou cloud</text>
+  <text class="label" x="590" y="643" text-anchor="middle">Pannes matérielles et logicielles</text>
+  <text class="section" x="590" y="792" text-anchor="middle">Système tolérant aux pannes</text>
+  <g transform="translate(0,238)">
   <rect x="337" y="590" width="165" height="40" rx="7" fill="#20a05a" />
   <rect x="678" y="590" width="165" height="40" rx="7" fill="#20a05a" />
   <text class="detail white" x="419" y="616" text-anchor="middle">Application</text>
@@ -87,12 +83,11 @@
   <use href="#server" x="704" y="716" />
   <text class="detail" x="419" y="802" text-anchor="middle">Principal</text>
   <text class="detail" x="760" y="802" text-anchor="middle">Secondaire</text>
-  <text class="detail" x="590" y="856" text-anchor="middle">Matériel ou hyperviseur spécialisé</text>
-
-  <path d="M1058 606c-20-26-50-21-50 2 0 23 30 28 50 2 20-26 50-21 50 2 0 23-30 28-50 2z" fill="none" stroke="#20a6a8" stroke-width="7" stroke-linecap="round" />
-  <text class="label" x="1085" y="681" text-anchor="middle">Continuer sans redémarrage</text>
-  <text class="detail" x="1085" y="721" text-anchor="middle">Aucune interruption en cas</text>
-  <text class="detail" x="1085" y="749" text-anchor="middle">de panne matérielle</text>
-  <text class="detail" x="1085" y="785" text-anchor="middle">Aucune perte de données</text>
-  <text class="small teal" x="1085" y="850" text-anchor="middle" style="font-size:14px">Une panne logicielle peut affecter les deux copies</text>
+  </g>
+  <text class="label" x="590" y="1090" text-anchor="middle">Continuer sans redémarrage</text>
+  <text class="label" x="590" y="1126" text-anchor="middle">Aucune interruption en cas de panne matérielle</text>
+  <text class="label" x="590" y="1162" text-anchor="middle">Aucune perte de données</text>
+  <rect x="215" y="1216" width="750" height="42" rx="10" fill="#fff" stroke="#20a6a8" stroke-width="2.5" />
+  <text class="label" x="590" y="1244" text-anchor="middle">Matériel ou hyperviseur spécialisé</text>
+  <text class="label" x="590" y="1198" text-anchor="middle">Une panne logicielle peut affecter les deux copies</text>
 </svg>
