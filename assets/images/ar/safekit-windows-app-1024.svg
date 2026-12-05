@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="760" viewBox="0 0 512 760" lang="ar" xml:lang="ar" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="710" viewBox="0 0 512 710" lang="ar" xml:lang="ar" role="img" aria-labelledby="title description">
   <title id="title">عنقود mirror من SafeKit — تطبيق Windows</title>
   <desc id="description">التوافر العالي لـ تطبيق Windows. يتصل العملاء بالخادم الأساسي عبر عنوان IP افتراضي. ينسخ SafeKit بيانات التطبيق بشكل متزامن وفي الوقت الحقيقي إلى الخادم الثانوي. عند تعطل الخادم الأساسي، ينتقل التطبيق وعنوان IP الافتراضي إلى الخادم الثانوي، ويمكن العودة تلقائيًا بعد التعافي. خادمان دون تخزين مشترك.</desc>
   <defs>
@@ -39,7 +39,7 @@
     </marker>
   </defs>
 
-  <rect width="512" height="760" fill="#fff" />
+  <rect width="512" height="710" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title" direction="rtl" unicode-bidi="plaintext">عنقود mirror من SafeKit</text>
   <text x="256" y="72" text-anchor="middle" class="subtitle" direction="rtl" unicode-bidi="plaintext" style="font-size:14px">التوافر العالي لـ تطبيق Windows</text>
 
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label" direction="rtl" unicode-bidi="plaintext">الخادم 2</text>
   <text x="256" y="560" text-anchor="middle" class="label" direction="rtl" unicode-bidi="plaintext">تجاوز الفشل التلقائي</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label" direction="rtl" unicode-bidi="plaintext">العودة التلقائية</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="708" text-anchor="middle" class="label" direction="rtl" unicode-bidi="plaintext">خادمان · دون تخزين مشترك</text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="658" text-anchor="middle" class="label" direction="rtl" unicode-bidi="plaintext">خادمان · دون تخزين مشترك</text>
 </svg>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="810" viewBox="0 0 512 810" lang="pt-br" xml:lang="pt-br" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="760" viewBox="0 0 512 760" lang="pt-br" xml:lang="pt-br" role="img" aria-labelledby="title description">
   <title id="title">Guia de instalação — Cluster mirror SafeKit — Aplicativo Windows</title>
   <desc id="description">Alta disponibilidade do Aplicativo Windows. Os clientes se conectam ao servidor primário por um IP virtual. O SafeKit replica os dados do aplicativo de forma síncrona e em tempo real para o servidor secundário. Em caso de falha, o aplicativo e o IP virtual passam para o secundário; após a recuperação, o failback pode ser automático. Dois servidores sem armazenamento compartilhado.</desc>
   <defs>
@@ -39,7 +39,7 @@
     </marker>
   </defs>
 
-  <g transform="translate(0 50)"><rect width="512" height="760" fill="#fff" />
+  <g transform="translate(0 50)"><rect width="512" height="710" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">Cluster mirror SafeKit</text>
   <text x="256" y="72" text-anchor="middle" class="subtitle" style="font-size:14px">Alta disponibilidade do Aplicativo Windows</text>
 
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">Servidor 2</text>
   <text x="256" y="560" text-anchor="middle" class="label">Failover automático</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">Failback automático</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="708" text-anchor="middle" class="label" style="font-size:17px">2 servidores · Sem armazenamento compartilhado</text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="658" text-anchor="middle" class="label" style="font-size:17px">2 servidores · Sem armazenamento compartilhado</text>
 </g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">Guia de instalação</text></svg>

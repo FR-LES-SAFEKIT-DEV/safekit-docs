@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="810" viewBox="0 0 512 810" lang="de" xml:lang="de" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="760" viewBox="0 0 512 760" lang="de" xml:lang="de" role="img" aria-labelledby="title description">
   <title id="title">Installationsanleitung — SafeKit Mirror-Cluster — K3s Kubernetes</title>
   <desc id="description">Hochverfügbarkeit für K3s Kubernetes. Clients verbinden sich über eine virtuelle IP mit dem primären Server. SafeKit repliziert Anwendungsdaten synchron und in Echtzeit auf den sekundären Server. Bei einem Ausfall wechseln Anwendung und virtuelle IP zum sekundären Server; nach Wiederherstellung ist ein automatisches Failback möglich. Zwei Server ohne gemeinsamen Speicher.</desc>
   <defs>
@@ -39,7 +39,7 @@
     </marker>
   </defs>
 
-  <g transform="translate(0 50)"><rect width="512" height="760" fill="#fff" />
+  <g transform="translate(0 50)"><rect width="512" height="710" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">SafeKit Mirror-Cluster</text>
   <text x="256" y="72" text-anchor="middle" class="subtitle" style="font-size:14px">Hochverfügbarkeit für K3s Kubernetes</text>
 
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">Server 2</text>
   <text x="256" y="560" text-anchor="middle" class="label">Automatisches Failover</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">Automatisches Failback</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="708" text-anchor="middle" class="label">2 Server · Kein gemeinsamer Speicher</text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="658" text-anchor="middle" class="label">2 Server · Kein gemeinsamer Speicher</text>
 </g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">Installationsanleitung</text></svg>

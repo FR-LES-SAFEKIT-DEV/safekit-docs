@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="760" viewBox="0 0 512 760" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="710" viewBox="0 0 512 710" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
   <title id="title">SafeKit mirrorクラスター — Windowsアプリ</title>
   <desc id="description">Windowsアプリの高可用性. クライアントは仮想IPを介してプライマリサーバーへ接続します。SafeKitはアプリケーションデータをリアルタイムでセカンダリサーバーへ同期レプリケーションします。障害時にはアプリケーションと仮想IPがセカンダリへ切り替わり、復旧後は自動フェイルバックできます。共有ストレージ不要の2台構成です。</desc>
   <defs>
@@ -39,7 +39,7 @@
     </marker>
   </defs>
 
-  <rect width="512" height="760" fill="#fff" />
+  <rect width="512" height="710" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">SafeKit mirrorクラスター</text>
   <text x="256" y="72" text-anchor="middle" class="subtitle" style="font-size:14px">Windowsアプリの高可用性</text>
 
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">サーバー2</text>
   <text x="256" y="560" text-anchor="middle" class="label">自動フェイルオーバー</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">自動フェイルバック</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="708" text-anchor="middle" class="label">2台のサーバー · 共有ストレージ不要</text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="658" text-anchor="middle" class="label">2台のサーバー · 共有ストレージ不要</text>
 </svg>

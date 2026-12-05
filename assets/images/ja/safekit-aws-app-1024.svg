@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="790" viewBox="0 0 512 790" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="740" viewBox="0 0 512 740" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
   <title id="title">SafeKit mirrorクラスター — AWS</title>
   <desc id="description">AWSのSafeKitミラークラスター。クラウドロードバランサーが仮想IPを提供します。2台のサーバー間でデータを同期複製し、障害時にはデータを失わずに別のサーバーでアプリを再起動します。</desc>
   <defs>
@@ -39,11 +39,11 @@
     </marker>
   </defs>
 
-  <rect width="512" height="790" fill="#fff" />
+  <rect width="512" height="740" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">SafeKit mirrorクラスター</text>
   <text x="256" y="69" text-anchor="middle" class="subtitle" style="font-size:16px"><tspan x="256" dy="0">AWSでの高可用性</tspan></text>
 
-  <g transform="translate(0 30)"><rect x="32" y="320" width="448" height="330" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
+  <g transform="translate(0 30)"><rect x="32" y="320" width="448" height="290" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
   <use href="#client" x="224" y="91" width="64" height="54" />
   <use href="#client" x="323" y="91" width="64" height="54" />
   <path d="M157 144V160H355V144M256 145V181" class="wire" />
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">サーバー2</text>
   <text x="256" y="560" text-anchor="middle" class="label">自動フェイルオーバー</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">自動フェイルバック</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="697" text-anchor="middle" class="label" style="font-size:15px"><tspan x="256" dy="0">クラウドロードバランサー経由の仮想IP</tspan><tspan x="256" dy="1.25em">2台のサーバー · 共有ストレージ不要</tspan></text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="647" text-anchor="middle" class="label" style="font-size:15px"><tspan x="256" dy="0">クラウドロードバランサー経由の仮想IP</tspan><tspan x="256" dy="1.25em">2台のサーバー · 共有ストレージ不要</tspan></text>
 </g></svg>

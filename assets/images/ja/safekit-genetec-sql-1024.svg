@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="750" viewBox="0 0 800 750" lang="ja" xml:lang="ja" role="img" aria-labelledby="title description">
   <title id="title">SafeKit Mirror クラスター - Genetec SQL Server の高可用性</title>
   <desc id="description">仮想IP. リアルタイム同期レプリケーション. データ損失ゼロ. 自動フェイルオーバー. 自動フェイルバック</desc>
   <defs>
@@ -7,7 +7,7 @@
     <marker id="a-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
     <marker id="as-b" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
   </defs>
-  <rect width="800" height="800" fill="#fff"/>
+  <rect width="800" height="750" fill="#fff"/>
   <text x="400" y="76" text-anchor="middle" style="font-size:46.0px;font-weight:700;fill:#082d60">SafeKit Mirror クラスター</text>
   <text x="400" y="116" text-anchor="middle" style="font-size:25.0px;font-weight:700;fill:#5f6f86">Genetec SQL Server の高可用性</text>
   <rect x="239" y="150" width="72" height="45" rx="4" fill="#fff" stroke="#082d60" stroke-width="4"/>
@@ -55,7 +55,5 @@
   <text x="620" y="622" text-anchor="middle" style="font-size:25.0px;font-weight:700;fill:#082d60">サーバー 2</text>
   <text x="400" y="616" text-anchor="middle" style="font-size:21.0px;font-weight:700;fill:#082d60">自動フェイルオーバー</text>
   <path d="M270 632Q400 664 528 636" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
-  <path d="M530 660Q400 700 272 664" fill="none" stroke="#0876d4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
-  <text x="400" y="712" text-anchor="middle" style="font-size:19.0px;font-weight:400;fill:#5f6f86">自動フェイルバック</text>
-  <text x="400" y="772" text-anchor="middle" style="font-size:20.0px;font-weight:400;fill:#5f6f86">共有ストレージ不要 · サーバー2台のみ</text>
+  <text x="400" y="722" text-anchor="middle" style="font-size:20.0px;font-weight:400;fill:#5f6f86">共有ストレージ不要 · サーバー2台のみ</text>
 </svg>

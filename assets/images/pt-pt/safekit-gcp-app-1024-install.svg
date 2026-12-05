@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="840" viewBox="0 0 512 840" lang="pt-pt" xml:lang="pt-pt" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="790" viewBox="0 0 512 790" lang="pt-pt" xml:lang="pt-pt" role="img" aria-labelledby="title description">
   <title id="title">Guia de instalação — Cluster mirror SafeKit — Google Cloud</title>
   <desc id="description">Cluster mirror SafeKit em Google Cloud. O distribuidor da cloud fornece o IP virtual. Os dados são replicados de forma síncrona entre dois servidores; uma falha reinicia a aplicação no outro sem perda de dados.</desc>
   <defs>
@@ -39,11 +39,11 @@
     </marker>
   </defs>
 
-  <g transform="translate(0 50)"><rect width="512" height="790" fill="#fff" />
+  <g transform="translate(0 50)"><rect width="512" height="740" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">Cluster mirror SafeKit</text>
   <text x="256" y="69" text-anchor="middle" class="subtitle" style="font-size:16px"><tspan x="256" dy="0">Alta disponibilidade em Google Cloud</tspan></text>
 
-  <g transform="translate(0 30)"><rect x="32" y="320" width="448" height="330" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
+  <g transform="translate(0 30)"><rect x="32" y="320" width="448" height="290" rx="20" fill="#edf7ff" stroke="#c4e3f7" stroke-width="2" /><use href="#client" x="125" y="91" width="64" height="54" />
   <use href="#client" x="224" y="91" width="64" height="54" />
   <use href="#client" x="323" y="91" width="64" height="54" />
   <path d="M157 144V160H355V144M256 145V181" class="wire" />
@@ -72,9 +72,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">Servidor 2</text>
   <text x="256" y="560" text-anchor="middle" class="label">Comutação automática</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">Retorno automático</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="697" text-anchor="middle" class="label" style="font-size:15px"><tspan x="256" dy="0">IP virtual pelo distribuidor da cloud</tspan><tspan x="256" dy="1.25em">2 servidores · Sem armazenamento partilhado</tspan></text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="647" text-anchor="middle" class="label" style="font-size:15px"><tspan x="256" dy="0">IP virtual pelo distribuidor da cloud</tspan><tspan x="256" dy="1.25em">2 servidores · Sem armazenamento partilhado</tspan></text>
 </g></g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:#fff"><tspan x="256" dy="0">Guia de instalação</tspan></text></svg>

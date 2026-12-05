@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="810" viewBox="0 0 512 810" lang="ko" xml:lang="ko" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="760" viewBox="0 0 512 760" lang="ko" xml:lang="ko" role="img" aria-labelledby="title description">
   <title id="title">설치 가이드 — SafeKit mirror 클러스터 — MySQL</title>
   <desc id="description">MySQL 고가용성. 클라이언트는 가상 IP를 통해 주 서버에 연결합니다. SafeKit은 애플리케이션 데이터를 보조 서버에 실시간으로 동기식 복제합니다. 장애 시 애플리케이션과 가상 IP가 보조 서버로 전환되며 복구 후 자동 복귀할 수 있습니다. 공유 스토리지 없이 서버 2대로 구성합니다.</desc>
   <defs>
@@ -34,7 +34,7 @@
     </marker>
   </defs>
 
-  <g transform="translate(0 50)"><rect width="512" height="760" fill="#fff" />
+  <g transform="translate(0 50)"><rect width="512" height="710" fill="#fff" />
   <text x="256" y="41" text-anchor="middle" class="title">SafeKit mirror 클러스터</text>
   <text x="256" y="72" text-anchor="middle" class="subtitle">MySQL 고가용성</text>
 
@@ -67,9 +67,7 @@
   <text x="402" y="534" text-anchor="middle" class="label">서버 2</text>
   <text x="256" y="560" text-anchor="middle" class="label">자동 장애 조치</text>
   <path d="M166 575C205 593 307 593 346 575" class="wire" marker-end="url(#blue-arrow)" />
-  <path d="M346 604C307 622 205 622 166 604" class="wire" marker-end="url(#blue-arrow)" />
-  <text x="256" y="641" text-anchor="middle" class="label">자동 복귀</text>
 
-  <rect x="40" y="675" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
-  <text x="256" y="708" text-anchor="middle" class="label">서버 2대 · 공유 스토리지 불필요</text>
+  <rect x="40" y="625" width="432" height="54" rx="14" fill="#f4fbf7" stroke="#c6e5d5" stroke-width="2" />
+  <text x="256" y="658" text-anchor="middle" class="label">서버 2대 · 공유 스토리지 불필요</text>
 </g><path d="M0 50V14A14 14 0 0 1 14 0H498A14 14 0 0 1 512 14V50Z" fill="#19538f" /><text x="256" y="33" text-anchor="middle" style="font-size:22px;font-weight:700;fill:white">설치 가이드</text></svg>
