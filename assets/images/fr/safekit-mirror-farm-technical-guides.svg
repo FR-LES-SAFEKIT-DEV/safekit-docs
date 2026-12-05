@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="576" viewBox="0 0 1000 576" lang="fr" xml:lang="fr" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="1076" viewBox="0 0 500 1076" lang="fr" xml:lang="fr" role="img" aria-labelledby="title description">
   <title id="title">Cluster Mirror SafeKit / Cluster Farm SafeKit</title>
   <desc id="description">IP virtuelle. Réplication synchrone. Équilibrage de charge. Failover automatique</desc>
   <defs>
@@ -7,10 +7,10 @@
     <marker id="a-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
     <marker id="as-b" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
   </defs>
-  <rect width="1000" height="576" fill="#fff"/>
-  <path d="M0 76V14A14 14 0 0 1 14 0H986A14 14 0 0 1 1000 14V76Z" fill="#1d3f73"/>
+  <rect width="500" height="1076" fill="#fff" />
+  <path d="M0 76V14A14 14 0 0 1 14 0H486A14 14 0 0 1 500 14V76Z" fill="#1d3f73"/>
   <g transform="translate(261,38)" fill="none" stroke="#fff"><circle r="9" stroke-width="6"/><circle r="15" stroke-width="7" stroke-dasharray="6.9 5.9"/></g>
-  <text x="514" y="50" text-anchor="middle" style="font-size:34.0px;font-weight:700;fill:#fff">Guides d’installation</text>
+  <text x="291" y="50" text-anchor="middle" style="font-size:34px;font-weight:700;fill:#fff">Guides d’installation</text>
   <g transform="translate(0,76)">
   <g transform="translate(10,10)">
   <rect x="1.5" y="1.5" width="477" height="477" rx="14" fill="#fff" stroke="#0876d4" stroke-width="3"/>
@@ -58,7 +58,7 @@
   <path d="M176 392H304" fill="none" stroke="#0876d4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
   <text x="240" y="466" text-anchor="middle" style="font-size:22.0px;font-weight:700;fill:#082d60">Failover automatique</text>
   </g>
-  <g transform="translate(510,10)">
+  <g transform="translate(10,510)">
   <rect x="1.5" y="1.5" width="477" height="477" rx="14" fill="#fff" stroke="#0876d4" stroke-width="3"/>
   <text x="240" y="60" text-anchor="middle" style="font-size:33.0px;font-weight:700;fill:#082d60">Cluster Farm SafeKit</text>
   <rect x="74" y="88" width="62" height="38" rx="4" fill="#fff" stroke="#082d60" stroke-width="4"/>

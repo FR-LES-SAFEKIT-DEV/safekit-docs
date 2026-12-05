@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1000" viewBox="280 0 1220 1000" role="img" aria-labelledby="title description" lang="fr" xml:lang="fr">
   <title id="title">Haute disponibilité de VM ou de l’application</title><desc id="description">SafeKit peut répliquer les fichiers de la machine virtuelle entière entre hyperviseurs et redémarrer la VM après basculement, ou répliquer uniquement les données applicatives entre serveurs et redémarrer l’application sur un système d’exploitation déjà démarré.</desc>
   <defs>
     <style>
@@ -13,14 +13,14 @@
     <g id="host"><rect width="185" height="55" rx="10" fill="#134d86" /><path d="M18 18h50M18 35h50" stroke="white" stroke-width="4" /><circle cx="158" cy="27" r="6" fill="white" /></g>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#0876d4" /></marker>
   </defs>
-  <rect width="1500" height="1000" fill="white" />
-  <text x="750" y="46" class="title"><tspan x="750" dy="0">Haute disponibilité de VM ou de l’application</tspan></text>
-  <text x="750" y="87" class="heading"><tspan x="750" dy="0">Deux approches avec SafeKit</tspan></text>
-  <rect x="20" y="120" width="1460" height="390" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
-  <rect x="20" y="530" width="1460" height="390" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
+  <rect x="280" width="1220" height="1000" fill="white" />
+  <text x="890" y="46" class="title"><tspan x="890" dy="0">Haute disponibilité de VM ou de l’application</tspan></text>
+  <text x="890" y="87" class="heading"><tspan x="890" dy="0">Deux approches avec SafeKit</tspan></text>
+  <rect x="300" y="120" width="1180" height="390" rx="15" fill="#f7fbff" stroke="#0876d4" stroke-width="3" />
+  <rect x="300" y="530" width="1180" height="390" rx="15" fill="#f7fcf9" stroke="#15955c" stroke-width="3" />
   <path d="M1100 140v350M1100 550v350" class="wire" />
-  <text x="155" y="285" class="heading"><tspan x="155" dy="0">HA de VM</tspan></text>
-  <text x="155" y="695" class="heading"><tspan x="155" dy="0">HA de</tspan><tspan x="155" dy="1.25em">l’application</tspan></text>
+  <text x="1290" y="170" class="heading"><tspan x="1290" dy="0">HA de VM</tspan></text>
+  <text x="1290" y="590" class="heading"><tspan x="1290" dy="0">HA de</tspan><tspan x="1290" dy="1.25em">l’application</tspan></text>
   <rect x="335" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-width="3" />
   <rect x="825" y="150" width="210" height="160" rx="12" fill="white" stroke="#0876d4" stroke-dasharray="8 6" stroke-width="3" />
   <text x="440" y="180" class="label">VM</text><text x="930" y="180" class="label">VM</text>
@@ -46,6 +46,6 @@
   <text x="440" y="897" class="label"><tspan x="440" dy="0">Serveur 1</tspan></text><text x="930" y="897" class="label"><tspan x="930" dy="0">Serveur 2</tspan></text>
   <text x="1290" y="680" class="heading"><tspan x="1290" dy="0">Reprise :</tspan><tspan x="1290" dy="1.25em">redémarrer</tspan><tspan x="1290" dy="1.25em">l’application</tspan></text>
   <text x="1290" y="850" class="label"><tspan x="1290" dy="0">Physique, virtuel</tspan><tspan x="1290" dy="1.25em">ou cloud</tspan></text>
-  <text x="750" y="970" class="heading"><tspan x="750" dy="0">Dans les deux cas : réplication et basculement automatique</tspan></text>
+  <text x="890" y="970" class="heading"><tspan x="890" dy="0">Dans les deux cas : réplication et basculement automatique</tspan></text>
   <text x="685" y="477" class="label">SafeKit</text>
 </svg>

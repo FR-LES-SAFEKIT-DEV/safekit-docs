@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" lang="nl" xml:lang="nl" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="1000" viewBox="0 0 500 1000" lang="nl" xml:lang="nl" role="img" aria-labelledby="title description">
   <title id="title">SafeKit mirror-cluster / SafeKit farm-cluster</title>
   <desc id="description">Virtueel IP. Synchrone replicatie. Load balancing. Automatische failover</desc>
   <defs>
@@ -7,7 +7,7 @@
     <marker id="a-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
     <marker id="as-b" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0876d4"/></marker>
   </defs>
-  <rect width="1000" height="500" fill="#fff"/>
+  <rect width="500" height="1000" fill="#fff" />
   <g transform="translate(0,0)">
   <g transform="translate(10,10)">
   <rect x="1.5" y="1.5" width="477" height="477" rx="14" fill="#fff" stroke="#0876d4" stroke-width="3"/>
@@ -55,7 +55,7 @@
   <path d="M176 392H304" fill="none" stroke="#0876d4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-b)"/>
   <text x="240" y="466" text-anchor="middle" style="font-size:22.0px;font-weight:700;fill:#082d60">Automatische failover</text>
   </g>
-  <g transform="translate(510,10)">
+  <g transform="translate(10,510)">
   <rect x="1.5" y="1.5" width="477" height="477" rx="14" fill="#fff" stroke="#0876d4" stroke-width="3"/>
   <text x="240" y="60" text-anchor="middle" style="font-size:33.0px;font-weight:700;fill:#082d60">SafeKit farm-cluster</text>
   <rect x="74" y="88" width="62" height="38" rx="4" fill="#fff" stroke="#082d60" stroke-width="4"/>
