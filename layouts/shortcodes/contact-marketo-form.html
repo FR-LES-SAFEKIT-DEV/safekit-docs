@@ -76,15 +76,16 @@
 }
 </style>
 
+{{- $formId := .Get "formId" | default "1624" -}}
 <div class="contact-marketo-form">
   <form
-    id="mktoForm_1624"
-    class="mktoForm marketo"
-    data-formId="1624"
+    id="mktoForm_{{ $formId }}"
+    class="{{ .Get "formClass" | default "mktoForm marketo" }}"
+    data-formId="{{ $formId }}"
     data-recaptchaSiteKey="6LfknPwtAAAAAGrFSRn97ItGAZvFyCdvQIspy7Y0"
     data-baseUrl="https://pages.atos.net"
     data-customerId="247-MBJ-716"
-    data-campaign="Global-Evidian-Contact Us-2022"
+    data-campaign="{{ .Get "campaign" | default "Global-Evidian-Contact Us-2022" }}"
     data-programMemberField01="{{ .Get "programMemberField01" | default "Contact (REQUIRES AN ANSWER)" }}"
     data-display="{{ .Get "display" | default "none" }}"
     data-visibleFields="{{ .Get "visibleFields" | default "" }}"
@@ -107,4 +108,4 @@
 <script src="/js/jquery.min.js"></script>
 <script src="/js/marketo-translations.js?v=20261122-1"></script>
 <script src="https://pages.atos.net/js/forms2/js/forms2.min.js"></script>
-<script src="/js/contact-marketo.js?v=20261118-1"></script>
+<script src="/js/contact-marketo.js?v=20261215-1"></script>

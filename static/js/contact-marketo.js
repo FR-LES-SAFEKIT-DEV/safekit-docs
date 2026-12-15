@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var formElement = document.getElementById("mktoForm_1624");
+  var formElement = document.querySelector(".contact-marketo-form form[data-formid]");
   if (!formElement || !window.MktoForms2) return;
 
   var params = new URLSearchParams(window.location.search);
