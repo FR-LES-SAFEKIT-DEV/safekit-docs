@@ -41,7 +41,7 @@ Usage:
   1. Ask the assistant questions about SafeKit; the MCP server indexes presales and technical documentation in ChromaDB, making it searchable.
   2. For cluster analysis, provide SafeKit snapshots from both servers and ask the assistant to explain the cluster status.
 
-SafeKit snapshots contain information as IP addresses. For anonymization instructions, see the [SafeKit 8.2 User Guide](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>). Since anonymization removes many files from the snashot, analysis of an anonymized snapshot may be less detailed.
+SafeKit snapshots may contain personal data, such as IP addresses. For anonymization instructions, see the [SafeKit 8.2 User Guide](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>). Anonymization removes many files from the snapshot, which may make the analysis less detailed.
 
 More information: [ SafeKit MCP server 1.0.0 release  ](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
