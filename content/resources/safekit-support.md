@@ -1,20 +1,18 @@
 ---
 title: "SafeKit support and AI assistant"
 canonical: "https://safekit.eviden.com/resources/safekit-support/"
-description: "SafeKit support: contractual support with 24/7 incident reporting, free help from SafeKit AI and a free online training and certification program."
+description: "SafeKit support: free help from SafeKit AI with your LLM or the SafeKit MCP server, contractual support with 24/7 incident reporting, and a free online training and certification program."
 category: "resources"
 lang: "en"
-topics: "Free AI Level 1 Support, Standard Support & Maintenance, Free Certification & Training Program"
-hashpart: "ai-support, standard-support, training"
+topics: "Free AI Level 1 Support, Use SafeKit with Your Favorite LLM, Use the SafeKit MCP Server, Standard Support & Maintenance, Free Certification & Training Program"
+hashpart: "ai-support, llm-support, mcp-server, standard-support, training"
 image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
 # SafeKit support and AI assistant {#safekit-support-and-ai-assistant}
 
-## Free AI Level 1 Support {#ai-support}
-
-**🤖 Use SafeKit with Your Favorite LLM**
+## 🤖 Use SafeKit with Your Favorite LLM {#llm-support}
 
   1. Open an AI assistant such as Claude, ChatGPT, GitHub Copilot, or any other LLM.
   2. Paste the contents of [llms.txt](</llms.txt>) into the chat.
@@ -26,6 +24,20 @@ schemaType: "WebPage"
      * Configuration and setup assistance
      * Technical troubleshooting
      * Log analysis
+
+## 🔌 Use the SafeKit MCP Server {#mcp-server}
+
+The SafeKit MCP server lets AI assistants query the SafeKit documentation and analyze SafeKit snapshots directly.
+
+  * Setup guides for VS Code, Claude Desktop and GitHub Copilot Desktop
+ 
+Installation:
+
+  1. Download [safekit-mcpserver.zip](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/download/v1.0.0/safekit-mcpserver.zip>).
+  2. Follow the instructions in the included `INSTALL.md`.
+
+
+More information: [ SafeKit MCP server 1.0.0 release  ](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
 
 ## Standard Support & Maintenance {#standard-support}
