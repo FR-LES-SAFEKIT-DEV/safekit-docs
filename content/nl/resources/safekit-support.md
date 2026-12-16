@@ -1,60 +1,74 @@
 ---
-title: "SafeKit-support en AI-assistent"
+title: "SafeKit-ondersteuning en AI-assistent"
 canonical: "https://safekit.eviden.com/nl/resources/safekit-support/"
-description: "SafeKit-support: contractuele ondersteuning met 24/7 melding van incidenten, gratis hulp van SafeKit AI en een gratis online trainings- en certificeringsprogramma."
+description: "Krijg hulp bij SafeKit van een AI-assistent of de SafeKit MCP-server. Lees meer over ondersteuning, incidentmeldingen, gratis online training en certificering."
 category: "resources"
 lang: "nl"
-topics: "Gratis AI-ondersteuning niveau 1, Standaard ondersteuning en onderhoud, Gratis certificerings- en trainingsprogramma"
-hashpart: "ai-support, standard-support, training"
+topics: "AI-ondersteuning voor SafeKit, SafeKit gebruiken met een AI-assistent, De SafeKit MCP-server gebruiken, Ondersteuning en onderhoud, Gratis training en certificering"
+hashpart: "ai-support, mcp-server, standard-support, training"
 image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
-# SafeKit-support en AI-assistent {#safekit-support-and-ai-assistant}
+# SafeKit-ondersteuning en AI-assistent {#safekit-support-and-ai-assistant}
 
-## Gratis AI-ondersteuning niveau 1 {#ai-support}
+## 🤖 SafeKit gebruiken met een AI-assistent {#ai-support}
 
-**🤖 Gebruik SafeKit met je favoriete LLM**
-
-  1. Open een AI-assistent zoals Claude, ChatGPT, GitHub Copilot of een andere LLM.
-  2. Plak de inhoud van [ llms.txt ](</llms.txt>) in de chat.
-  3. Om te controleren of de LLM de kennisbank SafeKit correct heeft verwerkt, kunt u de volgende vraag stellen: `What is the default value of maxloop in SafeKit?`
-  4. Het juiste antwoord is `3` .
-  5. Je kunt dan vragen stellen zoals: 
-     * Verkoop- en pre-verkoopvragen
-     * Stapsgewijze installatiehandleiding
-     * Configuratie- en installatiehulp
-     * Technische probleemoplossing
+  1. Open een AI-assistent zoals Claude, ChatGPT of GitHub Copilot.
+  2. Plak de inhoud van [llms.txt](</llms.txt>) in de chat.
+  3. Vraag om te controleren of de assistent de kennisbank van SafeKit kan gebruiken: `What is the default value of maxloop in SafeKit?`
+  4. Het antwoord moet `3` zijn.
+  5. Je kunt ook vragen stellen over:
+     * Verkoop en pre-sales
+     * Installatiestappen
+     * Configuratie
+     * Problemen oplossen
      * Loganalyse
 
+## 🔌 De SafeKit MCP-server gebruiken {#mcp-server}
 
-## Standaard ondersteuning en onderhoud {#standard-support}
+De SafeKit MCP-server verbindt AI-assistenten met de SafeKit-documentatie. De server kan ook SafeKit-snapshots analyseren.
 
-Mits de bijbehorende ondersteunings- en onderhoudskosten worden betaald, heeft de eindgebruiker recht op de volgende diensten op afstand:
+Er zijn installatiehandleidingen voor VS Code, Claude Desktop en GitHub Copilot Desktop.
 
-  * Toegang tot de website voor maximaal vier aangewezen technische contactpersonen van het Europese ondersteuningscentrum, 24 uur per dag, 7 dagen per week, 365 dagen per jaar, om een incident te melden of assistentie aan te vragen.
-  * Online ondersteuning van het ondersteuningscentrum is beschikbaar van maandag tot en met vrijdag van 9:00 tot 17:00 uur (lokale tijd van het Europese callcenter).
-  * Toegang voor maximaal vier aangewezen technische contactpersonen tot een kennisdatabase, veelgestelde vragen en andere online informatievoorzieningen.
-  * Nadat een incident is gemeld, bevestigt Eviden de ontvangst binnen vier uur na aanvang van de werkzaamheden van het ondersteuningscentrum.
-  * Levering van servicepacks, updates en upgrades voor het gelicentieerde product zonder extra kosten.
-  * Recht om kosteloos nieuwe licentiesleutels te verkrijgen in geval van wijziging van de hostnamen van de gelicentieerde server.
-  * Inloggen vereist
+Installatie:
 
+  1. Download [safekit-mcpserver.zip](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/download/v1.0.0/safekit-mcpserver.zip>) en pak het bestand uit.
+  2. Volg de instructies in het meegeleverde bestand `INSTALL.md`.
 
-[ Belbalie ](<https://customercare.evidian.com/>)
+Gebruik:
 
-## Gratis certificerings- en trainingsprogramma {#training}
+  1. Stel de assistent vragen over SafeKit. De MCP-server doorzoekt pre-sales- en technische documentatie die in ChromaDB is opgeslagen.
+  2. Geef snapshots van beide servers om een cluster te controleren. Vraag de assistent om de status van het cluster uit te leggen.
 
-SafeKit biedt een gratis online certificerings- en trainingsprogramma aan over concepten van hoge beschikbaarheid, clusterarchitectuur, installatie, configuratie en beheer – voor zowel mirror als `farm` -modules.
+SafeKit-snapshots kunnen persoonsgegevens bevatten, zoals IP-adressen. Raadpleeg de [SafeKit 8.2-gebruikershandleiding](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>) voor instructies om een snapshot anoniem te maken. Door anonimisering worden veel bestanden verwijderd. Daardoor kan een analyse van een geanonimiseerde snapshot minder gedetailleerd zijn.
 
-  * Online modules die je in je eigen tempo kunt volgen, altijd beschikbaar.
-  * Volledig gratis
-  * Certificaat wordt uitgereikt na voltooiing
-  * 12 video's (~3 uur en 40 minuten) over de introductie, demonstraties, installatie, geavanceerde configuratie en probleemoplossing.
+Meer informatie: [SafeKit MCP-server, release 1.0.0](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
+## Standaardondersteuning en onderhoud {#standard-support}
 
-[ Gratis training en certificering ](</nl/resources/safekit-on-line-training/>)
+Na betaling van de toepasselijke ondersteunings- en onderhoudskosten heeft de eindgebruiker recht op de volgende diensten op afstand:
 
+  * Maximaal vier aangewezen technische contactpersonen kunnen via de website van het Europese Support Centre 24 uur per dag, 7 dagen per week en 365 dagen per jaar een incident melden of hulp aanvragen.
+  * Online ondersteuning is beschikbaar van maandag tot en met vrijdag van 9:00 tot 17:00 uur, in de lokale tijdzone van het Europese callcenter.
+  * Deze contactpersonen hebben ook toegang tot een kennisdatabase, veelgestelde vragen en andere online informatiebronnen.
+  * Eviden bevestigt elk gemeld incident binnen vier werkuren van het Support Centre.
+  * Service Packs, updates en upgrades voor het gelicentieerde product worden zonder extra kosten geleverd.
+  * De eindgebruiker kan kosteloos nieuwe licentiesleutels krijgen als de hostnamen van de gelicentieerde servers veranderen.
+  * Inloggen is vereist.
+
+[Bel het supportteam](<https://customercare.evidian.com/>)
+
+## Gratis trainings- en certificeringsprogramma {#training}
+
+SafeKit biedt gratis online training en certificering. Het programma behandelt hoge beschikbaarheid, clusterarchitectuur, installatie, configuratie en beheer. Het omvat zowel de modules `mirror` als `farm`.
+
+  * Volg de training online, in je eigen tempo en wanneer het jou uitkomt.
+  * Het programma is gratis.
+  * Na afloop ontvang je een certificaat.
+  * 12 video's (ongeveer 3 uur en 40 minuten) behandelen een introductie, demonstraties, installatie, geavanceerde configuratie en probleemoplossing.
+
+[Gratis training en certificering](</nl/resources/safekit-on-line-training/>)
 
 {{%  insert-safekit-hub-nl  %}}
 

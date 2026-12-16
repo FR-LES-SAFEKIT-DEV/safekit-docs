@@ -1,59 +1,74 @@
 ---
 title: "Support SafeKit et assistant IA"
 canonical: "https://safekit.eviden.com/fr/resources/safekit-support/"
-description: "Support SafeKit : support contractuel avec déclaration d’incidents 24h/24 et 7j/7, aide gratuite de SafeKit AI et programme gratuit de formation et certification en ligne."
+description: "Obtenez de l’aide pour SafeKit avec un assistant IA ou le serveur MCP SafeKit. Découvrez le support, le signalement des incidents, la formation en ligne gratuite et la certification."
 category: "resources"
 lang: "fr"
-topics: "Assistance gratuite en IA de niveau 1, Assistance et maintenance standard, Programme de certification et de formation gratuit"
-hashpart: "ai-support, standard-support, training"
+topics: "Utiliser SafeKit avec un assistant IA, Utiliser le serveur MCP SafeKit, Support et maintenance standard, Formation et certification gratuites"
+hashpart: "ai-support, mcp-server, standard-support, training"
 image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
 # Support SafeKit et assistant IA {#safekit-support-and-ai-assistant}
 
-## Assistance gratuite en IA de niveau 1 {#ai-support}
+## 🤖 Utiliser SafeKit avec un assistant IA {#ai-support}
 
-**🤖 Utilisez SafeKit avec votre LLM préféré**
+  1. Ouvrez un assistant IA tel que Claude, ChatGPT ou GitHub Copilot.
+  2. Collez le contenu de [llms.txt](</llms.txt>) dans la conversation.
+  3. Pour vérifier que l’assistant peut utiliser la base de connaissances SafeKit, demandez : `What is the default value of maxloop in SafeKit?`
+  4. La réponse doit être `3`.
+  5. Vous pouvez également poser des questions sur :
+     * Les ventes et l’avant-vente
+     * Les étapes d’installation
+     * La configuration
+     * Le dépannage
+     * L’analyse des journaux
 
-  1. Ouvrez un assistant IA tel que Claude, ChatGPT, GitHub Copilot ou tout autre LLM.
-  2. Collez le contenu de [ llms.txt ](</llms.txt>) dans la conversation.
-  3. Pour vérifier que le LLM a correctement traité la base de connaissances SafeKit , demandez : `What is the default value of maxloop in SafeKit?`
-  4. La bonne réponse est `3` .
-  5. Vous pouvez ensuite poser des questions telles que : 
-     * Questions relatives aux ventes et aux avant-ventes
-     * Guide d'installation étape par étape
-     * Assistance à la configuration et à l'installation
-     * Dépannage technique
-     * Analyse des journaux
+## 🔌 Utiliser le serveur MCP SafeKit {#mcp-server}
 
+Le serveur MCP SafeKit connecte les assistants IA à la documentation SafeKit. Il peut également analyser les snapshots SafeKit.
 
-## Assistance et maintenance standard {#standard-support}
+Des guides de configuration sont disponibles pour VS Code, Claude Desktop et GitHub Copilot Desktop.
 
-Sous réserve du paiement des frais de support et de maintenance correspondants, l'utilisateur final a droit aux services à distance suivants :
+Installation :
 
-  * Accès au site Web pour un maximum de quatre contacts techniques désignés auprès du Centre de support européen, 24 heures sur 24, 7 jours sur 7, 365 jours par an, afin de signaler un incident ou de demander de l'aide.
-  * Assistance en ligne du Centre d'assistance de 9h00 à 17h00, heure locale du Centre d'appels européen, du lundi au vendredi.
-  * Accès pour un maximum de quatre contacts techniques désignés à une base de connaissances, une FAQ et d'autres ressources d'information en ligne.
-  * Après le signalement d'un incident, Eviden accuse réception dans un délai de quatre heures ouvrables du centre d'assistance.
-  * Livraison des packs de services, des mises à jour et des mises à niveau du produit sous licence sans frais supplémentaires.
-  * Droit d'obtenir de nouvelles clés de licence sans frais supplémentaires en cas de changement des noms d'hôte des serveurs sous licence.
-  * Connexion requise
+  1. Téléchargez et décompressez [safekit-mcpserver.zip](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/download/v1.0.0/safekit-mcpserver.zip>).
+  2. Suivez les instructions du fichier `INSTALL.md` inclus.
 
+Utilisation :
 
-[ Service d'appels ](<https://customercare.evidian.com/>)
+  1. Posez des questions sur SafeKit à l’assistant. Le serveur MCP recherche dans la documentation d’avant-vente et la documentation technique stockées dans ChromaDB.
+  2. Pour examiner un cluster, fournissez les snapshots des deux serveurs. Demandez à l’assistant d’expliquer l’état du cluster.
 
-## Programme de certification et de formation gratuit {#training}
+Les snapshots SafeKit peuvent contenir des données personnelles, telles que des adresses IP. Consultez le [Guide d’utilisation SafeKit 8.2](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>) pour savoir comment anonymiser un snapshot. L’anonymisation supprime de nombreux fichiers ; l’analyse d’un snapshot anonymisé peut donc être moins détaillée.
 
-SafeKit propose un programme de certification et de formation en ligne gratuit couvrant les concepts de haute disponibilité, l'architecture de cluster, l'installation, la configuration et l'administration — pour les modules mirror et `farm` .
+Pour en savoir plus : [version 1.0.0 du serveur MCP SafeKit](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
-  * Modules en ligne à votre rythme, disponibles à tout moment
-  * Entièrement gratuit
-  * Certificat délivré à la fin des travaux
-  * 12 vidéos (~3h40min) couvrant l'introduction, les démonstrations, l'installation, la configuration avancée et le dépannage
+## Support et maintenance standard {#standard-support}
 
+Après paiement des frais de support et de maintenance applicables, l’utilisateur final a droit aux services à distance suivants :
 
-Formation et certification gratuites [ ](</fr/resources/safekit-on-line-training/>)
+  * Jusqu’à quatre contacts techniques désignés peuvent utiliser le site Web du Centre de support européen pour signaler un incident ou demander de l’aide. Le site Web est disponible 24 heures sur 24, 7 jours sur 7 et 365 jours par an.
+  * Le support en ligne est disponible du lundi au vendredi, de 9 h à 17 h, selon le fuseau horaire local du Centre d’appels européen.
+  * Ces contacts peuvent également accéder à une base de connaissances, à une FAQ et à d’autres ressources en ligne.
+  * Eviden accuse réception de chaque incident signalé dans un délai de quatre heures ouvrées du Centre de support.
+  * Les Service Packs, mises à jour et mises à niveau du Produit sous licence sont fournis sans frais supplémentaires.
+  * L’utilisateur final peut obtenir de nouvelles clés de licence sans frais supplémentaires si les noms d’hôte des serveurs sous licence changent.
+  * Une connexion est requise.
+
+[Service d’assistance](<https://customercare.evidian.com/>)
+
+## Programme gratuit de formation et de certification {#training}
+
+SafeKit propose une formation et une certification en ligne gratuites. Le programme couvre la haute disponibilité, l’architecture de cluster, l’installation, la configuration et l’administration. Il comprend les modules `mirror` et `farm`.
+
+  * Étudiez en ligne à votre rythme et à tout moment.
+  * Le programme est gratuit.
+  * Vous recevez un certificat à la fin de la formation.
+  * 12 vidéos (environ 3 heures et 40 minutes) présentent une introduction, des démonstrations, l’installation, la configuration avancée et le dépannage.
+
+[Formation et certification gratuites](</fr/resources/safekit-on-line-training/>)
 
 
 {{%  insert-safekit-hub-fr  %}}

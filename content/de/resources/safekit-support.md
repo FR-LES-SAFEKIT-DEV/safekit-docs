@@ -1,60 +1,74 @@
 ---
 title: "SafeKit-Support und KI-Assistent"
 canonical: "https://safekit.eviden.com/de/resources/safekit-support/"
-description: "SafeKit-Support: vertraglicher Support mit Störungsmeldung 24/7, kostenlose Hilfe durch SafeKit AI und ein kostenloses Online-Schulungs- und Zertifizierungsprogramm."
+description: "Erhalten Sie Hilfe zu SafeKit von einem KI-Assistenten oder dem SafeKit-MCP-Server. Erfahren Sie mehr über Support, Störungsmeldungen, kostenlose Online-Schulungen und Zertifizierungen."
 category: "resources"
 lang: "de"
-topics: "Kostenloser KI-Support der Stufe 1, Standard Support & Maintenance, Kostenloses Zertifizierungs- und Schulungsprogramm"
-hashpart: "ai-support, standard-support, training"
+topics: "KI-Unterstützung mit SafeKit, SafeKit mit einem KI-Assistenten verwenden, SafeKit-MCP-Server verwenden, Support und Wartung, Kostenlose Schulungen und Zertifizierungen"
+hashpart: "ai-support, mcp-server, standard-support, training"
 image: "/images/en/safekit-icon-512x512-1.png"
 schemaType: "WebPage"
 ---
 
 # SafeKit-Support und KI-Assistent {#safekit-support-and-ai-assistant}
 
-## Kostenloser KI-Support der Stufe 1 {#ai-support}
+## 🤖 SafeKit mit einem KI-Assistenten verwenden {#ai-support}
 
-**🤖 Verwende SafeKit mit deinem bevorzugten LLM**
-
-  1. Öffnen Sie einen KI-Assistenten wie Claude, ChatGPT, GitHub Copilot oder einen anderen LLM.
-  2. Füge den Inhalt von [ llms.txt ](</llms.txt>) in den Chat ein.
-  3. Um zu überprüfen, ob das LLM die Wissensbasis SafeKit korrekt verarbeitet hat, fragen Sie: `What is the default value of maxloop in SafeKit?`
-  4. Die richtige Antwort lautet `3` .
-  5. Sie können dann Fragen stellen wie: 
-     * Fragen zu Vertrieb und Vorverkauf
-     * Schritt-für-Schritt-Installationsanleitung
-     * Unterstützung bei Konfiguration und Einrichtung
-     * Technische Fehlerbehebung
+  1. Öffnen Sie einen KI-Assistenten wie Claude, ChatGPT oder GitHub Copilot.
+  2. Fügen Sie den Inhalt von [llms.txt](</llms.txt>) in den Chat ein.
+  3. Fragen Sie zur Überprüfung, ob der Assistent die SafeKit-Wissensdatenbank nutzen kann: `What is the default value of maxloop in SafeKit?`
+  4. Die Antwort sollte `3` lauten.
+  5. Sie können auch Fragen zu folgenden Themen stellen:
+     * Vertrieb und Pre-Sales
+     * Installationsschritte
+     * Konfiguration
+     * Fehlerbehebung
      * Log-Analyse
 
+## 🔌 SafeKit-MCP-Server verwenden {#mcp-server}
 
-## Standard Support & Maintenance {#standard-support}
+Der SafeKit-MCP-Server verbindet KI-Assistenten mit der SafeKit-Dokumentation. Er kann auch SafeKit-Snapshots analysieren.
 
-Vorbehaltlich der Zahlung der entsprechenden Support- und Wartungsgebühren hat der Endnutzer Anspruch auf folgende Fernwartungsdienste:
+Einrichtungsanleitungen sind für VS Code, Claude Desktop und GitHub Copilot Desktop verfügbar.
 
-  * Webzugriff für bis zu vier benannte technische Ansprechpartner an das europäische Supportzentrum, 24 Stunden am Tag, 7 Tage die Woche, 365 Tage im Jahr, zum Zweck der Meldung eines Vorfalls oder der Anforderung von Unterstützung.
-  * Online-Support durch das Support-Center von 9:00 bis 17:00 Uhr, europäische Ortszeit, Montag bis Freitag.
-  * Zugang für bis zu vier benannte technische Ansprechpartner zu einer Wissensdatenbank, FAQs und anderen Online-Informationseinrichtungen.
-  * Nach Eingang einer Meldung bestätigt Eviden den Empfang innerhalb von vier Arbeitszeiten des Support-Centers.
-  * Lieferung von Service Packs, Updates und Upgrades für das lizenzierte Produkt ohne zusätzliche Kosten.
-  * Recht auf kostenlose Neubeschaffung von Lizenzschlüsseln im Falle einer Änderung der Hostnamen der lizenzierten Server.
-  * Anmeldung erforderlich
+Installation:
 
+  1. Laden Sie [safekit-mcpserver.zip](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/download/v1.0.0/safekit-mcpserver.zip>) herunter und entpacken Sie die Datei.
+  2. Folgen Sie den Anweisungen in der enthaltenen Datei `INSTALL.md`.
 
-[ Call Desk ](<https://customercare.evidian.com/>)
+Verwendung:
+
+  1. Stellen Sie dem Assistenten Fragen zu SafeKit. Der MCP-Server durchsucht die in ChromaDB gespeicherte Pre-Sales- und technische Dokumentation.
+  2. Um einen Cluster zu überprüfen, stellen Sie Snapshots von beiden Servern bereit. Bitten Sie den Assistenten, den Clusterstatus zu erklären.
+
+SafeKit-Snapshots können personenbezogene Daten wie IP-Adressen enthalten. In der [SafeKit 8.2-Benutzeranleitung](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>) erfahren Sie, wie Sie einen Snapshot anonymisieren. Bei der Anonymisierung werden viele Dateien entfernt. Daher kann die Analyse eines anonymisierten Snapshots weniger detailliert sein.
+
+Weitere Informationen: [SafeKit-MCP-Server, Version 1.0.0](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
+
+## Standard-Support und Wartung {#standard-support}
+
+Nach Zahlung der geltenden Support- und Wartungsgebühren hat der Endnutzer Anspruch auf folgende Remote-Services:
+
+  * Bis zu vier benannte technische Ansprechpartner können über die Website des Europäischen Support-Centers rund um die Uhr an 365 Tagen im Jahr Störungen melden oder Hilfe anfordern.
+  * Online-Support ist von Montag bis Freitag von 9:00 bis 17:00 Uhr verfügbar, jeweils in der Ortszeit des Europäischen Call-Centers.
+  * Diese Ansprechpartner haben außerdem Zugriff auf eine Wissensdatenbank, FAQs und weitere Online-Ressourcen.
+  * Eviden bestätigt jede gemeldete Störung innerhalb von vier Support-Center-Arbeitsstunden.
+  * Service Packs, Updates und Upgrades für das lizenzierte Produkt werden ohne zusätzliche Kosten bereitgestellt.
+  * Der Endnutzer kann kostenlos neue Lizenzschlüssel erhalten, wenn sich die Hostnamen der lizenzierten Server ändern.
+  * Eine Anmeldung ist erforderlich.
+
+[Call Desk](<https://customercare.evidian.com/>)
 
 ## Kostenloses Zertifizierungs- und Schulungsprogramm {#training}
 
-SafeKit bietet ein kostenloses Online-Zertifizierungs- und Schulungsprogramm an, das Hochverfügbarkeitskonzepte, Clusterarchitektur, Installation, Konfiguration und Administration abdeckt – sowohl für das Modul mirror als auch für das Modul `farm` .
+SafeKit bietet kostenlose Online-Schulungen und Zertifizierungen an. Das Programm behandelt Hochverfügbarkeit, Clusterarchitektur, Installation, Konfiguration und Administration. Es umfasst sowohl `mirror`- als auch `farm`-Module.
 
-  * Online-Module im Selbststudium, jederzeit verfügbar
-  * Völlig kostenlos
-  * Zertifikat wird nach Abschluss verliehen
-  * 12 Videos (ca. 3 Stunden 40 Minuten) mit Einführung, Demonstrationen, Installation, erweiterter Konfiguration und Fehlerbehebung
+  * Lernen Sie online und in Ihrem eigenen Tempo, jederzeit.
+  * Das Programm ist kostenlos.
+  * Nach Abschluss erhalten Sie ein Zertifikat.
+  * 12 Videos (etwa 3 Stunden und 40 Minuten) behandeln eine Einführung, Vorführungen, Installation, erweiterte Konfiguration und Fehlerbehebung.
 
-
-[ Kostenlose Schulung und Zertifizierung ](</de/resources/safekit-on-line-training/>)
-
+[Kostenlose Schulungen und Zertifizierungen](</de/resources/safekit-on-line-training/>)
 
 {{%  insert-safekit-hub-de  %}}
 
