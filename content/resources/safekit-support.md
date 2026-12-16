@@ -36,6 +36,12 @@ Installation:
   1. Download [safekit-mcpserver.zip](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/download/v1.0.0/safekit-mcpserver.zip>).
   2. Follow the instructions in the included `INSTALL.md`.
 
+Usage:
+
+  1. Ask the assistant questions about SafeKit; the MCP server indexes presales and technical documentation in ChromaDB, making it searchable.
+  2. For cluster analysis, provide SafeKit snapshots from both servers and ask the assistant to explain the cluster status.
+
+SafeKit snapshots contain information as IP addresses. For anonymization instructions, see the [SafeKit 8.2 User Guide](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>). Since anonymization removes many files from the snashot, analysis of an anonymized snapshot may be less detailed.
 
 More information: [ SafeKit MCP server 1.0.0 release  ](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
