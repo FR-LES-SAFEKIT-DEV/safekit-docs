@@ -10,6 +10,7 @@
         <script>document.write('<base href="' + location.origin + '{{ strings.TrimSuffix "404.html" (urls.Parse .Permalink).Path }}">');</script>
         {{ end }}
             {{ if or (eq .Kind "404") .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
+            {{ if and .Params.large_image_preview (ne .Kind "404") (not .Params.noindex) (not .Params.redirectURL) }}<meta name="robots" content="max-image-preview:large">{{ end }}
             {{ with .Params.redirectURL }}<meta http-equiv="refresh" content="0; url={{ . }}">{{ end }}
     <title>{{ .Title }}{{ if not (strings.Contains (strings.ToLower .Title) "safekit") }} - SafeKit{{ end }}</title>
     {{ with .Params.description }}<meta name="description" content="{{ . }}">{{ end }}
@@ -48,6 +49,7 @@
     {{ with .Params.image }}
     {{ $imageURL := replace (absURL .) $.Site.BaseURL $realBase }}
     {{ $pageSchema = merge $pageSchema (dict "image" $imageURL) }}
+    {{ if $.Params.primary_image }}{{ $pageSchema = merge $pageSchema (dict "primaryImageOfPage" $imageURL) }}{{ end }}
     {{ end }}
     {{ if $isArticle }}{{ $pageSchema = merge $pageSchema (dict "headline" .Title "mainEntityOfPage" $pageURL) }}{{ end }}
     {{ with .Params.hashpart }}
@@ -148,7 +150,7 @@
     {{ $altKey := printf "social-image-alt:%s" (absURL .) }}
     {{ $imageAlt := $.Store.Get $altKey }}
     {{ if and $.Params.image (eq (absURL .) (absURL $.Params.image)) }}
-    {{ $imageAlt = $.Params.imageAlt | default $imageAlt }}
+    {{ $imageAlt = $.Params.image_alt | default $.Params.imageAlt | default $imageAlt }}
     {{ end }}
     {{ if eq (absURL .) (absURL "images/en/safekit-icon-512x512-1.png") }}
     {{ $imageAlt = $imageAlt | default "SafeKit" }}

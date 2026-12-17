@@ -49,6 +49,10 @@ otherwise `imageAlt` when the selected social image matches `image`, or the
 alt text of a matching Markdown image. If no matching description is available,
 the default SafeKit icon uses "SafeKit" and other images use the page title.
 Set the appropriate front matter field for a more accurate description.
+`image_alt` can instead provide the description for both a matching Markdown
+image and its `og:image:alt`. Set `primary_image: true` to identify `image`
+as `primaryImageOfPage`, and `large_image_preview: true` to allow large
+search image previews on an indexable page.
 The home and product pages also describe SafeKit with `SoftwareApplication`
 structured data in every language.
 
