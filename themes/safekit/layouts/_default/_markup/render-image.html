@@ -1,6 +1,7 @@
 {{- $dest := .Destination -}}
 {{- $alt := .Text -}}
-{{- if and .Page.Params.image_alt .Page.Params.image (eq (absURL $dest) (absURL .Page.Params.image)) -}}
+{{- $displayImage := .Page.Params.display_image | default .Page.Params.image -}}
+{{- if and .Page.Params.image_alt $displayImage (eq (absURL $dest) (absURL $displayImage)) -}}
   {{- $alt = .Page.Params.image_alt -}}
 {{- end -}}
 {{- with .PlainText -}}
@@ -71,5 +72,5 @@
      srcset="{{ delimit $srcsetParts ", " }}"
      sizes="(max-width: {{ $displayWidth }}px) 100vw, {{ $displayWidth }}px"
      width="{{ $default.Width }}" height="{{ $default.Height }}"
-     alt="{{ $alt }}"{{ if and .Page.IsHome (eq .Ordinal 0) .Page.Params.image_alt (eq (absURL $dest) (absURL .Page.Params.image)) }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+     alt="{{ $alt }}"{{ if and .Page.IsHome (eq .Ordinal 0) .Page.Params.image_alt $displayImage (eq (absURL $dest) (absURL $displayImage)) }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
 {{- end -}}

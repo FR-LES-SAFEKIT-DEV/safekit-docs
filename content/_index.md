@@ -6,10 +6,15 @@ category: "home"
 lang: "en"
 topics: "What SafeKit does, Choose your protection level, Ready-made modules for your applications, Customer use cases, Simple and predictable pricing, Limitations to consider, SafeKit Video Library"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
-image: "/images/en/safekit-high-availability-software.webp"
+image: "/images/en/safekit-high-availability-software.jpg"
+display_image: "/images/en/safekit-high-availability-software.webp"
 image_alt: "Two servers with real-time replication and automatic failover, serving clients without shared storage"
 primary_image: true
 large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 

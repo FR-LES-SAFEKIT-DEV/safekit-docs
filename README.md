@@ -44,15 +44,19 @@ remain alongside their HTML under `static/`.
 Social sharing metadata uses a page's `socialImage` front matter field if set,
 then its `image` field, then the default `params.socialImage` from `config.toml`.
 Image values can be absolute URLs or site-root-relative paths. Twitter cards
-use the `summary` layout. `og:image:alt` uses `socialImageAlt` if provided,
+use the `summary` layout by default; `twitterCard` overrides it. Optional
+`socialImageWidth`, `socialImageHeight`, and `socialImageType` describe the
+selected social image. `og:image:alt` uses `socialImageAlt` if provided,
 otherwise `imageAlt` when the selected social image matches `image`, or the
 alt text of a matching Markdown image. If no matching description is available,
 the default SafeKit icon uses "SafeKit" and other images use the page title.
 Set the appropriate front matter field for a more accurate description.
 `image_alt` can instead provide the description for both a matching Markdown
-image and its `og:image:alt`. Set `primary_image: true` to identify `image`
-as `primaryImageOfPage`, and `large_image_preview: true` to allow large
-search image previews on an indexable page.
+image and its `og:image:alt`. If the displayed image uses a different format,
+set `display_image` to its path so the same `image_alt` applies to it.
+Set `primary_image: true` to identify `image` as `primaryImageOfPage`, and
+`large_image_preview: true` to allow large search image previews on an
+indexable page.
 The home and product pages also describe SafeKit with `SoftwareApplication`
 structured data in every language.
 

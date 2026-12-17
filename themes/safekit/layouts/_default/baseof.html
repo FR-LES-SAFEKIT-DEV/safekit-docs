@@ -141,7 +141,7 @@
     <meta property="og:title" content="{{ .Title }}">
     {{ with .Params.description }}<meta property="og:description" content="{{ . }}">{{ end }}
     <meta property="og:url" content="{{ $pageURL }}">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="{{ .Params.twitterCard | default "summary" }}">
     <meta name="twitter:title" content="{{ .Title }}">
     {{ with .Params.description }}<meta name="twitter:description" content="{{ . }}">{{ end }}
     {{ with .Params.socialImage | default .Params.image | default .Site.Params.socialImage }}
@@ -158,6 +158,9 @@
     {{ $imageAlt = $.Params.socialImageAlt | default $imageAlt | default $.Title }}
     <meta property="og:image" content="{{ $imageURL }}">
     <meta property="og:image:alt" content="{{ $imageAlt }}">
+    {{ with $.Params.socialImageWidth }}<meta property="og:image:width" content="{{ . }}">{{ end }}
+    {{ with $.Params.socialImageHeight }}<meta property="og:image:height" content="{{ . }}">{{ end }}
+    {{ with $.Params.socialImageType }}<meta property="og:image:type" content="{{ . }}">{{ end }}
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
     {{ if or .IsHome $isProductPage .Params.schemaTrial }}
