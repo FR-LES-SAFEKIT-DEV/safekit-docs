@@ -1,4 +1,10 @@
 {{- $dest := .Destination -}}
+{{- with .PlainText -}}
+  {{- $altKey := printf "social-image-alt:%s" ($dest | absURL) -}}
+  {{- if not ($.Page.Store.Get $altKey) -}}
+    {{- $.Page.Store.Set $altKey . -}}
+  {{- end -}}
+{{- end -}}
 {{- $relPath := strings.TrimPrefix "/" $dest -}}
 {{- $isLocal := and (or (strings.HasPrefix $relPath "images/") (strings.HasPrefix $relPath "wp-content/")) (not (strings.HasPrefix $dest "http")) -}}
 {{- $img := "" -}}

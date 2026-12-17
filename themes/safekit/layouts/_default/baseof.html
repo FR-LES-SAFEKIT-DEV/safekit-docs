@@ -144,7 +144,18 @@
     {{ with .Params.description }}<meta name="twitter:description" content="{{ . }}">{{ end }}
     {{ with .Params.socialImage | default .Params.image | default .Site.Params.socialImage }}
     {{ $imageURL := replace (absURL .) $.Site.BaseURL $realBase }}
+    {{ $content := $.Content }}
+    {{ $altKey := printf "social-image-alt:%s" (absURL .) }}
+    {{ $imageAlt := $.Store.Get $altKey }}
+    {{ if and $.Params.image (eq (absURL .) (absURL $.Params.image)) }}
+    {{ $imageAlt = $.Params.imageAlt | default $imageAlt }}
+    {{ end }}
+    {{ if eq (absURL .) (absURL "images/en/safekit-icon-512x512-1.png") }}
+    {{ $imageAlt = $imageAlt | default "SafeKit" }}
+    {{ end }}
+    {{ $imageAlt = $.Params.socialImageAlt | default $imageAlt | default $.Title }}
     <meta property="og:image" content="{{ $imageURL }}">
+    <meta property="og:image:alt" content="{{ $imageAlt }}">
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
     {{ if or .IsHome $isProductPage .Params.schemaTrial }}
