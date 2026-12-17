@@ -7,13 +7,23 @@ lang: "nl"
 topics: "Wat SafeKit doet, Kies uw beschermingsniveau, Kant-en-klare modules voor uw applicaties, Gebruiksscenario's van klanten, Eenvoudige en voorspelbare prijzen, Beperkingen om rekening mee te houden, SafeKit-videobibliotheek"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 53 expressions"
-image: "/images/nl/safekit-mirror-farm-clusters.svg"
+image: "/images/en/safekit-high-availability-software.jpg"
+display_image: "/images/en/safekit-high-availability-software.webp"
+image_alt: "Twee servers met realtime replicatie en automatische failover bedienen clients zonder gedeelde opslag"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit: software voor hoge beschikbaarheid op Windows en Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![SafeKit Mirror- en Farm-clusters: replicatie, taakverdeling en failover](/images/nl/safekit-mirror-farm-clusters.svg)
+<div class="home-hero">
+
+<div class="home-hero-copy">
 
 SafeKit verandert twee standaardservers in een SANless-cluster met hoge beschikbaarheid dat uw applicaties blijft draaien. Het repliceert uw gegevens in realtime, start uw applicatie opnieuw op de tweede server als de eerste uitvalt, en integreert de uitgevallen server automatisch opnieuw zodra deze is gerepareerd. U installeert het op de servers die u al heeft, zonder gedeelde opslag en zonder dat er clusterkennis vereist is.
 
@@ -21,8 +31,16 @@ Replicatie is synchroon, dus er gaan geen gegevens verloren wanneer een server u
 
 <a class="btn-download" href="/nl/resources/safekit-free-trial/">Start uw gratis proefperiode van 30 dagen ›</a>
 
+</div>
+
+![Twee servers met realtime replicatie en automatische failover bedienen clients zonder gedeelde opslag](/images/en/safekit-high-availability-software.webp)
+
+</div>
+
 
 ## Wat SafeKit doet {#features}
+
+![SafeKit Mirror- en Farm-clusters: replicatie, taakverdeling en failover](/images/nl/safekit-mirror-farm-clusters.svg)
 
 SafeKit combineert vier functies in één product, dat wordt beheerd vanuit één webconsole of één opdrachtregel, op Windows en Linux.
 

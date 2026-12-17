@@ -7,13 +7,23 @@ lang: "fr"
 topics: "Ce que fait SafeKit, Choisissez votre niveau de protection, Modules prêts à l’emploi pour vos applications, Cas d’utilisation des clients, Tarification simple et prévisible, Limites à prendre en compte, Vidéothèque SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 60 expressions"
-image: "/images/fr/safekit-mirror-farm-clusters.svg"
+image: "/images/en/safekit-high-availability-software.jpg"
+display_image: "/images/en/safekit-high-availability-software.webp"
+image_alt: "Deux serveurs avec réplication en temps réel et basculement automatique fournissent des services aux clients sans stockage partagé"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit : logiciel de haute disponibilité Windows et Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![Clusters Mirror et Farm SafeKit : réplication, équilibrage de charge et failover](/images/fr/safekit-mirror-farm-clusters.svg)
+<div class="home-hero">
+
+<div class="home-hero-copy">
 
 SafeKit transforme deux serveurs standard en un cluster de haute disponibilité sans SAN qui assure la continuité de vos applications. Il réplique vos données en temps réel, redémarre votre application sur le second serveur si le premier tombe en panne, et réintègre automatiquement le serveur défaillant une fois qu’il est réparé. Vous l’installez sur les serveurs que vous possédez déjà, sans stockage partagé ni expertise en matière de cluster.
 
@@ -21,8 +31,16 @@ La réplication est synchrone, donc aucune donnée n’est perdue en cas de déf
 
 <a class="btn-download" href="/fr/resources/safekit-free-trial/">Commencez votre essai gratuit de 30 jours ›</a>
 
+</div>
+
+![Deux serveurs avec réplication en temps réel et basculement automatique fournissent des services aux clients sans stockage partagé](/images/en/safekit-high-availability-software.webp)
+
+</div>
+
 
 ## Ce que fait SafeKit {#features}
+
+![Clusters Mirror et Farm SafeKit : réplication, équilibrage de charge et failover](/images/fr/safekit-mirror-farm-clusters.svg)
 
 SafeKit combine quatre fonctions dans un seul produit, géré à partir d’une console web ou d’une ligne de commande, sous Windows et Linux.
 

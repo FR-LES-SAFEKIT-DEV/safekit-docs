@@ -7,13 +7,23 @@ lang: "it"
 topics: "Cosa fa SafeKit, Scegli il tuo livello di protezione, Moduli pronti all’uso per le tue applicazioni, Casi d’uso dei clienti, Prezzi semplici e prevedibili, Limitazioni da considerare, Videoteca SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 42 expressions"
-image: "/images/it/safekit-mirror-farm-clusters.svg"
+image: "/images/en/safekit-high-availability-software.jpg"
+display_image: "/images/en/safekit-high-availability-software.webp"
+image_alt: "Due server con replica in tempo reale e failover automatico forniscono servizi ai client senza storage condiviso"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit: software di alta disponibilità per Windows e Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![Cluster Mirror e Farm SafeKit: replica, bilanciamento del carico e failover](/images/it/safekit-mirror-farm-clusters.svg)
+<div class="home-hero">
+
+<div class="home-hero-copy">
 
 SafeKit trasforma due server standard in un cluster ad alta disponibilità SANless che mantiene le applicazioni in esecuzione. Replica i dati in tempo reale, riavvia l’applicazione sul secondo server in caso di guasto del primo e reintegra automaticamente il server guasto una volta riparato. Si installa sui server già in uso, senza necessità di storage condiviso e senza competenze specifiche sui cluster.
 
@@ -21,8 +31,16 @@ La replica è sincrona, quindi nessun dato viene perso in caso di guasto di un s
 
 <a class="btn-download" href="/it/resources/safekit-free-trial/">Inizia la tua prova gratuita di 30 giorni ›</a>
 
+</div>
+
+![Due server con replica in tempo reale e failover automatico forniscono servizi ai client senza storage condiviso](/images/en/safekit-high-availability-software.webp)
+
+</div>
+
 
 ## Cosa fa SafeKit {#features}
+
+![Cluster Mirror e Farm SafeKit: replica, bilanciamento del carico e failover](/images/it/safekit-mirror-farm-clusters.svg)
 
 SafeKit combina quattro funzioni in un unico prodotto, gestibile da un’unica console web o da un’unica riga di comando, su Windows e Linux.
 

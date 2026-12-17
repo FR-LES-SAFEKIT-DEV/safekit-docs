@@ -7,13 +7,23 @@ lang: "ar"
 topics: "ماذا يفعل SafeKit؟, اختر مستوى الحماية الخاص بك, وحدات جاهزة لتطبيقاتك, حالات استخدام العملاء, أسعار بسيطة ويمكن التنبؤ بها, القيود التي يجب مراعاتها, مكتبة فيديوهات SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 44 expressions"
-image: "/images/ar/safekit-mirror-farm-clusters.svg"
+image: "/images/en/safekit-high-availability-software.jpg"
+display_image: "/images/en/safekit-high-availability-software.webp"
+image_alt: "خادمان مع نسخ متماثل في الوقت الفعلي وتحويل تلقائي عند الفشل، يخدمان العملاء دون تخزين مشترك"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit: برنامج التوافر العالي لـ Windows و Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-![مجموعتا Mirror وFarm من SafeKit: النسخ المتماثل وموازنة الحمل وتجاوز الفشل](/images/ar/safekit-mirror-farm-clusters.svg)
+<div class="home-hero">
+
+<div class="home-hero-copy">
 
 يحوّل SafeKit خادمين قياسيين إلى مجموعة عالية التوافر خالية من شبكة التخزين (SANless) تحافظ على تشغيل تطبيقاتك. فهو ينسخ بياناتك في الوقت الفعلي، ويعيد تشغيل تطبيقك على الخادم الثاني إذا تعطل الأول، ويعيد دمج الخادم المعطل تلقائيًا بمجرد إصلاحه. يمكنك تثبيته على الخوادم الموجودة لديك بالفعل، دون الحاجة إلى تخزين مشترك أو خبرة في المجموعات.
 
@@ -21,8 +31,16 @@ schemaType: "WebPage"
 
 <a class="btn-download" href="/ar/resources/safekit-free-trial/">ابدأ تجربتك المجانية لمدة 30 يومًا ›</a>
 
+</div>
+
+![خادمان مع نسخ متماثل في الوقت الفعلي وتحويل تلقائي عند الفشل، يخدمان العملاء دون تخزين مشترك](/images/en/safekit-high-availability-software.webp)
+
+</div>
+
 
 ## ماذا يفعل SafeKit؟ {#features}
+
+![مجموعتا Mirror وFarm من SafeKit: النسخ المتماثل وموازنة الحمل وتجاوز الفشل](/images/ar/safekit-mirror-farm-clusters.svg)
 
 يجمع SafeKit أربع وظائف في منتج واحد، تتم إدارتها من وحدة تحكم ويب واحدة أو سطر أوامر واحد، على نظامي التشغيل Windows و Linux.
 
