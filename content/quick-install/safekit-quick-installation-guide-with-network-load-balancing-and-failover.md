@@ -6,11 +6,31 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Apache, SafeKit High Availability Limitations, Overview of the SafeKit / Apache solution, Installation of the SafeKit / Apache solution on Windows and Linux (apachefarm.safe), Step by step configuration of the SafeKit / Apache solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Apache load balancing (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Step-by-step guide: install the SafeKit apache_farm.safe module on Windows or Linux for network load balancing and failover of Apache web servers.
+
+</div>
+
+![SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Install SafeKit for Apache load balancing (apachefarm.safe)](/images/en/safekit-farm-apache-1024-install.svg "w:512")
 

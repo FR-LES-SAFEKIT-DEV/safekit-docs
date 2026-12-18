@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Apache, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Apache, Installation de la solution SafeKit/Apache sous Windows et Linux (apachefarm.safe), Configuration pas à pas de la solution SafeKit/Apache, Démonstration de la solution farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour l’équilibrage de charge Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guide pas à pas : installez le module SafeKit apache_farm.safe sous Windows ou Linux pour l’équilibrage de charge réseau et le basculement des serveurs web Apache.
+
+</div>
+
+![Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Installer SafeKit pour l’équilibrage de charge Apache (apachefarm.safe)](/images/fr/safekit-farm-apache-1024-install.svg "w:512")
 

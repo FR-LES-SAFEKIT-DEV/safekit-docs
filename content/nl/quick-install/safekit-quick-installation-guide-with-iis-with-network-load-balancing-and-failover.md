@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor IIS, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/IIS-oplossing, Installatie van de SafeKit/IIS-oplossing op Windows (iisfarm.safe), Stapsgewijze configuratie van de SafeKit/IIS-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-iis-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "SafeKit-module voor een webapplicatie, aangesloten op een cluster met twee servers met netwerklastverdeling en automatische failover voor clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # IIS: SafeKit installeren voor load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module iis_farm.safe op Windows voor netwerkloadbalancing en failover van IIS-webservers op een virtueel IP-adres.
+
+</div>
+
+![SafeKit-module voor een webapplicatie, aangesloten op een cluster met twee servers met netwerklastverdeling en automatische failover voor clientapparaten](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![IIS: SafeKit installeren voor load balancing (iisfarm.safe)](/images/nl/safekit-farm-iis-1024-install.svg "w:512")
 

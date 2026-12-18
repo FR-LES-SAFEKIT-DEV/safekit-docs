@@ -7,11 +7,31 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per NGINX, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/NGINX, Installazione della soluzione SafeKit/NGINX su Windows e Linux (farm.safe), Configurazione passo-passo della soluzione SafeKit/NGINX, Dimostrazione della soluzione farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-farm-nginx-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Modulo SafeKit per un'applicazione web collegato a un cluster di due server con bilanciamento del carico di rete e failover automatico per i dispositivi client"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per il bilanciamento del carico di NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guida passo passo: installa il modulo SafeKit farm.safe su Windows o Linux per il bilanciamento del carico di rete e il failover dei server NGINX.
+
+</div>
+
+![Modulo SafeKit per un'applicazione web collegato a un cluster di due server con bilanciamento del carico di rete e failover automatico per i dispositivi client](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Installa SafeKit per il bilanciamento del carico di NGINX (farm.safe)](/images/it/safekit-farm-nginx-1024-install.svg "w:512")
 

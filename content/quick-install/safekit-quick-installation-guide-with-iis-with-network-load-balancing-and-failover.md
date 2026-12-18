@@ -6,11 +6,31 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for IIS, SafeKit High Availability Limitations, Overview of the SafeKit / IIS solution, Installation of the SafeKit / IIS solution on Windows (iisfarm.safe), Step by step configuration of the SafeKit / IIS solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-iis-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for IIS load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Step-by-step guide: install the SafeKit iis_farm.safe module on Windows for network load balancing and failover of IIS web servers on a virtual IP.
+
+</div>
+
+![SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Install SafeKit for IIS load balancing (iisfarm.safe)](/images/en/safekit-farm-iis-1024-install.svg "w:512")
 

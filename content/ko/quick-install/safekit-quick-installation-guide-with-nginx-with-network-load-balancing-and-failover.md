@@ -7,11 +7,31 @@ lang: "ko"
 topics: "NGINX 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/NGINX 솔루션 개요, Windows 및 Linux에 SafeKit/NGINX 솔루션 설치 (farm.safe), SafeKit/NGINX 솔루션 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-farm-nginx-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: NGINX 부하 분산 (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: NGINX 서버의 네트워크 부하 분산 및 장애 조치를 위한 Windows 또는 Linux용 SafeKit farm.safe 모듈 설치.
+
+</div>
+
+![클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![SafeKit 설치: NGINX 부하 분산 (farm.safe)](/images/ko/safekit-farm-nginx-1024-install.svg "w:512")
 

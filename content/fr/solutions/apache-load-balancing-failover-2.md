@@ -7,12 +7,32 @@ lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour Apache ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour Apache ?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/fr/safekit-farm-apache-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
 ---
 
 # Équilibrage de charge et basculement intégrés pour Apache {#built-in-load-balancing-and-failover-for-apache}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Équilibrage de charge et haute disponibilité Apache avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique sur serveurs standard, sans matériel NLB.
+
+</div>
+
+![Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-fr app="Apache" guide="/fr/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/fr/safekit-farm-apache-1024.svg"  %}}

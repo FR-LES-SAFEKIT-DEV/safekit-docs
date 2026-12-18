@@ -7,12 +7,32 @@ lang: "ko"
 topics: "SafeKit farm 클러스터: 소프트웨어 부하 분산 및 자동 페일오버, Apache용 SafeKit farm 클러스터는 어떻게 작동합니까?, 비교: SafeKit farm 클러스터와 하드웨어 로드 밸런서, 비디오 가이드: SafeKit farm 클러스터 구성, SafeKit은 Apache용 네트워크 부하 분산을 어떻게 구현합니까?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-farm-apache-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
 ---
 
 # Apache용 내장 부하 분산 및 장애 조치 {#built-in-load-balancing-and-failover-for-apache}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit으로 구현하는 Apache 부하 분산 및 고가용성: 가상 IP, 애플리케이션 모니터링, 자동 장애 조치를 NLB 하드웨어 없이 표준 서버에서 제공합니다.
+
+</div>
+
+![클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-ko app="Apache" guide="/ko/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/" img="/images/ko/safekit-farm-apache-1024.svg"  %}}

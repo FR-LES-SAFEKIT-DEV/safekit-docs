@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "NGINX 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/NGINX 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit/NGINX 解决方案 (farm.safe), SafeKit/NGINX 解决方案的分步配置, SafeKit farm 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-farm-nginx-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "用于 Web 应用程序的 SafeKit 模块，连接到具有网络负载均衡和自动故障转移功能的双服务器集群，为客户端设备提供服务"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：NGINX 负载均衡（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：在 Windows 或 Linux 上安装 SafeKit farm.safe 模块，实现 NGINX 服务器的网络负载均衡和故障转移。
+
+</div>
+
+![用于 Web 应用程序的 SafeKit 模块，连接到具有网络负载均衡和自动故障转移功能的双服务器集群，为客户端设备提供服务](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![安装 SafeKit：NGINX 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-nginx-1024-install.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ar"
 topics: "دليل التثبيت السريع Apache عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Apache, تثبيت حل SafeKit/Apache على نظامي Windows و Linux (apachefarm.safe), إعداد حل SafeKit/Apache خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit apache_farm.safe على Windows أو Linux لموازنة أحمال الشبكة وتجاوز الفشل لخوادم الويب Apache.
+
+</div>
+
+![وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![تثبيت SafeKit لموازنة الحمل لـ Apache (apachefarm.safe)](/images/ar/safekit-farm-apache-1024-install.svg "w:512")
 

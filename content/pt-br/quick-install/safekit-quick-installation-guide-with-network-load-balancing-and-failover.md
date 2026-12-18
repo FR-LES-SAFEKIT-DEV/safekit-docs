@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Apache, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Apache, Instalação da solução SafeKit/Apache no Windows e Linux (apachefarm.safe), Configuração passo a passo da solução SafeKit/Apache, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Módulo SafeKit para uma aplicação web conectado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga de Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit apache_farm.safe no Windows ou Linux para balanceamento de carga de rede e failover de servidores web Apache.
+
+</div>
+
+![Módulo SafeKit para uma aplicação web conectado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Instalar SafeKit para balanceamento de carga de Apache (apachefarm.safe)](/images/pt-br/safekit-farm-apache-1024-install.svg "w:512")
 

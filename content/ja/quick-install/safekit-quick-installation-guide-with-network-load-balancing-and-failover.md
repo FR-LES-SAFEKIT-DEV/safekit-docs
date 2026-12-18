@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Apache の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Apache ソリューションの概要, Windows および Linux への SafeKit/Apache ソリューションのインストール (apachefarm.safe), SafeKit/Apache ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Apache の負荷分散（apache_farm.safe） {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：Windows または Linux に SafeKit の apache_farm.safe モジュールを導入し、Apache サーバーの負荷分散とフェイルオーバーを実現。
+
+</div>
+
+![Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![SafeKit のインストール：Apache の負荷分散（apachefarm.safe）](/images/ja/safekit-farm-apache-1024-install.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para IIS, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/IIS, Instalação da solução SafeKit/IIS no Windows (iisfarm.safe), Configuração passo a passo da solução SafeKit/IIS, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-pt/safekit-farm-iis-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Módulo SafeKit para uma aplicação web ligado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceamento de carga de IIS (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit iis_farm.safe em Windows para balanceamento de carga de rede e failover de servidores web IIS num IP virtual.
+
+</div>
+
+![Módulo SafeKit para uma aplicação web ligado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Instalar SafeKit: balanceamento de carga de IIS (iisfarm.safe)](/images/pt-pt/safekit-farm-iis-1024-install.svg "w:512")
 

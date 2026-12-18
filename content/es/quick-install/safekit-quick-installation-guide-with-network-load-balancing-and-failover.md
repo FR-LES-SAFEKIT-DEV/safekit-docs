@@ -7,11 +7,31 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para Apache, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/Apache, Instalación de la solución SafeKit/Apache en Windows y Linux (apachefarm.safe), Configuración paso a paso de la solución SafeKit/Apache, Demostración de la solución farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-farm-apache-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "Módulo SafeKit para una aplicación web conectado a un clúster de dos servidores con equilibrio de carga de red y conmutación por error automática para dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceo de carga de Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guía paso a paso: instale el módulo SafeKit apache_farm.safe en Windows o Linux para equilibrio de carga de red y conmutación por error de servidores web Apache.
+
+</div>
+
+![Módulo SafeKit para una aplicación web conectado a un clúster de dos servidores con equilibrio de carga de red y conmutación por error automática para dispositivos cliente](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![Instalar SafeKit: balanceo de carga de Apache (apachefarm.safe)](/images/es/safekit-farm-apache-1024-install.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ar"
 topics: "دليل التثبيت السريع NGINX عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/NGINX, تثبيت حل SafeKit/NGINX على نظامي Windows و Linux (farm.safe), إعداد حل SafeKit/NGINX خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-nginx-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-web.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-web.webp"
+image_alt: "وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ NGINX (farm.safe) {#install-safekit-for-nginx-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit farm.safe على Windows أو Linux لموازنة أحمال الشبكة وتجاوز الفشل لخوادم NGINX.
+
+</div>
+
+![وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-web.webp)
+
+</div>
 
 ![تثبيت SafeKit لموازنة الحمل لـ NGINX (farm.safe)](/images/ar/safekit-farm-nginx-1024-install.svg "w:512")
 
