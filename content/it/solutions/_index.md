@@ -7,12 +7,34 @@ lang: "it"
 topics: "Moduli HA SafeKit e guide rapide all’installazione"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 14 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "Icone di applicazioni collegate a due server protetti e dispositivi client"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Soluzioni SafeKit {#safekit-solutions}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit offre moduli di alta disponibilità pronti all’uso per database, server web, macchine virtuali, container, ambienti cloud e applicazioni di sicurezza su Windows e Linux.
+
+Esplora le soluzioni qui sotto per trovare moduli preconfigurati e guide rapide all’installazione per replica in tempo reale, failover automatico e bilanciamento del carico.
+
+</div>
+
+![Icone di applicazioni collegate a due server protetti e dispositivi client](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 {{%  insert-safekit-modules-it  %}}
 

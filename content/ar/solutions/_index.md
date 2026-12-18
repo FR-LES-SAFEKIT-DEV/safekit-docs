@@ -7,12 +7,34 @@ lang: "ar"
 topics: "وحدات SafeKit HA وأدلة التثبيت السريع"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 17 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # حلول SafeKit {#safekit-solutions}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+يوفر SafeKit وحدات توافر عالٍ جاهزة للاستخدام لقواعد البيانات وخوادم الويب والأجهزة الافتراضية والحاويات والبيئات السحابية وتطبيقات الأمان على Windows وLinux.
+
+استكشف الحلول أدناه للعثور على وحدات مهيأة مسبقًا وأدلة تثبيت سريعة للنسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي وموازنة الحمل.
+
+</div>
+
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 {{%  insert-safekit-modules-ar  %}}
 

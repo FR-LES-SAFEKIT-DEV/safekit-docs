@@ -7,12 +7,34 @@ lang: "de"
 topics: "SafeKit-HA-Module & Kurzanleitungen"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 23 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit-Lösungen {#safekit-solutions}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit bietet sofort einsetzbare Hochverfügbarkeitsmodule für Datenbanken, Webserver, virtuelle Maschinen, Container, Cloud-Umgebungen und Sicherheitsanwendungen unter Windows und Linux.
+
+Entdecken Sie unten vorkonfigurierte Module und Kurzanleitungen für Echtzeit-Replikation, automatisches Failover und Lastverteilung.
+
+</div>
+
+![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 {{%  insert-safekit-modules-de  %}}
 
