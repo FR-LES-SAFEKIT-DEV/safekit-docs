@@ -7,11 +7,33 @@ lang: "ko"
 topics: "SafeKit/Milestone XProtect 솔루션의 이전 단계별 구성"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Milestone용 레거시 SafeKit 구성 {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+장애 조치에 필요한 가상 IP 설정을 포함한 Milestone XProtect용 SafeKit의 이전 단계별 구성입니다. 참고용으로 보관합니다.
+
+자세한 내용은 아래 정보를 참조하세요.
+
+</div>
+
+![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Milestone용 레거시 SafeKit 구성](/images/ko/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 

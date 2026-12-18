@@ -7,11 +7,33 @@ lang: "ar"
 topics: "دليل التثبيت السريع Milestone XProtect عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Milestone XProtect, تثبيت حل SafeKit/Milestone XProtect على Windows (milestone.safe), إعداد حل SafeKit/Milestone XProtect خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit milestone.safe للنسخ في الوقت الفعلي وتجاوز الفشل لـ Milestone XProtect Management Server.
+
+اطلع على المعلومات أدناه لمزيد من التفاصيل.
+
+</div>
+
+![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ Milestone XProtect (milestone.safe)](/images/ar/safekit-milestone-xprotect-1024-install.svg "w:512")
 

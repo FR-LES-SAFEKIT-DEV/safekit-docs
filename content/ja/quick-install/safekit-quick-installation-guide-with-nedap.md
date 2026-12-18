@@ -7,11 +7,33 @@ lang: "ja"
 topics: "Nedap の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Nedap ソリューションの概要, Windows への SafeKit/Nedap ソリューションのインストール (nedap.safe), SafeKit/Nedap ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-nedap-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe） {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：SafeKit の nedap.safe モジュールを導入し、Windows 上の Nedap AEOS 入退室管理のリアルタイムレプリケーションと自動フェイルオーバーを実現。
+
+詳しくは以下の情報をご覧ください。
+
+</div>
+
+![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![SafeKit のインストール：Nedap AEOS の高可用性（nedap.safe）](/images/ja/safekit-nedap-1024-install.svg "w:512")
 

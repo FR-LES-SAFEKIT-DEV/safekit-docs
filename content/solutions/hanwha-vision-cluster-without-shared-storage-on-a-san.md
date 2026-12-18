@@ -6,12 +6,34 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyper-V cluster work?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native Hyper-V clustering, Video guide: configuring a SafeKit Hyper-V cluster, How does SafeKit implement a high availability cluster for Hanwha Vision without a SAN?, SafeKit a recognized solution on the security market"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
-image: "/images/en/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hanwha Vision"]
 ---
 
 # Hanwha Vision VMS redundancy with automatic failover {#hanwha-vision-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability for Hanwha Vision video management: SafeKit replicates its Hyper-V virtual machine between two servers with automatic failover, no SAN.
+
+Explore the solution and configuration details below.
+
+</div>
+
+![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-en app="Hanwha Vision"  %}}

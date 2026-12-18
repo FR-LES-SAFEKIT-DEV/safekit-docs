@@ -7,11 +7,33 @@ lang: "ja"
 topics: "Milestone XProtect の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Milestone XProtect ソリューションの概要, Windows への SafeKit/Milestone XProtect ソリューションのインストール (milestone.safe), SafeKit/Milestone XProtect ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe） {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：SafeKit の milestone.safe モジュールを導入し、Milestone XProtect Management Server のリアルタイムレプリケーションとフェイルオーバーを実現。
+
+詳しくは以下の情報をご覧ください。
+
+</div>
+
+![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![SafeKit のインストール：Milestone XProtect の高可用性（milestone.safe）](/images/ja/safekit-milestone-xprotect-1024-install.svg "w:512")
 

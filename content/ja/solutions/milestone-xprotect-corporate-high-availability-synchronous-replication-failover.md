@@ -7,12 +7,34 @@ lang: "ja"
 topics: "SafeKit 高可用性：主なメリット, Milestone XProtect 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで Milestone XProtect 向けの高可用性クラスターをどのように実装しますか？, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ja/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Milestone XProtect"]
 ---
 
 # Milestone XProtect の冗長化（自動フェイルオーバー） {#milestone-xprotect-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による Milestone XProtect の高可用性：Management Server と SQL データベースの同期レプリケーションと自動フェイルオーバー。
+
+以下のソリューションと設定の詳細をご覧ください。
+
+</div>
+
+![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-ja app="Milestone XProtect" guide="/ja/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/ja/safekit-milestone-xprotect-1024.svg"  %}}

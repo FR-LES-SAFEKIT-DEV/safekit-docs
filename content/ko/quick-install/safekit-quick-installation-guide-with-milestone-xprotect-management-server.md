@@ -7,11 +7,33 @@ lang: "ko"
 topics: "Milestone XProtect 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Milestone XProtect 솔루션 개요, Windows에 SafeKit/Milestone XProtect 솔루션 설치 (milestone.safe), SafeKit/Milestone XProtect 솔루션의 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Milestone XProtect 고가용성 (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: Milestone XProtect Management Server의 실시간 복제 및 장애 조치를 위한 SafeKit milestone.safe 모듈 설치.
+
+자세한 내용은 아래 정보를 참조하세요.
+
+</div>
+
+![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![SafeKit 설치: Milestone XProtect 고가용성 (milestone.safe)](/images/ko/safekit-milestone-xprotect-1024-install.svg "w:512")
 

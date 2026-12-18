@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "Milestone XProtect 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Milestone XProtect 解决方案概述, 在 Windows 上安装 SafeKit/Milestone XProtect 解决方案 (milestone.safe), SafeKit/Milestone XProtect 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Milestone XProtect 高可用（milestone.safe） {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：安装 SafeKit milestone.safe 模块，实现 Milestone XProtect Management Server 的实时复制和故障转移。
+
+请参阅以下信息以了解更多详情。
+
+</div>
+
+![即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![安装 SafeKit：Milestone XProtect 高可用（milestone.safe）](/images/zh-hans/safekit-milestone-xprotect-1024-install.svg "w:512")
 

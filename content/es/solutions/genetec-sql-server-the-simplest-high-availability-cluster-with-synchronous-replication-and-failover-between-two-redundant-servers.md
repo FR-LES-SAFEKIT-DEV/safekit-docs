@@ -7,12 +7,34 @@ lang: "es"
 topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para Genetec SQL?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Genetec SQL sin SAN?, SafeKit una solución reconocida en el mercado de la seguridad"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-genetec-sql-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Genetec SQL"]
 ---
 
 # Alta disponibilidad de Genetec SQL Server sin pérdida de datos {#genetec-sql-server-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad para la base de datos SQL Server de Genetec: clúster SafeKit de dos nodos con replicación síncrona y conmutación por error automática, sin SAN.
+
+Explore la solución y los detalles de configuración a continuación.
+
+</div>
+
+![Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-es app="Genetec SQL" guide="/es/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/es/safekit-genetec-sql-1024.svg"  %}}

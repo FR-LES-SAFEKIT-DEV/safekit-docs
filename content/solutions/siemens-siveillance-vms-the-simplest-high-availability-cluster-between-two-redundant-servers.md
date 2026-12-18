@@ -6,12 +6,34 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Milestone XProtect?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/images/en/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
 
 # Siemens Siveillance VMS redundancy with automatic failover {#siemens-siveillance-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Siemens Siveillance VMS high availability with SafeKit: the SiveillanceVMS.safe module provides real-time replication and failover on two servers.
+
+Explore the solution and configuration details below.
+
+</div>
+
+![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ## SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 

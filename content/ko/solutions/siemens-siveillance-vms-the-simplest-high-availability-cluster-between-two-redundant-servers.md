@@ -7,12 +7,34 @@ lang: "ko"
 topics: "Siemens Siveillance VMS 및 SQL을 사용한 SafeKit 빠른 설치 가이드(SiveillanceVMS.safe mirror 모듈), SafeKit 고가용성: 주요 이점, Milestone XProtect용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 다른 클러스터링 솔루션, 동영상 가이드: SafeKit mirror 클러스터 구성, SafeKit은 SAN 없이 Milestone XProtect용 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
 
 # 자동 장애 조치를 지원하는 Siemens Siveillance VMS 이중화 {#siemens-siveillance-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit으로 구현하는 Siemens Siveillance VMS 고가용성: SiveillanceVMS.safe 모듈이 서버 2대에서 실시간 복제 및 장애 조치를 제공합니다.
+
+아래에서 솔루션과 구성 세부 정보를 확인하세요.
+
+</div>
+
+![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ## Siemens Siveillance VMS 및 SQL을 사용한 SafeKit 빠른 설치 가이드(SiveillanceVMS.safe mirror 모듈) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 

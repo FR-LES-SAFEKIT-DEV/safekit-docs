@@ -7,12 +7,34 @@ lang: "ar"
 topics: "دليل التثبيت السريع SafeKit مع Siemens Siveillance VMS SQL (وحدة SiveillanceVMS.safe mirror), التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Milestone XProtect؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Milestone XProtect بدون SAN؟"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
 
 # التكرار لـ Siemens Siveillance VMS مع تجاوز الفشل التلقائي {#siemens-siveillance-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لـ Siemens Siveillance VMS مع SafeKit: توفر وحدة SiveillanceVMS.safe النسخ في الوقت الفعلي وتجاوز الفشل على خادمين.
+
+استكشف الحل وتفاصيل الإعداد أدناه.
+
+</div>
+
+![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ## دليل التثبيت السريع SafeKit مع Siemens Siveillance VMS SQL (وحدة SiveillanceVMS.safe mirror) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 

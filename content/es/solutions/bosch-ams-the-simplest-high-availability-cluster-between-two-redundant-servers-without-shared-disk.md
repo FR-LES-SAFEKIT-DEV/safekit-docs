@@ -7,12 +7,34 @@ lang: "es"
 topics: "SafeKit: clúster Hyper-V de 2 nodos sin SAN, ¿Cómo funciona el clúster Hyper-V de SafeKit?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente al clustering nativo de Hyper-V, Guía en vídeo: configurar un clúster Hyper-V de SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Bosch AMS sin SAN?, SafeKit una solución reconocida en el mercado de la seguridad"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch AMS"]
 ---
 
 # Redundancia de Bosch AMS con failover automático {#bosch-ams-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad para la gestión de accesos Bosch AMS: SafeKit replica su máquina virtual Hyper-V entre dos servidores con conmutación por error automática, sin SAN.
+
+Explore la solución y los detalles de configuración a continuación.
+
+</div>
+
+![Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-es app="Bosch AMS"  %}}

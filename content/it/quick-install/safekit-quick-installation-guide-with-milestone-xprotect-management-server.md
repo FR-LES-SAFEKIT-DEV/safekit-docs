@@ -7,11 +7,33 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Milestone XProtect, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Milestone XProtect, Installazione della soluzione SafeKit/Milestone XProtect su Windows (milestone.safe), Configurazione passo-passo della soluzione SafeKit/Milestone XProtect, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’HA di Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guida passo passo: installa il modulo SafeKit milestone.safe per la replica in tempo reale e il failover del Milestone XProtect Management Server.
+
+Consulta le informazioni seguenti per maggiori dettagli.
+
+</div>
+
+![Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Installa SafeKit per l’HA di Milestone XProtect (milestone.safe)](/images/it/safekit-milestone-xprotect-1024-install.svg "w:512")
 

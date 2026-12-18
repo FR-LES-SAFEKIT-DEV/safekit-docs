@@ -7,12 +7,34 @@ lang: "pt-pt"
 topics: "Guia de instalação rápida SafeKit com Siemens Siveillance VMS e SQL (módulo mirror SiveillanceVMS.safe), Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Milestone XProtect?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para Milestone XProtect sem SAN?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-pt/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
 
 # Siemens Siveillance VMS: redundância com failover automático {#siemens-siveillance-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade de Siemens Siveillance VMS com SafeKit: o módulo SiveillanceVMS.safe oferece replicação em tempo real e failover em dois servidores.
+
+Explore a solução e os detalhes de configuração abaixo.
+
+</div>
+
+![Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ## Guia de instalação rápida SafeKit com Siemens Siveillance VMS e SQL (módulo mirror SiveillanceVMS.safe) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 

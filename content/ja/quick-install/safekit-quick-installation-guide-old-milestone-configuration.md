@@ -7,11 +7,33 @@ lang: "ja"
 topics: "SafeKit/Milestone XProtect ソリューションの旧バージョンのステップバイステップ設定"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Milestone 向けの旧 SafeKit 構成 {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Milestone XProtect 向け SafeKit の旧手順設定。フェイルオーバーに必要な仮想 IP の設定を含みます。参考用に保存しています。
+
+詳しくは以下の情報をご覧ください。
+
+</div>
+
+![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Milestone 向けの旧 SafeKit 構成](/images/ja/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 

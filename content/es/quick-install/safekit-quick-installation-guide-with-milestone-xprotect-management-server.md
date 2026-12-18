@@ -7,11 +7,33 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para Milestone XProtect, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/Milestone XProtect, Instalación de la solución SafeKit/Milestone XProtect en Windows (milestone.safe), Configuración paso a paso de la solución SafeKit/Milestone XProtect, Demostración de la solución mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-milestone-xprotect-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: HA de Milestone XProtect (milestone.safe) {#install-safekit-for-milestone-xprotect-ha-milestonesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guía paso a paso: instale el módulo SafeKit milestone.safe para replicación en tiempo real y conmutación por error del Milestone XProtect Management Server.
+
+Consulte la información siguiente para obtener más detalles.
+
+</div>
+
+![Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Instalar SafeKit: HA de Milestone XProtect (milestone.safe)](/images/es/safekit-milestone-xprotect-1024-install.svg "w:512")
 

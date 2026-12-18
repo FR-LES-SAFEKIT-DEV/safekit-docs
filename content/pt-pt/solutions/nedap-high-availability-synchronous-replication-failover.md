@@ -7,12 +7,34 @@ lang: "pt-pt"
 topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Nedap?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para Nedap sem SAN?, SafeKit uma solução reconhecida no mercado da segurança"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-pt/safekit-nedap-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
 ---
 
 # Nedap AEOS: redundância com failover automático {#nedap-aeos-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade de Nedap AEOS com SafeKit: cluster de dois nós com replicação síncrona e failover automático do controlo de acessos, sem SAN.
+
+Explore a solução e os detalhes de configuração abaixo.
+
+</div>
+
+![Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-pt-pt app="Nedap" guide="/pt-pt/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/pt-pt/safekit-nedap-1024.svg"  %}}

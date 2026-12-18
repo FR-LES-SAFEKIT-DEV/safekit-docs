@@ -6,11 +6,33 @@ category: "quick-install"
 lang: "en"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
-image: "/images/en/safekit-milestone-xprotect-1024-migration.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Migrating the Milestone management server with SafeKit {#migrating-the-milestone-management-server-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+How to migrate a Milestone XProtect Management Server protected by SafeKit: database migration, SQL Server replication and failover configuration.
+
+See the information below for further details.
+
+</div>
+
+![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Migrating the Milestone management server with SafeKit](/images/en/safekit-milestone-xprotect-1024-migration.svg "w:512")
 

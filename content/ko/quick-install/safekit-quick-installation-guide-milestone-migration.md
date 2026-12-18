@@ -7,11 +7,33 @@ lang: "ko"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-milestone-xprotect-1024-migration.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit으로 Milestone 관리 서버 마이그레이션 {#migrating-the-milestone-management-server-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit으로 보호되는 Milestone XProtect Management Server의 마이그레이션 방법: 데이터베이스 마이그레이션, SQL Server 복제 및 장애 조치 구성.
+
+자세한 내용은 아래 정보를 참조하세요.
+
+</div>
+
+![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![SafeKit으로 Milestone 관리 서버 마이그레이션](/images/ko/safekit-milestone-xprotect-1024-migration.svg "w:512")
 

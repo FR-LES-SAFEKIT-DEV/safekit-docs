@@ -7,12 +7,34 @@ lang: "fr"
 topics: "SafeKit : cluster Hyper-V à 2 nœuds sans SAN, Comment fonctionne le cluster Hyper-V SafeKit ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et le clustering Hyper-V natif, Guide vidéo : configurer un cluster Hyper-V SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour Siemens Desigo CC sans SAN ?, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/fr/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-bms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
+image_alt: "Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de gestion technique du bâtiment déployé sur un cluster répliqué de deux serveurs"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Desigo CC"]
 ---
 
 # Redondance Siemens Desigo CC avec basculement automatique {#siemens-desigo-cc-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité pour Siemens Desigo CC : SafeKit réplique sa machine virtuelle Hyper-V en temps réel entre deux serveurs avec basculement automatique, sans SAN.
+
+Découvrez ci-dessous la solution et les détails de configuration.
+
+</div>
+
+![Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de gestion technique du bâtiment déployé sur un cluster répliqué de deux serveurs](/images/en/safekit-high-availability-solutions-bms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-fr app="Siemens Desigo CC"  %}}

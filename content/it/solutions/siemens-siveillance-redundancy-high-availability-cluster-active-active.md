@@ -7,12 +7,34 @@ lang: "it"
 topics: "SafeKit: cluster Hyper-V a 2 nodi senza SAN, Come funziona il cluster Hyper-V SafeKit?, Limitazioni SafeKit High Availability, Confronto: SafeKit e clustering Hyper-V nativo, Video guida: configurare un cluster Hyper-V SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Siemens Siveillance senza SAN?, SafeKit una soluzione riconosciuta sul mercato della sicurezza"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/it/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance"]
 ---
 
 # Ridondanza per Siemens Siveillance Suite con failover automatico {#siemens-siveillance-suite-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilità per la suite Siemens Siveillance: SafeKit replica le macchine virtuali Hyper-V tra due server attivi con failover automatico.
+
+Esplora la soluzione e i dettagli di configurazione qui sotto.
+
+</div>
+
+![Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-it app="Siemens Siveillance"  %}}

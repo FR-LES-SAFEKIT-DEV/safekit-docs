@@ -6,11 +6,33 @@ category: "quick-install"
 lang: "en"
 topics: "Old step by step configuration of the SafeKit / Milestone XProtect solution"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
-image: "/images/en/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Legacy SafeKit configuration for Milestone {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Previous step-by-step configuration of SafeKit for Milestone XProtect, including the virtual IP settings required for failover. Kept for reference.
+
+See the information below for further details.
+
+</div>
+
+![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Legacy SafeKit configuration for Milestone](/images/en/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 

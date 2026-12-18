@@ -7,12 +7,34 @@ lang: "ja"
 topics: "SafeKit：SAN 不要の 2 ノード Hyper-V クラスター, SafeKit Hyper-V クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブの Hyper-V クラスタリング, ビデオガイド：SafeKit Hyper-V クラスターの構成, SafeKit は SAN なしで Hanwha Vision 向けの高可用性クラスターをどのように実装しますか？, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ja/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hanwha Vision"]
 ---
 
 # Hanwha Vision VMS の冗長化（自動フェイルオーバー） {#hanwha-vision-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hanwha Vision ビデオ管理の高可用性：SafeKit が Hyper-V 仮想マシンを 2 台のサーバー間でレプリケートし、自動フェイルオーバー。SAN 不要。
+
+以下のソリューションと設定の詳細をご覧ください。
+
+</div>
+
+![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-ja app="Hanwha Vision"  %}}

@@ -7,11 +7,33 @@ lang: "es"
 topics: "Configuración paso a paso de la solución SafeKit/Milestone XProtect"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Configuración antigua de SafeKit para Milestone {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Configuración anterior paso a paso de SafeKit para Milestone XProtect, con los ajustes de IP virtual necesarios para la conmutación por error. Se conserva como referencia.
+
+Consulte la información siguiente para obtener más detalles.
+
+</div>
+
+![Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Configuración antigua de SafeKit para Milestone](/images/es/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 

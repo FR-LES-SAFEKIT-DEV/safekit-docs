@@ -7,12 +7,34 @@ lang: "zh-hans"
 topics: "SafeKit 快速安装指南，适用于 Siemens Siveillance VMS 和 SQL（SiveillanceVMS.safe mirror 模块）, SafeKit 高可用性：主要优势, 适用于 Milestone XProtect 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Milestone XProtect 实现高可用性集群？"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/zh-hans/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
 ---
 
 # Siemens Siveillance VMS 冗余与自动故障转移 {#siemens-siveillance-vms-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 实现 Siemens Siveillance VMS 高可用性：SiveillanceVMS.safe 模块在两台服务器上提供实时复制和故障转移。
+
+请参阅以下解决方案和配置详情。
+
+</div>
+
+![即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ## SafeKit 快速安装指南，适用于 Siemens Siveillance VMS 和 SQL（SiveillanceVMS.safe mirror 模块） {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 

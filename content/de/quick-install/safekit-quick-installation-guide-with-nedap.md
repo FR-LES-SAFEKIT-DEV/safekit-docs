@@ -7,11 +7,33 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Nedap, Einschränkungen SafeKit Hochverfügbarkeit, Überblick über die SafeKit/Nedap-Lösung, Installation der SafeKit/Nedap-Lösung unter Windows (nedap.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Nedap-Lösung, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-nedap-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für Nedap AEOS (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Schritt für Schritt: Installieren Sie das SafeKit-Modul nedap.safe für Echtzeit-Replikation und automatisches Failover der Zutrittskontrolle Nedap AEOS unter Windows.
+
+Weitere Einzelheiten finden Sie in den folgenden Informationen.
+
+</div>
+
+![Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![SafeKit installieren: Hochverfügbarkeit für Nedap AEOS (nedap.safe)](/images/de/safekit-nedap-1024-install.svg "w:512")
 

@@ -7,12 +7,34 @@ lang: "pt-br"
 topics: "SafeKit: cluster Hyper-V de 2 nós sem SAN, Como funciona o cluster Hyper-V do SafeKit?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit e o clustering nativo do Hyper-V, Guia em vídeo: configurar um cluster Hyper-V do SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para Siemens Desigo CC sem SAN?, SafeKit uma solução reconhecida no mercado de segurança"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-br/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-bms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
+image_alt: "Biblioteca de módulos SafeKit prontos para uso, com o módulo de gerenciamento predial implantado em um cluster replicado de dois servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Desigo CC"]
 ---
 
 # Siemens Desigo CC: redundância com failover automático {#siemens-desigo-cc-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade para o Siemens Desigo CC: o SafeKit replica sua máquina virtual Hyper-V em tempo real entre dois servidores com failover automático, sem SAN.
+
+Explore a solução e os detalhes de configuração abaixo.
+
+</div>
+
+![Biblioteca de módulos SafeKit prontos para uso, com o módulo de gerenciamento predial implantado em um cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-bms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-pt-br app="Siemens Desigo CC"  %}}

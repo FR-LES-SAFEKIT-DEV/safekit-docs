@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "SafeKit/Milestone XProtect 解决方案的旧版分步配置"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Milestone 的旧版 SafeKit 配置 {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+旧版 SafeKit for Milestone XProtect 分步配置，包括故障转移所需的虚拟 IP 设置。仅供参考。
+
+请参阅以下信息以了解更多详情。
+
+</div>
+
+![即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![Milestone 的旧版 SafeKit 配置](/images/zh-hans/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 

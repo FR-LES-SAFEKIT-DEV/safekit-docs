@@ -7,12 +7,34 @@ lang: "ar"
 topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Nedap؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Nedap بدون SAN؟, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-nedap-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
 ---
 
 # التكرار لـ Nedap AEOS مع تجاوز الفشل التلقائي {#nedap-aeos-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لـ Nedap AEOS مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي للتحكم في الوصول، دون SAN.
+
+استكشف الحل وتفاصيل الإعداد أدناه.
+
+</div>
+
+![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-ar app="Nedap" guide="/ar/quick-install/safekit-quick-installation-guide-with-nedap/" img="/images/ar/safekit-nedap-1024.svg"  %}}

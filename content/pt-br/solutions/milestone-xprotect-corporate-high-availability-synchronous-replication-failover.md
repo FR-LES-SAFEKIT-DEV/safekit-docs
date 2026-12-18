@@ -7,12 +7,34 @@ lang: "pt-br"
 topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Milestone XProtect?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para Milestone XProtect sem SAN?, SafeKit uma solução reconhecida no mercado de segurança"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-br/safekit-milestone-xprotect-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "Biblioteca de módulos SafeKit prontos para uso, com o módulo de videovigilância implantado em um cluster replicado de dois servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Milestone XProtect"]
 ---
 
 # Milestone XProtect: redundância com failover automático {#milestone-xprotect-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade do Milestone XProtect com SafeKit: replicação síncrona e failover automático do Management Server e do seu banco de dados SQL.
+
+Explore a solução e os detalhes de configuração abaixo.
+
+</div>
+
+![Biblioteca de módulos SafeKit prontos para uso, com o módulo de videovigilância implantado em um cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-pt-br app="Milestone XProtect" guide="/pt-br/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/pt-br/safekit-milestone-xprotect-1024.svg"  %}}

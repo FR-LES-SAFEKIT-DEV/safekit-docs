@@ -7,11 +7,33 @@ lang: "ar"
 topics: "Eviden SafeKit"
 hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-milestone-xprotect-1024-migration.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # ترحيل خادم إدارة Milestone باستخدام SafeKit {#migrating-the-milestone-management-server-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيفية ترحيل Milestone XProtect Management Server المحمي بـ SafeKit: ترحيل قاعدة البيانات، ونسخ SQL Server، وضبط تجاوز الفشل.
+
+اطلع على المعلومات أدناه لمزيد من التفاصيل.
+
+</div>
+
+![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![ترحيل خادم إدارة Milestone باستخدام SafeKit](/images/ar/safekit-milestone-xprotect-1024-migration.svg "w:512")
 

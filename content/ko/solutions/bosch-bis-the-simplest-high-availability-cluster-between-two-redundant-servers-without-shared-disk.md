@@ -7,12 +7,34 @@ lang: "ko"
 topics: "SafeKit: SAN 없는 2노드 Hyper-V 클러스터, SafeKit Hyper-V 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 기본 Hyper-V 클러스터링, 비디오 가이드: SafeKit Hyper-V 클러스터 구성, SafeKit은 SAN 없이 Bosch BIS용 고가용성 클러스터를 어떻게 구현합니까?, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-bms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
+image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 빌딩 관리 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch BIS"]
 ---
 
 # 자동 장애 조치를 지원하는 Bosch BIS 이중화 {#bosch-bis-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Bosch BIS 고가용성: SafeKit은 SAN 없이 Hyper-V 가상 머신을 서버 2대 간에 실시간 복제하고 자동 장애 조치를 수행합니다.
+
+아래에서 솔루션과 구성 세부 정보를 확인하세요.
+
+</div>
+
+![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 빌딩 관리 모듈](/images/en/safekit-high-availability-solutions-bms.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-ko app="Bosch BIS"  %}}

@@ -7,11 +7,33 @@ lang: "ar"
 topics: "الإعداد القديم خطوة بخطوة لحل SafeKit/Milestone XProtect"
 hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-milestone-xprotect-1024-legacy.svg"
+image: "/images/en/safekit-high-availability-solutions-vms.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
+image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # إعداد SafeKit القديم لـ Milestone {#legacy-safekit-configuration-for-milestone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+الإعداد السابق خطوة بخطوة لـ SafeKit مع Milestone XProtect، بما في ذلك إعدادات IP الافتراضي اللازمة لتجاوز الفشل. محفوظ للرجوع إليه.
+
+اطلع على المعلومات أدناه لمزيد من التفاصيل.
+
+</div>
+
+![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+
+</div>
 
 ![إعداد SafeKit القديم لـ Milestone](/images/ar/safekit-milestone-xprotect-1024-legacy.svg "w:512")
 
