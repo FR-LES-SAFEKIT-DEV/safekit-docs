@@ -7,13 +7,35 @@ lang: "de"
 topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Microsoft SQL Server?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Microsoft SQL Server ohne SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-sql-server-6-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Datenbank- und Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
 ---
 
 # SQL Server: Hochverfügbarkeit ohne Datenverlust {#sql-server-high-availability-with-zero-data-loss}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit schützt Microsoft SQL Server mit einem Mirror-Cluster aus zwei Servern durch synchrone Replikation und automatisches Failover, ohne gemeinsamen Speicher.
+
+Fällt ein Server aus, überträgt SafeKit die virtuelle IP-Adresse und startet SQL Server auf dem anderen Server neu. Die Lösung unterstützt alle SQL Server-Editionen.
+
+</div>
+
+![Datenbank- und Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 {{%  insert-safekit-solution-mirror-2-de app="Microsoft SQL Server" guide="/de/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/de/safekit-sql-server-6-1024.svg"  %}}
 

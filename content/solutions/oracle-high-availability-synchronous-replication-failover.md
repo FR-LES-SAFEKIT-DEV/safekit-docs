@@ -6,13 +6,34 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Oracle?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Oracle without a SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/images/en/safekit-oracle-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database and application icons connected to two protected servers and client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Oracle"]
 ---
 
 # Oracle high availability with zero data loss {#oracle-high-availability-with-zero-data-loss}
 
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit protects Oracle with a two-server mirror cluster using synchronous replication and automatic failover, without shared storage.
+
+If a server fails, SafeKit transfers the virtual IP address and restarts Oracle on the other server. The solution works on Windows and Linux.
+
+</div>
+
+![Database and application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 {{%  insert-safekit-solution-mirror-2-en app="Oracle" guide="/quick-install/safekit-quick-installation-guide-with-oracle/" img="/images/en/safekit-oracle-1024.svg"  %}}
 

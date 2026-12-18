@@ -7,13 +7,35 @@ lang: "ko"
 topics: "SafeKit 고가용성: 주요 이점, Oracle용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 다른 클러스터링 솔루션, 동영상 가이드: SafeKit mirror 클러스터 구성, SafeKit은 SAN 없이 Oracle용 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-oracle-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 데이터베이스 및 애플리케이션 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Oracle"]
 ---
 
 # 데이터 손실 없는 Oracle 고가용성 {#oracle-high-availability-with-zero-data-loss}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit은 동기 복제와 자동 장애 조치를 사용하는 두 서버의 Mirror 클러스터로 Oracle 데이터베이스를 보호하며 공유 스토리지가 필요하지 않습니다.
+
+서버에 장애가 발생하면 SafeKit은 가상 IP 주소를 이전하고 다른 서버에서 Oracle 서비스를 다시 시작합니다. 이 솔루션은 Windows 및 Linux에서 작동합니다.
+
+</div>
+
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 데이터베이스 및 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 {{%  insert-safekit-solution-mirror-2-ko app="Oracle" guide="/ko/quick-install/safekit-quick-installation-guide-with-oracle/" img="/images/ko/safekit-oracle-1024.svg"  %}}
 

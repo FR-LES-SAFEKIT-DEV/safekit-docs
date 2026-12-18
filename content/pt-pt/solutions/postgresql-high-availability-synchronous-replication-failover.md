@@ -7,13 +7,35 @@ lang: "pt-pt"
 topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para PostgreSQL?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para PostgreSQL sem SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-pt/safekit-postgresql-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Ícones de bases de dados e aplicações ligados a dois servidores protegidos e dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["PostgreSQL"]
 ---
 
 # PostgreSQL: alta disponibilidade sem perda de dados {#postgresql-high-availability-with-zero-data-loss}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+O SafeKit protege o PostgreSQL com um cluster Mirror de dois servidores que utiliza replicação síncrona e failover automático, sem armazenamento partilhado.
+
+Se um servidor falhar, o SafeKit transfere o endereço IP virtual e reinicia o PostgreSQL no outro servidor. A solução funciona em Windows e Linux.
+
+</div>
+
+![Ícones de bases de dados e aplicações ligados a dois servidores protegidos e dispositivos cliente](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 {{%  insert-safekit-solution-mirror-2-pt-pt app="PostgreSQL" guide="/pt-pt/quick-install/safekit-quick-installation-guide-with-postgresql/" img="/images/pt-pt/safekit-postgresql-1024.svg"  %}}
 

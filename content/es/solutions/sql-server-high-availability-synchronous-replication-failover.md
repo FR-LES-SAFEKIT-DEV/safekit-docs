@@ -7,13 +7,35 @@ lang: "es"
 topics: "Alta disponibilidad SafeKit: ventajas principales, ¿Cómo funciona el clúster mirror de SafeKit para Microsoft SQL Server?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a otras soluciones de clustering, Guía en vídeo: configurar un clúster mirror SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Microsoft SQL Server sin SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-sql-server-6-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Iconos de bases de datos y aplicaciones conectados a dos servidores protegidos y dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
 ---
 
 # Alta disponibilidad de SQL Server sin pérdida de datos {#sql-server-high-availability-with-zero-data-loss}
 
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit protege Microsoft SQL Server con un clúster Mirror de dos servidores mediante replicación síncrona y conmutación por error automática, sin almacenamiento compartido.
+
+Si falla un servidor, SafeKit transfiere la dirección IP virtual y reinicia SQL Server en el otro servidor. La solución funciona con todas las ediciones de SQL Server.
+
+</div>
+
+![Iconos de bases de datos y aplicaciones conectados a dos servidores protegidos y dispositivos cliente](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 {{%  insert-safekit-solution-mirror-2-es app="Microsoft SQL Server" guide="/es/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/es/safekit-sql-server-6-1024.svg"  %}}
 
