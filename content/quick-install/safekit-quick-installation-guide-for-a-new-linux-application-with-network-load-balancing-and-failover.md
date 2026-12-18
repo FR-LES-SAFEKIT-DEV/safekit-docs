@@ -6,11 +6,31 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Linux, SafeKit High Availability Limitations, Overview of the SafeKit / Linux solution, Installation of the SafeKit / Linux solution (farm.safe), Step by step configuration of the SafeKit / Linux solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-farm-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "Generic SafeKit module for a new application plugged into a two-server high availability cluster with load balancing and automatic failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for Linux load balancing (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Step-by-step guide: install the SafeKit farm.safe module on Linux for network load balancing and failover of your application on a virtual IP.
+
+</div>
+
+![Generic SafeKit module for a new application plugged into a two-server high availability cluster with load balancing and automatic failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![Install SafeKit for Linux load balancing (farm.safe)](/images/en/safekit-farm-linux-app-1024-install.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Linux, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Linux, Instalação da solução SafeKit/Linux (farm.safe), Configuração passo a passo da solução SafeKit/Linux, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-farm-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "Módulo genérico do SafeKit para uma nova aplicação conectado a um cluster de alta disponibilidade com dois servidores, balanceamento de carga e failover automático"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga de Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit farm.safe no Linux para balanceamento de carga de rede e failover da sua aplicação em um IP virtual.
+
+</div>
+
+![Módulo genérico do SafeKit para uma nova aplicação conectado a um cluster de alta disponibilidade com dois servidores, balanceamento de carga e failover automático](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![Instalar SafeKit para balanceamento de carga de Linux (farm.safe)](/images/pt-br/safekit-farm-linux-app-1024-install.svg "w:512")
 

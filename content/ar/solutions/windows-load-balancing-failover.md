@@ -7,11 +7,31 @@ lang: "ar"
 topics: "مجموعة farm من SafeKit: موازنة حمل برمجية وتجاوز فشل تلقائي, كيف تعمل مجموعة farm من SafeKit لـ Windows؟, مقارنة: مجموعة farm من SafeKit مقابل موازنات الحمل المادية, دليل الفيديو: تكوين مجموعة farm من SafeKit, كيف ينفذ SafeKit موازنة حمل الشبكة لـ Windows؟"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-farm-windows-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع موازنة الحمل وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # موازنة حمل وتجاوز فشل مدمجان لـ Windows {#built-in-load-balancing-and-failover-for-windows}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+موازنة الأحمال على Windows وتوفر عالٍ مع SafeKit: عنوان IP افتراضي، ومراقبة التطبيقات، وتجاوز فشل تلقائي على خوادم Windows قياسية.
+
+</div>
+
+![وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع موازنة الحمل وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-ar app="Windows" guide="/ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/ar/safekit-farm-windows-app-1024.svg"  %}}

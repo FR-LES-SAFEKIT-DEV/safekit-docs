@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Linux, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Linux, Installation de la solution SafeKit/Linux (farm.safe), Configuration pas à pas de la solution SafeKit/Linux, Démonstration de la solution farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-farm-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec équilibrage de charge et basculement automatique"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour l’équilibrage de charge Linux (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guide pas à pas : installez le module SafeKit farm.safe sous Linux pour l’équilibrage de charge réseau et le basculement de votre application sur une IP virtuelle.
+
+</div>
+
+![Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec équilibrage de charge et basculement automatique](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![Installer SafeKit pour l’équilibrage de charge Linux (farm.safe)](/images/fr/safekit-farm-linux-app-1024-install.svg "w:512")
 

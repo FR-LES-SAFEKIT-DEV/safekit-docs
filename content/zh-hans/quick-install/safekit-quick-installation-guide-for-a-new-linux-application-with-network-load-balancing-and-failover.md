@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "Linux 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Linux 解决方案概述, 安装 SafeKit/Linux 解决方案 (farm.safe), SafeKit/Linux 解决方案的分步配置, SafeKit farm 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-farm-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Linux 负载均衡（farm.safe） {#install-safekit-for-linux-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：在 Linux 上安装 SafeKit farm.safe 模块，基于虚拟 IP 为您的应用实现网络负载均衡和故障转移。
+
+</div>
+
+![用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![安装 SafeKit：Linux 负载均衡（farm.safe）](/images/zh-hans/safekit-farm-linux-app-1024-install.svg "w:512")
 

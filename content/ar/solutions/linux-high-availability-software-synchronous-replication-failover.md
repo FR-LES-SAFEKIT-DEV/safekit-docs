@@ -7,11 +7,31 @@ lang: "ar"
 topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Linux؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Linux بدون SAN؟"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-linux-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # التوافر العالي لـ Linux دون فقدان البيانات {#linux-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي على Linux مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي لتطبيقك، دون SAN.
+
+</div>
+
+![وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-2-ar app="Linux" guide="/ar/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/images/ar/safekit-linux-app-1024.svg"  %}}

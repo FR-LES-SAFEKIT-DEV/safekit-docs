@@ -7,11 +7,31 @@ lang: "pt-pt"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Linux, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução SafeKit/Linux, Instalação da solução SafeKit/Linux (mirror.safe), Configuração passo a passo da solução SafeKit/Linux, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-pt/safekit-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "Módulo genérico do SafeKit para uma nova aplicação ligado a um cluster de alta disponibilidade com dois servidores, replicação em tempo real e failover automático"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: alta disponibilidade de Linux (mirror.safe) {#install-safekit-for-linux-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit mirror.safe em Linux para replicação em tempo real e failover automático da sua aplicação em dois servidores.
+
+</div>
+
+![Módulo genérico do SafeKit para uma nova aplicação ligado a um cluster de alta disponibilidade com dois servidores, replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![Instalar SafeKit: alta disponibilidade de Linux (mirror.safe)](/images/pt-pt/safekit-linux-app-1024-install.svg "w:512")
 

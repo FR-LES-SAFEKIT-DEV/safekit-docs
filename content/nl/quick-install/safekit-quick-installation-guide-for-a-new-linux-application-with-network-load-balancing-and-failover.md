@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Linux, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Linux oplossing, Installatie van de SafeKit/Linux oplossing (farm.safe), Stapsgewijze configuratie van de SafeKit/Linux oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-linux-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, loadbalancing en automatische failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Linux: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-linux-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module farm.safe op Linux voor netwerkloadbalancing en failover van uw applicatie op een virtueel IP-adres.
+
+</div>
+
+![Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, loadbalancing en automatische failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![Linux: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-linux-app-1024-install.svg "w:512")
 

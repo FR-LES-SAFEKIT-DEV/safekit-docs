@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Windows の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Windows ソリューションの概要, SafeKit/Windows ソリューションへのインストール (mirror.safe), SafeKit/Windows ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-windows-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "新しいアプリケーション向けの汎用SafeKitモジュールを、リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Windows の高可用性（mirror.safe） {#install-safekit-for-windows-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：Windows に SafeKit の mirror.safe モジュールを導入し、2 台のサーバーでアプリケーションのリアルタイムレプリケーションと自動フェイルオーバーを実現。
+
+</div>
+
+![新しいアプリケーション向けの汎用SafeKitモジュールを、リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![SafeKit のインストール：Windows の高可用性（mirror.safe）](/images/ja/safekit-windows-app-1024-install.svg "w:512")
 

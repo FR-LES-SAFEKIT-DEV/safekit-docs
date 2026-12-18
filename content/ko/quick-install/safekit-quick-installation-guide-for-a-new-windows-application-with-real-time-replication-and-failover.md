@@ -7,11 +7,31 @@ lang: "ko"
 topics: "Windows 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Windows 솔루션 개요, SafeKit/Windows 솔루션 설치 (mirror.safe), SafeKit/Windows 솔루션 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-windows-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
+image_alt: "실시간 복제와 자동 장애 조치를 제공하는 두 서버의 고가용성 클러스터에 연결된 새 애플리케이션용 범용 SafeKit 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Windows 고가용성 (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: 서버 2대에서 애플리케이션의 실시간 복제 및 자동 장애 조치를 위한 Windows용 SafeKit mirror.safe 모듈 설치.
+
+</div>
+
+![실시간 복제와 자동 장애 조치를 제공하는 두 서버의 고가용성 클러스터에 연결된 새 애플리케이션용 범용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-new-app.webp)
+
+</div>
 
 ![SafeKit 설치: Windows 고가용성 (mirror.safe)](/images/ko/safekit-windows-app-1024-install.svg "w:512")
 
