@@ -110,6 +110,7 @@ article.has-toc { flex: 1; min-width: 0; }
 .home-hero img { display: block; width: 100%; border-radius: 12px; }
 @media (max-width: 700px) {
     .home-hero { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .home-hero-copy { order: 1; }
 }
 
 /* ==========================================================================
