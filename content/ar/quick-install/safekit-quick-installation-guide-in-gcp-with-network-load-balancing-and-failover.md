@@ -7,11 +7,33 @@ lang: "ar"
 topics: "دليل التثبيت السريع GCP عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/GCP, تثبيت حل SafeKit/GCP على نظامي Windows و Linux (farm.safe), تهيئة حل SafeKit/GCP خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-gcp-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل لـ Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit farm.safe في Google Cloud، حيث تتحقق من سلامة التطبيق لموازن أحمال GCP وتتولى تجاوز الفشل.
+
+اتبع الخطوات أدناه لإعداد SafeKit لبيئتك السحابية.
+
+</div>
+
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![تثبيت SafeKit لموازنة الحمل لـ Google Cloud (farm.safe)](/images/ar/safekit-farm-gcp-app-1024-install.svg "w:512")
 

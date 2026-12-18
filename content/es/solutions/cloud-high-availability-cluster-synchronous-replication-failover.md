@@ -7,11 +7,33 @@ lang: "es"
 topics: "Alta disponibilidad sin compartir para la nube: sin disco compartido y sin pérdida de datos, ¿Cómo funciona el clúster mirror de SafeKit para la nube?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a las soluciones HA/DR nativas de la nube, Guía en vídeo: configurar un clúster HA mirror de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad sin compartir para la nube?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/es/safekit-cloud-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilidad en la nube sin pérdida de datos {#cloud-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad en cualquier nube con SafeKit: replicación síncrona y conmutación por error automática entre dos VM Windows o Linux, sin disco compartido cloud.
+
+Explore las soluciones y los detalles de configuración a continuación.
+
+</div>
+
+![Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-cloud-es app="Cloud" guide="/es/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/" img="/images/es/safekit-cloud-app-1024.svg"  %}}

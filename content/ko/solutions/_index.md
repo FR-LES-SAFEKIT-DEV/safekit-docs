@@ -7,8 +7,8 @@ lang: "ko"
 topics: "SafeKit HA 모듈 및 빠른 설치 가이드"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-high-availability-solutions.jpg"
-display_image: "/images/en/safekit-high-availability-solutions.webp"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
 image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
 primary_image: true
 large_image_preview: true
@@ -32,7 +32,7 @@ SafeKit은 Windows 및 Linux에서 데이터베이스, 웹 서버, 가상 머신
 
 </div>
 
-![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions.webp)
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

@@ -7,11 +7,33 @@ lang: "es"
 topics: "Descubra SafeKit en Microsoft Azure, Descubra SafeKit en Google GCP, Descubra SafeKit en Amazon AWS, Otras soluciones en la nube con Eviden SafeKit"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/en/safekit-cloud-orange.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Un único clúster HA para AWS, Azure y Google Cloud {#one-ha-cluster-for-aws-azure-and-google-cloud}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clústeres en la nube con SafeKit: una solución genérica de replicación, conmutación por error y equilibrio de carga en AWS, Azure, Google Cloud y otras nubes.
+
+Explore las soluciones y los detalles de configuración a continuación.
+
+</div>
+
+![Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-all-cloud-solutions-es  %}}

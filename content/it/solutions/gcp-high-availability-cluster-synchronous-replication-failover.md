@@ -7,11 +7,33 @@ lang: "it"
 topics: "Alta disponibilità shared-nothing per GCP: nessun disco condiviso e nessuna perdita di dati, Come funziona il cluster mirror SafeKit per GCP?, Limitazioni SafeKit High Availability, Confronto: SafeKit e le soluzioni HA/DR native del cloud, Video guida: configurare un cluster HA mirror SafeKit, FAQ: come implementa SafeKit un cluster ad alta disponibilità shared-nothing per GCP?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/it/safekit-gcp-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Icone di applicazioni collegate a due server protetti e dispositivi client"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Alta disponibilità per Google Cloud senza perdita di dati {#google-cloud-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilità in Google Cloud con SafeKit: replica sincrona e failover automatico tra due VM Windows o Linux, senza disco condiviso.
+
+Esplora le soluzioni e i dettagli di configurazione qui sotto.
+
+</div>
+
+![Icone di applicazioni collegate a due server protetti e dispositivi client](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-cloud-it app="GCP" guide="/it/quick-install/safekit-quick-installation-guide-in-gcp-with-real-time-replication-and-failover/" img="/images/it/safekit-gcp-app-1024.svg"  %}}

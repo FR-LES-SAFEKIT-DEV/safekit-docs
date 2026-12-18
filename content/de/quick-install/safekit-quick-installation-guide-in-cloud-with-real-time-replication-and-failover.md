@@ -7,11 +7,33 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Cloud, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit /Cloud- mirror-Lösung, Installation der SafeKit /Cloud mirror unter Windows und Linux (mirror.safe), Schritt-für-Schritt-Konfiguration der SafeKit /Cloud- mirror, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit in der Cloud (mirror.safe) {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Schritt für Schritt: Installieren Sie das SafeKit-Modul mirror.safe in jeder Cloud für Echtzeit-Replikation und Failover zwischen zwei Windows- oder Linux-VMs.
+
+Befolgen Sie die folgenden Schritte, um SafeKit für Ihre Cloud-Umgebung zu konfigurieren.
+
+</div>
+
+![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit installieren: Hochverfügbarkeit in der Cloud (mirror.safe)](/images/de/safekit-cloud-app-1024-install.svg "w:512")
 

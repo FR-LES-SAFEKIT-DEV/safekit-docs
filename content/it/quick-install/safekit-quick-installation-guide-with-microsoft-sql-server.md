@@ -7,11 +7,33 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Microsoft SQL Server, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Microsoft SQL Server, Installazione della soluzione SafeKit/Microsoft SQL Server su Windows (sqlserver.safe), Configurazione passo-passo della soluzione SafeKit/Microsoft SQL Server, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-sql-server-6-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Icone di database e applicazioni collegate a due server protetti e dispositivi client"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di SQL Server (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Questa guida spiega come installare e configurare il modulo SafeKit sqlserver.safe per proteggere Microsoft SQL Server con replica sincrona e failover automatico.
+
+Segui i passaggi seguenti per configurare un cluster Mirror a due server senza storage condiviso.
+
+</div>
+
+![Icone di database e applicazioni collegate a due server protetti e dispositivi client](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Installa SafeKit per l’alta disponibilità di SQL Server (sqlserver.safe)](/images/it/safekit-sql-server-6-1024-install.svg "w:512")
 

@@ -6,11 +6,33 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for PostgreSQL, SafeKit High Availability Limitations, Overview of the SafeKit / PostgreSQL solution, Installation of the SafeKit / PostgreSQL solution on Windows and Linux (postgresql.safe), Step by step configuration of the SafeKit / PostgreSQL solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--postgresql-solution, installation-of-the-safekit--postgresql-solution-on-windows-and-linux-postgresqlsafe, step-by-step-configuration-of-the-safekit--postgresql-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-postgresql-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database and application icons connected to two protected servers and client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for PostgreSQL high availability (postgresql.safe) {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+This guide explains how to install and configure the SafeKit postgresql.safe module to protect PostgreSQL with synchronous replication and automatic failover.
+
+Follow the steps below to set up a two-server mirror cluster without shared storage.
+
+</div>
+
+![Database and application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Install SafeKit for PostgreSQL high availability (postgresql.safe)](/images/en/safekit-postgresql-1024-install.svg "w:512")
 

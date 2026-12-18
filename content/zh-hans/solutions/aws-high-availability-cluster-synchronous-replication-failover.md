@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "适用于 AWS 的无共享高可用性：无需共享磁盘，零数据丢失, 适用于 AWS 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与原生云 HA/DR 解决方案, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现适用于 AWS 的无共享高可用性集群？"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/zh-hans/safekit-aws-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "应用程序图标连接到两台受保护的服务器和客户端设备"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # AWS 零数据丢失高可用 {#aws-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 在 AWS 中实现高可用性：在两台 Windows 或 Linux 实例间同步复制并自动故障转移，无需云共享磁盘。
+
+请参阅以下解决方案和配置详情。
+
+</div>
+
+![应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-cloud-zh-hans app="AWS" guide="/zh-hans/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover/" img="/images/zh-hans/safekit-aws-app-1024.svg"  %}}

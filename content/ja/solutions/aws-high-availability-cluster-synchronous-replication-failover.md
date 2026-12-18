@@ -7,11 +7,33 @@ lang: "ja"
 topics: "AWS 向けシェアードナッシング高可用性：共有ディスク不要、データ損失ゼロ, AWS 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とネイティブクラウド HA/DR ソリューション, ビデオガイド：SafeKit mirror HA クラスターの構成, FAQ：SafeKit は AWS 向けシェアードナッシング高可用性クラスターをどのように実装しますか？"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ja/safekit-aws-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # AWS の高可用性（データ損失ゼロ） {#aws-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による AWS の高可用性：Windows または Linux インスタンス 2 台間で同期レプリケーションと自動フェイルオーバー。クラウド共有ディスク不要。
+
+以下のソリューションと設定の詳細をご覧ください。
+
+</div>
+
+![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-cloud-ja app="AWS" guide="/ja/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover/" img="/images/ja/safekit-aws-app-1024.svg"  %}}

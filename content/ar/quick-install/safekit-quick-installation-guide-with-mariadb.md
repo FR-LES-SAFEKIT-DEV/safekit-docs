@@ -7,11 +7,33 @@ lang: "ar"
 topics: "دليل التثبيت السريع MariaDB عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/MariaDB, تثبيت حل SafeKit/MariaDB على نظامي التشغيل Windows و Linux (mysql.safe), إعداد حل SafeKit/MariaDB خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mariadb-solution, installation-of-the-safekit--mariadb-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mariadb-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-mariadb-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "أيقونات قواعد بيانات وتطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ MariaDB (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+يوضح هذا الدليل كيفية تثبيت وحدة SafeKit mysql.safe وإعدادها لحماية قاعدة بيانات MariaDB باستخدام النسخ المتماثل المتزامن وتجاوز الفشل التلقائي.
+
+اتبع الخطوات أدناه لإعداد عنقود Mirror من خادمين دون تخزين مشترك.
+
+</div>
+
+![أيقونات قواعد بيانات وتطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ MariaDB (mysql.safe)](/images/ar/safekit-mariadb-1024-install.svg "w:512")
 

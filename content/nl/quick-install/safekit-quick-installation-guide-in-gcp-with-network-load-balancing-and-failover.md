@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor GCP, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/GCP-oplossing, Installatie van de SafeKit/GCP-oplossing op Windows en Linux (farm.safe), Stapsgewijze configuratie van de SafeKit/GCP-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-farm-gcp-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Google Cloud: SafeKit installeren voor load balancing (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module farm.safe in Google Cloud, waar deze de applicatiestatus controleert voor de GCP load balancer en de failover afhandelt.
+
+Volg de onderstaande stappen om SafeKit voor uw cloudomgeving te configureren.
+
+</div>
+
+![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![Google Cloud: SafeKit installeren voor load balancing (farm.safe)](/images/nl/safekit-farm-gcp-app-1024-install.svg "w:512")
 

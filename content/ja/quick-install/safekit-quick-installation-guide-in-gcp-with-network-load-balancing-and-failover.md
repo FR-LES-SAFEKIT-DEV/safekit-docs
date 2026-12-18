@@ -7,11 +7,33 @@ lang: "ja"
 topics: "GCP の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/GCP ソリューションの概要, Windows および Linux への SafeKit/GCP ソリューションのインストール (farm.safe), SafeKit/GCP ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-gcp-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Google Cloud の負荷分散（farm.safe） {#install-safekit-for-google-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：GCP に SafeKit の farm.safe モジュールを導入。GCP ロードバランサー向けにアプリケーションの状態を確認し、フェイルオーバーを処理。
+
+以下の手順に従い、クラウド環境向けに SafeKit を設定します。
+
+</div>
+
+![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit のインストール：Google Cloud の負荷分散（farm.safe）](/images/ja/safekit-farm-gcp-app-1024-install.svg "w:512")
 

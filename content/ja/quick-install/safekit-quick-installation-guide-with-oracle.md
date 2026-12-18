@@ -7,11 +7,33 @@ lang: "ja"
 topics: "Oracle の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Oracle ソリューションの概要, Windows および Linux への SafeKit/Oracle ソリューションのインストール (oracle.safe), SafeKit/Oracle ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-oracle-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "保護された2台のサーバーとクライアント端末に接続されたデータベースとアプリケーションのアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Oracle の高可用性（oracle.safe） {#install-safekit-for-oracle-high-availability-oraclesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+このガイドでは、同期レプリケーションと自動フェイルオーバーで Oracle を保護するために、SafeKit の oracle.safe モジュールをインストールして設定する方法を説明します。
+
+以下の手順に従い、共有ストレージを使用しない2台のサーバーによる Mirror クラスターを設定します。
+
+</div>
+
+![保護された2台のサーバーとクライアント端末に接続されたデータベースとアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![SafeKit のインストール：Oracle の高可用性（oracle.safe）](/images/ja/safekit-oracle-1024-install.svg "w:512")
 

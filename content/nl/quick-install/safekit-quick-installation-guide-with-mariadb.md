@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor MariaDB, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/MariaDB-oplossing, Installatie van de SafeKit/MariaDB-oplossing op Windows en Linux (mysql.safe), Stapsgewijze configuratie van de SafeKit/MariaDB-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mariadb-solution, installation-of-the-safekit--mariadb-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mariadb-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-mariadb-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # MariaDB: SafeKit installeren voor hoge beschikbaarheid (mysql.safe) {#install-safekit-for-mariadb-high-availability-mysqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Deze handleiding legt uit hoe u de SafeKit-module mysql.safe installeert en configureert om MariaDB te beschermen met synchrone replicatie en automatische failover.
+
+Volg de onderstaande stappen om een Mirror-cluster met twee servers zonder gedeelde opslag op te zetten.
+
+</div>
+
+![Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![MariaDB: SafeKit installeren voor hoge beschikbaarheid (mysql.safe)](/images/nl/safekit-mariadb-1024-install.svg "w:512")
 

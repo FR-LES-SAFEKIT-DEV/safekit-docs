@@ -7,11 +7,33 @@ lang: "pt-pt"
 topics: "Balanceador de carga na cloud com monitorização de aplicações e autorreparação, Como funciona o cluster farm SafeKit na cloud?, Comparação: cluster farm SafeKit on-premises e na cloud, Guia em vídeo: configurar um cluster NLB Farm SafeKit, FAQ: como implementa o SafeKit o balanceamento de carga de rede para a cloud?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-pt/safekit-farm-cloud-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Ícones de aplicações ligados a dois servidores protegidos e dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Balanceamento de carga na cloud com failover automático {#cloud-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clusters farm SafeKit em qualquer cloud: verificações de estado da aplicação para o balanceador de carga cloud, reinício automático e failover da aplicação Windows ou Linux.
+
+Explore as soluções e os detalhes de configuração abaixo.
+
+</div>
+
+![Ícones de aplicações ligados a dois servidores protegidos e dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-pt-pt app="Cloud" guide="/pt-pt/quick-install/safekit-quick-installation-guide-in-cloud-with-network-load-balancing-and-failover/" img="/images/pt-pt/safekit-farm-cloud-app-1024.svg"  %}}

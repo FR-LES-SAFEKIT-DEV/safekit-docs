@@ -7,11 +7,33 @@ lang: "ar"
 topics: "اكتشف SafeKit في Microsoft Azure, اكتشف SafeKit في Google GCP, اكتشف SafeKit في Amazon AWS, حلول سحابية أخرى مع Eviden SafeKit"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-cloud-orange.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # مجموعة HA واحدة لـ AWS و Azure و Google Cloud {#one-ha-cluster-for-aws-azure-and-google-cloud}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+المجموعات في السحابة مع SafeKit: حل عام واحد للنسخ وتجاوز الفشل وموازنة الأحمال في AWS و Azure و Google Cloud وغيرها من السحابات.
+
+استكشف الحلول وتفاصيل الإعداد أدناه.
+
+</div>
+
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-all-cloud-solutions-ar  %}}

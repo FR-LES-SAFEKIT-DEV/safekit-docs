@@ -6,11 +6,33 @@ category: "solutions"
 lang: "en"
 topics: "Shared-nothing high availability for Azure: no shared disk and no data loss, How does the SafeKit mirror cluster work for Azure?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native cloud HA/DR solutions, Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a shared-nothing high availability cluster for Azure?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
-image: "/images/en/safekit-azure-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Application icons connected to two protected servers and client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Azure high availability with zero data loss {#azure-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability in Microsoft Azure with SafeKit: synchronous replication and automatic failover between two Windows or Linux VMs, with no shared disk.
+
+Explore the solutions and configuration details below.
+
+</div>
+
+![Application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-mirror-cloud-en app="Azure" guide="/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover/" img="/images/en/safekit-azure-app-1024.svg"  %}}

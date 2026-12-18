@@ -7,11 +7,33 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Oracle, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Oracle, Installazione della soluzione SafeKit/Oracle su Windows e Linux (oracle.safe), Configurazione passo-passo della soluzione SafeKit/Oracle, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-oracle-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Icone di database e applicazioni collegate a due server protetti e dispositivi client"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Oracle (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Questa guida spiega come installare e configurare il modulo SafeKit oracle.safe per proteggere Oracle con replica sincrona e failover automatico.
+
+Segui i passaggi seguenti per configurare un cluster Mirror a due server senza storage condiviso.
+
+</div>
+
+![Icone di database e applicazioni collegate a due server protetti e dispositivi client](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Installa SafeKit per l’alta disponibilità di Oracle (oracle.safe)](/images/it/safekit-oracle-1024-install.svg "w:512")
 

@@ -7,11 +7,33 @@ lang: "ko"
 topics: "AWS 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/AWS mirror 솔루션 개요, Windows 및 Linux에 SafeKit/AWS mirror 솔루션 설치 (mirror.safe), SafeKit/AWS mirror 솔루션 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-aws-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: AWS 고가용성 (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: Windows 또는 Linux 인스턴스 2대 간 실시간 복제 및 장애 조치를 위한 AWS용 SafeKit mirror.safe 모듈 설치.
+
+아래 단계에 따라 클라우드 환경에 맞게 SafeKit을 구성하세요.
+
+</div>
+
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit 설치: AWS 고가용성 (mirror.safe)](/images/ko/safekit-aws-app-1024-install.svg "w:512")
 

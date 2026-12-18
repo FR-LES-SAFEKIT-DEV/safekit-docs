@@ -7,11 +7,33 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Microsoft SQL Server, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Microsoft SQL Server, Installation de la solution SafeKit/Microsoft SQL Server sous Windows (sqlserver.safe), Configuration pas à pas de la solution SafeKit/Microsoft SQL Server, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-sql-server-6-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité SQL Server (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Ce guide explique comment installer et configurer le module SafeKit sqlserver.safe pour protéger Microsoft SQL Server avec la réplication synchrone et le basculement automatique.
+
+Suivez les étapes ci-dessous pour mettre en place un cluster Mirror à deux serveurs sans stockage partagé.
+
+</div>
+
+![Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Installer SafeKit pour la haute disponibilité SQL Server (sqlserver.safe)](/images/fr/safekit-sql-server-6-1024-install.svg "w:512")
 

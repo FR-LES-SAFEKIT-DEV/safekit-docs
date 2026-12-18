@@ -7,11 +7,33 @@ lang: "ja"
 topics: "Cloud の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit / Cloud ソリューションの概要, Windows および Linux への SafeKit /Cloud ソリューションのインストール (farm.safe), SafeKit / Cloud ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-farm-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：クラウドの負荷分散（farm.safe） {#install-safekit-for-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：任意のクラウドに SafeKit の farm.safe モジュールを導入。ロードバランサー向けにアプリケーションの状態を確認し、フェイルオーバーを処理。
+
+以下の手順に従い、クラウド環境向けに SafeKit を設定します。
+
+</div>
+
+![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit のインストール：クラウドの負荷分散（farm.safe）](/images/ja/safekit-farm-cloud-app-1024-install.svg "w:512")
 

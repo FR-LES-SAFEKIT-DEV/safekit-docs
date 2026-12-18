@@ -7,11 +7,33 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Cloud, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit / Cloud, Instalação da solução SafeKit / Cloud no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit / Cloud, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-farm-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para balanceamento de carga na nuvem (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit farm.safe em qualquer nuvem, onde ele verifica a integridade da aplicação para o balanceador de carga da nuvem e trata o failover.
+
+Siga as etapas abaixo para configurar o SafeKit no seu ambiente de nuvem.
+
+</div>
+
+![Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![Instalar SafeKit para balanceamento de carga na nuvem (farm.safe)](/images/pt-br/safekit-farm-cloud-app-1024-install.svg "w:512")
 

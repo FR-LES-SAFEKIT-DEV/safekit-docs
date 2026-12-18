@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor AWS, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/AWS mirror, Installatie van de SafeKit/AWS mirror op Windows en Linux (mirror.safe), Stapsgewijze configuratie van de SafeKit/AWS mirror, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mirror-solution, installation-of-the-safekit--aws-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--aws-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-aws-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # AWS: SafeKit installeren voor hoge beschikbaarheid (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module mirror.safe in AWS voor realtime replicatie en failover tussen twee Windows- of Linux-instances.
+
+Volg de onderstaande stappen om SafeKit voor uw cloudomgeving te configureren.
+
+</div>
+
+![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![AWS: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-aws-app-1024-install.svg "w:512")
 

@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor MySQL, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/MySQL-oplossing, Installatie van de SafeKit/MySQL-oplossing op Windows en Linux (mysql.safe), Stapsgewijze configuratie van de SafeKit/MySQL Server-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mysql-solution, installation-of-the-safekit--mysql-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mysql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-mysql-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # MySQL: SafeKit installeren voor hoge beschikbaarheid (mysql.safe) {#install-safekit-for-mysql-high-availability-mysqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Deze handleiding legt uit hoe u de SafeKit-module mysql.safe installeert en configureert om MySQL te beschermen met synchrone replicatie en automatische failover.
+
+Volg de onderstaande stappen om een Mirror-cluster met twee servers zonder gedeelde opslag op te zetten.
+
+</div>
+
+![Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![MySQL: SafeKit installeren voor hoge beschikbaarheid (mysql.safe)](/images/nl/safekit-mysql-1024-install.svg "w:512")
 

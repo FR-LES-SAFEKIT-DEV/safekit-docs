@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Cloud-load balancer met applicatiebewaking en zelfherstel, Hoe werkt het SafeKit-farm-cluster in de cloud?, Vergelijking: SafeKit-farm-cluster on-premises versus in de cloud, Videogids: een SafeKit-Farm-NLB-cluster configureren, FAQ: hoe implementeert SafeKit netwerktaakverdeling voor de cloud?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/nl/safekit-farm-cloud-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cloud: load balancing met automatische failover {#cloud-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit farm-clusters in elke cloud: health checks van de applicatie voor de cloud-load balancer, automatische herstart en failover van uw Windows- of Linux-applicatie.
+
+Bekijk hieronder de oplossingen en configuratiedetails.
+
+</div>
+
+![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-nl app="Cloud" guide="/nl/quick-install/safekit-quick-installation-guide-in-cloud-with-network-load-balancing-and-failover/" img="/images/nl/safekit-farm-cloud-app-1024.svg"  %}}

@@ -7,11 +7,33 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für AWS, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/AWS-Lösung, Installation der SafeKit/AWS-Lösung unter Windows und Linux (farm.safe), Schritt-für-Schritt-Konfiguration der SafeKit/AWS-Lösung, Demonstration der SafeKit farm Lösung"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-farm-aws-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Lastverteilung für AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Schritt für Schritt: Installieren Sie das SafeKit-Modul farm.safe in AWS: Es prüft den Anwendungszustand für den Load Balancer von AWS und steuert das Failover.
+
+Befolgen Sie die folgenden Schritte, um SafeKit für Ihre Cloud-Umgebung zu konfigurieren.
+
+</div>
+
+![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit installieren: Lastverteilung für AWS (farm.safe)](/images/de/safekit-farm-aws-app-1024-install.svg "w:512")
 

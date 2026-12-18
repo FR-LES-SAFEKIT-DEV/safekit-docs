@@ -7,8 +7,8 @@ lang: "fr"
 topics: "Modules HA SafeKit et guides d’installation rapide"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 21 expressions"
-image: "/images/en/safekit-high-availability-solutions.jpg"
-display_image: "/images/en/safekit-high-availability-solutions.webp"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
 image_alt: "Icônes d’applications reliées à deux serveurs protégés et à des appareils clients"
 primary_image: true
 large_image_preview: true
@@ -32,7 +32,7 @@ Découvrez ci-dessous les modules préconfigurés et les guides d’installation
 
 </div>
 
-![Icônes d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions.webp)
+![Icônes d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

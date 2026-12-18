@@ -7,11 +7,33 @@ lang: "ko"
 topics: "Cloud 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit / Cloud 솔루션 개요, Windows 및 Linux에 SafeKit / Cloud 솔루션 설치 (farm.safe), SafeKit / Cloud 솔루션의 단계별 구성, SafeKit farm 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-farm-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: 클라우드 부하 분산 (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: 모든 클라우드용 SafeKit farm.safe 모듈 설치. 클라우드 부하 분산 장치를 위해 애플리케이션 상태를 확인하고 장애 조치를 처리합니다.
+
+아래 단계에 따라 클라우드 환경에 맞게 SafeKit을 구성하세요.
+
+</div>
+
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![SafeKit 설치: 클라우드 부하 분산 (farm.safe)](/images/ko/safekit-farm-cloud-app-1024-install.svg "w:512")
 

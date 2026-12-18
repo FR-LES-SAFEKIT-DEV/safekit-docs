@@ -7,11 +7,33 @@ lang: "de"
 topics: "Cloud-Load-Balancer mit Anwendungsüberwachung und Selbstheilung, Wie funktioniert der SafeKit-Farm-Cluster in der Cloud?, Vergleich: SafeKit-Farm-Cluster lokal und in der Cloud, Videoanleitung: einen SafeKit-Farm-NLB-Cluster konfigurieren, FAQ: Wie implementiert SafeKit die Netzwerklastverteilung für GCP?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-farm-gcp-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Google Cloud: Lastverteilung mit automatischem Failover {#google-cloud-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit-Farm-Cluster in Google Cloud: Zustandsprüfungen der Anwendung für den Load Balancer von GCP, automatischer Neustart und Failover unter Windows oder Linux.
+
+Entdecken Sie unten die Lösungen und Konfigurationsdetails.
+
+</div>
+
+![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-de app="GCP" guide="/de/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover/" img="/images/de/safekit-farm-gcp-app-1024.svg"  %}}

@@ -7,11 +7,33 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para AWS, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/AWS, Instalación de la solución SafeKit/AWS en Windows y Linux (farm.safe), Configuración paso a paso de la solución SafeKit/AWS, Demostración de la solución farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-farm-aws-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: balanceo de carga de AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guía paso a paso: instale el módulo SafeKit farm.safe en AWS: comprueba el estado de la aplicación para el balanceador de carga de AWS y gestiona la conmutación por error.
+
+Siga los pasos siguientes para configurar SafeKit para su entorno de nube.
+
+</div>
+
+![Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![Instalar SafeKit: balanceo de carga de AWS (farm.safe)](/images/es/safekit-farm-aws-app-1024-install.svg "w:512")
 

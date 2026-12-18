@@ -7,11 +7,33 @@ lang: "ja"
 topics: "Microsoft Azure で SafeKit を発見, Google GCP で SafeKit を発見, Amazon AWS で SafeKit を発見, Eviden SafeKit を使用したその他のクラウドソリューション"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-cloud-orange.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # AWS、Azure、Google Cloud に共通の HA クラスター {#one-ha-cluster-for-aws-azure-and-google-cloud}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit によるクラウドクラスター：AWS、Azure、Google Cloud などでレプリケーション、フェイルオーバー、負荷分散を実現する 1 つの汎用ソリューション。
+
+以下のソリューションと設定の詳細をご覧ください。
+
+</div>
+
+![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-all-cloud-solutions-ja  %}}

@@ -7,8 +7,8 @@ lang: "ar"
 topics: "وحدات SafeKit HA وأدلة التثبيت السريع"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 17 expressions"
-image: "/images/en/safekit-high-availability-solutions.jpg"
-display_image: "/images/en/safekit-high-availability-solutions.webp"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
 image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
 primary_image: true
 large_image_preview: true
@@ -32,7 +32,7 @@ schemaType: "CollectionPage"
 
 </div>
 
-![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions.webp)
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

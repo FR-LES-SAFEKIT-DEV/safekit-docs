@@ -6,11 +6,33 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Microsoft SQL Server, SafeKit High Availability Limitations, Overview of the SafeKit / Microsoft SQL Server solution, Installation of the SafeKit / Microsoft SQL Server solution on Windows (sqlserver.safe), Step by step configuration of the SafeKit / Microsoft SQL Server solution, Demonstration of the SafeKit mirror solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--microsoft-sql-server-solution, installation-of-the-safekit--microsoft-sql-server-solution-on-windows-sqlserversafe, step-by-step-configuration-of-the-safekit--microsoft-sql-server-solution, demonstration-of-the-safekit-mirror-solution"
-image: "/images/en/safekit-sql-server-6-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database and application icons connected to two protected servers and client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for SQL Server high availability (sqlserver.safe) {#install-safekit-for-sql-server-high-availability-sqlserversafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+This guide explains how to install and configure the SafeKit sqlserver.safe module to protect Microsoft SQL Server with synchronous replication and automatic failover.
+
+Follow the steps below to set up a two-server mirror cluster without shared storage.
+
+</div>
+
+![Database and application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Install SafeKit for SQL Server high availability (sqlserver.safe)](/images/en/safekit-sql-server-6-1024-install.svg "w:512")
 

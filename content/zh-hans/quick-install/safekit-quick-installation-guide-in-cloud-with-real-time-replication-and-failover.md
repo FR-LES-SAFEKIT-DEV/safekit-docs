@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "Cloud 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit /云 mirror 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit / Cloud mirror 解决方案 (mirror.safe), SafeKit /Cloud mirror 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "应用程序图标连接到两台受保护的服务器和客户端设备"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：云高可用（mirror.safe） {#install-safekit-for-cloud-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：在任意云中安装 SafeKit mirror.safe 模块，在两台 Windows 或 Linux 虚拟机间实现实时复制和故障转移。
+
+请按照以下步骤为您的云环境配置 SafeKit。
+
+</div>
+
+![应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![安装 SafeKit：云高可用（mirror.safe）](/images/zh-hans/safekit-cloud-app-1024-install.svg "w:512")
 

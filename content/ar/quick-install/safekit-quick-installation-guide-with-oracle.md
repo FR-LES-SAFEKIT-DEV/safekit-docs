@@ -7,11 +7,33 @@ lang: "ar"
 topics: "دليل التثبيت السريع Oracle عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Oracle, تثبيت حل SafeKit/Oracle على نظامي التشغيل Windows و Linux (oracle.safe), تهيئة حل SafeKit/Oracle خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--oracle-solution, installation-of-the-safekit--oracle-solution-on-windows-and-linux-oraclesafe, step-by-step-configuration-of-the-safekit--oracle-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-oracle-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "أيقونات قواعد بيانات وتطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Oracle (oracle.safe) {#install-safekit-for-oracle-high-availability-oraclesafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+يوضح هذا الدليل كيفية تثبيت وحدة SafeKit oracle.safe وإعدادها لحماية قاعدة بيانات Oracle باستخدام النسخ المتماثل المتزامن وتجاوز الفشل التلقائي.
+
+اتبع الخطوات أدناه لإعداد عنقود Mirror من خادمين دون تخزين مشترك.
+
+</div>
+
+![أيقونات قواعد بيانات وتطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ Oracle (oracle.safe)](/images/ar/safekit-oracle-1024-install.svg "w:512")
 

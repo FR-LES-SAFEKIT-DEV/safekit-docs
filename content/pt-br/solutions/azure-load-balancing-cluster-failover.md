@@ -7,11 +7,33 @@ lang: "pt-br"
 topics: "Balanceador de carga na nuvem com monitoramento de aplicativos e autorrecuperação, Como funciona o cluster farm SafeKit na nuvem?, Comparação: cluster farm SafeKit on-premises e na nuvem, Guia em vídeo: configurar um cluster NLB Farm SafeKit, FAQ: como o SafeKit implementa o balanceamento de carga de rede para Azure?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-br/safekit-farm-azure-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Azure: balanceamento de carga com failover automático {#azure-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clusters farm SafeKit no Azure: checagem de integridade da aplicação para o balanceador de carga Azure, reinício e failover automáticos da sua aplicação no Windows ou Linux.
+
+Explore as soluções e os detalhes de configuração abaixo.
+
+</div>
+
+![Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-pt-br app="Azure" guide="/pt-br/quick-install/safekit-quick-installation-guide-in-azure-with-network-load-balancing-and-failover/" img="/images/pt-br/safekit-farm-azure-app-1024.svg"  %}}

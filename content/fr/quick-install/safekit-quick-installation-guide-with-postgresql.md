@@ -7,11 +7,33 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour PostgreSQL, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/PostgreSQL, Installation de la solution SafeKit/PostgreSQL sous Windows et Linux (postgresql.safe), Configuration pas à pas de la solution SafeKit/PostgreSQL, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--postgresql-solution, installation-of-the-safekit--postgresql-solution-on-windows-and-linux-postgresqlsafe, step-by-step-configuration-of-the-safekit--postgresql-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-postgresql-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité PostgreSQL (postgresql.safe) {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Ce guide explique comment installer et configurer le module SafeKit postgresql.safe pour protéger PostgreSQL avec la réplication synchrone et le basculement automatique.
+
+Suivez les étapes ci-dessous pour mettre en place un cluster Mirror à deux serveurs sans stockage partagé.
+
+</div>
+
+![Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Installer SafeKit pour la haute disponibilité PostgreSQL (postgresql.safe)](/images/fr/safekit-postgresql-1024-install.svg "w:512")
 

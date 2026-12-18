@@ -7,11 +7,33 @@ lang: "ar"
 topics: "موازن حمل سحابي مع مراقبة التطبيقات والإصلاح الذاتي, كيف تعمل مجموعة farm من SafeKit في السحابة؟, مقارنة: مجموعة farm من SafeKit في الموقع مقابل السحابة, دليل الفيديو: تكوين مجموعة NLB من نوع Farm من SafeKit, الأسئلة الشائعة: كيف ينفذ SafeKit موازنة حمل الشبكة لـ AWS؟"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-farm-aws-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # موازنة الحمل لـ AWS مع تجاوز الفشل التلقائي {#aws-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+مجموعات SafeKit farm في AWS: فحص سلامة التطبيقات لموازن أحمال AWS، وإعادة تشغيل تلقائية وتجاوز فشل لتطبيقك على Windows أو Linux.
+
+استكشف الحلول وتفاصيل الإعداد أدناه.
+
+</div>
+
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-ar app="AWS" guide="/ar/quick-install/safekit-quick-installation-guide-in-aws-with-network-load-balancing-and-failover/" img="/images/ar/safekit-farm-aws-app-1024.svg"  %}}

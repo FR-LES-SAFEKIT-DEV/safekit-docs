@@ -7,11 +7,33 @@ lang: "ar"
 topics: "دليل التثبيت السريع Cloud عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit / Cloud, تثبيت حل SafeKit / Cloud على نظامي التشغيل Windows و Linux (farm.safe), تهيئة حل SafeKit / Cloud خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-farm-cloud-app-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit لموازنة الحمل في السحابة (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit farm.safe في أي سحابة، حيث تتحقق من سلامة التطبيق لموازن الأحمال السحابي وتتولى تجاوز الفشل.
+
+اتبع الخطوات أدناه لإعداد SafeKit لبيئتك السحابية.
+
+</div>
+
+![أيقونات تطبيقات متصلة بخادمين محميين وأجهزة مستخدمين](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 ![تثبيت SafeKit لموازنة الحمل في السحابة (farm.safe)](/images/ar/safekit-farm-cloud-app-1024-install.svg "w:512")
 

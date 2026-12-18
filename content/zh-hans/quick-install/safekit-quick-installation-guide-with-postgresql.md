@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "PostgreSQL 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/PostgreSQL 解决方案概述, 在 Windows 和 Linux 上安装 SafeKit/PostgreSQL 解决方案 (postgresql.safe), SafeKit/PostgreSQL 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--postgresql-solution, installation-of-the-safekit--postgresql-solution-on-windows-and-linux-postgresqlsafe, step-by-step-configuration-of-the-safekit--postgresql-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-postgresql-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "数据库和应用程序图标连接到两台受保护的服务器和客户端设备"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：PostgreSQL 高可用（postgresql.safe） {#install-safekit-for-postgresql-high-availability-postgresqlsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+本指南介绍如何安装和配置 SafeKit 的 postgresql.safe 模块，通过同步复制和自动故障转移保护 PostgreSQL。
+
+请按照以下步骤设置由两台服务器组成的 Mirror 集群，无需共享存储。
+
+</div>
+
+![数据库和应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![安装 SafeKit：PostgreSQL 高可用（postgresql.safe）](/images/zh-hans/safekit-postgresql-1024-install.svg "w:512")
 

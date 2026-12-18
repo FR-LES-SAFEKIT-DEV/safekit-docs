@@ -7,11 +7,33 @@ lang: "ko"
 topics: "애플리케이션 모니터링과 자가 복구 기능을 갖춘 클라우드 로드 밸런서, 클라우드에서 SafeKit farm 클러스터는 어떻게 작동합니까?, 비교: 온프레미스와 클라우드의 SafeKit farm 클러스터, 비디오 가이드: SafeKit Farm NLB 클러스터 구성, FAQ: SafeKit은 Azure용 네트워크 부하 분산을 어떻게 구현합니까?"
 hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/ko/safekit-farm-azure-app-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Azure 부하 분산 및 자동 장애 조치 {#azure-load-balancing-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Azure의 SafeKit farm 클러스터: Azure 부하 분산 장치를 위한 애플리케이션 상태 확인, Windows 또는 Linux 애플리케이션의 자동 재시작 및 장애 조치.
+
+아래에서 솔루션과 구성 세부 정보를 확인하세요.
+
+</div>
+
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-cloud-ko app="Azure" guide="/ko/quick-install/safekit-quick-installation-guide-in-azure-with-network-load-balancing-and-failover/" img="/images/ko/safekit-farm-azure-app-1024.svg"  %}}

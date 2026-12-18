@@ -7,11 +7,33 @@ lang: "ko"
 topics: "Microsoft Azure에서 SafeKit 살펴보기, Google GCP에서 SafeKit 살펴보기, Amazon AWS에서 SafeKit 살펴보기, Eviden SafeKit을 활용한 다른 클라우드 솔루션"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-cloud-orange.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # AWS, Azure, Google Cloud를 위한 단일 HA 클러스터 {#one-ha-cluster-for-aws-azure-and-google-cloud}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 클라우드 클러스터: AWS, Azure, Google Cloud 및 기타 클라우드에서 복제, 장애 조치, 부하 분산을 위한 하나의 범용 솔루션.
+
+아래에서 솔루션과 구성 세부 정보를 확인하세요.
+
+</div>
+
+![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-all-cloud-solutions-ko  %}}

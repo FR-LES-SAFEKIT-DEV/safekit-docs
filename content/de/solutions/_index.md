@@ -7,8 +7,8 @@ lang: "de"
 topics: "SafeKit-HA-Module & Kurzanleitungen"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 23 expressions"
-image: "/images/en/safekit-high-availability-solutions.jpg"
-display_image: "/images/en/safekit-high-availability-solutions.webp"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
 image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
 primary_image: true
 large_image_preview: true
@@ -32,7 +32,7 @@ Entdecken Sie unten vorkonfigurierte Module und Kurzanleitungen für Echtzeit-Re
 
 </div>
 
-![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions.webp)
+![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

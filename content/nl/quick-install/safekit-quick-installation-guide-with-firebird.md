@@ -7,11 +7,33 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Firebird, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Firebird-oplossing, Installatie van de SafeKit/Firebird-oplossing op Windows en Linux (firebird.safe), Stapsgewijze configuratie van de SafeKit/Firebird-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--firebird-solution, installation-of-the-safekit--firebird-solution-on-windows-and-linux-firebirdsafe, step-by-step-configuration-of-the-safekit--firebird-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-firebird-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-db.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-db.webp"
+image_alt: "Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Firebird: SafeKit installeren voor hoge beschikbaarheid (firebird.safe) {#install-safekit-for-firebird-high-availability-firebirdsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Deze handleiding legt uit hoe u de SafeKit-module firebird.safe installeert en configureert om Firebird te beschermen met synchrone replicatie en automatische failover.
+
+Volg de onderstaande stappen om een Mirror-cluster met twee servers zonder gedeelde opslag op te zetten.
+
+</div>
+
+![Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-db.webp)
+
+</div>
 
 ![Firebird: SafeKit installeren voor hoge beschikbaarheid (firebird.safe)](/images/nl/safekit-firebird-1024-install.svg "w:512")
 

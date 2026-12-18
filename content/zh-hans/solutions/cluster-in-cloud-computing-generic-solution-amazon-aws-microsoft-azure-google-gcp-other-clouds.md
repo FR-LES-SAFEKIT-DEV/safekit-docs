@@ -7,11 +7,33 @@ lang: "zh-hans"
 topics: "在 Microsoft Azure 中发现 SafeKit, 在 Google GCP 中发现 SafeKit, 在 Amazon AWS 上发现 SafeKit, 其他采用 Eviden SafeKit 的云解决方案"
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-cloud-orange.svg"
+image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
+image_alt: "应用程序图标连接到两台受保护的服务器和客户端设备"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 适用于 AWS、Azure 和 Google Cloud 的统一 HA 集群 {#one-ha-cluster-for-aws-azure-and-google-cloud}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 构建云端集群：一套通用方案，在 AWS、Azure、Google Cloud 及其他云中实现复制、故障转移和负载均衡。
+
+请参阅以下解决方案和配置详情。
+
+</div>
+
+![应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-cloud.webp)
+
+</div>
 
 
 {{%  insert-safekit-all-cloud-solutions-zh-hans  %}}
