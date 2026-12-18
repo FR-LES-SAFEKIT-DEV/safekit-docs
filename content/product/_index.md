@@ -22,7 +22,7 @@ schemaType: "WebPage"
 
 ## What is SafeKit? {#what-is-safekit}
 
-<div class="home-hero">
+<div class="home-hero product-hero">
 
 <div class="home-hero-copy">
 
@@ -31,17 +31,17 @@ schemaType: "WebPage"
 SafeKit synchronizes data between standard servers, so you do not need expensive shared storage (SAN) or specialized IT skills. It offers a simple, cost-effective way to protect **enterprise databases** (such as SQL Server), **critical security systems** (such as the Milestone XProtect video management software) and **SCADA industrial control software** (such as Siemens applications) on both Windows and Linux.
 
 
-SafeKit protects your applications against:
-
-* **Hardware failures:** SafeKit also covers the loss of an entire server room.
-* **Software failures:** SafeKit detects a critical process that crashes or freezes and restarts it automatically.
-* **Human errors:** a simple configuration and a single web console reduce the risk of mistakes.
-
 </div>
 
 ![One software package combining real-time replication, automatic failover and load balancing, protecting a mirror cluster and a farm cluster without shared storage](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
 
 </div>
+
+SafeKit protects your applications against:
+
+* **Hardware failures:** SafeKit also covers the loss of an entire server room.
+* **Software failures:** SafeKit detects a critical process that crashes or freezes and restarts it automatically.
+* **Human errors:** a simple configuration and a single web console reduce the risk of mistakes.
 
 {{%  insert-safekit-4-buttons-en  %}}
 
