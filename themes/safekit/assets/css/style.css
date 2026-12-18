@@ -105,13 +105,12 @@ header { position: sticky; top: 0; z-index: 2000; background: #fff; }
 #TableOfContents a.toc-active { color: #0066cc; font-weight: 600; }
 #TableOfContents > ul > li > ul a.toc-active { color: #0066cc; font-weight: 600; }
 article.has-toc { flex: 1; min-width: 0; }
-.home-hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; align-items: start; }
-.product-hero { grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }
-.home-hero-copy > p:first-child, .home-hero > p { margin-top: 0; }
-.home-hero img { display: block; width: 100%; border-radius: 12px; }
+.hero { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: 2rem; align-items: start; }
+.hero-copy > p:first-child, .hero > p { margin-top: 0; }
+.hero img { display: block; width: 100%; border-radius: 12px; }
 @media (max-width: 700px) {
-    .home-hero { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-    .home-hero-copy { order: 1; }
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .hero-copy { order: 1; }
 }
 
 /* ==========================================================================

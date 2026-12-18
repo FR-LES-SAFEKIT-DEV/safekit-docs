@@ -22,9 +22,9 @@ schemaType: "WebPage"
 
 ## What is SafeKit? {#what-is-safekit}
 
-<div class="home-hero product-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 **SafeKit** is **all-in-one high availability software**. It combines real-time **host-based replication**, **automatic failover** and **load balancing** in a single product, so your application restarts on a second server in about a minute with no data loss.
 

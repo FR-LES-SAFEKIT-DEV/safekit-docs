@@ -20,9 +20,9 @@ schemaType: "WebPage"
 
 # SafeKit: high availability software for Windows and Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 SafeKit turns two standard servers into a SANless high availability cluster that keeps your applications running. It replicates your data in real time, restarts your application on the second server if the first one fails, and reintegrates the failed server automatically once it is repaired. You install it on the servers you already have, with no shared storage and no cluster expertise required.
 

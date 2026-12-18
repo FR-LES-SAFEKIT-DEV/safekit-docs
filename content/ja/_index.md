@@ -21,9 +21,9 @@ schemaType: "WebPage"
 
 # SafeKit：Windows と Linux 向け高可用性ソフトウェア {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 SafeKit は、2 台の標準サーバーを SAN 不要の高可用性クラスターに変え、アプリケーションを稼働させ続けます。データをリアルタイムで複製し、最初のサーバーに障害が発生した場合は 2 台目のサーバーでアプリケーションを再起動し、障害が発生したサーバーが修復されると自動的に再統合します。共有ストレージやクラスターの専門知識は不要で、既存のサーバーにインストールできます。
 

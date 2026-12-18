@@ -21,9 +21,9 @@ schemaType: "WebPage"
 
 # SafeKit: Windows 및 Linux용 고가용성 소프트웨어 {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 SafeKit은 두 대의 표준 서버를 SANless 고가용성 클러스터로 전환하여 애플리케이션을 계속 실행할 수 있도록 합니다. 실시간으로 데이터를 복제하고, 첫 번째 서버에 장애가 발생하면 두 번째 서버에서 애플리케이션을 다시 시작하며, 장애가 발생한 서버가 수리되면 자동으로 다시 통합합니다. 공유 스토리지나 클러스터 전문 지식 없이도 이미 보유하고 있는 서버에 설치할 수 있습니다.
 

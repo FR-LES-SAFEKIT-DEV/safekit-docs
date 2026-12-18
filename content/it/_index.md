@@ -21,9 +21,9 @@ schemaType: "WebPage"
 
 # SafeKit: software di alta disponibilità per Windows e Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 SafeKit trasforma due server standard in un cluster ad alta disponibilità SANless che mantiene le applicazioni in esecuzione. Replica i dati in tempo reale, riavvia l’applicazione sul secondo server in caso di guasto del primo e reintegra automaticamente il server guasto una volta riparato. Si installa sui server già in uso, senza necessità di storage condiviso e senza competenze specifiche sui cluster.
 

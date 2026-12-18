@@ -21,9 +21,9 @@ schemaType: "WebPage"
 
 # SafeKit: برنامج التوافر العالي لـ Windows و Linux {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 يحوّل SafeKit خادمين قياسيين إلى مجموعة عالية التوافر خالية من شبكة التخزين (SANless) تحافظ على تشغيل تطبيقاتك. فهو ينسخ بياناتك في الوقت الفعلي، ويعيد تشغيل تطبيقك على الخادم الثاني إذا تعطل الأول، ويعيد دمج الخادم المعطل تلقائيًا بمجرد إصلاحه. يمكنك تثبيته على الخوادم الموجودة لديك بالفعل، دون الحاجة إلى تخزين مشترك أو خبرة في المجموعات.
 

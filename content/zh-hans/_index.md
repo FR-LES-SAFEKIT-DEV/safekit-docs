@@ -21,9 +21,9 @@ schemaType: "WebPage"
 
 # SafeKit：Windows 与 Linux 高可用性软件 {#safekit-high-availability-software-for-windows-and-linux}
 
-<div class="home-hero">
+<div class="hero">
 
-<div class="home-hero-copy">
+<div class="hero-copy">
 
 SafeKit 将两台标准服务器变成一个无共享存储的高可用性集群，使您的应用程序保持运行。它实时复制您的数据，如果第一台服务器出现故障，则在第二台服务器上重新启动您的应用程序，并在修复后自动重新集成故障服务器。您可以在已有的服务器上安装它，无需共享存储，也无需集群专业知识。
 
