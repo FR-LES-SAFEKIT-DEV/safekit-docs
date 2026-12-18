@@ -7,9 +7,9 @@ lang: "ar"
 topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Nedap؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Nedap بدون SAN؟, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ schemaApplications: ["Nedap"]
 
 </div>
 
-![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+![وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

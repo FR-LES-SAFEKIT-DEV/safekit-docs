@@ -7,12 +7,34 @@ lang: "de"
 topics: "SafeKit: Hyper-V-Cluster mit 2 Knoten ohne SAN, Wie funktioniert der SafeKit-Hyper-V-Cluster?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit und natives Hyper-V-Clustering, Videoanleitung: einen SafeKit-Hyper-V-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Siemens SiPass ohne SAN?, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SiPass"]
 ---
 
 # Siemens SiPass: Redundanz mit automatischem Failover {#siemens-sipass-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hochverfügbarkeit für die Zutrittskontrolle Siemens SiPass: SafeKit repliziert deren Hyper-V-VM zwischen zwei Servern mit automatischem Failover, ohne SAN.
+
+Entdecken Sie unten die Lösung und die Konfigurationsdetails.
+
+</div>
+
+![Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-de app="Siemens SiPass"  %}}

@@ -7,9 +7,9 @@ lang: "ko"
 topics: "SafeKit: SAN 없는 2노드 Hyper-V 클러스터, SafeKit Hyper-V 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 기본 Hyper-V 클러스터링, 비디오 가이드: SafeKit Hyper-V 클러스터 구성, SafeKit은 SAN 없이 Bosch AMS용 고가용성 클러스터를 어떻게 구현합니까?, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bosch AMS 출입 관리 고가용성: SafeKit은 SAN 없이 Hyper-V 가상 머�
 
 </div>
 
-![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+![실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

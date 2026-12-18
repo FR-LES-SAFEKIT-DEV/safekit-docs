@@ -7,9 +7,9 @@ lang: "nl"
 topics: "SafeKit: Hyper-V-cluster met 2 nodes zonder SAN, Hoe werkt het SafeKit Hyper-V-cluster?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit en native Hyper-V-clustering, Videohandleiding: een SafeKit Hyper-V-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Bosch AMS zonder SAN?, SafeKit een erkende oplossing op de beveiligingsmarkt"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bekijk hieronder de oplossing en configuratiedetails.
 
 </div>
 
-![Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers](/images/en/safekit-high-availability-solutions-vms.webp)
+![Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

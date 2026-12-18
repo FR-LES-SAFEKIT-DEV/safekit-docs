@@ -7,9 +7,9 @@ lang: "pt-br"
 topics: "SafeKit: cluster Hyper-V de 2 nós sem SAN, Como funciona o cluster Hyper-V do SafeKit?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit e o clustering nativo do Hyper-V, Guia em vídeo: configurar um cluster Hyper-V do SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para Bosch AMS sem SAN?, SafeKit uma solução reconhecida no mercado de segurança"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Biblioteca de módulos SafeKit prontos para uso, com o módulo de videovigilância implantado em um cluster replicado de dois servidores"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Módulo SafeKit pronto para uso para controle de acesso eletrônico, conectado a um cluster de alta disponibilidade de dois servidores com replicação em tempo real e failover automático"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Explore a solução e os detalhes de configuração abaixo.
 
 </div>
 
-![Biblioteca de módulos SafeKit prontos para uso, com o módulo de videovigilância implantado em um cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+![Módulo SafeKit pronto para uso para controle de acesso eletrônico, conectado a um cluster de alta disponibilidade de dois servidores com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

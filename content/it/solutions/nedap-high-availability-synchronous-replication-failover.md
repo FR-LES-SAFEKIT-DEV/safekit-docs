@@ -7,9 +7,9 @@ lang: "it"
 topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per Nedap?, Limitazioni SafeKit High Availability, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Nedap senza SAN?, SafeKit una soluzione riconosciuta sul mercato della sicurezza"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Modulo SafeKit pronto all’uso per il controllo elettronico degli accessi, collegato a un cluster ad alta disponibilità a due server con replica in tempo reale e failover automatico"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Esplora la soluzione e i dettagli di configurazione qui sotto.
 
 </div>
 
-![Libreria di moduli SafeKit pronti all’uso, con il modulo di videosorveglianza distribuito su un cluster replicato a due server](/images/en/safekit-high-availability-solutions-vms.webp)
+![Modulo SafeKit pronto all’uso per il controllo elettronico degli accessi, collegato a un cluster ad alta disponibilità a due server con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

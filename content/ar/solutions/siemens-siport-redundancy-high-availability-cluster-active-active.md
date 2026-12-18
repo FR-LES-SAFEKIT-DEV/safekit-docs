@@ -7,12 +7,34 @@ lang: "ar"
 topics: "SafeKit: مجموعة Hyper-V من عقدتين بدون SAN, كيف تعمل مجموعة Hyper-V من SafeKit؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل التجميع الأصلي في Hyper-V, دليل الفيديو: تكوين مجموعة Hyper-V من SafeKit, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Siemens SIPORT بدون SAN؟, SafeKit، حل معترف به في سوق الأمن"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
-image: "/images/ar/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIPORT"]
 ---
 
 # التكرار لـ Siemens SIPORT مع تجاوز الفشل التلقائي {#siemens-siport-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لنظام التحكم في الوصول Siemens SIPORT: ينسخ SafeKit جهازه الافتراضي Hyper-V بين خادمين مع تجاوز فشل تلقائي، دون SAN.
+
+استكشف الحل وتفاصيل الإعداد أدناه.
+
+</div>
+
+![وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-eacs.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-ar app="Siemens SIPORT"  %}}

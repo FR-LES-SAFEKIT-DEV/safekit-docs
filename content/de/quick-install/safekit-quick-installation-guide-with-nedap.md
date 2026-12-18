@@ -7,9 +7,9 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Nedap, Einschränkungen SafeKit Hochverfügbarkeit, Überblick über die SafeKit/Nedap-Lösung, Installation der SafeKit/Nedap-Lösung unter Windows (nedap.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Nedap-Lösung, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Weitere Einzelheiten finden Sie in den folgenden Informationen.
 
 </div>
 
-![Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern](/images/en/safekit-high-availability-solutions-vms.webp)
+![Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

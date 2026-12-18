@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "SafeKit 高可用性：主要优势, 适用于 Nedap 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Nedap 实现高可用性集群？, SafeKit，安全市场公认的解决方案"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ schemaApplications: ["Nedap"]
 
 </div>
 
-![即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上](/images/en/safekit-high-availability-solutions-vms.webp)
+![即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

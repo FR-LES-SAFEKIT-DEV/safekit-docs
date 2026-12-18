@@ -7,9 +7,9 @@ lang: "ko"
 topics: "Nedap 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Nedap 솔루션 개요, Windows에 SafeKit/Nedap 솔루션 설치 (nedap.safe), SafeKit/Nedap 솔루션의 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+![실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

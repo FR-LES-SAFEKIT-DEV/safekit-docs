@@ -7,9 +7,9 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Nedap, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Nedap-oplossing, Installatie van de SafeKit/Nedap-oplossing op Windows (nedap.safe), Stapsgewijze configuratie van de SafeKit/Nedap-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Raadpleeg de onderstaande informatie voor meer details.
 
 </div>
 
-![Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers](/images/en/safekit-high-availability-solutions-vms.webp)
+![Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

@@ -7,9 +7,9 @@ lang: "ar"
 topics: "دليل التثبيت السريع Nedap عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Nedap, تثبيت حل SafeKit/Nedap على Windows (nedap.safe), تكوين حل SafeKit/Nedap خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-high-availability-solutions-vms.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل"
+image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
+image_alt: "وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة المراقبة بالفيديو على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-vms.webp)
+![وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 
