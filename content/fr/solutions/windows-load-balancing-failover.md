@@ -7,9 +7,9 @@ lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour Windows ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour Windows ?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec équilibrage de charge et basculement automatique"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec équilibrage de charge et basculement automatique](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

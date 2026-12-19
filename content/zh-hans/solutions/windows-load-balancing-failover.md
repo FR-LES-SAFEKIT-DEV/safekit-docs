@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "SafeKit farm 集群：软件负载均衡和自动故障切换, 适用于 Windows 的 SafeKit farm 集群如何工作？, 比较：SafeKit farm 集群与硬件负载均衡器, 视频指南：配置 SafeKit farm 集群, SafeKit 如何为 Windows 实现网络负载均衡？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群](/images/en/safekit-high-availability-solutions-new-app.webp)
+![用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

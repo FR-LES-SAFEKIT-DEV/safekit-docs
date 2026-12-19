@@ -7,9 +7,9 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Windows, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Windows oplossing, Installatie van de SafeKit/Windows-oplossing (farm.safe), Stapsgewijze configuratie van de SafeKit/Windows-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, loadbalancing en automatische failover"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "SafeKit-module voor Windows tussen twee servers in een cluster met realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module farm.safe op Windows voor
 
 </div>
 
-![Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, loadbalancing en automatische failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-module voor Windows tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

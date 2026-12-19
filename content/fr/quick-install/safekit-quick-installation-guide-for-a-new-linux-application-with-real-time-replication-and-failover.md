@@ -7,9 +7,9 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Linux, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Linux, Installation de la solution SafeKit/Linux (mirror.safe), Configuration pas à pas de la solution SafeKit/Linux, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "Module SafeKit pour Linux entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide pas à pas : installez le module SafeKit mirror.safe sous Linux pour la r�
 
 </div>
 
-![Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Module SafeKit pour Linux entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

@@ -7,9 +7,9 @@ lang: "ar"
 topics: "دليل التثبيت السريع Windows عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Windows, التثبيت على حلول SafeKit/Windows (mirror.safe), تهيئة حل SafeKit/Windows خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "وحدة SafeKit لنظام Windows بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-new-app.webp)
+![وحدة SafeKit لنظام Windows بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

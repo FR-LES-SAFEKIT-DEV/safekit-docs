@@ -7,9 +7,9 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Windows, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Windows oplossing, Installatie op de SafeKit/Windows oplossingen (mirror.safe), Stapsgewijze configuratie van de SafeKit/Windows-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, realtime replicatie en automatische failover"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "SafeKit-module voor Windows tussen twee servers in een cluster met realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module mirror.safe op Windows vo
 
 </div>
 
-![Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-module voor Windows tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

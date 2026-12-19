@@ -7,9 +7,9 @@ lang: "fr"
 topics: "Haute disponibilité SafeKit : principaux avantages, Comment fonctionne le cluster mirror SafeKit pour Windows ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit vs autres solutions de clustering, Guide vidéo : configurer un cluster mirror SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour Windows sans SAN ?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Haute disponibilité Windows avec SafeKit : cluster à deux nœuds avec réplica
 
 </div>
 
-![Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

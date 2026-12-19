@@ -7,9 +7,9 @@ lang: "nl"
 topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor Linux?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Linux zonder SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, realtime replicatie en automatische failover"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Hoge beschikbaarheid voor Linux met SafeKit: cluster met twee nodes, synchrone r
 
 </div>
 
-![Generieke SafeKit-module voor een nieuwe applicatie, aangesloten op een high-availabilitycluster met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

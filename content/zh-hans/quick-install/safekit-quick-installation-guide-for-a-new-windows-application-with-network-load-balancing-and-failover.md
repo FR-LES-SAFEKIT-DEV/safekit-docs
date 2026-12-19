@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "Windows 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Windows 解决方案概述, 安装 SafeKit/Windows 解决方案 (farm.safe), SafeKit/Windows 解决方案的分步配置, SafeKit farm 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于新应用程序的通用 SafeKit 模块，连接到具有负载均衡和自动故障转移功能的双服务器高可用性集群](/images/en/safekit-high-availability-solutions-new-app.webp)
+![用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

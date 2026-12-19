@@ -7,9 +7,9 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Linux, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Linux, Installazione della soluzione SafeKit/Linux (farm.safe), Configurazione passo-passo della soluzione SafeKit/Linux, Dimostrazione della soluzione farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Modulo SafeKit generico per una nuova applicazione collegato a un cluster ad alta disponibilità con due server, bilanciamento del carico e failover automatico"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "Modulo SafeKit per Linux tra due server in cluster con replica in tempo reale e failover automatico"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guida passo passo: installa il modulo SafeKit farm.safe su Linux per il bilancia
 
 </div>
 
-![Modulo SafeKit generico per una nuova applicazione collegato a un cluster ad alta disponibilità con due server, bilanciamento del carico e failover automatico](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Modulo SafeKit per Linux tra due server in cluster con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

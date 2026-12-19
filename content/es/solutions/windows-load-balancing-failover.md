@@ -7,9 +7,9 @@ lang: "es"
 topics: "Clúster farm de SafeKit: balanceo de carga por software y failover automático, ¿Cómo funciona el clúster farm de SafeKit para Windows?, Comparación: clúster farm de SafeKit frente a balanceadores de carga hardware, Guía en vídeo: configurar un clúster farm de SafeKit, ¿Cómo implementa SafeKit el balanceo de carga de red para Windows?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Módulo genérico de SafeKit para una nueva aplicación conectado a un clúster de alta disponibilidad de dos servidores con equilibrio de carga y conmutación por error automática"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "Módulo SafeKit para Windows entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Equilibrio de carga y alta disponibilidad de Windows con SafeKit: IP virtual, su
 
 </div>
 
-![Módulo genérico de SafeKit para una nueva aplicación conectado a un clúster de alta disponibilidad de dos servidores con equilibrio de carga y conmutación por error automática](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Módulo SafeKit para Windows entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

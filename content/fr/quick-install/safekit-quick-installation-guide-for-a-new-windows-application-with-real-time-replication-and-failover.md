@@ -7,9 +7,9 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Windows, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Windows, Installation sur les solutions SafeKit/Windows (mirror.safe), Configuration pas à pas de la solution SafeKit/Windows, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-on-the-safekit--windows-solutions-mirrorsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide pas à pas : installez le module SafeKit mirror.safe sous Windows pour la 
 
 </div>
 
-![Module SafeKit générique pour une nouvelle application connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

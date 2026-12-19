@@ -6,9 +6,9 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Linux, SafeKit High Availability Limitations, Overview of the SafeKit / Linux solution, Installation of the SafeKit / Linux solution (farm.safe), Step by step configuration of the SafeKit / Linux solution, Demonstration of the SafeKit farm solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generic SafeKit module for a new application plugged into a two-server high availability cluster with load balancing and automatic failover"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "SafeKit module for Linux between two clustered servers with real-time replication and automatic failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Step-by-step guide: install the SafeKit farm.safe module on Linux for network lo
 
 </div>
 
-![Generic SafeKit module for a new application plugged into a two-server high availability cluster with load balancing and automatic failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit module for Linux between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

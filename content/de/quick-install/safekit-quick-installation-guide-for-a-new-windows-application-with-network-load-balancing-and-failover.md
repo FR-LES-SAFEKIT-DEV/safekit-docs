@@ -7,9 +7,9 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Windows, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Windows-Lösung, Installation der SafeKit/Windows-Lösung (farm.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Windows-Lösung, Demonstration der SafeKit farm Lösung"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Lastverteilung und automatischem Failover"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Schritt für Schritt: Installieren Sie das SafeKit-Modul farm.safe unter Windows
 
 </div>
 
-![Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Lastverteilung und automatischem Failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

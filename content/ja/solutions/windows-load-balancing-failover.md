@@ -7,9 +7,9 @@ lang: "ja"
 topics: "SafeKit farm クラスター：ソフトウェア負荷分散と自動フェイルオーバー, Windows 向け SafeKit farm クラスターはどのように動作しますか？, 比較：SafeKit farm クラスターとハードウェアロードバランサー, ビデオガイド：SafeKit farm クラスターの構成, SafeKit は Windows 向けのネットワーク負荷分散をどのように実装しますか？"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "新しいアプリケーション向けの汎用SafeKitモジュールを、負荷分散と自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のWindowsサーバー向けSafeKitモジュール"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit による Windows の負荷分散と高可用性：標準 Windows サー
 
 </div>
 
-![新しいアプリケーション向けの汎用SafeKitモジュールを、負荷分散と自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続](/images/en/safekit-high-availability-solutions-new-app.webp)
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のWindowsサーバー向けSafeKitモジュール](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

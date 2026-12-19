@@ -7,9 +7,9 @@ lang: "ar"
 topics: "دليل التثبيت السريع Linux عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Linux, تثبيت حل SafeKit/Linux (farm.safe), إعداد حل SafeKit/Linux خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-farmsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع موازنة الحمل وتجاوز الفشل التلقائي"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "وحدة SafeKit لنظام Linux بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![وحدة SafeKit عامة لتطبيق جديد متصلة بعنقود عالي التوافر من خادمين مع موازنة الحمل وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-new-app.webp)
+![وحدة SafeKit لنظام Linux بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

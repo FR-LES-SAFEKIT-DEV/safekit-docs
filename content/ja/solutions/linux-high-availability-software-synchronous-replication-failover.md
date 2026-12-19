@@ -7,9 +7,9 @@ lang: "ja"
 topics: "SafeKit 高可用性：主なメリット, Linux 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで Linux 向けの高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "新しいアプリケーション向けの汎用SafeKitモジュールを、リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のLinuxサーバー向けSafeKitモジュール"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit による Linux の高可用性：アプリケーションの同期レ�
 
 </div>
 
-![新しいアプリケーション向けの汎用SafeKitモジュールを、リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続](/images/en/safekit-high-availability-solutions-new-app.webp)
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のLinuxサーバー向けSafeKitモジュール](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

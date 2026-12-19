@@ -7,9 +7,9 @@ lang: "pt-br"
 topics: "Alta disponibilidade SafeKit: principais vantagens, Como funciona o cluster mirror SafeKit para Linux?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit vs. outras soluções de clustering, Guia em vídeo: configurar um cluster mirror SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para Linux sem SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Módulo genérico do SafeKit para uma nova aplicação conectado a um cluster de alta disponibilidade com dois servidores, replicação em tempo real e failover automático"
+image: "/images/en/safekit-high-availability-solutions-linux.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
+image_alt: "Módulo SafeKit para Linux entre dois servidores em cluster com replicação em tempo real e failover automático"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Alta disponibilidade do Linux com SafeKit: cluster de dois nós com replicação
 
 </div>
 
-![Módulo genérico do SafeKit para uma nova aplicação conectado a um cluster de alta disponibilidade com dois servidores, replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-new-app.webp)
+![Módulo SafeKit para Linux entre dois servidores em cluster com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

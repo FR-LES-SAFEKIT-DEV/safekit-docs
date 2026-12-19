@@ -7,9 +7,9 @@ lang: "de"
 topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Windows?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Windows ohne SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeitreplikation und automatischem Failover"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Hochverfügbarkeit für Windows mit SafeKit: Cluster mit zwei Knoten, synchroner
 
 </div>
 
-![Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "SafeKit 高可用性：主要优势, 适用于 Windows 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Windows 实现高可用性集群？"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "用于新应用程序的通用 SafeKit 模块，连接到具有实时复制和自动故障转移功能的双服务器高可用性集群"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于新应用程序的通用 SafeKit 模块，连接到具有实时复制和自动故障转移功能的双服务器高可用性集群](/images/en/safekit-high-availability-solutions-new-app.webp)
+![用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

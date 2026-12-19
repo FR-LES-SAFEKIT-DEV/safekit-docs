@@ -7,9 +7,9 @@ lang: "de"
 topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für Windows?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für Windows?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/en/safekit-high-availability-solutions-new-app.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-new-app.webp"
-image_alt: "Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Lastverteilung und automatischem Failover"
+image: "/images/en/safekit-high-availability-solutions-windows.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
+image_alt: "SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Lastverteilung und Hochverfügbarkeit für Windows mit SafeKit: virtuelle IP, An
 
 </div>
 
-![Generisches SafeKit-Modul für eine neue Anwendung, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Lastverteilung und automatischem Failover](/images/en/safekit-high-availability-solutions-new-app.webp)
+![SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 
