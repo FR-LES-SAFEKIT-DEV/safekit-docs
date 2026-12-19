@@ -7,11 +7,31 @@ lang: "es"
 topics: "Módulos de alta disponibilidad SafeKit y guías de instalación rápida"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-mirror-farm-technical-guides.svg"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Guías de instalación rápida de SafeKit {#safekit-quick-installation-guides}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guías de instalación rápida SafeKit: configuración paso a paso de módulos mirror y farm para SQL Server, Oracle, Hyper-V, Docker, la nube y más, en Windows y Linux.
+
+</div>
+
+![Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 ![Guías de instalación rápida de SafeKit](/images/es/safekit-mirror-farm-technical-guides.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SafeKit HA モジュールとクイックインストールガイド"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-mirror-farm-technical-guides.svg"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit クイックインストールガイド {#safekit-quick-installation-guides}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 導入ガイド：SQL Server、Oracle、Hyper-V、Docker、クラウド等の mirror・farm モジュール設定。Windows と Linux。
+
+</div>
+
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 ![SafeKit クイックインストールガイド](/images/ja/safekit-mirror-farm-technical-guides.svg "w:512")
 

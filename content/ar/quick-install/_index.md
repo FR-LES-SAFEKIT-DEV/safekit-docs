@@ -7,11 +7,31 @@ lang: "ar"
 topics: "وحدات SafeKit HA وأدلة التثبيت السريع"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-mirror-farm-technical-guides.svg"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "وحدة تطبيق SafeKit بصيغة .safe بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # أدلة التثبيت السريع لـ SafeKit {#safekit-quick-installation-guides}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+أدلة التثبيت السريع لـ SafeKit: إعداد خطوة بخطوة لوحدات mirror و farm لـ SQL Server و Oracle و Hyper-V و Docker والسحابة وغيرها، على Windows و Linux.
+
+</div>
+
+![وحدة تطبيق SafeKit بصيغة .safe بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions.webp)
+
+</div>
 
 ![أدلة التثبيت السريع لـ SafeKit](/images/ar/safekit-mirror-farm-technical-guides.svg "w:512")
 
