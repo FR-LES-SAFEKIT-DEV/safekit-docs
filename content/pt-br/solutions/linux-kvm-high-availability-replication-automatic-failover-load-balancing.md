@@ -7,12 +7,32 @@ lang: "pt-br"
 topics: "SafeKit: cluster KVM de 2 nós sem SAN, Como funciona o cluster KVM do SafeKit?, Limitações SafeKit de Alta Disponibilidade, Comparação: SafeKit e o clustering tradicional, Guia em vídeo: configurar um cluster KVM do SafeKit, Como o SafeKit implementa um cluster de alta disponibilidade para sem SAN?"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-br/safekit-kvm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "Módulo SafeKit para máquinas virtuais Hyper-V ou KVM conectado a um cluster de dois servidores com replicação de máquinas virtuais em tempo real e failover automático para dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---
 
 # Cluster de failover Linux KVM sem disco compartilhado {#linux-kvm-failover-cluster-without-shared-storage}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade do KVM sem SAN: o SafeKit replica máquinas virtuais Linux em tempo real entre dois servidores e as reinicia automaticamente em caso de falha.
+
+</div>
+
+![Módulo SafeKit para máquinas virtuais Hyper-V ou KVM conectado a um cluster de dois servidores com replicação de máquinas virtuais em tempo real e failover automático para dispositivos clientes](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 
 {{%  insert-safekit-kvm-solution-mirror-pt-br app=""  %}}

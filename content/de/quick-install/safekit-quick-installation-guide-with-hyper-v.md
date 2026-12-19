@@ -7,11 +7,31 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Hyper-V, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Hyper-V Lösung, Installation der SafeKit/Hyper-V Lösung unter Windows (hyperv.safe), Schritt-für-Schritt-Konfiguration der SafeKit/Hyper-V Lösung, Demonstration der SafeKit/Hyper-V Lösung"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-vm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "SafeKit-Modul für virtuelle Hyper-V- oder KVM-Maschinen, verbunden mit einem Cluster aus zwei Servern mit Echtzeitreplikation der VMs und automatischem Failover für Clientgeräte"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für Hyper-V (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Schritt für Schritt: Installieren Sie das SafeKit-Modul hyperv.safe für Hochverfügbarkeit auf VM-Ebene, mit Replikation und Failover von Hyper-V-VMs zwischen zwei Servern.
+
+</div>
+
+![SafeKit-Modul für virtuelle Hyper-V- oder KVM-Maschinen, verbunden mit einem Cluster aus zwei Servern mit Echtzeitreplikation der VMs und automatischem Failover für Clientgeräte](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![SafeKit installieren: Hochverfügbarkeit für Hyper-V (hyperv.safe)](/images/de/safekit-vm-repli-720-720-install.svg "w:512")
 

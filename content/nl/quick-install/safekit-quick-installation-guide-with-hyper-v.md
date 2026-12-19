@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Hyper-V, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Hyper-V oplossing, Installatie van de SafeKit/Hyper-V oplossing op Windows (hyperv.safe), Stapsgewijze configuratie van de SafeKit/Hyper-V oplossing, Demonstratie van de SafeKit/Hyper-V oplossing"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-vm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Hyper-V: SafeKit installeren voor hoge beschikbaarheid (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module hyperv.safe voor hoge beschikbaarheid op VM-niveau, met replicatie en failover van Hyper-V-VM's tussen twee servers.
+
+</div>
+
+![SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![Hyper-V: SafeKit installeren voor hoge beschikbaarheid (hyperv.safe)](/images/nl/safekit-vm-repli-720-720-install.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Hyper-V の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Hyper-V ソリューションの概要, Windows への SafeKit/Hyper-V ソリューションのインストール (hyperv.safe), SafeKit/Hyper-V ソリューションのステップバイステップ設定, SafeKit/Hyper-V ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-vm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "Hyper-VまたはKVMの仮想マシン向けSafeKitモジュールを、仮想マシンのリアルタイムレプリケーションとクライアント端末向けの自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Hyper-V の高可用性（hyperv.safe） {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：SafeKit の hyperv.safe モジュールを導入し、2 台のサーバー間で Hyper-V VM を複製・フェイルオーバー。VM レベルの高可用性を実現。
+
+</div>
+
+![Hyper-VまたはKVMの仮想マシン向けSafeKitモジュールを、仮想マシンのリアルタイムレプリケーションとクライアント端末向けの自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![SafeKit のインストール：Hyper-V の高可用性（hyperv.safe）](/images/ja/safekit-vm-repli-720-720-install.svg "w:512")
 

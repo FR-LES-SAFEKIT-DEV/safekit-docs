@@ -7,11 +7,31 @@ lang: "es"
 topics: "Guía de instalación rápida de alta disponibilidad para KVM, Limitaciones de alta disponibilidad SafeKit, Descripción general de la solución SafeKit/KVM, Instalación de la solución SafeKit/KVM en Linux (kvm.safe), Configuración paso a paso de la solución SafeKit/KVM, Demostración de una solución de alta disponibilidad a nivel de máquina virtual"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/es/safekit-kvm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "Módulo SafeKit para máquinas virtuales Hyper-V o KVM conectado a un clúster de dos servidores con replicación de máquinas virtuales en tiempo real y conmutación por error automática para dispositivos cliente"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit: alta disponibilidad de KVM (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guía paso a paso: instale el módulo SafeKit kvm.safe para alta disponibilidad a nivel de VM, con replicación y conmutación por error de máquinas virtuales KVM en Linux.
+
+</div>
+
+![Módulo SafeKit para máquinas virtuales Hyper-V o KVM conectado a un clúster de dos servidores con replicación de máquinas virtuales en tiempo real y conmutación por error automática para dispositivos cliente](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![Instalar SafeKit: alta disponibilidad de KVM (kvm.safe)](/images/es/safekit-kvm-repli-720-720-install.svg "w:512")
 

@@ -7,12 +7,32 @@ lang: "nl"
 topics: "SafeKit: KVM-cluster met 2 nodes zonder SAN, Hoe werkt het SafeKit KVM-cluster?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit en traditionele clustering, Videohandleiding: een SafeKit KVM-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor zonder SAN?"
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
-image: "/images/nl/safekit-kvm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 ---
 
 # Linux KVM-failovercluster zonder gedeelde opslag {#linux-kvm-failover-cluster-without-shared-storage}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor KVM zonder SAN: SafeKit repliceert virtuele Linux-machines in realtime tussen twee servers en herstart ze automatisch bij een storing.
+
+</div>
+
+![SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 
 {{%  insert-safekit-kvm-solution-mirror-nl app=""  %}}

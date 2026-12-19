@@ -7,11 +7,31 @@ lang: "ar"
 topics: "دليل التثبيت السريع Hyper-V عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Hyper-V, تثبيت حل SafeKit/Hyper-V على Windows (hyperv.safe), إعداد حل SafeKit/Hyper-V خطوة بخطوة, عرض توضيحي لحل SafeKit/Hyper-V"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-vm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Hyper-V (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit hyperv.safe للتوفر العالي على مستوى الأجهزة الافتراضية، مع نسخ أجهزة Hyper-V الافتراضية وتجاوز فشلها بين خادمين.
+
+</div>
+
+![وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ Hyper-V (hyperv.safe)](/images/ar/safekit-vm-repli-720-720-install.svg "w:512")
 

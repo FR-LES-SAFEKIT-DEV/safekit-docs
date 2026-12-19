@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "KVM 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/KVM 解决方案概述, 在 Linux 上安装 SafeKit/KVM 解决方案 (kvm.safe), SafeKit/KVM 解决方案的分步配置, 虚拟机级别高可用性解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-kvm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "用于 Hyper-V 或 KVM 虚拟机的 SafeKit 模块，连接到具有虚拟机实时复制和自动故障转移功能的双服务器集群，为客户端设备提供服务"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：KVM 高可用（kvm.safe） {#install-safekit-for-kvm-high-availability-kvmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：安装 SafeKit kvm.safe 模块实现虚拟机级高可用性，在 Linux 上复制 KVM 虚拟机并故障转移。
+
+</div>
+
+![用于 Hyper-V 或 KVM 虚拟机的 SafeKit 模块，连接到具有虚拟机实时复制和自动故障转移功能的双服务器集群，为客户端设备提供服务](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![安装 SafeKit：KVM 高可用（kvm.safe）](/images/zh-hans/safekit-kvm-repli-720-720-install.svg "w:512")
 

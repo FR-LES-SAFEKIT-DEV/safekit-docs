@@ -7,11 +7,31 @@ lang: "ar"
 topics: "دليل التثبيت السريع KVM عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/KVM, تثبيت حل SafeKit/KVM على Linux (kvm.safe), إعداد حل SafeKit/KVM خطوة بخطوة, عرض حل عالي التوافر على مستوى الجهاز الظاهري"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-kvm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ KVM (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit kvm.safe للتوفر العالي على مستوى الأجهزة الافتراضية، مع نسخ أجهزة KVM الافتراضية وتجاوز فشلها على Linux.
+
+</div>
+
+![وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ KVM (kvm.safe)](/images/ar/safekit-kvm-repli-720-720-install.svg "w:512")
 

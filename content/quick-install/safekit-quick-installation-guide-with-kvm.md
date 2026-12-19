@@ -6,11 +6,31 @@ category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for KVM, SafeKit High Availability Limitations, Overview of the SafeKit / KVM solution, Installation of the SafeKit / KVM solution on Linux (kvm.safe), Step by step configuration of the SafeKit / KVM solution, Demonstration of a VM-level high availability solution"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
-image: "/images/en/safekit-kvm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Install SafeKit for KVM high availability (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Step-by-step guide: install the SafeKit kvm.safe module for VM-level high availability, with replication and failover of KVM virtual machines on Linux.
+
+</div>
+
+![SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![Install SafeKit for KVM high availability (kvm.safe)](/images/en/safekit-kvm-repli-720-720-install.svg "w:512")
 

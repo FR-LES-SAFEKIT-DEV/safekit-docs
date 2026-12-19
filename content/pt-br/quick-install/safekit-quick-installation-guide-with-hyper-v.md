@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Guia de Instalação Rápida de Alta Disponibilidade para Hyper-V, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Hyper-V, Instalação da solução SafeKit/Hyper-V no Windows (hyperv.safe), Configuração passo a passo da solução SafeKit/Hyper-V, Demonstração da solução SafeKit/Hyper-V"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
-image: "/images/pt-br/safekit-vm-repli-720-720-install.svg"
+image: "/images/en/safekit-high-availability-solutions-vm.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
+image_alt: "Módulo SafeKit para máquinas virtuais Hyper-V ou KVM conectado a um cluster de dois servidores com replicação de máquinas virtuais em tempo real e failover automático para dispositivos clientes"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Instalar SafeKit para alta disponibilidade de Hyper-V (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia passo a passo: instale o módulo SafeKit hyperv.safe para alta disponibilidade em nível de VM, com replicação e failover de VMs Hyper-V entre dois servidores.
+
+</div>
+
+![Módulo SafeKit para máquinas virtuais Hyper-V ou KVM conectado a um cluster de dois servidores com replicação de máquinas virtuais em tempo real e failover automático para dispositivos clientes](/images/en/safekit-high-availability-solutions-vm.webp)
+
+</div>
 
 ![Instalar SafeKit para alta disponibilidade de Hyper-V (hyperv.safe)](/images/pt-br/safekit-vm-repli-720-720-install.svg "w:512")
 
