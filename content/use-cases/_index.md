@@ -6,7 +6,14 @@ category: "use-cases"
 lang: "en"
 topics: "SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM"
 hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
-image: "/images/en/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Software application with a SafeKit high availability cartridge plugged in for two servers with real-time replication"
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
@@ -18,7 +25,7 @@ schemaType: "Article"
 Video Management Software (VMS) is critical to public safety. It records and displays live and archived video, so security officers can react instantly to incidents. Any VMS outage directly puts people and assets at risk.
 
 
-![SafeKit for VMS](/images/en/safekit-vms-512-512.jpg)
+![Video surveillance control room with two redundant SafeKit servers ensuring high availability of the VMS](/images/en/safekit-vms.webp)
 
 
 SafeKit prevents video loss and monitoring gaps by maintaining continuous access to live and recorded streams, even during server or software failures. It integrates seamlessly with leading VMS platforms and keeps surveillance operational when it matters most. Examples are **Milestone, Genetec, and Hanwha**.
@@ -30,7 +37,7 @@ SafeKit prevents video loss and monitoring gaps by maintaining continuous access
 Electronic Access Control Systems (EACS) are essential to physical security. They control and monitor access to private and sensitive areas through doors, badges, readers, and sensors. Any system outage can immediately expose people, buildings, and assets to intrusion.
 
 
-![SafeKit for EACS](/images/en/safekit-eacs-512-512.jpg)
+![Badge access control with two redundant SafeKit servers ensuring high availability of the EACS software](/images/en/safekit-eacs.webp)
 
 
 SafeKit keeps access control decisions, alarms, and credentials available at all times by eliminating single points of failure. It delivers resilient operation for EACS solutions. Examples are **Hirsch Microsesame, Nedap AEOS, and Siemens SiPass**. Access stays secure even during infrastructure incidents.
@@ -42,7 +49,7 @@ SafeKit keeps access control decisions, alarms, and credentials available at all
 SCADA (Supervisory Control and Data Acquisition) systems are at the core of industrial environments. Operators use them to monitor and control critical processes through sensors, valves, pumps, motors, and human-machine interfaces.
 
 
-![SafeKit for SCADA](/images/en/safekit-scada-512-512.jpg)
+![Industrial plant SCADA station with two redundant SafeKit servers for high availability of process supervision](/images/en/safekit-scada.webp)
 
 
 SafeKit minimizes production downtime. SCADA control systems stay operational despite hardware or software incidents. Examples are the systems that run **Probat coffee roasters and ALSTEF baggage sorting machines**. Operators keep full visibility and control of industrial processes at all times. This prevents costly shutdowns and safety risks.
@@ -54,7 +61,7 @@ SafeKit minimizes production downtime. SCADA control systems stay operational de
 Building Management Systems (BMS) are central to modern buildings. They provide automated control of HVAC, electrical distribution, lighting, fire safety, and water systems. Any system outage can directly impact occupant safety, comfort, and building operations.
 
 
-![SafeKit for BMS](/images/en/safekit-bms-512-512.jpg)
+![Building management system workstation with two redundant SafeKit servers for BMS high availability](/images/en/safekit-bms.webp)
 
 
 SafeKit safeguards building automation. BMS services continue running transparently in the event of a failure. It supports platforms such as **Siemens Desigo CC and Bosch BIS**, and related systems. Building operations stay safe, efficient, and uninterrupted.
@@ -66,7 +73,7 @@ SafeKit safeguards building automation. BMS services continue running transparen
 Air Traffic Control (ATC) systems are critical to aviation safety. They enable real-time monitoring and control of aircraft movements on the ground and in the air. They use surveillance, guidance, and control applications.
 
 
-![SafeKit for ATC](/images/en/safekit-atc-512-512.jpg)
+![Air traffic control tower with two redundant SafeKit servers ensuring high availability of ATC systems](/images/en/safekit-atc.webp)
 
 
 SafeKit reinforces ATC system resilience. Controllers keep uninterrupted access to critical airside applications. SafeKit works with ATC and airport solutions. It supports safe, continuous air traffic operations under all conditions. An example is **ADB SafeGate**.
@@ -78,7 +85,7 @@ SafeKit reinforces ATC system resilience. Controllers keep uninterrupted access 
 Operations Control Centers (OCC) are at the heart of modern metro networks. They centralize the supervision of train movements, power supply, signaling, passenger information, and incident management. In automated driverless metro lines, the OCC is the single point of control for operations.
 
 
-![SafeKit for OCC](/images/en/safekit-occ-512-512.jpg)
+![Metro operations control center with two redundant SafeKit servers for high availability of OCC systems](/images/en/safekit-occ.webp)
 
 
 SafeKit secures uninterrupted supervision of metro lines. OCC applications remain available during failures. SafeKit supports the Operations Control Centers of the **automated, driverless Paris metro lines**. This enables continuous service and rapid incident response without onboard drivers.
@@ -90,7 +97,7 @@ SafeKit secures uninterrupted supervision of metro lines. OCC applications remai
 Edge sites often have no data center and no HA expertise. Yet business continuity is critical. SafeKit keeps edge applications running. Examples are factories, oil platforms, ships, building security, air traffic control, 5G networks, healthcare, and retail.
 
 
-![SafeKit for Edge](/images/en/edge-ha-with-safekit.jpg "w:512")
+![Distributed edge sites, each with its own pair of SafeKit high availability servers, without a central data center](/images/en/safekit-edge.webp)
 
 
 SafeKit turns two standard edge servers (any brand) into a plug-and-play HA cluster. It needs no shared storage and no SAN. One lightweight stack delivers real-time replication and automatic failover. It can also include load balancing. It is easy to install and administer.
@@ -102,7 +109,7 @@ SafeKit turns two standard edge servers (any brand) into a plug-and-play HA clus
 Offering high availability with your application increases business value. It ensures continuous service, reduces downtime risks, and enhances customer trust. Critical operations run without interruption on standard infrastructures.
 
 
-![SafeKit for OEM](/images/en/safekit-white-label-catalog.jpg "w:512")
+![Software application with a SafeKit high availability cartridge plugged in for two servers with real-time replication](/images/en/safekit-oem.webp)
 
 
 You can add SafeKit to your catalog as a high availability option. It is a software-only solution tailored to your application. There are no hidden costs such as shared storage. It is fully hardware-agnostic and runs on physical, virtual, or cloud environments. Administration is simple and plug-and-play.

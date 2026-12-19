@@ -7,7 +7,14 @@ lang: "es"
 topics: "SafeKit para VMS, SafeKit para EACS, SafeKit para SCADA, SafeKit para BMS, SafeKit para ATC, SafeKit para OCC, SafeKit para Edge, SafeKit para OEM"
 hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 48 expressions"
-image: "/images/es/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real"
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
@@ -19,7 +26,7 @@ schemaType: "Article"
 El software de gestión de vídeo (VMS) es fundamental para la seguridad pública. Graba y muestra vídeos en directo y archivados, de modo que los agentes de seguridad pueden reaccionar al instante ante los incidentes. Cualquier interrupción VMS pone directamente en riesgo a las personas y los bienes.
 
 
-![SafeKit para VMS](/images/en/safekit-vms-512-512.jpg)
+![Sala de control de videovigilancia con dos servidores SafeKit redundantes para alta disponibilidad del VMS](/images/en/safekit-vms.webp)
 
 
 SafeKit evita la pérdida de vídeo y las interrupciones en la supervisión al mantener un acceso continuo a las transmisiones en directo y grabadas, incluso durante fallos del servidor o del software. Se integra a la perfección con las principales plataformas VMS y mantiene la vigilancia operativa cuando más importa. Algunos ejemplos son **Milestone, Genetec y Hanwha**.
@@ -31,7 +38,7 @@ SafeKit evita la pérdida de vídeo y las interrupciones en la supervisión al m
 Los sistemas electrónicos de control de acceso (EACS) son esenciales para la seguridad física. Controlan y supervisan el acceso a áreas privadas y sensibles a través de puertas, tarjetas, lectores y sensores. Cualquier interrupción del sistema puede exponer inmediatamente a personas, edificios y activos a intrusiones.
 
 
-![SafeKit para EACS](/images/en/safekit-eacs-512-512.jpg)
+![Control de acceso con credencial y dos servidores SafeKit redundantes para alta disponibilidad del software EACS](/images/en/safekit-eacs.webp)
 
 
 SafeKit mantiene las decisiones de control de acceso, las alarmas y las credenciales disponibles en todo momento al eliminar los puntos únicos de fallo. Ofrece un funcionamiento resistente para las soluciones EACS. Algunos ejemplos son **Hirsch Microsesame, Nedap AEOS y Siemens SiPass**. El acceso permanece seguro incluso durante incidentes de infraestructura.
@@ -43,7 +50,7 @@ SafeKit mantiene las decisiones de control de acceso, las alarmas y las credenci
 Los sistemas SCADA (Supervisory Control and Data Acquisition) son el núcleo de los entornos industriales. Los operadores los utilizan para supervisar y controlar procesos críticos a través de sensores, válvulas, bombas, motores e interfaces hombre-máquina.
 
 
-![SafeKit para SCADA](/images/en/safekit-scada-512-512.jpg)
+![Estación SCADA industrial con dos servidores SafeKit redundantes para alta disponibilidad de la supervisión de procesos](/images/en/safekit-scada.webp)
 
 
 SafeKit minimiza el tiempo de inactividad de la producción. Los sistemas de control SCADA permanecen operativos a pesar de los incidentes de hardware o software. Algunos ejemplos son los sistemas que ejecutan **los tostadores de café Probat y las máquinas clasificadoras de equipaje ALSTEF**. Los operadores mantienen una visibilidad y un control completos de los procesos industriales en todo momento. Esto evita costosos paros y riesgos de seguridad.
@@ -55,7 +62,7 @@ SafeKit minimiza el tiempo de inactividad de la producción. Los sistemas de con
 Los sistemas de gestión de edificios (BMS) son fundamentales en los edificios modernos. Proporcionan control automatizado de los sistemas de climatización, distribución eléctrica, iluminación, seguridad contra incendios y sistemas de agua. Cualquier interrupción del sistema puede afectar directamente a la seguridad, el confort y las operaciones del edificio.
 
 
-![SafeKit para BMS](/images/en/safekit-bms-512-512.jpg)
+![Puesto de gestión del edificio con dos servidores SafeKit redundantes para alta disponibilidad del BMS](/images/en/safekit-bms.webp)
 
 
 SafeKit protege la automatización de edificios. Los servicios de BMS continúan funcionando de forma transparente en caso de fallo. Es compatible con plataformas como **Siemens Desigo CC y Bosch BIS**, y sistemas relacionados. Las operaciones del edificio se mantienen seguras, eficientes e ininterrumpidas.
@@ -67,7 +74,7 @@ SafeKit protege la automatización de edificios. Los servicios de BMS continúan
 Los sistemas de control del tráfico aéreo (ATC) son fundamentales para la seguridad de la aviación. Permiten la supervisión y el control en tiempo real de los movimientos de las aeronaves en tierra y en el aire. Utilizan aplicaciones de vigilancia, orientación y control.
 
 
-![SafeKit para ATC](/images/en/safekit-atc-512-512.jpg)
+![Torre de control aéreo con dos servidores SafeKit redundantes para garantizar la alta disponibilidad de sistemas ATC](/images/en/safekit-atc.webp)
 
 
 SafeKit refuerza la resiliencia del sistema ATC. Los controladores mantienen un acceso ininterrumpido a las aplicaciones críticas del lado aire. SafeKit funciona con soluciones ATC y aeroportuarias. Permite operaciones de tráfico aéreo seguras y continuas en todas las condiciones. Un ejemplo es **ADB SafeGate**.
@@ -79,7 +86,7 @@ SafeKit refuerza la resiliencia del sistema ATC. Los controladores mantienen un 
 Los Centros de Control de Operaciones (OCC) son el corazón de las redes de metro modernas. Centralizan la supervisión de los movimientos de los trenes, el suministro de energía, la señalización, la información a los pasajeros y la gestión de incidencias. En las líneas de metro automatizadas sin conductor, el OCC es el único punto de control de las operaciones.
 
 
-![SafeKit para OCC](/images/en/safekit-occ-512-512.jpg)
+![Centro de control de operaciones del metro con dos servidores SafeKit redundantes para alta disponibilidad de sistemas OCC](/images/en/safekit-occ.webp)
 
 
 SafeKit garantiza la supervisión ininterrumpida de las líneas de metro. Las aplicaciones OCC permanecen disponibles durante las fallas. SafeKit da soporte a los Centros de Control de Operaciones de las **líneas de metro automatizadas y sin conductor de París**. Esto permite un servicio continuo y una rápida respuesta a los incidentes sin conductores a bordo.
@@ -91,7 +98,7 @@ SafeKit garantiza la supervisión ininterrumpida de las líneas de metro. Las ap
 Los sitios perimetrales a menudo no tienen un centro de datos ni experiencia en alta disponibilidad. Sin embargo, la continuidad del negocio es fundamental. SafeKit mantiene las aplicaciones perimetrales en funcionamiento. Algunos ejemplos son fábricas, plataformas petrolíferas, barcos, seguridad de edificios, control del tráfico aéreo, redes 5G, atención médica y comercio minorista.
 
 
-![SafeKit para Edge](/images/es/edge-ha-with-safekit.jpg "w:512")
+![Sitios edge distribuidos, cada uno con su propio par de servidores SafeKit de alta disponibilidad, sin centro de datos central](/images/en/safekit-edge.webp)
 
 
 SafeKit convierte dos servidores perimetrales estándar (de cualquier marca) en un clúster de alta disponibilidad (HA) listo para usar. No necesita almacenamiento compartido ni SAN. Una pila ligera proporciona replicación en tiempo real y conmutación por error automática. También puede incluir equilibrio de carga. Es fácil de instalar y administrar.
@@ -103,7 +110,7 @@ SafeKit convierte dos servidores perimetrales estándar (de cualquier marca) en 
 Ofrecer alta disponibilidad con su aplicación aumenta el valor comercial. Garantiza un servicio continuo, reduce los riesgos de tiempo de inactividad y mejora la confianza del cliente. Las operaciones críticas se ejecutan sin interrupción en infraestructuras estándar.
 
 
-![SafeKit para OEM](/images/es/safekit-white-label-catalog.jpg "w:512")
+![Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real](/images/en/safekit-oem.webp)
 
 
 Puede añadir SafeKit a su catálogo como una opción de alta disponibilidad. Es una solución exclusivamente de software adaptada a su aplicación. No hay costes ocultos, como el almacenamiento compartido. Es totalmente independiente del hardware y funciona en entornos físicos, virtuales o en la nube. La administración es sencilla y lista para usar.
