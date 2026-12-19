@@ -7,12 +7,32 @@ lang: "pt-pt"
 topics: "SafeKit: cluster Hyper-V de 2 nós sem SAN, Como funciona o cluster Hyper-V do SafeKit?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit e o clustering nativo do Hyper-V, Guia em vídeo: configurar um cluster Hyper-V do SafeKit, Como implementa o SafeKit um cluster de alta disponibilidade para Siemens SIMATIC PCS7 sem SAN?, SafeKit uma solução reconhecida no mercado SCADA"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
-image: "/images/pt-pt/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-scada.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
+image_alt: "Módulo de alta disponibilidade SafeKit para SCADA entre dois servidores em cluster com replicação em tempo real e failover automático"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC PCS7"]
 ---
 
 # Siemens SIMATIC PCS 7: redundância com failover automático {#siemens-simatic-pcs-7-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade para Siemens SIMATIC PCS 7: o SafeKit replica a sua máquina virtual Hyper-V entre dois servidores com failover automático, sem SAN.
+
+</div>
+
+![Módulo de alta disponibilidade SafeKit para SCADA entre dois servidores em cluster com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-scada.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-pt-pt app="Siemens SIMATIC PCS7"  %}}

@@ -7,12 +7,32 @@ lang: "de"
 topics: "SafeKit: Hyper-V-Cluster mit 2 Knoten ohne SAN, Wie funktioniert der SafeKit-Hyper-V-Cluster?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit und natives Hyper-V-Clustering, Videoanleitung: einen SafeKit-Hyper-V-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Siemens SIMATIC WinCC ohne SAN?, SafeKit eine anerkannte Lösung auf dem SCADA-Markt"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
-image: "/images/de/safekit-vm-repli-720-720.svg"
+image: "/images/en/safekit-high-availability-solutions-scada.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
+image_alt: "SafeKit-Hochverfügbarkeitsmodul für SCADA zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC WinCC"]
 ---
 
 # Siemens SIMATIC WinCC: Redundanz mit automatischem Failover {#siemens-simatic-wincc-redundancy-with-automatic-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hochverfügbarkeit für das SCADA-System Siemens SIMATIC WinCC: SafeKit repliziert dessen Hyper-V-VM zwischen zwei Servern mit automatischem Failover, ohne SAN.
+
+</div>
+
+![SafeKit-Hochverfügbarkeitsmodul für SCADA zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-scada.webp)
+
+</div>
 
 
 {{%  insert-safekit-hyperv-solution-mirror-de app="Siemens SIMATIC WinCC"  %}}
