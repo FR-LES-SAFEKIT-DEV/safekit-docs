@@ -7,9 +7,9 @@ lang: "ja"
 topics: "SafeKit HA モジュールとクイックインストールガイド"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ SafeKit は、Windows と Linux 上のデータベース、Web サーバー、�
 
 </div>
 
-![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

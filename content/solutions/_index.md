@@ -6,9 +6,9 @@ category: "solutions"
 lang: "en"
 topics: "SafeKit HA Modules & Quick Installation Guides"
 hashpart: "safekit-ha-application-modules"
-image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Application icons connected to two protected servers and client devices"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "SafeKit .safe application module between two clustered servers with real-time replication and automatic failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Explore the solutions below to find preconfigured modules and quick installation
 
 </div>
 
-![Application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-cloud.webp)
+![SafeKit .safe application module between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

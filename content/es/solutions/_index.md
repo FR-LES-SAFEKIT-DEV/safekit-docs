@@ -7,9 +7,9 @@ lang: "es"
 topics: "Módulos de alta disponibilidad SafeKit y guías de instalación rápida"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 15 expressions"
-image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Explore las soluciones siguientes para encontrar módulos preconfigurados y guí
 
 </div>
 
-![Iconos de aplicaciones conectados a dos servidores protegidos y dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

@@ -7,9 +7,9 @@ lang: "nl"
 topics: "SafeKit HA-modules en snelinstallatiegidsen"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 22 expressions"
-image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "SafeKit .safe-applicatiemodule tussen twee servers in een cluster met realtime replicatie en automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bekijk de onderstaande oplossingen voor vooraf geconfigureerde modules en snelin
 
 </div>
 
-![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+![SafeKit .safe-applicatiemodule tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

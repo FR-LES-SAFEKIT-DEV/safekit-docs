@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "SafeKit HA 模块和快速安装指南"
 hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
-display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "应用程序图标连接到两台受保护的服务器和客户端设备"
+image: "/images/en/safekit-high-availability-solutions.jpg"
+display_image: "/images/en/safekit-high-availability-solutions.webp"
+image_alt: "集群中两台服务器之间的 SafeKit .safe 应用模块，提供实时复制和自动故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ SafeKit 为 Windows 和 Linux 上的数据库、Web 服务器、虚拟机、容�
 
 </div>
 
-![应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-cloud.webp)
+![集群中两台服务器之间的 SafeKit .safe 应用模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 
