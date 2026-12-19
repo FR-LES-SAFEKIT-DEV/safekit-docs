@@ -7,9 +7,9 @@ lang: "pt-br"
 topics: "O que o SafeKit faz, Escolha o seu nível de proteção, Módulos prontos para as suas aplicações, Casos de uso de clientes, Preços simples e previsíveis, Limitações a serem consideradas, Videoteca SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 53 expressions"
-image: "/images/en/safekit-high-availability-software.jpg"
-display_image: "/images/en/safekit-high-availability-software.webp"
-image_alt: "Dois servidores com replicação em tempo real e failover automático atendem clientes sem armazenamento compartilhado"
+image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
+display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
+image_alt: "Um software que combina replicação em tempo real, failover automático e balanceamento de carga para proteger um cluster Mirror e um cluster Farm sem armazenamento compartilhado"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ A replicação é síncrona, portanto, nenhum dado é perdido quando um servidor
 
 </div>
 
-![Dois servidores com replicação em tempo real e failover automático atendem clientes sem armazenamento compartilhado](/images/en/safekit-high-availability-software.webp)
+![Um software que combina replicação em tempo real, failover automático e balanceamento de carga para proteger um cluster Mirror e um cluster Farm sem armazenamento compartilhado](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
 
 </div>
 

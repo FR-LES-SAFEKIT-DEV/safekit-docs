@@ -7,9 +7,9 @@ lang: "zh-hans"
 topics: "SafeKit 功能, 选择您的保护级别, 适用于您应用程序的现成模块, 客户用例, 简单且可预测的定价, 需要考虑的局限性, SafeKit 视频库"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-high-availability-software.jpg"
-display_image: "/images/en/safekit-high-availability-software.webp"
-image_alt: "两台服务器通过实时复制和自动故障转移，在不使用共享存储的情况下为客户端提供服务"
+image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
+display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
+image_alt: "一款结合实时复制、自动故障转移和负载均衡的软件，无需共享存储即可保护 Mirror 集群和 Farm 集群"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ SafeKit 将两台标准服务器变成一个无共享存储的高可用性集群
 
 </div>
 
-![两台服务器通过实时复制和自动故障转移，在不使用共享存储的情况下为客户端提供服务](/images/en/safekit-high-availability-software.webp)
+![一款结合实时复制、自动故障转移和负载均衡的软件，无需共享存储即可保护 Mirror 集群和 Farm 集群](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
 
 </div>
 

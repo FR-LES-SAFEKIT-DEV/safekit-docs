@@ -7,9 +7,9 @@ lang: "ja"
 topics: "SafeKit の機能, 保護レベルの選択, アプリケーション向けの既製モジュール, 顧客のユースケース, シンプルで分かりやすい料金体系, 考慮すべき制限事項, SafeKit ビデオライブラリ"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-high-availability-software.jpg"
-display_image: "/images/en/safekit-high-availability-software.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーが、共有ストレージなしでクライアントにサービスを提供"
+image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
+display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
+image_alt: "リアルタイムレプリケーション、自動フェイルオーバー、負荷分散を組み合わせ、共有ストレージなしで Mirror クラスターと Farm クラスターを保護するソフトウェア"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ SafeKit は、2 台の標準サーバーを SAN 不要の高可用性クラス�
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーが、共有ストレージなしでクライアントにサービスを提供](/images/en/safekit-high-availability-software.webp)
+![リアルタイムレプリケーション、自動フェイルオーバー、負荷分散を組み合わせ、共有ストレージなしで Mirror クラスターと Farm クラスターを保護するソフトウェア](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
 
 </div>
 

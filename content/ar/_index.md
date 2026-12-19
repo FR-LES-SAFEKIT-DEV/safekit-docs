@@ -7,9 +7,9 @@ lang: "ar"
 topics: "ماذا يفعل SafeKit؟, اختر مستوى الحماية الخاص بك, وحدات جاهزة لتطبيقاتك, حالات استخدام العملاء, أسعار بسيطة ويمكن التنبؤ بها, القيود التي يجب مراعاتها, مكتبة فيديوهات SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-high-availability-software.jpg"
-display_image: "/images/en/safekit-high-availability-software.webp"
-image_alt: "خادمان مع نسخ متماثل في الوقت الفعلي وتحويل تلقائي عند الفشل، يخدمان العملاء دون تخزين مشترك"
+image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
+display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
+image_alt: "حزمة برمجية واحدة تجمع بين النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي وموازنة الحمل لحماية عنقودي Mirror وFarm دون تخزين مشترك"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ schemaType: "WebPage"
 
 </div>
 
-![خادمان مع نسخ متماثل في الوقت الفعلي وتحويل تلقائي عند الفشل، يخدمان العملاء دون تخزين مشترك](/images/en/safekit-high-availability-software.webp)
+![حزمة برمجية واحدة تجمع بين النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي وموازنة الحمل لحماية عنقودي Mirror وFarm دون تخزين مشترك](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
 
 </div>
 
