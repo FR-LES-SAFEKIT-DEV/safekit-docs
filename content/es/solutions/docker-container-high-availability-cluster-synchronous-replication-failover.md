@@ -6,13 +6,33 @@ category: "solutions"
 lang: "es"
 topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Docker, ¿Cómo funciona el clúster mirror de SafeKit para Docker?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Docker, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
-image: "/images/es/safekit-docker-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Alta disponibilidad de Docker sin pérdida de datos {#docker-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad de Docker con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN.
+
+</div>
+
+![Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Arquitectura del clúster de alta disponibilidad SafeKit para Docker: IP virtual, conmutación automática, failback automático y replicación en tiempo real](/images/es/safekit-docker-5-1024.svg "w:512")
 

@@ -6,13 +6,33 @@ category: "solutions"
 lang: "es"
 topics: "Alta disponibilidad sencilla para K3s: ¿por qué elegir SafeKit en lugar de MetalLB y Longhorn?, ¿Cómo funciona el clúster mirror de SafeKit con Kubernetes K3s?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit frente a la pila K3s estándar (MetalLB y Longhorn), Guía en vídeo: configuración de un clúster HA mirror de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad de Kubernetes K3s?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/es/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Alta disponibilidad de Kubernetes K3s con solo dos nodos {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad de Kubernetes K3s en dos nodos con SafeKit: replicación síncrona y conmutación automática, sin almacenamiento externo ni quórum etcd.
+
+</div>
+
+![Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Arquitectura de SafeKit para la alta disponibilidad de K3s con 2 nodos: IP virtual, replicación en tiempo real y conmutación automática](/images/es/safekit-mirror-k3s-1024.svg "w:512")
 

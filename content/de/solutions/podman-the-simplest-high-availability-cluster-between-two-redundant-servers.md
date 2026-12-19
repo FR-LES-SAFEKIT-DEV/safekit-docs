@@ -6,13 +6,33 @@ category: "solutions"
 lang: "de"
 topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Podman, Wie funktioniert der SafeKit-Mirror-Cluster für Podman?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Podman-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Podman-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/de/safekit-podman-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Podman-Hochverfügbarkeit ohne Datenverlust {#podman-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Podman-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten und automatisches Failover zwischen zwei Linux-Servern, ohne SAN.
+
+</div>
+
+![SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Architektur des SafeKit-Hochverfügbarkeitsclusters für Podman: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/images/de/safekit-podman-5-1024.svg "w:512")
 

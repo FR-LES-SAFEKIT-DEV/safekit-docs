@@ -7,11 +7,31 @@ lang: "ar"
 topics: "دليل التثبيت السريع Docker عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Docker, تثبيت حل SafeKit/Docker على Linux (mirror.safe), إعداد حل SafeKit/Docker خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
-image: "/images/ar/safekit-docker-5-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Docker (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+دليل خطوة بخطوة: تثبيت وحدة SafeKit mirror.safe لـ Docker على Linux، مع النسخ في الوقت الفعلي لبيانات الحاويات وتجاوز الفشل التلقائي.
+
+</div>
+
+![وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![تثبيت SafeKit للتوافر العالي لـ Docker (mirror.safe)](/images/ar/safekit-docker-5-1024-install.svg "w:512")
 

@@ -6,13 +6,33 @@ category: "solutions"
 lang: "fr"
 topics: "Comment le cluster mirror SafeKit sans SAN fonctionne avec Docker, Comment fonctionne le cluster mirror SafeKit pour Docker ?, Limites de la haute disponibilité SafeKit, Comparaison : cluster SafeKit sans SAN et HA Docker traditionnelle, Comparaison : SafeKit et la HA Linux open source (Pacemaker/Corosync/DRBD), Résumé de la haute disponibilité Docker, FAQ : comment SafeKit met-il en œuvre la haute disponibilité pour Docker ?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
-image: "/images/fr/safekit-docker-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Haute disponibilité Docker sans perte de données {#docker-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité Docker avec SafeKit : réplication synchrone des données des conteneurs et basculement automatique entre deux serveurs Linux, sans SAN.
+
+</div>
+
+![Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Architecture du cluster de haute disponibilité SafeKit pour Docker : IP virtuelle, basculement automatique, failback automatique et réplication en temps réel](/images/fr/safekit-docker-5-1024.svg "w:512")
 

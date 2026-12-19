@@ -6,13 +6,33 @@ category: "solutions"
 lang: "fr"
 topics: "Haute disponibilité K3s simple : pourquoi choisir SafeKit plutôt que MetalLB et Longhorn ?, Comment fonctionne le cluster mirror SafeKit avec Kubernetes K3s ?, Limites de la haute disponibilité SafeKit, Comparaison : SafeKit et la pile K3s standard (MetalLB et Longhorn), Guide vidéo : configurer un cluster HA mirror SafeKit, FAQ : comment SafeKit met-il en œuvre un cluster de haute disponibilité Kubernetes K3s ?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/fr/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Haute disponibilité Kubernetes K3s avec seulement deux nœuds {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité Kubernetes K3s sur deux nœuds avec SafeKit : réplication synchrone et basculement automatique, sans stockage externe ni quorum etcd.
+
+</div>
+
+![Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Architecture SafeKit pour la haute disponibilité K3s à 2 nœuds : IP virtuelle, réplication en temps réel et basculement automatique](/images/fr/safekit-mirror-k3s-1024.svg "w:512")
 

@@ -6,12 +6,32 @@ category: "solutions"
 lang: "en"
 topics: "How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary, FAQ: How does SafeKit implement high availability for Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
-image: "/images/en/safekit-docker-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
 ---
 
 # Docker high availability with zero data loss {#docker-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Docker high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN.
+
+</div>
+
+![SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit High Availability Cluster Architecture for Docker providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/images/en/safekit-docker-5-1024.svg "w:512")
 

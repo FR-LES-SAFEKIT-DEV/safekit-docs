@@ -7,11 +7,31 @@ lang: "de"
 topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Kubernetes, Einschränkungen SafeKit Hochverfügbarkeit, Übersicht über die SafeKit/Kubernetes-Lösung, Installation und Konfiguration der SafeKit/Kubernetes-Lösung unter Linux (k3s.safe), Welche verschiedenen Szenarien gibt es bei Netzwerktrennung in einem Cluster?, Demonstration der SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
-image: "/images/de/safekit-mirror-k3s-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für Kubernetes K3s (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Schritt für Schritt: Installieren Sie das SafeKit-Modul k3s.safe für Kubernetes K3s mit zwei Knoten unter Linux, mit Echtzeit-Replikation und automatischem Failover.
+
+</div>
+
+![SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit installieren: Hochverfügbarkeit für Kubernetes K3s (k3s.safe)](/images/de/safekit-mirror-k3s-1024-install.svg "w:512")
 

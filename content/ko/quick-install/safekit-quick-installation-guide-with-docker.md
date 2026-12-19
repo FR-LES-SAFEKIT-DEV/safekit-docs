@@ -7,11 +7,31 @@ lang: "ko"
 topics: "Docker 고가용성 빠른 설치 가이드, SafeKit 고가용성 제한 사항, SafeKit/Docker 솔루션 개요, Linux에 SafeKit/Docker 솔루션 설치 (mirror.safe), SafeKit/Docker 솔루션 단계별 구성, SafeKit mirror 솔루션 시연"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ko/safekit-docker-5-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit 설치: Docker 고가용성 (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+단계별 가이드: 컨테이너 데이터의 실시간 복제 및 자동 장애 조치를 위한 Linux 기반 Docker용 SafeKit mirror.safe 모듈 설치.
+
+</div>
+
+![실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit 설치: Docker 고가용성 (mirror.safe)](/images/ko/safekit-docker-5-1024-install.svg "w:512")
 

@@ -6,13 +6,33 @@ category: "solutions"
 lang: "ja"
 topics: "シンプルな K3s 高可用性：MetalLB と Longhorn ではなく SafeKit を選ぶ理由、Kubernetes K3s で SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SafeKit と標準の K3s スタック（MetalLB と Longhorn）、ビデオガイド：SafeKit mirror HA クラスターの構成、FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/ja/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # わずか 2 ノードで実現する Kubernetes K3s の高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による 2 ノードの Kubernetes K3s 高可用性：同期レプリケーションと自動フェイルオーバー。外部ストレージも etcd クォーラムも不要です。
+
+</div>
+
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![2 ノード K3s 高可用性のための SafeKit アーキテクチャ：仮想 IP、リアルタイムレプリケーション、自動フェイルオーバー](/images/ja/safekit-mirror-k3s-1024.svg "w:512")
 

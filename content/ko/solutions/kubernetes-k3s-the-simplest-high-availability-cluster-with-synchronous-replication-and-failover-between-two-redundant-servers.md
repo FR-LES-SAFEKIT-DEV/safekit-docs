@@ -6,13 +6,33 @@ category: "solutions"
 lang: "ko"
 topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/ko/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # 단 2개 노드로 구현하는 Kubernetes K3s 고가용성 {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit을 사용한 2노드 Kubernetes K3s 고가용성: 외부 스토리지나 etcd 쿼럼 없이 동기식 복제와 자동 페일오버를 제공합니다.
+
+</div>
+
+![실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![2노드 K3s 고가용성을 위한 SafeKit 아키텍처: 가상 IP, 실시간 복제, 자동 페일오버](/images/ko/safekit-mirror-k3s-1024.svg "w:512")
 

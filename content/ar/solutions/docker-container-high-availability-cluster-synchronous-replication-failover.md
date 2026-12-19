@@ -6,13 +6,33 @@ category: "solutions"
 lang: "ar"
 topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker, كيف تعمل مجموعة mirror من SafeKit لـ Docker؟, حدود التوافر العالي في SafeKit, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Docker, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Docker؟"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
-image: "/images/ar/safekit-docker-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # التوافر العالي لـ Docker دون فقدان البيانات {#docker-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوافر العالي لـ Docker مع SafeKit: نسخ متزامن لبيانات الحاويات وتجاوز فشل تلقائي بين خادمَي Linux، دون SAN.
+
+</div>
+
+![وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![بنية مجموعة التوافر العالي SafeKit لـ Docker: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/images/ar/safekit-docker-5-1024.svg "w:512")
 

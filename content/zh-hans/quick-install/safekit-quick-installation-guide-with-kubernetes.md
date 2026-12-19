@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "Kubernetes 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Kubernetes 解决方案概述, 在 Linux 上安装和配置 SafeKit/Kubernetes 解决方案 (k3s.safe), 集群中网络隔离的不同场景有哪些？, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-mirror-k3s-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Kubernetes K3s 高可用（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：安装 SafeKit k3s.safe 模块，在 Linux 上构建双节点 Kubernetes K3s 集群，实现实时复制和自动故障转移。
+
+</div>
+
+![用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![安装 SafeKit：Kubernetes K3s 高可用（k3s.safe）](/images/zh-hans/safekit-mirror-k3s-1024-install.svg "w:512")
 

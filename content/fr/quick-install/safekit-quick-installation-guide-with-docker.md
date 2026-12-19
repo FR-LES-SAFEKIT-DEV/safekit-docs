@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Docker, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Docker, Installation de la solution SafeKit/Docker sur Linux (mirror.safe), Configuration pas à pas de la solution SafeKit/Docker, Démonstration de la solution mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
-image: "/images/fr/safekit-docker-5-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installer SafeKit pour la haute disponibilité Docker (mirror.safe) {#install-safekit-for-docker-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guide pas à pas : installez le module SafeKit mirror.safe pour Docker sous Linux, avec réplication en temps réel des données des conteneurs et basculement automatique.
+
+</div>
+
+![Module SafeKit de haute disponibilité pour conteneurs entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Installer SafeKit pour la haute disponibilité Docker (mirror.safe)](/images/fr/safekit-docker-5-1024-install.svg "w:512")
 

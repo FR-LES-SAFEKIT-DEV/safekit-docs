@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Kubernetes, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Kubernetes-oplossing, Installatie en configuratie van de SafeKit/Kubernetes-oplossing op Linux (k3s.safe), Wat zijn de verschillende scenario's in geval van netwerkisolatie in een cluster?, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
-image: "/images/nl/safekit-mirror-k3s-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Kubernetes K3s: SafeKit installeren voor hoge beschikbaarheid (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stapsgewijze handleiding: installeer de SafeKit-module k3s.safe voor een Kubernetes K3s-cluster met twee nodes op Linux, met realtime replicatie en automatische failover.
+
+</div>
+
+![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Kubernetes K3s: SafeKit installeren voor hoge beschikbaarheid (k3s.safe)](/images/nl/safekit-mirror-k3s-1024-install.svg "w:512")
 

@@ -6,13 +6,33 @@ category: "solutions"
 lang: "nl"
 topics: "Eenvoudige hoge beschikbaarheid voor K3s: waarom SafeKit kiezen in plaats van MetalLB en Longhorn?, Hoe werkt het SafeKit mirror-cluster met Kubernetes K3s?, Beperkingen van SafeKit-hoge beschikbaarheid, Vergelijking: SafeKit vs. de standaard K3s-stack (MetalLB en Longhorn), Videogids: een SafeKit mirror HA-cluster configureren, FAQ: hoe implementeert SafeKit een Kubernetes K3s-cluster voor hoge beschikbaarheid?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/nl/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Hoge beschikbaarheid voor Kubernetes K3s met slechts twee nodes {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor Kubernetes K3s op twee nodes met SafeKit: synchrone replicatie en automatische failover, zonder externe opslag of etcd-quorum.
+
+</div>
+
+![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit-architectuur voor hoge beschikbaarheid van K3s met 2 nodes: virtueel IP, realtime replicatie en automatische failover](/images/nl/safekit-mirror-k3s-1024.svg "w:512")
 

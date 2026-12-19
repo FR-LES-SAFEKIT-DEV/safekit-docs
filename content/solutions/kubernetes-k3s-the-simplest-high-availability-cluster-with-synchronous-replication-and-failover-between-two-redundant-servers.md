@@ -6,12 +6,32 @@ category: "solutions"
 lang: "en"
 topics: "Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, SafeKit High Availability Limitations, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn), Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a Kubernetes K3s high availability cluster?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/en/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 ---
 
 # Kubernetes K3s high availability with just two nodes {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Kubernetes K3s high availability on two nodes with SafeKit: synchronous replication and automatic failover, without external storage or an etcd quorum.
+
+</div>
+
+![SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit architecture for 2-node K3s high availability: virtual IP, real-time replication and automatic failover](/images/en/safekit-mirror-k3s-1024.svg "w:512")
 

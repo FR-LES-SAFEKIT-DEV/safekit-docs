@@ -6,13 +6,33 @@ category: "solutions"
 lang: "nl"
 topics: "Hoe het SafeKit mirror-cluster zonder SAN werkt met Podman, Hoe werkt het SafeKit mirror-cluster voor Podman?, Beperkingen van SafeKit-hoge beschikbaarheid, Vergelijking: SafeKit-cluster zonder SAN vs. traditionele Podman-HA, Vergelijking: SafeKit vs. open-source Linux HA (Pacemaker/Corosync/DRBD), Samenvatting: hoge beschikbaarheid voor Podman, FAQ: hoe implementeert SafeKit hoge beschikbaarheid voor Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/nl/safekit-podman-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # Hoge beschikbaarheid voor Podman zonder gegevensverlies {#podman-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor Podman met SafeKit: synchrone replicatie van containergegevens en automatische failover tussen twee Linux-servers, zonder SAN.
+
+</div>
+
+![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Architectuur van het SafeKit-cluster voor hoge beschikbaarheid voor Podman: virtueel IP, automatische failover, automatische failback en realtime replicatie](/images/nl/safekit-podman-5-1024.svg "w:512")
 

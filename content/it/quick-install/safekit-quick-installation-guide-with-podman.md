@@ -7,11 +7,31 @@ lang: "it"
 topics: "Guida rapida all’installazione ad alta disponibilità per Podman, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/Podman, Installazione della soluzione SafeKit/Podman su Linux (mirror.safe), Configurazione passo-passo della soluzione SafeKit/Podman, Dimostrazione della soluzione mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--podman-solution, installation-of-the-safekit--podman-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--podman-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
-image: "/images/it/safekit-podman-5-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "Modulo SafeKit ad alta disponibilità per container tra due server in cluster con replica in tempo reale e failover automatico"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Installa SafeKit per l’alta disponibilità di Podman (mirror.safe) {#install-safekit-for-podman-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guida passo passo: installa il modulo SafeKit mirror.safe per Podman su Linux, con replica in tempo reale dei dati dei container e failover automatico.
+
+</div>
+
+![Modulo SafeKit ad alta disponibilità per container tra due server in cluster con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![Installa SafeKit per l’alta disponibilità di Podman (mirror.safe)](/images/it/safekit-podman-5-1024-install.svg "w:512")
 

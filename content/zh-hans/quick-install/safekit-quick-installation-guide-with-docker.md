@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "Docker 高可用性快速安装指南, SafeKit 高可用性限制, SafeKit/Docker 解决方案概述, 在 Linux 上安装 SafeKit/Docker 解决方案 (mirror.safe), SafeKit/Docker 解决方案的分步配置, SafeKit mirror 解决方案演示"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/zh-hans/safekit-docker-5-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 安装 SafeKit：Docker 高可用（mirror.safe） {#install-safekit-for-docker-high-availability-mirrorsafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+分步指南：在 Linux 上安装用于 Docker 的 SafeKit mirror.safe 模块，实现容器数据实时复制和自动故障转移。
+
+</div>
+
+![用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![安装 SafeKit：Docker 高可用（mirror.safe）](/images/zh-hans/safekit-docker-5-1024-install.svg "w:512")
 

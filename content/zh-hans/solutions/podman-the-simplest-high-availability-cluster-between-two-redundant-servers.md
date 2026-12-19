@@ -6,13 +6,33 @@ category: "solutions"
 lang: "zh-hans"
 topics: "无需 SAN 的 SafeKit mirror 集群如何与 Podman 配合工作, 适用于 Podman 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 比较：无需 SAN 的 SafeKit 集群与传统 Podman HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性总结, 常见问题：SafeKit 如何实现 Podman 的高可用性？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
-image: "/images/zh-hans/safekit-podman-5-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # 零数据丢失的 Podman 高可用性 {#podman-high-availability-with-zero-data-loss}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 实现 Podman 高可用性：在两台 Linux 服务器之间同步复制容器数据并自动故障转移，无需 SAN。
+
+</div>
+
+![用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![适用于 Podman 的 SafeKit 高可用性集群架构：虚拟 IP、自动故障转移、自动回切和实时复制](/images/zh-hans/safekit-podman-5-1024.svg "w:512")
 

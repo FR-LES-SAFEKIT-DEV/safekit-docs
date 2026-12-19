@@ -6,13 +6,33 @@ category: "solutions"
 lang: "ar"
 topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, حدود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
-image: "/images/ar/safekit-mirror-k3s-1024.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
 # التوافر العالي لـ Kubernetes K3s بعقدتين فقط {#kubernetes-k3s-high-availability-with-just-two-nodes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التوافر العالي لـ Kubernetes K3s على عقدتين مع SafeKit: نسخ متزامن وتجاوز فشل تلقائي، دون تخزين خارجي ودون نصاب etcd.
+
+</div>
+
+![وحدة SafeKit عالية التوافر للحاويات بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![بنية SafeKit للتوافر العالي لـ K3s بعقدتين: IP افتراضي، نسخ في الوقت الفعلي وتجاوز فشل تلقائي](/images/ar/safekit-mirror-k3s-1024.svg "w:512")
 

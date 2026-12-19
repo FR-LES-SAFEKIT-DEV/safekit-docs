@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Kubernetes の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Kubernetes ソリューションの概要, Linux (k3s.safe) への SafeKit/Kubernetes ソリューションのインストールと設定, クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
-image: "/images/ja/safekit-mirror-k3s-1024-install.svg"
+image: "/images/en/safekit-high-availability-solutions-containers.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
+image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe） {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+手順ガイド：SafeKit の k3s.safe モジュールを導入し、Linux 上の 2 ノード Kubernetes K3s クラスターでリアルタイムレプリケーションと自動フェイルオーバーを実現。
+
+</div>
+
+![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール](/images/en/safekit-high-availability-solutions-containers.webp)
+
+</div>
 
 ![SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）](/images/ja/safekit-mirror-k3s-1024-install.svg "w:512")
 
