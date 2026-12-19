@@ -7,13 +7,31 @@ lang: "ar"
 topics: "تحدي التوافر العالي في الحافة, لماذا يُعد SafeKit الخيار الطبيعي للحوسبة الطرفية؟, مدى ملاءمة النشر على الحافة والموزع, لماذا تختلف بيئات تكنولوجيا التشغيل الطرفية؟, حالات الاستخدام المثالية على الحافة, الوصول إلى الحافة مقابل مركز البيانات عالي التوافر: الفروق الرئيسية, أنظمة التشغيل والمنصات المدعومة"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 43 expressions"
-image: "/images/ar/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "مواقع طرفية موزعة، لكل منها زوج خوادم SafeKit عالية التوافر، دون مركز بيانات مركزي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # التوافر العالي على الحافة بدون مركز بيانات {#edge-high-availability-without-a-data-center}
 
-![SafeKit للحوسبة الطرفية](/images/ar/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي على الحافة دون مركز بيانات: يحوّل SafeKit خادمين قياسيين إلى مجموعة جاهزة للتشغيل الفوري لبيئات OT والمواقع الموزعة، دون SAN.
+
+</div>
+
+![مواقع طرفية موزعة، لكل منها زوج خوادم SafeKit عالية التوافر، دون مركز بيانات مركزي](/images/en/safekit-edge.webp)
+
+</div>
 
 ## تحدي التوافر العالي في الحافة {#the-edge-ha-challenge}
 

@@ -6,14 +6,32 @@ category: "use-cases"
 lang: "en"
 topics: "Public Transport Control Rooms, Why is the control room critical?, SafeKit high availability for public transport, Real-world implementation at RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "Metro operations control center with two redundant SafeKit servers for high availability of OCC systems"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # High availability for transport control rooms {#high-availability-for-transport-control-rooms}
 
-![High Availability for Public Transport: Centralized Control Room](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability for public transport control rooms: RATP uses SafeKit for driverless Paris Metro line 1, with replication, failover and load balancing.
+
+</div>
+
+![Metro operations control center with two redundant SafeKit servers for high availability of OCC systems](/images/en/safekit-occ.webp)
+
+</div>
 
 ## Public Transport Control Rooms {#public-transport-control-rooms}
 

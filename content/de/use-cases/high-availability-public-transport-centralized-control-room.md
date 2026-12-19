@@ -7,14 +7,32 @@ lang: "de"
 topics: "Leitstellen des öffentlichen Nahverkehrs, Warum ist die Leitstelle entscheidend?, SafeKit-Hochverfügbarkeit für den öffentlichen Nahverkehr, Implementierung in der Praxis bei der RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "Leitstelle für den U-Bahn-Betrieb mit zwei redundanten SafeKit-Servern für hochverfügbare OCC-Systeme"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # Hochverfügbarkeit für Verkehrsleitstellen {#high-availability-for-transport-control-rooms}
 
-![Hohe Verfügbarkeit im öffentlichen Nahverkehr: Zentrale Leitstelle](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Hochverfügbarkeit für ÖPNV-Leitstellen: RATP nutzt SafeKit für die fahrerlose Pariser Metrolinie 1, mit Replikation, Failover und Lastverteilung.
+
+</div>
+
+![Leitstelle für den U-Bahn-Betrieb mit zwei redundanten SafeKit-Servern für hochverfügbare OCC-Systeme](/images/en/safekit-occ.webp)
+
+</div>
 
 ## Leitstellen des öffentlichen Nahverkehrs {#public-transport-control-rooms}
 

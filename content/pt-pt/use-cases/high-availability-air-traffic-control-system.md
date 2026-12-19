@@ -7,14 +7,32 @@ lang: "pt-pt"
 topics: "Sistemas de Controlo de Tráfego Aéreo, Por que é que o controlo do tráfego aéreo é tão importante?, Como SafeKit protege o controlo do tráfego aéreo, Implementação no mundo real na ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "Torre de controlo do tráfego aéreo com dois servidores SafeKit redundantes para alta disponibilidade dos sistemas ATC"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # Alta disponibilidade para controlo de tráfego aéreo {#high-availability-for-air-traffic-control-systems}
 
-![Alta Disponibilidade para Sistemas de Controlo de Tráfego Aéreo](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade para o controlo de tráfego aéreo: a ADB SafeGate usa o SafeKit em aeroportos mundiais para replicação em tempo real e failover automático em Windows.
+
+</div>
+
+![Torre de controlo do tráfego aéreo com dois servidores SafeKit redundantes para alta disponibilidade dos sistemas ATC](/images/en/safekit-atc.webp)
+
+</div>
 
 ## Sistemas de Controlo de Tráfego Aéreo {#air-traffic-control-systems}
 

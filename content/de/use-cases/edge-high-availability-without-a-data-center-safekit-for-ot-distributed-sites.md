@@ -7,13 +7,31 @@ lang: "de"
 topics: "Die Herausforderung der Hochverfügbarkeit am Edge, Warum SafeKit die natürliche Wahl für Edge Computing ist, Eignung für Edge- und verteilte Bereitstellungen, Warum OT-Umgebungen am Netzwerkrand anders sind, Ideale Anwendungsfälle am Edge, Edge vs. Rechenzentrum: Hochverfügbarkeit – die wichtigsten Unterschiede, Unterstützte Betriebssysteme und Plattformen"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 47 expressions"
-image: "/images/de/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "Verteilte Edge-Standorte, jeweils mit einem eigenen Paar hochverfügbarer SafeKit-Server, ohne zentrales Rechenzentrum"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Edge-Hochverfügbarkeit ohne Rechenzentrum {#edge-high-availability-without-a-data-center}
 
-![SafeKit für Edge Computing](/images/de/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Edge-Hochverfügbarkeit ohne Rechenzentrum: SafeKit macht zwei Standardserver zu einem Plug-and-Play-Cluster für OT und verteilte Standorte, ohne SAN.
+
+</div>
+
+![Verteilte Edge-Standorte, jeweils mit einem eigenen Paar hochverfügbarer SafeKit-Server, ohne zentrales Rechenzentrum](/images/en/safekit-edge.webp)
+
+</div>
 
 ## Die Herausforderung der Hochverfügbarkeit am Edge {#the-edge-ha-challenge}
 

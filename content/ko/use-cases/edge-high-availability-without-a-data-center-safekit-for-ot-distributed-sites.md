@@ -7,13 +7,31 @@ lang: "ko"
 topics: "엣지에서의 고가용성 과제, SafeKit이 엣지 컴퓨팅에 자연스럽게 적합한 이유, 엣지 및 분산 배포 적합성, 엣지 OT 환경이 다른 이유, 엣지에서의 이상적인 사용 사례, 엣지 vs. 데이터센터 고가용성: 주요 차이점, 지원되는 운영 체제 및 플랫폼"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/images/ko/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "중앙 데이터 센터 없이 각 사이트에 고가용성 SafeKit 서버 두 대를 갖춘 분산 엣지 사이트"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 데이터 센터 없는 엣지 고가용성 {#edge-high-availability-without-a-data-center}
 
-![엣지 컴퓨팅용 SafeKit](/images/ko/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+데이터 센터 없는 엣지 고가용성: SafeKit은 SAN 없이 표준 서버 2대를 OT 및 분산 사이트용 플러그 앤 플레이 클러스터로 바꿉니다.
+
+</div>
+
+![중앙 데이터 센터 없이 각 사이트에 고가용성 SafeKit 서버 두 대를 갖춘 분산 엣지 사이트](/images/en/safekit-edge.webp)
+
+</div>
 
 ## 엣지에서의 고가용성 과제 {#the-edge-ha-challenge}
 

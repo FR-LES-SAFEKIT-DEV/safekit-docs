@@ -7,14 +7,32 @@ lang: "zh-hans"
 topics: "空中交通管制系统, 为什么空中交通管制至关重要？, SafeKit 如何保护空中交通管制, ADB SafeGate 的实际应用"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "配备两台冗余 SafeKit 服务器的空中交通管制塔，确保 ATC 系统高可用性"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # 空中交通管制系统的高可用 {#high-availability-for-air-traffic-control-systems}
 
-![空中交通管制系统的高可用性](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+空中交通管制高可用性：ADB SafeGate 在全球机场使用 SafeKit，在 Windows 上实现实时复制和自动故障转移。
+
+</div>
+
+![配备两台冗余 SafeKit 服务器的空中交通管制塔，确保 ATC 系统高可用性](/images/en/safekit-atc.webp)
+
+</div>
 
 ## 空中交通管制系统 {#air-traffic-control-systems}
 

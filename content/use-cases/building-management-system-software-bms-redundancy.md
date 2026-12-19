@@ -6,14 +6,32 @@ category: "use-cases"
 lang: "en"
 topics: "What is a building management system (BMS)?, Why is BMS software critical?, Key BMS vendors, SafeKit brings two solutions for redundancy and high availability of a BMS software, SafeKit a recognized solution on the security market"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
-image: "/images/en/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms.jpg"
+display_image: "/images/en/safekit-bms.webp"
+image_alt: "Building management system workstation with two redundant SafeKit servers for BMS high availability"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # High availability for building management (BMS) {#high-availability-for-building-management-bms}
 
-![High Availability and Redundancy for Building Management Systems (BMS)](/images/en/safekit-bms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+BMS redundancy with SafeKit: two-node cluster with synchronous replication and failover for Siemens, Honeywell, Schneider and other building systems.
+
+</div>
+
+![Building management system workstation with two redundant SafeKit servers for BMS high availability](/images/en/safekit-bms.webp)
+
+</div>
 
 ##  What is a building management system (BMS)? {#what-is-a-building-management-system-bms}
 

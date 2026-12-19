@@ -7,14 +7,32 @@ lang: "fr"
 topics: "Qu’est-ce qu’un système électronique de contrôle d’accès (EACS) ?, Pourquoi le logiciel EACS est-il essentiel ?, Principaux fournisseurs EACS, SafeKit propose deux solutions pour la redondance et la haute disponibilité d’un logiciel EACS, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs.jpg"
+display_image: "/images/en/safekit-eacs.webp"
+image_alt: "Contrôle d’accès par badge avec deux serveurs SafeKit redondants garantissant la haute disponibilité du logiciel EACS"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # Haute disponibilité pour le contrôle d’accès (EACS) {#high-availability-for-access-control-eacs}
 
-![Haute disponibilité et redondance pour les logiciels de contrôle d’accès électronique (EACS)](/images/en/safekit-eacs-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Redondance du contrôle d’accès (EACS) avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour Nedap, Siemens, HID et autres systèmes.
+
+</div>
+
+![Contrôle d’accès par badge avec deux serveurs SafeKit redondants garantissant la haute disponibilité du logiciel EACS](/images/en/safekit-eacs.webp)
+
+</div>
 
 ##  Qu’est-ce qu’un système électronique de contrôle d’accès (EACS) ? {#what-is-an-electronic-access-control-system-eacs}
 

@@ -6,13 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "The high availability challenge at the edge, Why SafeKit is the natural fit for edge computing, Edge and distributed deployment suitability, Why edge OT environments are different, Ideal use cases at the edge, Edge vs. data center high availability: key differences, Supported operating systems and platforms"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
-image: "/images/en/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "Distributed edge sites, each with its own pair of SafeKit high availability servers, without a central data center"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Edge high availability without a data center {#edge-high-availability-without-a-data-center}
 
-![SafeKit for edge computing](/images/en/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Edge high availability without a data center: SafeKit turns two standard servers into a plug-and-play cluster for OT and distributed sites, with no SAN.
+
+</div>
+
+![Distributed edge sites, each with its own pair of SafeKit high availability servers, without a central data center](/images/en/safekit-edge.webp)
+
+</div>
 
 ## The high availability challenge at the edge {#the-edge-ha-challenge}
 

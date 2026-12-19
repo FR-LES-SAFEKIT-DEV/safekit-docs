@@ -7,14 +7,32 @@ lang: "fr"
 topics: "Qu’est-ce qu’un système de gestion de bâtiment (BMS) ?, Pourquoi le logiciel de gestion de bâtiment est-il essentiel ?, Principaux fournisseurs de systèmes de gestion de bâtiment (BMS), SafeKit propose deux solutions pour la redondance et la haute disponibilité d’un logiciel BMS, SafeKit une solution reconnue sur le marché de la sécurité"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms.jpg"
+display_image: "/images/en/safekit-bms.webp"
+image_alt: "Poste de gestion technique du bâtiment avec deux serveurs SafeKit redondants pour la haute disponibilité du BMS"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Haute disponibilité pour la GTB (BMS) {#high-availability-for-building-management-bms}
 
-![Haute disponibilité et redondance pour les systèmes de gestion de bâtiment (BMS)](/images/en/safekit-bms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Redondance BMS avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour Siemens, Honeywell, Schneider et autres systèmes de gestion de bâtiment.
+
+</div>
+
+![Poste de gestion technique du bâtiment avec deux serveurs SafeKit redondants pour la haute disponibilité du BMS](/images/en/safekit-bms.webp)
+
+</div>
 
 ##  Qu’est-ce qu’un système de gestion de bâtiment (BMS) ? {#what-is-a-building-management-system-bms}
 

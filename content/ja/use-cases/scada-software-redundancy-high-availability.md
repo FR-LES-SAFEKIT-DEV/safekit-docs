@@ -7,14 +7,32 @@ lang: "ja"
 topics: "SCADA システムとは何ですか？, SCADA ソフトウェアが重要な理由とは？, 主要 SCADA ソフトウェアベンダー, SafeKit は、SCADA ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SCADA 市場で認められたソリューション、SafeKit"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "プロセス監視の高可用性を実現する、2台の冗長SafeKitサーバーを備えた産業プラントのSCADAステーション"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # SCADA と ICS の高可用性 {#high-availability-for-scada-and-ics}
 
-![SCADA および産業用制御システム（ICS）の高可用性と冗長性](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による SCADA 冗長化：WinCC、Wonderware、iFix 等の産業システム向け、同期レプリケーションとフェイルオーバーの 2 ノードクラスター。
+
+</div>
+
+![プロセス監視の高可用性を実現する、2台の冗長SafeKitサーバーを備えた産業プラントのSCADAステーション](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  SCADA システムとは何ですか？ {#what-is-a-scada-system}
 

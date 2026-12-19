@@ -7,13 +7,31 @@ lang: "nl"
 topics: "De OEM-usecase voor hoge beschikbaarheid"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/nl/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Softwareapplicatie met een geïntegreerde SafeKit-module voor hoge beschikbaarheid op twee servers met realtime replicatie"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # OEM-hoge beschikbaarheid: integreer SafeKit in uw software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM Hoge beschikbaarheid: SafeKit Clustering in uw software integreren](/images/nl/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+OEM-hoge beschikbaarheid: integreer replicatie en failover van SafeKit in uw software en bied uw klanten een Windows- of Linux-cluster zonder HA-expertise.
+
+</div>
+
+![Softwareapplicatie met een geïntegreerde SafeKit-module voor hoge beschikbaarheid op twee servers met realtime replicatie](/images/en/safekit-oem.webp)
+
+</div>
 
 ## De OEM-usecase voor hoge beschikbaarheid {#the-oem-high-availability-use-case}
 

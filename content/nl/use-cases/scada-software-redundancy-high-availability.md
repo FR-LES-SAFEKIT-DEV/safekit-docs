@@ -7,14 +7,32 @@ lang: "nl"
 topics: "Wat is een SCADA-systeem?, Waarom is SCADA-software cruciaal?, Belangrijkste leveranciers SCADA-software, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van SCADA-software, SafeKit een erkende oplossing op de SCADA-markt"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "SCADA-post in een industriële installatie met twee redundante SafeKit-servers voor hoge beschikbaarheid van procesbewaking"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # Hoge beschikbaarheid voor SCADA en ICS {#high-availability-for-scada-and-ics}
 
-![Hoge beschikbaarheid en redundantie voor SCADA en industriële controlesystemen (ICS)](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SCADA-redundantie met SafeKit: cluster met twee nodes, synchrone replicatie en failover voor WinCC, Wonderware, iFix en andere industriële systemen.
+
+</div>
+
+![SCADA-post in een industriële installatie met twee redundante SafeKit-servers voor hoge beschikbaarheid van procesbewaking](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  Wat is een SCADA-systeem? {#what-is-a-scada-system}
 

@@ -7,14 +7,32 @@ lang: "ja"
 topics: "公共交通機関の運行管理室, なぜコントロールルームは重要なのでしょうか？, 公共交通機関向け SafeKit 高可用性ソリューション, RATP における実世界での導入"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "OCCシステムの高可用性を実現する、2台の冗長SafeKitサーバーを備えた地下鉄運行管理センター"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # 交通管制室の高可用性 {#high-availability-for-transport-control-rooms}
 
-![公共交通機関の高可用性：集中管理室](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+公共交通管制室の高可用性：RATP は無人運転のパリメトロ 1 号線に SafeKit を採用し、レプリケーション、フェイルオーバー、負荷分散を実現しています。
+
+</div>
+
+![OCCシステムの高可用性を実現する、2台の冗長SafeKitサーバーを備えた地下鉄運行管理センター](/images/en/safekit-occ.webp)
+
+</div>
 
 ## 公共交通機関の運行管理室 {#public-transport-control-rooms}
 

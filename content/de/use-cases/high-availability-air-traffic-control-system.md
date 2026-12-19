@@ -7,14 +7,32 @@ lang: "de"
 topics: "Flugverkehrskontrollsysteme, Warum ist die Flugsicherung so wichtig?, Wie SafeKit die Flugsicherung schützt, Implementierung in der Praxis bei ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "Flugsicherungsturm mit zwei redundanten SafeKit-Servern für hochverfügbare ATC-Systeme"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # Hochverfügbarkeit für Flugsicherungssysteme {#high-availability-for-air-traffic-control-systems}
 
-![Hochverfügbarkeit für Flugverkehrskontrollsysteme](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Hochverfügbarkeit für die Flugverkehrskontrolle: ADB SafeGate nutzt SafeKit weltweit in Flughäfen für Echtzeit-Replikation und automatisches Failover unter Windows.
+
+</div>
+
+![Flugsicherungsturm mit zwei redundanten SafeKit-Servern für hochverfügbare ATC-Systeme](/images/en/safekit-atc.webp)
+
+</div>
 
 ## Flugverkehrskontrollsysteme {#air-traffic-control-systems}
 

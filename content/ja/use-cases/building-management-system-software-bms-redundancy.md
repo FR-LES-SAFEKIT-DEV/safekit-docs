@@ -7,14 +7,32 @@ lang: "ja"
 topics: "ビル管理システム（BMS）とは？, BMS ソフトウェアが重要な理由とは？, 主要 BMS ベンダー, SafeKit は、BMS ソフトウェアの冗長化と高可用性のための 2 つのソリューションを提供します, SafeKit は、セキュリティ市場で認められたソリューションです"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms.jpg"
+display_image: "/images/en/safekit-bms.webp"
+image_alt: "BMSの高可用性を実現する、2台の冗長SafeKitサーバーを備えたビル管理システムのワークステーション"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # ビル管理（BMS）の高可用性 {#high-availability-for-building-management-bms}
 
-![ビル管理システム（BMS）の高可用性と冗長性](/images/en/safekit-bms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による BMS 冗長化：Siemens、Honeywell、Schneider 等のビル設備向け、同期レプリケーションとフェイルオーバーの 2 ノードクラスター。
+
+</div>
+
+![BMSの高可用性を実現する、2台の冗長SafeKitサーバーを備えたビル管理システムのワークステーション](/images/en/safekit-bms.webp)
+
+</div>
 
 ##  ビル管理システム（BMS）とは？ {#what-is-a-building-management-system-bms}
 

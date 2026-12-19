@@ -7,14 +7,32 @@ lang: "ja"
 topics: "航空交通管制システム, 航空管制が重要なのはなぜですか？, SafeKit が航空管制を保護する方法, ADB SafeGate での実環境導入"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "航空管制システムの高可用性を実現する、2台の冗長SafeKitサーバーを備えた管制塔"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # 航空管制システムの高可用性 {#high-availability-for-air-traffic-control-systems}
 
-![航空交通管制システムの高可用性](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+航空管制の高可用性：ADB SafeGate は世界中の空港で SafeKit を採用し、Windows 上でリアルタイムレプリケーションと自動フェイルオーバーを実現しています。
+
+</div>
+
+![航空管制システムの高可用性を実現する、2台の冗長SafeKitサーバーを備えた管制塔](/images/en/safekit-atc.webp)
+
+</div>
 
 ## 航空交通管制システム {#air-traffic-control-systems}
 

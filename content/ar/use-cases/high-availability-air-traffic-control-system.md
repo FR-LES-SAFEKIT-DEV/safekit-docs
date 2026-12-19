@@ -7,14 +7,32 @@ lang: "ar"
 topics: "أنظمة مراقبة الحركة الجوية, لماذا يُعد التحكم في الحركة الجوية أمرًا بالغ الأهمية؟, كيف تحمي SafeKit أنظمة المراقبة الجوية؟, التطبيق على أرض الواقع في ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "برج مراقبة جوية مع خادمي SafeKit متكررين لضمان التوافر العالي لأنظمة مراقبة الحركة الجوية"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # التوافر العالي لأنظمة مراقبة الحركة الجوية {#high-availability-for-air-traffic-control-systems}
 
-![التوافرية العالية لأنظمة مراقبة الحركة الجوية](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لمراقبة الحركة الجوية: تستخدم ADB SafeGate برنامج SafeKit في مطارات حول العالم للنسخ في الوقت الفعلي وتجاوز الفشل التلقائي على Windows.
+
+</div>
+
+![برج مراقبة جوية مع خادمي SafeKit متكررين لضمان التوافر العالي لأنظمة مراقبة الحركة الجوية](/images/en/safekit-atc.webp)
+
+</div>
 
 ## أنظمة مراقبة الحركة الجوية {#air-traffic-control-systems}
 

@@ -7,14 +7,32 @@ lang: "nl"
 topics: "Wat is een gebouwbeheersysteem (BMS)?, Waarom is BMS-software cruciaal?, Belangrijkste BMS-leveranciers, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van BMS-software, SafeKit een erkende oplossing op de beveiligingsmarkt"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms.jpg"
+display_image: "/images/en/safekit-bms.webp"
+image_alt: "Werkplek voor gebouwbeheer met twee redundante SafeKit-servers voor hoge beschikbaarheid van het BMS"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # Hoge beschikbaarheid voor gebouwbeheer (BMS) {#high-availability-for-building-management-bms}
 
-![Hoge beschikbaarheid en redundantie voor gebouwbeheersystemen (BMS)](/images/en/safekit-bms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+BMS-redundantie met SafeKit: cluster met twee nodes, synchrone replicatie en failover voor Siemens, Honeywell, Schneider en andere gebouwbeheersystemen.
+
+</div>
+
+![Werkplek voor gebouwbeheer met twee redundante SafeKit-servers voor hoge beschikbaarheid van het BMS](/images/en/safekit-bms.webp)
+
+</div>
 
 ##  Wat is een gebouwbeheersysteem (BMS)? {#what-is-a-building-management-system-bms}
 

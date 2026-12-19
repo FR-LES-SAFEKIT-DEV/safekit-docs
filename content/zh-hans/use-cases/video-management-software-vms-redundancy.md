@@ -7,14 +7,32 @@ lang: "zh-hans"
 topics: "什么是视频管理软件 (VMS)？, 为什么 VMS 软件至关重要？, 主要 VMS 系统供应商, SafeKit 为 VMS 软件的冗余和高可用性提供了两种解决方案, SafeKit，安全市场公认的解决方案"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms.jpg"
+display_image: "/images/en/safekit-vms.webp"
+image_alt: "配备两台冗余 SafeKit 服务器的视频监控控制室，确保 VMS 高可用性"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # 视频管理（VMS）的高可用 {#high-availability-for-video-management-vms}
 
-![视频管理软件 (VMS) 的高可用性和冗余](/images/en/safekit-vms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 实现 VMS 冗余：双节点集群，同步复制和故障转移，适用于 Milestone、Genetec、Bosch 等视频管理系统。
+
+</div>
+
+![配备两台冗余 SafeKit 服务器的视频监控控制室，确保 VMS 高可用性](/images/en/safekit-vms.webp)
+
+</div>
 
 ##  什么是视频管理软件 (VMS)？ {#what-is-video-management-software-vms}
 

@@ -6,14 +6,32 @@ category: "use-cases"
 lang: "en"
 topics: "What is an electronic access control system (EACS)?, Why is EACS software critical?, Main EACS vendors, SafeKit brings two solutions for redundancy and high availability of a EACS software, SafeKit a recognized solution on the security market"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
-image: "/images/en/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs.jpg"
+display_image: "/images/en/safekit-eacs.webp"
+image_alt: "Badge access control with two redundant SafeKit servers ensuring high availability of the EACS software"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # High availability for access control (EACS) {#high-availability-for-access-control-eacs}
 
-![High Availability and Redundancy for Electronic Access Control Software (EACS)](/images/en/safekit-eacs-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Access control (EACS) redundancy with SafeKit: two-node cluster with synchronous replication and failover for Nedap, Siemens, HID and other systems.
+
+</div>
+
+![Badge access control with two redundant SafeKit servers ensuring high availability of the EACS software](/images/en/safekit-eacs.webp)
+
+</div>
 
 ##  What is an electronic access control system (EACS)? {#what-is-an-electronic-access-control-system-eacs}
 

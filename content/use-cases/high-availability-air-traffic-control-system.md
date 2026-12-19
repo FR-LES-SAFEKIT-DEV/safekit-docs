@@ -6,14 +6,32 @@ category: "use-cases"
 lang: "en"
 topics: "Air Traffic Control Systems, Why is air traffic control critical?, How SafeKit protects air traffic control, Real-world implementation at ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "Air traffic control tower with two redundant SafeKit servers ensuring high availability of ATC systems"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # High availability for air traffic control systems {#high-availability-for-air-traffic-control-systems}
 
-![High Availability for Air Traffic Control Systems](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability for air traffic control: ADB SafeGate uses SafeKit in airports worldwide for real-time replication and automatic failover on Windows.
+
+</div>
+
+![Air traffic control tower with two redundant SafeKit servers ensuring high availability of ATC systems](/images/en/safekit-atc.webp)
+
+</div>
 
 ## Air Traffic Control Systems {#air-traffic-control-systems}
 

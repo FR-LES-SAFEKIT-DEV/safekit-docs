@@ -7,14 +7,32 @@ lang: "nl"
 topics: "Wat is een elektronisch toegangscontrolesysteem (EACS)?, Waarom is EACS-software essentieel?, Belangrijkste EACS-leveranciers, SafeKit biedt twee oplossingen voor redundantie en hoge beschikbaarheid van EACS-software, SafeKit een erkende oplossing op de beveiligingsmarkt"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs.jpg"
+display_image: "/images/en/safekit-eacs.webp"
+image_alt: "Toegangscontrole met badges en twee redundante SafeKit-servers voor hoge beschikbaarheid van EACS-software"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # Hoge beschikbaarheid voor toegangscontrole (EACS) {#high-availability-for-access-control-eacs}
 
-![Hoge beschikbaarheid en redundantie voor software voor elektronische toegangscontrole (EACS)](/images/en/safekit-eacs-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Redundantie voor toegangscontrole (EACS) met SafeKit: cluster met twee nodes, synchrone replicatie en failover voor Nedap, Siemens, HID en andere systemen.
+
+</div>
+
+![Toegangscontrole met badges en twee redundante SafeKit-servers voor hoge beschikbaarheid van EACS-software](/images/en/safekit-eacs.webp)
+
+</div>
 
 ##  Wat is een elektronisch toegangscontrolesysteem (EACS)? {#what-is-an-electronic-access-control-system-eacs}
 

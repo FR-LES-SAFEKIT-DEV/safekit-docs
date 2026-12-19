@@ -7,14 +7,32 @@ lang: "zh-hans"
 topics: "公共交通控制室, 为什么控制室至关重要？, SafeKit 为公共交通提供高可用性, RATP 的实际应用"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "配备两台冗余 SafeKit 服务器的地铁运营控制中心，确保 OCC 系统高可用性"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # 交通控制室的高可用 {#high-availability-for-transport-control-rooms}
 
-![公共交通高可用性：集中控制室](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+公共交通控制室高可用性：RATP 在巴黎地铁 1 号无人驾驶线路使用 SafeKit，实现复制、故障转移和负载均衡。
+
+</div>
+
+![配备两台冗余 SafeKit 服务器的地铁运营控制中心，确保 OCC 系统高可用性](/images/en/safekit-occ.webp)
+
+</div>
 
 ## 公共交通控制室 {#public-transport-control-rooms}
 

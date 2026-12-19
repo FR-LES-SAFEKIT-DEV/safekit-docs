@@ -7,14 +7,32 @@ lang: "fr"
 topics: "Qu’est-ce qu’un système SCADA ?, Pourquoi le logiciel SCADA est-il essentiel ?, Principaux fournisseurs de logiciels SCADA, SafeKit propose deux solutions pour la redondance et la haute disponibilité d’un logiciel SCADA, SafeKit une solution reconnue sur le marché SCADA"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "Poste SCADA d’un site industriel avec deux serveurs SafeKit redondants pour la supervision des procédés en haute disponibilité"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # Haute disponibilité pour SCADA et ICS {#high-availability-for-scada-and-ics}
 
-![Haute disponibilité et redondance pour les systèmes SCADA et les systèmes de contrôle industriel (ICS)](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Redondance SCADA avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour WinCC, Wonderware, iFix et autres systèmes industriels.
+
+</div>
+
+![Poste SCADA d’un site industriel avec deux serveurs SafeKit redondants pour la supervision des procédés en haute disponibilité](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  Qu’est-ce qu’un système SCADA ? {#what-is-a-scada-system}
 

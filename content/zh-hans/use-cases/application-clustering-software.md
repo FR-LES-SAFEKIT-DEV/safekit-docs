@@ -7,13 +7,31 @@ lang: "zh-hans"
 topics: "OEM 高可用性用例"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 51 expressions"
-image: "/images/zh-hans/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # OEM 高可用：将 SafeKit 嵌入您的软件 {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 高可用性：将 SafeKit 集群技术嵌入您的软件](/images/zh-hans/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+OEM 高可用性：将 SafeKit 复制和故障转移嵌入您的软件，为客户提供无需 HA 专业知识的 Windows 或 Linux 集群。
+
+</div>
+
+![集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制](/images/en/safekit-oem.webp)
+
+</div>
 
 ## OEM 高可用性用例 {#the-oem-high-availability-use-case}
 

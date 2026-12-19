@@ -7,14 +7,32 @@ lang: "de"
 topics: "Was ist eine Video-Management-Software (VMS)?, Warum ist VMS-Software unerlässlich?, Wichtigste VMS-Anbieter, SafeKit bietet zwei Lösungen für Redundanz und Hochverfügbarkeit von VMS-Software, SafeKit eine anerkannte Lösung auf dem Sicherheitsmarkt"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms.jpg"
+display_image: "/images/en/safekit-vms.webp"
+image_alt: "Videoüberwachungsleitstelle mit zwei redundanten SafeKit-Servern für hochverfügbare VMS-Software"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # Hochverfügbarkeit für Videomanagement (VMS) {#high-availability-for-video-management-vms}
 
-![Hochverfügbarkeit und Redundanz für Videomanagement-Software (VMS)](/images/en/safekit-vms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+VMS-Redundanz mit SafeKit: Cluster mit zwei Knoten, synchroner Replikation und Failover für Milestone, Genetec, Bosch und andere Videomanagementsysteme.
+
+</div>
+
+![Videoüberwachungsleitstelle mit zwei redundanten SafeKit-Servern für hochverfügbare VMS-Software](/images/en/safekit-vms.webp)
+
+</div>
 
 ##  Was ist eine Video-Management-Software (VMS)? {#what-is-video-management-software-vms}
 

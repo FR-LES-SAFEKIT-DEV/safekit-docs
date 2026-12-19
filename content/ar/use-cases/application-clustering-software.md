@@ -7,13 +7,31 @@ lang: "ar"
 topics: "حالة استخدام التوافر العالي OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
-image: "/images/ar/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "تطبيق برمجي مدمج به مكوّن SafeKit للتوافر العالي على خادمين مع النسخ المتماثل في الوقت الحقيقي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # التوافر العالي لـ OEM: دمج SafeKit في برنامجك {#oem-high-availability-embed-safekit-in-your-software}
 
-![التوافر العالي OEM: تضمين تجميع SafeKit في برامجك](/images/ar/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لمصنّعي OEM: ادمج نسخ SafeKit وتجاوز الفشل في برنامجك وقدّم لعملائك مجموعة Windows أو Linux دون الحاجة إلى خبرة HA.
+
+</div>
+
+![تطبيق برمجي مدمج به مكوّن SafeKit للتوافر العالي على خادمين مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-oem.webp)
+
+</div>
 
 ## حالة استخدام التوافر العالي OEM {#the-oem-high-availability-use-case}
 

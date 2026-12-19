@@ -7,14 +7,32 @@ lang: "de"
 topics: "Was ist ein SCADA-System?, Warum ist SCADA-Software von entscheidender Bedeutung?, Wichtigste Anbieter SCADA-Software, SafeKit bietet zwei Lösungen für Redundanz und Hochverfügbarkeit von SCADA-Software, SafeKit eine anerkannte Lösung auf dem SCADA-Markt"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "SCADA-Leitstand in einer Industrieanlage mit zwei redundanten SafeKit-Servern für hochverfügbare Prozessüberwachung"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # Hochverfügbarkeit für SCADA und ICS {#high-availability-for-scada-and-ics}
 
-![Hochverfügbarkeit und Redundanz für SCADA und industrielle Steuerungssysteme (ICS)](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SCADA-Redundanz mit SafeKit: Cluster mit zwei Knoten, synchroner Replikation und Failover für WinCC, Wonderware, iFix und andere Industriesysteme.
+
+</div>
+
+![SCADA-Leitstand in einer Industrieanlage mit zwei redundanten SafeKit-Servern für hochverfügbare Prozessüberwachung](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  Was ist ein SCADA-System? {#what-is-a-scada-system}
 

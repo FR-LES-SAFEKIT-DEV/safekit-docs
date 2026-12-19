@@ -7,13 +7,31 @@ lang: "nl"
 topics: "De uitdaging van hoge beschikbaarheid aan de edge, Waarom SafeKit de natuurlijke keuze is voor edgecomputing, Geschiktheid voor implementatie op de edge en gedistribueerde implementatie, Waarom OT-omgevingen aan de edge anders zijn, Ideale gebruiksscenario's aan de edge, Edge versus datacenter: de belangrijkste verschillen op het gebied van hoge beschikbaarheid, Ondersteunde besturingssystemen en platforms"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 49 expressions"
-image: "/images/nl/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "Verspreide edge-locaties, elk met een eigen paar SafeKit-servers voor hoge beschikbaarheid, zonder centraal datacenter"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Hoge beschikbaarheid aan de edge zonder datacenter {#edge-high-availability-without-a-data-center}
 
-![SafeKit voor edgecomputing](/images/nl/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid aan de edge zonder datacenter: SafeKit maakt van twee standaardservers een plug-and-play-cluster voor OT en verspreide locaties, zonder SAN.
+
+</div>
+
+![Verspreide edge-locaties, elk met een eigen paar SafeKit-servers voor hoge beschikbaarheid, zonder centraal datacenter](/images/en/safekit-edge.webp)
+
+</div>
 
 ## De uitdaging van hoge beschikbaarheid aan de edge {#the-edge-ha-challenge}
 

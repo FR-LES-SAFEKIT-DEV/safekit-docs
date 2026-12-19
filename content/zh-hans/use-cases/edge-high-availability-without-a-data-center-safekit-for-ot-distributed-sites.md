@@ -7,13 +7,31 @@ lang: "zh-hans"
 topics: "边缘计算的高可用性挑战, 为什么 SafeKit 是边缘计算的天然之选, 边缘和分布式部署的适用性, 为什么边缘 OT 环境与众不同, 边缘计算的理想用例, 边缘计算与数据中心高可用性：主要区别, 支持的操作系统和平台"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 50 expressions"
-image: "/images/zh-hans/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "分布式边缘站点各自配备一对 SafeKit 高可用服务器，无需中央数据中心"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 无数据中心的边缘高可用 {#edge-high-availability-without-a-data-center}
 
-![用于边缘计算的 SafeKit](/images/zh-hans/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+无需数据中心的边缘高可用性：SafeKit 将两台标准服务器变为即插即用集群，适用于 OT 和分布式站点，无需 SAN。
+
+</div>
+
+![分布式边缘站点各自配备一对 SafeKit 高可用服务器，无需中央数据中心](/images/en/safekit-edge.webp)
+
+</div>
 
 ## 边缘计算的高可用性挑战 {#the-edge-ha-challenge}
 

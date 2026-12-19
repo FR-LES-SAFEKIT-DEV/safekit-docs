@@ -7,13 +7,31 @@ lang: "es"
 topics: "El caso de uso de alta disponibilidad OEM"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 48 expressions"
-image: "/images/es/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Alta disponibilidad OEM: integre SafeKit en su software {#oem-high-availability-embed-safekit-in-your-software}
 
-![Alta disponibilidad OEM: Integración de la agrupación en clúster SafeKit en su software](/images/es/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidad OEM: integre la replicación y la conmutación por error de SafeKit en su software y ofrezca a sus clientes un clúster Windows o Linux sin experiencia en HA.
+
+</div>
+
+![Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real](/images/en/safekit-oem.webp)
+
+</div>
 
 ## El caso de uso de alta disponibilidad OEM {#the-oem-high-availability-use-case}
 

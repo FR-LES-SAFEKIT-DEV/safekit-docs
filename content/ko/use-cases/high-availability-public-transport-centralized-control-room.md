@@ -7,14 +7,32 @@ lang: "ko"
 topics: "대중교통 통제실, 관제실이 왜 중요할까요?, 대중교통을 위한 SafeKit 고가용성, RATP의 실제 적용 사례"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "OCC 시스템의 고가용성을 위한 두 대의 이중화 SafeKit 서버가 있는 지하철 운영 관제 센터"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # 교통 관제실의 고가용성 {#high-availability-for-transport-control-rooms}
 
-![대중교통의 고가용성: 중앙 제어실](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+대중교통 관제실 고가용성: RATP는 무인 파리 지하철 1호선에 복제, 장애 조치, 부하 분산을 위해 SafeKit을 사용합니다.
+
+</div>
+
+![OCC 시스템의 고가용성을 위한 두 대의 이중화 SafeKit 서버가 있는 지하철 운영 관제 센터](/images/en/safekit-occ.webp)
+
+</div>
 
 ## 대중교통 통제실 {#public-transport-control-rooms}
 

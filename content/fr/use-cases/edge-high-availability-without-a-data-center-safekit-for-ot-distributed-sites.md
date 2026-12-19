@@ -7,13 +7,31 @@ lang: "fr"
 topics: "Le défi de la haute disponibilité en périphérie, Pourquoi SafeKit est la solution naturelle pour l’edge computing, Adéquation au déploiement en périphérie et distribué, Pourquoi les environnements OT en périphérie sont différents, Cas d’utilisation idéaux en périphérie, Haute disponibilité en périphérie vs. en centre de données : les principales différences, Systèmes d’exploitation et plateformes pris en charge"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 58 expressions"
-image: "/images/fr/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "Sites edge distribués, chacun avec sa paire de serveurs SafeKit haute disponibilité, sans centre de données central"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Haute disponibilité en périphérie sans datacenter {#edge-high-availability-without-a-data-center}
 
-![SafeKit pour l’edge computing](/images/fr/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité edge sans data center : SafeKit transforme deux serveurs standard en cluster prêt à l’emploi pour l’OT et les sites distribués, sans SAN.
+
+</div>
+
+![Sites edge distribués, chacun avec sa paire de serveurs SafeKit haute disponibilité, sans centre de données central](/images/en/safekit-edge.webp)
+
+</div>
 
 ## Le défi de la haute disponibilité en périphérie {#the-edge-ha-challenge}
 

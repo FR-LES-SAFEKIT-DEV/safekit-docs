@@ -7,14 +7,32 @@ lang: "fr"
 topics: "Salles de contrôle des transports en commun, Pourquoi la salle de contrôle est-elle essentielle ?, Haute disponibilité SafeKit pour les transports publics, Mise en œuvre concrète à la RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "Centre de contrôle du métro avec deux serveurs SafeKit redondants pour la haute disponibilité des systèmes OCC"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # Haute disponibilité pour les PCC de transport {#high-availability-for-transport-control-rooms}
 
-![Haute disponibilité pour les transports publics : salle de contrôle centralisée](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité des salles de contrôle : la RATP utilise SafeKit pour la ligne 1 sans conducteur du métro parisien, avec réplication, basculement et équilibrage de charge.
+
+</div>
+
+![Centre de contrôle du métro avec deux serveurs SafeKit redondants pour la haute disponibilité des systèmes OCC](/images/en/safekit-occ.webp)
+
+</div>
 
 ## Salles de contrôle des transports en commun {#public-transport-control-rooms}
 

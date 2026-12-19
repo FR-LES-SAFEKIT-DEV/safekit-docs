@@ -6,13 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "The OEM high availability use case"
 hashpart: "the-oem-high-availability-use-case"
-image: "/images/en/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Software application with a SafeKit high availability cartridge plugged in for two servers with real-time replication"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # OEM high availability: embed SafeKit in your software {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM High Availability: Embedding SafeKit Clustering into Your Software](/images/en/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+OEM high availability: embed SafeKit replication and failover in your software and offer your customers a Windows or Linux cluster without HA expertise.
+
+</div>
+
+![Software application with a SafeKit high availability cartridge plugged in for two servers with real-time replication](/images/en/safekit-oem.webp)
+
+</div>
 
 ## The OEM high availability use case {#the-oem-high-availability-use-case}
 

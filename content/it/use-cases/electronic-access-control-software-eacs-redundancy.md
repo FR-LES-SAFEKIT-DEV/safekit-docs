@@ -7,14 +7,32 @@ lang: "it"
 topics: "Che cos’è un sistema elettronico di controllo degli accessi (EACS)?, Perché il software EACS è fondamentale?, Principali fornitori EACS, SafeKit offre due soluzioni per la ridondanza e l’alta disponibilità di EACS software, SafeKit una soluzione riconosciuta sul mercato della sicurezza"
 hashpart: "what-is-an-electronic-access-control-system-eacs, why-an-eacs-software-is-critical, key-players-list-in-eacs, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.6 | Translation LLM | 40 expressions"
-image: "/images/en/safekit-eacs-512-512.jpg"
+image: "/images/en/safekit-eacs.jpg"
+display_image: "/images/en/safekit-eacs.webp"
+image_alt: "Controllo accessi con badge e due server SafeKit ridondanti per l’alta disponibilità del software EACS"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "EACS"
 ---
 
 # Alta disponibilità per il controllo accessi (EACS) {#high-availability-for-access-control-eacs}
 
-![Elevata disponibilità e ridondanza per il software di controllo accessi elettronico (EACS)](/images/en/safekit-eacs-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Ridondanza del controllo accessi (EACS) con SafeKit: cluster a due nodi con replica sincrona e failover per Nedap, Siemens, HID e altri sistemi.
+
+</div>
+
+![Controllo accessi con badge e due server SafeKit ridondanti per l’alta disponibilità del software EACS](/images/en/safekit-eacs.webp)
+
+</div>
 
 ##  Che cos’è un sistema elettronico di controllo degli accessi (EACS)? {#what-is-an-electronic-access-control-system-eacs}
 

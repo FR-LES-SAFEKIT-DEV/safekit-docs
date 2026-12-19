@@ -7,14 +7,32 @@ lang: "pt-br"
 topics: "O que é um software de gerenciamento de vídeo (VMS)?, Por que o software VMS é fundamental?, Principais fornecedores VMS, SafeKit oferece duas soluções para redundância e alta disponibilidade de um software VMS, SafeKit uma solução reconhecida no mercado de segurança"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-vms-512-512.jpg"
+image: "/images/en/safekit-vms.jpg"
+display_image: "/images/en/safekit-vms.webp"
+image_alt: "Sala de controle de videomonitoramento com dois servidores SafeKit redundantes para alta disponibilidade do VMS"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "VMS"
 ---
 
 # Alta disponibilidade para gerenciamento de vídeo (VMS) {#high-availability-for-video-management-vms}
 
-![Alta Disponibilidade e Redundância para Software de Gerenciamento de Vídeo (VMS)](/images/en/safekit-vms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Redundância de VMS com SafeKit: cluster de dois nós com replicação síncrona e failover para Milestone, Genetec, Bosch e outros sistemas de gerenciamento de vídeo.
+
+</div>
+
+![Sala de controle de videomonitoramento com dois servidores SafeKit redundantes para alta disponibilidade do VMS](/images/en/safekit-vms.webp)
+
+</div>
 
 ##  O que é um software de gerenciamento de vídeo (VMS)? {#what-is-video-management-software-vms}
 

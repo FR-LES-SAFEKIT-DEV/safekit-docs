@@ -6,14 +6,32 @@ category: "use-cases"
 lang: "en"
 topics: "What is a SCADA system?, Why is SCADA software critical?, Main SCADA software vendors, SafeKit brings two solutions for redundancy and high availability of a SCADA software, SafeKit a recognized solution on the SCADA market"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "Industrial plant SCADA station with two redundant SafeKit servers for high availability of process supervision"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # High availability for SCADA and ICS {#high-availability-for-scada-and-ics}
 
-![High Availability and Redundancy for SCADA and Industrial Control Systems (ICS)](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SCADA redundancy with SafeKit: two-node cluster with synchronous replication and failover for WinCC, Wonderware, iFix and other industrial systems.
+
+</div>
+
+![Industrial plant SCADA station with two redundant SafeKit servers for high availability of process supervision](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  What is a SCADA system? {#what-is-a-scada-system}
 

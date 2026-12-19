@@ -7,14 +7,32 @@ lang: "ar"
 topics: "غرف التحكم في وسائل النقل العام, لماذا تعتبر غرفة التحكم بالغة الأهمية؟, التوافر العالي SafeKit في وسائل النقل العام, التطبيق على أرض الواقع في RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "مركز عمليات مترو مع خادمي SafeKit متكررين لضمان التوافر العالي لأنظمة OCC"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # التوافر العالي لغرف التحكم في النقل {#high-availability-for-transport-control-rooms}
 
-![التوافر العالي لوسائل النقل العام: غرفة التحكم المركزية](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي لغرف التحكم في النقل العام: تستخدم RATP برنامج SafeKit للخط 1 الآلي من مترو باريس، مع النسخ وتجاوز الفشل وموازنة الأحمال.
+
+</div>
+
+![مركز عمليات مترو مع خادمي SafeKit متكررين لضمان التوافر العالي لأنظمة OCC](/images/en/safekit-occ.webp)
+
+</div>
 
 ## غرف التحكم في وسائل النقل العام {#public-transport-control-rooms}
 

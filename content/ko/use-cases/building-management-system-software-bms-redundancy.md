@@ -7,14 +7,32 @@ lang: "ko"
 topics: "건물 관리 시스템(BMS)이란 무엇인가요?, BMS 소프트웨어가 중요한 이유는 무엇일까요?, 주요 BMS 공급업체, SafeKit은 BMS 소프트웨어의 이중화 및 고가용성을 위한 두 가지 솔루션을 제공합니다, 보안 시장에서 인정받는 솔루션 SafeKit"
 hashpart: "what-is-a-building-management-system-bms, why-a-bms-software-is-critical, key-players-list-in-bms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.9 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-bms-512-512.jpg"
+image: "/images/en/safekit-bms.jpg"
+display_image: "/images/en/safekit-bms.webp"
+image_alt: "BMS 고가용성을 위한 두 대의 이중화 SafeKit 서버가 있는 빌딩 관리 시스템 워크스테이션"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "BMS"
 ---
 
 # 건물 관리(BMS)의 고가용성 {#high-availability-for-building-management-bms}
 
-![건물 관리 시스템(BMS)의 고가용성 및 이중화](/images/en/safekit-bms-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit으로 구현하는 BMS 이중화: Siemens, Honeywell, Schneider 등 빌딩 시스템를 위한 동기 복제 및 장애 조치 기반 2노드 클러스터.
+
+</div>
+
+![BMS 고가용성을 위한 두 대의 이중화 SafeKit 서버가 있는 빌딩 관리 시스템 워크스테이션](/images/en/safekit-bms.webp)
+
+</div>
 
 ##  건물 관리 시스템(BMS)이란 무엇인가요? {#what-is-a-building-management-system-bms}
 

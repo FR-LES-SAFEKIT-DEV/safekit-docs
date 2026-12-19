@@ -7,14 +7,32 @@ lang: "nl"
 topics: "Controlekamers openbaar vervoer, Waarom is de controlekamer cruciaal?, SafeKit hoge beschikbaarheid voor openbaar vervoer, Implementatie in de praktijk bij RATP"
 hashpart: "public-transport-control-rooms, why-is-a-centralized-control-room-critical, safekit-high-availability-for-public-transport, real-world-implementation-at-ratp"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-occ-512-512.jpg"
+image: "/images/en/safekit-occ.jpg"
+display_image: "/images/en/safekit-occ.webp"
+image_alt: "Metrobedieningscentrum met twee redundante SafeKit-servers voor hoge beschikbaarheid van OCC-systemen"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["RATP"]
 ---
 
 # Hoge beschikbaarheid voor vervoersmeldkamers {#high-availability-for-transport-control-rooms}
 
-![Hoge beschikbaarheid voor openbaar vervoer: gecentraliseerde controlekamer](/images/en/safekit-occ-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor controlekamers van het openbaar vervoer: RATP gebruikt SafeKit voor de bestuurderloze Parijse metrolijn 1, met replicatie, failover en loadbalancing.
+
+</div>
+
+![Metrobedieningscentrum met twee redundante SafeKit-servers voor hoge beschikbaarheid van OCC-systemen](/images/en/safekit-occ.webp)
+
+</div>
 
 ## Controlekamers openbaar vervoer {#public-transport-control-rooms}
 

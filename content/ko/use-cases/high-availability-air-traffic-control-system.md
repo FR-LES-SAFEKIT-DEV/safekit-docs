@@ -7,14 +7,32 @@ lang: "ko"
 topics: "항공 교통 관제 시스템, 항공 교통 관제가 왜 중요할까요?, SafeKit이 항공 교통 관제 시스템을 보호하는 방법, ADB SafeGate의 실제 구현"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "ATC 시스템의 고가용성을 보장하는 두 대의 이중화 SafeKit 서버가 있는 항공 교통 관제탑"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # 항공 교통 관제 시스템의 고가용성 {#high-availability-for-air-traffic-control-systems}
 
-![항공 교통 관제 시스템의 고가용성](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+항공 교통 관제 고가용성: ADB SafeGate는 전 세계 공항에서 Windows 기반 실시간 복제 및 자동 장애 조치에 SafeKit을 사용합니다.
+
+</div>
+
+![ATC 시스템의 고가용성을 보장하는 두 대의 이중화 SafeKit 서버가 있는 항공 교통 관제탑](/images/en/safekit-atc.webp)
+
+</div>
 
 ## 항공 교통 관제 시스템 {#air-traffic-control-systems}
 

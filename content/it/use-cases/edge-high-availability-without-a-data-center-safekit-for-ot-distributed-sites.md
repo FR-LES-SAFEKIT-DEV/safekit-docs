@@ -7,13 +7,31 @@ lang: "it"
 topics: "La sfida dell’alta disponibilità all’edge, Perché SafeKit è la soluzione naturale per l’edge computing, Idoneità all’implementazione edge e distribuita, Perché gli ambienti OT perimetrali sono diversi, Casi d’uso ideali per l’edge, Edge vs. data center: le differenze chiave in termini di alta disponibilità, Sistemi operativi e piattaforme supportati"
 hashpart: "the-edge-ha-challenge, what-makes-safekit-the-natural-fit-for-edge, edge--distributed-deployment-suitability, why-edge-ot-environments-are-different, ideal-edge-use-cases, edge-vs-data-center-ha-key-differences, supported-operating-systems-platforms"
 translation: "translate_md 2026-11-17.1 | glossaire 2026-11-17.4 | Translation LLM | 40 expressions"
-image: "/images/it/edge-ha-with-safekit.jpg"
+image: "/images/en/safekit-edge.jpg"
+display_image: "/images/en/safekit-edge.webp"
+image_alt: "Siti edge distribuiti, ciascuno con una propria coppia di server SafeKit ad alta disponibilità, senza un data center centrale"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Alta disponibilità edge senza data center {#edge-high-availability-without-a-data-center}
 
-![SafeKit per l’edge computing](/images/it/edge-ha-with-safekit.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilità edge senza data center: SafeKit trasforma due server standard in un cluster plug-and-play per siti OT e distribuiti, senza SAN.
+
+</div>
+
+![Siti edge distribuiti, ciascuno con una propria coppia di server SafeKit ad alta disponibilità, senza un data center centrale](/images/en/safekit-edge.webp)
+
+</div>
 
 ## La sfida dell’alta disponibilità all’edge {#the-edge-ha-challenge}
 

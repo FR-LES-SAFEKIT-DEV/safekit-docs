@@ -7,14 +7,32 @@ lang: "nl"
 topics: "Luchtverkeersleidingssystemen, Waarom is luchtverkeersleiding van cruciaal belang?, Hoe SafeKit de luchtverkeersleiding beschermt, Implementatie in de praktijk bij ADB SafeGate"
 hashpart: "air-traffic-control-systems, why-is-air-traffic-control-critical, safekit-high-availability-for-atc, real-world-implementation-at-adb-safegate"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.22 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-atc-512-512.jpg"
+image: "/images/en/safekit-atc.jpg"
+display_image: "/images/en/safekit-atc.webp"
+image_alt: "Luchtverkeersleidingstoren met twee redundante SafeKit-servers voor hoge beschikbaarheid van ATC-systemen"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaMentions: ["ADB SafeGate"]
 ---
 
 # Hoge beschikbaarheid voor luchtverkeersleiding {#high-availability-for-air-traffic-control-systems}
 
-![Hoge beschikbaarheid voor luchtverkeersleidingssystemen](/images/en/safekit-atc-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor luchtverkeersleiding: ADB SafeGate gebruikt SafeKit op luchthavens wereldwijd voor realtime replicatie en automatische failover op Windows.
+
+</div>
+
+![Luchtverkeersleidingstoren met twee redundante SafeKit-servers voor hoge beschikbaarheid van ATC-systemen](/images/en/safekit-atc.webp)
+
+</div>
 
 ## Luchtverkeersleidingssystemen {#air-traffic-control-systems}
 

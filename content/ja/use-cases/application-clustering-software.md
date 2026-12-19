@@ -7,13 +7,31 @@ lang: "ja"
 topics: "OEM 高可用性ユースケース"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-image: "/images/ja/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "リアルタイムレプリケーションを行う2台のサーバーにSafeKit高可用性モジュールを組み込んだソフトウェアアプリケーション"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # OEM 高可用性：SafeKit を自社ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM 高可用性：SafeKit クラスタリングをソフトウェアに組み込む](/images/ja/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+OEM 向け高可用性：SafeKit のレプリケーションとフェイルオーバーを自社ソフトに組み込み、HA の専門知識不要の Windows または Linux クラスターを提供。
+
+</div>
+
+![リアルタイムレプリケーションを行う2台のサーバーにSafeKit高可用性モジュールを組み込んだソフトウェアアプリケーション](/images/en/safekit-oem.webp)
+
+</div>
 
 ## OEM 高可用性ユースケース {#the-oem-high-availability-use-case}
 

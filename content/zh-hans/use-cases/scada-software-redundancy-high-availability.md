@@ -7,14 +7,32 @@ lang: "zh-hans"
 topics: "什么是 SCADA 系统？, 为什么 SCADA 软件至关重要？, 主要 SCADA 软件供应商, SafeKit 为 SCADA 软件的冗余和高可用性提供了两种解决方案, SafeKit，SCADA 市场公认的解决方案"
 hashpart: "what-is-a-scada-system, why-a-scada-software-is-critical, key-players-list-in-scada-software, safekit-brings-two-solutions-for-redundancy-and-high-availability-of-a-scada-software, safekit-a-recognized-solution-on-the-scada-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.11 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-scada-512-512.jpg"
+image: "/images/en/safekit-scada.jpg"
+display_image: "/images/en/safekit-scada.webp"
+image_alt: "配备两台冗余 SafeKit 服务器的工业 SCADA 站点，确保过程监控高可用性"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
 # SCADA 和 ICS 的高可用 {#high-availability-for-scada-and-ics}
 
-![SCADA 和工业控制系统 (ICS) 的高可用性和冗余](/images/en/safekit-scada-512-512.jpg)
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 实现 SCADA 冗余：双节点集群，同步复制和故障转移，适用于 WinCC、Wonderware、iFix 等工业系统。
+
+</div>
+
+![配备两台冗余 SafeKit 服务器的工业 SCADA 站点，确保过程监控高可用性](/images/en/safekit-scada.webp)
+
+</div>
 
 ##  什么是 SCADA 系统？ {#what-is-a-scada-system}
 

@@ -7,13 +7,31 @@ lang: "de"
 topics: "Der OEM-Anwendungsfall für Hochverfügbarkeit"
 hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
-image: "/images/de/safekit-white-label-catalog.jpg"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Softwareanwendung mit integriertem SafeKit-Hochverfügbarkeitsmodul für zwei Server und Echtzeitreplikation"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # OEM-Hochverfügbarkeit: SafeKit in Ihre Software einbetten {#oem-high-availability-embed-safekit-in-your-software}
 
-![OEM-Hochverfügbarkeit: SafeKit-Clustering in Ihre Software einbetten](/images/de/safekit-white-label-catalog.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+OEM-Hochverfügbarkeit: Integrieren Sie SafeKit-Replikation und -Failover in Ihre Software und bieten Sie Ihren Kunden einen Windows- oder Linux-Cluster ohne HA-Know-how.
+
+</div>
+
+![Softwareanwendung mit integriertem SafeKit-Hochverfügbarkeitsmodul für zwei Server und Echtzeitreplikation](/images/en/safekit-oem.webp)
+
+</div>
 
 ## Der OEM-Anwendungsfall für Hochverfügbarkeit {#the-oem-high-availability-use-case}
 
