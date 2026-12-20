@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 51 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制"
+image_alt: "将 SafeKit 高可用性以 OEM 方式集成到运行在两台冗余服务器上的关键监控应用中"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ OEM 高可用性：将 SafeKit 复制和故障转移嵌入您的软件，为客�
 
 </div>
 
-![集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制](/images/en/safekit-oem.webp)
+![将 SafeKit 高可用性以 OEM 方式集成到运行在两台冗余服务器上的关键监控应用中](/images/en/safekit-oem.webp)
 
 </div>
 

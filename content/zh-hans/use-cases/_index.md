@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 51 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制"
+image_alt: "将 SafeKit 高可用性以 OEM 方式集成到运行在两台冗余服务器上的关键监控应用中"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit 将两台标准边缘服务器（任何品牌）变成即插即用的高
 为您的应用程序提供高可用性可增加业务价值。它可确保持续服务，降低停机风险，并增强客户信任。关键业务可在标准基础设施上不间断运行。
 
 
-![集成 SafeKit 高可用模块的软件应用，部署在两台服务器上并进行实时复制](/images/en/safekit-oem.webp)
+![将 SafeKit 高可用性以 OEM 方式集成到运行在两台冗余服务器上的关键监控应用中](/images/en/safekit-oem.webp)
 
 
 您可以将 SafeKit 添加到您的产品目录中，作为高可用性选项。它是一种纯软件解决方案，专为您的应用程序量身定制。没有隐藏成本，例如共享存储。它完全独立于硬件，可在物理、虚拟或云环境中运行。管理简单，即插即用。

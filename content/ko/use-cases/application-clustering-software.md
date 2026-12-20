@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "실시간 복제를 수행하는 두 서버에 SafeKit 고가용성 모듈을 탑재한 소프트웨어 애플리케이션"
+image_alt: "두 대의 이중화 서버에서 실행되는 중요 감시 애플리케이션에 SafeKit 고가용성 기능을 OEM 방식으로 통합"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ OEM 고가용성: SafeKit 복제 및 장애 조치를 소프트웨어에 내장�
 
 </div>
 
-![실시간 복제를 수행하는 두 서버에 SafeKit 고가용성 모듈을 탑재한 소프트웨어 애플리케이션](/images/en/safekit-oem.webp)
+![두 대의 이중화 서버에서 실행되는 중요 감시 애플리케이션에 SafeKit 고가용성 기능을 OEM 방식으로 통합](/images/en/safekit-oem.webp)
 
 </div>
 

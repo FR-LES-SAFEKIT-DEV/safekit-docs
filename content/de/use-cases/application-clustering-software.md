@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Softwareanwendung mit integriertem SafeKit-Hochverfügbarkeitsmodul für zwei Server und Echtzeitreplikation"
+image_alt: "OEM-Integration der SafeKit-Hochverfügbarkeit in eine kritische Überwachungsanwendung auf zwei redundanten Servern"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ OEM-Hochverfügbarkeit: Integrieren Sie SafeKit-Replikation und -Failover in Ihr
 
 </div>
 
-![Softwareanwendung mit integriertem SafeKit-Hochverfügbarkeitsmodul für zwei Server und Echtzeitreplikation](/images/en/safekit-oem.webp)
+![OEM-Integration der SafeKit-Hochverfügbarkeit in eine kritische Überwachungsanwendung auf zwei redundanten Servern](/images/en/safekit-oem.webp)
 
 </div>
 

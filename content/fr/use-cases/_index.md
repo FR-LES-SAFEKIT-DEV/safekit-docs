@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 58 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Application logicielle avec un module SafeKit haute disponibilité intégré sur deux serveurs et réplication en temps réel"
+image_alt: "Intégration OEM de la haute disponibilité SafeKit dans une application de supervision critique fonctionnant sur deux serveurs redondants"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit transforme deux serveurs edge standard (de n’importe quelle marque) en
 Offrir une haute disponibilité avec votre application augmente la valeur commerciale. Elle assure un service continu, réduit les risques d’interruption et renforce la confiance des clients. Les opérations critiques s’exécutent sans interruption sur des infrastructures standard.
 
 
-![Application logicielle avec un module SafeKit haute disponibilité intégré sur deux serveurs et réplication en temps réel](/images/en/safekit-oem.webp)
+![Intégration OEM de la haute disponibilité SafeKit dans une application de supervision critique fonctionnant sur deux serveurs redondants](/images/en/safekit-oem.webp)
 
 
 Vous pouvez ajouter SafeKit à votre catalogue comme option de haute disponibilité. Il s’agit d’une solution purement logicielle adaptée à votre application. Il n’y a pas de coûts cachés tels que le stockage partagé. Elle est entièrement indépendante du matériel et fonctionne sur des environnements physiques, virtuels ou cloud. L’administration est simple et prête à l’emploi.

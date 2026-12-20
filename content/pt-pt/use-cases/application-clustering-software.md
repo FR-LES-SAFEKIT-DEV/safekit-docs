@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 50 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Aplicação de software com módulo SafeKit de alta disponibilidade integrado em dois servidores e replicação em tempo real"
+image_alt: "Integração OEM da alta disponibilidade SafeKit numa aplicação crítica de supervisão executada em dois servidores redundantes"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Alta disponibilidade OEM: integre a replicação e o failover SafeKit no seu sof
 
 </div>
 
-![Aplicação de software com módulo SafeKit de alta disponibilidade integrado em dois servidores e replicação em tempo real](/images/en/safekit-oem.webp)
+![Integração OEM da alta disponibilidade SafeKit numa aplicação crítica de supervisão executada em dois servidores redundantes](/images/en/safekit-oem.webp)
 
 </div>
 

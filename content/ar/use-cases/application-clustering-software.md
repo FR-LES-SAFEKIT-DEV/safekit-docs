@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "تطبيق برمجي مدمج به مكوّن SafeKit للتوافر العالي على خادمين مع النسخ المتماثل في الوقت الحقيقي"
+image_alt: "دمج SafeKit للتوافر العالي من قبل مُصنّع البرامج في تطبيق مراقبة حرج يعمل على خادمين متكررين"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "Article"
 
 </div>
 
-![تطبيق برمجي مدمج به مكوّن SafeKit للتوافر العالي على خادمين مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-oem.webp)
+![دمج SafeKit للتوافر العالي من قبل مُصنّع البرامج في تطبيق مراقبة حرج يعمل على خادمين متكررين](/images/en/safekit-oem.webp)
 
 </div>
 

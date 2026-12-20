@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Applicazione software con modulo SafeKit ad alta disponibilità integrato su due server e replica in tempo reale"
+image_alt: "Integrazione OEM dell'alta disponibilità SafeKit in un'applicazione di supervisione critica eseguita su due server ridondanti"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit trasforma due server edge standard (di qualsiasi marca) in un cluster HA
 Offrire un’elevata disponibilità con la tua applicazione aumenta il valore aziendale. Garantisce un servizio continuo, riduce i rischi di tempi di inattività e aumenta la fiducia dei clienti. Le operazioni critiche vengono eseguite senza interruzioni su infrastrutture standard.
 
 
-![Applicazione software con modulo SafeKit ad alta disponibilità integrato su due server e replica in tempo reale](/images/en/safekit-oem.webp)
+![Integrazione OEM dell'alta disponibilità SafeKit in un'applicazione di supervisione critica eseguita su due server ridondanti](/images/en/safekit-oem.webp)
 
 
 È possibile aggiungere SafeKit al proprio catalogo come opzione di alta disponibilità. Si tratta di una soluzione solo software, personalizzata per la propria applicazione. Non ci sono costi nascosti, come l’archiviazione condivisa. È completamente indipendente dall’hardware e funziona su ambienti fisici, virtuali o cloud. L’amministrazione è semplice e plug-and-play.

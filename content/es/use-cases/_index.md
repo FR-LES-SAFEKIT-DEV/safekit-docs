@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 48 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real"
+image_alt: "Integración OEM de la alta disponibilidad de SafeKit en una aplicación de supervisión crítica que se ejecuta en dos servidores redundantes"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit convierte dos servidores perimetrales estándar (de cualquier marca) en 
 Ofrecer alta disponibilidad con su aplicación aumenta el valor comercial. Garantiza un servicio continuo, reduce los riesgos de tiempo de inactividad y mejora la confianza del cliente. Las operaciones críticas se ejecutan sin interrupción en infraestructuras estándar.
 
 
-![Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real](/images/en/safekit-oem.webp)
+![Integración OEM de la alta disponibilidad de SafeKit en una aplicación de supervisión crítica que se ejecuta en dos servidores redundantes](/images/en/safekit-oem.webp)
 
 
 Puede añadir SafeKit a su catálogo como una opción de alta disponibilidad. Es una solución exclusivamente de software adaptada a su aplicación. No hay costes ocultos, como el almacenamiento compartido. Es totalmente independiente del hardware y funciona en entornos físicos, virtuales o en la nube. La administración es sencilla y lista para usar.

@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 48 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real"
+image_alt: "Integración OEM de la alta disponibilidad de SafeKit en una aplicación de supervisión crítica que se ejecuta en dos servidores redundantes"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Alta disponibilidad OEM: integre la replicación y la conmutación por error de 
 
 </div>
 
-![Aplicación de software con un módulo SafeKit de alta disponibilidad integrado en dos servidores y replicación en tiempo real](/images/en/safekit-oem.webp)
+![Integración OEM de la alta disponibilidad de SafeKit en una aplicación de supervisión crítica que se ejecuta en dos servidores redundantes](/images/en/safekit-oem.webp)
 
 </div>
 

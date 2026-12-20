@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 49 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Softwareapplicatie met een geïntegreerde SafeKit-module voor hoge beschikbaarheid op twee servers met realtime replicatie"
+image_alt: "OEM-integratie van SafeKit-hoge beschikbaarheid in een kritieke bewakingstoepassing op twee redundante servers"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit verandert twee standaard edge-servers (elk merk) in een plug-and-play HA
 Het aanbieden van hoge beschikbaarheid met uw applicatie verhoogt de bedrijfswaarde. Het zorgt voor een continue service, vermindert de risico's op downtime en vergroot het vertrouwen van de klant. Kritieke activiteiten verlopen zonder onderbreking op standaardinfrastructuren.
 
 
-![Softwareapplicatie met een geïntegreerde SafeKit-module voor hoge beschikbaarheid op twee servers met realtime replicatie](/images/en/safekit-oem.webp)
+![OEM-integratie van SafeKit-hoge beschikbaarheid in een kritieke bewakingstoepassing op twee redundante servers](/images/en/safekit-oem.webp)
 
 
 U kunt SafeKit aan uw catalogus toevoegen als een optie voor hoge beschikbaarheid. Het is een software-oplossing die is afgestemd op uw toepassing. Er zijn geen verborgen kosten, zoals gedeelde opslag. Het is volledig hardware-onafhankelijk en draait op fysieke, virtuele of cloudomgevingen. De administratie is eenvoudig en plug-and-play.
