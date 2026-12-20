@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## Elevatorpitch van 30 seconden voor SafeKit {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit-video: pitch van 30 seconden (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * Sam is verantwoordelijk voor bedrijfskritische applicaties.
+  * Plotseling zijn de bedrijfskritische applicaties niet meer beschikbaar!
+  * Met directe failover zorgt SafeKit ervoor dat de applicaties 24/7 beschikbaar blijven.
+
 </div>
 
 ![Serverstoring met rode waarschuwingen op alle schermen: zonder hoge beschikbaarheid zijn kritieke applicaties niet meer beschikbaar](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit-video: pitch van 30 seconden (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * Sam is verantwoordelijk voor bedrijfskritische applicaties.
-  * Plotseling zijn de bedrijfskritische applicaties niet meer beschikbaar!
-  * Met directe failover zorgt SafeKit ervoor dat de applicaties 24/7 beschikbaar blijven.
 
 
 

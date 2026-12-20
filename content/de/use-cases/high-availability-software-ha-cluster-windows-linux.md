@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## 30-Sekunden-Elevator-Pitch für SafeKit {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit-Video: 30-Sekunden-Pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * Sam ist für geschäftskritische Anwendungen zuständig.
+  * Plötzlich sind die kritischen Anwendungen nicht mehr verfügbar!
+  * Mit sofortiger Failover-Funktion hält SafeKit die Anwendungen rund um die Uhr verfügbar.
+
 </div>
 
 ![Serverausfall mit roten Warnungen auf allen Bildschirmen: Ohne Hochverfügbarkeit sind kritische Anwendungen nicht mehr verfügbar](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit-Video: 30-Sekunden-Pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * Sam ist für geschäftskritische Anwendungen zuständig.
-  * Plötzlich sind die kritischen Anwendungen nicht mehr verfügbar!
-  * Mit sofortiger Failover-Funktion hält SafeKit die Anwendungen rund um die Uhr verfügbar.
 
 
 

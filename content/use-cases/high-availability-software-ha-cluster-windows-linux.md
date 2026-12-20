@@ -26,17 +26,18 @@ schemaType: "Article"
 
 ## 30 seconds elevator pitch for SafeKit {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit video: 30-second pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * Sam is responsible for critical applications.
+  * Suddenly, the critical applications are no longer available!
+  * With instant failover, SafeKit keeps the applications available 24/7.
+
 </div>
 
 ![Server failure with red alerts on every screen: without high availability, critical applications are no longer available](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit video: 30-second pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * Sam is responsible for critical applications.
-  * Suddenly, the critical applications are no longer available!
-  * With instant failover, SafeKit keeps the applications available 24/7.
 
 
 

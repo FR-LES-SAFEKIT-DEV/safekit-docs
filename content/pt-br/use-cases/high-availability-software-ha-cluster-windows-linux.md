@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## Apresentação rápida de 30 segundos do SafeKit {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [Vídeo SafeKit: Apresentação de 30 segundos (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * Sam é responsável pelas aplicações críticas.
+  * De repente, os aplicativos essenciais não estão mais disponíveis!
+  * Com o failover instantâneo, SafeKit mantém os aplicativos disponíveis 24 horas por dia, 7 dias por semana.
+
 </div>
 
 ![Falha de servidor com alertas vermelhos em todas as telas: sem alta disponibilidade, as aplicações críticas deixam de estar disponíveis](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [Vídeo SafeKit: Apresentação de 30 segundos (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * Sam é responsável pelas aplicações críticas.
-  * De repente, os aplicativos essenciais não estão mais disponíveis!
-  * Com o failover instantâneo, SafeKit mantém os aplicativos disponíveis 24 horas por dia, 7 dias por semana.
 
 
 

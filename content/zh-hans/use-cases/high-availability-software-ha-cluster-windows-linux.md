@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## SafeKit 30 秒电梯演讲 {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit 视频：30 秒宣传片 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * Sam 负责关键应用程序。
+  * 突然，关键应用程序无法使用了！
+  * 借助即时故障转移功能，SafeKit 可确保应用程序全天候 24 小时可用。
+
 </div>
 
 ![服务器故障，所有屏幕显示红色警报：没有高可用性，关键应用程序将无法使用](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit 视频：30 秒宣传片 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * Sam 负责关键应用程序。
-  * 突然，关键应用程序无法使用了！
-  * 借助即时故障转移功能，SafeKit 可确保应用程序全天候 24 小时可用。
 
 
 

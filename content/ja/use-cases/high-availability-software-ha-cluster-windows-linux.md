@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## SafeKit の 30 秒エレベーターピッチ {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit 動画：30 秒間のプレゼンテーション (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * サムは重要なアプリケーションを担当しています。
+  * 突然、重要なアプリケーションが利用できなくなりました！
+  * SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間年中無休で利用可能に保ちます。
+
 </div>
 
 ![すべての画面に赤い警告が表示されたサーバー障害：高可用性がなければ重要なアプリケーションを利用できない](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit 動画：30 秒間のプレゼンテーション (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * サムは重要なアプリケーションを担当しています。
-  * 突然、重要なアプリケーションが利用できなくなりました！
-  * SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間年中無休で利用可能に保ちます。
 
 
 

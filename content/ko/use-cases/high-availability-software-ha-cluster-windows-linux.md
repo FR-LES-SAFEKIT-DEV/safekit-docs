@@ -27,17 +27,18 @@ schemaType: "Article"
 
 ## SafeKit 30초 엘리베이터 스피치 {#30-seconds-elevator-pitch-for-safekit}
 
+🎬 [SafeKit 동영상: 30초짜리 홍보 영상 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+
+  * 샘은 중요 애플리케이션을 담당합니다.
+  * 갑자기, 중요한 애플리케이션을 더 이상 사용할 수 없게 되었습니다!
+  * SafeKit은 즉각적인 장애 조치를 통해 애플리케이션을 연중무휴 24시간 사용할 수 있도록 유지합니다.
+
 </div>
 
 ![모든 화면에 빨간색 경고가 표시된 서버 장애: 고가용성이 없으면 중요 애플리케이션을 사용할 수 없음](/images/en/critical-applications-unavailable.webp)
 
 </div>
 
-🎬 [SafeKit 동영상: 30초짜리 홍보 영상 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
-
-  * 샘은 중요 애플리케이션을 담당합니다.
-  * 갑자기, 중요한 애플리케이션을 더 이상 사용할 수 없게 되었습니다!
-  * SafeKit은 즉각적인 장애 조치를 통해 애플리케이션을 연중무휴 24시간 사용할 수 있도록 유지합니다.
 
 
 
