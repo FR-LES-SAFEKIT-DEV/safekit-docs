@@ -7,13 +7,31 @@ lang: "zh-hans"
 topics: "分布式企业中的业务连续性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/images/zh-hans/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "总部和各分支机构分别在两台服务器上运行相同的 SafeKit 高可用性集群，无需 SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 多分支机构企业的高可用 {#high-availability-for-companies-with-many-branches}
 
-![通过 SafeKit 保障分布式站点的业务连续性](/images/zh-hans/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+分布式企业的高可用性：在每个分支机构部署相同的 SafeKit 集群，无需 SAN 和现场 IT 人员，支持 Windows 或 Linux。
+
+</div>
+
+![总部和各分支机构分别在两台服务器上运行相同的 SafeKit 高可用性集群，无需 SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## 分布式企业中的业务连续性 {#business-continuity-in-a-distributed-enterprise}
 

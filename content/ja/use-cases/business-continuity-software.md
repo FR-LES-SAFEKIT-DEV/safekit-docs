@@ -7,13 +7,31 @@ lang: "ja"
 topics: "分散型エンタープライズにおける事業継続性"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/images/ja/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "本社と各支店がそれぞれSANを使わずに2台のサーバーで同じSafeKit高可用性クラスターを稼働"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 多数の拠点を持つ企業の高可用性 {#high-availability-for-companies-with-many-branches}
 
-![SafeKit による分散拠点の事業継続](/images/ja/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+分散型企業の高可用性：すべての拠点に同じ SafeKit クラスターを展開。SAN も現地の IT スタッフも不要。Windows または Linux 対応。
+
+</div>
+
+![本社と各支店がそれぞれSANを使わずに2台のサーバーで同じSafeKit高可用性クラスターを稼働](/images/en/safekit-branches.webp)
+
+</div>
 
 ## 分散型エンタープライズにおける事業継続性 {#business-continuity-in-a-distributed-enterprise}
 

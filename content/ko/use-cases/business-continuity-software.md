@@ -7,13 +7,31 @@ lang: "ko"
 topics: "분산형 기업의 비즈니스 연속성"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/images/ko/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "본사와 각 지점에서 SAN 없이 두 서버로 동일한 SafeKit 고가용성 클러스터를 운영"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 지점이 많은 기업의 고가용성 {#high-availability-for-companies-with-many-branches}
 
-![SafeKit을 통한 분산 사이트의 비즈니스 연속성](/images/ko/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+분산 기업을 위한 고가용성: SAN과 현장 IT 인력 없이 모든 지사에 동일한 SafeKit 클러스터를 Windows 또는 Linux로 배포하세요.
+
+</div>
+
+![본사와 각 지점에서 SAN 없이 두 서버로 동일한 SafeKit 고가용성 클러스터를 운영](/images/en/safekit-branches.webp)
+
+</div>
 
 ## 분산형 기업의 비즈니스 연속성 {#business-continuity-in-a-distributed-enterprise}
 

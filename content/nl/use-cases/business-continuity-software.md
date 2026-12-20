@@ -7,13 +7,31 @@ lang: "nl"
 topics: "Bedrijfscontinuïteit in een gedistribueerde onderneming"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 49 expressions"
-image: "/images/nl/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "Hoofdkantoor en vestigingen met elk hetzelfde SafeKit-cluster voor hoge beschikbaarheid op twee servers, zonder SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Hoge beschikbaarheid voor bedrijven met filialen {#high-availability-for-companies-with-many-branches}
 
-![Bedrijfscontinuïteit op verspreide locaties met SafeKit](/images/nl/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Hoge beschikbaarheid voor gedistribueerde ondernemingen: implementeer hetzelfde SafeKit-cluster in elke vestiging, zonder SAN of IT-personeel ter plaatse, op Windows of Linux.
+
+</div>
+
+![Hoofdkantoor en vestigingen met elk hetzelfde SafeKit-cluster voor hoge beschikbaarheid op twee servers, zonder SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## Bedrijfscontinuïteit in een gedistribueerde onderneming {#business-continuity-in-a-distributed-enterprise}
 

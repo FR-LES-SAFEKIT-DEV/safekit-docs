@@ -7,13 +7,31 @@ lang: "pt-pt"
 topics: "Continuidade de negócios numa empresa distribuída"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 50 expressions"
-image: "/images/pt-pt/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "Sede e filiais, cada uma a executar o mesmo cluster SafeKit de alta disponibilidade em dois servidores, sem SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Alta disponibilidade para empresas com filiais {#high-availability-for-companies-with-many-branches}
 
-![Continuidade do negócio em locais distribuídos com SafeKit](/images/pt-pt/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Alta disponibilidade para empresas distribuídas: implemente o mesmo cluster SafeKit em cada filial, sem SAN e sem equipa de TI no local, em Windows ou Linux.
+
+</div>
+
+![Sede e filiais, cada uma a executar o mesmo cluster SafeKit de alta disponibilidade em dois servidores, sem SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## Continuidade de negócios numa empresa distribuída {#business-continuity-in-a-distributed-enterprise}
 

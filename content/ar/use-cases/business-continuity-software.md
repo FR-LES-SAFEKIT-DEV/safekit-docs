@@ -7,13 +7,31 @@ lang: "ar"
 topics: "استمرارية الأعمال في المؤسسات الموزعة"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 43 expressions"
-image: "/images/ar/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "المقر الرئيسي والفروع، يشغّل كل منها عنقود SafeKit نفسه للتوافر العالي على خادمين دون شبكة تخزين SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # التوافر العالي للشركات متعددة الفروع {#high-availability-for-companies-with-many-branches}
 
-![استمرارية الأعمال عبر مواقع موزعة باستخدام SafeKit](/images/ar/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+التوفر العالي للمؤسسات الموزعة: انشر مجموعة SafeKit نفسها في كل فرع، دون SAN ودون موظفي تقنية معلومات في الموقع، على Windows أو Linux.
+
+</div>
+
+![المقر الرئيسي والفروع، يشغّل كل منها عنقود SafeKit نفسه للتوافر العالي على خادمين دون شبكة تخزين SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## استمرارية الأعمال في المؤسسات الموزعة {#business-continuity-in-a-distributed-enterprise}
 

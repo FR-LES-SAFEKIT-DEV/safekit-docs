@@ -6,13 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity in a distributed enterprise"
 hashpart: "business-continuity-in-a-distributed-enterprise"
-image: "/images/en/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "Headquarters and branch offices, each running the same SafeKit high availability cluster on two servers, without a SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # High availability for companies with many branches {#high-availability-for-companies-with-many-branches}
 
-![Business continuity across distributed sites with SafeKit](/images/en/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability for distributed enterprises: deploy the same SafeKit cluster in every branch, with no SAN and no IT staff on site, on Windows or Linux.
+
+</div>
+
+![Headquarters and branch offices, each running the same SafeKit high availability cluster on two servers, without a SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## Business continuity in a distributed enterprise {#business-continuity-in-a-distributed-enterprise}
 

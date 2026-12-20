@@ -7,13 +7,31 @@ lang: "fr"
 topics: "Continuité d’activité dans une entreprise distribuée"
 hashpart: "business-continuity-in-a-distributed-enterprise"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.14 | Translation LLM | 58 expressions"
-image: "/images/fr/business-continuity-everywhere-with-safekit.jpg"
+image: "/images/en/safekit-branches.jpg"
+display_image: "/images/en/safekit-branches.webp"
+image_alt: "Siège et agences exécutant chacun le même cluster haute disponibilité SafeKit sur deux serveurs, sans SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Haute disponibilité pour les réseaux d’agences {#high-availability-for-companies-with-many-branches}
 
-![Continuité d’activité sur des sites distribués avec SafeKit](/images/fr/business-continuity-everywhere-with-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Haute disponibilité pour entreprises multisites : déployez le même cluster SafeKit dans chaque agence, sans SAN ni informaticien sur place, sous Windows ou Linux.
+
+</div>
+
+![Siège et agences exécutant chacun le même cluster haute disponibilité SafeKit sur deux serveurs, sans SAN](/images/en/safekit-branches.webp)
+
+</div>
 
 ## Continuité d’activité dans une entreprise distribuée {#business-continuity-in-a-distributed-enterprise}
 
