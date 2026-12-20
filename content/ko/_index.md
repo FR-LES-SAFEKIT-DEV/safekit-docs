@@ -7,9 +7,9 @@ lang: "ko"
 topics: "SafeKit의 기능, 보호 수준 선택, 애플리케이션용 기성 모듈, 고객 사용 사례, 간단하고 예측 가능한 가격 책정, 고려해야 할 제한 사항, 세이프킷 비디오 라이브러리"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "실시간 복제, 자동 장애 조치 및 부하 분산을 결합하여 공유 스토리지 없이 Mirror 클러스터와 Farm 클러스터를 보호하는 소프트웨어"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "두 서버에서 SafeKit 고가용성을 OEM 옵션으로 내장한 소프트웨어 공급업체의 중요 애플리케이션"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ SafeKit은 두 대의 표준 서버를 SANless 고가용성 클러스터로 전�
 
 </div>
 
-![실시간 복제, 자동 장애 조치 및 부하 분산을 결합하여 공유 스토리지 없이 Mirror 클러스터와 Farm 클러스터를 보호하는 소프트웨어](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![두 서버에서 SafeKit 고가용성을 OEM 옵션으로 내장한 소프트웨어 공급업체의 중요 애플리케이션](/images/en/safekit-oem.webp)
 
 </div>
 

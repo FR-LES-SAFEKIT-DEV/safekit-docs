@@ -7,9 +7,9 @@ lang: "de"
 topics: "Was SafeKit tut, Wählen Sie Ihr Schutzniveau, Fertige Module für Ihre Anwendungen, Anwendungsfälle unserer Kunden, Einfache und vorhersehbare Preise, Zu berücksichtigende Einschränkungen, SafeKit-Videobibliothek"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 55 expressions"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "Ein Softwarepaket kombiniert Echtzeit-Replikation, automatisches Failover und Lastverteilung und schützt einen Mirror- und einen Farm-Cluster ohne gemeinsamen Speicher"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ Die Replikation ist synchron, sodass keine Daten verloren gehen, wenn ein Server
 
 </div>
 
-![Ein Softwarepaket kombiniert Echtzeit-Replikation, automatisches Failover und Lastverteilung und schützt einen Mirror- und einen Farm-Cluster ohne gemeinsamen Speicher](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern](/images/en/safekit-oem.webp)
 
 </div>
 

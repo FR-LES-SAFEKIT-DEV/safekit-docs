@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 49 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "2台の冗長サーバーで稼働する重要な監視アプリケーションへのSafeKit高可用性機能のOEM組み込み"
+image_alt: "ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit は、2 台の標準的なエッジサーバー（ブランドを問わ�
 アプリケーションの可用性を高めることで、ビジネス価値が向上します。継続的なサービスを保証し、ダウンタイムのリスクを軽減し、顧客の信頼を高めます。重要な運用は、標準的なインフラストラクチャ上で中断することなく実行されます。
 
 
-![2台の冗長サーバーで稼働する重要な監視アプリケーションへのSafeKit高可用性機能のOEM組み込み](/images/en/safekit-oem.webp)
+![ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働](/images/en/safekit-oem.webp)
 
 
 SafeKit をカタログに高可用性オプションとして追加できます。これは、お客様のアプリケーションに合わせて調整されたソフトウェアのみのソリューションです。共有ストレージなどの隠れたコストはありません。完全にハードウェアに依存せず、物理、仮想、またはクラウド環境で動作します。管理はシンプルでプラグアンドプレイです。

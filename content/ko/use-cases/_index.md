@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 50 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "두 대의 이중화 서버에서 실행되는 중요 감시 애플리케이션에 SafeKit 고가용성 기능을 OEM 방식으로 통합"
+image_alt: "두 서버에서 SafeKit 고가용성을 OEM 옵션으로 내장한 소프트웨어 공급업체의 중요 애플리케이션"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit은 두 대의 표준 엣지 서버(모든 브랜드)를 플러그 앤 �
 애플리케이션의 고가용성을 제공하면 비즈니스 가치가 높아집니다. 지속적인 서비스를 보장하고, 다운타임 위험을 줄이며, 고객 신뢰를 높입니다. 중요한 작업은 표준 인프라에서 중단 없이 실행됩니다.
 
 
-![두 대의 이중화 서버에서 실행되는 중요 감시 애플리케이션에 SafeKit 고가용성 기능을 OEM 방식으로 통합](/images/en/safekit-oem.webp)
+![두 서버에서 SafeKit 고가용성을 OEM 옵션으로 내장한 소프트웨어 공급업체의 중요 애플리케이션](/images/en/safekit-oem.webp)
 
 
 SafeKit을 고가용성 옵션으로 카탈로그에 추가할 수 있습니다. SafeKit은 애플리케이션에 맞춰진 소프트웨어 전용 솔루션입니다. 공유 스토리지와 같은 숨겨진 비용은 없습니다. 하드웨어에 구애받지 않으며 물리적, 가상 또는 클라우드 환경에서 실행됩니다. 관리가 간단하고 플러그 앤 플레이 방식입니다.

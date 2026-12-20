@@ -7,9 +7,9 @@ lang: "it"
 topics: "Cosa fa SafeKit, Scegli il tuo livello di protezione, Moduli pronti all’uso per le tue applicazioni, Casi d’uso dei clienti, Prezzi semplici e prevedibili, Limitazioni da considerare, Videoteca SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 42 expressions"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "Un unico software combina replica in tempo reale, failover automatico e bilanciamento del carico per proteggere un cluster Mirror e un cluster Farm senza storage condiviso"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Applicazione critica di un fornitore software con alta disponibilità SafeKit integrata come opzione OEM su due server"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ La replica è sincrona, quindi nessun dato viene perso in caso di guasto di un s
 
 </div>
 
-![Un unico software combina replica in tempo reale, failover automatico e bilanciamento del carico per proteggere un cluster Mirror e un cluster Farm senza storage condiviso](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![Applicazione critica di un fornitore software con alta disponibilità SafeKit integrata come opzione OEM su due server](/images/en/safekit-oem.webp)
 
 </div>
 

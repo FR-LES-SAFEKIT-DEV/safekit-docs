@@ -7,9 +7,9 @@ lang: "es"
 topics: "Qué hace SafeKit, Elija su nivel de protección, Módulos listos para usar con sus aplicaciones, Casos de uso de clientes, Precios sencillos y predecibles, Limitaciones a tener en cuenta, Videoteca de SafeKit"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "Un paquete de software combina replicación en tiempo real, conmutación por error automática y equilibrio de carga para proteger un clúster Mirror y un clúster Farm sin almacenamiento compartido"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Aplicación crítica de un proveedor de software con alta disponibilidad SafeKit integrada como opción OEM en dos servidores"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ La replicación es síncrona, por lo que no se pierden datos cuando falla un ser
 
 </div>
 
-![Un paquete de software combina replicación en tiempo real, conmutación por error automática y equilibrio de carga para proteger un clúster Mirror y un clúster Farm sin almacenamiento compartido](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![Aplicación crítica de un proveedor de software con alta disponibilidad SafeKit integrada como opción OEM en dos servidores](/images/en/safekit-oem.webp)
 
 </div>
 

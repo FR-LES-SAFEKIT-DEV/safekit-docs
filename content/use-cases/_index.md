@@ -8,7 +8,7 @@ topics: "SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, 
 hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "OEM integration of SafeKit high availability into a critical supervision application running on two redundant servers"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -109,7 +109,7 @@ SafeKit turns two standard edge servers (any brand) into a plug-and-play HA clus
 Offering high availability with your application increases business value. It ensures continuous service, reduces downtime risks, and enhances customer trust. Critical operations run without interruption on standard infrastructures.
 
 
-![OEM integration of SafeKit high availability into a critical supervision application running on two redundant servers](/images/en/safekit-oem.webp)
+![Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers](/images/en/safekit-oem.webp)
 
 
 You can add SafeKit to your catalog as a high availability option. It is a software-only solution tailored to your application. There are no hidden costs such as shared storage. It is fully hardware-agnostic and runs on physical, virtual, or cloud environments. Administration is simple and plug-and-play.

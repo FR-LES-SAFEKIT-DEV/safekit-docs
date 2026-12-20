@@ -9,7 +9,7 @@ hashpart: "the-oem-high-availability-use-case"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "2台の冗長サーバーで稼働する重要な監視アプリケーションへのSafeKit高可用性機能のOEM組み込み"
+image_alt: "ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ OEM 向け高可用性：SafeKit のレプリケーションとフェイルオ�
 
 </div>
 
-![2台の冗長サーバーで稼働する重要な監視アプリケーションへのSafeKit高可用性機能のOEM組み込み](/images/en/safekit-oem.webp)
+![ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働](/images/en/safekit-oem.webp)
 
 </div>
 

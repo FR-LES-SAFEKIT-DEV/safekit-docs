@@ -8,7 +8,7 @@ topics: "The OEM high availability use case"
 hashpart: "the-oem-high-availability-use-case"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "OEM integration of SafeKit high availability into a critical supervision application running on two redundant servers"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ OEM high availability: embed SafeKit replication and failover in your software a
 
 </div>
 
-![OEM integration of SafeKit high availability into a critical supervision application running on two redundant servers](/images/en/safekit-oem.webp)
+![Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers](/images/en/safekit-oem.webp)
 
 </div>
 

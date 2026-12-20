@@ -9,7 +9,7 @@ hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 47 expressions"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "OEM-Integration der SafeKit-Hochverfügbarkeit in eine kritische Überwachungsanwendung auf zwei redundanten Servern"
+image_alt: "Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -110,7 +110,7 @@ SafeKit verwandelt zwei Standard-Edge-Server (beliebiger Marke) in einen Plug-an
 Eine hohe Verfügbarkeit Ihrer Anwendung steigert den Geschäftswert. Sie gewährleistet einen kontinuierlichen Service, reduziert das Risiko von Ausfallzeiten und stärkt das Kundenvertrauen. Kritische Vorgänge laufen ohne Unterbrechung auf Standardinfrastrukturen.
 
 
-![OEM-Integration der SafeKit-Hochverfügbarkeit in eine kritische Überwachungsanwendung auf zwei redundanten Servern](/images/en/safekit-oem.webp)
+![Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern](/images/en/safekit-oem.webp)
 
 
 Sie können SafeKit als Hochverfügbarkeitsoption zu Ihrem Katalog hinzufügen. Es handelt sich um eine reine Softwarelösung, die auf Ihre Anwendung zugeschnitten ist. Es fallen keine versteckten Kosten wie für gemeinsam genutzten Speicher an. Es ist vollständig hardwareunabhängig und läuft in physischen, virtuellen oder Cloud-Umgebungen. Die Administration ist einfach und per Plug-and-Play möglich.

@@ -7,9 +7,9 @@ lang: "nl"
 topics: "Wat SafeKit doet, Kies uw beschermingsniveau, Kant-en-klare modules voor uw applicaties, Gebruiksscenario's van klanten, Eenvoudige en voorspelbare prijzen, Beperkingen om rekening mee te houden, SafeKit-videobibliotheek"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
 translation: "translate_md 2026-11-25.1 | glossary 2026-11-25.2 | Translation LLM | 53 expressions"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "Eén softwarepakket combineert realtime replicatie, automatische failover en load balancing en beschermt een Mirror-cluster en een Farm-cluster zonder gedeelde opslag"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Kritieke applicatie van een softwareleverancier met SafeKit-hoge beschikbaarheid ingebouwd als OEM-optie op twee servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ Replicatie is synchroon, dus er gaan geen gegevens verloren wanneer een server u
 
 </div>
 
-![Eén softwarepakket combineert realtime replicatie, automatische failover en load balancing en beschermt een Mirror-cluster en een Farm-cluster zonder gedeelde opslag](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![Kritieke applicatie van een softwareleverancier met SafeKit-hoge beschikbaarheid ingebouwd als OEM-optie op twee servers](/images/en/safekit-oem.webp)
 
 </div>
 

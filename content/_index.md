@@ -6,9 +6,9 @@ category: "home"
 lang: "en"
 topics: "What SafeKit does, Choose your protection level, Ready-made modules for your applications, Customer use cases, Simple and predictable pricing, Limitations to consider, SafeKit Video Library"
 hashpart: "features, protection-levels, modules, use-cases, pricing, limits, safekit-video-library"
-image: "/images/en/safekit-all-in-one-high-availability-software-without-san.jpg"
-display_image: "/images/en/safekit-all-in-one-high-availability-software-without-san.webp"
-image_alt: "One software package combining real-time replication, automatic failover and load balancing, protecting a mirror cluster and a farm cluster without shared storage"
+image: "/images/en/safekit-oem.jpg"
+display_image: "/images/en/safekit-oem.webp"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Replication is synchronous, so no data is lost when a server fails, and your app
 
 </div>
 
-![One software package combining real-time replication, automatic failover and load balancing, protecting a mirror cluster and a farm cluster without shared storage](/images/en/safekit-all-in-one-high-availability-software-without-san.webp)
+![Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers](/images/en/safekit-oem.webp)
 
 </div>
 
