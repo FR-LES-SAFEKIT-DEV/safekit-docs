@@ -7,13 +7,31 @@ lang: "ko"
 topics: "비즈니스 연속성 및 재해 복구 소프트웨어"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/images/ko/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "SafeKit을 이용한 업무 연속성 및 재해 복구: 실시간 복제를 통한 두 서버실 간 자동 장애 조치"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 비즈니스 연속성 및 재해 복구 소프트웨어 {#business-continuity-and-disaster-recovery-software}
 
-![SafeKit을 이용한 간편한 비즈니스 연속성 및 재해 복구 소프트웨어](/images/ko/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit을 활용한 비즈니스 연속성 및 재해 복구: 두 서버실에 걸친 2노드 클러스터로 동기 복제 및 자동 장애 조치를 제공합니다.
+
+</div>
+
+![SafeKit을 이용한 업무 연속성 및 재해 복구: 실시간 복제를 통한 두 서버실 간 자동 장애 조치](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## 비즈니스 연속성 및 재해 복구 소프트웨어 {#business-continuity-and-disaster-recovery-software}
 

@@ -7,13 +7,31 @@ lang: "it"
 topics: "Software per la continuità aziendale e il disaster recovery"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 40 expressions"
-image: "/images/it/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Continuità operativa e ripristino di emergenza con SafeKit: failover automatico tra due sale server con replica in tempo reale"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software di business continuity e disaster recovery {#business-continuity-and-disaster-recovery-software}
 
-![Software semplice per la continuità aziendale e il disaster recovery con SafeKit](/images/it/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Continuità operativa e disaster recovery con SafeKit: un cluster a due nodi su due sale server, con replica sincrona e failover automatico.
+
+</div>
+
+![Continuità operativa e ripristino di emergenza con SafeKit: failover automatico tra due sale server con replica in tempo reale](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Software per la continuità aziendale e il disaster recovery {#business-continuity-and-disaster-recovery-software}
 

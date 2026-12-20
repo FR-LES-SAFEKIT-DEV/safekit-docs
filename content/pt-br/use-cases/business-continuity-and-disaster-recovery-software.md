@@ -7,13 +7,31 @@ lang: "pt-br"
 topics: "Software de continuidade de negócios e recuperação de desastres"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/images/pt-br/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Continuidade de negócios e recuperação de desastres com SafeKit: failover automático entre duas salas de servidores com replicação em tempo real"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software de continuidade e recuperação de desastres {#business-continuity-and-disaster-recovery-software}
 
-![Software simples de continuidade de negócios e recuperação de desastres com SafeKit](/images/pt-br/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Continuidade dos negócios e recuperação de desastres com SafeKit: um cluster de dois nós em duas salas de servidores, com replicação síncrona e failover automático.
+
+</div>
+
+![Continuidade de negócios e recuperação de desastres com SafeKit: failover automático entre duas salas de servidores com replicação em tempo real](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Software de continuidade de negócios e recuperação de desastres {#business-continuity-and-disaster-recovery-software}
 

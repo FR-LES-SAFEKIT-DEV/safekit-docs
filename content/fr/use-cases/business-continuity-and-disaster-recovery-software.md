@@ -7,13 +7,31 @@ lang: "fr"
 topics: "Logiciel de continuité d’activité et de reprise après sinistre"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 58 expressions"
-image: "/images/fr/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Continuité d’activité et reprise après sinistre avec SafeKit : basculement automatique entre deux salles serveurs, avec réplication en temps réel"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Logiciel de continuité et de reprise d’activité {#business-continuity-and-disaster-recovery-software}
 
-![Logiciel simple de continuité d’activité et de reprise après sinistre avec SafeKit](/images/fr/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Continuité d’activité et reprise après sinistre avec SafeKit : un cluster à deux nœuds réparti sur deux salles serveurs, avec réplication synchrone et basculement automatique.
+
+</div>
+
+![Continuité d’activité et reprise après sinistre avec SafeKit : basculement automatique entre deux salles serveurs, avec réplication en temps réel](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Logiciel de continuité d’activité et de reprise après sinistre {#business-continuity-and-disaster-recovery-software}
 

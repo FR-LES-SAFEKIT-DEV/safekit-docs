@@ -7,13 +7,31 @@ lang: "de"
 topics: "Software für Geschäftskontinuität und Notfallwiederherstellung"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 47 expressions"
-image: "/images/de/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Geschäftskontinuität und Notfallwiederherstellung mit SafeKit: automatisches Failover zwischen zwei Serverräumen mit Echtzeitreplikation"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Business-Continuity- und Disaster-Recovery-Software {#business-continuity-and-disaster-recovery-software}
 
-![Einfache Software für Geschäftskontinuität und Notfallwiederherstellung mit SafeKit](/images/de/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Geschäftskontinuität und Disaster Recovery mit SafeKit: ein Cluster mit zwei Knoten über zwei Serverräume, mit synchroner Replikation und automatischem Failover.
+
+</div>
+
+![Geschäftskontinuität und Notfallwiederherstellung mit SafeKit: automatisches Failover zwischen zwei Serverräumen mit Echtzeitreplikation](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Software für Geschäftskontinuität und Notfallwiederherstellung {#business-continuity-and-disaster-recovery-software}
 

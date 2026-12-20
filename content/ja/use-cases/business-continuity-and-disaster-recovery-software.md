@@ -7,13 +7,31 @@ lang: "ja"
 topics: "事業継続および災害復旧ソフトウェア"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/images/ja/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "SafeKit による事業継続と災害復旧：リアルタイムレプリケーションを使用した 2 つのサーバールーム間の自動フェイルオーバー"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 事業継続とディザスタリカバリのソフトウェア {#business-continuity-and-disaster-recovery-software}
 
-![SafeKit によるシンプルな事業継続および災害復旧ソフトウェア](/images/ja/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit による事業継続と災害復旧：2 つのサーバールームにまたがる 2 ノードクラスターで、同期レプリケーションと自動フェイルオーバーを実現。
+
+</div>
+
+![SafeKit による事業継続と災害復旧：リアルタイムレプリケーションを使用した 2 つのサーバールーム間の自動フェイルオーバー](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## 事業継続および災害復旧ソフトウェア {#business-continuity-and-disaster-recovery-software}
 

@@ -7,13 +7,31 @@ lang: "zh-hans"
 topics: "业务连续性和灾难恢复软件"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 50 expressions"
-image: "/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "使用 SafeKit 实现业务连续性和灾难恢复：通过实时复制在两个服务器机房之间自动故障转移"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 业务连续性与灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
 
-![使用 SafeKit 简单的业务连续性和灾难恢复软件](/images/zh-hans/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+使用 SafeKit 实现业务连续性和灾难恢复：跨两个机房的双节点集群，同步复制和自动故障转移。
+
+</div>
+
+![使用 SafeKit 实现业务连续性和灾难恢复：通过实时复制在两个服务器机房之间自动故障转移](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## 业务连续性和灾难恢复软件 {#business-continuity-and-disaster-recovery-software}
 

@@ -7,13 +7,31 @@ lang: "nl"
 topics: "Software voor bedrijfscontinuïteit en noodherstel"
 hashpart: "business-continuity-and-disaster-recovery-software"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.12 | Translation LLM | 49 expressions"
-image: "/images/nl/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Bedrijfscontinuïteit en noodherstel met SafeKit: automatische failover tussen twee serverruimtes met realtime replicatie"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
 
-![Eenvoudige software voor bedrijfscontinuïteit en noodherstel met SafeKit](/images/nl/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Bedrijfscontinuïteit en disaster recovery met SafeKit: een cluster met twee nodes verdeeld over twee serverruimtes, met synchrone replicatie en automatische failover.
+
+</div>
+
+![Bedrijfscontinuïteit en noodherstel met SafeKit: automatische failover tussen twee serverruimtes met realtime replicatie](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Software voor bedrijfscontinuïteit en noodherstel {#business-continuity-and-disaster-recovery-software}
 

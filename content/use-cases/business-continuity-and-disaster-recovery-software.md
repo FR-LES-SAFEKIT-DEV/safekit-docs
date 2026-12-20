@@ -6,13 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "Business continuity and disaster recovery software"
 hashpart: "business-continuity-and-disaster-recovery-software"
-image: "/images/en/business-continuity-disaster-recovery-safekit.jpg"
+image: "/images/en/safekit-business-continuity-disaster-recovery.jpg"
+display_image: "/images/en/safekit-business-continuity-disaster-recovery.webp"
+image_alt: "Business continuity and disaster recovery with SafeKit: automatic failover between two server rooms, with real-time replication"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
 
-![Business continuity and disaster recovery across two sites with SafeKit](/images/en/business-continuity-disaster-recovery-safekit.jpg "w:768")
+<div class="hero">
+
+<div class="hero-copy">
+
+Business continuity and disaster recovery with SafeKit: a two-node cluster across two server rooms, with synchronous replication and automatic failover.
+
+</div>
+
+![Business continuity and disaster recovery with SafeKit: automatic failover between two server rooms, with real-time replication](/images/en/safekit-business-continuity-disaster-recovery.webp)
+
+</div>
 
 ## Business continuity and disaster recovery software {#business-continuity-and-disaster-recovery-software}
 
