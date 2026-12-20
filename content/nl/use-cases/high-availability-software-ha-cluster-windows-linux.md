@@ -7,15 +7,31 @@ lang: "nl"
 topics: "Elevatorpitch van 30 seconden voor SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-image: "/images/nl/critical-applications-unavailable-nl.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "Serverstoring met rode waarschuwingen op alle schermen: zonder hoge beschikbaarheid zijn kritieke applicaties niet meer beschikbaar"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software voor hoge beschikbaarheid: Windows en Linux {#high-availability-software-for-windows-and-linux}
 
-![Een gebruiker met niet-beschikbare kritieke applicaties](/images/nl/critical-applications-unavailable-nl.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## Elevatorpitch van 30 seconden voor SafeKit {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![Serverstoring met rode waarschuwingen op alle schermen: zonder hoge beschikbaarheid zijn kritieke applicaties niet meer beschikbaar](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit-video: pitch van 30 seconden (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

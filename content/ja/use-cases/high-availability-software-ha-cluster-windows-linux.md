@@ -7,15 +7,31 @@ lang: "ja"
 topics: "SafeKit の 30 秒エレベーターピッチ"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-image: "/images/ja/critical-applications-unavailable-ja.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "すべての画面に赤い警告が表示されたサーバー障害：高可用性がなければ重要なアプリケーションを利用できない"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Windows と Linux 向け高可用性ソフトウェア {#high-availability-software-for-windows-and-linux}
 
-![重要なアプリケーションが利用できず困っている利用者](/images/ja/critical-applications-unavailable-ja.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## SafeKit の 30 秒エレベーターピッチ {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![すべての画面に赤い警告が表示されたサーバー障害：高可用性がなければ重要なアプリケーションを利用できない](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit 動画：30 秒間のプレゼンテーション (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

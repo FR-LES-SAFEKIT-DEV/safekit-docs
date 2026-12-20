@@ -7,15 +7,31 @@ lang: "it"
 topics: "Elevator pitch di 30 secondi per SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 40 expressions"
-image: "/images/it/critical-applications-unavailable-it.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "Guasto del server con avvisi rossi su tutti gli schermi: senza alta disponibilità, le applicazioni critiche non sono più disponibili"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software di alta disponibilità per Windows e Linux {#high-availability-software-for-windows-and-linux}
 
-![Un utente davanti ad applicazioni critiche non disponibili](/images/it/critical-applications-unavailable-it.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## Elevator pitch di 30 secondi per SafeKit {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![Guasto del server con avvisi rossi su tutti gli schermi: senza alta disponibilità, le applicazioni critiche non sono più disponibili](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [Video SafeKit: presentazione in 30 secondi (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

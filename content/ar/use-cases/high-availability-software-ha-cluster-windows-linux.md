@@ -7,15 +7,31 @@ lang: "ar"
 topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
-image: "/images/ar/critical-applications-unavailable-ar.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "تعطّل خادم مع تنبيهات حمراء على جميع الشاشات: من دون التوافر العالي، تصبح التطبيقات الحرجة غير متاحة"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}
 
-![مستخدم يواجه توقف التطبيقات الحيوية](/images/ar/critical-applications-unavailable-ar.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## عرض تقديمي موجز لـ SafeKit في 30 ثانية {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![تعطّل خادم مع تنبيهات حمراء على جميع الشاشات: من دون التوافر العالي، تصبح التطبيقات الحرجة غير متاحة](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [فيديو SafeKit: عرض تقديمي مدته 30 ثانية (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

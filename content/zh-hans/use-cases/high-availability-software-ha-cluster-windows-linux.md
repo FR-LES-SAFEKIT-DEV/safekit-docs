@@ -7,15 +7,31 @@ lang: "zh-hans"
 topics: "SafeKit 30 秒电梯演讲"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 51 expressions"
-image: "/images/zh-hans/critical-applications-unavailable-zh-hans.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "服务器故障，所有屏幕显示红色警报：没有高可用性，关键应用程序将无法使用"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Windows/Linux 高可用性软件 {#high-availability-software-for-windows-and-linux}
 
-![用户面对无法使用的关键应用程序](/images/zh-hans/critical-applications-unavailable-zh-hans.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## SafeKit 30 秒电梯演讲 {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![服务器故障，所有屏幕显示红色警报：没有高可用性，关键应用程序将无法使用](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit 视频：30 秒宣传片 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

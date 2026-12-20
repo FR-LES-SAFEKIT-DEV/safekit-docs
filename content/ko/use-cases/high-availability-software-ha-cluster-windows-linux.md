@@ -7,15 +7,31 @@ lang: "ko"
 topics: "SafeKit 30초 엘리베이터 스피치"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
-image: "/images/ko/critical-applications-unavailable-ko.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "모든 화면에 빨간색 경고가 표시된 서버 장애: 고가용성이 없으면 중요 애플리케이션을 사용할 수 없음"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Windows 및 Linux용 고가용성 소프트웨어 {#high-availability-software-for-windows-and-linux}
 
-![중요 애플리케이션을 사용할 수 없어 곤란한 사용자](/images/ko/critical-applications-unavailable-ko.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## SafeKit 30초 엘리베이터 스피치 {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![모든 화면에 빨간색 경고가 표시된 서버 장애: 고가용성이 없으면 중요 애플리케이션을 사용할 수 없음](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit 동영상: 30초짜리 홍보 영상 (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

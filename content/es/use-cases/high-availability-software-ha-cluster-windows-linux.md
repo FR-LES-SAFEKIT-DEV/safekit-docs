@@ -7,15 +7,31 @@ lang: "es"
 topics: "Presentación de SafeKit en 30 segundos"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 48 expressions"
-image: "/images/es/critical-applications-unavailable-es.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "Fallo del servidor con alertas rojas en todas las pantallas: sin alta disponibilidad, las aplicaciones críticas dejan de estar disponibles"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Software de alta disponibilidad para Windows y Linux {#high-availability-software-for-windows-and-linux}
 
-![Un usuario ante aplicaciones críticas que no están disponibles](/images/es/critical-applications-unavailable-es.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## Presentación de SafeKit en 30 segundos {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![Fallo del servidor con alertas rojas en todas las pantallas: sin alta disponibilidad, las aplicaciones críticas dejan de estar disponibles](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [Vídeo SafeKit: Presentación de 30 segundos (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

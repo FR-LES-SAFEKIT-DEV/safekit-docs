@@ -6,15 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "30 seconds elevator pitch for SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
-image: "/images/en/critical-applications-unavailable-en.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "Server failure with red alerts on every screen: without high availability, critical applications are no longer available"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # High availability software for Windows and Linux {#high-availability-software-for-windows-and-linux}
 
-![A user facing unavailable critical applications](/images/en/critical-applications-unavailable-en.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## 30 seconds elevator pitch for SafeKit {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![Server failure with red alerts on every screen: without high availability, critical applications are no longer available](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit video: 30-second pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 

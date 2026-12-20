@@ -7,15 +7,31 @@ lang: "de"
 topics: "30-Sekunden-Elevator-Pitch für SafeKit"
 hashpart: "30-seconds-elevator-pitch-for-safekit"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 47 expressions"
-image: "/images/de/critical-applications-unavailable-de.jpg"
+image: "/images/en/critical-applications-unavailable.jpg"
+display_image: "/images/en/critical-applications-unavailable.webp"
+image_alt: "Serverausfall mit roten Warnungen auf allen Bildschirmen: Ohne Hochverfügbarkeit sind kritische Anwendungen nicht mehr verfügbar"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Hochverfügbarkeitssoftware für Windows und Linux {#high-availability-software-for-windows-and-linux}
 
-![Ein Nutzer steht vor nicht verfügbaren kritischen Anwendungen](/images/de/critical-applications-unavailable-de.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
 
 ## 30-Sekunden-Elevator-Pitch für SafeKit {#30-seconds-elevator-pitch-for-safekit}
+
+</div>
+
+![Serverausfall mit roten Warnungen auf allen Bildschirmen: Ohne Hochverfügbarkeit sind kritische Anwendungen nicht mehr verfügbar](/images/en/critical-applications-unavailable.webp)
+
+</div>
 
 🎬 [SafeKit-Video: 30-Sekunden-Pitch (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
 
