@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Datareplicatietechnieken op database- schijf- of bestandsniveau?, Vergelijkende tabellen tussen datareplicatietechnieken"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/nl/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "Technieken voor gegevensreplicatie voor hoge beschikbaarheid op database-, bestands- en schijfniveau"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Datareplicatietechnieken voor hoge beschikbaarheid {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Technieken voor gegevensreplicatie vergeleken op database-, schijf- en bestandsniveau, en hoe SafeKit synchrone replicatie en failover biedt zonder gedeelde opslag.
+
+</div>
+
+![Technieken voor gegevensreplicatie voor hoge beschikbaarheid op database-, bestands- en schijfniveau](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![Datareplicatie op database-, schijf- en bestandsniveau met SafeKit](/images/nl/data-replication-techniques.svg "w:728")
 

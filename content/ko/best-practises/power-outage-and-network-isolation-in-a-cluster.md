@@ -7,11 +7,31 @@ lang: "ko"
 topics: "클러스터에서 네트워크가 고립될 경우 발생할 수 있는 다양한 시나리오는 무엇인가요?, 클러스터에 정전이 발생할 경우 발생할 수 있는 다양한 시나리오는 무엇인가요?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/images/ko/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "서버실 한 곳의 정전과 두 클러스터 서버 간 네트워크 연결 단절에도 계속 작동하는 두 번째 서버"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 클러스터의 정전 및 네트워크 격리 {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+고가용성 클러스터의 정전 및 네트워크 격리 대처 방법: SafeKit 스플릿 브레인 체커와 자동 재동기화가 데이터를 보호합니다.
+
+</div>
+
+![서버실 한 곳의 정전과 두 클러스터 서버 간 네트워크 연결 단절에도 계속 작동하는 두 번째 서버](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![SafeKit 클러스터: 정전 후 장애 조치 및 네트워크 격리 시 스플릿 브레인 방지](/images/ko/cluster-power-outage-network-isolation.svg "w:512")
 

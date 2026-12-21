@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Architecture sans partage ou architecture à disque partagé pour clusters de haute disponibilité, Architecture sans partage ou architecture à disque partagé : avantages et inconvénients"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 59 expressions"
-image: "/images/fr/shared-nothing-vs-shared-disk-architecture.svg"
+image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
+display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
+image_alt: "Architecture sans partage avec disques locaux répliqués comparée à une architecture à disque partagé avec une seule baie de disques"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Architecture sans partage ou à disque partagé {#shared-nothing-vs-shared-disk-architecture}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Architecture sans partage vs à disque partagé pour la haute disponibilité : SafeKit réplique les données entre serveurs pour éviter les coûts SAN et simplifier le basculement.
+
+</div>
+
+![Architecture sans partage avec disques locaux répliqués comparée à une architecture à disque partagé avec une seule baie de disques](/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp)
+
+</div>
 
 ![Architecture SafeKit sans partage avec stockages locaux répliqués comparée à un cluster à disque partagé](/images/fr/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 

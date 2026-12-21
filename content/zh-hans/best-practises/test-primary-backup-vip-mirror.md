@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "1. 主要原则, 2. 先决条件：虚拟 IP (VIP) 配置, 3. 测试 1 – 主服务器持有的虚拟 IP (VIP), 4. 测试 2 – 手动故障转移（停止主服务器）, 5. 测试 3 – 使用 arp -a 检查 MAC 重定向, 6. 测试 4 – 使用 Wireshark (Windows) 或 tcpdump (Linux) 进行端到端检查, 7. 从哪个工作站进行测试, 8. 预期成果总结, 9. 故障排除"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
-image: "/images/en/appli-20.png"
+image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
+display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
+image_alt: "管理员从笔记本电脑测试 SafeKit 镜像集群的虚拟 IP 地址"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 测试 SafeKit mirror 集群的虚拟 IP 地址 {#testing-the-virtual-ip-address-of-a-safekit-mirror-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+如何测试 SafeKit mirror 集群的虚拟 IP：可用性、故障转移、GARP 重路由、ARP 表检查和数据包捕获。
+
+</div>
+
+![管理员从笔记本电脑测试 SafeKit 镜像集群的虚拟 IP 地址](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+
+</div>
 
 本指南介绍如何检查 SafeKit mirror 集群（mirror 模块）的虚拟 IP 地址 (VIP) 是否在您的网络中正常工作：虚拟 IP (VIP) 由主服务器持有，并在故障转移后重新路由到新的主服务器。
 

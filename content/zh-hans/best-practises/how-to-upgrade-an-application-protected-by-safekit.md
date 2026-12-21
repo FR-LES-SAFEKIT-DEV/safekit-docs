@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "升级由 SafeKit 保护的高可用性应用程序, 虚拟机级高可用性, 应用级高可用性, 选择正确的升级策略, 结论"
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
+display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
+image_alt: "在 SafeKit 集群中升级应用程序：一台服务器更新时，另一台继续为用户提供服务"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 如何升级受 SafeKit 保护的应用 {#how-to-upgrade-an-application-protected-by-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+如何升级受 SafeKit 保护的应用：小版本与大版本升级、滚动升级、回滚选项及虚拟机级 HA 方法。
+
+</div>
+
+![在 SafeKit 集群中升级应用程序：一台服务器更新时，另一台继续为用户提供服务](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+
+</div>
 
 ## 升级由 SafeKit 保护的高可用性应用程序 {#upgrading-a-high-availability-application-protected-by-safekit}
 

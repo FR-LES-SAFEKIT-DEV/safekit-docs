@@ -7,11 +7,31 @@ lang: "fr"
 topics: "1. Principes clés, 2. Prérequis : configuration de l’adresse IP virtuelle (VIP), 3. Test 1 – Adresse IP virtuelle (VIP) détenue par le serveur principal, 4. Test 2 – Basculement manuel (arrêt du serveur principal), 5. Test 3 – Vérification du réacheminement MAC avec arp -a, 6. Test 4 – Vérification de bout en bout avec Wireshark (Windows) ou tcpdump (Linux), 7. À partir de quels postes de travail effectuer les tests, 8. Synthèse des résultats attendus, 9. Dépannage"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 20 expressions"
-image: "/images/en/appli-20.png"
+image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
+display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
+image_alt: "Test de l’adresse IP virtuelle d’un cluster mirror SafeKit depuis l’ordinateur portable d’un administrateur"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Tester l’adresse IP virtuelle d’un cluster mirror SafeKit {#testing-the-virtual-ip-address-of-a-safekit-mirror-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Tester l’IP virtuelle d’un cluster mirror SafeKit : disponibilité, basculement, réacheminement GARP, vérification des tables ARP et captures de paquets.
+
+</div>
+
+![Test de l’adresse IP virtuelle d’un cluster mirror SafeKit depuis l’ordinateur portable d’un administrateur](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+
+</div>
 
 Ce guide décrit comment vérifier que l’adresse IP virtuelle (VIP) d’un cluster mirror SafeKit (module mirror) fonctionne correctement dans votre réseau : la VIP est détenue par le serveur principal et elle est redirigée vers le nouveau serveur principal après un basculement.
 

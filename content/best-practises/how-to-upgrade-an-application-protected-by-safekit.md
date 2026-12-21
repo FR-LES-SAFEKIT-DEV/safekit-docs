@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "Upgrading a High Availability Application Protected by SafeKit, VM-Level High Availability, Application-Level High Availability, Choosing the Right Upgrade Strategy, Conclusion"
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
+display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
+image_alt: "Upgrading an application in a SafeKit cluster: one server is updated while the other keeps serving users"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # How to upgrade an application protected by SafeKit {#how-to-upgrade-an-application-protected-by-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+How to upgrade an application protected by SafeKit: minor and major upgrades, rolling upgrades, rollback options and the VM HA approach.
+
+</div>
+
+![Upgrading an application in a SafeKit cluster: one server is updated while the other keeps serving users](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+
+</div>
 
 ## Upgrading a High Availability Application Protected by SafeKit {#upgrading-a-high-availability-application-protected-by-safekit}
 

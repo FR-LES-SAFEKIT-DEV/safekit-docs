@@ -7,11 +7,31 @@ lang: "it"
 topics: "Qual è la differenza tra alta disponibilità e tolleranza ai guasti?, Vantaggi e svantaggi dell’alta disponibilità e della tolleranza ai guasti"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 41 expressions"
-image: "/images/it/high-availability-cluster-vs-fault-tolerant-system.svg"
+image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
+display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
+image_alt: "Cluster ad alta disponibilità con failover tra due server rispetto a un sistema tollerante ai guasti che opera in sincronia"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cluster HA vs. sistema fault-tolerant {#ha-cluster-vs-fault-tolerant-system}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cluster HA o sistema fault-tolerant: confronta costi, ripristino e protezione dai guasti software, e scopri come SafeKit funziona su server standard.
+
+</div>
+
+![Cluster ad alta disponibilità con failover tra due server rispetto a un sistema tollerante ai guasti che opera in sincronia](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
+
+</div>
 
 ![Cluster ad alta disponibilità SafeKit e sistema fault-tolerant a confronto: riavvio dell’applicazione o failover hardware senza interruzioni](/images/it/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 

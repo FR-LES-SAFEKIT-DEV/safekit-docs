@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Quais são os diferentes cenários em caso de isolamento de rede em um cluster?, Como funcionam os heartbeats e failover em um cluster Windows ou Linux?, Split brain e quórum com servidores em duas salas de computadores remotas, Quórum de cluster simples com o checker split-brain SafeKit"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 52 expressions"
-image: "/images/pt-br/heartbeat-failover-quorum-cluster.svg"
+image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.jpg"
+display_image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp"
+image_alt: "Dois servidores de cluster ligados por heartbeats, um interrompido, com um nó testemunha fornecendo quórum para evitar split brain"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Heartbeat, failover e quórum em um cluster {#heartbeat-failover-and-quorum-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Como funcionam heartbeat, failover e quórum em clusters Windows e Linux, e como o SafeKit evita o split brain sem disco de quórum nem terceiro servidor.
+
+</div>
+
+![Dois servidores de cluster ligados por heartbeats, um interrompido, com um nó testemunha fornecendo quórum para evitar split brain](/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp)
+
+</div>
 
 ![Cluster SafeKit: heartbeats, failover e proteção split-brain](/images/pt-br/heartbeat-failover-quorum-cluster.svg "w:512")
 

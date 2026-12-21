@@ -7,11 +7,31 @@ lang: "it"
 topics: "SAN o NAS: quale soluzione di archiviazione condivisa è più semplice per un cluster di failover?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 41 expressions"
-image: "/images/it/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "Storage condiviso SAN con Fibre Channel rispetto allo storage condiviso NAS per un cluster di failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SAN vs. NAS per un cluster di failover {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Storage condiviso SAN o NAS per i cluster di failover: limiti, costi e rischi, e perché la replica SafeKit elimina la necessità di storage condiviso.
+
+</div>
+
+![Storage condiviso SAN con Fibre Channel rispetto allo storage condiviso NAS per un cluster di failover](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![Storage condiviso SAN e NAS a confronto con la replica SafeKit in un cluster di failover](/images/it/san-vs-nas-failover-cluster.svg "w:728")
 

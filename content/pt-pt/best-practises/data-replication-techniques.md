@@ -7,11 +7,31 @@ lang: "pt-pt"
 topics: "Técnicas de replicação de dados ao nível da base de dados ao nível do disco ou ao nível do ficheiro?, Tabelas comparativas entre técnicas de replicação de dados"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/pt-pt/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "Técnicas de replicação de dados para alta disponibilidade aos níveis de base de dados, ficheiro e disco"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Técnicas de replicação para alta disponibilidade {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Técnicas de replicação de dados comparadas ao nível de base de dados, disco e ficheiro, e como o SafeKit oferece replicação síncrona e failover sem armazenamento partilhado.
+
+</div>
+
+![Técnicas de replicação de dados para alta disponibilidade aos níveis de base de dados, ficheiro e disco](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![Replicação de dados ao nível da base de dados, disco e ficheiro com SafeKit](/images/pt-pt/data-replication-techniques.svg "w:728")
 

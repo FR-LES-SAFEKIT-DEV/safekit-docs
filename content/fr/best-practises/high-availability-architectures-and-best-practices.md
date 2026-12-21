@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Quelles sont les architectures de haute disponibilité et les meilleures pratiques ?, Tableaux comparatifs sur les architectures de haute disponibilité et les meilleures pratiques"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 59 expressions"
-image: "/images/fr/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "Architectures haute disponibilité et bonnes pratiques de clustering logiciel : liste de contrôle pour un cluster répliqué à deux serveurs"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Architectures et bonnes pratiques pour la HA {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Architectures de haute disponibilité et bonnes pratiques du clustering applicatif : clusters mirror et farm, réplication et basculement, avec des exemples SafeKit.
+
+</div>
+
+![Architectures haute disponibilité et bonnes pratiques de clustering logiciel : liste de contrôle pour un cluster répliqué à deux serveurs](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![Architectures haute disponibilité SafeKit mirror et farm avec réplication, basculement et équilibrage de charge](/images/fr/high-availability-architectures-and-best-practices.svg "w:728")
 

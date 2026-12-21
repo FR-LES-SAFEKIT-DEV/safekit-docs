@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SafeKit で保護された高可用性アプリケーションのアップグレード, VM レベルの高可用性, アプリケーションレベルの高可用性, 適切なアップグレード戦略の選択, 結論"
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
+display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
+image_alt: "SafeKit クラスター内のアプリケーションのアップグレード：一方のサーバーを更新する間、もう一方がユーザーへのサービスを継続"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit で保護されたアプリケーションのアップグレード方法 {#how-to-upgrade-an-application-protected-by-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit で保護されたアプリケーションのアップグレード方法：マイナー・メジャーアップグレード、ローリングアップグレード、ロールバック、VM HA のアプローチ。
+
+</div>
+
+![SafeKit クラスター内のアプリケーションのアップグレード：一方のサーバーを更新する間、もう一方がユーザーへのサービスを継続](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+
+</div>
 
 ## SafeKit で保護された高可用性アプリケーションのアップグレード {#upgrading-a-high-availability-application-protected-by-safekit}
 

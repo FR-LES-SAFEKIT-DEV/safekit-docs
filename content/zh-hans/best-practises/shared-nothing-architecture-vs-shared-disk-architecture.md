@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "无共享架构与共享磁盘架构在高可用性集群中的比较, 无共享架构与共享磁盘架构：优缺点"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/shared-nothing-vs-shared-disk-architecture.svg"
+image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
+display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
+image_alt: "复制本地磁盘的无共享架构，与使用单个磁盘阵列的共享磁盘架构比较"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 无共享与共享磁盘架构对比 {#shared-nothing-vs-shared-disk-architecture}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性的无共享架构与共享磁盘架构对比：SafeKit 如何在服务器间复制数据，省去 SAN 成本并简化故障转移。
+
+</div>
+
+![复制本地磁盘的无共享架构，与使用单个磁盘阵列的共享磁盘架构比较](/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp)
+
+</div>
 
 ![使用本地存储复制的SafeKit无共享架构与共享磁盘集群对比](/images/zh-hans/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 

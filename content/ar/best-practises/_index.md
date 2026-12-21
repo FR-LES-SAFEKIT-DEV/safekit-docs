@@ -7,11 +7,31 @@ lang: "ar"
 topics: "أفضل الممارسات لتجميع SafeKit: البنية (HA)، والنسخ المتماثل، والتكرار, أنماط البنية والهندسة المعمارية, التوافر العالي والتعافي من الكوارث, استراتيجيات النسخ المتماثل, التجميع وتجاوز الفشل, التخزين والبنية التحتية, التنفيذ والترحيل"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "أفضل ممارسات التوافر العالي مع SafeKit: عنقود من خادمين مع النسخ المتماثل في الوقت الحقيقي، تحيط به رموز الأمان والتهيئة ووقت الاستعادة"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # أفضل ممارسات التوافر العالي {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+أفضل ممارسات التوفر العالي: بنيات HA، والنسخ المتزامن وغير المتزامن، وتجاوز فشل IP الافتراضي، والنصاب، و RPO و RTO، مشروحة مع SafeKit.
+
+</div>
+
+![أفضل ممارسات التوافر العالي مع SafeKit: عنقود من خادمين مع النسخ المتماثل في الوقت الحقيقي، تحيط به رموز الأمان والتهيئة ووقت الاستعادة](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## أفضل الممارسات لتجميع SafeKit: البنية (HA)، والنسخ المتماثل، والتكرار {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

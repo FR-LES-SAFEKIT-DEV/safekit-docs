@@ -7,11 +7,31 @@ lang: "ar"
 topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 44 expressions"
-image: "/images/ar/high-availability-cluster-vs-fault-tolerant-system.svg"
+image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
+display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
+image_alt: "عنقود عالي التوافر مع التبديل بين خادمين مقارنة بنظام متحمل للأعطال يعمل بالتزامن"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+مجموعة HA مقابل نظام متحمل للأعطال: قارن التكاليف والاستعادة والحماية من أعطال البرمجيات، واكتشف كيف يعمل SafeKit على خوادم قياسية.
+
+</div>
+
+![عنقود عالي التوافر مع التبديل بين خادمين مقارنة بنظام متحمل للأعطال يعمل بالتزامن](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
+
+</div>
 
 ![مقارنة مجموعة التوافر العالي SafeKit بنظام متسامح مع الأعطال: إعادة تشغيل التطبيق مقابل تجاوز فشل الأجهزة دون انقطاع](/images/ar/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 

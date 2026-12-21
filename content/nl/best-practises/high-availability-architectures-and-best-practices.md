@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Wat zijn de architecturen voor hoge beschikbaarheid en de best practices?, Vergelijkende tabellen over architecturen en best practices voor hoge beschikbaarheid"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/images/nl/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "Architecturen voor hoge beschikbaarheid en best practices voor softwareclustering: checklist voor een gerepliceerd cluster met twee servers"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # HA-architecturen en best practices {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Architecturen en best practices voor hoge beschikbaarheid bij applicatieclustering: mirror- en farm-clusters, replicatie en failover, met voorbeelden van SafeKit.
+
+</div>
+
+![Architecturen voor hoge beschikbaarheid en best practices voor softwareclustering: checklist voor een gerepliceerd cluster met twee servers](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![SafeKit-architecturen voor hoge beschikbaarheid met mirror- en farmclusters, replicatie, failover en taakverdeling](/images/nl/high-availability-architectures-and-best-practices.svg "w:728")
 

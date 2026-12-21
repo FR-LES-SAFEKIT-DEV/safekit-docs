@@ -7,11 +7,31 @@ lang: "de"
 topics: "Was sind die Architekturen für Hochverfügbarkeit und die bewährten Verfahren?, Vergleichstabellen zu Hochverfügbarkeitsarchitekturen und Best Practices"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 54 expressions"
-image: "/images/de/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "Hochverfügbarkeitsarchitekturen und Best Practices für Software-Clustering: Checkliste für einen replizierten Cluster mit zwei Servern"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Hochverfügbarkeitsarchitekturen und Best Practices {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Hochverfügbarkeitsarchitekturen und Best Practices für Anwendungscluster: Mirror- und Farm-Cluster, Replikation und Failover, mit Beispielen aus SafeKit.
+
+</div>
+
+![Hochverfügbarkeitsarchitekturen und Best Practices für Software-Clustering: Checkliste für einen replizierten Cluster mit zwei Servern](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![SafeKit-Hochverfügbarkeitsarchitekturen mit Mirror- und Farm-Clustern, Replikation, Failover und Lastverteilung](/images/de/high-availability-architectures-and-best-practices.svg "w:728")
 

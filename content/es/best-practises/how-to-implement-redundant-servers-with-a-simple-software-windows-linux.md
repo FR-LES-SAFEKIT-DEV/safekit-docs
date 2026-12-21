@@ -7,11 +7,31 @@ lang: "es"
 topics: "¿Cómo implementar servidores redundantes activos/pasivos con replicación en tiempo real y conmutación por error?, ¿Cómo implementar servidores redundantes activos/activos con equilibrio de carga de red y conmutación por error?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 51 expressions"
-image: "/images/es/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "Dos servidores redundantes protegidos por SafeKit con replicación en tiempo real y conmutación por error"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cómo crear servidores redundantes solo con software {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cómo implementar servidores redundantes solo con software: SafeKit ofrece replicación en tiempo real y conmutación automática en Windows y Linux, sin disco compartido.
+
+</div>
+
+![Dos servidores redundantes protegidos por SafeKit con replicación en tiempo real y conmutación por error](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Servidores redundantes con SafeKit en Windows y Linux: replicación y conmutación activo/pasivo o balanceo de sesiones TCP activo/activo](/images/es/redundant-servers-with-software-only.svg "w:728")
 

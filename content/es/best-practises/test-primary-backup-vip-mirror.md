@@ -7,11 +7,31 @@ lang: "es"
 topics: "1. Principios clave, 2. Requisito previo: configuración de la IP virtual (VIP), 3. Prueba 1: IP virtual (VIP) en poder del servidor principal, 4. Prueba 2: Conmutación por error manual (detención del primario), 5. Prueba 3: Comprobación del redireccionamiento MAC con arp -a, 6. Prueba 4: Comprobación de extremo a extremo con Wireshark (Windows) o tcpdump (Linux), 7. Desde qué estaciones de trabajo realizar las pruebas, 8. Resumen de los resultados esperados, 9. Solución de problemas"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 14 expressions"
-image: "/images/en/appli-20.png"
+image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
+display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
+image_alt: "Prueba de la dirección IP virtual de un clúster mirror SafeKit desde el portátil de un administrador"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Probar la dirección IP virtual de un clúster mirror SafeKit {#testing-the-virtual-ip-address-of-a-safekit-mirror-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cómo probar la IP virtual de un clúster mirror SafeKit: disponibilidad, conmutación por error, redirección GARP, comprobación de tablas ARP y capturas de paquetes.
+
+</div>
+
+![Prueba de la dirección IP virtual de un clúster mirror SafeKit desde el portátil de un administrador](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+
+</div>
 
 Esta guía describe cómo comprobar que la dirección IP virtual (VIP) de un clúster mirror SafeKit (módulo mirror) funciona correctamente en su red: la IP virtual (VIP) es mantenida por el servidor primario y se redirige al nuevo servidor primario después de una conmutación por error.
 

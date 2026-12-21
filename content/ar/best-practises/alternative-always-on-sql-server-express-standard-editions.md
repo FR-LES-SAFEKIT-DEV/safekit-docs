@@ -7,11 +7,31 @@ lang: "ar"
 topics: "بديل لـ Always On SQL Server لإصدارات Express و Standard, كيف تعمل مجموعة mirror من SafeKit لـ Microsoft SQL Server؟, دليل الفيديو: تهيئة مجموعة mirror (HA) SafeKit SQL Server"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 43 expressions"
-image: "/images/ar/sql-server-always-on-safekit-alternative.svg"
+image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
+display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
+image_alt: "بديل بسيط لـ SQL Server Always On باستخدام SafeKit: خادما قاعدة بيانات مع النسخ المتماثل في الوقت الحقيقي والتبديل التلقائي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # بديل Always On لـ SQL Server Standard {#always-on-alternative-for-sql-server-standard}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+بديل لـ SQL Server Always On لإصداري Express و Standard: يضيف SafeKit النسخ المتزامن وتجاوز الفشل، دون SAN أو Active Directory.
+
+</div>
+
+![بديل بسيط لـ SQL Server Always On باستخدام SafeKit: خادما قاعدة بيانات مع النسخ المتماثل في الوقت الحقيقي والتبديل التلقائي](/images/en/safekit-alternative-always-on-sql-server-express-standard.webp)
+
+</div>
 
 ![التوافر العالي لـ SQL Server Express وStandard باستخدام SafeKit مع النسخ المتزامن وعنوان IP افتراضي وتجاوز الفشل التلقائي](/images/ar/sql-server-always-on-safekit-alternative.svg "w:728")
 

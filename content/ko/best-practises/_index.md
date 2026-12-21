@@ -7,11 +7,31 @@ lang: "ko"
 topics: "SafeKit 클러스터링 모범 사례: HA 아키텍처 복제 및 이중화, 아키텍처 및 디자인 패턴, 고가용성 및 재해 복구, 복제 전략, 클러스터링 및 장애 조치, 스토리지 및 인프라, 구현 및 마이그레이션"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "SafeKit 고가용성 모범 사례: 실시간 복제를 수행하는 두 서버 클러스터와 보안, 구성 및 복구 시간 아이콘"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # 고가용성 모범 사례 {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+고가용성 모범 사례: HA 아키텍처, 동기 및 비동기 복제, 가상 IP 장애 조치, 쿼럼, RPO와 RTO를 SafeKit으로 설명합니다.
+
+</div>
+
+![SafeKit 고가용성 모범 사례: 실시간 복제를 수행하는 두 서버 클러스터와 보안, 구성 및 복구 시간 아이콘](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## SafeKit 클러스터링 모범 사례: HA 아키텍처, 복제 및 이중화 {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

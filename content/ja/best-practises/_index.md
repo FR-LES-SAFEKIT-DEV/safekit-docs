@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SafeKit クラスタリングのベストプラクティス：HA アーキテクチャ、レプリケーション、冗長性, アーキテクチャとデザインパターン, 高可用性とディザスタリカバリ, レプリケーション戦略, クラスタリングとフェイルオーバー, ストレージとインフラストラクチャ, 導入と移行"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "SafeKit による高可用性のベストプラクティス：リアルタイムレプリケーションを行う 2 台構成のクラスターと、セキュリティ、設定、復旧時間のアイコン"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # 高可用性のベストプラクティス {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性のベストプラクティス：HA アーキテクチャ、同期・非同期レプリケーション、仮想 IP フェイルオーバー、クォーラム、RPO と RTO を SafeKit で解説します。
+
+</div>
+
+![SafeKit による高可用性のベストプラクティス：リアルタイムレプリケーションを行う 2 台構成のクラスターと、セキュリティ、設定、復旧時間のアイコン](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## SafeKit クラスタリングのベストプラクティス：HA アーキテクチャ、レプリケーション、冗長性 {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

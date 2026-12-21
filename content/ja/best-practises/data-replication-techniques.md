@@ -7,11 +7,31 @@ lang: "ja"
 topics: "データベースレベル、ディスクレベル、ファイルレベルのデータレプリケーション技術とは？, データレプリケーション技術の比較表"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/ja/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "高可用性のためのデータベース、ファイル、ディスク各レベルのデータレプリケーション技術"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 高可用性のためのデータレプリケーション技術 {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+データベース、ディスク、ファイルレベルのデータレプリケーション技術を比較し、SafeKit が共有ストレージなしで同期レプリケーションとフェイルオーバーを実現する方法を解説。
+
+</div>
+
+![高可用性のためのデータベース、ファイル、ディスク各レベルのデータレプリケーション技術](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![データベース、ディスク、ファイルレベルのデータ複製とSafeKit](/images/ja/data-replication-techniques.svg "w:728")
 

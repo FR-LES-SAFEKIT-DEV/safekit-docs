@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Express および Standard Edition の Always On SQL Server 代替機能, Microsoft SQL Server 向け SafeKit mirror クラスターはどのように動作しますか？, ビデオガイド：SQL Server 用 SafeKit HA mirror クラスターの構成"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 49 expressions"
-image: "/images/ja/sql-server-always-on-safekit-alternative.svg"
+image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
+display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
+image_alt: "SQL Server Always On に代わるシンプルな SafeKit ソリューション：リアルタイムレプリケーションと自動フェイルオーバーを行う 2 台のデータベースサーバー"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard の Always On 代替 {#always-on-alternative-for-sql-server-standard}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Express・Standard 版向けの SQL Server Always On 代替：SafeKit で同期レプリケーションとフェイルオーバーを追加。SAN・AD 不要。
+
+</div>
+
+![SQL Server Always On に代わるシンプルな SafeKit ソリューション：リアルタイムレプリケーションと自動フェイルオーバーを行う 2 台のデータベースサーバー](/images/en/safekit-alternative-always-on-sql-server-express-standard.webp)
+
+</div>
 
 ![同期レプリケーション、仮想IP、自動フェイルオーバーによるSQL Server ExpressとStandardのSafeKit高可用性](/images/ja/sql-server-always-on-safekit-alternative.svg "w:728")
 

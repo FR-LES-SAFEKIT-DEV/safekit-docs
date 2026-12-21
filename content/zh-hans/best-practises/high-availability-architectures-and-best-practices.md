@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "什么是高可用性架构和最佳实践？, 高可用性架构和最佳实践的比较表"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "高可用性架构和软件集群最佳实践：双服务器复制集群检查清单"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 高可用架构与最佳实践 {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+应用集群的高可用性架构与最佳实践：mirror 和 farm 集群、复制与故障转移，附 SafeKit 示例。
+
+</div>
+
+![高可用性架构和软件集群最佳实践：双服务器复制集群检查清单](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![具有复制、故障转移和负载均衡功能的SafeKit mirror和farm高可用性架构](/images/zh-hans/high-availability-architectures-and-best-practices.svg "w:728")
 

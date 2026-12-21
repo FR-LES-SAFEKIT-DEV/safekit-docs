@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "de"
 topics: "Microsoft NLB im Multicast-Modus, Microsoft NLB im Multicast-Modus mit IGMP, Microsoft NLB im Unicast-Modus, Alternative mit SafeKit, Wie funktioniert der SafeKit-Farm-Cluster für Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/de/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "Microsoft NLB überflutet den Netzwerk-Switch im Vergleich zu einem SafeKit-Farm-Cluster, der den Verkehr gezielt auf drei Server verteilt"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Microsoft-NLB-Lastenausgleich und die SafeKit-Alternative {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Microsoft-NLB-Lastenausgleich kann spezielle Switch- oder Router-Einstellungen erfordern. SafeKit benötigt diese im selben Layer-2-Netzwerk und IP-Subnetz nicht.
+
+</div>
+
+![Microsoft NLB überflutet den Netzwerk-Switch im Vergleich zu einem SafeKit-Farm-Cluster, der den Verkehr gezielt auf drei Server verteilt](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Netzwerkanforderungen von Microsoft NLB im Vergleich zum SafeKit-Lastenausgleich im selben Layer-2-Netzwerk](/images/de/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ar"
 topics: "ترقية تطبيق عالي التوافر محمي بواسطة SafeKit, التوافر العالي على مستوى الأجهزة الافتراضية, التوافر العالي على مستوى التطبيق, اختيار استراتيجية الترقية المناسبة, الخاتمة"
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
+display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
+image_alt: "ترقية تطبيق في عنقود SafeKit: يُحدّث أحد الخادمين بينما يواصل الآخر خدمة المستخدمين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # كيفية ترقية تطبيق محمي بواسطة SafeKit {#how-to-upgrade-an-application-protected-by-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيفية ترقية تطبيق يحميه SafeKit: الترقيات الثانوية والرئيسية، والترقيات المتتالية، وخيارات التراجع، ونهج HA على مستوى الأجهزة الافتراضية.
+
+</div>
+
+![ترقية تطبيق في عنقود SafeKit: يُحدّث أحد الخادمين بينما يواصل الآخر خدمة المستخدمين](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+
+</div>
 
 ## ترقية تطبيق عالي التوافر محمي بواسطة SafeKit {#upgrading-a-high-availability-application-protected-by-safekit}
 

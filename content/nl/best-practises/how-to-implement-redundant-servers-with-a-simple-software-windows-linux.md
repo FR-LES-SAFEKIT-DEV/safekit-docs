@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Hoe implementeer je actieve/passieve redundante servers met realtime replicatie en failover?, Hoe implementeer je actieve/actieve redundante servers met netwerktaakverdeling en failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 52 expressions"
-image: "/images/nl/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "Twee redundante servers beschermd door SafeKit met realtime replicatie en failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Redundante servers opzetten met alleen software {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Redundante servers implementeren met alleen software: SafeKit biedt realtime replicatie en automatische failover op Windows en Linux, zonder gedeelde schijf.
+
+</div>
+
+![Twee redundante servers beschermd door SafeKit met realtime replicatie en failover](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Redundante servers met SafeKit op Windows en Linux: actief/passief-replicatie en failover of actief/actief-verdeling van TCP-sessies](/images/nl/redundant-servers-with-software-only.svg "w:728")
 

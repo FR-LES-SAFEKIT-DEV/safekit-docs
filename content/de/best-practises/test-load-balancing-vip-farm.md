@@ -7,11 +7,31 @@ lang: "de"
 topics: "1. Grundprinzipien, 2. Voraussetzung: das SafeKit-Mosaik, 3. Test 1 – Verteilung der Verbindungen, 4. Test 2 – Wechsel des Dispatching-Servers, 5. Test 3 – Überprüfung GARP -Umleitung mit arp -a, 6. Test 4 – End-to-End-Prüfung mit Wireshark (Windows) oder tcpdump (Linux), 7. Von welchen Arbeitsplätzen aus testen?, 8. Zusammenfassung der erwarteten Ergebnisse, 9. Fehlerbehebung, Demonstration der SafeKit farm Lösung"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 17 expressions"
-image: "/images/en/appli-19-2024.png"
+image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
+display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
+image_alt: "Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters, der Anfragen auf drei Server verteilt"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Virtuelle IP-Adresse eines SafeKit-Farm-Clusters testen {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+So testen Sie die virtuelle IP für Lastverteilung eines SafeKit-Farm-Clusters: Verkehrsverteilung zwischen Knoten, Failover, GARP-Umleitung und Netzwerkprüfungen.
+
+</div>
+
+![Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters, der Anfragen auf drei Server verteilt](/images/en/safekit-test-load-balancing-vip-farm.webp)
+
+</div>
 
 Diese Anleitung beschreibt, wie Sie überprüfen, ob eine SafeKit <span class="notranslate farm-term" translate="no">Farm</span> (<span class="notranslate farm-term" translate="no">Farm</span> Modul, Lastausgleich auf einer virtuellen IP-Adresse) in Ihrem Netzwerk korrekt funktioniert: Verteilung der Verbindungen über die Knoten und Umleitung der virtuellen IP (VIP), wenn der Dispatching-Knoten stoppt.
 

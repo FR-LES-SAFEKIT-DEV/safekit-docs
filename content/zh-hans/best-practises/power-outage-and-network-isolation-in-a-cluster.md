@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "集群中网络隔离的不同场景有哪些？, 集群断电时有哪些不同的情况？"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "一个服务器机房断电，两台集群服务器之间的网络连接中断，第二台服务器继续运行"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 集群中的断电与网络隔离 {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性集群如何应对断电和网络隔离：SafeKit 脑裂检测器和自动重新同步保护您的数据。
+
+</div>
+
+![一个服务器机房断电，两台集群服务器之间的网络连接中断，第二台服务器继续运行](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![SafeKit 集群：断电后的故障转移以及网络隔离时的脑裂保护](/images/zh-hans/cluster-power-outage-network-isolation.svg "w:512")
 

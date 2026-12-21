@@ -7,11 +7,31 @@ lang: "ja"
 topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/ja/shared-nothing-vs-shared-disk-architecture.svg"
+image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
+display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
+image_alt: "ローカルディスクをレプリケーションする共有なしアーキテクチャと、単一のディスクアレイを使う共有ディスクアーキテクチャの比較"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性のためのシェアードナッシングと共有ディスクアーキテクチャの比較：SafeKit がサーバー間でデータを複製し、SAN コストを避けてフェイルオーバーを簡素化する方法。
+
+</div>
+
+![ローカルディスクをレプリケーションする共有なしアーキテクチャと、単一のディスクアレイを使う共有ディスクアーキテクチャの比較](/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp)
+
+</div>
 
 ![ローカルストレージを複製するSafeKitのシェアードナッシング構成と共有ディスククラスタの比較](/images/ja/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 

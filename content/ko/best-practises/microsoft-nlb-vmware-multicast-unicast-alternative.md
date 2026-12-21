@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "ko"
 topics: "Microsoft NLB 멀티캐스트 모드, IGMP를 사용하는 Microsoft NLB 멀티캐스트, Microsoft NLB 유니캐스트 모드, SafeKit 대안, Windows용 SafeKit farm 클러스터는 어떻게 작동합니까?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/ko/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "네트워크 스위치에 트래픽을 범람시키는 Microsoft NLB와 세 서버에 트래픽을 효율적으로 분산하는 SafeKit 팜 클러스터 비교"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB 부하 분산과 SafeKit 대안 {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Microsoft NLB 부하 분산에는 스위치나 라우터의 특수 설정이 필요할 수 있습니다. SafeKit은 동일한 계층 2 네트워크와 IP 서브넷에서 이러한 설정이 필요하지 않습니다.
+
+</div>
+
+![네트워크 스위치에 트래픽을 범람시키는 Microsoft NLB와 세 서버에 트래픽을 효율적으로 분산하는 SafeKit 팜 클러스터 비교](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Microsoft NLB의 네트워크 설정 요구 사항과 동일한 계층 2 네트워크에서 작동하는 SafeKit 부하 분산 비교](/images/ko/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

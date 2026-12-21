@@ -7,11 +7,31 @@ lang: "es"
 topics: "1. Principios clave, 2. Requisito previo: el mosaico de SafeKit, 3. Prueba 1 – Distribución de las conexiones, 4. Prueba 2 – Cambio de servidor de envío, 5. Prueba 3: Comprobación del redireccionamiento GARP con arp -a, 6. Prueba 4: Comprobación de extremo a extremo con Wireshark (Windows) o tcpdump (Linux), 7. Desde qué estaciones de trabajo realizar las pruebas, 8. Resumen de los resultados esperados, 9. Solución de problemas, Demostración de la solución farm de SafeKit"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 14 expressions"
-image: "/images/en/appli-19-2024.png"
+image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
+display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
+image_alt: "Prueba de la IP virtual de balanceo de carga de un clúster farm SafeKit que distribuye solicitudes entre tres servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Probar la dirección IP virtual de un clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cómo probar la IP virtual de equilibrio de carga de un clúster farm SafeKit: reparto del tráfico entre nodos, conmutación por error, redirección GARP y comprobaciones de red.
+
+</div>
+
+![Prueba de la IP virtual de balanceo de carga de un clúster farm SafeKit que distribuye solicitudes entre tres servidores](/images/en/safekit-test-load-balancing-vip-farm.webp)
+
+</div>
 
 Esta guía describe cómo comprobar que un SafeKit <span class="notranslate farm-term" translate="no">Farm</span> (módulo <span class="notranslate farm-term" translate="no">Farm</span>, equilibrio de carga en una dirección IP virtual) funciona correctamente en su red: distribución de conexiones entre los nodos y redireccionamiento de la IP virtual (VIP) cuando el nodo de distribución se detiene.
 

@@ -7,11 +7,31 @@ lang: "nl"
 topics: "SAN- of NAS-gedeelde opslag: wat is eenvoudiger voor een failovercluster?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/images/nl/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "Gedeelde SAN-opslag met Fibre Channel tegenover gedeelde NAS-opslag voor een failovercluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SAN versus NAS voor een failovercluster {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SAN vs. NAS als gedeelde opslag voor failoverclusters: beperkingen, kosten en risico's, en waarom replicatie met SafeKit gedeelde opslag overbodig maakt.
+
+</div>
+
+![Gedeelde SAN-opslag met Fibre Channel tegenover gedeelde NAS-opslag voor een failovercluster](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![Gedeelde SAN- en NAS-opslag vergeleken met SafeKit-replicatie in een failovercluster](/images/nl/san-vs-nas-failover-cluster.svg "w:728")
 

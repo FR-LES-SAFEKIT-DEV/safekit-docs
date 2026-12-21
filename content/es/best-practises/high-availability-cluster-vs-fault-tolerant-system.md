@@ -7,11 +7,31 @@ lang: "es"
 topics: "¿Cuál es la diferencia entre alta disponibilidad y tolerancia a fallos?, Ventajas y desventajas de la alta disponibilidad y la tolerancia a fallos"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 51 expressions"
-image: "/images/es/high-availability-cluster-vs-fault-tolerant-system.svg"
+image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
+display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
+image_alt: "Clúster de alta disponibilidad con conmutación entre dos servidores frente a un sistema tolerante a fallos que funciona sincronizado"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Clúster HA vs. sistema tolerante a fallos {#ha-cluster-vs-fault-tolerant-system}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clúster HA frente a sistema tolerante a fallos: compare costes, recuperación y protección ante fallos de software, y vea cómo funciona SafeKit en servidores estándar.
+
+</div>
+
+![Clúster de alta disponibilidad con conmutación entre dos servidores frente a un sistema tolerante a fallos que funciona sincronizado](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
+
+</div>
 
 ![Clúster de alta disponibilidad SafeKit frente a un sistema tolerante a fallos: reinicio de la aplicación o conmutación de hardware sin interrupción](/images/es/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 

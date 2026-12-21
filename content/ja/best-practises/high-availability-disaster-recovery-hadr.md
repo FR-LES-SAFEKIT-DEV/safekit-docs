@@ -7,11 +7,31 @@ lang: "ja"
 topics: "HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較, 目次, 同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス, 非同期 HADR：低速ネットワーク（WAN）を介したディザスタリカバリ, HADR とバックアップを組み合わせて、システム全体の耐障害性を高める方法, HADR アーキテクチャの比較：高速ネットワークと低速ネットワーク, ビデオガイド：SafeKit で HADR を実装する方法"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/ja/safekit-backup-3-nodes-5-1024.svg"
+image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
+display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
+image_alt: "メインサイトで同期レプリケーションを行う SafeKit の高可用性と、遠隔災害復旧サイトへの非同期バックアップの組み合わせ"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit による高可用性とディザスタリカバリ {#high-availability-and-disaster-recovery-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit の高可用性（同期レプリケーション、RPO 0）と非同期バックアップを組み合わせ、Windows と Linux でオフサイトの災害復旧を実現。
+
+</div>
+
+![メインサイトで同期レプリケーションを行う SafeKit の高可用性と、遠隔災害復旧サイトへの非同期バックアップの組み合わせ](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+
+</div>
 
 ![高可用性（SafeKit）とバックアップが補完的な関係にある理由を示す技術図：SafeKit 同期レプリケーションによってハードウェア/ソフトウェアのフェイルオーバーを処理し、非同期バックアップはランサムウェアや論理エラーから保護します。](/images/ja/safekit-backup-3-nodes-5-1024.svg "w:512")
 

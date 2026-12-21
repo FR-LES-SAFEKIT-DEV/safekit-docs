@@ -7,11 +7,31 @@ lang: "de"
 topics: "Welche verschiedenen Szenarien gibt es bei Netzwerktrennung in einem Cluster?, Welche verschiedenen Szenarien gibt es bei einem Stromausfall in einem Cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 54 expressions"
-image: "/images/de/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "Stromausfall in einem Serverraum und unterbrochene Netzwerkverbindung zwischen zwei Clusterservern; der zweite Server läuft weiter"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Stromausfälle und Netzwerkisolierung im Cluster {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Wie ein Hochverfügbarkeitscluster Stromausfälle und Netzwerkisolation bewältigt: Der SafeKit Split-Brain-Checker und die automatische Resynchronisation schützen Ihre Daten.
+
+</div>
+
+![Stromausfall in einem Serverraum und unterbrochene Netzwerkverbindung zwischen zwei Clusterservern; der zweite Server läuft weiter](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![SafeKit-Cluster: Failover nach Stromausfall und Split-Brain-Schutz bei Netzwerkisolierung](/images/de/cluster-power-outage-network-isolation.svg "w:512")
 

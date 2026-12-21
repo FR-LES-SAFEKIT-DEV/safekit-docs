@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SAN と NAS の共有ストレージ：フェイルオーバークラスターにはどちらがシンプルですか？"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/images/ja/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "フェイルオーバークラスター向けの Fibre Channel を用いる SAN 共有ストレージと NAS 共有ストレージの比較"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # フェイルオーバークラスターにおける SAN と NAS の比較 {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+フェイルオーバークラスター向け SAN と NAS 共有ストレージの比較：制約、コスト、リスクと、SafeKit のレプリケーションで共有ストレージが不要になる理由。
+
+</div>
+
+![フェイルオーバークラスター向けの Fibre Channel を用いる SAN 共有ストレージと NAS 共有ストレージの比較](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![フェイルオーバークラスターにおける SAN・NAS の共有ストレージと SafeKit レプリケーションの比較](/images/ja/san-vs-nas-failover-cluster.svg "w:728")
 

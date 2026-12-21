@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "What are the high availability architectures and the best practices?, Comparative tables on high availability architectures and best practices"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
-image: "/images/en/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "High availability architectures and software clustering best practices: checklist for a replicated two-server cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # High availability architectures and best practices {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability architectures and best practices for application clustering: mirror and farm clusters, replication and failover, with SafeKit examples.
+
+</div>
+
+![High availability architectures and software clustering best practices: checklist for a replicated two-server cluster](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![SafeKit mirror and farm high availability architectures with replication, failover and load balancing](/images/en/high-availability-architectures-and-best-practices.svg "w:728")
 

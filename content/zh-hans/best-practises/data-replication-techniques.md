@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "数据库级、磁盘级还是文件级的数据复制技术？, 数据复制技术对比表"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "用于高可用性的数据库级、文件级和磁盘级数据复制技术"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 高可用数据复制技术 {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+比较数据库级、磁盘级和文件级数据复制技术，以及 SafeKit 如何在无共享存储的情况下实现同步复制和故障转移。
+
+</div>
+
+![用于高可用性的数据库级、文件级和磁盘级数据复制技术](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![数据库级、磁盘级和文件级数据复制与SafeKit](/images/zh-hans/data-replication-techniques.svg "w:728")
 

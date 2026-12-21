@@ -7,11 +7,31 @@ lang: "es"
 topics: "¿Cuáles son los diferentes escenarios en caso de aislamiento de red en un clúster?, ¿Cuáles son los diferentes escenarios en caso de un corte de energía en un clúster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 51 expressions"
-image: "/images/es/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "Corte eléctrico en una sala de servidores y conexión de red interrumpida entre dos servidores del clúster; el segundo servidor sigue funcionando"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cortes de energía y aislamiento de red en un clúster {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cortes de energía y aislamiento de red en un clúster de alta disponibilidad: el checker split-brain y la resincronización automática de SafeKit protegen sus datos.
+
+</div>
+
+![Corte eléctrico en una sala de servidores y conexión de red interrumpida entre dos servidores del clúster; el segundo servidor sigue funcionando](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![Clúster SafeKit: conmutación por error tras un corte eléctrico y protección split-brain ante el aislamiento de red](/images/es/cluster-power-outage-network-isolation.svg "w:512")
 

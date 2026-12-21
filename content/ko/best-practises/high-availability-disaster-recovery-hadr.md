@@ -7,11 +7,31 @@ lang: "ko"
 topics: "HA를 위한 동기식 SafeKit 복제와 DR을 위한 비동기식 백업 복제, 목차, 동기식 HADR: 고속 네트워크(LAN/VLAN)를 통한 제로 데이터 손실, 비동기 HADR: 느린 네트워크(WAN)를 통한 재해 복구, HADR과 백업을 결합하여 완벽한 시스템 복원력을 확보하는 방법, HADR 아키텍처 비교: 고속 네트워크 vs. 저속 네트워크, 동영상 가이드: SafeKit을 사용하여 HADR을 구현하는 방법"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/ko/safekit-backup-3-nodes-5-1024.svg"
+image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
+display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
+image_alt: "주 사이트의 동기 복제를 사용하는 SafeKit 고가용성과 원격 재해 복구 사이트로의 비동기 백업 결합"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit을 활용한 고가용성 및 재해 복구 {#high-availability-and-disaster-recovery-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Windows 및 Linux에서 SafeKit 고가용성(동기 복제, RPO 0)과 원격지 재해 복구용 비동기 백업을 결합하세요.
+
+</div>
+
+![주 사이트의 동기 복제를 사용하는 SafeKit 고가용성과 원격 재해 복구 사이트로의 비동기 백업 결합](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+
+</div>
 
 ![고가용성(SafeKit)과 백업이 상호 보완적인 이유를 보여주는 기술 다이어그램: SafeKit의 동기 복제를 통해 하드웨어/소프트웨어 장애 조치를 처리하는 반면, 비동기 백업은 랜섬웨어 및 논리적 오류로부터 보호합니다.](/images/ko/safekit-backup-3-nodes-5-1024.svg "w:512")
 

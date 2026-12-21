@@ -7,11 +7,31 @@ lang: "it"
 topics: "1. Principi chiave, 2. Prerequisito: configurazione dell’IP virtuale (VIP), 3. Test 1 – IP virtuale (VIP) gestito dal server primario, 4. Test 2 – Failover manuale (arresto del primario), 5. Test 3 – Verifica del reindirizzamento MAC con arp -a, 6. Test 4 – Controllo end-to-end con Wireshark (Windows) o tcpdump (Linux), 7. Da quali postazioni eseguire i test, 8. Riepilogo dei risultati attesi, 9. Risoluzione dei problemi"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 12 expressions"
-image: "/images/en/appli-20.png"
+image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
+display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
+image_alt: "Test dell’indirizzo IP virtuale di un cluster mirror SafeKit dal portatile di un amministratore"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Test dell’indirizzo IP virtuale di un cluster mirror SafeKit {#testing-the-virtual-ip-address-of-a-safekit-mirror-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Come testare l’IP virtuale di un cluster mirror SafeKit: disponibilità, failover, reindirizzamento GARP, verifica delle tabelle ARP e acquisizione dei pacchetti.
+
+</div>
+
+![Test dell’indirizzo IP virtuale di un cluster mirror SafeKit dal portatile di un amministratore](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+
+</div>
 
 Questa guida descrive come verificare che l’indirizzo IP virtuale (VIP) di uno cluster mirror SafeKit (modulo mirror) funzioni correttamente nella rete: l’IP virtuale (VIP) è detenuto dal server primario e viene reindirizzato al nuovo server primario dopo un failover.
 

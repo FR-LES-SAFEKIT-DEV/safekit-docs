@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Shared-nothing-architectuur versus architectuur met gedeelde schijf voor high-availability-clusters, Shared-nothing-architectuur versus architectuur met gedeelde schijf: voor- en nadelen"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/nl/shared-nothing-vs-shared-disk-architecture.svg"
+image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
+display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
+image_alt: "Shared-nothingarchitectuur met gerepliceerde lokale schijven tegenover shared-diskarchitectuur met één schijfarray"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Shared-nothing- versus shared-disk-architectuur {#shared-nothing-vs-shared-disk-architecture}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Shared-nothing- vs. shared-disk-architectuur voor hoge beschikbaarheid: hoe SafeKit data tussen servers repliceert om SAN-kosten te vermijden en failover te vereenvoudigen.
+
+</div>
+
+![Shared-nothingarchitectuur met gerepliceerde lokale schijven tegenover shared-diskarchitectuur met één schijfarray](/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp)
+
+</div>
 
 ![SafeKit-shared-nothing-architectuur met gerepliceerde lokale opslag vergeleken met een shared-diskcluster](/images/nl/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 

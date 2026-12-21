@@ -7,11 +7,31 @@ lang: "es"
 topics: "Almacenamiento compartido SAN o NAS: ¿cuál es más sencillo para un clúster de conmutación por error?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 51 expressions"
-image: "/images/es/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "Almacenamiento compartido SAN con Fibre Channel frente a almacenamiento compartido NAS para un clúster de conmutación por error"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SAN vs. NAS para un clúster de failover {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Almacenamiento compartido SAN frente a NAS para clústeres de conmutación por error: límites, costes y riesgos, y por qué la replicación SafeKit lo hace innecesario.
+
+</div>
+
+![Almacenamiento compartido SAN con Fibre Channel frente a almacenamiento compartido NAS para un clúster de conmutación por error](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![Almacenamiento compartido SAN y NAS frente a la replicación SafeKit en un clúster de failover](/images/es/san-vs-nas-failover-cluster.svg "w:728")
 

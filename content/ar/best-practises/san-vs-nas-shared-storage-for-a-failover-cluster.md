@@ -7,11 +7,31 @@ lang: "ar"
 topics: "التخزين المشترك من نوع SAN أو NAS: أيهما أبسط لمجموعة تجاوز الفشل؟"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 44 expressions"
-image: "/images/ar/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "تخزين SAN مشترك باستخدام Fibre Channel مقارنة بتخزين NAS مشترك لعنقود تبديل عند الفشل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SAN مقابل NAS لمجموعة تجاوز الفشل {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+التخزين المشترك SAN مقابل NAS لمجموعات تجاوز الفشل: الحدود والتكاليف والمخاطر، ولماذا يلغي النسخ في SafeKit الحاجة إلى التخزين المشترك.
+
+</div>
+
+![تخزين SAN مشترك باستخدام Fibre Channel مقارنة بتخزين NAS مشترك لعنقود تبديل عند الفشل](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![مقارنة تخزين SAN وNAS المشترك مع النسخ المتطابق لـ SafeKit في عنقود تجاوز الفشل](/images/ar/san-vs-nas-failover-cluster.svg "w:728")
 

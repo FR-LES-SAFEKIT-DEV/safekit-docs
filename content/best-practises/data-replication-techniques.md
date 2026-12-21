@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
-image: "/images/en/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "Data replication techniques for high availability at database level, file level and disk level"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Data replication techniques for high availability {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Data replication techniques compared at database, disk and file level, and how SafeKit provides synchronous replication and failover without shared storage.
+
+</div>
+
+![Data replication techniques for high availability at database level, file level and disk level](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![Data replication techniques at database, disk and file level with SafeKit](/images/en/data-replication-techniques.svg "w:728")
 

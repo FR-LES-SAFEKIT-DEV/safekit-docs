@@ -7,11 +7,31 @@ lang: "ko"
 topics: "1. 주요 원칙, 2. 사전 요구 사항: 가상 IP(VIP) 구성, 3. 테스트 1 – 기본 서버 가 보유한 가상 IP(VIP), 4. 테스트 2 – 수동 장애 조치(기본 서버 중지), 5. 테스트 3 – arp -a 사용하여 MAC 재라우팅 확인, 6. 테스트 4 – Wireshark(Windows) 또는 tcpdump(Linux)를 사용한 엔드투엔드 확인, 7. 테스트할 워크스테이션, 8. 예상 결과 요약, 9. 문제 해결"
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
-image: "/images/en/appli-20.png"
+image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
+display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
+image_alt: "관리자 노트북에서 SafeKit 미러 클러스터의 가상 IP 주소 테스트"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit mirror 클러스터의 가상 IP 주소 테스트 {#testing-the-virtual-ip-address-of-a-safekit-mirror-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit mirror 클러스터의 가상 IP 테스트 방법: 가용성, 장애 조치, GARP 재라우팅, ARP 테이블 확인, 패킷 캡처.
+
+</div>
+
+![관리자 노트북에서 SafeKit 미러 클러스터의 가상 IP 주소 테스트](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+
+</div>
 
 이 가이드는 SafeKit mirror 클러스터 (mirror 모듈)의 가상 IP 주소(VIP)가 네트워크에서 올바르게 작동하는지 확인하는 방법을 설명합니다. 가상 IP(VIP)는 기본 서버 에서 보유하며, 장애 조치 후 새 기본 서버 로 다시 라우팅됩니다.
 

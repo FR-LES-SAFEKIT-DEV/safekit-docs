@@ -7,11 +7,31 @@ lang: "it"
 topics: "Come implementare server ridondanti attivi/passivi con replica in tempo reale e failover?, Come implementare server ridondanti attivi/attivi con bilanciamento del carico di rete e failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 41 expressions"
-image: "/images/it/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "Due server ridondanti protetti dal software SafeKit con replica in tempo reale e failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Come creare server ridondanti solo via software {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Come realizzare server ridondanti solo via software: SafeKit offre replica in tempo reale e failover automatico su Windows e Linux, senza disco condiviso.
+
+</div>
+
+![Due server ridondanti protetti dal software SafeKit con replica in tempo reale e failover](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Server ridondanti con SafeKit su Windows e Linux: replica e failover attivo/passivo oppure bilanciamento delle sessioni TCP attivo/attivo](/images/it/redundant-servers-with-software-only.svg "w:728")
 

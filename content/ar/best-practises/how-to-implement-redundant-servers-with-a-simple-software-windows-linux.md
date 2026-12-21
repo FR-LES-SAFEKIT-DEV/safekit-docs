@@ -7,11 +7,31 @@ lang: "ar"
 topics: "كيفية تطبيق خوادم احتياطية نشطة/خاملة مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل؟, كيفية تطبيق خوادم احتياطية نشطة/نشطة مع موازنة تحميل الشبكة وتجاوز الفشل؟"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 44 expressions"
-image: "/images/ar/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "خادمان متكرران يحميهما برنامج SafeKit مع النسخ المتماثل في الوقت الحقيقي والتبديل عند الفشل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # كيفية إعداد خوادم مكررة ببرنامج فقط {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيفية تنفيذ خوادم مكررة بالبرمجيات فقط: يوفر SafeKit النسخ في الوقت الفعلي وتجاوز الفشل التلقائي على Windows و Linux، دون قرص مشترك.
+
+</div>
+
+![خادمان متكرران يحميهما برنامج SafeKit مع النسخ المتماثل في الوقت الحقيقي والتبديل عند الفشل](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![خوادم مكررة مع SafeKit على Windows وLinux: النسخ وتجاوز الفشل بنمط نشط واحتياطي، أو موازنة حمل جلسات TCP بنمط نشط ونشط](/images/ar/redundant-servers-with-software-only.svg "w:728")
 

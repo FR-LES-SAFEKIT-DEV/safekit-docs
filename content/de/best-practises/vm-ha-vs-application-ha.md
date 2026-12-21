@@ -7,11 +7,31 @@ lang: "de"
 topics: "Auswahl Ihrer Hochverfügbarkeitsstrategie: VM-HA vs. Anwendungs-HA"
 hashpart: "safekit-ha-redundancy-choices"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 54 expressions"
-image: "/images/de/vm-ha-vs-application-ha.svg"
+image: "/images/en/safekit-vm-ha-vs-application-ha.jpg"
+display_image: "/images/en/safekit-vm-ha-vs-application-ha.webp"
+image_alt: "Hochverfügbarkeit auf VM-Ebene mit Replikation ganzer virtueller Maschinen im Vergleich zur Anwendungsebene mit Replikation von Anwendungsdaten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # VM-HA vs. Anwendungs-HA {#vm-ha-vs-application-ha}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+VM-HA vs. Anwendungs-HA: SafeKit bietet beides, mit Echtzeit-Replikation und Failover ohne gemeinsame Festplatte. Vergleichen Sie beide, um den richtigen Ansatz zu wählen.
+
+</div>
+
+![Hochverfügbarkeit auf VM-Ebene mit Replikation ganzer virtueller Maschinen im Vergleich zur Anwendungsebene mit Replikation von Anwendungsdaten](/images/en/safekit-vm-ha-vs-application-ha.webp)
+
+</div>
 
 ![SafeKit-VM-Hochverfügbarkeit im Vergleich zur Anwendungs-Hochverfügbarkeit: replizierte Daten und Wiederherstellungsumfang](/images/de/vm-ha-vs-application-ha.svg "w:728")
 

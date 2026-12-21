@@ -7,11 +7,31 @@ lang: "ar"
 topics: "ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, ما هي السيناريوهات المختلفة في حالة انقطاع التيار الكهربائي في مجموعة؟"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 44 expressions"
-image: "/images/ar/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "انقطاع الكهرباء في غرفة خوادم وانقطاع اتصال الشبكة بين خادمي عنقود، بينما يواصل الخادم الثاني العمل"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # انقطاع الكهرباء وعزل الشبكة في مجموعة {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيف تتعامل مجموعة التوفر العالي مع انقطاع الكهرباء وعزل الشبكة: يحمي مدقق split-brain وإعادة المزامنة التلقائية في SafeKit بياناتك.
+
+</div>
+
+![انقطاع الكهرباء في غرفة خوادم وانقطاع اتصال الشبكة بين خادمي عنقود، بينما يواصل الخادم الثاني العمل](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![عنقود SafeKit: تجاوز الفشل بعد انقطاع الكهرباء والحماية من split-brain عند عزل الشبكة](/images/ar/cluster-power-outage-network-isolation.svg "w:512")
 

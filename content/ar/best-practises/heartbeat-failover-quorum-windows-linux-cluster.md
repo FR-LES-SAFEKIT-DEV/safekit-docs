@@ -7,11 +7,31 @@ lang: "ar"
 topics: "ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, كيف تعمل نبضات heartbeat والتحويل التلقائي (failover) في مجموعة حواسيب تعمل بنظام Windows أو Linux؟, Split-brain والنصاب (quorum) مع الخوادم في غرفتي حاسوب منفصلتين, نظام نصاب بسيط للمجموعات باستخدام أداة SafeKit مدقق split-brain"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 44 expressions"
-image: "/images/ar/heartbeat-failover-quorum-cluster.svg"
+image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.jpg"
+display_image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp"
+image_alt: "خادما عنقود مرتبطان بوصلات heartbeat إحداها منقطعة، مع عقدة شاهد توفر النصاب لتجنب split brain"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # نبضة heartbeat وتجاوز الفشل والنصاب في مجموعة {#heartbeat-failover-and-quorum-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيف تعمل نبضة heartbeat وتجاوز الفشل والنصاب في مجموعات Windows و Linux، وكيف يتجنب SafeKit حالة split-brain دون قرص نصاب أو خادم ثالث.
+
+</div>
+
+![خادما عنقود مرتبطان بوصلات heartbeat إحداها منقطعة، مع عقدة شاهد توفر النصاب لتجنب split brain](/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp)
+
+</div>
 
 ![عنقود SafeKit: نبضات المراقبة وتجاوز الفشل والحماية من split-brain](/images/ar/heartbeat-failover-quorum-cluster.svg "w:512")
 

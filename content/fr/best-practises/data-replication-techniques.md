@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Techniques de réplication de données au niveau de la base de données du disque ou du fichier ?, Tableaux comparatifs des techniques de réplication de données"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 59 expressions"
-image: "/images/fr/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "Techniques de réplication des données pour la haute disponibilité aux niveaux de la base de données, des fichiers et des disques"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Techniques de réplication des données pour la HA {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Techniques de réplication comparées au niveau base de données, disque et fichier, et comment SafeKit assure réplication synchrone et basculement sans stockage partagé.
+
+</div>
+
+![Techniques de réplication des données pour la haute disponibilité aux niveaux de la base de données, des fichiers et des disques](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![Réplication des données au niveau base de données, disque et fichier avec SafeKit](/images/fr/data-replication-techniques.svg "w:728")
 

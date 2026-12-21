@@ -7,11 +7,31 @@ lang: "pt-pt"
 topics: "Arquitetura sem partilha vs. arquitetura de disco partilhado para clusters de alta disponibilidade, Arquitetura sem partilha vs. arquitetura de disco partilhado: Prós e Contras"
 hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
-image: "/images/pt-pt/shared-nothing-vs-shared-disk-architecture.svg"
+image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
+display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
+image_alt: "Arquitetura sem partilha com discos locais replicados versus arquitetura de disco partilhado com uma única matriz de discos"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Arquitetura sem partilha vs. disco partilhado {#shared-nothing-vs-shared-disk-architecture}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Arquitetura sem partilha vs disco partilhado para alta disponibilidade: como o SafeKit replica dados entre servidores para evitar custos de SAN e simplificar o failover.
+
+</div>
+
+![Arquitetura sem partilha com discos locais replicados versus arquitetura de disco partilhado com uma única matriz de discos](/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp)
+
+</div>
 
 ![Arquitetura SafeKit sem partilha com armazenamento local replicado em comparação com um cluster de disco partilhado](/images/pt-pt/shared-nothing-vs-shared-disk-architecture.svg "w:728")
 

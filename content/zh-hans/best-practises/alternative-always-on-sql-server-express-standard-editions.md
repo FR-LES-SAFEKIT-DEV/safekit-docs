@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "Express 和 Standard 版本 SQL Server Always On 的替代方案, 适用于 Microsoft SQL Server 的 SafeKit mirror 集群如何工作？, 视频指南：为 SQL Server 配置 SafeKit HA mirror 集群"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 51 expressions"
-image: "/images/zh-hans/sql-server-always-on-safekit-alternative.svg"
+image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
+display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
+image_alt: "使用 SafeKit 简单替代 SQL Server Always On：两台数据库服务器通过实时复制和自动故障转移提供保护"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard 的 Always On 替代方案 {#always-on-alternative-for-sql-server-standard}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SQL Server Express 和 Standard 版的 Always On 替代方案：SafeKit 同步复制和故障转移，无需 SAN 或 AD。
+
+</div>
+
+![使用 SafeKit 简单替代 SQL Server Always On：两台数据库服务器通过实时复制和自动故障转移提供保护](/images/en/safekit-alternative-always-on-sql-server-express-standard.webp)
+
+</div>
 
 ![SafeKit通过同步复制、虚拟IP和自动故障转移为SQL Server Express和Standard提供高可用性](/images/zh-hans/sql-server-always-on-safekit-alternative.svg "w:728")
 

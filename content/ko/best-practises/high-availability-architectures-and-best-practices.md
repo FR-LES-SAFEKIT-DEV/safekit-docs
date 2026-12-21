@@ -7,11 +7,31 @@ lang: "ko"
 topics: "고가용성 아키텍처와 모범 사례는 무엇인가요?, 고가용성 아키텍처 및 모범 사례에 대한 비교표"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/images/ko/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "고가용성 아키텍처와 소프트웨어 클러스터링 모범 사례: 복제된 두 서버 클러스터를 위한 점검 목록"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 고가용성 아키텍처 및 모범 사례 {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+애플리케이션 클러스터링을 위한 고가용성 아키텍처와 모범 사례: mirror 및 farm 클러스터, 복제와 장애 조치를 SafeKit 예시로 설명합니다.
+
+</div>
+
+![고가용성 아키텍처와 소프트웨어 클러스터링 모범 사례: 복제된 두 서버 클러스터를 위한 점검 목록](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![복제, 장애 조치 및 부하 분산을 제공하는 SafeKit mirror 및 farm 고가용성 아키텍처](/images/ko/high-availability-architectures-and-best-practices.svg "w:728")
 

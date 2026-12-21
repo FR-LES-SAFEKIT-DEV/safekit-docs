@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "How to implement active/passive redundant servers with real-time replication and failover?, How to implement active/active redundant servers with network load balancing and failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
-image: "/images/en/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "Two redundant servers protected by SafeKit software with real-time replication and failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # How to set up redundant servers with software only {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+How to implement redundant servers with software only: SafeKit provides real-time replication and automatic failover on Windows and Linux, with no shared disk.
+
+</div>
+
+![Two redundant servers protected by SafeKit software with real-time replication and failover](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Redundant servers with SafeKit on Windows and Linux: active/passive replication and failover, or active/active TCP session load balancing](/images/en/redundant-servers-with-software-only.svg "w:728")
 

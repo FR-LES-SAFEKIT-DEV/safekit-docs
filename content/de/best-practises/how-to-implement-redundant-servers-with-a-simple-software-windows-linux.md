@@ -7,11 +7,31 @@ lang: "de"
 topics: "Wie implementiert man aktive/passive redundante Server mit Echtzeit-Replikation und Failover?, Wie implementiert man aktive/aktive redundante Server mit Netzwerk-Lastausgleich und Failover?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 54 expressions"
-image: "/images/de/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "Zwei redundante Server, geschützt durch SafeKit mit Echtzeitreplikation und Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Redundante Server allein per Software einrichten {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Redundante Server nur mit Software umsetzen: SafeKit bietet Echtzeit-Replikation und automatisches Failover unter Windows und Linux, ohne gemeinsame Festplatte.
+
+</div>
+
+![Zwei redundante Server, geschützt durch SafeKit mit Echtzeitreplikation und Failover](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Redundante Server mit SafeKit unter Windows und Linux: Aktiv/Passiv-Replikation und Failover oder Aktiv/Aktiv-Lastverteilung von TCP-Sitzungen](/images/de/redundant-servers-with-software-only.svg "w:728")
 

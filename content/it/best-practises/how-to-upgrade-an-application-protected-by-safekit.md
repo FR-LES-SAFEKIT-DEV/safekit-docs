@@ -7,11 +7,31 @@ lang: "it"
 topics: "Aggiornamento di un’applicazione ad alta disponibilità protetta da SafeKit, Elevata disponibilità a livello di VM, Alta disponibilità a livello di applicazione, Scegliere la giusta strategia di aggiornamento, Conclusione"
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 41 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
+display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
+image_alt: "Aggiornamento di un’applicazione in un cluster SafeKit: un server viene aggiornato mentre l’altro continua a servire gli utenti"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Come aggiornare un’applicazione protetta da SafeKit {#how-to-upgrade-an-application-protected-by-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Come aggiornare un’applicazione protetta da SafeKit: aggiornamenti minori e maggiori, rolling upgrade, opzioni di rollback e approccio HA delle VM.
+
+</div>
+
+![Aggiornamento di un’applicazione in un cluster SafeKit: un server viene aggiornato mentre l’altro continua a servire gli utenti](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+
+</div>
 
 ## Aggiornamento di un’applicazione ad alta disponibilità protetta da SafeKit {#upgrading-a-high-availability-application-protected-by-safekit}
 

@@ -7,11 +7,31 @@ lang: "nl"
 topics: "1. Kernprincipes, 2. Vereiste: het SafeKit-mozaïek, 3. Test 1 – Verdeling van verbindingen, 4. Test 2 – Wijziging van de verzendserver, 5. Test 3 – GARP omleiding controleren met arp -a, 6. Test 4 – End-to-end-controle met Wireshark (Windows) of tcpdump (Linux), 7. Vanaf welke werkstations testen?, 8. Samenvatting van de verwachte resultaten, 9. Probleemoplossing, Demonstratie van de SafeKit farm"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 16 expressions"
-image: "/images/en/appli-19-2024.png"
+image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
+display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
+image_alt: "Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster dat verzoeken over drie servers verdeelt"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Het virtuele IP-adres van een SafeKit farm-cluster testen {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Het virtuele IP-adres voor loadbalancing van een SafeKit farm-cluster testen: verkeersverdeling tussen nodes, failover, GARP-omleiding en netwerkcontroles.
+
+</div>
+
+![Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster dat verzoeken over drie servers verdeelt](/images/en/safekit-test-load-balancing-vip-farm.webp)
+
+</div>
 
 Deze handleiding beschrijft hoe u kunt controleren of een SafeKit <span class="notranslate farm-term" translate="no">Farm</span> (<span class="notranslate farm-term" translate="no">Farm</span> module, taakverdeling op een virtueel IP-adres) correct werkt in uw netwerk: distributie van verbindingen over de knooppunten en omleiding van het virtuele IP (VIP) wanneer het dispatching-knooppunt stopt.
 

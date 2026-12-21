@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Bonnes pratiques de clustering SafeKit : architecture HA réplication et redondance, Architecture et modèles de conception, Haute disponibilité et reprise après sinistre, Stratégies de réplication, Clustering et basculement, Stockage et infrastructure, Mise en œuvre et migration"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 59 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "Bonnes pratiques de haute disponibilité avec SafeKit : cluster à deux serveurs avec réplication en temps réel, entouré d’icônes de sécurité, de configuration et de temps de reprise"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Bonnes pratiques de haute disponibilité {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Bonnes pratiques de haute disponibilité : architectures HA, réplication synchrone et asynchrone, basculement d’IP virtuelle, quorum, RPO et RTO, expliqués avec SafeKit.
+
+</div>
+
+![Bonnes pratiques de haute disponibilité avec SafeKit : cluster à deux serveurs avec réplication en temps réel, entouré d’icônes de sécurité, de configuration et de temps de reprise](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## Bonnes pratiques de clustering SafeKit : architecture HA, réplication et redondance {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Stockage partagé SAN ou NAS : lequel est le plus simple pour un cluster de basculement ?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 59 expressions"
-image: "/images/fr/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "Stockage partagé SAN avec Fibre Channel comparé au stockage partagé NAS pour un cluster de basculement"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SAN ou NAS pour un cluster de basculement {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Stockage partagé SAN vs NAS pour les clusters de basculement : limites, coûts et risques, et pourquoi la réplication SafeKit supprime le besoin de stockage partagé.
+
+</div>
+
+![Stockage partagé SAN avec Fibre Channel comparé au stockage partagé NAS pour un cluster de basculement](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![Comparaison des stockages partagés SAN et NAS avec la réplication SafeKit dans un cluster de basculement](/images/fr/san-vs-nas-failover-cluster.svg "w:728")
 

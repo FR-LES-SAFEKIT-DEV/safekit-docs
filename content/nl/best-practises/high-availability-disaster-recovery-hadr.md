@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Synchrone SafeKit replicatie voor HA versus asynchrone back-upreplicatie voor DR, Inhoudsopgave, Synchrone HADR: nul gegevensverlies via snelle netwerken (LAN/VLAN), Asynchrone HADR: herstel na noodgevallen via trage netwerken (WAN), HADR en back-up combineren voor totale systeemveerkracht, Vergelijking van HADR-architecturen: snelle versus trage netwerken, Videogids: HADR implementeren met SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
-image: "/images/nl/safekit-backup-3-nodes-5-1024.svg"
+image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
+display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
+image_alt: "SafeKit-hoge beschikbaarheid met synchrone replicatie op de hoofdlocatie, gecombineerd met asynchrone back-up naar een externe noodherstelsite"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Hoge beschikbaarheid en noodherstel met SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Combineer hoge beschikbaarheid van SafeKit (synchrone replicatie, RPO 0) met asynchrone back-ups voor disaster recovery op een externe locatie, op Windows en Linux.
+
+</div>
+
+![SafeKit-hoge beschikbaarheid met synchrone replicatie op de hoofdlocatie, gecombineerd met asynchrone back-up naar een externe noodherstelsite](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+
+</div>
 
 ![Een technisch diagram dat laat zien waarom hoge beschikbaarheid (SafeKit) en back-ups elkaar aanvullen: SafeKit beheert hardware-/software-failover via synchrone replicatie, terwijl asynchrone back-up beschermt tegen ransomware en logische fouten.](/images/nl/safekit-backup-3-nodes-5-1024.svg "w:512")
 

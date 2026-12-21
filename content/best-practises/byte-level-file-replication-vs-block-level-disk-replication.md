@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
-image: "/images/en/file-replication-vs-disk-replication.svg"
+image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.jpg"
+display_image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp"
+image_alt: "Byte-level file replication versus block-level disk replication in a high availability cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # File replication vs. disk replication for HA {#file-replication-vs-disk-replication-for-ha}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Byte-level file replication vs block-level disk replication: how SafeKit replicates only changed data in files for zero data loss and fast failover.
+
+</div>
+
+![Byte-level file replication versus block-level disk replication in a high availability cluster](/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp)
+
+</div>
 
 ![Byte-level file replication with SafeKit compared with block-level disk replication](/images/en/file-replication-vs-disk-replication.svg "w:728")
 

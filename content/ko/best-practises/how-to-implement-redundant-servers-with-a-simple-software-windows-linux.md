@@ -7,11 +7,31 @@ lang: "ko"
 topics: "실시간 복제 및 장애 조치를 통해 능동/수동 이중화 서버를 구현하는 방법은 무엇입니까?, 네트워크 부하 분산 및 장애 조치를 통해 액티브/액티브 이중화 서버를 구현하는 방법은 무엇입니까?"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 52 expressions"
-image: "/images/ko/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "실시간 복제와 장애 조치를 제공하는 SafeKit 소프트웨어로 보호되는 두 대의 이중화 서버"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 소프트웨어만으로 이중화 서버 구축하기 {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+소프트웨어만으로 이중화 서버를 구현하는 방법: SafeKit은 공유 디스크 없이 Windows 및 Linux에서 실시간 복제와 자동 장애 조치를 제공합니다.
+
+</div>
+
+![실시간 복제와 장애 조치를 제공하는 SafeKit 소프트웨어로 보호되는 두 대의 이중화 서버](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![Windows 및 Linux용 SafeKit 이중화 서버: 활성/대기 복제와 장애 조치 또는 활성/활성 TCP 세션 부하 분산](/images/ko/redundant-servers-with-software-only.svg "w:728")
 

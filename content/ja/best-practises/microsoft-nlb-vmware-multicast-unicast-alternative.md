@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "ja"
 topics: "Microsoft NLB のマルチキャストモード, Microsoft NLB の IGMP マルチキャスト, Microsoft NLB のユニキャストモード, SafeKit による代替, Windows 向け SafeKit farm クラスターはどのように動作しますか？"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/ja/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "ネットワークスイッチにトラフィックを氾濫させる Microsoft NLB と、3 台のサーバーに適切に分散する SafeKit ファームクラスターの比較"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB の負荷分散と SafeKit による代替 {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Microsoft NLB の負荷分散にはスイッチやルーターの特別な設定が必要な場合があります。SafeKit は同じレイヤー 2 ネットワークと IP サブネット内であれば特別な設定は不要です。
+
+</div>
+
+![ネットワークスイッチにトラフィックを氾濫させる Microsoft NLB と、3 台のサーバーに適切に分散する SafeKit ファームクラスターの比較](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Microsoft NLB のネットワーク設定要件と、同じレイヤー 2 ネットワークで動作する SafeKit の負荷分散の比較](/images/ja/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "1. Key principles, 2. Prerequisite: the SafeKit mosaic, 3. Test 1 – Distribution of connections, 4. Test 2 – Change of dispatching server, 5. Test 3 – Checking GARP rerouting with arp -a, 6. Test 4 – End-to-end check with Wireshark (Windows) or tcpdump (Linux), 7. Which workstations to test from, 8. Summary of expected results, 9. Troubleshooting, Demonstration of the SafeKit farm solution"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
-image: "/images/en/appli-19-2024.png"
+image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
+display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
+image_alt: "Testing the load balancing virtual IP address of a SafeKit farm cluster spreading requests across three servers"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Testing the virtual IP address of a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+How to test the load balancing virtual IP of a SafeKit farm cluster: traffic distribution between nodes, failover, GARP rerouting and network checks.
+
+</div>
+
+![Testing the load balancing virtual IP address of a SafeKit farm cluster spreading requests across three servers](/images/en/safekit-test-load-balancing-vip-farm.webp)
+
+</div>
 
 This guide describes how to check that a SafeKit <span class="notranslate farm-term" translate="no">Farm</span> (<span class="notranslate farm-term" translate="no">Farm</span> module, load balancing on a virtual IP address) works correctly in your network: distribution of connections across the nodes, and rerouting of the Virtual IP (VIP) when the dispatching node stops.
 

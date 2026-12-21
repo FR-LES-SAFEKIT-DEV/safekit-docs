@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "zh-hans"
 topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB 单播模式, SafeKit 替代方案, 适用于 Windows 的 SafeKit farm 集群如何工作？"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/zh-hans/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "Microsoft NLB 向网络交换机泛洪，与 SafeKit 农场集群将流量有序分配到三台服务器的比较"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB 负载均衡与 SafeKit 替代方案 {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKit 在同一二层网络和 IP 子网内无需此类配置。
+
+</div>
+
+![Microsoft NLB 向网络交换机泛洪，与 SafeKit 农场集群将流量有序分配到三台服务器的比较](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Microsoft NLB 网络配置要求与同一二层网络内的 SafeKit 负载均衡对比](/images/zh-hans/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

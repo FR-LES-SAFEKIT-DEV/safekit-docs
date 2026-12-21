@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Qual é a diferença entre o clustering de software e o clustering de hardware?, Clustering de software vs. clustering de hardware: prós e contras"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/images/pt-br/software-clustering-vs-hardware-clustering.svg"
+image: "/images/en/safekit-clustering-software-vs-hardware-clustering.jpg"
+display_image: "/images/en/safekit-clustering-software-vs-hardware-clustering.webp"
+image_alt: "Clustering por software com dois servidores padrão e replicação versus clustering por hardware com matriz de discos compartilhada e switch Fibre Channel"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Clustering de software vs. clustering de hardware {#software-clustering-vs-hardware-clustering}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clustering de software vs clustering de hardware: por que o SafeKit garante alta disponibilidade em servidores padrão sem SAN, appliance de balanceamento ou especialista HA.
+
+</div>
+
+![Clustering por software com dois servidores padrão e replicação versus clustering por hardware com matriz de discos compartilhada e switch Fibre Channel](/images/en/safekit-clustering-software-vs-hardware-clustering.webp)
+
+</div>
 
 ![Clustering de software SafeKit comparado com clustering de hardware e balanceamento de carga por hardware](/images/pt-br/software-clustering-vs-hardware-clustering.svg "w:728")
 

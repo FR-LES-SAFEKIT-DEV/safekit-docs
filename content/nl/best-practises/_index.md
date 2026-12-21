@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Best practices voor SafeKit-clustering: HA-architectuur replicatie en redundantie, Architectuur en ontwerppatronen, Hoge beschikbaarheid en herstel na noodgevallen, Replicatiestrategieën, Clustering en failover, Opslag en infrastructuur, Implementatie en migratie"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "Best practices voor hoge beschikbaarheid met SafeKit: cluster met twee servers en realtime replicatie, omgeven door pictogrammen voor beveiliging, configuratie en hersteltijd"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Best practices voor hoge beschikbaarheid {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Best practices voor hoge beschikbaarheid: HA-architecturen, synchrone en asynchrone replicatie, failover van virtuele IP-adressen, quorum, RPO en RTO, uitgelegd met SafeKit.
+
+</div>
+
+![Best practices voor hoge beschikbaarheid met SafeKit: cluster met twee servers en realtime replicatie, omgeven door pictogrammen voor beveiliging, configuratie en hersteltijd](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## Best practices voor SafeKit-clustering: HA-architectuur, replicatie en redundantie {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

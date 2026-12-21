@@ -7,11 +7,31 @@ lang: "ko"
 topics: "SAN 또는 NAS 공유 스토리지: 장애 조치 클러스터에 더 간단한 것은 무엇일까요?"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 52 expressions"
-image: "/images/ko/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "장애 조치 클러스터를 위한 Fibre Channel 기반 SAN 공유 스토리지와 NAS 공유 스토리지 비교"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 장애 조치 클러스터용 SAN vs. NAS {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+장애 조치 클러스터용 SAN과 NAS 공유 스토리지 비교: 한계, 비용, 위험, 그리고 SafeKit 복제로 공유 스토리지가 필요 없는 이유.
+
+</div>
+
+![장애 조치 클러스터를 위한 Fibre Channel 기반 SAN 공유 스토리지와 NAS 공유 스토리지 비교](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![장애 조치 클러스터에서 SAN 및 NAS 공유 스토리지와 SafeKit 복제 비교](/images/ko/san-vs-nas-failover-cluster.svg "w:728")
 

@@ -7,11 +7,31 @@ lang: "ar"
 topics: "1. المبادئ الأساسية, 2. المتطلب السابق: فسيفساء SafeKit (mosaic), 3. الاختبار الأول – توزيع الاتصالات, 4. الاختبار الثاني – تغيير خادم الإرسال, 5. الاختبار 3 – التحقق من إعادة توجيه GARP باستخدام arp -a, 6. الاختبار 4 – فحص شامل باستخدام Wireshark (نظام التشغيل Windows) أو tcpdump (نظام التشغيل Linux), 7. محطات العمل التي سيتم الاختبار منها, 8. ملخص النتائج المتوقعة, 9. استكشاف الأخطاء وإصلاحها, عرض حل SafeKit farm"
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.16 | Translation LLM | 16 expressions"
-image: "/images/en/appli-19-2024.png"
+image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
+display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
+image_alt: "اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm يوزع الطلبات على ثلاثة خوادم"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # اختبار عنوان IP الافتراضي لمجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span> {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+كيفية اختبار عنوان IP الافتراضي لموازنة الأحمال في مجموعة SafeKit farm: توزيع الحركة بين العقد، وتجاوز الفشل، وإعادة التوجيه عبر GARP، وفحوص الشبكة.
+
+</div>
+
+![اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm يوزع الطلبات على ثلاثة خوادم](/images/en/safekit-test-load-balancing-vip-farm.webp)
+
+</div>
 
 يصف هذا الدليل كيفية التحقق من أن <span class="notranslate farm-term" translate="no">Farm</span> SafeKit (وحدة <span class="notranslate farm-term" translate="no">Farm</span> ، موازنة التحميل على عنوان IP ظاهري) تعمل بشكل صحيح في شبكتك: توزيع الاتصالات عبر العقد، وإعادة توجيه عنوان IP الظاهري (VIP) عند توقف عقدة التوزيع.
 

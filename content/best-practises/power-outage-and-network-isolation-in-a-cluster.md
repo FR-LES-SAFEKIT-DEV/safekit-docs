@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "What are the different scenarios in case of network isolation in a cluster?, What are the different scenarios in case of power outage in a cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
-image: "/images/en/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "Power outage on one server room and broken network link between two cluster servers, the second server keeps running"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Power outages and network isolation in a cluster {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+How a high availability cluster handles power outages and network isolation: SafeKit split-brain checker and automatic resynchronization protect your data.
+
+</div>
+
+![Power outage on one server room and broken network link between two cluster servers, the second server keeps running](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![SafeKit cluster: failover after a power outage and split-brain protection during network isolation](/images/en/cluster-power-outage-network-isolation.svg "w:512")
 

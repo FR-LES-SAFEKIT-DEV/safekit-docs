@@ -7,11 +7,31 @@ lang: "ko"
 topics: "Express 및 Standard 에디션용 Always On SQL Server의 대안, Microsoft SQL Server용 SafeKit mirror 클러스터는 어떻게 작동합니까?, 비디오 가이드: SQL Server용 SafeKit HA mirror 클러스터를 구성"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 50 expressions"
-image: "/images/ko/sql-server-always-on-safekit-alternative.svg"
+image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
+display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
+image_alt: "SafeKit을 이용한 SQL Server Always On의 간단한 대안: 실시간 복제와 자동 장애 조치를 수행하는 두 데이터베이스 서버"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SQL Server Standard용 Always On 대안 {#always-on-alternative-for-sql-server-standard}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Express 및 Standard 에디션을 위한 SQL Server Always On 대안: SafeKit은 SAN이나 Active Directory 없이 동기 복제와 장애 조치를 추가합니다.
+
+</div>
+
+![SafeKit을 이용한 SQL Server Always On의 간단한 대안: 실시간 복제와 자동 장애 조치를 수행하는 두 데이터베이스 서버](/images/en/safekit-alternative-always-on-sql-server-express-standard.webp)
+
+</div>
 
 ![동기식 복제, 가상 IP 및 자동 장애 조치를 통한 SQL Server Express 및 Standard용 SafeKit 고가용성](/images/ko/sql-server-always-on-safekit-alternative.svg "w:728")
 

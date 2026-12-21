@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "集群中网络隔离的不同场景有哪些？, 在 Windows 或 Linux 集群中，心跳和故障转移是如何工作的？, 脑裂和仲裁，服务器位于两个远程机房, 使用 SafeKit 脑裂检测器实现简单的集群仲裁"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/heartbeat-failover-quorum-cluster.svg"
+image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.jpg"
+display_image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp"
+image_alt: "两台集群服务器通过心跳连接，其中一条连接断开，见证节点提供仲裁以避免脑裂"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 集群中的心跳、故障转移与仲裁 {#heartbeat-failover-and-quorum-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Windows 和 Linux 集群中心跳、故障转移和仲裁的工作原理，以及 SafeKit 如何在无仲裁磁盘或第三台服务器的情况下避免脑裂。
+
+</div>
+
+![两台集群服务器通过心跳连接，其中一条连接断开，见证节点提供仲裁以避免脑裂](/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp)
+
+</div>
 
 ![SafeKit 集群：心跳、故障转移与脑裂保护](/images/zh-hans/heartbeat-failover-quorum-cluster.svg "w:512")
 

@@ -7,11 +7,31 @@ lang: "ja"
 topics: "高可用性アーキテクチャとベストプラクティスとは何ですか？, 高可用性アーキテクチャとベストプラクティスに関する比較表"
 hashpart: "what-are-the-high-availability-architectures-and-the-best-practices, comparative-tables-on-high-availability-architectures-and-best-practices"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.23 | Translation LLM | 52 expressions"
-image: "/images/ja/high-availability-architectures-and-best-practices.svg"
+image: "/images/en/safekit-high-availability-architectures-and-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-architectures-and-best-practices.webp"
+image_alt: "高可用性アーキテクチャとソフトウェアクラスタリングのベストプラクティス：レプリケーションを行う 2 台構成クラスターのチェックリスト"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 高可用性アーキテクチャとベストプラクティス {#high-availability-architectures-and-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+アプリケーションクラスタリングの高可用性アーキテクチャとベストプラクティス：mirror・farm クラスター、レプリケーション、フェイルオーバーを SafeKit の例で解説。
+
+</div>
+
+![高可用性アーキテクチャとソフトウェアクラスタリングのベストプラクティス：レプリケーションを行う 2 台構成クラスターのチェックリスト](/images/en/safekit-high-availability-architectures-and-best-practices.webp)
+
+</div>
 
 ![複製、フェイルオーバー、負荷分散を備えたSafeKitのmirrorおよびfarm高可用性アーキテクチャ](/images/ja/high-availability-architectures-and-best-practices.svg "w:728")
 

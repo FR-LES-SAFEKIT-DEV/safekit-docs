@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Quels sont les différents scénarios en cas d’isolement du réseau dans un cluster ?, Quels sont les différents scénarios en cas de panne de courant dans un cluster ?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 59 expressions"
-image: "/images/fr/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "Coupure de courant dans une salle serveurs et liaison réseau rompue entre deux serveurs du cluster ; le second serveur continue de fonctionner"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Pannes de courant et isolement réseau en cluster {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Coupures de courant et isolement réseau dans un cluster de haute disponibilité : le checker split-brain et la resynchronisation automatique SafeKit protègent vos données.
+
+</div>
+
+![Coupure de courant dans une salle serveurs et liaison réseau rompue entre deux serveurs du cluster ; le second serveur continue de fonctionner](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![Cluster SafeKit : basculement après une panne électrique et protection split-brain en cas d’isolement réseau](/images/fr/cluster-power-outage-network-isolation.svg "w:512")
 

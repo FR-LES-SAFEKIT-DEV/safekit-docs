@@ -7,11 +7,31 @@ lang: "ja"
 topics: "ソフトウェアクラスタリングとハードウェアクラスタリングの違いは何ですか？, ソフトウェアクラスタリングとハードウェアクラスタリング：長所と短所"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 52 expressions"
-image: "/images/ja/software-clustering-vs-hardware-clustering.svg"
+image: "/images/en/safekit-clustering-software-vs-hardware-clustering.jpg"
+display_image: "/images/en/safekit-clustering-software-vs-hardware-clustering.webp"
+image_alt: "2 台の標準サーバーとレプリケーションによるソフトウェアクラスタリングと、共有ディスクアレイと Fibre Channel スイッチを使うハードウェアクラスタリングの比較"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # ソフトウェアクラスタリングとハードウェアクラスタリングの比較 {#software-clustering-vs-hardware-clustering}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+ソフトウェアクラスタリングとハードウェアクラスタリングの比較：SafeKit が SAN、ロードバランサー機器、HA 専門家なしで標準サーバーに高可用性を提供する理由。
+
+</div>
+
+![2 台の標準サーバーとレプリケーションによるソフトウェアクラスタリングと、共有ディスクアレイと Fibre Channel スイッチを使うハードウェアクラスタリングの比較](/images/en/safekit-clustering-software-vs-hardware-clustering.webp)
+
+</div>
 
 ![SafeKitのソフトウェアクラスタリングとハードウェアクラスタリングおよびハードウェア負荷分散の比較](/images/ja/software-clustering-vs-hardware-clustering.svg "w:728")
 

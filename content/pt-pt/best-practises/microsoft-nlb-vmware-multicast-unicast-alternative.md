@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "pt-pt"
 topics: "Modo multicast do Microsoft NLB, Multicast do Microsoft NLB com IGMP, Modo unicast do Microsoft NLB, Alternativa com SafeKit, Como funciona o cluster farm SafeKit para Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/pt-pt/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "Microsoft NLB a inundar o comutador de rede versus cluster farm SafeKit a distribuir o tráfego de forma controlada por três servidores"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Balanceamento de carga Microsoft NLB e alternativa SafeKit {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+O balanceamento Microsoft NLB pode exigir ajustes especiais de switches ou routers. O SafeKit dispensa-os na mesma rede de camada 2 e sub-rede IP.
+
+</div>
+
+![Microsoft NLB a inundar o comutador de rede versus cluster farm SafeKit a distribuir o tráfego de forma controlada por três servidores](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Requisitos de configuração de rede do Microsoft NLB comparados com o balanceamento de carga SafeKit na mesma rede de camada 2](/images/pt-pt/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

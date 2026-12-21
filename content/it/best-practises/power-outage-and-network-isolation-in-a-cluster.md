@@ -7,11 +7,31 @@ lang: "it"
 topics: "Quali sono i diversi scenari in caso di isolamento della rete in un cluster?, Quali sono i diversi scenari in caso di interruzione di corrente in un cluster?"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 41 expressions"
-image: "/images/it/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "Interruzione di corrente in una sala server e collegamento di rete interrotto tra due server del cluster; il secondo server continua a funzionare"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Blackout e isolamento di rete in un cluster {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Come un cluster ad alta disponibilità gestisce blackout e isolamento di rete: il checker split-brain e la risincronizzazione automatica di SafeKit proteggono i tuoi dati.
+
+</div>
+
+![Interruzione di corrente in una sala server e collegamento di rete interrotto tra due server del cluster; il secondo server continua a funzionare](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![Cluster SafeKit: failover dopo un blackout e protezione split-brain in caso di isolamento di rete](/images/it/cluster-power-outage-network-isolation.svg "w:512")
 

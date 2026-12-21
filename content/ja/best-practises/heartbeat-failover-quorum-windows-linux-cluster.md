@@ -7,11 +7,31 @@ lang: "ja"
 topics: "クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, Windows または Linux クラスターにおけるハートビートとフェイルオーバーの仕組みを教えてください。, 2 つのリモートコンピュータールームにあるサーバーによるスプリットブレインとクォーラム, SafeKit スプリットブレインチェッカーによるシンプルなクラスタークォーラム"
 hashpart: "isolation, how-heartbeats-and-failover-work-in-a-windows-or-linux-cluster, split-brain-problem-and-quorum-when-servers-are-in-two-remote-computer-rooms, simple-cluster-quorum-with-the-safekit-split-brain-checker"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.19 | Translation LLM | 52 expressions"
-image: "/images/ja/heartbeat-failover-quorum-cluster.svg"
+image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.jpg"
+display_image: "/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp"
+image_alt: "ハートビートで接続された 2 台のクラスターサーバー、一方の接続の断絶、スプリットブレインを防ぐクォーラムを提供する監視ノード"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # クラスターのハートビート、フェイルオーバー、クォーラム {#heartbeat-failover-and-quorum-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Windows と Linux クラスターのハートビート、フェイルオーバー、クォーラム。SafeKit はクォーラムディスクや第 3 サーバーなしでスプリットブレインを回避。
+
+</div>
+
+![ハートビートで接続された 2 台のクラスターサーバー、一方の接続の断絶、スプリットブレインを防ぐクォーラムを提供する監視ノード](/images/en/safekit-heartbeat-failover-quorum-windows-linux-cluster.webp)
+
+</div>
 
 ![SafeKit クラスター：ハートビート、フェイルオーバー、スプリットブレイン保護](/images/ja/heartbeat-failover-quorum-cluster.svg "w:512")
 

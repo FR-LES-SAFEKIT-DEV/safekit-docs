@@ -7,11 +7,31 @@ lang: "ja"
 topics: "クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, クラスターで停電が発生した場合、どのようなシナリオが考えられますか？"
 hashpart: "isolation, what-are-the-different-scenarios-in-case-of-power-outage-in-a-cluster"
 translation: "translate_md 2026-11-20.2 | glossaire 2026-11-20.6 | Translation LLM | 52 expressions"
-image: "/images/ja/cluster-power-outage-network-isolation.svg"
+image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.jpg"
+display_image: "/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp"
+image_alt: "一方のサーバールームの停電と 2 台のクラスターサーバー間のネットワーク切断、稼働を続ける 2 台目のサーバー"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # クラスターにおける停電とネットワーク分離 {#power-outages-and-network-isolation-in-a-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性クラスターでの停電とネットワーク分離への対処：SafeKit のスプリットブレインチェッカーと自動再同期がデータを保護します。
+
+</div>
+
+![一方のサーバールームの停電と 2 台のクラスターサーバー間のネットワーク切断、稼働を続ける 2 台目のサーバー](/images/en/safekit-power-outage-and-network-isolation-in-a-cluster.webp)
+
+</div>
 
 ![SafeKit クラスター：停電後のフェイルオーバーとネットワーク分離時のスプリットブレイン保護](/images/ja/cluster-power-outage-network-isolation.svg "w:512")
 

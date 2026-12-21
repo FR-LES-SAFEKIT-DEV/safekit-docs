@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "nl"
 topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Hoe werkt het SafeKit-farmcluster voor Windows?"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
-image: "/images/nl/microsoft-nlb-load-balancing-safekit-alternative.svg"
+image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
+display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
+image_alt: "Microsoft NLB overspoelt de netwerkswitch tegenover een SafeKit-farmcluster dat verkeer gecontroleerd over drie servers verdeelt"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Microsoft NLB-loadbalancing en het SafeKit-alternatief {#microsoft-nlb-alternative-for-vmware}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Microsoft NLB-loadbalancing kan speciale switch- of routerinstellingen vereisen. SafeKit heeft die niet nodig binnen hetzelfde laag 2-netwerk en IP-subnet.
+
+</div>
+
+![Microsoft NLB overspoelt de netwerkswitch tegenover een SafeKit-farmcluster dat verkeer gecontroleerd over drie servers verdeelt](/images/en/safekit-microsoft-nlb-alternative.webp)
+
+</div>
 
 ![Netwerkconfiguratievereisten van Microsoft NLB vergeleken met SafeKit-loadbalancing binnen hetzelfde laag 2-netwerk](/images/nl/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 

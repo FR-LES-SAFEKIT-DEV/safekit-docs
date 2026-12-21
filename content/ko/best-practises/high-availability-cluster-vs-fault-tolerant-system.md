@@ -7,11 +7,31 @@ lang: "ko"
 topics: "고가용성과 내결함성의 차이점은 무엇인가요?, 고가용성 및 내결함성의 장단점"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
-image: "/images/ko/high-availability-cluster-vs-fault-tolerant-system.svg"
+image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
+display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
+image_alt: "두 서버 간 장애 조치를 수행하는 고가용성 클러스터와 동기화되어 작동하는 장애 허용 시스템 비교"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+HA 클러스터와 내결함성 시스템 비교: 비용, 복구, 소프트웨어 장애 대비 보호를 비교하고 SafeKit이 표준 서버에서 작동하는 방식을 알아보세요.
+
+</div>
+
+![두 서버 간 장애 조치를 수행하는 고가용성 클러스터와 동기화되어 작동하는 장애 허용 시스템 비교](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
+
+</div>
 
 ![SafeKit 고가용성 클러스터와 내결함성 시스템 비교: 애플리케이션 재시작과 하드웨어 장애 시 무중단 전환](/images/ko/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 

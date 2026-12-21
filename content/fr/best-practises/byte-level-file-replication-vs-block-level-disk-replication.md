@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Réplication de fichiers au niveau de l’octet ou réplication de disque au niveau du bloc dans un cluster de haute disponibilité, Avantages et inconvénients de la réplication de fichiers au niveau de l’octet par rapport à la réplication de disque au niveau du bloc"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 59 expressions"
-image: "/images/fr/file-replication-vs-disk-replication.svg"
+image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.jpg"
+display_image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp"
+image_alt: "Réplication de fichiers au niveau de l’octet comparée à la réplication de disques au niveau du bloc dans un cluster haute disponibilité"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Réplication de fichiers ou de disques pour la HA {#file-replication-vs-disk-replication-for-ha}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Réplication de fichiers au niveau octet vs de disque au niveau bloc : SafeKit ne réplique que les données modifiées des fichiers : zéro perte de données et basculement rapide.
+
+</div>
+
+![Réplication de fichiers au niveau de l’octet comparée à la réplication de disques au niveau du bloc dans un cluster haute disponibilité](/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp)
+
+</div>
 
 ![Réplication de fichiers au niveau de l’octet ou réplication de disques au niveau du bloc](/images/fr/file-replication-vs-disk-replication.svg "w:728")
 

@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "SAN 或 NAS 共享存储：哪种更适合故障转移集群？"
 hashpart: "what-is-the-simplest-solution-between-a-san-vs-a-nas-shared-storage-for-a-failover-cluster"
 translation: "translate_md 2026-11-20.3 | glossaire 2026-11-20.10 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/san-vs-nas-failover-cluster.svg"
+image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.jpg"
+display_image: "/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp"
+image_alt: "用于故障转移集群的 Fibre Channel SAN 共享存储与 NAS 共享存储比较"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 故障转移集群：SAN 与 NAS 对比 {#san-vs-nas-for-a-failover-cluster}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+故障转移集群的 SAN 与 NAS 共享存储对比：局限、成本和风险，以及为何 SafeKit 复制无需共享存储。
+
+</div>
+
+![用于故障转移集群的 Fibre Channel SAN 共享存储与 NAS 共享存储比较](/images/en/safekit-san-vs-nas-shared-storage-failover-cluster.webp)
+
+</div>
 
 ![故障转移集群中 SAN 和 NAS 共享存储与 SafeKit 复制的比较](/images/zh-hans/san-vs-nas-failover-cluster.svg "w:728")
 

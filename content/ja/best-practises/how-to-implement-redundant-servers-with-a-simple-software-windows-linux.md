@@ -7,11 +7,31 @@ lang: "ja"
 topics: "リアルタイムレプリケーションとフェイルオーバーを用いたアクティブ/パッシブ冗長サーバーの実装方法, ネットワーク負荷分散とフェイルオーバーを用いたアクティブ/アクティブ冗長サーバーを実装する方法は？"
 hashpart: "how-to-implement-activepassive-redundant-servers-with-real-time-replication-and-failover, how-to-implement-activeactive-redundant-servers-with-network-load-balancing-and-failover"
 translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.30 | Translation LLM | 52 expressions"
-image: "/images/ja/redundant-servers-with-software-only.svg"
+image: "/images/en/safekit-how-to-implement-redundant-servers.jpg"
+display_image: "/images/en/safekit-how-to-implement-redundant-servers.webp"
+image_alt: "リアルタイムレプリケーションとフェイルオーバーを備えた SafeKit で保護された 2 台の冗長サーバー"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # ソフトウェアだけで冗長サーバーを構築する方法 {#how-to-set-up-redundant-servers-with-software-only}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+ソフトウェアのみで冗長サーバーを実装する方法：SafeKit は Windows と Linux でリアルタイムレプリケーションと自動フェイルオーバーを提供。共有ディスク不要です。
+
+</div>
+
+![リアルタイムレプリケーションとフェイルオーバーを備えた SafeKit で保護された 2 台の冗長サーバー](/images/en/safekit-how-to-implement-redundant-servers.webp)
+
+</div>
 
 ![WindowsおよびLinux向けSafeKitによる冗長サーバー：アクティブ／パッシブ構成の複製とフェイルオーバー、またはアクティブ／アクティブ構成のTCPセッション負荷分散](/images/ja/redundant-servers-with-software-only.svg "w:728")
 

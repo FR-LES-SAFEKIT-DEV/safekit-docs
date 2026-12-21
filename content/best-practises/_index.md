@@ -6,11 +6,31 @@ category: "best-practises"
 lang: "en"
 topics: "SafeKit Clustering Best Practices: HA Architecture Replication & Redundancy, Architecture & Design Patterns, High Availability & Disaster Recovery, Replication Strategies, Clustering & Failover, Storage & Infrastructure, Implementation & Migration"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "High availability best practices with SafeKit: a two-server cluster with real-time replication, surrounded by security, configuration and recovery time icons"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # High availability best practices {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+High availability best practices: HA architectures, synchronous and asynchronous replication, virtual IP failover, quorum, RPO and RTO, explained with SafeKit.
+
+</div>
+
+![High availability best practices with SafeKit: a two-server cluster with real-time replication, surrounded by security, configuration and recovery time icons](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## SafeKit Clustering Best Practices: HA Architecture, Replication & Redundancy {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

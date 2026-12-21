@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "高可用性集群中的字节级文件复制与块级磁盘复制, 字节级文件复制与块级磁盘复制的优缺点"
 hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 54 expressions"
-image: "/images/zh-hans/file-replication-vs-disk-replication.svg"
+image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.jpg"
+display_image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp"
+image_alt: "高可用性集群中字节级文件复制与块级磁盘复制的比较"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # HA 文件复制与磁盘复制对比 {#file-replication-vs-disk-replication-for-ha}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+字节级文件复制与块级磁盘复制对比：SafeKit 如何仅复制文件中变更的数据，实现零数据丢失和快速故障转移。
+
+</div>
+
+![高可用性集群中字节级文件复制与块级磁盘复制的比较](/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp)
+
+</div>
 
 ![字节级文件复制与块级磁盘复制](/images/zh-hans/file-replication-vs-disk-replication.svg "w:728")
 

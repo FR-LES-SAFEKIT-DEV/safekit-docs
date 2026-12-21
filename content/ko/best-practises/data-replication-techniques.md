@@ -7,11 +7,31 @@ lang: "ko"
 topics: "데이터 복제 기술은 데이터베이스 수준 디스크 수준 또는 파일 수준 중 어떤 것인가요?, 데이터 복제 기술 비교표"
 hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
-image: "/images/ko/data-replication-techniques.svg"
+image: "/images/en/safekit-data-replication-techniques.jpg"
+display_image: "/images/en/safekit-data-replication-techniques.webp"
+image_alt: "고가용성을 위한 데이터베이스, 파일 및 디스크 수준의 데이터 복제 기술"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 고가용성을 위한 데이터 복제 기술 {#data-replication-techniques-for-high-availability}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+데이터베이스, 디스크, 파일 수준의 데이터 복제 기술 비교와 SafeKit이 공유 스토리지 없이 동기 복제 및 장애 조치를 제공하는 방법.
+
+</div>
+
+![고가용성을 위한 데이터베이스, 파일 및 디스크 수준의 데이터 복제 기술](/images/en/safekit-data-replication-techniques.webp)
+
+</div>
 
 ![데이터베이스, 디스크, 파일 수준의 데이터 복제와 SafeKit](/images/ko/data-replication-techniques.svg "w:728")
 

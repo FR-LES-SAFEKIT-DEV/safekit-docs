@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Quelle est la différence entre le clustering logiciel et le clustering matériel ?, Clustering logiciel ou clustering matériel : avantages et inconvénients"
 hashpart: "difference-between-software-clustering-and-hardware-clustering, software-clustering-vs-hardware-clustering-pros-and-cons"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.12 | Translation LLM | 59 expressions"
-image: "/images/fr/software-clustering-vs-hardware-clustering.svg"
+image: "/images/en/safekit-clustering-software-vs-hardware-clustering.jpg"
+display_image: "/images/en/safekit-clustering-software-vs-hardware-clustering.webp"
+image_alt: "Clustering logiciel avec deux serveurs standard et réplication comparé au clustering matériel avec baie de disques partagée et commutateur Fibre Channel"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Clustering logiciel ou clustering matériel {#software-clustering-vs-hardware-clustering}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Clustering logiciel vs clustering matériel : pourquoi SafeKit assure la haute disponibilité sur serveurs standard, sans SAN, ni boîtier d’équilibrage de charge, ni expert HA.
+
+</div>
+
+![Clustering logiciel avec deux serveurs standard et réplication comparé au clustering matériel avec baie de disques partagée et commutateur Fibre Channel](/images/en/safekit-clustering-software-vs-hardware-clustering.webp)
+
+</div>
 
 ![Clustering logiciel SafeKit comparé au clustering matériel et à l’équilibrage de charge matériel](/images/fr/software-clustering-vs-hardware-clustering.svg "w:728")
 

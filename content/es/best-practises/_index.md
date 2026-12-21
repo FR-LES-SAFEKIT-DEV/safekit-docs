@@ -7,11 +7,31 @@ lang: "es"
 topics: "Mejores prácticas de clúster SafeKit: arquitectura de alta disponibilidad replicación y redundancia, Arquitectura y patrones de diseño, Alta disponibilidad y recuperación ante desastres, Estrategias de replicación, Agrupación en clústeres y conmutación por error, Almacenamiento e infraestructura, Implementación y migración"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "Buenas prácticas de alta disponibilidad con SafeKit: clúster de dos servidores con replicación en tiempo real, rodeado de iconos de seguridad, configuración y tiempo de recuperación"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Buenas prácticas de alta disponibilidad {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Buenas prácticas de alta disponibilidad: arquitecturas HA, replicación síncrona y asíncrona, conmutación de IP virtual, quórum, RPO y RTO, explicados con SafeKit.
+
+</div>
+
+![Buenas prácticas de alta disponibilidad con SafeKit: clúster de dos servidores con replicación en tiempo real, rodeado de iconos de seguridad, configuración y tiempo de recuperación](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## Mejores prácticas de clúster SafeKit: arquitectura de alta disponibilidad, replicación y redundancia {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 

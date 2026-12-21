@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Alternatief voor Always On SQL Server voor Express- en Standard-edities, Hoe werkt het SafeKit mirror-cluster voor Microsoft SQL Server?, Videogids: Een SafeKit HA-mirror-cluster configureren voor SQL Server"
 hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 49 expressions"
-image: "/images/nl/sql-server-always-on-safekit-alternative.svg"
+image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
+display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
+image_alt: "Eenvoudig alternatief voor SQL Server Always On met SafeKit: twee databaseservers met realtime replicatie en automatische failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Always On-alternatief voor SQL Server Standard {#always-on-alternative-for-sql-server-standard}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Een alternatief voor SQL Server Always On voor Express- en Standard-edities: SafeKit voegt synchrone replicatie en failover toe, zonder SAN of Active Directory.
+
+</div>
+
+![Eenvoudig alternatief voor SQL Server Always On met SafeKit: twee databaseservers met realtime replicatie en automatische failover](/images/en/safekit-alternative-always-on-sql-server-express-standard.webp)
+
+</div>
 
 ![SafeKit-hoge beschikbaarheid voor SQL Server Express en Standard met synchrone replicatie, virtueel IP en automatische failover](/images/nl/sql-server-always-on-safekit-alternative.svg "w:728")
 

@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "SafeKit 集群最佳实践：高可用性架构、复制和冗余, 架构与设计模式, 高可用性和灾难恢复, 复制策略, 集群与故障转移, 存储与基础设施, 实施与迁移"
 hashpart: "safekit-clustering-best-practices-ha-architecture-replication--redundancy, architecture--design-patterns, high-availability--disaster-recovery, replication-strategies, clustering--failover, storage--infrastructure, implementation--migration"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.5 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-best-practices.jpg"
+display_image: "/images/en/safekit-high-availability-best-practices.webp"
+image_alt: "SafeKit 高可用性最佳实践：采用实时复制的双服务器集群，周围有安全、配置和恢复时间图标"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # 高可用最佳实践 {#high-availability-best-practices}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+高可用性最佳实践：HA 架构、同步与异步复制、虚拟 IP 故障转移、仲裁、RPO 和 RTO，结合 SafeKit 讲解。
+
+</div>
+
+![SafeKit 高可用性最佳实践：采用实时复制的双服务器集群，周围有安全、配置和恢复时间图标](/images/en/safekit-high-availability-best-practices.webp)
+
+</div>
 
 ## SafeKit 集群最佳实践：高可用性架构、复制和冗余 {#safekit-clustering-best-practices-ha-architecture-replication--redundancy}
 
