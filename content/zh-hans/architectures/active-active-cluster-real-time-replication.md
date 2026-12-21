@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "具有实时复制功能的双活集群如何工作？"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-active-active-cluster-real-time-replication.jpg"
+display_image: "/images/en/safekit-active-active-cluster-real-time-replication.webp"
+image_alt: "SafeKit 双活集群：两台服务器各自运行一个应用程序，并通过实时复制实现相互故障转移"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 具有实时复制的双活集群 {#active-active-cluster-with-real-time-replication}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+双活 SafeKit 集群：两台服务器通过多个 mirror 模块互为备份，在 Windows 和 Linux 上实现同步复制与相互故障转移。
+
+</div>
+
+![SafeKit 双活集群：两台服务器各自运行一个应用程序，并通过实时复制实现相互故障转移](/images/en/safekit-active-active-cluster-real-time-replication.webp)
+
+</div>
 
 ## 具有实时复制功能的双活集群如何工作？ {#how-the-active-active-cluster-with-real-time-replication-works}
 

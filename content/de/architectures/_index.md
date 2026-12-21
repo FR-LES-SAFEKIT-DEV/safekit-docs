@@ -7,11 +7,31 @@ lang: "de"
 topics: "Welche verschiedenen Hochverfügbarkeitsarchitekturen und Softwarecluster gibt es mit SafeKit?, Wie baut man Hochverfügbarkeitscluster mit SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 22 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "Hochverfügbarkeitsarchitekturen mit SafeKit: Mirror-Cluster, Farm-Cluster, Active-Active-Cluster und N-1-Redundanz"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit-Clusterarchitekturen {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit-Clusterarchitekturen: Mirror-Cluster mit Echtzeit-Replikation, Farm-Cluster mit Lastverteilung, Aktiv-Aktiv und N-1-Redundanz, ohne SAN.
+
+</div>
+
+![Hochverfügbarkeitsarchitekturen mit SafeKit: Mirror-Cluster, Farm-Cluster, Active-Active-Cluster und N-1-Redundanz](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## Welche verschiedenen Hochverfügbarkeitsarchitekturen und Softwarecluster gibt es mit SafeKit? {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

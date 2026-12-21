@@ -7,11 +7,31 @@ lang: "ar"
 topics: "ما هي معماريات التوافر العالي المختلفة ومجموعات البرامج المختلفة مع SafeKit؟, كيفية بناء مجموعات عالية التوافر باستخدام SafeKit؟"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 17 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "بنى التوافر العالي مع SafeKit: عنقود mirror، وعنقود farm، وعنقود نشط-نشط، وتكرار N-1"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # بنيات مجموعات SafeKit {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+بنيات مجموعات SafeKit: مجموعات mirror مع النسخ في الوقت الفعلي، ومجموعات farm مع موازنة الأحمال، وبنية نشط-نشط وتكرار N-1، دون SAN.
+
+</div>
+
+![بنى التوافر العالي مع SafeKit: عنقود mirror، وعنقود farm، وعنقود نشط-نشط، وتكرار N-1](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## ما هي معماريات التوافر العالي المختلفة ومجموعات البرامج المختلفة مع SafeKit؟ {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

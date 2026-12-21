@@ -7,11 +7,31 @@ lang: "ja"
 topics: "N 台のサーバーから 1 台へのデータレプリケーションとアプリケーションフェイルオーバーによる高可用性"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-redundancy.jpg"
+display_image: "/images/en/safekit-n-1-redundancy.webp"
+image_alt: "SafeKit の N-1 冗長構成：3 台のプライマリーサーバーがそれぞれのアプリケーションを 1 台のバックアップサーバーにレプリケーション"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # N-1 冗長構成：N 台のサーバーに 1 台のバックアップ {#n-1-redundancy-one-backup-for-n-servers}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit の N-1 冗長化：N+1 台のサーバー上の N 個のアプリケーションが 1 台のバックアップサーバーを共有。リアルタイムレプリケーションと自動フェイルオーバー、SAN 不要。
+
+</div>
+
+![SafeKit の N-1 冗長構成：3 台のプライマリーサーバーがそれぞれのアプリケーションを 1 台のバックアップサーバーにレプリケーション](/images/en/safekit-n-1-redundancy.webp)
+
+</div>
 
 ## N 台のサーバーから 1 台へのデータレプリケーションとアプリケーションフェイルオーバーによる高可用性 {#high-availability-with-data-replication-and-application-failover-from-n-servers-to-1}
 

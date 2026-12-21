@@ -7,11 +7,31 @@ lang: "ar"
 topics: "Smart Console: سهولة الاستخدام وتوافر عالٍ خالٍ من الأخطاء على أجهزة الكمبيوتر المكتبية والهواتف المحمولة, جدول المحتويات, كيف تعمل مجموعة mirror SafeKit مع وحدة التحكم بالويب؟, كيف تعمل مجموعة SafeKit farm مع وحدة التحكم بالويب؟, كيفية مراقبة وحدات نمطية متعددة ومجموعات متعددة عبر وحدة التحكم على الويب؟, كيفية مراقبة التنبيهات في وحدة التحكم وإدارة إشعارات البريد الإلكتروني؟"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "وحدة SafeKit Smart Console على هاتف ذكي: مراقبة عنقود عالي التوافر والتنبيهات الخاصة به"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console: إدارة مجموعتك من هاتفك {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console: اضبط مجموعات التوفر العالي وراقبها من متصفح أو هاتف ذكي، دون برمجة ومع إشعارات في الوقت الفعلي.
+
+</div>
+
+![وحدة SafeKit Smart Console على هاتف ذكي: مراقبة عنقود عالي التوافر والتنبيهات الخاصة به](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console: سهولة الاستخدام وتوافر عالٍ خالٍ من الأخطاء على أجهزة الكمبيوتر المكتبية والهواتف المحمولة {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

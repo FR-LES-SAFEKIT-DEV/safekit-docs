@@ -6,11 +6,31 @@ category: "architectures"
 lang: "en"
 topics: "SafeKit farm cluster: software load balancing and automatic failover, How does the SafeKit farm cluster work for your critical applications?, Comparison: SafeKit farm cluster vs. hardware load balancers, Video guide: configuring a SafeKit farm cluster, How does SafeKit implement network load balancing for your critical applications?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
-image: "/images/en/safekit-farm-windows-or-linux-app-1024.svg"
+image: "/images/en/safekit-network-load-balancing-cluster.jpg"
+display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
+image_alt: "SafeKit network load balancing farm cluster: user traffic shared on a virtual IP across servers, with automatic failover of a failed server"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster: network load balancing and failover {#safekit-farm-cluster-network-load-balancing-and-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit farm cluster: network load balancing on a virtual IP with automatic failover between Windows or Linux servers, with no hardware load balancer.
+
+</div>
+
+![SafeKit network load balancing farm cluster: user traffic shared on a virtual IP across servers, with automatic failover of a failed server](/images/en/safekit-network-load-balancing-cluster.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-en app="" guide="/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/en/safekit-farm-windows-or-linux-app-1024.svg"  %}}

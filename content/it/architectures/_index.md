@@ -7,11 +7,31 @@ lang: "it"
 topics: "Quali sono le diverse architetture ad alta disponibilità e i diversi cluster software con SafeKit?, Come creare cluster ad alta disponibilità con SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 13 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "Architetture ad alta disponibilità con SafeKit: cluster mirror, cluster farm, cluster attivo-attivo e ridondanza N-1"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Architetture dei cluster SafeKit {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Architetture cluster SafeKit: cluster mirror con replica in tempo reale, cluster farm con bilanciamento del carico, attivo-attivo e ridondanza N-1, senza SAN.
+
+</div>
+
+![Architetture ad alta disponibilità con SafeKit: cluster mirror, cluster farm, cluster attivo-attivo e ridondanza N-1](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## Quali sono le diverse architetture ad alta disponibilità e i diversi cluster software con SafeKit? {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

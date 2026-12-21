@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SafeKit クラスタリングソフトウェアによる、重要な Web アプリケーションとデータベースアプリケーションの可用性とスケーラビリティの向上"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "SafeKit の多層アーキテクチャ：負荷分散を行う Web ファームクラスターを、リアルタイムレプリケーションを行うデータベースミラークラスターに接続"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 負荷分散とミラーリングを備えたクラスター {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit の farm と mirror を併用：負荷分散でフロントエンドを拡張し、同期レプリケーションでバックエンドデータを保護。Windows と Linux 対応。
+
+</div>
+
+![SafeKit の多層アーキテクチャ：負荷分散を行う Web ファームクラスターを、リアルタイムレプリケーションを行うデータベースミラークラスターに接続](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## SafeKit クラスタリングソフトウェアによる、重要な Web アプリケーションとデータベースアプリケーションの可用性とスケーラビリティの向上 {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

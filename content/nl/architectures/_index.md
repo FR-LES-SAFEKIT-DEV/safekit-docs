@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Wat zijn de verschillende high-availability-architecturen en de verschillende softwareclusters met SafeKit?, Hoe bouw je clusters met hoge beschikbaarheid met SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 21 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "Hogebeschikbaarheidsarchitecturen met SafeKit: mirrorcluster, farmcluster, actief-actiefcluster en N-1-redundantie"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit-clusterarchitecturen {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit-clusterarchitecturen: mirror-clusters met realtime replicatie, farm-clusters met loadbalancing, actief-actief en N-1-redundantie, zonder SAN.
+
+</div>
+
+![Hogebeschikbaarheidsarchitecturen met SafeKit: mirrorcluster, farmcluster, actief-actiefcluster en N-1-redundantie](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## Wat zijn de verschillende high-availability-architecturen en de verschillende softwareclusters met SafeKit? {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

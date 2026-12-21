@@ -6,11 +6,31 @@ category: "architectures"
 lang: "en"
 topics: "How Does an Active-Active Cluster with Real-Time Replication Work?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
-image: "/images/en/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-active-active-cluster-real-time-replication.jpg"
+display_image: "/images/en/safekit-active-active-cluster-real-time-replication.webp"
+image_alt: "Active-active cluster with SafeKit: two servers each running its own application, with real-time replication and mutual failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Active-active cluster with real-time replication {#active-active-cluster-with-real-time-replication}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Active-active SafeKit cluster: two servers back each other up with several mirror modules, synchronous replication and mutual failover on Windows and Linux.
+
+</div>
+
+![Active-active cluster with SafeKit: two servers each running its own application, with real-time replication and mutual failover](/images/en/safekit-active-active-cluster-real-time-replication.webp)
+
+</div>
 
 ## How Does an Active-Active Cluster with Real-Time Replication Work? {#how-the-active-active-cluster-with-real-time-replication-works}
 

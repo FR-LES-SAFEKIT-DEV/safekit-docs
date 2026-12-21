@@ -7,11 +7,31 @@ lang: "es"
 topics: "Smart Console: alta disponibilidad intuitiva y sin errores en ordenadores de sobremesa y dispositivos móviles, Índice, ¿Cómo funciona un clúster mirror SafeKit con la consola web?, ¿Cómo funciona un clúster farm SafeKit con la consola web?, ¿Cómo supervisar varios módulos y varios clústeres a través de la consola web?, ¿Cómo supervisar las alertas en la consola y gestionar las notificaciones por correo electrónico?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "SafeKit Smart Console en un teléfono inteligente: supervisión y alertas de un clúster de alta disponibilidad"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console: gestione su clúster desde el móvil {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console: configure y supervise sus clústeres de alta disponibilidad desde un navegador o un smartphone, sin código y con notificaciones en tiempo real.
+
+</div>
+
+![SafeKit Smart Console en un teléfono inteligente: supervisión y alertas de un clúster de alta disponibilidad](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console: alta disponibilidad intuitiva y sin errores en ordenadores de sobremesa y dispositivos móviles {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

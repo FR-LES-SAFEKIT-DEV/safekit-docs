@@ -7,11 +7,31 @@ lang: "ko"
 topics: "SafeKit 클러스터링 소프트웨어로 핵심 웹 및 데이터베이스 애플리케이션의 고가용성 및 확장성 확보"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "다계층 SafeKit 아키텍처: 로드 밸런싱을 수행하는 웹 팜 클러스터와 실시간 복제를 수행하는 데이터베이스 미러 클러스터 연결"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 부하 분산 및 미러링을 갖춘 클러스터 {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit farm 및 mirror 모듈 결합: Windows 및 Linux에서 부하 분산은 프런트엔드를 확장하고 동기 복제는 백엔드 데이터를 보호합니다.
+
+</div>
+
+![다계층 SafeKit 아키텍처: 로드 밸런싱을 수행하는 웹 팜 클러스터와 실시간 복제를 수행하는 데이터베이스 미러 클러스터 연결](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## SafeKit 클러스터링 소프트웨어로 핵심 웹 및 데이터베이스 애플리케이션의 고가용성 및 확장성 확보 {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

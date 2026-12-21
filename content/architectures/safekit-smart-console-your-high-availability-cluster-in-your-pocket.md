@@ -6,11 +6,31 @@ category: "architectures"
 lang: "en"
 topics: "Smart Console: intuitive and error-free high availability on desktop and mobile, Table of contents, How does a SafeKit mirror cluster work with the web console?, How does a SafeKit farm cluster work with the web console?, How to monitor multiple modules and multiple clusters via the web console?, How to monitor alerts in the console and manage email notifications?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "SafeKit Smart Console on a smartphone: monitoring and alerts for a high availability cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console: manage your cluster from your phone {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console: configure and monitor your high availability clusters from a browser or a smartphone, with no code and with real-time notifications.
+
+</div>
+
+![SafeKit Smart Console on a smartphone: monitoring and alerts for a high availability cluster](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console: intuitive and error-free high availability on desktop and mobile {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

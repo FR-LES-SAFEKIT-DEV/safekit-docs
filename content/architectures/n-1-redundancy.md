@@ -6,11 +6,31 @@ category: "architectures"
 lang: "en"
 topics: "High availability with data replication and application failover from N servers to 1"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
-image: "/images/en/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-redundancy.jpg"
+display_image: "/images/en/safekit-n-1-redundancy.webp"
+image_alt: "N-1 redundancy with SafeKit: three primary servers replicating their applications to a single backup server"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # N-1 redundancy: one backup for N servers {#n-1-redundancy-one-backup-for-n-servers}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+N-1 redundancy with SafeKit: N applications on N+1 servers share a single backup server, with real-time replication and automatic failover, without a SAN.
+
+</div>
+
+![N-1 redundancy with SafeKit: three primary servers replicating their applications to a single backup server](/images/en/safekit-n-1-redundancy.webp)
+
+</div>
 
 ## High availability with data replication and application failover from N servers to 1 {#high-availability-with-data-replication-and-application-failover-from-n-servers-to-1}
 

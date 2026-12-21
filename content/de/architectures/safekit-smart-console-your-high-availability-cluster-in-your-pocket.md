@@ -7,11 +7,31 @@ lang: "de"
 topics: "Smart Console: intuitive und fehlerfreie Hochverfügbarkeit auf Desktop und Mobilgeräten, Inhaltsverzeichnis, Wie funktioniert ein SafeKit-Mirror-Cluster mit der Webkonsole?, Wie funktioniert ein SafeKit-Farm-Cluster mit der Webkonsole?, Wie kann man mehrere Module und mehrere Cluster über die Webkonsole überwachen?, Wie können Warnmeldungen in der Konsole überwacht und E-Mail-Benachrichtigungen verwaltet werden?"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "SafeKit Smart Console auf einem Smartphone: Überwachung und Warnmeldungen für einen Hochverfügbarkeitscluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console: Cluster per Smartphone verwalten {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console: Konfigurieren und überwachen Sie Ihre Hochverfügbarkeitscluster im Browser oder auf dem Smartphone, ohne Code und mit Echtzeit-Benachrichtigungen.
+
+</div>
+
+![SafeKit Smart Console auf einem Smartphone: Überwachung und Warnmeldungen für einen Hochverfügbarkeitscluster](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console: intuitive und fehlerfreie Hochverfügbarkeit auf Desktop und Mobilgeräten {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

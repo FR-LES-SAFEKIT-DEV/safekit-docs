@@ -7,11 +7,31 @@ lang: "ja"
 topics: "Smart Console：デスクトップとモバイルで直感的かつエラーのない高可用性を実現, 目次, SafeKit mirror クラスターはウェブコンソールとどのように連携しますか？, SafeKit farm クラスターは、ウェブコンソールとどのように連携しますか？, Web コンソールで複数のモジュールと複数のクラスターを監視するにはどうすればよいですか？, コンソールでアラートを監視し、メール通知を管理する方法"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "スマートフォン上の SafeKit Smart Console：高可用性クラスターの監視とアラート"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console：スマートフォンでクラスターを管理 {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console：ブラウザーやスマートフォンから高可用性クラスターをコード不要で設定・監視。リアルタイム通知にも対応します。
+
+</div>
+
+![スマートフォン上の SafeKit Smart Console：高可用性クラスターの監視とアラート](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console：デスクトップとモバイルで直感的かつエラーのない高可用性を実現 {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

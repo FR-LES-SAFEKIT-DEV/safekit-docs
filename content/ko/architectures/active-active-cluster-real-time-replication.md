@@ -7,11 +7,31 @@ lang: "ko"
 topics: "실시간 복제를 사용하는 액티브-액티브 클러스터는 어떻게 작동하나요?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-active-active-cluster-real-time-replication.jpg"
+display_image: "/images/en/safekit-active-active-cluster-real-time-replication.webp"
+image_alt: "SafeKit 액티브-액티브 클러스터: 두 서버가 각각 자체 애플리케이션을 실행하며 실시간 복제와 상호 장애 조치 수행"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 실시간 복제를 지원하는 액티브-액티브 클러스터 {#active-active-cluster-with-real-time-replication}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+액티브-액티브 SafeKit 클러스터: Windows 및 Linux에서 여러 mirror 모듈, 동기 복제, 상호 장애 조치로 두 서버가 서로를 백업합니다.
+
+</div>
+
+![SafeKit 액티브-액티브 클러스터: 두 서버가 각각 자체 애플리케이션을 실행하며 실시간 복제와 상호 장애 조치 수행](/images/en/safekit-active-active-cluster-real-time-replication.webp)
+
+</div>
 
 ## 실시간 복제를 사용하는 액티브-액티브 클러스터는 어떻게 작동하나요? {#how-the-active-active-cluster-with-real-time-replication-works}
 

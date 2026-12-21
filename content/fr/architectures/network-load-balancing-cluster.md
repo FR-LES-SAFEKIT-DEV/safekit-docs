@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour vos applications critiques ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour vos applications critiques ?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 59 expressions"
-image: "/images/fr/safekit-farm-windows-or-linux-app-1024.svg"
+image: "/images/en/safekit-network-load-balancing-cluster.jpg"
+display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
+image_alt: "Cluster farm SafeKit avec équilibrage de charge réseau : trafic utilisateur réparti entre les serveurs via une IP virtuelle, avec basculement automatique en cas de panne"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit : équilibrage de charge et basculement {#safekit-farm-cluster-network-load-balancing-and-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cluster farm SafeKit : équilibrage de charge réseau sur une IP virtuelle avec basculement automatique entre serveurs Windows ou Linux, sans équilibreur de charge matériel.
+
+</div>
+
+![Cluster farm SafeKit avec équilibrage de charge réseau : trafic utilisateur réparti entre les serveurs via une IP virtuelle, avec basculement automatique en cas de panne](/images/en/safekit-network-load-balancing-cluster.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-fr app="" guide="/fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/fr/safekit-farm-windows-or-linux-app-1024.svg"  %}}

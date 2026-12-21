@@ -7,11 +7,31 @@ lang: "de"
 topics: "Wie funktioniert ein Aktiv-Aktiv-Cluster mit Echtzeit-Replikation?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-active-active-cluster-real-time-replication.jpg"
+display_image: "/images/en/safekit-active-active-cluster-real-time-replication.webp"
+image_alt: "Active-Active-Cluster mit SafeKit: Zwei Server führen jeweils eine eigene Anwendung aus, mit Echtzeitreplikation und gegenseitigem Failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Aktiv-Aktiv-Cluster mit Echtzeitreplikation {#active-active-cluster-with-real-time-replication}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Aktiv-Aktiv-SafeKit-Cluster: Zwei Server sichern sich mit mehreren Mirror-Modulen gegenseitig ab, synchrone Replikation und gegenseitiges Failover unter Windows und Linux.
+
+</div>
+
+![Active-Active-Cluster mit SafeKit: Zwei Server führen jeweils eine eigene Anwendung aus, mit Echtzeitreplikation und gegenseitigem Failover](/images/en/safekit-active-active-cluster-real-time-replication.webp)
+
+</div>
 
 ## Wie funktioniert ein Aktiv-Aktiv-Cluster mit Echtzeit-Replikation? {#how-the-active-active-cluster-with-real-time-replication-works}
 

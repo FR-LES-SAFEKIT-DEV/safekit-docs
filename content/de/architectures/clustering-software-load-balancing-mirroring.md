@@ -7,11 +7,31 @@ lang: "de"
 topics: "Hochverfügbarkeit und Skalierbarkeit kritischer Web- und Datenbankanwendungen mit der Clustering-Software SafeKit"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Lastverteilung, verbunden mit einem Datenbank-Mirror-Cluster mit Echtzeitreplikation"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cluster mit Lastverteilung und Spiegelung {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Kombinieren Sie SafeKit-Farm- und Mirror-Module: Lastverteilung skaliert das Front-End, synchrone Replikation schützt die Back-End-Daten, unter Windows und Linux.
+
+</div>
+
+![Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Lastverteilung, verbunden mit einem Datenbank-Mirror-Cluster mit Echtzeitreplikation](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## Hochverfügbarkeit und Skalierbarkeit kritischer Web- und Datenbankanwendungen mit der Clustering-Software SafeKit {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

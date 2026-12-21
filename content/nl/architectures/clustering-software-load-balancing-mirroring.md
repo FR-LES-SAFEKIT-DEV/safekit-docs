@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Hoge beschikbaarheid en schaalbaarheid van bedrijfskritische web- en databaseapplicaties met de SafeKit-clusteringsoftware"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "Meerlaagse SafeKit-architectuur: webfarmcluster met taakverdeling verbonden met een databasemirrorcluster met realtime replicatie"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cluster met load balancing en mirroring {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Combineer SafeKit farm- en mirror-modules: loadbalancing schaalt de front-end, terwijl synchrone replicatie de back-endgegevens beschermt, op Windows en Linux.
+
+</div>
+
+![Meerlaagse SafeKit-architectuur: webfarmcluster met taakverdeling verbonden met een databasemirrorcluster met realtime replicatie](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## Hoge beschikbaarheid en schaalbaarheid van bedrijfskritische web- en databaseapplicaties met de SafeKit-clusteringsoftware {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

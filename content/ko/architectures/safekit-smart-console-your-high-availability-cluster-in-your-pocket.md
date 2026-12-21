@@ -7,11 +7,31 @@ lang: "ko"
 topics: "Smart Console: 데스크톱 및 모바일에서 직관적이고 오류 없는 고가용성 제공, 목차, SafeKit mirror 클러스터가 웹 콘솔과 어떻게 연동되나요?, SafeKit farm 클러스터가 웹 콘솔과 어떻게 연동되나요?, 웹 콘솔을 통해 여러 모듈과 여러 클러스터를 모니터링하는 방법은 무엇인가요?, 콘솔에서 경고를 모니터링하고 이메일 알림을 관리하는 방법"
 hashpart: "smart-console-intuitive-mobile-and-error-free-high-availability, table-of-contents, safekit-mirror-cluster, safekit-farm-cluster, multipe-modules-clusters, safekit-notifications-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.7 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-hyperv-console-4.jpg"
+image: "/images/en/safekit-smart-console-high-availability-cluster.jpg"
+display_image: "/images/en/safekit-smart-console-high-availability-cluster.webp"
+image_alt: "스마트폰의 SafeKit Smart Console: 고가용성 클러스터 모니터링 및 경고"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # SafeKit Smart Console: 휴대폰으로 클러스터 관리 {#safekit-smart-console-manage-your-cluster-from-your-phone}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit Smart Console: 코드 없이 브라우저나 스마트폰에서 고가용성 클러스터를 구성하고 모니터링하며 실시간 알림을 받습니다.
+
+</div>
+
+![스마트폰의 SafeKit Smart Console: 고가용성 클러스터 모니터링 및 경고](/images/en/safekit-smart-console-high-availability-cluster.webp)
+
+</div>
 
 ## Smart Console: 데스크톱 및 모바일에서 직관적이고 오류 없는 고가용성 제공 {#smart-console-intuitive-mobile-and-error-free-high-availability}
 

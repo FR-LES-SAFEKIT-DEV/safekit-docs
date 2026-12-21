@@ -7,11 +7,31 @@ lang: "pt-br"
 topics: "Alta disponibilidade com replicação de dados e failover de aplicativos de N servidores para 1"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-redundancy.jpg"
+display_image: "/images/en/safekit-n-1-redundancy.webp"
+image_alt: "Redundância N-1 com SafeKit: três servidores primários replicam suas aplicações para um único servidor de backup"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Redundância N-1: um backup para N servidores {#n-1-redundancy-one-backup-for-n-servers}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Redundância N-1 com SafeKit: N aplicações em N+1 servidores compartilham um único servidor de backup, com replicação em tempo real e failover automático, sem SAN.
+
+</div>
+
+![Redundância N-1 com SafeKit: três servidores primários replicam suas aplicações para um único servidor de backup](/images/en/safekit-n-1-redundancy.webp)
+
+</div>
 
 ## Alta disponibilidade com replicação de dados e failover de aplicativos de N servidores para 1 {#high-availability-with-data-replication-and-application-failover-from-n-servers-to-1}
 

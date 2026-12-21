@@ -7,11 +7,31 @@ lang: "ar"
 topics: "التوافر العالي وقابلية التوسع لتطبيقات الويب وقواعد البيانات الهامة باستخدام برنامج SafeKit للتجميع"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 44 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "بنية SafeKit متعددة الطبقات: عنقود farm للويب مع موازنة الأحمال متصل بعنقود mirror لقاعدة البيانات مع النسخ المتماثل في الوقت الحقيقي"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # مجموعة مع موازنة الحمل والنسخ المتطابق {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+الجمع بين وحدات SafeKit farm و mirror: موازنة الأحمال توسّع الواجهة الأمامية بينما يحمي النسخ المتزامن بيانات الواجهة الخلفية، على Windows و Linux.
+
+</div>
+
+![بنية SafeKit متعددة الطبقات: عنقود farm للويب مع موازنة الأحمال متصل بعنقود mirror لقاعدة البيانات مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## التوافر العالي وقابلية التوسع لتطبيقات الويب وقواعد البيانات الهامة باستخدام برنامج SafeKit للتجميع {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

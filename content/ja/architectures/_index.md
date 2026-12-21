@@ -7,11 +7,31 @@ lang: "ja"
 topics: "SafeKit にはどのような高可用性アーキテクチャとソフトウェアクラスターがありますか？, SafeKit で高可用性クラスターを構築する方法"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "SafeKit の高可用性アーキテクチャ：ミラークラスター、ファームクラスター、アクティブ・アクティブクラスター、N-1 冗長構成"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit クラスターのアーキテクチャ {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit のクラスターアーキテクチャ：リアルタイムレプリケーションの mirror クラスター、負荷分散の farm クラスター、アクティブ/アクティブ、N-1 冗長化。SAN 不要。
+
+</div>
+
+![SafeKit の高可用性アーキテクチャ：ミラークラスター、ファームクラスター、アクティブ・アクティブクラスター、N-1 冗長構成](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## SafeKit にはどのような高可用性アーキテクチャとソフトウェアクラスターがありますか？ {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

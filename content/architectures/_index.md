@@ -6,11 +6,31 @@ category: "architectures"
 lang: "en"
 topics: "What are the different high availability architectures and the different software clusters with SafeKit?, How to build high availability clusters with SafeKit?"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "High availability architectures with SafeKit: mirror cluster, farm cluster, active-active cluster and N-1 redundancy"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit cluster architectures {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit cluster architectures: mirror clusters with real-time replication, farm clusters with load balancing, active-active and N-1 redundancy, with no SAN.
+
+</div>
+
+![High availability architectures with SafeKit: mirror cluster, farm cluster, active-active cluster and N-1 redundancy](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## What are the different high availability architectures and the different software clusters with SafeKit? {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

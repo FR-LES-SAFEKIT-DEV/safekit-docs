@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Hoe werkt een actief-actief cluster met realtime replicatie?"
 hashpart: "how-the-active-active-cluster-with-real-time-replication-works"
 translation: "translate_md 2026-11-21.1 | glossaire 2026-11-21.9 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-mirror-mirror-300-1.png"
+image: "/images/en/safekit-active-active-cluster-real-time-replication.jpg"
+display_image: "/images/en/safekit-active-active-cluster-real-time-replication.webp"
+image_alt: "Actief-actiefcluster met SafeKit: twee servers draaien elk hun eigen applicatie, met realtime replicatie en wederzijdse failover"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Actief-actief cluster met realtime replicatie {#active-active-cluster-with-real-time-replication}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Actief-actief SafeKit-cluster: twee servers vormen elkaars back-up met meerdere mirror-modules, synchrone replicatie en wederzijdse failover op Windows en Linux.
+
+</div>
+
+![Actief-actiefcluster met SafeKit: twee servers draaien elk hun eigen applicatie, met realtime replicatie en wederzijdse failover](/images/en/safekit-active-active-cluster-real-time-replication.webp)
+
+</div>
 
 ## Hoe werkt een actief-actief cluster met realtime replicatie? {#how-the-active-active-cluster-with-real-time-replication-works}
 

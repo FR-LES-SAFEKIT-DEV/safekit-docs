@@ -7,11 +7,31 @@ lang: "de"
 topics: "Hochverfügbarkeit mit Datenreplikation und Anwendungs-Failover von N Servern auf 1"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-redundancy.jpg"
+display_image: "/images/en/safekit-n-1-redundancy.webp"
+image_alt: "N-1-Redundanz mit SafeKit: Drei Primärserver replizieren ihre Anwendungen auf einen einzigen Backup-Server"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # N-1-Redundanz: ein Backup-Server für N Server {#n-1-redundancy-one-backup-for-n-servers}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+N-1-Redundanz mit SafeKit: N Anwendungen auf N+1 Servern teilen sich einen einzigen Backup-Server, mit Echtzeit-Replikation und automatischem Failover, ohne SAN.
+
+</div>
+
+![N-1-Redundanz mit SafeKit: Drei Primärserver replizieren ihre Anwendungen auf einen einzigen Backup-Server](/images/en/safekit-n-1-redundancy.webp)
+
+</div>
 
 ## Hochverfügbarkeit mit Datenreplikation und Anwendungs-Failover von N Servern auf 1 {#high-availability-with-data-replication-and-application-failover-from-n-servers-to-1}
 

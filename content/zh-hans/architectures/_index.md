@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "SafeKit 有哪些不同的高可用性架构和软件集群？, 如何使用 SafeKit 构建高可用性集群？"
 hashpart: "what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit, how-to-build-high-availability-clusters-with-safekit"
 translation: "translate_md 2026-11-06.18 | glossaire 2026-11-06.13 | Translation LLM | 27 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-high-availability-architectures.jpg"
+display_image: "/images/en/safekit-high-availability-architectures.webp"
+image_alt: "SafeKit 高可用性架构：镜像集群、农场集群、双活集群和 N-1 冗余"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit 集群架构 {#safekit-cluster-architectures}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 集群架构：实时复制的 mirror 集群、负载均衡的 farm 集群、双活及 N-1 冗余，无需 SAN。
+
+</div>
+
+![SafeKit 高可用性架构：镜像集群、农场集群、双活集群和 N-1 冗余](/images/en/safekit-high-availability-architectures.webp)
+
+</div>
 
 ## SafeKit 有哪些不同的高可用性架构和软件集群？ {#what-are-the-different-high-availability-architectures-and-the-different-software-clusters-with-safekit}
 

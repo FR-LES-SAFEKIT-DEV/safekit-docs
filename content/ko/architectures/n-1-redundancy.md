@@ -7,11 +7,31 @@ lang: "ko"
 topics: "N개 서버에서 1개 서버로의 데이터 복제 및 애플리케이션 장애 조치를 통한 고가용성"
 hashpart: "high-availability-with-data-replication-and-application-failover-from-n-servers-to-1"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.2 | Translation LLM | 52 expressions"
-image: "/images/en/safekit-n-1-300-3.png"
+image: "/images/en/safekit-n-1-redundancy.jpg"
+display_image: "/images/en/safekit-n-1-redundancy.webp"
+image_alt: "SafeKit N-1 이중화: 세 대의 기본 서버가 애플리케이션을 하나의 백업 서버로 복제"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # N-1 이중화: N대 서버에 백업 서버 1대 {#n-1-redundancy-one-backup-for-n-servers}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit N-1 이중화: N+1대 서버의 N개 애플리케이션이 단일 백업 서버를 공유하며, SAN 없이 실시간 복제와 자동 장애 조치를 제공합니다.
+
+</div>
+
+![SafeKit N-1 이중화: 세 대의 기본 서버가 애플리케이션을 하나의 백업 서버로 복제](/images/en/safekit-n-1-redundancy.webp)
+
+</div>
 
 ## N개 서버에서 1개 서버로의 데이터 복제 및 애플리케이션 장애 조치를 통한 고가용성 {#high-availability-with-data-replication-and-application-failover-from-n-servers-to-1}
 

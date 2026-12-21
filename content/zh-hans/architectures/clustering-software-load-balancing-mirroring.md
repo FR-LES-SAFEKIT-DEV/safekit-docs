@@ -7,11 +7,31 @@ lang: "zh-hans"
 topics: "使用 SafeKit 集群软件，实现关键 Web 和数据库应用程序的高可用性和可扩展性"
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 54 expressions"
-image: "/images/en/safekit-farm-mirror-300-4.png"
+image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
+display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
+image_alt: "SafeKit 多层架构：具有负载均衡功能的 Web 农场集群连接到具有实时复制功能的数据库镜像集群"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # 兼具负载均衡与镜像的集群 {#cluster-with-load-balancing-and-mirroring}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+组合 SafeKit farm 与 mirror 模块：负载均衡扩展前端，同步复制保护后端数据，适用于 Windows 和 Linux。
+
+</div>
+
+![SafeKit 多层架构：具有负载均衡功能的 Web 农场集群连接到具有实时复制功能的数据库镜像集群](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+
+</div>
 
 ## 使用 SafeKit 集群软件，实现关键 Web 和数据库应用程序的高可用性和可扩展性 {#high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software}
 

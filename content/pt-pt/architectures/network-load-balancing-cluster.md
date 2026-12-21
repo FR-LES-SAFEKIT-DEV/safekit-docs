@@ -7,11 +7,31 @@ lang: "pt-pt"
 topics: "Cluster farm SafeKit: balanceamento de carga por software e failover automático, Como funciona o cluster farm SafeKit para aplicações críticas?, Comparação: cluster farm SafeKit e balanceadores de carga de hardware, Guia em vídeo: configurar um cluster farm SafeKit, Como implementa o SafeKit o balanceamento de carga de rede para aplicações críticas?"
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
-image: "/images/pt-pt/safekit-farm-windows-or-linux-app-1024.svg"
+image: "/images/en/safekit-network-load-balancing-cluster.jpg"
+display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
+image_alt: "Cluster farm SafeKit com balanceamento de carga de rede: tráfego de utilizadores distribuído pelos servidores através de um IP virtual, com failover automático em caso de falha"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit: balanceamento de carga e failover {#safekit-farm-cluster-network-load-balancing-and-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Cluster farm SafeKit: balanceamento de carga de rede num IP virtual com failover automático entre servidores Windows ou Linux, sem balanceador de carga físico.
+
+</div>
+
+![Cluster farm SafeKit com balanceamento de carga de rede: tráfego de utilizadores distribuído pelos servidores através de um IP virtual, com failover automático em caso de falha](/images/en/safekit-network-load-balancing-cluster.webp)
+
+</div>
 
 
 {{%  insert-safekit-solution-farm-2-pt-pt app="" guide="/pt-pt/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/" img="/images/pt-pt/safekit-farm-windows-or-linux-app-1024.svg"  %}}
