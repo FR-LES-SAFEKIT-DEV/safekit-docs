@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "Upgrade van een applicatie in een SafeKit-cluster: één server wordt bijgewerkt terwijl de andere gebruikers blijft bedienen"
+image_alt: "Upgrade van een applicatie in een SafeKit-cluster: een beheerder installeert het nieuwe pakket op server 1 terwijl externe gebruikers verbonden blijven met server 2"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Een door SafeKit beschermde applicatie upgraden: kleine en grote upgrades, rolli
 
 </div>
 
-![Upgrade van een applicatie in een SafeKit-cluster: één server wordt bijgewerkt terwijl de andere gebruikers blijft bedienen](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![Upgrade van een applicatie in een SafeKit-cluster: een beheerder installeert het nieuwe pakket op server 1 terwijl externe gebruikers verbonden blijven met server 2](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

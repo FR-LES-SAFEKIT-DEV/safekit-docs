@@ -8,7 +8,7 @@ topics: "1. Key principles, 2. Prerequisite: Virtual IP (VIP) configuration, 3. 
 hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test-1--virtual-ip-vip-held-by-the-primary-server, 4-test-2--manual-failover-stop-of-the-primary, 5-test-3--checking-mac-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "Testing the virtual IP address of a SafeKit mirror cluster from an administrator laptop"
+image_alt: "Testing the virtual IP address of a SafeKit mirror cluster: every request is answered by the primary server while the backup server stays in standby with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ How to test the virtual IP of a SafeKit mirror cluster: availability, failover, 
 
 </div>
 
-![Testing the virtual IP address of a SafeKit mirror cluster from an administrator laptop](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![Testing the virtual IP address of a SafeKit mirror cluster: every request is answered by the primary server while the backup server stays in standby with real-time replication](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

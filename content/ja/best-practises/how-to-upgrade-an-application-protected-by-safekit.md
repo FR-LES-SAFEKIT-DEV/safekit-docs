@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "SafeKit クラスター内のアプリケーションのアップグレード：一方のサーバーを更新する間、もう一方がユーザーへのサービスを継続"
+image_alt: "SafeKit クラスター内のアプリケーションのアップグレード：管理者がサーバー 1 に新しいパッケージをインストールする間、外部ユーザーはサーバー 2 に接続を維持"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit で保護されたアプリケーションのアップグレード方法
 
 </div>
 
-![SafeKit クラスター内のアプリケーションのアップグレード：一方のサーバーを更新する間、もう一方がユーザーへのサービスを継続](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![SafeKit クラスター内のアプリケーションのアップグレード：管理者がサーバー 1 に新しいパッケージをインストールする間、外部ユーザーはサーバー 2 に接続を維持](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

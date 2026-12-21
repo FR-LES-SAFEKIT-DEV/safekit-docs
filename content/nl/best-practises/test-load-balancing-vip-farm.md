@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 16 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster dat verzoeken over drie servers verdeelt"
+image_alt: "Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster: elk verzoek gaat naar een andere server, weergegeven als een kleurenmozaïek op het testscherm"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Het virtuele IP-adres voor loadbalancing van een SafeKit farm-cluster testen: ve
 
 </div>
 
-![Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster dat verzoeken over drie servers verdeelt](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![Test van het virtuele IP-adres voor taakverdeling van een SafeKit-farmcluster: elk verzoek gaat naar een andere server, weergegeven als een kleurenmozaïek op het testscherm](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

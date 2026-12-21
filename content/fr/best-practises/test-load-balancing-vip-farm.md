@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.17 | Translation LLM | 20 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "Test de l’adresse IP virtuelle d’équilibrage de charge d’un cluster farm SafeKit répartissant les requêtes sur trois serveurs"
+image_alt: "Test de l’adresse IP virtuelle d’équilibrage de charge d’un cluster farm SafeKit : chaque requête est envoyée à un serveur différent, représenté par une mosaïque de couleurs sur l’écran de test"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Tester l’IP virtuelle d’équilibrage de charge d’un cluster farm SafeKit :
 
 </div>
 
-![Test de l’adresse IP virtuelle d’équilibrage de charge d’un cluster farm SafeKit répartissant les requêtes sur trois serveurs](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![Test de l’adresse IP virtuelle d’équilibrage de charge d’un cluster farm SafeKit : chaque requête est envoyée à un serveur différent, représenté par une mosaïque de couleurs sur l’écran de test](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

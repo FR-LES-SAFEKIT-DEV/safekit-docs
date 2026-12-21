@@ -8,7 +8,7 @@ topics: "Microsoft NLB 멀티캐스트 모드, IGMP를 사용하는 Microsoft NL
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "네트워크 스위치에 트래픽을 범람시키는 Microsoft NLB와 세 서버에 트래픽을 효율적으로 분산하는 SafeKit 팜 클러스터 비교"
+image_alt: "Microsoft NLB는 네트워크 관리자가 라우터를 구성해야 하지만 SafeKit 팜 클러스터는 네트워크 설정 없이 세 서버에 트래픽을 분산"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft NLB 부하 분산에는 스위치나 라우터의 특수 설정이 필
 
 </div>
 
-![네트워크 스위치에 트래픽을 범람시키는 Microsoft NLB와 세 서버에 트래픽을 효율적으로 분산하는 SafeKit 팜 클러스터 비교](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB는 네트워크 관리자가 라우터를 구성해야 하지만 SafeKit 팜 클러스터는 네트워크 설정 없이 세 서버에 트래픽을 분산](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

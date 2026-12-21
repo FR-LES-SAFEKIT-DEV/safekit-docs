@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 17 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "Test der virtuellen IP-Adresse eines SafeKit-Mirror-Clusters von einem Administrator-Laptop"
+image_alt: "Test der virtuellen IP-Adresse eines SafeKit-Mirror-Clusters: Der Primärserver beantwortet jede Anfrage, während der Backup-Server mit Echtzeitreplikation in Bereitschaft bleibt"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ So testen Sie die virtuelle IP eines SafeKit-Mirror-Clusters: Verfügbarkeit, Fa
 
 </div>
 
-![Test der virtuellen IP-Adresse eines SafeKit-Mirror-Clusters von einem Administrator-Laptop](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![Test der virtuellen IP-Adresse eines SafeKit-Mirror-Clusters: Der Primärserver beantwortet jede Anfrage, während der Backup-Server mit Echtzeitreplikation in Bereitschaft bleibt](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

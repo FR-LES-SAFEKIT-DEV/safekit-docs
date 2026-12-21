@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "요청을 세 서버에 분산하는 SafeKit 팜 클러스터의 로드 밸런싱 가상 IP 주소 테스트"
+image_alt: "SafeKit 팜 클러스터의 로드 밸런싱 가상 IP 주소 테스트: 각 요청이 서로 다른 서버로 전달되며 테스트 화면에 색상 모자이크로 표시"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm 클러스터의 부하 분산 가상 IP 테스트 방법: 노드 �
 
 </div>
 
-![요청을 세 서버에 분산하는 SafeKit 팜 클러스터의 로드 밸런싱 가상 IP 주소 테스트](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![SafeKit 팜 클러스터의 로드 밸런싱 가상 IP 주소 테스트: 각 요청이 서로 다른 서버로 전달되며 테스트 화면에 색상 모자이크로 표시](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

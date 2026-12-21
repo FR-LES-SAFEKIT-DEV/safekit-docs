@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "SafeKit 클러스터의 애플리케이션 업그레이드: 한 서버를 업데이트하는 동안 다른 서버는 계속 사용자에게 서비스 제공"
+image_alt: "SafeKit 클러스터에서 애플리케이션 업그레이드: 관리자가 서버 1에 새 패키지를 설치하는 동안 외부 사용자는 서버 2에 계속 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit으로 보호되는 애플리케이션의 업그레이드 방법: 마이�
 
 </div>
 
-![SafeKit 클러스터의 애플리케이션 업그레이드: 한 서버를 업데이트하는 동안 다른 서버는 계속 사용자에게 서비스 제공](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![SafeKit 클러스터에서 애플리케이션 업그레이드: 관리자가 서버 1에 새 패키지를 설치하는 동안 외부 사용자는 서버 2에 계속 연결](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

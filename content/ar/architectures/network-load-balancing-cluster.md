@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "عنقود SafeKit farm لموازنة أحمال الشبكة: توزيع حركة المستخدمين عبر عنوان IP افتراضي بين الخوادم، مع التبديل التلقائي عند فشل أحدها"
+image_alt: "عنقود SafeKit farm لموازنة أحمال الشبكة: تُرسل حركة المستخدمين إلى عنوان IP افتراضي وتُوزّع على أربعة خوادم دون موازن أحمال عتادي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![عنقود SafeKit farm لموازنة أحمال الشبكة: توزيع حركة المستخدمين عبر عنوان IP افتراضي بين الخوادم، مع التبديل التلقائي عند فشل أحدها](/images/en/safekit-network-load-balancing-cluster.webp)
+![عنقود SafeKit farm لموازنة أحمال الشبكة: تُرسل حركة المستخدمين إلى عنوان IP افتراضي وتُوزّع على أربعة خوادم دون موازن أحمال عتادي](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit 네트워크 로드 밸런싱 팜 클러스터: 가상 IP를 통해 사용자 트래픽을 서버에 분산하고 서버 장애 시 자동으로 장애 조치"
+image_alt: "SafeKit 네트워크 로드 밸런싱 팜 클러스터: 사용자 트래픽을 가상 IP로 보내 하드웨어 로드 밸런서 없이 네 대의 서버에 분산"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm 클러스터: 하드웨어 부하 분산 장치 없이 Windows 또�
 
 </div>
 
-![SafeKit 네트워크 로드 밸런싱 팜 클러스터: 가상 IP를 통해 사용자 트래픽을 서버에 분산하고 서버 장애 시 자동으로 장애 조치](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit 네트워크 로드 밸런싱 팜 클러스터: 사용자 트래픽을 가상 IP로 보내 하드웨어 로드 밸런서 없이 네 대의 서버에 분산](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

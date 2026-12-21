@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "在 SafeKit 集群中升级应用程序：一台服务器更新时，另一台继续为用户提供服务"
+image_alt: "在 SafeKit 集群中升级应用程序：管理员在服务器 1 上安装新软件包，同时外部用户继续连接到服务器 2"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![在 SafeKit 集群中升级应用程序：一台服务器更新时，另一台继续为用户提供服务](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![在 SafeKit 集群中升级应用程序：管理员在服务器 1 上安装新软件包，同时外部用户继续连接到服务器 2](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

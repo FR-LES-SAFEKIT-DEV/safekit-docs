@@ -8,7 +8,7 @@ topics: "Microsoft NLB のマルチキャストモード, Microsoft NLB の IGMP
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "ネットワークスイッチにトラフィックを氾濫させる Microsoft NLB と、3 台のサーバーに適切に分散する SafeKit ファームクラスターの比較"
+image_alt: "Microsoft NLB ではネットワーク管理者によるルーター設定が必要ですが、SafeKit ファームクラスターはネットワーク設定なしで 3 台のサーバーにトラフィックを分散"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft NLB の負荷分散にはスイッチやルーターの特別な設定
 
 </div>
 
-![ネットワークスイッチにトラフィックを氾濫させる Microsoft NLB と、3 台のサーバーに適切に分散する SafeKit ファームクラスターの比較](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB ではネットワーク管理者によるルーター設定が必要ですが、SafeKit ファームクラスターはネットワーク設定なしで 3 台のサーバーにトラフィックを分散](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

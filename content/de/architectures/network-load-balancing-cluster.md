@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit-Farm-Cluster für Netzwerk-Lastverteilung: Benutzerverkehr wird über eine virtuelle IP auf Server verteilt, mit automatischem Failover bei Serverausfall"
+image_alt: "SafeKit-Farm-Cluster für Netzwerk-Lastverteilung: Benutzerverkehr wird an eine virtuelle IP gesendet und ohne Hardware-Load-Balancer auf vier Server verteilt"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit-Farm-Cluster: Netzwerk-Lastverteilung auf einer virtuellen IP mit automa
 
 </div>
 
-![SafeKit-Farm-Cluster für Netzwerk-Lastverteilung: Benutzerverkehr wird über eine virtuelle IP auf Server verteilt, mit automatischem Failover bei Serverausfall](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit-Farm-Cluster für Netzwerk-Lastverteilung: Benutzerverkehr wird an eine virtuelle IP gesendet und ohne Hardware-Load-Balancer auf vier Server verteilt](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

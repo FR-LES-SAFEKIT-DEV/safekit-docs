@@ -8,7 +8,7 @@ topics: "Upgrading a High Availability Application Protected by SafeKit, VM-Leve
 hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-level-ha, app-level-ha, choosing-the-right-upgrade-strategy, conclusion"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "Upgrading an application in a SafeKit cluster: one server is updated while the other keeps serving users"
+image_alt: "Upgrading an application in a SafeKit cluster: an administrator installs the new package on server 1 while external users stay connected to server 2"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ How to upgrade an application protected by SafeKit: minor and major upgrades, ro
 
 </div>
 
-![Upgrading an application in a SafeKit cluster: one server is updated while the other keeps serving users](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![Upgrading an application in a SafeKit cluster: an administrator installs the new package on server 1 while external users stay connected to server 2](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

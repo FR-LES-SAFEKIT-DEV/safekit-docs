@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "管理员从笔记本电脑测试 SafeKit 镜像集群的虚拟 IP 地址"
+image_alt: "测试 SafeKit 镜像集群的虚拟 IP 地址：主服务器响应每个请求，备用服务器通过实时复制保持待命"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![管理员从笔记本电脑测试 SafeKit 镜像集群的虚拟 IP 地址](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![测试 SafeKit 镜像集群的虚拟 IP 地址：主服务器响应每个请求，备用服务器通过实时复制保持待命](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 14 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "Prueba de la dirección IP virtual de un clúster mirror SafeKit desde el portátil de un administrador"
+image_alt: "Prueba de la IP virtual de un clúster mirror SafeKit: el servidor primario responde a cada solicitud mientras el servidor de respaldo permanece en espera con replicación en tiempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Cómo probar la IP virtual de un clúster mirror SafeKit: disponibilidad, conmut
 
 </div>
 
-![Prueba de la dirección IP virtual de un clúster mirror SafeKit desde el portátil de un administrador](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![Prueba de la IP virtual de un clúster mirror SafeKit: el servidor primario responde a cada solicitud mientras el servidor de respaldo permanece en espera con replicación en tiempo real](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

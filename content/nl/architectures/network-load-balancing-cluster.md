@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit-farmcluster voor netwerktaakverdeling: gebruikersverkeer wordt via een virtueel IP-adres over servers verdeeld, met automatische failover bij serveruitval"
+image_alt: "SafeKit-farmcluster voor netwerktaakverdeling: gebruikersverkeer wordt naar een virtueel IP-adres gestuurd en zonder hardwareloadbalancer over vier servers verdeeld"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm-cluster: netwerkloadbalancing op een virtueel IP-adres met automati
 
 </div>
 
-![SafeKit-farmcluster voor netwerktaakverdeling: gebruikersverkeer wordt via een virtueel IP-adres over servers verdeeld, met automatische failover bij serveruitval](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit-farmcluster voor netwerktaakverdeling: gebruikersverkeer wordt naar een virtueel IP-adres gestuurd en zonder hardwareloadbalancer over vier servers verdeeld](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

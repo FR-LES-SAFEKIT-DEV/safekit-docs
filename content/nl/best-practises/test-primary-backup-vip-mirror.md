@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 16 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "Test van het virtuele IP-adres van een SafeKit-mirrorcluster vanaf de laptop van een beheerder"
+image_alt: "Test van het virtuele IP-adres van een SafeKit-mirrorcluster: de primaire server beantwoordt elk verzoek terwijl de back-upserver met realtime replicatie stand-by blijft"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Het virtuele IP-adres van een SafeKit mirror-cluster testen: beschikbaarheid, fa
 
 </div>
 
-![Test van het virtuele IP-adres van een SafeKit-mirrorcluster vanaf de laptop van een beheerder](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![Test van het virtuele IP-adres van een SafeKit-mirrorcluster: de primaire server beantwoordt elk verzoek terwijl de back-upserver met realtime replicatie stand-by blijft](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

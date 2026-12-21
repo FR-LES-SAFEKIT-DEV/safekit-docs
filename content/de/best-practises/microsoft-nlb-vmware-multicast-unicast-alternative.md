@@ -8,7 +8,7 @@ topics: "Microsoft NLB im Multicast-Modus, Microsoft NLB im Multicast-Modus mit 
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "Microsoft NLB überflutet den Netzwerk-Switch im Vergleich zu einem SafeKit-Farm-Cluster, der den Verkehr gezielt auf drei Server verteilt"
+image_alt: "Microsoft NLB benötigt einen Netzwerkadministrator zur Konfiguration des Routers, während der SafeKit-Farm-Cluster den Datenverkehr ohne Netzwerkkonfiguration auf drei Server verteilt"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft-NLB-Lastenausgleich kann spezielle Switch- oder Router-Einstellungen e
 
 </div>
 
-![Microsoft NLB überflutet den Netzwerk-Switch im Vergleich zu einem SafeKit-Farm-Cluster, der den Verkehr gezielt auf drei Server verteilt](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB benötigt einen Netzwerkadministrator zur Konfiguration des Routers, während der SafeKit-Farm-Cluster den Datenverkehr ohne Netzwerkkonfiguration auf drei Server verteilt](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

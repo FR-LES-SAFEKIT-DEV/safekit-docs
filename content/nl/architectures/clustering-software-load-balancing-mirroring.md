@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "Meerlaagse SafeKit-architectuur: webfarmcluster met taakverdeling verbonden met een databasemirrorcluster met realtime replicatie"
+image_alt: "Meerlaagse SafeKit-architectuur: webfarmcluster met softwarematige taakverdeling op de servers, verbonden met een databasemirrorcluster dat lokale schijven realtime repliceert"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Combineer SafeKit farm- en mirror-modules: loadbalancing schaalt de front-end, t
 
 </div>
 
-![Meerlaagse SafeKit-architectuur: webfarmcluster met taakverdeling verbonden met een databasemirrorcluster met realtime replicatie](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![Meerlaagse SafeKit-architectuur: webfarmcluster met softwarematige taakverdeling op de servers, verbonden met een databasemirrorcluster dat lokale schijven realtime repliceert](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

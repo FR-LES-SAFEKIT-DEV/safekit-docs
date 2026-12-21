@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "リクエストを 3 台のサーバーに分散する SafeKit ファームクラスターの負荷分散仮想 IP アドレスをテスト"
+image_alt: "SafeKit ファームクラスターの負荷分散仮想 IP アドレスをテスト：各リクエストが別のサーバーに送られ、テスト画面に色のモザイクとして表示"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm クラスターの負荷分散仮想 IP のテスト方法：ノー
 
 </div>
 
-![リクエストを 3 台のサーバーに分散する SafeKit ファームクラスターの負荷分散仮想 IP アドレスをテスト](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![SafeKit ファームクラスターの負荷分散仮想 IP アドレスをテスト：各リクエストが別のサーバーに送られ、テスト画面に色のモザイクとして表示](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

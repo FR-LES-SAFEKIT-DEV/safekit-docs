@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Lastverteilung, verbunden mit einem Datenbank-Mirror-Cluster mit Echtzeitreplikation"
+image_alt: "Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Software-Lastverteilung auf den Servern, verbunden mit einem Datenbank-Mirror-Cluster, der lokale Datenträger in Echtzeit repliziert"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Kombinieren Sie SafeKit-Farm- und Mirror-Module: Lastverteilung skaliert das Fro
 
 </div>
 
-![Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Lastverteilung, verbunden mit einem Datenbank-Mirror-Cluster mit Echtzeitreplikation](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![Mehrschichtige SafeKit-Architektur: Web-Farm-Cluster mit Software-Lastverteilung auf den Servern, verbunden mit einem Datenbank-Mirror-Cluster, der lokale Datenträger in Echtzeit repliziert](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

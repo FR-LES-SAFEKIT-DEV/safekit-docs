@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit 网络负载均衡农场集群：通过虚拟 IP 将用户流量分配到各服务器，并在服务器故障时自动转移"
+image_alt: "SafeKit 网络负载均衡农场集群：用户流量发送至虚拟 IP 并分配到四台服务器，无需硬件负载均衡器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm 集群：基于虚拟 IP 的网络负载均衡，在 Windows 或 Li
 
 </div>
 
-![SafeKit 网络负载均衡农场集群：通过虚拟 IP 将用户流量分配到各服务器，并在服务器故障时自动转移](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit 网络负载均衡农场集群：用户流量发送至虚拟 IP 并分配到四台服务器，无需硬件负载均衡器](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

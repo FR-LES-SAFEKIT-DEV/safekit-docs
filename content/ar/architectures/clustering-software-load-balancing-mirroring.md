@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "بنية SafeKit متعددة الطبقات: عنقود farm للويب مع موازنة الأحمال متصل بعنقود mirror لقاعدة البيانات مع النسخ المتماثل في الوقت الحقيقي"
+image_alt: "بنية SafeKit متعددة الطبقات: عنقود farm للويب بموازنة أحمال برمجية على الخوادم، متصل بعنقود mirror لقاعدة البيانات ينسخ الأقراص المحلية في الوقت الحقيقي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![بنية SafeKit متعددة الطبقات: عنقود farm للويب مع موازنة الأحمال متصل بعنقود mirror لقاعدة البيانات مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![بنية SafeKit متعددة الطبقات: عنقود farm للويب بموازنة أحمال برمجية على الخوادم، متصل بعنقود mirror لقاعدة البيانات ينسخ الأقراص المحلية في الوقت الحقيقي](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

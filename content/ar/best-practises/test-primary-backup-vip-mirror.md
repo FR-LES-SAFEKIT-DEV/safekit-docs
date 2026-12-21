@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.16 | Translation LLM | 16 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "اختبار عنوان IP الافتراضي لعنقود SafeKit mirror من حاسوب محمول للمسؤول"
+image_alt: "اختبار عنوان IP الافتراضي لعنقود SafeKit mirror: يستجيب الخادم الأساسي لكل طلب بينما يبقى الخادم الاحتياطي في وضع الاستعداد مع النسخ المتماثل في الوقت الحقيقي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![اختبار عنوان IP الافتراضي لعنقود SafeKit mirror من حاسوب محمول للمسؤول](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![اختبار عنوان IP الافتراضي لعنقود SafeKit mirror: يستجيب الخادم الأساسي لكل طلب بينما يبقى الخادم الاحتياطي في وضع الاستعداد مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

@@ -8,7 +8,7 @@ topics: "1. Key principles, 2. Prerequisite: the SafeKit mosaic, 3. Test 1 – D
 hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distribution-of-connections, 4-test-2--change-of-dispatching-server, 5-test-3--checking-garp-rerouting-with-arp--a, 6-test-4--end-to-end-check-with-wireshark-windows-or-tcpdump-linux, 7-which-workstations-to-test-from, 8-summary-of-expected-results, 9-troubleshooting, demonstration-of-the-safekit-farm-solution"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "Testing the load balancing virtual IP address of a SafeKit farm cluster spreading requests across three servers"
+image_alt: "Testing the load balancing virtual IP address of a SafeKit farm cluster: each request goes to a different server, shown as a color mosaic on the tester's screen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ How to test the load balancing virtual IP of a SafeKit farm cluster: traffic dis
 
 </div>
 
-![Testing the load balancing virtual IP address of a SafeKit farm cluster spreading requests across three servers](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![Testing the load balancing virtual IP address of a SafeKit farm cluster: each request goes to a different server, shown as a color mosaic on the tester's screen](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

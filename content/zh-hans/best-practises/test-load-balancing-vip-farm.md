@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "测试 SafeKit 农场集群的负载均衡虚拟 IP 地址，将请求分配到三台服务器"
+image_alt: "测试 SafeKit 农场集群的负载均衡虚拟 IP 地址：每个请求发送至不同服务器，并在测试屏幕上显示为彩色马赛克"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![测试 SafeKit 农场集群的负载均衡虚拟 IP 地址，将请求分配到三台服务器](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![测试 SafeKit 农场集群的负载均衡虚拟 IP 地址：每个请求发送至不同服务器，并在测试屏幕上显示为彩色马赛克](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

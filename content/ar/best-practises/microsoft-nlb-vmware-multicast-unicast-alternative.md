@@ -8,7 +8,7 @@ topics: "وضع البث المتعدد في Microsoft NLB, البث المتع�
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "مقارنة إغراق Microsoft NLB لمبدّل الشبكة بتوزيع عنقود SafeKit farm حركة المرور بشكل منظم على ثلاثة خوادم"
+image_alt: "يتطلب Microsoft NLB مسؤول شبكة لتهيئة الموجّه، بينما يوازن عنقود SafeKit farm حركة المرور بين ثلاثة خوادم دون إعداد الشبكة"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![مقارنة إغراق Microsoft NLB لمبدّل الشبكة بتوزيع عنقود SafeKit farm حركة المرور بشكل منظم على ثلاثة خوادم](/images/en/safekit-microsoft-nlb-alternative.webp)
+![يتطلب Microsoft NLB مسؤول شبكة لتهيئة الموجّه، بينما يوازن عنقود SafeKit farm حركة المرور بين ثلاثة خوادم دون إعداد الشبكة](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

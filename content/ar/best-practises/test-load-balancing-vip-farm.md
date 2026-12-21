@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.13 | glossaire 2026-11-05.16 | Translation LLM | 16 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm يوزع الطلبات على ثلاثة خوادم"
+image_alt: "اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm: يذهب كل طلب إلى خادم مختلف، ويظهر ذلك كفسيفساء ملونة على شاشة المختبِر"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm يوزع الطلبات على ثلاثة خوادم](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![اختبار عنوان IP الافتراضي لموازنة الأحمال في عنقود SafeKit farm: يذهب كل طلب إلى خادم مختلف، ويظهر ذلك كفسيفساء ملونة على شاشة المختبِر](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

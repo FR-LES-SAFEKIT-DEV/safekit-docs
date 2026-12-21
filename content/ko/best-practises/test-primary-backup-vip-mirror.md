@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-virtual-ip-vip-configuration, 3-test
 translation: "translate_md 2026-11-05.10 | glossaire 2026-11-05.14 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-test-primary-backup-vip-mirror.jpg"
 display_image: "/images/en/safekit-test-primary-backup-vip-mirror.webp"
-image_alt: "관리자 노트북에서 SafeKit 미러 클러스터의 가상 IP 주소 테스트"
+image_alt: "SafeKit 미러 클러스터의 가상 IP 주소 테스트: 기본 서버가 모든 요청에 응답하고 백업 서버는 실시간 복제를 받으며 대기"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit mirror 클러스터의 가상 IP 테스트 방법: 가용성, 장애 조
 
 </div>
 
-![관리자 노트북에서 SafeKit 미러 클러스터의 가상 IP 주소 테스트](/images/en/safekit-test-primary-backup-vip-mirror.webp)
+![SafeKit 미러 클러스터의 가상 IP 주소 테스트: 기본 서버가 모든 요청에 응답하고 백업 서버는 실시간 복제를 받으며 대기](/images/en/safekit-test-primary-backup-vip-mirror.webp)
 
 </div>
 

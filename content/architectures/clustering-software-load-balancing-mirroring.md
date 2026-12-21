@@ -8,7 +8,7 @@ topics: "High availability and scalability of critical web and database applicat
 hashpart: "high-availability-and-scalability-of-critical-web-and-database-applications-with-the-safekit-clustering-software"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "Multi-tier SafeKit architecture: web farm cluster with load balancing connected to a database mirror cluster with real-time replication"
+image_alt: "Multi-tier SafeKit architecture: web farm cluster with software load balancing on the servers, connected to a database mirror cluster replicating local disks in real time"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Combine SafeKit farm and mirror modules: load balancing scales the front end whi
 
 </div>
 
-![Multi-tier SafeKit architecture: web farm cluster with load balancing connected to a database mirror cluster with real-time replication](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![Multi-tier SafeKit architecture: web farm cluster with software load balancing on the servers, connected to a database mirror cluster replicating local disks in real time](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

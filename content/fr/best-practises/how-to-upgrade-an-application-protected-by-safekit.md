@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 59 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "Mise à jour d’une application dans un cluster SafeKit : un serveur est mis à jour tandis que l’autre continue de servir les utilisateurs"
+image_alt: "Mise à jour d’une application dans un cluster SafeKit : un administrateur installe le nouveau paquet sur le serveur 1 tandis que les utilisateurs externes restent connectés au serveur 2"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Mettre à niveau une application protégée par SafeKit : mises à jour mineures
 
 </div>
 
-![Mise à jour d’une application dans un cluster SafeKit : un serveur est mis à jour tandis que l’autre continue de servir les utilisateurs](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![Mise à jour d’une application dans un cluster SafeKit : un administrateur installe le nouveau paquet sur le serveur 1 tandis que les utilisateurs externes restent connectés au serveur 2](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

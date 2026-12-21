@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit のネットワーク負荷分散ファームクラスター：仮想 IP を介してユーザーのトラフィックをサーバーに分散し、障害時に自動フェイルオーバー"
+image_alt: "SafeKit のネットワーク負荷分散ファームクラスター：ユーザーのトラフィックを仮想 IP に送り、ハードウェアロードバランサーなしで 4 台のサーバーに分散"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm クラスター：Windows または Linux サーバー間で仮想 
 
 </div>
 
-![SafeKit のネットワーク負荷分散ファームクラスター：仮想 IP を介してユーザーのトラフィックをサーバーに分散し、障害時に自動フェイルオーバー](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit のネットワーク負荷分散ファームクラスター：ユーザーのトラフィックを仮想 IP に送り、ハードウェアロードバランサーなしで 4 台のサーバーに分散](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

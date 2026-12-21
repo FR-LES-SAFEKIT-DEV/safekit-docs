@@ -8,7 +8,7 @@ topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB �
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "Microsoft NLB 向网络交换机泛洪，与 SafeKit 农场集群将流量有序分配到三台服务器的比较"
+image_alt: "Microsoft NLB 需要网络管理员配置路由器，而 SafeKit 农场集群无需网络配置即可将流量分配到三台服务器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKi
 
 </div>
 
-![Microsoft NLB 向网络交换机泛洪，与 SafeKit 农场集群将流量有序分配到三台服务器的比较](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB 需要网络管理员配置路由器，而 SafeKit 农场集群无需网络配置即可将流量分配到三台服务器](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

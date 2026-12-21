@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "다계층 SafeKit 아키텍처: 로드 밸런싱을 수행하는 웹 팜 클러스터와 실시간 복제를 수행하는 데이터베이스 미러 클러스터 연결"
+image_alt: "다계층 SafeKit 아키텍처: 서버에서 소프트웨어 로드 밸런싱을 수행하는 웹 팜 클러스터가 로컬 디스크를 실시간 복제하는 데이터베이스 미러 클러스터에 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit farm 및 mirror 모듈 결합: Windows 및 Linux에서 부하 분산은 
 
 </div>
 
-![다계층 SafeKit 아키텍처: 로드 밸런싱을 수행하는 웹 팜 클러스터와 실시간 복제를 수행하는 데이터베이스 미러 클러스터 연결](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![다계층 SafeKit 아키텍처: 서버에서 소프트웨어 로드 밸런싱을 수행하는 웹 팜 클러스터가 로컬 디스크를 실시간 복제하는 데이터베이스 미러 클러스터에 연결](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

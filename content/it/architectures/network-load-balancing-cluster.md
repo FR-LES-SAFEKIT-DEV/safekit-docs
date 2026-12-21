@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-22.1 | glossaire 2026-11-22.4 | Translation LLM | 41 expressions"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "Cluster farm SafeKit con bilanciamento del carico di rete: traffico degli utenti distribuito tra i server tramite un IP virtuale, con failover automatico in caso di guasto"
+image_alt: "Cluster farm SafeKit con bilanciamento del carico di rete: traffico degli utenti inviato a un IP virtuale e distribuito su quattro server, senza bilanciatore hardware"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Cluster farm SafeKit: bilanciamento del carico di rete su un IP virtuale con fai
 
 </div>
 
-![Cluster farm SafeKit con bilanciamento del carico di rete: traffico degli utenti distribuito tra i server tramite un IP virtuale, con failover automatico in caso di guasto](/images/en/safekit-network-load-balancing-cluster.webp)
+![Cluster farm SafeKit con bilanciamento del carico di rete: traffico degli utenti inviato a un IP virtuale e distribuito su quattro server, senza bilanciatore hardware](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

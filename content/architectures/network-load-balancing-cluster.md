@@ -8,7 +8,7 @@ topics: "SafeKit farm cluster: software load balancing and automatic failover, H
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 image: "/images/en/safekit-network-load-balancing-cluster.jpg"
 display_image: "/images/en/safekit-network-load-balancing-cluster.webp"
-image_alt: "SafeKit network load balancing farm cluster: user traffic shared on a virtual IP across servers, with automatic failover of a failed server"
+image_alt: "SafeKit network load balancing farm cluster: user traffic sent to a virtual IP and shared across four servers, without a hardware load balancer"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit farm cluster: network load balancing on a virtual IP with automatic fail
 
 </div>
 
-![SafeKit network load balancing farm cluster: user traffic shared on a virtual IP across servers, with automatic failover of a failed server](/images/en/safekit-network-load-balancing-cluster.webp)
+![SafeKit network load balancing farm cluster: user traffic sent to a virtual IP and shared across four servers, without a hardware load balancer](/images/en/safekit-network-load-balancing-cluster.webp)
 
 </div>
 

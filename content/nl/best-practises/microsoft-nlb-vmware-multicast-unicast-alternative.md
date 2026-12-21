@@ -8,7 +8,7 @@ topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microso
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "Microsoft NLB overspoelt de netwerkswitch tegenover een SafeKit-farmcluster dat verkeer gecontroleerd over drie servers verdeelt"
+image_alt: "Microsoft NLB vereist een netwerkbeheerder om de router te configureren, terwijl het SafeKit-farmcluster verkeer over drie servers verdeelt zonder netwerkconfiguratie"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft NLB-loadbalancing kan speciale switch- of routerinstellingen vereisen.
 
 </div>
 
-![Microsoft NLB overspoelt de netwerkswitch tegenover een SafeKit-farmcluster dat verkeer gecontroleerd over drie servers verdeelt](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB vereist een netwerkbeheerder om de router te configureren, terwijl het SafeKit-farmcluster verkeer over drie servers verdeelt zonder netwerkconfiguratie](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

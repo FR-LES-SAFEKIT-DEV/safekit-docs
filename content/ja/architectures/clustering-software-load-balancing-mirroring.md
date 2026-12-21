@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "SafeKit の多層アーキテクチャ：負荷分散を行う Web ファームクラスターを、リアルタイムレプリケーションを行うデータベースミラークラスターに接続"
+image_alt: "SafeKit の多層アーキテクチャ：サーバー上でソフトウェアによる負荷分散を行う Web ファームクラスターを、ローカルディスクをリアルタイムに複製するデータベースミラークラスターに接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit の farm と mirror を併用：負荷分散でフロントエンドを�
 
 </div>
 
-![SafeKit の多層アーキテクチャ：負荷分散を行う Web ファームクラスターを、リアルタイムレプリケーションを行うデータベースミラークラスターに接続](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![SafeKit の多層アーキテクチャ：サーバー上でソフトウェアによる負荷分散を行う Web ファームクラスターを、ローカルディスクをリアルタイムに複製するデータベースミラークラスターに接続](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 

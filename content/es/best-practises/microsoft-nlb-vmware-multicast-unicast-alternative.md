@@ -8,7 +8,7 @@ topics: "Modo multicast de Microsoft NLB, Multicast de Microsoft NLB con IGMP, M
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "Microsoft NLB inundando el conmutador de red frente al clúster farm SafeKit que distribuye el tráfico de forma controlada entre tres servidores"
+image_alt: "Microsoft NLB requiere que un administrador de red configure el router, mientras que el clúster farm de SafeKit distribuye el tráfico entre tres servidores sin configurar la red"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ El equilibrio de carga Microsoft NLB puede requerir ajustes especiales de switch
 
 </div>
 
-![Microsoft NLB inundando el conmutador de red frente al clúster farm SafeKit que distribuye el tráfico de forma controlada entre tres servidores](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB requiere que un administrador de red configure el router, mientras que el clúster farm de SafeKit distribuye el tráfico entre tres servidores sin configurar la red](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

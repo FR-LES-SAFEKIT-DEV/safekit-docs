@@ -8,7 +8,7 @@ topics: "Microsoft NLB multicast mode, Microsoft NLB multicast with IGMP, Micros
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
-image_alt: "Microsoft NLB flooding the network switch versus the SafeKit farm cluster balancing traffic cleanly across three servers"
+image_alt: "Microsoft NLB requires a network administrator to configure the router, while the SafeKit farm cluster balances traffic across three servers with no network setup"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Microsoft NLB load balancing may require special switch or router settings. Safe
 
 </div>
 
-![Microsoft NLB flooding the network switch versus the SafeKit farm cluster balancing traffic cleanly across three servers](/images/en/safekit-microsoft-nlb-alternative.webp)
+![Microsoft NLB requires a network administrator to configure the router, while the SafeKit farm cluster balances traffic across three servers with no network setup](/images/en/safekit-microsoft-nlb-alternative.webp)
 
 </div>
 

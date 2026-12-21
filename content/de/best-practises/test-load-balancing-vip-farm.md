@@ -9,7 +9,7 @@ hashpart: "1-key-principles, 2-prerequisite-the-safekit-mosaic, 3-test-1--distri
 translation: "translate_md 2026-11-05.12 | glossaire 2026-11-05.15 | Translation LLM | 17 expressions"
 image: "/images/en/safekit-test-load-balancing-vip-farm.jpg"
 display_image: "/images/en/safekit-test-load-balancing-vip-farm.webp"
-image_alt: "Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters, der Anfragen auf drei Server verteilt"
+image_alt: "Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters: Jede Anfrage geht an einen anderen Server, dargestellt als Farbmosaik auf dem Bildschirm des Testers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ So testen Sie die virtuelle IP für Lastverteilung eines SafeKit-Farm-Clusters: 
 
 </div>
 
-![Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters, der Anfragen auf drei Server verteilt](/images/en/safekit-test-load-balancing-vip-farm.webp)
+![Test der virtuellen IP-Adresse zur Lastverteilung eines SafeKit-Farm-Clusters: Jede Anfrage geht an einen anderen Server, dargestellt als Farbmosaik auf dem Bildschirm des Testers](/images/en/safekit-test-load-balancing-vip-farm.webp)
 
 </div>
 

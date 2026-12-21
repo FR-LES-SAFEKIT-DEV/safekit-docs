@@ -9,7 +9,7 @@ hashpart: "upgrading-a-high-availability-application-protected-by-safekit, vm-le
 translation: "translate_md 2026-11-20.1 | glossaire 2026-11-20.3 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.jpg"
 display_image: "/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp"
-image_alt: "ترقية تطبيق في عنقود SafeKit: يُحدّث أحد الخادمين بينما يواصل الآخر خدمة المستخدمين"
+image_alt: "ترقية تطبيق في عنقود SafeKit: يثبّت المسؤول الحزمة الجديدة على الخادم 1 بينما يظل المستخدمون الخارجيون متصلين بالخادم 2"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![ترقية تطبيق في عنقود SafeKit: يُحدّث أحد الخادمين بينما يواصل الآخر خدمة المستخدمين](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
+![ترقية تطبيق في عنقود SafeKit: يثبّت المسؤول الحزمة الجديدة على الخادم 1 بينما يظل المستخدمون الخارجيون متصلين بالخادم 2](/images/en/safekit-how-to-upgrade-an-application-protected-by-safekit.webp)
 
 </div>
 

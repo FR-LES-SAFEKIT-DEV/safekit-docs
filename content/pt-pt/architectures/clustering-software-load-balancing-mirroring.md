@@ -9,7 +9,7 @@ hashpart: "high-availability-and-scalability-of-critical-web-and-database-applic
 translation: "translate_md 2026-11-21.2 | glossaire 2026-11-21.11 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-clustering-software-load-balancing-mirroring.jpg"
 display_image: "/images/en/safekit-clustering-software-load-balancing-mirroring.webp"
-image_alt: "Arquitetura SafeKit multicamada: cluster farm web com balanceamento de carga ligado a um cluster mirror de base de dados com replicação em tempo real"
+image_alt: "Arquitetura SafeKit multicamada: cluster farm web com balanceamento de carga por software nos servidores, ligado a um cluster mirror de base de dados que replica discos locais em tempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Combine módulos farm e mirror SafeKit: o balanceamento de carga escala o front-
 
 </div>
 
-![Arquitetura SafeKit multicamada: cluster farm web com balanceamento de carga ligado a um cluster mirror de base de dados com replicação em tempo real](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
+![Arquitetura SafeKit multicamada: cluster farm web com balanceamento de carga por software nos servidores, ligado a um cluster mirror de base de dados que replica discos locais em tempo real](/images/en/safekit-clustering-software-load-balancing-mirroring.webp)
 
 </div>
 
