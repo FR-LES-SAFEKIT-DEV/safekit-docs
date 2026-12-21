@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/safekit-pricing/"
 description: "SafeKit pricing: perpetual licences per server, free application modules and no Enterprise editions needed. Request a quote for Windows or Linux clusters."
 category: "home"
 lang: "en"
-topics: "Licensing model and pricing, Standard support and maintenance, Request a quote"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Request a quote, Licensing model and pricing, Standard support and maintenance"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
 image_alt: "SafeKit pricing: a validated price tag with coins and a license key for simple, predictable high availability licensing"
@@ -19,6 +19,17 @@ schemaType: "WebPage"
 ---
 
 # ![SafeKit pricing: a validated price tag with coins and a license key for simple, predictable high availability licensing](/images/en/safekit-pricing.webp "w:120") SafeKit pricing {#safekit-pricing}
+
+## Request a quote {#information-to-include-in-your-quote-request}
+
+  * Specify the number of nodes. A standard SafeKit cluster typically has 2 nodes.
+  * Specify whether the nodes run Windows or Linux.
+  * Specify the application for application-level HA or the hypervisor for VM-level HA.
+
+
+**Note:** For VM-level HA, `hyperv.safe` and `kvm.safe` require only two SafeKit licenses for the two hypervisor hosts, regardless of the number of virtual machines replicated and restarted.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="English US" interestedIn="High Availability" enquiryType="Price Quote" destination="/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
 
 ## Licensing model and pricing {#licensing-model-and-pricing}
 
@@ -43,14 +54,3 @@ With an active support contract, standard support includes the following at no a
   * All service packs, updates and upgrades.
 
 Live support is available from the European Support Centre, Monday to Friday, 9:00 AM–5:00 PM. Incidents are acknowledged within four working hours of the Support Centre.
-
-## Request a quote {#information-to-include-in-your-quote-request}
-
-  * Specify the number of nodes. A standard SafeKit cluster typically has 2 nodes.
-  * Specify whether the nodes run Windows or Linux.
-  * Specify the application for application-level HA or the hypervisor for VM-level HA.
-
-
-**Note:** For VM-level HA, `hyperv.safe` and `kvm.safe` require only two SafeKit licenses for the two hypervisor hosts, regardless of the number of virtual machines replicated and restarted.
-
-{{< contact-marketo-form formId="8680" preferredLanguage="English US" interestedIn="High Availability" enquiryType="Price Quote" destination="/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}

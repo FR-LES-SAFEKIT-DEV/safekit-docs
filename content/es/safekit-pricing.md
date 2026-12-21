@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/es/safekit-pricing/"
 description: "Precios de SafeKit: licencias perpetuas por servidor, módulos de aplicación gratuitos, sin ediciones Enterprise. Solicite presupuesto para clústeres Windows o Linux."
 category: "home"
 lang: "es"
-topics: "Modelo de licencias y precios, Soporte y mantenimiento estándar, Solicitar un presupuesto"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Solicitar un presupuesto, Modelo de licencias y precios, Soporte y mantenimiento estándar"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 48 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![Precios de SafeKit: una etiqueta de precio validada con monedas y una clave de licencia para un licenciamiento de alta disponibilidad sencillo y predecible](/images/en/safekit-pricing.webp "w:120") Precios de SafeKit {#safekit-pricing}
+
+## Solicitar un presupuesto {#information-to-include-in-your-quote-request}
+
+  * Especifique el número de nodos. Un clúster estándar SafeKit suele tener 2 nodos.
+  * Especifique si los nodos ejecutan Windows o Linux.
+  * Especifique la aplicación para la alta disponibilidad a nivel de aplicación o el hipervisor para la alta disponibilidad a nivel de máquina virtual.
+
+
+**Nota:** Para la HA a nivel de VM, `hyperv.safe` y `kvm.safe` solo requieren dos licencias SafeKit para los dos hosts del hipervisor, independientemente del número de máquinas virtuales replicadas y reiniciadas.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="Spanish" interestedIn="High Availability" enquiryType="Price Quote" destination="/es/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Spain" businessPhone="0123456789" visibleFields="" >}}
 
 ## Modelo de licencias y precios {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ Con un contrato de soporte activo, el soporte estándar incluye lo siguiente sin
   * Todos los paquetes de servicio, actualizaciones y mejoras.
 
 El soporte en vivo está disponible desde el Centro de Soporte Europeo, de lunes a viernes, de 9:00 a. m. a 5:00 p. m. Los incidentes se reconocen en un plazo de cuatro horas laborables por parte del Centro de Soporte.
-
-## Solicitar un presupuesto {#information-to-include-in-your-quote-request}
-
-  * Especifique el número de nodos. Un clúster estándar SafeKit suele tener 2 nodos.
-  * Especifique si los nodos ejecutan Windows o Linux.
-  * Especifique la aplicación para la alta disponibilidad a nivel de aplicación o el hipervisor para la alta disponibilidad a nivel de máquina virtual.
-
-
-**Nota:** Para la HA a nivel de VM, `hyperv.safe` y `kvm.safe` solo requieren dos licencias SafeKit para los dos hosts del hipervisor, independientemente del número de máquinas virtuales replicadas y reiniciadas.
-
-{{< contact-marketo-form preferredLanguage="Spanish" interestedIn="High Availability" enquiryType="Price Quote" destination="/es/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Spain" businessPhone="0123456789" visibleFields="" >}}

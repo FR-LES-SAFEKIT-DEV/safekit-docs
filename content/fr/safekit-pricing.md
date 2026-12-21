@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/fr/safekit-pricing/"
 description: "Tarifs SafeKit : licences perpétuelles par serveur, modules applicatifs gratuits, aucune édition Enterprise requise. Demandez un devis pour vos clusters Windows ou Linux."
 category: "home"
 lang: "fr"
-topics: "Modèle de licence et tarification, Support et maintenance standard, Demander un devis"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Demander un devis, Modèle de licence et tarification, Support et maintenance standard"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 58 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![Tarifs SafeKit : une étiquette de prix validée avec des pièces et une clé de licence pour une tarification de haute disponibilité simple et prévisible](/images/en/safekit-pricing.webp "w:120") Tarifs SafeKit {#safekit-pricing}
+
+## Demander un devis {#information-to-include-in-your-quote-request}
+
+  * Spécifiez le nombre de nœuds. Un cluster SafeKit standard comporte généralement 2 nœuds.
+  * Indiquez si les nœuds exécutent Windows ou Linux.
+  * Spécifiez l’application pour la haute disponibilité au niveau de l’application ou l’hyperviseur pour la haute disponibilité au niveau de la machine virtuelle.
+
+
+**Remarque :** Pour la haute disponibilité au niveau de la machine virtuelle, `hyperv.safe` et `kvm.safe` ne nécessitent que deux licences SafeKit pour les deux hôtes hyperviseurs, quel que soit le nombre de machines virtuelles répliquées et redémarrées.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="French" interestedIn="High Availability" enquiryType="Price Quote" destination="/fr/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="France" businessPhone="0123456789" visibleFields="" >}}
 
 ## Modèle de licence et tarification {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ Avec un contrat de support actif, le support standard comprend les éléments su
   * Tous les Service Packs, mises à jour et mises à niveau.
 
 Le support en direct est disponible auprès du Centre de support européen, du lundi au vendredi, de 9h00 à 17h00. Les incidents sont pris en compte dans les quatre heures ouvrables suivant leur signalement au Centre de support.
-
-## Demander un devis {#information-to-include-in-your-quote-request}
-
-  * Spécifiez le nombre de nœuds. Un cluster SafeKit standard comporte généralement 2 nœuds.
-  * Indiquez si les nœuds exécutent Windows ou Linux.
-  * Spécifiez l’application pour la haute disponibilité au niveau de l’application ou l’hyperviseur pour la haute disponibilité au niveau de la machine virtuelle.
-
-
-**Remarque :** Pour la haute disponibilité au niveau de la machine virtuelle, `hyperv.safe` et `kvm.safe` ne nécessitent que deux licences SafeKit pour les deux hôtes hyperviseurs, quel que soit le nombre de machines virtuelles répliquées et redémarrées.
-
-{{< contact-marketo-form preferredLanguage="French" interestedIn="High Availability" enquiryType="Price Quote" destination="/fr/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="France" businessPhone="0123456789" visibleFields="" >}}

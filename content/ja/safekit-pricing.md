@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/safekit-pricing/"
 description: "SafeKit の価格：サーバー単位の永久ライセンス、無料のアプリケーションモジュール、Enterprise 版不要。Windows または Linux クラスターのお見積もり。"
 category: "home"
 lang: "ja"
-topics: "ライセンスモデルと価格, 標準サポートおよびメンテナンス, お見積もりを依頼する"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "お見積もりを依頼する, ライセンスモデルと価格, 標準サポートおよびメンテナンス"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 49 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![SafeKit の価格：シンプルで予測しやすい高可用性ライセンスを表す、確認済みの値札、硬貨、ライセンスキー](/images/en/safekit-pricing.webp "w:120") SafeKit の価格 {#safekit-pricing}
+
+## お見積もりを依頼する {#information-to-include-in-your-quote-request}
+
+  * ノード数を指定します。標準的な SafeKit クラスターには通常 2 つのノードがあります。
+  * ノードで Windows または Linux を実行するかどうかを指定します。
+  * アプリケーションレベルの HA の場合はアプリケーションを、VM レベルの HA の場合はハイパーバイザーを指定します。
+
+
+**注：** VM レベルの HA の場合、`hyperv.safe` および `kvm.safe` は、複製および再起動される仮想マシンの数に関係なく、2 つのハイパーバイザーホストに対して 2 つの SafeKit ライセンスのみを必要とします。
+
+{{< contact-marketo-form formId="8680" preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="Price Quote" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}
 
 ## ライセンスモデルと価格 {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ SafeKit はオフラインでのライセンス認証に対応しているため
   * すべてのサービスパック、アップデート、アップグレード。
 
 ライブサポートは、欧州サポートセンターにて月曜日から金曜日の午前 9 時から午後 5 時までご利用いただけます。インシデントは、サポートセンターの営業時間内 4 時間以内に確認されます。
-
-## お見積もりを依頼する {#information-to-include-in-your-quote-request}
-
-  * ノード数を指定します。標準的な SafeKit クラスターには通常 2 つのノードがあります。
-  * ノードで Windows または Linux を実行するかどうかを指定します。
-  * アプリケーションレベルの HA の場合はアプリケーションを、VM レベルの HA の場合はハイパーバイザーを指定します。
-
-
-**注：** VM レベルの HA の場合、`hyperv.safe` および `kvm.safe` は、複製および再起動される仮想マシンの数に関係なく、2 つのハイパーバイザーホストに対して 2 つの SafeKit ライセンスのみを必要とします。
-
-{{< contact-marketo-form preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="Price Quote" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}

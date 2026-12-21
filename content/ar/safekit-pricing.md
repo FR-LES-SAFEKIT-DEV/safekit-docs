@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/safekit-pricing/"
 description: "أسعار SafeKit: تراخيص دائمة لكل خادم، ووحدات تطبيقات مجانية، ولا حاجة إلى إصدارات Enterprise. اطلب عرض سعر لمجموعات Windows أو Linux."
 category: "home"
 lang: "ar"
-topics: "نموذج الترخيص والتسعير, الدعم والصيانة القياسية, اطلب عرض سعر"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "اطلب عرض سعر, نموذج الترخيص والتسعير, الدعم والصيانة القياسية"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![أسعار SafeKit: بطاقة سعر معتمدة وعملات ومفتاح ترخيص لتراخيص توفر عالٍ بسيطة ويمكن توقع تكلفتها](/images/en/safekit-pricing.webp "w:120") أسعار SafeKit {#safekit-pricing}
+
+## اطلب عرض سعر {#information-to-include-in-your-quote-request}
+
+  * حدد عدد العُقد. تحتوي مجموعة SafeKit القياسية عادةً على عقدتين.
+  * حدد ما إذا كانت العُقد تعمل بنظام التشغيل Windows أو Linux.
+  * حدد التطبيق الخاص بالتوافر العالي على مستوى التطبيق أو برنامج المحاكاة الافتراضية الخاص بالتوافر العالي على مستوى الجهاز الظاهري.
+
+
+**ملاحظة:** بالنسبة للتوافر العالي على مستوى الجهاز الظاهري، يتطلب كل من `hyperv.safe` و `kvm.safe` ترخيصين فقط من SafeKit لمضيفي برنامج المحاكاة الافتراضية، بغض النظر عن عدد الأجهزة الظاهرية التي يتم نسخها وإعادة تشغيلها.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="AR" interestedIn="High Availability" enquiryType="Price Quote" destination="/ar/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
 
 ## نموذج الترخيص والتسعير {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ schemaType: "WebPage"
   * جميع حزم الخدمات والتحديثات والترقيات.
 
 يتوفر الدعم المباشر من مركز الدعم الأوروبي، من الاثنين إلى الجمعة، من الساعة 9:00 صباحًا إلى 5:00 مساءً. يتم الإقرار بالحوادث في غضون أربع ساعات عمل من مركز الدعم.
-
-## اطلب عرض سعر {#information-to-include-in-your-quote-request}
-
-  * حدد عدد العُقد. تحتوي مجموعة SafeKit القياسية عادةً على عقدتين.
-  * حدد ما إذا كانت العُقد تعمل بنظام التشغيل Windows أو Linux.
-  * حدد التطبيق الخاص بالتوافر العالي على مستوى التطبيق أو برنامج المحاكاة الافتراضية الخاص بالتوافر العالي على مستوى الجهاز الظاهري.
-
-
-**ملاحظة:** بالنسبة للتوافر العالي على مستوى الجهاز الظاهري، يتطلب كل من `hyperv.safe` و `kvm.safe` ترخيصين فقط من SafeKit لمضيفي برنامج المحاكاة الافتراضية، بغض النظر عن عدد الأجهزة الظاهرية التي يتم نسخها وإعادة تشغيلها.
-
-{{< contact-marketo-form preferredLanguage="AR" interestedIn="High Availability" enquiryType="Price Quote" destination="/ar/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}

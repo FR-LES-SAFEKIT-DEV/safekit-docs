@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/it/safekit-pricing/"
 description: "Prezzi SafeKit: licenze perpetue per server, moduli applicativi gratuiti e nessuna edizione Enterprise necessaria. Richiedi un preventivo per cluster Windows o Linux."
 category: "home"
 lang: "it"
-topics: "Modello di licenza e prezzi, Supporto e manutenzione standard, Richiedi un preventivo"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Richiedi un preventivo, Modello di licenza e prezzi, Supporto e manutenzione standard"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![Prezzi SafeKit: un cartellino del prezzo approvato con monete e una chiave di licenza per licenze di alta disponibilità semplici e prevedibili](/images/en/safekit-pricing.webp "w:120") Prezzi di SafeKit {#safekit-pricing}
+
+## Richiedi un preventivo {#information-to-include-in-your-quote-request}
+
+  * Specificare il numero di nodi. Un cluster SafeKit standard ha in genere 2 nodi.
+  * Specificare se i nodi eseguono Windows o Linux.
+  * Specificare l’applicazione per l’alta disponibilità a livello di applicazione o l’hypervisor per l’alta disponibilità a livello di VM.
+
+
+**Nota:** per l’HA a livello di VM, `hyperv.safe` e `kvm.safe` richiedono solo due licenze SafeKit per i due host hypervisor, indipendentemente dal numero di macchine virtuali replicate e riavviate.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="Italian" interestedIn="High Availability" enquiryType="Price Quote" destination="/it/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Italy" businessPhone="0123456789" visibleFields="" >}}
 
 ## Modello di licenza e prezzi {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ Con un contratto di assistenza attivo, l’assistenza standard include quanto se
   * Tutti i service pack, gli aggiornamenti e gli upgrade.
 
 Il supporto in tempo reale è disponibile presso il Centro di supporto europeo, dal lunedì al venerdì, dalle 9:00 alle 17:00. Gli incidenti vengono riconosciuti entro quattro ore lavorative dal Centro di supporto.
-
-## Richiedi un preventivo {#information-to-include-in-your-quote-request}
-
-  * Specificare il numero di nodi. Un cluster SafeKit standard ha in genere 2 nodi.
-  * Specificare se i nodi eseguono Windows o Linux.
-  * Specificare l’applicazione per l’alta disponibilità a livello di applicazione o l’hypervisor per l’alta disponibilità a livello di VM.
-
-
-**Nota:** per l’HA a livello di VM, `hyperv.safe` e `kvm.safe` richiedono solo due licenze SafeKit per i due host hypervisor, indipendentemente dal numero di macchine virtuali replicate e riavviate.
-
-{{< contact-marketo-form preferredLanguage="Italian" interestedIn="High Availability" enquiryType="Price Quote" destination="/it/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Italy" businessPhone="0123456789" visibleFields="" >}}

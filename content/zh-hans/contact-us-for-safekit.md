@@ -19,4 +19,4 @@ schemaType: "ContactPage"
 
 # ![联系 SafeKit 团队：通过电子邮件、聊天和支持耳机联系高可用性专家](/images/en/safekit-contact-us.webp "w:120") 联系我们，了解 SafeKit {#contact-us-about-safekit}
 
-{{< contact-marketo-form preferredLanguage="ZH-HANS" interestedIn="High Availability" enquiryType="" destination="/zh-hans/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="China" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form formId="8680" preferredLanguage="ZH-HANS" interestedIn="High Availability" enquiryType="" destination="/zh-hans/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="China" businessPhone="0123456789" visibleFields="" >}}

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-br/safekit-pricing/"
 description: "Preços do SafeKit: licenças perpétuas por servidor, módulos de aplicação gratuitos sem precisar de edições Enterprise. Solicite um orçamento para clusters Windows ou Linux."
 category: "home"
 lang: "pt-br"
-topics: "Modelo de licenciamento e preços, Suporte e manutenção padrão, Solicite um orçamento"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Solicite um orçamento, Modelo de licenciamento e preços, Suporte e manutenção padrão"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 50 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![Preços do SafeKit: uma etiqueta de preço validada com moedas e uma chave de licença para um licenciamento de alta disponibilidade simples e previsível](/images/en/safekit-pricing.webp "w:120") Preços do SafeKit {#safekit-pricing}
+
+## Solicite um orçamento {#information-to-include-in-your-quote-request}
+
+  * Especifique o número de nós. Um cluster SafeKit padrão geralmente tem 2 nós.
+  * Especifique se os nós executam Windows ou Linux.
+  * Especifique o aplicativo para HA no nível do aplicativo ou o hipervisor para HA no nível da VM.
+
+
+**Observação:** Para HA em nível de VM, `hyperv.safe` e `kvm.safe` exigem apenas duas licenças SafeKit para os dois hosts de hipervisor, independentemente do número de máquinas virtuais replicadas e reiniciadas.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="Brazilian Portuguese" interestedIn="High Availability" enquiryType="Price Quote" destination="/pt-br/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Brazil" businessPhone="0123456789" visibleFields="" >}}
 
 ## Modelo de licenciamento e preços {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ Com um contrato de suporte ativo, o suporte padrão inclui o seguinte sem custo 
   * Todos os pacotes de serviços, atualizações e upgrades.
 
 O suporte ao vivo está disponível no Centro de Suporte Europeu, de segunda a sexta-feira, das 9h às 17h. Os incidentes são reconhecidos em até quatro horas úteis do Centro de Suporte.
-
-## Solicite um orçamento {#information-to-include-in-your-quote-request}
-
-  * Especifique o número de nós. Um cluster SafeKit padrão geralmente tem 2 nós.
-  * Especifique se os nós executam Windows ou Linux.
-  * Especifique o aplicativo para HA no nível do aplicativo ou o hipervisor para HA no nível da VM.
-
-
-**Observação:** Para HA em nível de VM, `hyperv.safe` e `kvm.safe` exigem apenas duas licenças SafeKit para os dois hosts de hipervisor, independentemente do número de máquinas virtuais replicadas e reiniciadas.
-
-{{< contact-marketo-form preferredLanguage="Brazilian Portuguese" interestedIn="High Availability" enquiryType="Price Quote" destination="/pt-br/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Brazil" businessPhone="0123456789" visibleFields="" >}}

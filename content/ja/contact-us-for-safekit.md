@@ -19,4 +19,4 @@ schemaType: "ContactPage"
 
 # ![SafeKit チームへのお問い合わせ：高可用性の専門家に連絡するためのメール、チャット、サポート用ヘッドセット](/images/en/safekit-contact-us.webp "w:120") SafeKit に関するお問い合わせ {#contact-us-about-safekit}
 
-{{< contact-marketo-form preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form formId="8680" preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/de/safekit-pricing/"
 description: "SafeKit-Preise: unbefristete Lizenzen pro Server, kostenlose Anwendungsmodule, keine Enterprise-Editionen nötig. Fordern Sie ein Angebot für Windows- oder Linux-Cluster an."
 category: "home"
 lang: "de"
-topics: "Lizenzmodell und Preise, Standard-Support und -Wartung, Angebot anfordern"
-hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
+topics: "Angebot anfordern, Lizenzmodell und Preise, Standard-Support und -Wartung"
+hashpart: "information-to-include-in-your-quote-request, licensing-model-and-pricing, standard-support-and-maintenance"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 47 expressions"
 image: "/images/en/safekit-pricing.jpg"
 display_image: "/images/en/safekit-pricing.webp"
@@ -20,6 +20,17 @@ schemaType: "WebPage"
 ---
 
 # ![SafeKit-Preise: ein bestätigtes Preisschild mit Münzen und Lizenzschlüssel für eine einfache, planbare Hochverfügbarkeitslizenzierung](/images/en/safekit-pricing.webp "w:120") SafeKit-Preise {#safekit-pricing}
+
+## Angebot anfordern {#information-to-include-in-your-quote-request}
+
+  * Geben Sie die Anzahl der Knoten an. Ein Standard-SafeKit-Cluster hat in der Regel 2 Knoten.
+  * Geben Sie an, ob auf den Knoten Windows oder Linux ausgeführt wird.
+  * Geben Sie die Anwendung für die HA auf Anwendungsebene oder den Hypervisor für die HA auf VM-Ebene an.
+
+
+**Hinweis:** Für HA auf VM-Ebene benötigen `hyperv.safe` und `kvm.safe` nur zwei SafeKit-Lizenzen für die beiden Hypervisor-Hosts, unabhängig von der Anzahl der replizierten und neu gestarteten virtuellen Maschinen.
+
+{{< contact-marketo-form formId="8680" preferredLanguage="German" interestedIn="High Availability" enquiryType="Price Quote" destination="/de/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Germany" businessPhone="0123456789" visibleFields="" >}}
 
 ## Lizenzmodell und Preise {#licensing-model-and-pricing}
 
@@ -44,14 +55,3 @@ Bei einem aktiven Supportvertrag umfasst der Standard-Support ohne zusätzliche 
   * Alle Service Packs, Updates und Upgrades.
 
 Live-Support ist vom europäischen Support-Center von Montag bis Freitag von 9:00 bis 17:00 Uhr verfügbar. Vorfälle werden innerhalb von vier Arbeitsstunden vom Support-Center bestätigt.
-
-## Angebot anfordern {#information-to-include-in-your-quote-request}
-
-  * Geben Sie die Anzahl der Knoten an. Ein Standard-SafeKit-Cluster hat in der Regel 2 Knoten.
-  * Geben Sie an, ob auf den Knoten Windows oder Linux ausgeführt wird.
-  * Geben Sie die Anwendung für die HA auf Anwendungsebene oder den Hypervisor für die HA auf VM-Ebene an.
-
-
-**Hinweis:** Für HA auf VM-Ebene benötigen `hyperv.safe` und `kvm.safe` nur zwei SafeKit-Lizenzen für die beiden Hypervisor-Hosts, unabhängig von der Anzahl der replizierten und neu gestarteten virtuellen Maschinen.
-
-{{< contact-marketo-form preferredLanguage="German" interestedIn="High Availability" enquiryType="Price Quote" destination="/de/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Germany" businessPhone="0123456789" visibleFields="" >}}

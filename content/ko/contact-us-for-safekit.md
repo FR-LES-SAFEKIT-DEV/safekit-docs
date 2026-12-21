@@ -19,4 +19,4 @@ schemaType: "ContactPage"
 
 # ![SafeKit 팀에 문의: 고가용성 전문가에게 연락할 수 있는 이메일, 채팅 및 지원 헤드셋](/images/en/safekit-contact-us.webp "w:120") SafeKit 관련 문의하기 {#contact-us-about-safekit}
 
-{{< contact-marketo-form preferredLanguage="KO" interestedIn="High Availability" enquiryType="" destination="/ko/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Korea, Republic of" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form formId="8680" preferredLanguage="KO" interestedIn="High Availability" enquiryType="" destination="/ko/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Korea, Republic of" businessPhone="0123456789" visibleFields="" >}}
