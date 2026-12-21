@@ -8,7 +8,7 @@ topics: "Gratis proefversie technische documentatie en productinformatie voor Sa
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning"
+image_alt: "SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning door een AI-assistent"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit-resources: gratis proefversie, gebruikersgids, release notes, snelle ins
 
 </div>
 
-![SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning](/images/en/safekit-resources.webp)
+![SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning door een AI-assistent](/images/en/safekit-resources.webp)
 
 </div>
 

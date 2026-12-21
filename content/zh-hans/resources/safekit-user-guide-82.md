@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "技术概述、安装、SafeKit Web 控制台、测试、mirror 模块管理、farm 模块管理、故障排除、SafeKit 支持、命令行界面、高级管理与设置、保护 SafeKit Web 服务、用于 SafeKit 集群配置的 cluster.xml、用于应用模块配置的 userconfig.xml、用于应用模块配置的脚本、应用模块配置示例、云中的 SafeKit 集群、第三方软件"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-user-guide.jpg"
+display_image: "/images/en/safekit-user-guide.webp"
+image_alt: "SafeKit 用户指南：涵盖安装、配置、镜像和农场集群管理以及命令行的技术手册"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # SafeKit 8.2 用户指南 {#safekit-82-user-guide}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 8.2 用户指南：Windows 和 Linux 集群的架构、安装、测试、管理、故障排除、支持和命令行。
+
+</div>
+
+![SafeKit 用户指南：涵盖安装、配置、镜像和农场集群管理以及命令行的技术手册](/images/en/safekit-user-guide.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

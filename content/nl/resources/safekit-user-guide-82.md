@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Technisch overzicht, Installatie, De SafeKit-webconsole, Tests, Beheer van de mirror-module, Beheer van de farm-module, Probleemoplossing, SafeKit-support, Opdrachtregelinterface, Geavanceerd beheer en geavanceerde installatie, Beveiliging van de SafeKit-webservice, Cluster.xml voor de configuratie van het SafeKit-cluster, Userconfig.xml voor de configuratie van een applicatiemodule, Scripts voor de configuratie van een applicatiemodule, Voorbeelden van configuraties van applicatiemodules, SafeKit-cluster in de cloud, Software van derden"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-user-guide.jpg"
+display_image: "/images/en/safekit-user-guide.webp"
+image_alt: "SafeKit-gebruikershandleiding: technisch handboek over installatie, configuratie, beheer van mirror- en farmclusters en de opdrachtregel"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # Gebruikershandleiding SafeKit 8.2 {#safekit-82-user-guide}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Gebruikershandleiding van SafeKit 8.2: architecturen, installatie, tests, beheer, probleemoplossing, support en opdrachtregel voor Windows- en Linux-clusters.
+
+</div>
+
+![SafeKit-gebruikershandleiding: technisch handboek over installatie, configuratie, beheer van mirror- en farmclusters en de opdrachtregel](/images/en/safekit-user-guide.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

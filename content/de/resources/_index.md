@@ -8,7 +8,7 @@ topics: "Kostenlose Testversion technische Dokumentation und Produktinformatione
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "SafeKit-Ressourcenportal: kostenloser Testdownload, Dokumentation, Video-Tutorials, Lizenzschlüssel, Schulung und Support"
+image_alt: "SafeKit-Ressourcenportal: kostenloser Testdownload, Dokumentation, Video-Tutorials, Lizenzschlüssel, Schulung und Unterstützung durch einen KI-Assistenten"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit-Ressourcen: kostenlose Testversion, Benutzerhandbuch, Versionshinweise, 
 
 </div>
 
-![SafeKit-Ressourcenportal: kostenloser Testdownload, Dokumentation, Video-Tutorials, Lizenzschlüssel, Schulung und Support](/images/en/safekit-resources.webp)
+![SafeKit-Ressourcenportal: kostenloser Testdownload, Dokumentation, Video-Tutorials, Lizenzschlüssel, Schulung und Unterstützung durch einen KI-Assistenten](/images/en/safekit-resources.webp)
 
 </div>
 

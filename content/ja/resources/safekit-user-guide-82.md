@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "技術概要、インストール、SafeKit Web コンソール、テスト、mirror モジュールの管理、farm モジュールの管理、トラブルシューティング、SafeKit サポート、コマンドラインインターフェース、高度な管理と設定、SafeKit Web サービスのセキュリティ保護、SafeKit クラスター構成用の cluster.xml、アプリケーションモジュール構成用の userconfig.xml、アプリケーションモジュール構成用のスクリプト、アプリケーションモジュールの構成例、クラウドの SafeKit クラスター、サードパーティソフトウェア"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-user-guide.jpg"
+display_image: "/images/en/safekit-user-guide.webp"
+image_alt: "SafeKit ユーザーガイド：インストール、設定、ミラー・ファームクラスターの管理、コマンドラインを網羅した技術マニュアル"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # SafeKit 8.2 ユーザーガイド {#safekit-82-user-guide}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 8.2 ユーザーガイド：Windows と Linux クラスターのアーキテクチャ、インストール、テスト、管理、トラブルシューティング、サポート、コマンドライン。
+
+</div>
+
+![SafeKit ユーザーガイド：インストール、設定、ミラー・ファームクラスターの管理、コマンドラインを網羅した技術マニュアル](/images/en/safekit-user-guide.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

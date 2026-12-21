@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Visão geral técnica, Instalação, O console web do SafeKit, Testes, Administração do módulo mirror, Administração do módulo farm, Solução de problemas, Suporte do SafeKit, Interface de linha de comando, Administração e configuração avançadas, Proteção do serviço web do SafeKit, Cluster.xml para a configuração do cluster SafeKit, Userconfig.xml para a configuração de um módulo de aplicação, Scripts para a configuração de um módulo de aplicação, Exemplos de configurações de módulos de aplicação, Cluster SafeKit na nuvem, Software de terceiros"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-user-guide.jpg"
+display_image: "/images/en/safekit-user-guide.webp"
+image_alt: "Guia do usuário SafeKit: manual técnico sobre instalação, configuração, administração de clusters mirror e farm e linha de comando"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # Guia do usuário do SafeKit 8.2 {#safekit-82-user-guide}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Guia do usuário do SafeKit 8.2: arquiteturas, instalação, testes, administração, solução de problemas, suporte e linha de comando para clusters Windows e Linux.
+
+</div>
+
+![Guia do usuário SafeKit: manual técnico sobre instalação, configuração, administração de clusters mirror e farm e linha de comando](/images/en/safekit-user-guide.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

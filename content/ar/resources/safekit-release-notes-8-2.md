@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "نظرة عامة، قبل البدء، التغييرات الرئيسية، القيود والمشكلات المعروفة، تعليمات الترحيل"
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-release-notes.jpg"
+display_image: "/images/en/safekit-release-notes.webp"
+image_alt: "ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # ملاحظات إصدار SafeKit 8.2 {#safekit-82-release-notes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+ملاحظات إصدار SafeKit 8.2: التغييرات الرئيسية، والقيود، والمشكلات المعروفة، وتعليمات الترحيل لـ Windows و Linux.
+
+</div>
+
+![ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود](/images/en/safekit-release-notes.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

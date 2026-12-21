@@ -8,7 +8,7 @@ topics: "SafeKit高可用性的免费试用、技术文档和产品信息"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和支持"
+image_alt: "SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和 AI 助手支持"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit 资源：免费试用、用户指南、发行说明、快速安装指南
 
 </div>
 
-![SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和支持](/images/en/safekit-resources.webp)
+![SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和 AI 助手支持](/images/en/safekit-resources.webp)
 
 </div>
 

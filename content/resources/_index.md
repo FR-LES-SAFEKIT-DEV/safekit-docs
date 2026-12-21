@@ -8,7 +8,7 @@ topics: "Free Trial Technical Documentation & Product Information for SafeKit Hi
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and support"
+image_alt: "SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and AI assistant support"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit resources: free trial, user guide, release notes, quick installation gui
 
 </div>
 
-![SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and support](/images/en/safekit-resources.webp)
+![SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and AI assistant support](/images/en/safekit-resources.webp)
 
 </div>
 

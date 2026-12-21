@@ -8,7 +8,7 @@ topics: "Prueba gratuita documentación técnica e información del producto par
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "Centro de recursos SafeKit: descarga de prueba gratuita, documentación, tutoriales en vídeo, clave de licencia, formación y soporte"
+image_alt: "Centro de recursos SafeKit: descarga de prueba gratuita, documentación, tutoriales en vídeo, clave de licencia, formación y soporte mediante asistente de IA"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Recursos SafeKit: prueba gratuita, guía de usuario, notas de versión, guías d
 
 </div>
 
-![Centro de recursos SafeKit: descarga de prueba gratuita, documentación, tutoriales en vídeo, clave de licencia, formación y soporte](/images/en/safekit-resources.webp)
+![Centro de recursos SafeKit: descarga de prueba gratuita, documentación, tutoriales en vídeo, clave de licencia, formación y soporte mediante asistente de IA](/images/en/safekit-resources.webp)
 
 </div>
 

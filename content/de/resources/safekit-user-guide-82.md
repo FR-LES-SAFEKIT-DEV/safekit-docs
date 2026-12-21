@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Technischer Überblick, Installation, Die SafeKit-Webkonsole, Tests, Administration des Mirror-Moduls, Administration des Farm-Moduls, Fehlerbehebung, SafeKit-Support, Befehlszeilenschnittstelle, Erweiterte Administration und Einrichtung, Absicherung des SafeKit-Webdienstes, Cluster.xml für die Konfiguration des SafeKit-Clusters, Userconfig.xml für die Konfiguration eines Anwendungsmoduls, Skripte für die Konfiguration eines Anwendungsmoduls, Beispiele für Konfigurationen von Anwendungsmodulen, SafeKit-Cluster in der Cloud, Software von Drittanbietern"
 hashpart: "Archi, Install, Webconsole, Tests, Mirroradmin, Farmadmin, Troubleshooting, Evidiansupport, Command, Advancedadmin, Https, Cluster, Userconfig, Userscripts, Examples, Cloud, Thirdparty"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-user-guide.jpg"
+display_image: "/images/en/safekit-user-guide.webp"
+image_alt: "SafeKit-Benutzerhandbuch: technische Anleitung zu Installation, Konfiguration, Verwaltung von Mirror- und Farm-Clustern sowie Befehlszeile"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # SafeKit 8.2 Benutzerhandbuch {#safekit-82-user-guide}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 8.2 Benutzerhandbuch: Architekturen, Installation, Tests, Administration, Fehlerbehebung, Support und Befehlszeile für Windows- und Linux-Cluster.
+
+</div>
+
+![SafeKit-Benutzerhandbuch: technische Anleitung zu Installation, Konfiguration, Verwaltung von Mirror- und Farm-Clustern sowie Befehlszeile](/images/en/safekit-user-guide.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

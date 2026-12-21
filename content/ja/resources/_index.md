@@ -8,7 +8,7 @@ topics: "SafeKit高可用性の無料トライアル、技術文書、製品情�
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "SafeKit リソースの総合窓口：無料トライアルのダウンロード、ドキュメント、動画チュートリアル、ライセンスキー、トレーニング、サポート"
+image_alt: "SafeKit リソースの総合窓口：無料トライアルのダウンロード、ドキュメント、動画チュートリアル、ライセンスキー、トレーニング、AI アシスタントによるサポート"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit リソース：無料トライアル、ユーザーガイド、リリー
 
 </div>
 
-![SafeKit リソースの総合窓口：無料トライアルのダウンロード、ドキュメント、動画チュートリアル、ライセンスキー、トレーニング、サポート](/images/en/safekit-resources.webp)
+![SafeKit リソースの総合窓口：無料トライアルのダウンロード、ドキュメント、動画チュートリアル、ライセンスキー、トレーニング、AI アシスタントによるサポート](/images/en/safekit-resources.webp)
 
 </div>
 

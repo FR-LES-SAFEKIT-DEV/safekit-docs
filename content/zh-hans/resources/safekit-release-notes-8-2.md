@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "概述、开始之前、主要变更、限制和已知问题、迁移说明"
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-release-notes.jpg"
+display_image: "/images/en/safekit-release-notes.webp"
+image_alt: "SafeKit 发行说明：包含新功能、错误修复和集群服务器升级的新版本软件包"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # SafeKit 8.2 发行说明 {#safekit-82-release-notes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 8.2 发行说明：Windows 和 Linux 版的主要变更、限制、已知问题和迁移说明。
+
+</div>
+
+![SafeKit 发行说明：包含新功能、错误修复和集群服务器升级的新版本软件包](/images/en/safekit-release-notes.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

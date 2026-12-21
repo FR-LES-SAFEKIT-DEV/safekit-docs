@@ -8,10 +8,30 @@ layout: userguide
 schemaType: "TechArticle"
 topics: "Überblick, Vor dem Start, Wichtige Änderungen, Einschränkungen und bekannte Probleme, Migrationsanleitung"
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-release-notes.jpg"
+display_image: "/images/en/safekit-release-notes.webp"
+image_alt: "SafeKit-Versionshinweise: Paket einer neuen Version mit neuen Funktionen, Fehlerkorrekturen und Upgrade der Clusterserver"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 ---
 
 # SafeKit 8.2 Versionshinweise {#safekit-82-release-notes}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 8.2 Versionshinweise: wichtigste Änderungen, Einschränkungen, bekannte Probleme und Migrationsanweisungen für Windows und Linux.
+
+</div>
+
+![SafeKit-Versionshinweise: Paket einer neuen Version mit neuen Funktionen, Fehlerkorrekturen und Upgrade der Clusterserver](/images/en/safekit-release-notes.webp)
+
+</div>
 
 <div class="userguide-container">
   <div class="index-container">

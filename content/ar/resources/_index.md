@@ -8,7 +8,7 @@ topics: "تجربة مجانية، ووثائق فنية، ومعلومات عن
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
 image: "/images/en/safekit-resources.jpg"
 display_image: "/images/en/safekit-resources.webp"
-image_alt: "مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم"
+image_alt: "مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم عبر مساعد الذكاء الاصطناعي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ schemaType: "CollectionPage"
 
 </div>
 
-![مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم](/images/en/safekit-resources.webp)
+![مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم عبر مساعد الذكاء الاصطناعي](/images/en/safekit-resources.webp)
 
 </div>
 
