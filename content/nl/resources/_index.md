@@ -6,11 +6,31 @@ category: "resources"
 lang: "nl"
 topics: "Gratis proefversie technische documentatie en productinformatie voor SafeKit High Availability"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit-resources {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit-resources: gratis proefversie, gebruikersgids, release notes, snelle installatiegidsen, training, video's en technische referentie voor Windows- en Linux-clusters.
+
+</div>
+
+![SafeKit-resourcecentrum: download van de gratis proefversie, documentatie, videotutorials, licentiesleutel, training en ondersteuning](/images/en/safekit-resources.webp)
+
+</div>
 
 ## Gratis proefversie, technische documentatie en productinformatie voor SafeKit High Availability {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

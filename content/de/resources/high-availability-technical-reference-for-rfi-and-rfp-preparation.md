@@ -7,11 +7,31 @@ lang: "de"
 topics: "Übersicht, Inhaltsverzeichnis, Produktinformationen, Unterstützte Betriebssysteme und Plattformen, Einschränkungen SafeKit Hochverfügbarkeit, Vorkonfigurierte Anwendungsmodule, SafeKit-HA-Module & Kurzanleitungen, Architektur und Bereitstellung, Datenverlust und Wiederherstellungszeiten (RPO und RTO), Remote-Standorte und verteilte Bereitstellungen, Überwachung und Warnmeldungen, Sicherheit und Compliance, Lizenzierung, Support und Wartung, Vergleich mit anderen Lösungen, Nützliche Links"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "Technische Referenz zur SafeKit-Hochverfügbarkeit für RFI und RFP: Checklisten zu Servern, Sicherheit und Wiederherstellungszeiten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Technische SafeKit-Referenz für RFI- und RFP-Dokumente {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Technische Referenz zu SafeKit für RFI- und RFP-Antworten: unterstützte Systeme, Architekturen, Wiederherstellungszeiten, Sicherheit, Lizenzierung und Support.
+
+</div>
+
+![Technische Referenz zur SafeKit-Hochverfügbarkeit für RFI und RFP: Checklisten zu Servern, Sicherheit und Wiederherstellungszeiten](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## Übersicht {#overview}
 

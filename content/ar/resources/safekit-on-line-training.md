@@ -6,11 +6,31 @@ category: "resources"
 lang: "ar"
 topics: "كيفية الوصول إلى منصة التدريب؟, فيديوهات تدريبية على نظام SafeKit"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "تدريب وشهادة SafeKit المجانيان عبر الإنترنت حول عناقيد التوافر العالي، مع دورة على حاسوب محمول وشهادة"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # تدريب SafeKit: شهادة مجانية عبر الإنترنت {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+تدريب وشهادة SafeKit المجانيان عبر الإنترنت: التثبيت، ووحدة تحكم الويب، وسطر الأوامر، والإعداد المتقدم، واستكشاف أخطاء مجموعات HA وإصلاحها.
+
+</div>
+
+![تدريب وشهادة SafeKit المجانيان عبر الإنترنت حول عناقيد التوافر العالي، مع دورة على حاسوب محمول وشهادة](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## كيفية الوصول إلى منصة التدريب؟ {#certif}
 

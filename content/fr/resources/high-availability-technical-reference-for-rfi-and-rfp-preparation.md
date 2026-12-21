@@ -7,11 +7,31 @@ lang: "fr"
 topics: "Vue d’ensemble, Table des matières, Informations sur le produit, Systèmes d’exploitation et plateformes pris en charge, Limitations de la haute disponibilité SafeKit, Modules d’application préconfigurés, Modules HA SafeKit et guides d’installation rapide, Architecture et déploiement, Perte de données et temps de récupération (RPO et RTO), Sites distants et déploiements distribués, Surveillance et alertes, Sécurité et conformité, Licences, Assistance et maintenance, Comparaison avec d’autres solutions, Liens utiles"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 58 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "Référence technique de haute disponibilité SafeKit pour préparer les RFI et RFP : listes de contrôle sur les serveurs, la sécurité et les temps de reprise"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Référence technique SafeKit pour les documents RFI et RFP {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Référence technique SafeKit pour vos réponses aux RFI et RFP : systèmes pris en charge, architectures, temps de reprise, sécurité, licences et support.
+
+</div>
+
+![Référence technique de haute disponibilité SafeKit pour préparer les RFI et RFP : listes de contrôle sur les serveurs, la sécurité et les temps de reprise](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## Vue d’ensemble {#overview}
 

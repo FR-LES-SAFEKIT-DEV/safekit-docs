@@ -6,11 +6,31 @@ category: "resources"
 lang: "en"
 topics: "Free Trial Technical Documentation & Product Information for SafeKit High Availability"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and support"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit resources {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit resources: free trial, user guide, release notes, quick installation guides, training, videos and technical reference for Windows and Linux clusters.
+
+</div>
+
+![SafeKit resources hub: free trial download, documentation, video tutorials, license key, training and support](/images/en/safekit-resources.webp)
+
+</div>
 
 ## Free Trial, Technical Documentation & Product Information for SafeKit High Availability {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

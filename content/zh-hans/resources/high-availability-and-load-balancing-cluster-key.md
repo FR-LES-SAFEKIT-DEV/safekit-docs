@@ -6,11 +6,31 @@ category: "resources"
 lang: "zh-hans"
 topics: "通过电子邮件获取适用于 Windows 或 Linux 的 SafeKit 一个月免费许可证密钥"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.jpg"
+display_image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp"
+image_alt: "通过电子邮件收到一个月的 SafeKit 免费试用许可证密钥，用于启用 Windows 或 Linux 高可用性集群"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit 一个月免费试用密钥 {#safekit-free-one-month-trial-key}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+申请为期一个月的免费 SafeKit 密钥，在 Windows 和 Linux 上测试高可用性、复制和负载均衡集群。
+
+</div>
+
+![通过电子邮件收到一个月的 SafeKit 免费试用许可证密钥，用于启用 Windows 或 Linux 高可用性集群](/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp)
+
+</div>
 
 ## 通过电子邮件获取适用于 Windows 或 Linux 的 SafeKit 一个月免费许可证密钥 {#receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux}
 

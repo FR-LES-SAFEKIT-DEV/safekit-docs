@@ -6,11 +6,31 @@ category: "resources"
 lang: "zh-hans"
 topics: "如何访问培训平台？, SafeKit 培训视频"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "SafeKit 高可用性集群免费在线培训和认证：笔记本电脑上的课程和证书"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # SafeKit 培训：免费在线认证 {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+免费 SafeKit 在线培训与认证：HA 集群的安装、Web 控制台、命令行、高级配置和故障排除。
+
+</div>
+
+![SafeKit 高可用性集群免费在线培训和认证：笔记本电脑上的课程和证书](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## 如何访问培训平台？ {#certif}
 

@@ -6,11 +6,31 @@ category: "resources"
 lang: "it"
 topics: "Prova gratuita documentazione tecnica e informazioni sul prodotto per SafeKit Alta disponibilità"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "Centro risorse SafeKit: download della prova gratuita, documentazione, tutorial video, chiave di licenza, formazione e supporto"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # Risorse SafeKit {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Risorse SafeKit: prova gratuita, guida utente, note di rilascio, guide di installazione rapida, formazione, video e riferimento tecnico per cluster Windows e Linux.
+
+</div>
+
+![Centro risorse SafeKit: download della prova gratuita, documentazione, tutorial video, chiave di licenza, formazione e supporto](/images/en/safekit-resources.webp)
+
+</div>
 
 ## Prova gratuita, documentazione tecnica e informazioni sul prodotto per SafeKit Alta disponibilità {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

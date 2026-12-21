@@ -6,11 +6,31 @@ category: "resources"
 lang: "nl"
 topics: "SafeKit gebruiken met een AI-assistent, De SafeKit MCP-server gebruiken, Ondersteuning en onderhoud, Gratis training en certificering"
 hashpart: "ai-support, mcp-server, standard-support, training"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "AI-ondersteunde SafeKit-support: een AI-assistent analyseert een clustersnapshot, naast reguliere ondersteuning en onderhoud"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit-ondersteuning en AI-assistent {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Krijg hulp bij SafeKit van een AI-assistent of de SafeKit MCP-server. Lees meer over ondersteuning, incidentmeldingen, gratis online training en certificering.
+
+</div>
+
+![AI-ondersteunde SafeKit-support: een AI-assistent analyseert een clustersnapshot, naast reguliere ondersteuning en onderhoud](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 SafeKit gebruiken met een AI-assistent {#ai-support}
 

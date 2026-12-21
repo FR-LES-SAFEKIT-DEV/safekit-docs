@@ -6,11 +6,31 @@ category: "resources"
 lang: "ar"
 topics: "استخدام SafeKit مع مساعد ذكاء اصطناعي، استخدام خادم SafeKit MCP، الدعم والصيانة، التدريب المجاني والشهادات"
 hashpart: "ai-support, mcp-server, standard-support, training"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "دعم SafeKit بمساعدة الذكاء الاصطناعي: مساعد ذكاء اصطناعي يحلل لقطة لحالة العنقود، إلى جانب الدعم والصيانة القياسيين"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # دعم SafeKit ومساعد الذكاء الاصطناعي {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+احصل على المساعدة بشأن SafeKit من مساعد ذكاء اصطناعي أو خادم SafeKit MCP. تعرّف على الدعم والإبلاغ عن الحوادث والتدريب المجاني عبر الإنترنت والشهادات.
+
+</div>
+
+![دعم SafeKit بمساعدة الذكاء الاصطناعي: مساعد ذكاء اصطناعي يحلل لقطة لحالة العنقود، إلى جانب الدعم والصيانة القياسيين](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 استخدام SafeKit مع مساعد ذكاء اصطناعي {#ai-support}
 

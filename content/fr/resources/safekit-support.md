@@ -6,11 +6,31 @@ category: "resources"
 lang: "fr"
 topics: "Utiliser SafeKit avec un assistant IA, Utiliser le serveur MCP SafeKit, Support et maintenance standard, Formation et certification gratuites"
 hashpart: "ai-support, mcp-server, standard-support, training"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "Support SafeKit assisté par IA : un assistant IA analyse un snapshot du cluster, en complément du support et de la maintenance standard"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # Support SafeKit et assistant IA {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Obtenez de l’aide pour SafeKit avec un assistant IA ou le serveur MCP SafeKit. Découvrez le support, le signalement des incidents, la formation en ligne gratuite et la certification.
+
+</div>
+
+![Support SafeKit assisté par IA : un assistant IA analyse un snapshot du cluster, en complément du support et de la maintenance standard](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 Utiliser SafeKit avec un assistant IA {#ai-support}
 

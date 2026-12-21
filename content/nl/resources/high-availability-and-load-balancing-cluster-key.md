@@ -6,11 +6,31 @@ category: "resources"
 lang: "nl"
 topics: "Ontvang per e-mail een gratis SafeKit-licentiesleutel voor één maand voor Windows of Linux"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.jpg"
+display_image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp"
+image_alt: "Gratis SafeKit-proeflicentiesleutel voor één maand, ontvangen per e-mail, voor activering van een cluster met hoge beschikbaarheid op Windows of Linux"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # Gratis SafeKit-proefsleutel voor één maand {#safekit-free-one-month-trial-key}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Vraag een gratis SafeKit-sleutel voor één maand aan om clusters voor hoge beschikbaarheid, replicatie en loadbalancing te testen op Windows en Linux.
+
+</div>
+
+![Gratis SafeKit-proeflicentiesleutel voor één maand, ontvangen per e-mail, voor activering van een cluster met hoge beschikbaarheid op Windows of Linux](/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp)
+
+</div>
 
 ## Ontvang per e-mail een gratis SafeKit-licentiesleutel voor één maand voor Windows of Linux {#receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux}
 

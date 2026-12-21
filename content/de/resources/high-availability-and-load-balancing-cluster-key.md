@@ -6,11 +6,31 @@ category: "resources"
 lang: "de"
 topics: "Erhalten Sie per E-Mail einen kostenlosen SafeKit-Lizenzschlüssel für einen Monat unter Windows oder Linux"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.jpg"
+display_image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp"
+image_alt: "Kostenloser SafeKit-Testlizenzschlüssel für einen Monat per E-Mail zur Freischaltung eines Hochverfügbarkeitsclusters unter Windows oder Linux"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # Kostenloser SafeKit-Testschlüssel für einen Monat {#safekit-free-one-month-trial-key}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Fordern Sie einen kostenlosen SafeKit-Schlüssel für einen Monat an, um Cluster für Hochverfügbarkeit, Replikation und Lastverteilung unter Windows und Linux zu testen.
+
+</div>
+
+![Kostenloser SafeKit-Testlizenzschlüssel für einen Monat per E-Mail zur Freischaltung eines Hochverfügbarkeitsclusters unter Windows oder Linux](/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp)
+
+</div>
 
 ## Erhalten Sie per E-Mail einen kostenlosen SafeKit-Lizenzschlüssel für einen Monat unter Windows oder Linux {#receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux}
 

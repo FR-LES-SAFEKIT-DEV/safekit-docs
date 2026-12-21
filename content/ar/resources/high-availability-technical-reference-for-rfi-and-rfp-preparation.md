@@ -7,11 +7,31 @@ lang: "ar"
 topics: "نظرة عامة, جدول المحتويات, معلومات المنتج, أنظمة التشغيل والمنصات المدعومة, قيود التوافر العالي SafeKit, وحدات التطبيق المعدة مسبقًا, وحدات SafeKit HA وأدلة التثبيت السريع, البنية والنشر, فقدان البيانات وأوقات الاسترداد (RPO ووقت RTO), المواقع البعيدة وعمليات النشر الموزعة, المراقبة والتنبيهات, الأمن والامتثال, الترخيص, الدعم والصيانة, مقارنة مع الحلول الأخرى, روابط مفيدة"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "المرجع التقني للتوافر العالي في SafeKit لإعداد طلبات المعلومات والعروض: قوائم تحقق للخوادم والأمان وأوقات الاستعادة"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # مرجع SafeKit التقني لمستندات RFI و RFP {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+المرجع التقني لـ SafeKit للرد على طلبات RFI و RFP: الأنظمة المدعومة، والبنيات، وأزمنة الاستعادة، والأمان، والترخيص، والدعم.
+
+</div>
+
+![المرجع التقني للتوافر العالي في SafeKit لإعداد طلبات المعلومات والعروض: قوائم تحقق للخوادم والأمان وأوقات الاستعادة](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## نظرة عامة {#overview}
 

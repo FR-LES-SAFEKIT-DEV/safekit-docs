@@ -6,11 +6,31 @@ category: "resources"
 lang: "en"
 topics: "Receive a free SafeKit one-month license key by email for Windows or Linux"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.jpg"
+display_image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp"
+image_alt: "Free one-month SafeKit trial license key received by email, unlocking a Windows or Linux high availability cluster"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit free one-month trial key {#safekit-free-one-month-trial-key}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Request a free one-month SafeKit key to test high availability, replication and load balancing clusters on Windows and Linux.
+
+</div>
+
+![Free one-month SafeKit trial license key received by email, unlocking a Windows or Linux high availability cluster](/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp)
+
+</div>
 
 ## Receive a free SafeKit one-month license key by email for Windows or Linux {#receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux}
 

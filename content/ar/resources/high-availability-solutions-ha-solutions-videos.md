@@ -6,11 +6,31 @@ category: "resources"
 lang: "ar"
 topics: "مكتبة فيديوهات SafeKit, دروس وعروض توضيحية حول تجاوز الأعطال الفنية باستخدام SafeKit"
 hashpart: "safekit-video-library, safekit-failover-tutorials"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-solutions-videos.jpg"
+display_image: "/images/en/safekit-high-availability-solutions-videos.webp"
+image_alt: "دروس وعروض فيديو SafeKit توضح التبديل التلقائي بين خادمين في عنقود دون SAN"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # عروض فيديو SafeKit: التوافر العالي وتجاوز الفشل {#safekit-video-demos-high-availability-and-failover}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+عروض فيديو لـ SafeKit: شاهد مجموعات من عقدتين مع النسخ في الوقت الفعلي وتجاوز الفشل التلقائي وموازنة الأحمال لـ SQL Server و Hyper-V و VMS وغيرها.
+
+</div>
+
+![دروس وعروض فيديو SafeKit توضح التبديل التلقائي بين خادمين في عنقود دون SAN](/images/en/safekit-high-availability-solutions-videos.webp)
+
+</div>
 
 
 {{%  insert-safekit-videos-ar  %}}

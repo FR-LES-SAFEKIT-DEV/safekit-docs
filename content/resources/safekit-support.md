@@ -6,11 +6,31 @@ category: "resources"
 lang: "en"
 topics: "AI support, Use SafeKit with an AI assistant, Use the SafeKit MCP server, Support and maintenance, Free training and certification"
 hashpart: "ai-support, llm-support, mcp-server, standard-support, training"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "SafeKit AI-assisted support: an AI assistant analyzing a cluster snapshot, alongside standard support and maintenance"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit support and AI assistant {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Get SafeKit help from an AI assistant or the SafeKit MCP server. Learn about support, incident reporting, free online training, and certification.
+
+</div>
+
+![SafeKit AI-assisted support: an AI assistant analyzing a cluster snapshot, alongside standard support and maintenance](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 Use SafeKit with an AI Assistant {#llm-support}
 

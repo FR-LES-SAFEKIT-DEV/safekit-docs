@@ -6,11 +6,31 @@ category: "resources"
 lang: "ko"
 topics: "Windows 또는 Linux용 SafeKit 1개월 무료 라이선스 키를 이메일로 받기"
 hashpart: "receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.jpg"
+display_image: "/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp"
+image_alt: "이메일로 받은 SafeKit 1개월 무료 체험 라이선스 키로 Windows 또는 Linux 고가용성 클러스터 활성화"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit 1개월 무료 평가판 키 {#safekit-free-one-month-trial-key}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+무료 1개월 SafeKit 키를 요청하여 Windows 및 Linux에서 고가용성, 복제, 부하 분산 클러스터를 테스트하세요.
+
+</div>
+
+![이메일로 받은 SafeKit 1개월 무료 체험 라이선스 키로 Windows 또는 Linux 고가용성 클러스터 활성화](/images/en/safekit-high-availability-and-load-balancing-cluster-key.webp)
+
+</div>
 
 ## Windows 또는 Linux용 SafeKit 1개월 무료 라이선스 키를 이메일로 받기 {#receive-a-free-safekit-one-month-license-key-by-email-for-windows-or-linux}
 

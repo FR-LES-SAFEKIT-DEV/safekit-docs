@@ -6,11 +6,31 @@ category: "resources"
 lang: "de"
 topics: "Wie erhalte ich Zugriff auf die Trainingsplattform?, SafeKit-Schulungsvideos"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "Kostenlose SafeKit-Online-Schulung und Zertifizierung zu Hochverfügbarkeitsclustern, mit einem Kurs auf einem Laptop und einem Zertifikat"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # SafeKit-Schulung: kostenlose Online-Zertifizierung {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Kostenlose SafeKit-Online-Schulung und -Zertifizierung: Installation, Webkonsole, Befehlszeile, erweiterte Konfiguration und Fehlerbehebung von HA-Clustern.
+
+</div>
+
+![Kostenlose SafeKit-Online-Schulung und Zertifizierung zu Hochverfügbarkeitsclustern, mit einem Kurs auf einem Laptop und einem Zertifikat](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## Wie erhalte ich Zugriff auf die Trainingsplattform? {#certif}
 

@@ -6,11 +6,31 @@ category: "resources"
 lang: "en"
 topics: "How to Access the Training Platform?, SafeKit Training Videos"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "Free SafeKit online training and certification on high availability clusters, with a course on a laptop and a certificate"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # SafeKit training: free online certification {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Free SafeKit online training and certification: installation, web console, command line, advanced configuration and troubleshooting of HA clusters.
+
+</div>
+
+![Free SafeKit online training and certification on high availability clusters, with a course on a laptop and a certificate](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## How to Access the Training Platform? {#certif}
 

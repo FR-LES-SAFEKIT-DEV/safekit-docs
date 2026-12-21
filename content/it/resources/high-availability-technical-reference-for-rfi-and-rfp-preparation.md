@@ -7,11 +7,31 @@ lang: "it"
 topics: "Panoramica, Indice, Informazioni sul prodotto, Sistemi operativi e piattaforme supportati, Limitazioni SafeKit High Availability, Moduli applicativi preconfigurati, Moduli HA SafeKit e guide rapide all’installazione, Architettura e implementazione, Perdita di dati e tempi di ripristino (RPO e RTO), Siti remoti e implementazioni distribuite, Monitoraggio e avvisi, Sicurezza e conformità, Licenze, Supporto e manutenzione, Confronto con altre soluzioni, Link utili"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 40 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "Riferimento tecnico di alta disponibilità SafeKit per la preparazione di RFI e RFP: elenchi di controllo su server, sicurezza e tempi di ripristino"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Riferimento tecnico SafeKit per documenti RFI e RFP {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Riferimento tecnico SafeKit per rispondere a RFI e RFP: sistemi supportati, architetture, tempi di ripristino, sicurezza, licenze e supporto.
+
+</div>
+
+![Riferimento tecnico di alta disponibilità SafeKit per la preparazione di RFI e RFP: elenchi di controllo su server, sicurezza e tempi di ripristino](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## Panoramica {#overview}
 

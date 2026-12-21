@@ -7,11 +7,31 @@ lang: "nl"
 topics: "Overzicht, Inhoudsopgave, Productinformatie, Ondersteunde besturingssystemen en platforms, Beperkingen SafeKit High Availability, Vooraf geconfigureerde applicatiemodules, SafeKit HA-modules en snelinstallatiegidsen, Architectuur en implementatie, Gegevensverlies en hersteltijden (RPO en RTO), Locaties op afstand en gedistribueerde implementaties, Monitoring en waarschuwingen, Beveiliging en naleving, Licentieverlening, Ondersteuning en onderhoud, Vergelijking met andere oplossingen, Handige links"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "Technische SafeKit-referentie voor hoge beschikbaarheid bij de voorbereiding van RFI en RFP: checklists voor servers, beveiliging en hersteltijden"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # Technische referentie SafeKit voor RFI- en RFP-documenten {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Technische referentie van SafeKit voor het beantwoorden van RFI's en RFP's: ondersteunde systemen, architecturen, hersteltijden, beveiliging, licenties en support.
+
+</div>
+
+![Technische SafeKit-referentie voor hoge beschikbaarheid bij de voorbereiding van RFI en RFP: checklists voor servers, beveiliging en hersteltijden](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## Overzicht {#overview}
 

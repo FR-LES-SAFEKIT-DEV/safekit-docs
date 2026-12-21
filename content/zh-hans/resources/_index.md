@@ -6,11 +6,31 @@ category: "resources"
 lang: "zh-hans"
 topics: "SafeKit高可用性的免费试用、技术文档和产品信息"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和支持"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit 资源 {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 资源：免费试用、用户指南、发行说明、快速安装指南、培训、视频及 Windows 和 Linux 集群技术参考。
+
+</div>
+
+![SafeKit 资源中心：免费下载试用版、文档、视频教程、许可证密钥、培训和支持](/images/en/safekit-resources.webp)
+
+</div>
 
 ## SafeKit高可用性的免费试用、技术文档和产品信息 {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

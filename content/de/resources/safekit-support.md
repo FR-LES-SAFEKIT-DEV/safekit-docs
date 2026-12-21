@@ -6,11 +6,31 @@ category: "resources"
 lang: "de"
 topics: "SafeKit mit einem KI-Assistenten verwenden, SafeKit-MCP-Server verwenden, Support und Wartung, Kostenlose Schulungen und Zertifizierungen"
 hashpart: "ai-support, mcp-server, standard-support, training"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "KI-gestützter SafeKit-Support: Ein KI-Assistent analysiert einen Cluster-Snapshot, zusätzlich zu regulärem Support und Wartung"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit-Support und KI-Assistent {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Erhalten Sie Hilfe zu SafeKit von einem KI-Assistenten oder dem SafeKit-MCP-Server. Erfahren Sie mehr über Support, Störungsmeldungen, kostenlose Online-Schulungen und Zertifizierungen.
+
+</div>
+
+![KI-gestützter SafeKit-Support: Ein KI-Assistent analysiert einen Cluster-Snapshot, zusätzlich zu regulärem Support und Wartung](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 SafeKit mit einem KI-Assistenten verwenden {#ai-support}
 

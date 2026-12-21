@@ -6,11 +6,31 @@ category: "resources"
 lang: "ko"
 topics: "AI 어시스턴트로 SafeKit 사용, SafeKit MCP 서버 사용, 표준 지원 및 유지보수, 무료 교육 및 인증"
 hashpart: "ai-support, standard-support, training, mcp-server"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "AI 지원 SafeKit 지원: AI 어시스턴트가 클러스터 스냅샷을 분석하며 표준 지원 및 유지보수도 제공"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit 지원 및 AI 어시스턴트 {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+AI 어시스턴트 또는 SafeKit MCP 서버를 통해 SafeKit 도움을 받는 방법을 알아보세요. 지원, 장애 보고, 무료 온라인 교육 및 인증에 대해 설명합니다.
+
+</div>
+
+![AI 지원 SafeKit 지원: AI 어시스턴트가 클러스터 스냅샷을 분석하며 표준 지원 및 유지보수도 제공](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 AI 어시스턴트로 SafeKit 사용하기 {#ai-support}
 

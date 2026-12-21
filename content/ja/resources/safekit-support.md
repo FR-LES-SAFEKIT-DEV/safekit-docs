@@ -6,11 +6,31 @@ category: "resources"
 lang: "ja"
 topics: "AIアシスタントでSafeKitを使用, SafeKit MCPサーバーを使用, 標準サポートおよびメンテナンス, 無料研修と認定"
 hashpart: "ai-support, standard-support, training, mcp-server"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-support.jpg"
+display_image: "/images/en/safekit-support.webp"
+image_alt: "AI を活用した SafeKit サポート：AI アシスタントがクラスターのスナップショットを分析し、標準サポートと保守を補完"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
 # SafeKit サポートと AI アシスタント {#safekit-support-and-ai-assistant}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+AIアシスタントまたはSafeKit MCPサーバーからSafeKitのサポートを受ける方法を紹介します。サポート、インシデント報告、無料のオンライン研修と認定について説明します。
+
+</div>
+
+![AI を活用した SafeKit サポート：AI アシスタントがクラスターのスナップショットを分析し、標準サポートと保守を補完](/images/en/safekit-support.webp)
+
+</div>
 
 ## 🤖 AIアシスタントでSafeKitを使用する {#ai-support}
 

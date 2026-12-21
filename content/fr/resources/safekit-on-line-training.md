@@ -6,11 +6,31 @@ category: "resources"
 lang: "fr"
 topics: "Comment accéder à la plateforme de formation ?, Vidéos de formation SafeKit"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "Formation et certification gratuites SafeKit en ligne sur les clusters haute disponibilité, avec un cours sur ordinateur portable et un certificat"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # Formation SafeKit : certification en ligne gratuite {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+Formation et certification SafeKit gratuites en ligne : installation, console web, ligne de commande, configuration avancée et dépannage des clusters HA.
+
+</div>
+
+![Formation et certification gratuites SafeKit en ligne sur les clusters haute disponibilité, avec un cours sur ordinateur portable et un certificat](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## Comment accéder à la plateforme de formation ? {#certif}
 

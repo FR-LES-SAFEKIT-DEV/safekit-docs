@@ -6,11 +6,31 @@ category: "resources"
 lang: "ar"
 topics: "تجربة مجانية، ووثائق فنية، ومعلومات عن المنتج لـ SafeKit عالي التوفر"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # موارد SafeKit {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+موارد SafeKit: نسخة تجريبية مجانية، ودليل المستخدم، وملاحظات الإصدار، وأدلة التثبيت السريع، والتدريب، والفيديوهات، والمرجع التقني لمجموعات Windows و Linux.
+
+</div>
+
+![مركز موارد SafeKit: تنزيل التجربة المجانية والوثائق ودروس الفيديو ومفتاح الترخيص والتدريب والدعم](/images/en/safekit-resources.webp)
+
+</div>
 
 ## تجربة مجانية، ووثائق فنية، ومعلومات عن المنتج لـ SafeKit عالي التوفر {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

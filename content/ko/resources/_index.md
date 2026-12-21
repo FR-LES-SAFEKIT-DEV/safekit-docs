@@ -6,11 +6,31 @@ category: "resources"
 lang: "ko"
 topics: "SafeKit 고가용성 제품 무료 체험 기술 문서 및 제품 정보"
 hashpart: "free-trial-technical-documentation--product-information-for-safekit-high-availability"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-resources.jpg"
+display_image: "/images/en/safekit-resources.webp"
+image_alt: "SafeKit 리소스 허브: 무료 체험판 다운로드, 문서, 동영상 자습서, 라이선스 키, 교육 및 지원"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
 ---
 
 # SafeKit 리소스 {#safekit-resources}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit 자료: Windows 및 Linux 클러스터를 위한 무료 평가판, 사용자 가이드, 릴리스 노트, 빠른 설치 가이드, 교육, 동영상, 기술 참조 자료.
+
+</div>
+
+![SafeKit 리소스 허브: 무료 체험판 다운로드, 문서, 동영상 자습서, 라이선스 키, 교육 및 지원](/images/en/safekit-resources.webp)
+
+</div>
 
 ## SafeKit 고가용성 제품 무료 체험, 기술 문서 및 제품 정보 {#free-trial-technical-documentation--product-information-for-safekit-high-availability}
 

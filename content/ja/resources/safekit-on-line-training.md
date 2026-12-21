@@ -6,11 +6,31 @@ category: "resources"
 lang: "ja"
 topics: "トレーニングプラットフォームへのアクセス方法, SafeKitトレーニングビデオ"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "高可用性クラスターに関する SafeKit の無料オンライントレーニングと認定：ノートパソコンのコースと認定証"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # SafeKit トレーニング：無料オンライン認定 {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit の無料オンライントレーニングと認定：HA クラスターのインストール、Web コンソール、コマンドライン、高度な設定、トラブルシューティング。
+
+</div>
+
+![高可用性クラスターに関する SafeKit の無料オンライントレーニングと認定：ノートパソコンのコースと認定証](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## トレーニングプラットフォームへのアクセス方法 {#certif}
 

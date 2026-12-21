@@ -7,11 +7,31 @@ lang: "ja"
 topics: "概要, 目次, 製品情報, サポートされているオペレーティングシステムとプラットフォーム, SafeKit High Availability の制限事項, 事前設定済みのアプリケーションモジュール, SafeKit HA モジュールとクイックインストールガイド, アーキテクチャとデプロイメント, データ損失と復旧時間（RPO と RTO）, リモートサイトと分散配置, 監視とアラート, セキュリティとコンプライアンス, ライセンス, サポートとメンテナンス, 他のソリューションとの比較, 便利なリンク"
 hashpart: "overview, table-of-contents, product-identity, supported-operating-systems-platforms, safekit-ha-limitations, pre-built-application-modules, safekit-ha-application-modules, architecture-deployment-model, rpo-rto-capabilities, edge-distributed-deployment-suitability, monitoring-management-alerting, security-compliance, licensing-model, support-maintenance-slas, comparison-vs-alternatives, quick-reference-links"
 translation: "translate_md 2026-11-16.1 | glossaire 2026-11-16.1 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.jpg"
+display_image: "/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp"
+image_alt: "RFI・RFP の準備に役立つ SafeKit 高可用性技術リファレンス：サーバー、セキュリティ、復旧時間のチェックリスト"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 ---
 
 # RFI および RFP 文書向け SafeKit 技術リファレンス {#safekit-technical-reference-for-rfi-and-rfp-documents}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+RFI・RFP 回答のための SafeKit 技術リファレンス：対応システム、アーキテクチャ、復旧時間、セキュリティ、ライセンス、サポート。
+
+</div>
+
+![RFI・RFP の準備に役立つ SafeKit 高可用性技術リファレンス：サーバー、セキュリティ、復旧時間のチェックリスト](/images/en/safekit-high-availability-technical-reference-rfi-rfp.webp)
+
+</div>
 
 ## 概要 {#overview}
 

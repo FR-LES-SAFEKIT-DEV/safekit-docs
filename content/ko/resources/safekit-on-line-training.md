@@ -6,11 +6,31 @@ category: "resources"
 lang: "ko"
 topics: "교육 플랫폼에 접속하는 방법은 무엇인가요?, SafeKit 교육 영상"
 hashpart: "certif, training82"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-on-line-training.jpg"
+display_image: "/images/en/safekit-on-line-training.webp"
+image_alt: "고가용성 클러스터에 대한 SafeKit 무료 온라인 교육 및 인증: 노트북의 강좌와 인증서"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Course"
 ---
 
 # SafeKit 교육: 무료 온라인 인증 {#safekit-training-free-online-certification}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+무료 SafeKit 온라인 교육 및 인증: HA 클러스터의 설치, 웹 콘솔, 명령줄, 고급 구성, 문제 해결.
+
+</div>
+
+![고가용성 클러스터에 대한 SafeKit 무료 온라인 교육 및 인증: 노트북의 강좌와 인증서](/images/en/safekit-on-line-training.webp)
+
+</div>
 
 ## 교육 플랫폼에 접속하는 방법은 무엇인가요? {#certif}
 
