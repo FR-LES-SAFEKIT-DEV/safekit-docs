@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# دليل مستخدم SafeKit 8.2 {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-دليل مستخدم SafeKit 8.2: البنيات، والتثبيت، والاختبارات، والإدارة، واستكشاف الأخطاء، والدعم، وسطر الأوامر لمجموعات Windows و Linux.
-
-</div>
-
-![دليل مستخدم SafeKit: دليل تقني يشمل التثبيت والتهيئة وإدارة عنقودي mirror وfarm وسطر الأوامر](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![دليل مستخدم SafeKit: دليل تقني يشمل التثبيت والتهيئة وإدارة عنقودي mirror وfarm وسطر الأوامر](/images/en/safekit-user-guide.webp "w:120") دليل مستخدم SafeKit 8.2 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

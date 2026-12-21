@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# SafeKit 8.2 사용자 가이드 {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-SafeKit 8.2 사용자 가이드: Windows 및 Linux 클러스터의 아키텍처, 설치, 테스트, 관리, 문제 해결, 지원, 명령줄.
-
-</div>
-
-![SafeKit 사용자 가이드: 설치, 구성, 미러 및 팜 클러스터 관리와 명령줄을 다루는 기술 설명서](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![SafeKit 사용자 가이드: 설치, 구성, 미러 및 팜 클러스터 관리와 명령줄을 다루는 기술 설명서](/images/en/safekit-user-guide.webp "w:120") SafeKit 8.2 사용자 가이드 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

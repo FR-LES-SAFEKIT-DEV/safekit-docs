@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# SafeKit 8.2 릴리스 노트 {#safekit-82-release-notes}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-SafeKit 8.2 릴리스 노트: Windows 및 Linux용 주요 변경 사항, 제한 사항, 알려진 문제, 마이그레이션 지침.
-
-</div>
-
-![SafeKit 릴리스 노트: 새로운 기능, 버그 수정 및 클러스터 서버 업그레이드가 포함된 새 버전 패키지](/images/en/safekit-release-notes.webp)
-
-</div>
+# ![SafeKit 릴리스 노트: 새로운 기능, 버그 수정 및 클러스터 서버 업그레이드가 포함된 새 버전 패키지](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 릴리스 노트 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

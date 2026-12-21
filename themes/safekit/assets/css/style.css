@@ -185,6 +185,7 @@ footer { text-align: center; padding: 2rem 1rem; margin-top: 2rem; border-top: 1
 .toc-toggle:hover { color: #0066cc; }
 
 /* --- Userguide Iframe Container --- */
+.userguide-page article h1 img { vertical-align: middle; margin-inline-end: 0.5rem; }
 .userguide-container { display: flex; height: 85vh; width: 100%; gap: 0; }
 .userguide-container .index-container { width: 20%; height: 100%; }
 .userguide-container .doc-container { width: 80%; height: 100%; }

@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# SafeKit 8.2 ユーザーガイド {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-SafeKit 8.2 ユーザーガイド：Windows と Linux クラスターのアーキテクチャ、インストール、テスト、管理、トラブルシューティング、サポート、コマンドライン。
-
-</div>
-
-![SafeKit ユーザーガイド：インストール、設定、ミラー・ファームクラスターの管理、コマンドラインを網羅した技術マニュアル](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![SafeKit ユーザーガイド：インストール、設定、ミラー・ファームクラスターの管理、コマンドラインを網羅した技術マニュアル](/images/en/safekit-user-guide.webp "w:120") SafeKit 8.2 ユーザーガイド {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

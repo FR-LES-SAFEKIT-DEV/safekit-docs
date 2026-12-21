@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# Guia do usuário do SafeKit 8.2 {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-Guia do usuário do SafeKit 8.2: arquiteturas, instalação, testes, administração, solução de problemas, suporte e linha de comando para clusters Windows e Linux.
-
-</div>
-
-![Guia do usuário SafeKit: manual técnico sobre instalação, configuração, administração de clusters mirror e farm e linha de comando](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![Guia do usuário SafeKit: manual técnico sobre instalação, configuração, administração de clusters mirror e farm e linha de comando](/images/en/safekit-user-guide.webp "w:120") Guia do usuário do SafeKit 8.2 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

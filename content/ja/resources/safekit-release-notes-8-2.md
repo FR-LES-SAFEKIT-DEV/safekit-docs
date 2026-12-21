@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# SafeKit 8.2 リリースノート {#safekit-82-release-notes}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-SafeKit 8.2 リリースノート：Windows と Linux における主な変更点、制限事項、既知の問題、移行手順。
-
-</div>
-
-![SafeKit リリースノート：新機能、バグ修正、クラスターサーバーのアップグレードを含む新バージョンのパッケージ](/images/en/safekit-release-notes.webp)
-
-</div>
+# ![SafeKit リリースノート：新機能、バグ修正、クラスターサーバーのアップグレードを含む新バージョンのパッケージ](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 リリースノート {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

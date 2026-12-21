@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# Notes de version de SafeKit 8.2 {#safekit-82-release-notes}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-Notes de version SafeKit 8.2 : principaux changements, restrictions, problèmes connus et instructions de migration pour Windows et Linux.
-
-</div>
-
-![Notes de version SafeKit : paquet d’une nouvelle version avec nouvelles fonctionnalités, corrections de bugs et mise à niveau des serveurs du cluster](/images/en/safekit-release-notes.webp)
-
-</div>
+# ![Notes de version SafeKit : paquet d’une nouvelle version avec nouvelles fonctionnalités, corrections de bugs et mise à niveau des serveurs du cluster](/images/en/safekit-release-notes.webp "w:120") Notes de version de SafeKit 8.2 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# Gebruikershandleiding SafeKit 8.2 {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-Gebruikershandleiding van SafeKit 8.2: architecturen, installatie, tests, beheer, probleemoplossing, support en opdrachtregel voor Windows- en Linux-clusters.
-
-</div>
-
-![SafeKit-gebruikershandleiding: technisch handboek over installatie, configuratie, beheer van mirror- en farmclusters en de opdrachtregel](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![SafeKit-gebruikershandleiding: technisch handboek over installatie, configuratie, beheer van mirror- en farmclusters en de opdrachtregel](/images/en/safekit-user-guide.webp "w:120") Gebruikershandleiding SafeKit 8.2 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">

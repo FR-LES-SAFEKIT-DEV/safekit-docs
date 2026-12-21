@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ملاحظات إصدار SafeKit 8.2 {#safekit-82-release-notes}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-ملاحظات إصدار SafeKit 8.2: التغييرات الرئيسية، والقيود، والمشكلات المعروفة، وتعليمات الترحيل لـ Windows و Linux.
-
-</div>
-
-![ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود](/images/en/safekit-release-notes.webp)
-
-</div>
+# ![ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود](/images/en/safekit-release-notes.webp "w:120") ملاحظات إصدار SafeKit 8.2 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

@@ -19,19 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# SafeKit 8.2 用户指南 {#safekit-82-user-guide}
-
-<div class="hero">
-
-<div class="hero-copy">
-
-SafeKit 8.2 用户指南：Windows 和 Linux 集群的架构、安装、测试、管理、故障排除、支持和命令行。
-
-</div>
-
-![SafeKit 用户指南：涵盖安装、配置、镜像和农场集群管理以及命令行的技术手册](/images/en/safekit-user-guide.webp)
-
-</div>
+# ![SafeKit 用户指南：涵盖安装、配置、镜像和农场集群管理以及命令行的技术手册](/images/en/safekit-user-guide.webp "w:120") SafeKit 8.2 用户指南 {#safekit-82-user-guide}
 
 <div class="userguide-container">
   <div class="index-container">
