@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for NGINX, SafeKit High Avai
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-solution, installation-of-the-safekit--nginx-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--nginx-solution, demonstration-of-the-safekit-farm-solution"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices"
+image_alt: "Web server farm with SafeKit: internet traffic load balanced across four web servers serving users on every device"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Step-by-step guide: install the SafeKit farm.safe module on Windows or Linux for
 
 </div>
 
-![SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices](/images/en/safekit-high-availability-solutions-web.webp)
+![Web server farm with SafeKit: internet traffic load balanced across four web servers serving users on every device](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

@@ -156,6 +156,12 @@ disableKinds = ["taxonomy", "term"]
   sitemapBaseURL = "https://safekit.eviden.com/"
   socialImage = "images/en/safekit-icon-512x512-1.png"
 
+[outputFormats.ImageSitemap]
+  mediaType = "application/xml"
+  baseName = "sitemap-images"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
   home = ["HTML"]
   section = ["HTML"]

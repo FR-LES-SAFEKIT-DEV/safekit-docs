@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit-Modul für Linux zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "Linux-Hochverfügbarkeit mit SafeKit: zwei Server mit Befehlszeilenanwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Lastverteilung und Hochverfügbarkeit für Linux mit SafeKit: virtuelle IP, Anwe
 
 </div>
 
-![SafeKit-Modul für Linux zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux-Hochverfügbarkeit mit SafeKit: zwei Server mit Befehlszeilenanwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

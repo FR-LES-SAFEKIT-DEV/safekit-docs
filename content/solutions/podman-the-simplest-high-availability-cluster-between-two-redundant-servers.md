@@ -8,7 +8,7 @@ topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the 
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover"
+image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Podman high availability with SafeKit: synchronous replication of container data
 
 </div>
 
-![SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

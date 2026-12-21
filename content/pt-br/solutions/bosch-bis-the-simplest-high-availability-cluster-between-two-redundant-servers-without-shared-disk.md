@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/en/safekit-high-availability-solutions-bms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
-image_alt: "Biblioteca de módulos SafeKit prontos para uso, com o módulo de gerenciamento predial implantado em um cluster replicado de dois servidores"
+image_alt: "Gestão inteligente de edifícios protegida pelo SafeKit: painel de supervisão predial conectado a dois servidores redundantes com replicação em tempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Explore a solução e os detalhes de configuração abaixo.
 
 </div>
 
-![Biblioteca de módulos SafeKit prontos para uso, com o módulo de gerenciamento predial implantado em um cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-bms.webp)
+![Gestão inteligente de edifícios protegida pelo SafeKit: painel de supervisão predial conectado a dois servidores redundantes com replicação em tempo real](/images/en/safekit-high-availability-solutions-bms.webp)
 
 </div>
 

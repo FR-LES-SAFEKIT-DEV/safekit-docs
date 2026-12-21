@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+image_alt: "Alta disponibilidad de contenedores con SafeKit: contenedores replicados en tiempo real entre dos servidores con conmutación automática"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guía paso a paso: instale el módulo SafeKit mirror.safe para Docker en Linux, 
 
 </div>
 
-![Módulo de alta disponibilidad SafeKit para contenedores entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-containers.webp)
+![Alta disponibilidad de contenedores con SafeKit: contenedores replicados en tiempo real entre dos servidores con conmutación automática](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続"
+image_alt: "SafeKit の Web サーバーファーム：インターネットトラフィックを 4 台の Web サーバーに分散し、各種デバイスのユーザーにサービスを提供"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続](/images/en/safekit-high-availability-solutions-web.webp)
+![SafeKit の Web サーバーファーム：インターネットトラフィックを 4 台の Web サーバーに分散し、各種デバイスのユーザーにサービスを提供](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mysql-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Datenbank- und Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+image_alt: "Datenbank-Hochverfügbarkeit mit SafeKit: zwei Datenbankserver mit synchroner Replikation und automatischem Failover, darunter verbundene Anwendungen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Befolgen Sie die folgenden Schritte, um einen Mirror-Cluster mit zwei Servern oh
 
 </div>
 
-![Datenbank- und Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-db.webp)
+![Datenbank-Hochverfügbarkeit mit SafeKit: zwei Datenbankserver mit synchroner Replikation und automatischem Failover, darunter verbundene Anwendungen](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

@@ -8,7 +8,7 @@ topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyp
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-scada-market"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "SafeKit SCADA high availability module between two clustered servers with real-time replication and automatic failover"
+image_alt: "Industrial SCADA supervision protected by SafeKit: factory and process screen connected to two redundant servers with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ High availability for Siemens SIMATIC PCS 7: SafeKit replicates its Hyper-V virt
 
 </div>
 
-![SafeKit SCADA high availability module between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-scada.webp)
+![Industrial SCADA supervision protected by SafeKit: factory and process screen connected to two redundant servers with real-time replication](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

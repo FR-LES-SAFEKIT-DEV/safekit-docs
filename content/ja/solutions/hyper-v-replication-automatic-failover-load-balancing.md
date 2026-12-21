@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "Hyper-VまたはKVMの仮想マシン向けSafeKitモジュールを、仮想マシンのリアルタイムレプリケーションとクライアント端末向けの自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続"
+image_alt: "SafeKit による仮想マシンの高可用性：2 台のハイパーバイザーホスト間で仮想マシンを複製し、障害後に 2 台目で再起動"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SAN 不要の Hyper-V 高可用性：SafeKit が 2 台のサーバー間で仮�
 
 </div>
 
-![Hyper-VまたはKVMの仮想マシン向けSafeKitモジュールを、仮想マシンのリアルタイムレプリケーションとクライアント端末向けの自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続](/images/en/safekit-high-availability-solutions-vm.webp)
+![SafeKit による仮想マシンの高可用性：2 台のハイパーバイザーホスト間で仮想マシンを複製し、障害後に 2 台目で再起動](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

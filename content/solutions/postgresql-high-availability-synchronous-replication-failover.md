@@ -8,7 +8,7 @@ topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cl
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Database and application icons connected to two protected servers and client devices"
+image_alt: "Database high availability with SafeKit: two database servers with synchronous replication and automatic failover, applications connected below"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ If a server fails, SafeKit transfers the virtual IP address and restarts Postgre
 
 </div>
 
-![Database and application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-db.webp)
+![Database high availability with SafeKit: two database servers with synchronous replication and automatic failover, applications connected below](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

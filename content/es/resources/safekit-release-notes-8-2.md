@@ -10,7 +10,7 @@ topics: "Descripción general, Antes de empezar, Cambios principales, Restriccio
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "Notas de la versión de SafeKit: paquete de una nueva versión con nuevas funciones, correcciones de errores y actualización de los servidores del clúster"
+image_alt: "Notas de la versión de SafeKit: lista de nuevas funciones y correcciones de la última versión"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![Notas de la versión de SafeKit: paquete de una nueva versión con nuevas funciones, correcciones de errores y actualización de los servidores del clúster](/images/en/safekit-release-notes.webp "w:120") Notas de la versión 8.2 de SafeKit {#safekit-82-release-notes}
+# ![Notas de la versión de SafeKit: lista de nuevas funciones y correcciones de la última versión](/images/en/safekit-release-notes.webp "w:120") Notas de la versión 8.2 de SafeKit {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

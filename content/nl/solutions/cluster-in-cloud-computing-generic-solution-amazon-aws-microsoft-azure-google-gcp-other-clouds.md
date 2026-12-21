@@ -9,7 +9,7 @@ hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, 
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+image_alt: "Hoge beschikbaarheid in de cloud met SafeKit: twee servers in twee cloudbeschikbaarheidszones met realtime replicatie en failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Bekijk hieronder de oplossingen en configuratiedetails.
 
 </div>
 
-![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Hoge beschikbaarheid in de cloud met SafeKit: twee servers in twee cloudbeschikbaarheidszones met realtime replicatie en failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

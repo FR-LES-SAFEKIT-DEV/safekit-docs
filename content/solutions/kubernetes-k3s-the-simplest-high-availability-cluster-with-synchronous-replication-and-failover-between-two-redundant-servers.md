@@ -8,7 +8,7 @@ topics: "Simple K3s high availability: why choose SafeKit instead of MetalLB and
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover"
+image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Kubernetes K3s high availability on two nodes with SafeKit: synchronous replicat
 
 </div>
 
-![SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

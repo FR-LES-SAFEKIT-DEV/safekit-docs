@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール"
+image_alt: "SafeKit で保護された映像監視室：ビデオウォールとカメラがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bosch BVMS ビデオ管理の高可用性：SafeKit が Hyper-V 仮想マシン�
 
 </div>
 
-![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開された映像監視モジュール](/images/en/safekit-high-availability-solutions-vms.webp)
+![SafeKit で保護された映像監視室：ビデオウォールとカメラがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

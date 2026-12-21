@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten"
+image_alt: "Cloud-Hochverfügbarkeit mit SafeKit: zwei Server in zwei Cloud-Verfügbarkeitszonen mit Echtzeitreplikation und Failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Befolgen Sie die folgenden Schritte, um SafeKit für Ihre Cloud-Umgebung zu konf
 
 </div>
 
-![Anwendungssymbole, verbunden mit zwei geschützten Servern und Clientgeräten](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Cloud-Hochverfügbarkeit mit SafeKit: zwei Server in zwei Cloud-Verfügbarkeitszonen mit Echtzeitreplikation und Failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

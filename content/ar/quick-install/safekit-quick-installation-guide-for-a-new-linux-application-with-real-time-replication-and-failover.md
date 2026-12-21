@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "وحدة SafeKit لنظام Linux بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+image_alt: "التوافر العالي لنظام Linux مع SafeKit: خادمان يشغّلان تطبيقات سطر الأوامر مع النسخ المتماثل في الوقت الحقيقي، ومستخدمون متصلون عبر عنوان IP افتراضي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![وحدة SafeKit لنظام Linux بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-linux.webp)
+![التوافر العالي لنظام Linux مع SafeKit: خادمان يشغّلان تطبيقات سطر الأوامر مع النسخ المتماثل في الوقت الحقيقي، ومستخدمون متصلون عبر عنوان IP افتراضي](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

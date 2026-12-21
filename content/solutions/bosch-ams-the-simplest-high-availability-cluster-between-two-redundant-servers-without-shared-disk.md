@@ -8,7 +8,7 @@ topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyp
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Ready-to-use SafeKit module for electronic access control plugged into a two-server high availability cluster with real-time replication and automatic failover"
+image_alt: "Electronic access control protected by SafeKit: badge reader and turnstile connected to two redundant servers with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Explore the solution and configuration details below.
 
 </div>
 
-![Ready-to-use SafeKit module for electronic access control plugged into a two-server high availability cluster with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Electronic access control protected by SafeKit: badge reader and turnstile connected to two redundant servers with real-time replication](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

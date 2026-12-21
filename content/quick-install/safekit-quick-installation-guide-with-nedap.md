@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for Nedap, SafeKit High Avai
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Ready-to-use SafeKit module for electronic access control plugged into a two-server high availability cluster with real-time replication and automatic failover"
+image_alt: "Electronic access control protected by SafeKit: badge reader and turnstile connected to two redundant servers with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ See the information below for further details.
 
 </div>
 
-![Ready-to-use SafeKit module for electronic access control plugged into a two-server high availability cluster with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Electronic access control protected by SafeKit: badge reader and turnstile connected to two redundant servers with real-time replication](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-mir
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+image_alt: "Hoge beschikbaarheid in de cloud met SafeKit: twee servers in twee cloudbeschikbaarheidszones met realtime replicatie en failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Volg de onderstaande stappen om SafeKit voor uw cloudomgeving te configureren.
 
 </div>
 
-![Applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Hoge beschikbaarheid in de cloud met SafeKit: twee servers in twee cloudbeschikbaarheidszones met realtime replicatie en failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

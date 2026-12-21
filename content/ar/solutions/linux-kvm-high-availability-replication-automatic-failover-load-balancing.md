@@ -9,7 +9,7 @@ hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations,
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء"
+image_alt: "التوافر العالي للآلات الافتراضية مع SafeKit: نسخ الآلات الافتراضية بين مضيفي hypervisor وإعادة تشغيلها على المضيف الثاني بعد حدوث عطل"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ schemaApplications: ["KVM"]
 
 </div>
 
-![وحدة SafeKit للأجهزة الافتراضية Hyper-V أو KVM متصلة بعنقود من خادمين يوفر النسخ المتماثل للأجهزة الافتراضية في الوقت الحقيقي وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-vm.webp)
+![التوافر العالي للآلات الافتراضية مع SafeKit: نسخ الآلات الافتراضية بين مضيفي hypervisor وإعادة تشغيلها على المضيف الثاني بعد حدوث عطل](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

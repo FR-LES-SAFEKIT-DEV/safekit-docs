@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover"
+image_alt: "Elektronische toegangscontrole beschermd door SafeKit: kaartlezer en toegangspoort verbonden met twee redundante servers met realtime replicatie"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Raadpleeg de onderstaande informatie voor meer details.
 
 </div>
 
-![Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Elektronische toegangscontrole beschermd door SafeKit: kaartlezer en toegangspoort verbonden met twee redundante servers met realtime replicatie](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

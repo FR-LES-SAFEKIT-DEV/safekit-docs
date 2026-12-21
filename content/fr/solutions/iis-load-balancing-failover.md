@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients"
+image_alt: "Ferme de serveurs web avec SafeKit : trafic internet réparti entre quatre serveurs web desservant les utilisateurs sur tous leurs appareils"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ schemaApplications: ["IIS"]
 
 </div>
 
-![Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients](/images/en/safekit-high-availability-solutions-web.webp)
+![Ferme de serveurs web avec SafeKit : trafic internet réparti entre quatre serveurs web desservant les utilisateurs sur tous leurs appareils](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

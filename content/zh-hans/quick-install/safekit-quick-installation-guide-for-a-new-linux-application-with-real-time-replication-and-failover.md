@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "用于两台集群 Linux 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移"
+image_alt: "SafeKit Linux 高可用性：两台服务器运行命令行应用程序并实时复制，用户通过虚拟 IP 连接"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于两台集群 Linux 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-linux.webp)
+![SafeKit Linux 高可用性：两台服务器运行命令行应用程序并实时复制，用户通过虚拟 IP 连接](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

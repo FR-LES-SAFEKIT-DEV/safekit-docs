@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for Azure, SafeKit High Avai
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-solution, installation-of-the-safekit--azure-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--azure-solution, demonstration-of-the-safekit-farm-solution"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Application icons connected to two protected servers and client devices"
+image_alt: "Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Follow the steps below to configure SafeKit for your cloud environment.
 
 </div>
 
-![Application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

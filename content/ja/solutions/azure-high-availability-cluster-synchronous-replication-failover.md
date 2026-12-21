@@ -9,7 +9,7 @@ hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, 
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン"
+image_alt: "SafeKit によるクラウドの高可用性：2 つのクラウド可用性ゾーンにある 2 台のサーバーでリアルタイムレプリケーションとフェイルオーバー"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ SafeKit による Azure の高可用性：Windows または Linux VM 2 台間の
 
 </div>
 
-![保護された2台のサーバーとクライアント端末に接続されたアプリケーションのアイコン](/images/en/safekit-high-availability-solutions-cloud.webp)
+![SafeKit によるクラウドの高可用性：2 つのクラウド可用性ゾーンにある 2 台のサーバーでリアルタイムレプリケーションとフェイルオーバー](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

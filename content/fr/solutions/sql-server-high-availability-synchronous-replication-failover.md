@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients"
+image_alt: "Haute disponibilité des bases de données avec SafeKit : deux serveurs de bases de données avec réplication synchrone et basculement automatique, applications connectées en dessous"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ En cas de panne d’un serveur, SafeKit transfère l’adresse IP virtuelle et r
 
 </div>
 
-![Icônes de bases de données et d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions-db.webp)
+![Haute disponibilité des bases de données avec SafeKit : deux serveurs de bases de données avec réplication synchrone et basculement automatique, applications connectées en dessous](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

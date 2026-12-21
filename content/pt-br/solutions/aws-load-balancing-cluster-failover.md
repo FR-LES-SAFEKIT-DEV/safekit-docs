@@ -9,7 +9,7 @@ hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes"
+image_alt: "Alta disponibilidade em nuvem com SafeKit: dois servidores em duas zonas de disponibilidade de nuvem com replicação em tempo real e failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Explore as soluções e os detalhes de configuração abaixo.
 
 </div>
 
-![Ícones de aplicativos conectados a dois servidores protegidos e dispositivos clientes](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Alta disponibilidade em nuvem com SafeKit: dois servidores em duas zonas de disponibilidade de nuvem com replicação em tempo real e failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

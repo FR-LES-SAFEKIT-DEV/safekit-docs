@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "Módulo SafeKit para Windows entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+image_alt: "Alta disponibilidad Windows con SafeKit: dos servidores ejecutan aplicaciones de escritorio con replicación en tiempo real y usuarios conectados mediante una IP virtual"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Equilibrio de carga y alta disponibilidad de Windows con SafeKit: IP virtual, su
 
 </div>
 
-![Módulo SafeKit para Windows entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-windows.webp)
+![Alta disponibilidad Windows con SafeKit: dos servidores ejecutan aplicaciones de escritorio con replicación en tiempo real y usuarios conectados mediante una IP virtual](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

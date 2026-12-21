@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kuberne
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module k3s.safe voor een Kuberne
 
 </div>
 
-![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

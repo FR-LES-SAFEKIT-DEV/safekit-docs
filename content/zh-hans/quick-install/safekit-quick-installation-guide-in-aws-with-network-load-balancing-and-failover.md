@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "应用程序图标连接到两台受保护的服务器和客户端设备"
+image_alt: "SafeKit 云高可用性：两个云可用区中的两台服务器进行实时复制和故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![应用程序图标连接到两台受保护的服务器和客户端设备](/images/en/safekit-high-availability-solutions-cloud.webp)
+![SafeKit 云高可用性：两个云可用区中的两台服务器进行实时复制和故障转移](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

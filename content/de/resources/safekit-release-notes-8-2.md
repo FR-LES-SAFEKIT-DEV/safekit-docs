@@ -10,7 +10,7 @@ topics: "Überblick, Vor dem Start, Wichtige Änderungen, Einschränkungen und b
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "SafeKit-Versionshinweise: Paket einer neuen Version mit neuen Funktionen, Fehlerkorrekturen und Upgrade der Clusterserver"
+image_alt: "SafeKit-Versionshinweise: eine Checkliste der neuen Funktionen und Korrekturen der neuesten Version"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![SafeKit-Versionshinweise: Paket einer neuen Version mit neuen Funktionen, Fehlerkorrekturen und Upgrade der Clusterserver](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 Versionshinweise {#safekit-82-release-notes}
+# ![SafeKit-Versionshinweise: eine Checkliste der neuen Funktionen und Korrekturen der neuesten Version](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 Versionshinweise {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

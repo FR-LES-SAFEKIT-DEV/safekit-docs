@@ -8,7 +8,7 @@ topics: "Eenvoudige hoge beschikbaarheid voor K3s: waarom SafeKit kiezen in plaa
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Hoge beschikbaarheid voor Kubernetes K3s op twee nodes met SafeKit: synchrone re
 
 </div>
 
-![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

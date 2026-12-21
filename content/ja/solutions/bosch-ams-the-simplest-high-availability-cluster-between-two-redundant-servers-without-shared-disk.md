@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続された、すぐに使える電子入退室管理用 SafeKit モジュール"
+image_alt: "SafeKit で保護された電子入退室管理：カードリーダーとゲートがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bosch AMS アクセス管理の高可用性：SafeKit が Hyper-V 仮想マシ�
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた2台のサーバーによる高可用性クラスターに接続された、すぐに使える電子入退室管理用 SafeKit モジュール](/images/en/safekit-high-availability-solutions-eacs.webp)
+![SafeKit で保護された電子入退室管理：カードリーダーとゲートがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

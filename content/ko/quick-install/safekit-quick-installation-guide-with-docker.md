@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈"
+image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈](/images/en/safekit-high-availability-solutions-containers.webp)
+![SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

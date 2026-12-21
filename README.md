@@ -57,6 +57,12 @@ set `display_image` to its path so the same `image_alt` applies to it.
 Set `primary_image: true` to identify `image` as `primaryImageOfPage`, and
 `large_image_preview: true` to allow large search image previews on an
 indexable page.
+The sitemap index also references `sitemap-images.xml`, generated from
+indexable pages in all languages whose `primary_image` is true and `image`
+is a JPG. Each entry links the canonical page URL to that original JPG;
+pages with a canonical URL differing from their permalink are omitted.
+After a Hugo build, run `python scripts/check_image_sitemap.py` to validate
+the sitemap index, image URLs, and published files. Deployment runs this check.
 The home and product pages also describe SafeKit with `SoftwareApplication`
 structured data in every language.
 

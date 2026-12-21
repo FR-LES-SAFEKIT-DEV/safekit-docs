@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--postgre
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten"
+image_alt: "Hoge beschikbaarheid van databases met SafeKit: twee databaseservers met synchrone replicatie en automatische failover, met verbonden applicaties eronder"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Volg de onderstaande stappen om een Mirror-cluster met twee servers zonder gedee
 
 </div>
 
-![Database- en applicatiepictogrammen verbonden met twee beveiligde servers en clientapparaten](/images/en/safekit-high-availability-solutions-db.webp)
+![Hoge beschikbaarheid van databases met SafeKit: twee databaseservers met synchrone replicatie en automatische failover, met verbonden applicaties eronder](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

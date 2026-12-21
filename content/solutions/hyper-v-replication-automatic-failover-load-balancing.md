@@ -8,7 +8,7 @@ topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyp
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices"
+image_alt: "Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Hyper-V high availability without a SAN: SafeKit replicates virtual machines in 
 
 </div>
 
-![SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices](/images/en/safekit-high-availability-solutions-vm.webp)
+![Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

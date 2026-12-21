@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for MySQL, SafeKit High Avai
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mysql-solution, installation-of-the-safekit--mysql-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mysql-server-solution, demonstration-of-the-safekit-mirror-solution"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Database and application icons connected to two protected servers and client devices"
+image_alt: "Database high availability with SafeKit: two database servers with synchronous replication and automatic failover, applications connected below"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Follow the steps below to set up a two-server mirror cluster without shared stor
 
 </div>
 
-![Database and application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-db.webp)
+![Database high availability with SafeKit: two database servers with synchronous replication and automatic failover, applications connected below](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

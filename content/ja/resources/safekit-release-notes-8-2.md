@@ -10,7 +10,7 @@ topics: "概要、はじめに、主な変更点、制限事項と既知の問�
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "SafeKit リリースノート：新機能、バグ修正、クラスターサーバーのアップグレードを含む新バージョンのパッケージ"
+image_alt: "SafeKit リリースノート：最新バージョンの新機能と修正のチェックリスト"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![SafeKit リリースノート：新機能、バグ修正、クラスターサーバーのアップグレードを含む新バージョンのパッケージ](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 リリースノート {#safekit-82-release-notes}
+# ![SafeKit リリースノート：最新バージョンの新機能と修正のチェックリスト](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 リリースノート {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

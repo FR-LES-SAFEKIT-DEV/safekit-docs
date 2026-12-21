@@ -9,7 +9,7 @@ hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations,
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "실시간 VM 복제와 클라이언트 장치에 대한 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 Hyper-V 또는 KVM 가상 머신용 SafeKit 모듈"
+image_alt: "SafeKit 가상 머신 고가용성: 두 하이퍼바이저 호스트 간 가상 머신을 복제하고 장애 후 두 번째 호스트에서 재시작"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SAN 없는 KVM 고가용성: SafeKit은 서버 2대 간에 Linux 가상 머신�
 
 </div>
 
-![실시간 VM 복제와 클라이언트 장치에 대한 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 Hyper-V 또는 KVM 가상 머신용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-vm.webp)
+![SafeKit 가상 머신 고가용성: 두 하이퍼바이저 호스트 간 가상 머신을 복제하고 장애 후 두 번째 호스트에서 재시작](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

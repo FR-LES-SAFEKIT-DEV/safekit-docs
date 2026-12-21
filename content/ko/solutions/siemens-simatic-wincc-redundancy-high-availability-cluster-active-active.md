@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 SCADA를 보호하는 SafeKit 고가용성 모듈"
+image_alt: "SafeKit으로 보호되는 산업용 SCADA 감시: 공장과 공정 화면이 실시간 복제를 수행하는 두 대의 이중화 서버에 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Siemens SIMATIC WinCC SCADA 고가용성: SafeKit은 SAN 없이 Hyper-V 가상 �
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 SCADA를 보호하는 SafeKit 고가용성 모듈](/images/en/safekit-high-availability-solutions-scada.webp)
+![SafeKit으로 보호되는 산업용 SCADA 감시: 공장과 공정 화면이 실시간 복제를 수행하는 두 대의 이중화 서버에 연결](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

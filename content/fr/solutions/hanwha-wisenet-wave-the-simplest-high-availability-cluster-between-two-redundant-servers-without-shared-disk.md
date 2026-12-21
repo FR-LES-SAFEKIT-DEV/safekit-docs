@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de vidéosurveillance déployé sur un cluster répliqué de deux serveurs"
+image_alt: "Salle de contrôle de vidéosurveillance protégée par SafeKit : mur d’images et caméras connectés à deux serveurs redondants avec réplication en temps réel"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Découvrez ci-dessous la solution et les détails de configuration.
 
 </div>
 
-![Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de vidéosurveillance déployé sur un cluster répliqué de deux serveurs](/images/en/safekit-high-availability-solutions-vms.webp)
+![Salle de contrôle de vidéosurveillance protégée par SafeKit : mur d’images et caméras connectés à deux serveurs redondants avec réplication en temps réel](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

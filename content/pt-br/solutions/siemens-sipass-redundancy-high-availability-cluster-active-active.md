@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Módulo SafeKit pronto para uso para controle de acesso eletrônico, conectado a um cluster de alta disponibilidade de dois servidores com replicação em tempo real e failover automático"
+image_alt: "Controle de acesso eletrônico protegido pelo SafeKit: leitor de crachás e catraca conectados a dois servidores redundantes com replicação em tempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Explore a solução e os detalhes de configuração abaixo.
 
 </div>
 
-![Módulo SafeKit pronto para uso para controle de acesso eletrônico, conectado a um cluster de alta disponibilidade de dois servidores com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Controle de acesso eletrônico protegido pelo SafeKit: leitor de crachás e catraca conectados a dois servidores redundantes com replicação em tempo real](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

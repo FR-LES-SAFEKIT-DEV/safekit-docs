@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "SafeKit-module voor een webapplicatie, aangesloten op een cluster met twee servers met netwerklastverdeling en automatische failover voor clientapparaten"
+image_alt: "Webserverfarm met SafeKit: internetverkeer verdeeld over vier webservers die gebruikers op al hun apparaten bedienen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module iis_farm.safe op Windows 
 
 </div>
 
-![SafeKit-module voor een webapplicatie, aangesloten op een cluster met twee servers met netwerklastverdeling en automatische failover voor clientapparaten](/images/en/safekit-high-availability-solutions-web.webp)
+![Webserverfarm met SafeKit: internetverkeer verdeeld over vier webservers die gebruikers op al hun apparaten bedienen](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

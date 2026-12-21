@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 17 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "وحدة تطبيق SafeKit بصيغة .safe بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+image_alt: "مكتبة وحدات تطبيق SafeKit: عنقود من خادمين مع النسخ المتماثل في الوقت الحقيقي تحيط به وحدات جاهزة لقواعد البيانات والويب والآلات الافتراضية والحاويات والسحابة والفيديو والصناعة والمباني"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ schemaType: "CollectionPage"
 
 </div>
 
-![وحدة تطبيق SafeKit بصيغة .safe بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions.webp)
+![مكتبة وحدات تطبيق SafeKit: عنقود من خادمين مع النسخ المتماثل في الوقت الحقيقي تحيط به وحدات جاهزة لقواعد البيانات والويب والآلات الافتراضية والحاويات والسحابة والفيديو والصناعة والمباني](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

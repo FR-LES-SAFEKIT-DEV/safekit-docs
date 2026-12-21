@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "用于 Hyper-V 或 KVM 虚拟机的 SafeKit 模块，连接到具有虚拟机实时复制和自动故障转移功能的双服务器集群，为客户端设备提供服务"
+image_alt: "SafeKit 虚拟机高可用性：虚拟机在两台虚拟机管理程序主机之间复制，故障后在第二台主机上重新启动"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于 Hyper-V 或 KVM 虚拟机的 SafeKit 模块，连接到具有虚拟机实时复制和自动故障转移功能的双服务器集群，为客户端设备提供服务](/images/en/safekit-high-availability-solutions-vm.webp)
+![SafeKit 虚拟机高可用性：虚拟机在两台虚拟机管理程序主机之间复制，故障后在第二台主机上重新启动](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

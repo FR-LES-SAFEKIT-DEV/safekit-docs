@@ -8,7 +8,7 @@ topics: "シンプルな K3s 高可用性：MetalLB と Longhorn ではなく Sa
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール"
+image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SafeKit による 2 ノードの Kubernetes K3s 高可用性：同期レプリ�
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール](/images/en/safekit-high-availability-solutions-containers.webp)
+![SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

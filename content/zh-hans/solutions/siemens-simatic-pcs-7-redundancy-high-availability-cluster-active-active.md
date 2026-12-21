@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "用于 SCADA 的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移"
+image_alt: "SafeKit 保护的工业 SCADA 监控：工厂和流程屏幕连接到两台实时复制的冗余服务器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Siemens SIMATIC PCS 7 高可用性：SafeKit 在两台服务器间复制其 Hype
 
 </div>
 
-![用于 SCADA 的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-scada.webp)
+![SafeKit 保护的工业 SCADA 监控：工厂和流程屏幕连接到两台实时复制的冗余服务器](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

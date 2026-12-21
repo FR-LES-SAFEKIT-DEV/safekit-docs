@@ -9,7 +9,7 @@ hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores"
+image_alt: "Sala de control de videovigilancia protegida por SafeKit: muro de vídeo y cámaras conectados a dos servidores redundantes con replicación en tiempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Explore la solución y los detalles de configuración a continuación.
 
 </div>
 
-![Biblioteca de módulos SafeKit listos para usar, con el módulo de videovigilancia desplegado en un clúster replicado de dos servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+![Sala de control de videovigilancia protegida por SafeKit: muro de vídeo y cámaras conectados a dos servidores redundantes con replicación en tiempo real](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

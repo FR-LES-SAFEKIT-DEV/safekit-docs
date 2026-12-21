@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 데이터베이스 및 애플리케이션 아이콘"
+image_alt: "SafeKit 데이터베이스 고가용성: 동기 복제와 자동 장애 조치를 수행하는 두 데이터베이스 서버와 아래에 연결된 애플리케이션"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ SafeKit은 동기 복제와 자동 장애 조치를 사용하는 두 서버의 M
 
 </div>
 
-![보호된 두 대의 서버와 클라이언트 장치에 연결된 데이터베이스 및 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-db.webp)
+![SafeKit 데이터베이스 고가용성: 동기 복제와 자동 장애 조치를 수행하는 두 데이터베이스 서버와 아래에 연결된 애플리케이션](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

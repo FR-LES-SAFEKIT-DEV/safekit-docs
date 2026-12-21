@@ -9,7 +9,7 @@ hashpart: "old-step-by-step-configuration-of-the-safekit--milestone-xprotect-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern"
+image_alt: "Mit SafeKit geschützter Videoüberwachungsraum: Videowand und Kameras an zwei redundante Server mit Echtzeitreplikation angeschlossen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Weitere Einzelheiten finden Sie in den folgenden Informationen.
 
 </div>
 
-![Bibliothek einsatzbereiter SafeKit-Module, mit dem Videoüberwachungsmodul auf einem replizierten Cluster aus zwei Servern](/images/en/safekit-high-availability-solutions-vms.webp)
+![Mit SafeKit geschützter Videoüberwachungsraum: Videowand und Kameras an zwei redundante Server mit Echtzeitreplikation angeschlossen](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "Module SafeKit pour machines virtuelles Hyper-V ou KVM connecté à un cluster de deux serveurs avec réplication des machines virtuelles en temps réel et basculement automatique pour les appareils clients"
+image_alt: "Haute disponibilité des machines virtuelles avec SafeKit : machines virtuelles répliquées entre deux hôtes hyperviseurs et redémarrées sur le second après une panne"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide pas à pas : installez le module SafeKit kvm.safe pour la haute disponibil
 
 </div>
 
-![Module SafeKit pour machines virtuelles Hyper-V ou KVM connecté à un cluster de deux serveurs avec réplication des machines virtuelles en temps réel et basculement automatique pour les appareils clients](/images/en/safekit-high-availability-solutions-vm.webp)
+![Haute disponibilité des machines virtuelles avec SafeKit : machines virtuelles répliquées entre deux hôtes hyperviseurs et redémarrées sur le second après une panne](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

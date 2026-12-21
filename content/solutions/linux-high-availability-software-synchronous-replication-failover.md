@@ -8,7 +8,7 @@ topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cl
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit module for Linux between two clustered servers with real-time replication and automatic failover"
+image_alt: "Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Linux high availability with SafeKit: two-node cluster with synchronous replicat
 
 </div>
 
-![SafeKit module for Linux between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

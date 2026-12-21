@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي"
+image_alt: "التحكم الإلكتروني بالدخول المحمي بواسطة SafeKit: قارئ بطاقات وبوابة دوارة متصلان بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ schemaApplications: ["Bosch AMS"]
 
 </div>
 
-![وحدة SafeKit جاهزة للاستخدام للتحكم الإلكتروني في الوصول، متصلة بعنقود عالي التوافر من خادمين مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-eacs.webp)
+![التحكم الإلكتروني بالدخول المحمي بواسطة SafeKit: قارئ بطاقات وبوابة دوارة متصلان بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

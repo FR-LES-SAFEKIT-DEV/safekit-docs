@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "Linux-hoge beschikbaarheid met SafeKit: twee servers met opdrachtregelapplicaties en realtime replicatie, gebruikers verbonden via een virtueel IP-adres"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module farm.safe op Linux voor n
 
 </div>
 
-![SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux-hoge beschikbaarheid met SafeKit: twee servers met opdrachtregelapplicaties en realtime replicatie, gebruikers verbonden via een virtueel IP-adres](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

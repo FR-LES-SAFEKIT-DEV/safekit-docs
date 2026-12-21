@@ -8,7 +8,7 @@ topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携、Dock
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール"
+image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SafeKit による Docker の高可用性：コンテナデータの同期レプ�
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間でコンテナーを保護するSafeKit高可用性モジュール](/images/en/safekit-high-availability-solutions-containers.webp)
+![SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

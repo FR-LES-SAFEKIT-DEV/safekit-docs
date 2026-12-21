@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "Windows-Hochverfügbarkeit mit SafeKit: zwei Server mit Desktop-Anwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Schritt für Schritt: Installieren Sie das SafeKit-Modul mirror.safe unter Windo
 
 </div>
 
-![SafeKit-Modul für Windows zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-windows.webp)
+![Windows-Hochverfügbarkeit mit SafeKit: zwei Server mit Desktop-Anwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

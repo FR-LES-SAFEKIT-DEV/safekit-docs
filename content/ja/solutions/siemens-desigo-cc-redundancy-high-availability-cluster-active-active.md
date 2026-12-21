@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-bms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
-image_alt: "すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開されたビル管理モジュール"
+image_alt: "SafeKit で保護されたスマートビル管理：ビル監視ダッシュボードがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Siemens Desigo CC の高可用性：SafeKit が Hyper-V 仮想マシンを 2 台
 
 </div>
 
-![すぐに使える SafeKit モジュールのライブラリと、レプリケーションを行う2台のサーバーからなるクラスターに展開されたビル管理モジュール](/images/en/safekit-high-availability-solutions-bms.webp)
+![SafeKit で保護されたスマートビル管理：ビル監視ダッシュボードがリアルタイムレプリケーションを行う 2 台の冗長サーバーに接続](/images/en/safekit-high-availability-solutions-bms.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈"
+image_alt: "SafeKit으로 보호되는 전자 출입 통제: 카드 리더와 회전문이 실시간 복제를 수행하는 두 대의 이중화 서버에 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 갖춘 두 서버의 고가용성 클러스터에 연결된 즉시 사용 가능한 전자 출입 통제용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-eacs.webp)
+![SafeKit으로 보호되는 전자 출입 통제: 카드 리더와 회전문이 실시간 복제를 수행하는 두 대의 이중화 서버에 연결](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Modulo SafeKit per un'applicazione web collegato a un cluster di due server con bilanciamento del carico di rete e failover automatico per i dispositivi client"
+image_alt: "Farm di server web con SafeKit: traffico internet distribuito tra quattro server web che servono utenti su ogni dispositivo"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Bilanciamento del carico e alta disponibilità NGINX con SafeKit: IP virtuale, m
 
 </div>
 
-![Modulo SafeKit per un'applicazione web collegato a un cluster di due server con bilanciamento del carico di rete e failover automatico per i dispositivi client](/images/en/safekit-high-availability-solutions-web.webp)
+![Farm di server web con SafeKit: traffico internet distribuito tra quattro server web che servono utenti su ogni dispositivo](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

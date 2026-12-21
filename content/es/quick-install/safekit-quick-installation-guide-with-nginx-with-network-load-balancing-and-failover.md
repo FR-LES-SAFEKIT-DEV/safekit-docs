@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Módulo SafeKit para una aplicación web conectado a un clúster de dos servidores con equilibrio de carga de red y conmutación por error automática para dispositivos cliente"
+image_alt: "Granja de servidores web con SafeKit: tráfico de internet distribuido entre cuatro servidores web que atienden a usuarios en todos sus dispositivos"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guía paso a paso: instale el módulo SafeKit farm.safe en Windows o Linux para 
 
 </div>
 
-![Módulo SafeKit para una aplicación web conectado a un clúster de dos servidores con equilibrio de carga de red y conmutación por error automática para dispositivos cliente](/images/en/safekit-high-availability-solutions-web.webp)
+![Granja de servidores web con SafeKit: tráfico de internet distribuido entre cuatro servidores web que atienden a usuarios en todos sus dispositivos](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

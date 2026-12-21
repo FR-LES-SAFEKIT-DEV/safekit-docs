@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for KVM, SafeKit High Availa
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kvm-solution, installation-of-the-safekit--kvm-solution-on-linux-kvmsafe, step-by-step-configuration-of-the-safekit--kvm-solution, demonstration-of-a-vm-level-high-availability-solution"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices"
+image_alt: "Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Step-by-step guide: install the SafeKit kvm.safe module for VM-level high availa
 
 </div>
 
-![SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices](/images/en/safekit-high-availability-solutions-vm.webp)
+![Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
-image_alt: "Ícones de bancos de dados e aplicativos conectados a dois servidores protegidos e dispositivos clientes"
+image_alt: "Alta disponibilidade de bancos de dados com SafeKit: dois servidores de banco de dados com replicação síncrona e failover automático, aplicações conectadas abaixo"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -33,7 +33,7 @@ Se um servidor falhar, o SafeKit transfere o endereço IP virtual e reinicia o F
 
 </div>
 
-![Ícones de bancos de dados e aplicativos conectados a dois servidores protegidos e dispositivos clientes](/images/en/safekit-high-availability-solutions-db.webp)
+![Alta disponibilidade de bancos de dados com SafeKit: dois servidores de banco de dados com replicação síncrona e failover automático, aplicações conectadas abaixo](/images/en/safekit-high-availability-solutions-db.webp)
 
 </div>
 

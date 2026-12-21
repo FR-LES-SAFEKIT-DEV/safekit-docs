@@ -8,7 +8,7 @@ topics: "Alta disponibilidade simples para o K3s: por que escolher o SafeKit em 
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "Módulo de alta disponibilidade SafeKit para contêineres entre dois servidores em cluster com replicação em tempo real e failover automático"
+image_alt: "Alta disponibilidade de contêineres com SafeKit: contêineres replicados em tempo real entre dois servidores com failover automático"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Alta disponibilidade do Kubernetes K3s em dois nós com o SafeKit: replicação 
 
 </div>
 
-![Módulo de alta disponibilidade SafeKit para contêineres entre dois servidores em cluster com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-containers.webp)
+![Alta disponibilidade de contêineres com SafeKit: contêineres replicados em tempo real entre dois servidores com failover automático](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

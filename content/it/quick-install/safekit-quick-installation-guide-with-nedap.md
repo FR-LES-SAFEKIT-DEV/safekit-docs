@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Modulo SafeKit pronto all’uso per il controllo elettronico degli accessi, collegato a un cluster ad alta disponibilità a due server con replica in tempo reale e failover automatico"
+image_alt: "Controllo degli accessi elettronico protetto da SafeKit: lettore di badge e tornello connessi a due server ridondanti con replica in tempo reale"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Consulta le informazioni seguenti per maggiori dettagli.
 
 </div>
 
-![Modulo SafeKit pronto all’uso per il controllo elettronico degli accessi, collegato a un cluster ad alta disponibilità a due server con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Controllo degli accessi elettronico protetto da SafeKit: lettore di badge e tornello connessi a due server ridondanti con replica in tempo reale](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

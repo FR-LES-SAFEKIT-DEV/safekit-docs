@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique"
+image_alt: "Haute disponibilité Windows avec SafeKit : deux serveurs exécutant des applications de bureau avec réplication en temps réel, utilisateurs connectés via une IP virtuelle"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide pas à pas : installez le module SafeKit farm.safe sous Windows pour l’�
 
 </div>
 
-![Module SafeKit pour Windows entre deux serveurs en cluster avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-windows.webp)
+![Haute disponibilité Windows avec SafeKit : deux serveurs exécutant des applications de bureau avec réplication en temps réel, utilisateurs connectés via une IP virtuelle](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

@@ -8,7 +8,7 @@ topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cl
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "SafeKit module for Windows between two clustered servers with real-time replication and automatic failover"
+image_alt: "Windows high availability with SafeKit: two servers running desktop applications with real-time replication, users connected through a virtual IP"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Windows high availability with SafeKit: two-node cluster with synchronous replic
 
 </div>
 
-![SafeKit module for Windows between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-windows.webp)
+![Windows high availability with SafeKit: two servers running desktop applications with real-time replication, users connected through a virtual IP](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

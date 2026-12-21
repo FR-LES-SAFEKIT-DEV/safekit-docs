@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 24 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "Módulo SafeKit para Windows entre dois servidores em cluster com replicação em tempo real e failover automático"
+image_alt: "Alta disponibilidade Windows com SafeKit: dois servidores executam aplicações de ambiente de trabalho com replicação em tempo real e utilizadores ligados através de um IP virtual"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Alta disponibilidade Windows com SafeKit: cluster de dois nós com replicação 
 
 </div>
 
-![Módulo SafeKit para Windows entre dois servidores em cluster com replicação em tempo real e failover automático](/images/en/safekit-high-availability-solutions-windows.webp)
+![Alta disponibilidade Windows com SafeKit: dois servidores executam aplicações de ambiente de trabalho com replicação em tempo real e utilizadores ligados através de um IP virtual](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

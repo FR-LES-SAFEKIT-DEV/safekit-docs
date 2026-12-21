@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit-Modul für Linux zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "Linux-Hochverfügbarkeit mit SafeKit: zwei Server mit Befehlszeilenanwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Schritt für Schritt: Installieren Sie das SafeKit-Modul mirror.safe unter Linux
 
 </div>
 
-![SafeKit-Modul für Linux zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux-Hochverfügbarkeit mit SafeKit: zwei Server mit Befehlszeilenanwendungen und Echtzeitreplikation, Benutzer über eine virtuelle IP verbunden](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

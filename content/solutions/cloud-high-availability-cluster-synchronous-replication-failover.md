@@ -8,7 +8,7 @@ topics: "Shared-nothing high availability for the cloud: no shared disk and no d
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Application icons connected to two protected servers and client devices"
+image_alt: "Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Explore the solutions and configuration details below.
 
 </div>
 
-![Application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "cloud-load-balancer-self-healing, safekit-farm-cluster, safekit-farm-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘"
+image_alt: "SafeKit 클라우드 고가용성: 두 클라우드 가용 영역에 있는 두 서버 간 실시간 복제와 장애 조치"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ AWS의 SafeKit farm 클러스터: AWS 부하 분산 장치를 위한 애플리�
 
 </div>
 
-![보호된 두 대의 서버와 클라이언트 장치에 연결된 애플리케이션 아이콘](/images/en/safekit-high-availability-solutions-cloud.webp)
+![SafeKit 클라우드 고가용성: 두 클라우드 가용 영역에 있는 두 서버 간 실시간 복제와 장애 조치](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

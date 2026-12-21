@@ -10,7 +10,7 @@ topics: "نظرة عامة، قبل البدء، التغييرات الرئيس
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود"
+image_alt: "ملاحظات إصدار SafeKit: قائمة بالميزات الجديدة والإصلاحات لأحدث إصدار"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![ملاحظات إصدار SafeKit: حزمة إصدار جديد تتضمن ميزات جديدة وإصلاحات للأخطاء وترقية خوادم العنقود](/images/en/safekit-release-notes.webp "w:120") ملاحظات إصدار SafeKit 8.2 {#safekit-82-release-notes}
+# ![ملاحظات إصدار SafeKit: قائمة بالميزات الجديدة والإصلاحات لأحدث إصدار](/images/en/safekit-release-notes.webp "w:120") ملاحظات إصدار SafeKit 8.2 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

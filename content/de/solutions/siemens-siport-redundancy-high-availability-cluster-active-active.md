@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover"
+image_alt: "Mit SafeKit geschützte elektronische Zugangskontrolle: Kartenleser und Drehkreuz an zwei redundante Server mit Echtzeitreplikation angeschlossen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Entdecken Sie unten die Lösung und die Konfigurationsdetails.
 
 </div>
 
-![Einsatzbereites SafeKit-Modul für elektronische Zutrittskontrolle, verbunden mit einem Hochverfügbarkeitscluster aus zwei Servern mit Echtzeit-Replikation und automatischem Failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Mit SafeKit geschützte elektronische Zugangskontrolle: Kartenleser und Drehkreuz an zwei redundante Server mit Echtzeitreplikation angeschlossen](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

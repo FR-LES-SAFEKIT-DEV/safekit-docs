@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten"
+image_alt: "Hoge beschikbaarheid van virtuele machines met SafeKit: virtuele machines worden tussen twee hypervisorhosts gerepliceerd en na een storing op de tweede host herstart"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Hoge beschikbaarheid voor Hyper-V zonder SAN: SafeKit repliceert virtuele machin
 
 </div>
 
-![SafeKit-module voor virtuele Hyper-V- of KVM-machines, aangesloten op een cluster met twee servers met realtime VM-replicatie en automatische failover voor clientapparaten](/images/en/safekit-high-availability-solutions-vm.webp)
+![Hoge beschikbaarheid van virtuele machines met SafeKit: virtuele machines worden tussen twee hypervisorhosts gerepliceerd en na een storing op de tweede host herstart](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

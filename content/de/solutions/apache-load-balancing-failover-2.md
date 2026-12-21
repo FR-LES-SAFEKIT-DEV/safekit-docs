@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "SafeKit-Modul für eine Webanwendung, verbunden mit einem Cluster aus zwei Servern mit Netzwerklastverteilung und automatischem Failover für Clientgeräte"
+image_alt: "Webserver-Farm mit SafeKit: Internetverkehr wird auf vier Webserver verteilt, die Benutzer auf allen Geräten bedienen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Lastverteilung und Hochverfügbarkeit für Apache mit SafeKit: virtuelle IP, Anw
 
 </div>
 
-![SafeKit-Modul für eine Webanwendung, verbunden mit einem Cluster aus zwei Servern mit Netzwerklastverteilung und automatischem Failover für Clientgeräte](/images/en/safekit-high-availability-solutions-web.webp)
+![Webserver-Farm mit SafeKit: Internetverkehr wird auf vier Webserver verteilt, die Benutzer auf allen Geräten bedienen](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

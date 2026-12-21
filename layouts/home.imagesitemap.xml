@@ -1,0 +1,25 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  {{- range hugo.Sites }}
+    {{- $siteBase := .BaseURL }}
+    {{- $realBase := .Params.sitemapBaseURL | default $siteBase }}
+    {{- range .Pages }}
+      {{- /* .Sitemap is only available in sitemap templates. */}}
+      {{- $sitemapDisabled := false }}
+      {{- with .Params.sitemap }}{{ $sitemapDisabled = .disable | default false }}{{ end }}
+      {{- $html := .OutputFormats.Get "HTML" }}
+      {{- if and $html .Params.primary_image .Params.image (not $sitemapDisabled) (not .Params.noindex) (not .Params.redirectURL) }}
+        {{- $pageURL := replace $html.Permalink $siteBase $realBase }}
+        {{- if and (strings.HasSuffix (lower .Params.image) ".jpg") (eq (.Params.canonical | default $pageURL) $pageURL) }}
+  <url>
+    <loc>{{ $pageURL | htmlEscape }}</loc>
+    <image:image>
+      <image:loc>{{ replace (absURL .Params.image) $siteBase $realBase | htmlEscape }}</image:loc>
+    </image:image>
+  </url>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+</urlset>

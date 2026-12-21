@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "وحدة SafeKit عالية التوافر لأنظمة SCADA بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي"
+image_alt: "الإشراف الصناعي SCADA المحمي بواسطة SafeKit: مصنع وشاشة عمليات متصلان بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ schemaApplications: ["Siemens SIMATIC WinCC"]
 
 </div>
 
-![وحدة SafeKit عالية التوافر لأنظمة SCADA بين خادمين في عنقود مع النسخ المتماثل في الوقت الحقيقي وتجاوز الفشل التلقائي](/images/en/safekit-high-availability-solutions-scada.webp)
+![الإشراف الصناعي SCADA المحمي بواسطة SafeKit: مصنع وشاشة عمليات متصلان بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, 
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Icone di applicazioni collegate a due server protetti e dispositivi client"
+image_alt: "Alta disponibilità cloud con SafeKit: due server in due zone di disponibilità cloud con replica in tempo reale e failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Esplora le soluzioni e i dettagli di configurazione qui sotto.
 
 </div>
 
-![Icone di applicazioni collegate a due server protetti e dispositivi client](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Alta disponibilità cloud con SafeKit: due server in due zone di disponibilità cloud con replica in tempo reale e failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

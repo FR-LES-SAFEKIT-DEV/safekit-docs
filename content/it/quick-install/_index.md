@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "Modulo applicativo SafeKit .safe tra due server in cluster con replica in tempo reale e failover automatico"
+image_alt: "Libreria di moduli applicativi SafeKit: cluster a due server con replica in tempo reale circondato da moduli pronti per database, web, macchine virtuali, container, cloud, video, industria ed edifici"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide di installazione rapida SafeKit: configurazione passo passo dei moduli mir
 
 </div>
 
-![Modulo applicativo SafeKit .safe tra due server in cluster con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions.webp)
+![Libreria di moduli applicativi SafeKit: cluster a due server con replica in tempo reale circondato da moduli pronti per database, web, macchine virtuali, container, cloud, video, industria ed edifici](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

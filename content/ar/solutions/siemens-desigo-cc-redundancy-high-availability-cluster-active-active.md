@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-bms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
-image_alt: "مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة إدارة المباني على عنقود من خادمين مع النسخ المتماثل"
+image_alt: "إدارة المباني الذكية المحمية بواسطة SafeKit: لوحة مراقبة المبنى متصلة بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ schemaApplications: ["Siemens Desigo CC"]
 
 </div>
 
-![مكتبة وحدات SafeKit الجاهزة للاستخدام، مع نشر وحدة إدارة المباني على عنقود من خادمين مع النسخ المتماثل](/images/en/safekit-high-availability-solutions-bms.webp)
+![إدارة المباني الذكية المحمية بواسطة SafeKit: لوحة مراقبة المبنى متصلة بخادمين متكررين مع النسخ المتماثل في الوقت الحقيقي](/images/en/safekit-high-availability-solutions-bms.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈"
+image_alt: "SafeKit으로 보호되는 영상 감시 관제실: 비디오 월과 카메라가 실시간 복제를 수행하는 두 대의 이중화 서버에 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ SafeKit으로 구현하는 Siemens Siveillance VMS 고가용성: SiveillanceVMS.
 
 </div>
 
-![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 영상 감시 모듈](/images/en/safekit-high-availability-solutions-vms.webp)
+![SafeKit으로 보호되는 영상 감시 관제실: 비디오 월과 카메라가 실시간 복제를 수행하는 두 대의 이중화 서버에 연결](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

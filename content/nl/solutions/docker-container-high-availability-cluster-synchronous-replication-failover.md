@@ -8,7 +8,7 @@ topics: "Hoe het SafeKit mirror-cluster zonder SAN werkt met Docker, Hoe werkt h
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Hoge beschikbaarheid voor Docker met SafeKit: synchrone replicatie van container
 
 </div>
 
-![SafeKit-high-availabilitymodule voor containers tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

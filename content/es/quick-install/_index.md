@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+image_alt: "Biblioteca de módulos de aplicación SafeKit: clúster de dos servidores con replicación en tiempo real rodeado de módulos listos para bases de datos, web, máquinas virtuales, contenedores, nube, vídeo, industria y edificios"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guías de instalación rápida SafeKit: configuración paso a paso de módulos m
 
 </div>
 
-![Módulo de aplicación SafeKit .safe entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions.webp)
+![Biblioteca de módulos de aplicación SafeKit: clúster de dos servidores con replicación en tiempo real rodeado de módulos listos para bases de datos, web, máquinas virtuales, contenedores, nube, vídeo, industria y edificios](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

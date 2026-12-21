@@ -8,7 +8,7 @@ topics: "SafeKit farm cluster: software load balancing and automatic failover, H
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "SafeKit module for Windows between two clustered servers with real-time replication and automatic failover"
+image_alt: "Windows high availability with SafeKit: two servers running desktop applications with real-time replication, users connected through a virtual IP"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Windows load balancing and high availability with SafeKit: virtual IP, applicati
 
 </div>
 
-![SafeKit module for Windows between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-windows.webp)
+![Windows high availability with SafeKit: two servers running desktop applications with real-time replication, users connected through a virtual IP](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

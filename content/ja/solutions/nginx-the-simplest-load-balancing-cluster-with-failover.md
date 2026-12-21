@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続"
+image_alt: "SafeKit の Web サーバーファーム：インターネットトラフィックを 4 台の Web サーバーに分散し、各種デバイスのユーザーにサービスを提供"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SafeKit による NGINX の負荷分散と高可用性：標準サーバー上�
 
 </div>
 
-![Webアプリケーション向けのSafeKitモジュールを、クライアント端末向けのネットワーク負荷分散と自動フェイルオーバーを備えた2台のサーバーによるクラスターに接続](/images/en/safekit-high-availability-solutions-web.webp)
+![SafeKit の Web サーバーファーム：インターネットトラフィックを 4 台の Web サーバーに分散し、各種デバイスのユーザーにサービスを提供](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

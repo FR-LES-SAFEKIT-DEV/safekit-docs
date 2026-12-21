@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--podman-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "Modulo SafeKit ad alta disponibilità per container tra due server in cluster con replica in tempo reale e failover automatico"
+image_alt: "Alta disponibilità dei container con SafeKit: container replicati in tempo reale tra due server con failover automatico"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guida passo passo: installa il modulo SafeKit mirror.safe per Podman su Linux, c
 
 </div>
 
-![Modulo SafeKit ad alta disponibilità per container tra due server in cluster con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-containers.webp)
+![Alta disponibilità dei container con SafeKit: container replicati in tempo reale tra due server con failover automatico](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "Modulo SafeKit ad alta disponibilità per SCADA tra due server in cluster con replica in tempo reale e failover automatico"
+image_alt: "Supervisione industriale SCADA protetta da SafeKit: fabbrica e schermo di processo connessi a due server ridondanti con replica in tempo reale"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Alta disponibilità per Siemens SIMATIC WinCC SCADA: SafeKit replica la sua macc
 
 </div>
 
-![Modulo SafeKit ad alta disponibilità per SCADA tra due server in cluster con replica in tempo reale e failover automatico](/images/en/safekit-high-availability-solutions-scada.webp)
+![Supervisione industriale SCADA protetta da SafeKit: fabbrica e schermo di processo connessi a due server ridondanti con replica in tempo reale](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

@@ -8,7 +8,7 @@ topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Podman, Wie fun
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "Container-Hochverfügbarkeit mit SafeKit: Container werden zwischen zwei Servern in Echtzeit repliziert und automatisch übernommen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Podman-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten 
 
 </div>
 
-![SafeKit-Hochverfügbarkeitsmodul für Container zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Container-Hochverfügbarkeit mit SafeKit: Container werden zwischen zwei Servern in Echtzeit repliziert und automatisch übernommen](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

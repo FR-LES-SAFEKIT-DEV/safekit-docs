@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء"
+image_alt: "مزرعة خوادم ويب مع SafeKit: توزيع حركة الإنترنت على أربعة خوادم ويب تخدم المستخدمين على مختلف الأجهزة"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ schemaApplications: ["NGINX"]
 
 </div>
 
-![وحدة SafeKit لتطبيق ويب متصلة بعنقود من خادمين يوفر موازنة حمل الشبكة وتجاوز الفشل التلقائي لأجهزة العملاء](/images/en/safekit-high-availability-solutions-web.webp)
+![مزرعة خوادم ويب مع SafeKit: توزيع حركة الإنترنت على أربعة خوادم ويب تخدم المستخدمين على مختلف الأجهزة](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

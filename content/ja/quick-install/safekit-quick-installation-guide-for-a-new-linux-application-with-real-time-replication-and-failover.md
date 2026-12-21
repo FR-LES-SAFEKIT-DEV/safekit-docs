@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のLinuxサーバー向けSafeKitモジュール"
+image_alt: "SafeKit による Linux の高可用性：コマンドラインアプリケーションを実行する 2 台のサーバーがリアルタイムにレプリケーションし、ユーザーは仮想 IP で接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のLinuxサーバー向けSafeKitモジュール](/images/en/safekit-high-availability-solutions-linux.webp)
+![SafeKit による Linux の高可用性：コマンドラインアプリケーションを実行する 2 台のサーバーがリアルタイムにレプリケーションし、ユーザーは仮想 IP で接続](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

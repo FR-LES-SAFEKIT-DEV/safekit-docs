@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Icônes d’applications reliées à deux serveurs protégés et à des appareils clients"
+image_alt: "Haute disponibilité cloud avec SafeKit : deux serveurs dans deux zones de disponibilité cloud avec réplication en temps réel et basculement"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Suivez les étapes ci-dessous pour configurer SafeKit dans votre environnement c
 
 </div>
 
-![Icônes d’applications reliées à deux serveurs protégés et à des appareils clients](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Haute disponibilité cloud avec SafeKit : deux serveurs dans deux zones de disponibilité cloud avec réplication en temps réel et basculement](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "用于 Web 应用程序的 SafeKit 模块，连接到具有网络负载均衡和自动故障转移功能的双服务器集群，为客户端设备提供服务"
+image_alt: "SafeKit Web 服务器农场：互联网流量在四台 Web 服务器之间进行负载均衡，为各种设备上的用户提供服务"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ schemaApplications: ["NGINX"]
 
 </div>
 
-![用于 Web 应用程序的 SafeKit 模块，连接到具有网络负载均衡和自动故障转移功能的双服务器集群，为客户端设备提供服务](/images/en/safekit-high-availability-solutions-web.webp)
+![SafeKit Web 服务器农场：互联网流量在四台 Web 服务器之间进行负载均衡，为各种设备上的用户提供服务](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

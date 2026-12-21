@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "Linux-hoge beschikbaarheid met SafeKit: twee servers met opdrachtregelapplicaties en realtime replicatie, gebruikers verbonden via een virtueel IP-adres"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Hoge beschikbaarheid voor Linux met SafeKit: cluster met twee nodes, synchrone r
 
 </div>
 
-![SafeKit-module voor Linux tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux-hoge beschikbaarheid met SafeKit: twee servers met opdrachtregelapplicaties en realtime replicatie, gebruikers verbonden via een virtueel IP-adres](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "Módulo SafeKit para Linux entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática"
+image_alt: "Alta disponibilidad Linux con SafeKit: dos servidores ejecutan aplicaciones de línea de comandos con replicación en tiempo real y usuarios conectados mediante una IP virtual"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guía paso a paso: instale el módulo SafeKit mirror.safe en Linux para replicac
 
 </div>
 
-![Módulo SafeKit para Linux entre dos servidores en clúster con replicación en tiempo real y conmutación por error automática](/images/en/safekit-high-availability-solutions-linux.webp)
+![Alta disponibilidad Linux con SafeKit: dos servidores ejecutan aplicaciones de línea de comandos con replicación en tiempo real y usuarios conectados mediante una IP virtual](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

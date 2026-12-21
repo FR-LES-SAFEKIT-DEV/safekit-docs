@@ -8,7 +8,7 @@ topics: "SafeKit HA Modules & Quick Installation Guides"
 hashpart: "safekit-ha-application-modules"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "SafeKit .safe application module between two clustered servers with real-time replication and automatic failover"
+image_alt: "SafeKit application module library: a two-server cluster with real-time replication surrounded by ready-to-use modules for databases, web, virtual machines, containers, cloud, video, industry and buildings"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ SafeKit quick installation guides: step-by-step setup of mirror and farm modules
 
 </div>
 
-![SafeKit .safe application module between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions.webp)
+![SafeKit application module library: a two-server cluster with real-time replication surrounded by ready-to-use modules for databases, web, virtual machines, containers, cloud, video, industry and buildings](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

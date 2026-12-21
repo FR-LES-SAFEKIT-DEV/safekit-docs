@@ -10,7 +10,7 @@ topics: "概述、开始之前、主要变更、限制和已知问题、迁移�
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "SafeKit 发行说明：包含新功能、错误修复和集群服务器升级的新版本软件包"
+image_alt: "SafeKit 发行说明：最新版本的新功能和修复清单"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![SafeKit 发行说明：包含新功能、错误修复和集群服务器升级的新版本软件包](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 发行说明 {#safekit-82-release-notes}
+# ![SafeKit 发行说明：最新版本的新功能和修复清单](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 发行说明 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

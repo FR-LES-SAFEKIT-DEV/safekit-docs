@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "SafeKit .safe-applicatiemodule tussen twee servers in een cluster met realtime replicatie en automatische failover"
+image_alt: "SafeKit-bibliotheek met applicatiemodules: cluster met twee servers en realtime replicatie, omgeven door kant-en-klare modules voor databases, web, virtuele machines, containers, cloud, video, industrie en gebouwen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Snelle installatiehandleidingen voor SafeKit: stapsgewijze installatie van mirro
 
 </div>
 
-![SafeKit .safe-applicatiemodule tussen twee servers in een cluster met realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions.webp)
+![SafeKit-bibliotheek met applicatiemodules: cluster met twee servers en realtime replicatie, omgeven door kant-en-klare modules voor databases, web, virtuele machines, containers, cloud, video, industrie en gebouwen](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

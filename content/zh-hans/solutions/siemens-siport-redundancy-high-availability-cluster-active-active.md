@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能"
+image_alt: "SafeKit 保护的电子门禁：读卡器和闸机连接到两台实时复制的冗余服务器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Siemens SIPORT 门禁系统高可用性：SafeKit 在两台服务器间复制其
 
 </div>
 
-![即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能](/images/en/safekit-high-availability-solutions-eacs.webp)
+![SafeKit 保护的电子门禁：读卡器和闸机连接到两台实时复制的冗余服务器](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

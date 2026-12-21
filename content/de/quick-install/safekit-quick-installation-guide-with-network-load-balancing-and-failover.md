@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "SafeKit-Modul für eine Webanwendung, verbunden mit einem Cluster aus zwei Servern mit Netzwerklastverteilung und automatischem Failover für Clientgeräte"
+image_alt: "Webserver-Farm mit SafeKit: Internetverkehr wird auf vier Webserver verteilt, die Benutzer auf allen Geräten bedienen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Schritt für Schritt: Installieren Sie das SafeKit-Modul apache_farm.safe unter 
 
 </div>
 
-![SafeKit-Modul für eine Webanwendung, verbunden mit einem Cluster aus zwei Servern mit Netzwerklastverteilung und automatischem Failover für Clientgeräte](/images/en/safekit-high-availability-solutions-web.webp)
+![Webserver-Farm mit SafeKit: Internetverkehr wird auf vier Webserver verteilt, die Benutzer auf allen Geräten bedienen](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

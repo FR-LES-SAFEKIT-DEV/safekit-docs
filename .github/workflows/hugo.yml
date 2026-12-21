@@ -57,6 +57,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Verify image sitemap
+        run: python scripts/check_image_sitemap.py
       - name: Export expanded Markdown
         run: python scripts/expand_all_shortcodes.py
       - name: Upload artifact

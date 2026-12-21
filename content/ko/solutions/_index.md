@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 제공하는 클러스터의 두 서버 사이에 있는 SafeKit .safe 애플리케이션 모듈"
+image_alt: "SafeKit 애플리케이션 모듈 라이브러리: 실시간 복제를 수행하는 두 서버 클러스터와 데이터베이스, 웹, 가상 머신, 컨테이너, 클라우드, 영상, 산업 및 건물용 즉시 사용 가능한 모듈"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ SafeKit은 Windows 및 Linux에서 데이터베이스, 웹 서버, 가상 머신
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 제공하는 클러스터의 두 서버 사이에 있는 SafeKit .safe 애플리케이션 모듈](/images/en/safekit-high-availability-solutions.webp)
+![SafeKit 애플리케이션 모듈 라이브러리: 실시간 복제를 수행하는 두 서버 클러스터와 데이터베이스, 웹, 가상 머신, 컨테이너, 클라우드, 영상, 산업 및 건물용 즉시 사용 가능한 모듈](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

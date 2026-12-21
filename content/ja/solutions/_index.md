@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール"
+image_alt: "SafeKit アプリケーションモジュールライブラリ：リアルタイムレプリケーションを行う 2 台構成のクラスターと、データベース、Web、仮想マシン、コンテナ、クラウド、映像、産業、ビル向けのすぐに使えるモジュール"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ SafeKit は、Windows と Linux 上のデータベース、Web サーバー、�
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のサーバー間のSafeKit .safeアプリケーションモジュール](/images/en/safekit-high-availability-solutions.webp)
+![SafeKit アプリケーションモジュールライブラリ：リアルタイムレプリケーションを行う 2 台構成のクラスターと、データベース、Web、仮想マシン、コンテナ、クラウド、映像、産業、ビル向けのすぐに使えるモジュール](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

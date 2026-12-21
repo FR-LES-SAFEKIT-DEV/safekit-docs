@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上"
+image_alt: "SafeKit 保护的视频监控室：视频墙和摄像头连接到两台实时复制的冗余服务器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Siemens Siveillance 套件高可用性：SafeKit 在两台活动服务器间复�
 
 </div>
 
-![即用型 SafeKit 模块库，其中视频监控模块部署在由两台服务器组成的复制集群上](/images/en/safekit-high-availability-solutions-vms.webp)
+![SafeKit 保护的视频监控室：视频墙和摄像头连接到两台实时复制的冗余服务器](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

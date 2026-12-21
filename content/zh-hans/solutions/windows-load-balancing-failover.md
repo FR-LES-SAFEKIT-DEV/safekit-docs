@@ -9,7 +9,7 @@ hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移"
+image_alt: "SafeKit Windows 高可用性：两台服务器运行桌面应用程序并实时复制，用户通过虚拟 IP 连接"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![用于两台集群 Windows 服务器之间的 SafeKit 模块，提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-windows.webp)
+![SafeKit Windows 高可用性：两台服务器运行桌面应用程序并实时复制，用户通过虚拟 IP 连接](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

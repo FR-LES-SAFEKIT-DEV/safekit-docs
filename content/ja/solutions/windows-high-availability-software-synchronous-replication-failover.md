@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のWindowsサーバー向けSafeKitモジュール"
+image_alt: "SafeKit による Windows の高可用性：デスクトップアプリケーションを実行する 2 台のサーバーがリアルタイムにレプリケーションし、ユーザーは仮想 IP で接続"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit による Windows の高可用性：アプリケーションの同期レ
 
 </div>
 
-![リアルタイムレプリケーションと自動フェイルオーバーを備えた、クラスター内の2台のWindowsサーバー向けSafeKitモジュール](/images/en/safekit-high-availability-solutions-windows.webp)
+![SafeKit による Windows の高可用性：デスクトップアプリケーションを実行する 2 台のサーバーがリアルタイムにレプリケーションし、ユーザーは仮想 IP で接続](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

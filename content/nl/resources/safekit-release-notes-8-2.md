@@ -10,7 +10,7 @@ topics: "Overzicht, Voordat u begint, Belangrijke wijzigingen, Beperkingen en be
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "SafeKit-releaseopmerkingen: nieuw versiepakket met nieuwe functies, bugfixes en upgrade van de clusterservers"
+image_alt: "SafeKit-releaseopmerkingen: checklist met nieuwe functies en oplossingen in de nieuwste versie"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![SafeKit-releaseopmerkingen: nieuw versiepakket met nieuwe functies, bugfixes en upgrade van de clusterservers](/images/en/safekit-release-notes.webp "w:120") Release notes van SafeKit 8.2 {#safekit-82-release-notes}
+# ![SafeKit-releaseopmerkingen: checklist met nieuwe functies en oplossingen in de nieuwste versie](/images/en/safekit-release-notes.webp "w:120") Release notes van SafeKit 8.2 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

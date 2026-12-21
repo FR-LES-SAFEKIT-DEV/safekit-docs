@@ -10,7 +10,7 @@ topics: "개요, 시작하기 전에, 주요 변경 사항, 제한 사항 및 �
 hashpart: "Overview, _Before_Starting, _Major_Changes, _Restrictions_and_Known, _Migration_Instructions"
 image: "/images/en/safekit-release-notes.jpg"
 display_image: "/images/en/safekit-release-notes.webp"
-image_alt: "SafeKit 릴리스 노트: 새로운 기능, 버그 수정 및 클러스터 서버 업그레이드가 포함된 새 버전 패키지"
+image_alt: "SafeKit 릴리스 노트: 최신 버전의 새로운 기능 및 수정 사항 체크리스트"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 ---
 
-# ![SafeKit 릴리스 노트: 새로운 기능, 버그 수정 및 클러스터 서버 업그레이드가 포함된 새 버전 패키지](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 릴리스 노트 {#safekit-82-release-notes}
+# ![SafeKit 릴리스 노트: 최신 버전의 새로운 기능 및 수정 사항 체크리스트](/images/en/safekit-release-notes.webp "w:120") SafeKit 8.2 릴리스 노트 {#safekit-82-release-notes}
 
 <div class="userguide-container">
   <div class="index-container">

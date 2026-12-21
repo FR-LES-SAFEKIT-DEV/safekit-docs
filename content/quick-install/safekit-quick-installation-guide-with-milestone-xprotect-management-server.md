@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for Milestone XProtect, Safe
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+image_alt: "Video surveillance control room protected by SafeKit: video wall and cameras connected to two redundant servers with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ See the information below for further details.
 
 </div>
 
-![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+![Video surveillance control room protected by SafeKit: video wall and cameras connected to two redundant servers with real-time replication](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

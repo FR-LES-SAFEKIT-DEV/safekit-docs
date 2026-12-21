@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-m
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Ícones de aplicações ligados a dois servidores protegidos e dispositivos cliente"
+image_alt: "Alta disponibilidade cloud com SafeKit: dois servidores em duas zonas de disponibilidade cloud com replicação em tempo real e failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Siga os passos abaixo para configurar o SafeKit no seu ambiente cloud.
 
 </div>
 
-![Ícones de aplicações ligados a dois servidores protegidos e dispositivos cliente](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Alta disponibilidade cloud com SafeKit: dois servidores em duas zonas de disponibilidade cloud com replicação em tempo real e failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

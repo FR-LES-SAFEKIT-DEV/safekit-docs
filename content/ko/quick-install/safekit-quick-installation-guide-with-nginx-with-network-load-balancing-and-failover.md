@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nginx-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈"
+image_alt: "SafeKit 웹 서버 팜: 인터넷 트래픽을 네 대의 웹 서버에 분산하여 다양한 장치의 사용자에게 서비스 제공"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![클라이언트 장치에 네트워크 부하 분산과 자동 장애 조치를 제공하는 두 서버 클러스터에 연결된 웹 애플리케이션용 SafeKit 모듈](/images/en/safekit-high-availability-solutions-web.webp)
+![SafeKit 웹 서버 팜: 인터넷 트래픽을 네 대의 웹 서버에 분산하여 다양한 장치의 사용자에게 서비스 제공](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

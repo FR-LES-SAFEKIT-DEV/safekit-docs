@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-bms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-bms.webp"
-image_alt: "즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 빌딩 관리 모듈"
+image_alt: "SafeKit으로 보호되는 스마트 건물 관리: 건물 관리 대시보드가 실시간 복제를 수행하는 두 대의 이중화 서버에 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Siemens Desigo CC 고가용성: SafeKit은 SAN 없이 Hyper-V 가상 머신을 �
 
 </div>
 
-![즉시 사용 가능한 SafeKit 모듈 라이브러리와 복제되는 두 서버 클러스터에 배포된 빌딩 관리 모듈](/images/en/safekit-high-availability-solutions-bms.webp)
+![SafeKit으로 보호되는 스마트 건물 관리: 건물 관리 대시보드가 실시간 복제를 수행하는 두 대의 이중화 서버에 연결](/images/en/safekit-high-availability-solutions-bms.webp)
 
 </div>
 

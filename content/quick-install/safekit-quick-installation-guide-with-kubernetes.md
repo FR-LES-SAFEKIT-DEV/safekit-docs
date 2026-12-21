@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for Kubernetes, SafeKit High
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover"
+image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Step-by-step guide: install the SafeKit k3s.safe module for a two-node Kubernete
 
 </div>
 
-![SafeKit high availability module for containers between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
+![Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

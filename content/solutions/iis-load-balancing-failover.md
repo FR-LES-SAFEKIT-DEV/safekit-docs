@@ -8,7 +8,7 @@ topics: "SafeKit farm cluster: software load balancing and automatic failover, H
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices"
+image_alt: "Web server farm with SafeKit: internet traffic load balanced across four web servers serving users on every device"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ IIS load balancing and high availability with SafeKit: virtual IP, application m
 
 </div>
 
-![SafeKit module for a web application plugged into a two-server cluster with network load balancing and automatic failover for client devices](/images/en/safekit-high-availability-solutions-web.webp)
+![Web server farm with SafeKit: internet traffic load balanced across four web servers serving users on every device](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

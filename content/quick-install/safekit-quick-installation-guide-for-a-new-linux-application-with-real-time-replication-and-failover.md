@@ -8,7 +8,7 @@ topics: "High Availability Quick Installation Guide for Linux, SafeKit High Avai
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit module for Linux between two clustered servers with real-time replication and automatic failover"
+image_alt: "Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Step-by-step guide: install the SafeKit mirror.safe module on Linux for real-tim
 
 </div>
 
-![SafeKit module for Linux between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-scada.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-scada.webp"
-image_alt: "SafeKit-Hochverfügbarkeitsmodul für SCADA zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "Mit SafeKit geschützte industrielle SCADA-Überwachung: Fabrik und Prozessbildschirm an zwei redundante Server mit Echtzeitreplikation angeschlossen"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Hochverfügbarkeit für das SCADA-System Siemens SIMATIC WinCC: SafeKit replizie
 
 </div>
 
-![SafeKit-Hochverfügbarkeitsmodul für SCADA zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions-scada.webp)
+![Mit SafeKit geschützte industrielle SCADA-Überwachung: Fabrik und Prozessbildschirm an zwei redundante Server mit Echtzeitreplikation angeschlossen](/images/en/safekit-high-availability-solutions-scada.webp)
 
 </div>
 

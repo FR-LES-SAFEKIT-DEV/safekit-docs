@@ -8,7 +8,7 @@ topics: "SafeKit farm cluster: software load balancing and automatic failover, H
 hashpart: "safekit-farm-cluster-overview, safekit-farm-cluster, safekit-farm-ha-comparison, videoguide-safekit-farm-cluster, safekit-farm-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
-image_alt: "SafeKit module for Linux between two clustered servers with real-time replication and automatic failover"
+image_alt: "Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -28,7 +28,7 @@ Linux load balancing and high availability with SafeKit: virtual IP, application
 
 </div>
 
-![SafeKit module for Linux between two clustered servers with real-time replication and automatic failover](/images/en/safekit-high-availability-solutions-linux.webp)
+![Linux high availability with SafeKit: two servers with command-line applications and real-time replication, users connected through a virtual IP](/images/en/safekit-high-availability-solutions-linux.webp)
 
 </div>
 

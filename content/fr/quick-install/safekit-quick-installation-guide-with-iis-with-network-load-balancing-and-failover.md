@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-sol
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients"
+image_alt: "Ferme de serveurs web avec SafeKit : trafic internet réparti entre quatre serveurs web desservant les utilisateurs sur tous leurs appareils"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guide pas à pas : installez le module SafeKit iis_farm.safe sous Windows pour l
 
 </div>
 
-![Module SafeKit pour une application web connecté à un cluster de deux serveurs avec équilibrage de charge réseau et basculement automatique pour les appareils clients](/images/en/safekit-high-availability-solutions-web.webp)
+![Ferme de serveurs web avec SafeKit : trafic internet réparti entre quatre serveurs web desservant les utilisateurs sur tous leurs appareils](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-web.webp"
-image_alt: "Módulo SafeKit para uma aplicação web ligado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes"
+image_alt: "Farm de servidores web com SafeKit: tráfego da internet distribuído por quatro servidores web que servem utilizadores em todos os dispositivos"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ Guia passo a passo: instale o módulo SafeKit apache_farm.safe em Windows ou Lin
 
 </div>
 
-![Módulo SafeKit para uma aplicação web ligado a um cluster de dois servidores com balanceamento de carga de rede e failover automático para dispositivos clientes](/images/en/safekit-high-availability-solutions-web.webp)
+![Farm de servidores web com SafeKit: tráfego da internet distribuído por quatro servidores web que servem utilizadores em todos os dispositivos](/images/en/safekit-high-availability-solutions-web.webp)
 
 </div>
 

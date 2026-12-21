@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-s
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能"
+image_alt: "SafeKit 保护的电子门禁：读卡器和闸机连接到两台实时复制的冗余服务器"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![即用型 SafeKit 电子门禁控制模块，连接到由两台服务器组成的高可用性集群，并具备实时复制和自动故障转移功能](/images/en/safekit-high-availability-solutions-eacs.webp)
+![SafeKit 保护的电子门禁：读卡器和闸机连接到两台实时复制的冗余服务器](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

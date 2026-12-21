@@ -9,7 +9,7 @@ hashpart: "safekit-ha-application-modules"
 translation: "translate_md 2026-11-07.11 | glossaire 2026-11-07.6 | Translation LLM | 23 expressions"
 image: "/images/en/safekit-high-availability-solutions.jpg"
 display_image: "/images/en/safekit-high-availability-solutions.webp"
-image_alt: "SafeKit-Anwendungsmodul im .safe-Format zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover"
+image_alt: "SafeKit-Bibliothek für Anwendungsmodule: Cluster mit zwei Servern und Echtzeitreplikation, umgeben von einsatzbereiten Modulen für Datenbanken, Web, virtuelle Maschinen, Container, Cloud, Video, Industrie und Gebäude"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Entdecken Sie unten vorkonfigurierte Module und Kurzanleitungen für Echtzeit-Re
 
 </div>
 
-![SafeKit-Anwendungsmodul im .safe-Format zwischen zwei Servern in einem Cluster mit Echtzeitreplikation und automatischem Failover](/images/en/safekit-high-availability-solutions.webp)
+![SafeKit-Bibliothek für Anwendungsmodule: Cluster mit zwei Servern und Echtzeitreplikation, umgeben von einsatzbereiten Modulen für Datenbanken, Web, virtuelle Maschinen, Container, Cloud, Video, Industrie und Gebäude](/images/en/safekit-high-availability-solutions.webp)
 
 </div>
 

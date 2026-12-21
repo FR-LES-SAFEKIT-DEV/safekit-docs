@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Module SafeKit prêt à l’emploi pour le contrôle d’accès électronique, connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique"
+image_alt: "Contrôle d’accès électronique protégé par SafeKit : lecteur de badges et tourniquet connectés à deux serveurs redondants avec réplication en temps réel"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Découvrez ci-dessous la solution et les détails de configuration.
 
 </div>
 
-![Module SafeKit prêt à l’emploi pour le contrôle d’accès électronique, connecté à un cluster haute disponibilité de deux serveurs avec réplication en temps réel et basculement automatique](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Contrôle d’accès électronique protégé par SafeKit : lecteur de badges et tourniquet connectés à deux serveurs redondants avec réplication en temps réel](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

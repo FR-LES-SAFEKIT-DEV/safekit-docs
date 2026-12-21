@@ -8,7 +8,7 @@ topics: "Discover SafeKit in Microsoft Azure, Discover SafeKit in Google GCP, Di
 hashpart: "discover-safekit-in-microsoft-azure, discover-safekit-in-google-gcp, discover-safekit-in-amazon-aws, other-cloud-solutions-with-eviden-safekit"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-cloud.webp"
-image_alt: "Application icons connected to two protected servers and client devices"
+image_alt: "Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Explore the solutions and configuration details below.
 
 </div>
 
-![Application icons connected to two protected servers and client devices](/images/en/safekit-high-availability-solutions-cloud.webp)
+![Cloud high availability with SafeKit: two servers in two cloud availability zones with real-time replication and failover](/images/en/safekit-high-availability-solutions-cloud.webp)
 
 </div>
 

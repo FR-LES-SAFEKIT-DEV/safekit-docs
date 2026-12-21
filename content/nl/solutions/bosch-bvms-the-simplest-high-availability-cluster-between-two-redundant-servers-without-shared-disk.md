@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers"
+image_alt: "Videobewakingsruimte beschermd door SafeKit: videowand en camera’s verbonden met twee redundante servers met realtime replicatie"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bekijk hieronder de oplossing en configuratiedetails.
 
 </div>
 
-![Bibliotheek met kant-en-klare SafeKit-modules, met de videobewakingsmodule geïmplementeerd op een gerepliceerd cluster van twee servers](/images/en/safekit-high-availability-solutions-vms.webp)
+![Videobewakingsruimte beschermd door SafeKit: videowand en camera’s verbonden met twee redundante servers met realtime replicatie](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

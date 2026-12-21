@@ -9,7 +9,7 @@ hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 제공하는 클러스터의 두 Windows 서버를 위한 SafeKit 모듈"
+image_alt: "SafeKit을 이용한 Windows 고가용성: 데스크톱 애플리케이션을 실행하는 두 서버가 실시간 복제하며 사용자는 가상 IP로 연결"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ SafeKit으로 구현하는 Windows 고가용성: 애플리케이션을 위해 SA
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 제공하는 클러스터의 두 Windows 서버를 위한 SafeKit 모듈](/images/en/safekit-high-availability-solutions-windows.webp)
+![SafeKit을 이용한 Windows 고가용성: 데스크톱 애플리케이션을 실행하는 두 서버가 실시간 복제하며 사용자는 가상 IP로 연결](/images/en/safekit-high-availability-solutions-windows.webp)
 
 </div>
 

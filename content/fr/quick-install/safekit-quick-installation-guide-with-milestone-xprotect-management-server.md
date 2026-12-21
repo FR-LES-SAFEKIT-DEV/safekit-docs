@@ -9,7 +9,7 @@ hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milesto
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 38 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de vidéosurveillance déployé sur un cluster répliqué de deux serveurs"
+image_alt: "Salle de contrôle de vidéosurveillance protégée par SafeKit : mur d’images et caméras connectés à deux serveurs redondants avec réplication en temps réel"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Consultez les informations ci-dessous pour en savoir plus.
 
 </div>
 
-![Bibliothèque de modules SafeKit prêts à l’emploi, avec le module de vidéosurveillance déployé sur un cluster répliqué de deux serveurs](/images/en/safekit-high-availability-solutions-vms.webp)
+![Salle de contrôle de vidéosurveillance protégée par SafeKit : mur d’images et caméras connectés à deux serveurs redondants avec réplication en temps réel](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

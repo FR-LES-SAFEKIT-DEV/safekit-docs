@@ -8,7 +8,7 @@ topics: "SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM clu
 hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices"
+image_alt: "Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -29,7 +29,7 @@ KVM high availability without a SAN: SafeKit replicates Linux virtual machines i
 
 </div>
 
-![SafeKit module for Hyper-V or KVM virtual machines plugged into a two-server cluster with real-time VM replication and automatic failover for client devices](/images/en/safekit-high-availability-solutions-vm.webp)
+![Virtual machine high availability with SafeKit: virtual machines replicated between two hypervisor hosts and restarted on the second host after a failure](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 

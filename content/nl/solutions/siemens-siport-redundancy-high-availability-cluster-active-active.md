@@ -9,7 +9,7 @@ hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limita
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
-image_alt: "Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover"
+image_alt: "Elektronische toegangscontrole beschermd door SafeKit: kaartlezer en toegangspoort verbonden met twee redundante servers met realtime replicatie"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -32,7 +32,7 @@ Bekijk hieronder de oplossing en configuratiedetails.
 
 </div>
 
-![Kant-en-klare SafeKit-module voor elektronische toegangscontrole, aangesloten op een cluster voor hoge beschikbaarheid met twee servers, realtime replicatie en automatische failover](/images/en/safekit-high-availability-solutions-eacs.webp)
+![Elektronische toegangscontrole beschermd door SafeKit: kaartlezer en toegangspoort verbonden met twee redundante servers met realtime replicatie](/images/en/safekit-high-availability-solutions-eacs.webp)
 
 </div>
 

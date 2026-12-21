@@ -8,7 +8,7 @@ topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyp
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster"
+image_alt: "Video surveillance control room protected by SafeKit: video wall and cameras connected to two redundant servers with real-time replication"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Explore the solution and configuration details below.
 
 </div>
 
-![Library of ready-to-use SafeKit modules, with the video surveillance module deployed on a two-server replicated cluster](/images/en/safekit-high-availability-solutions-vms.webp)
+![Video surveillance control room protected by SafeKit: video wall and cameras connected to two redundant servers with real-time replication](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

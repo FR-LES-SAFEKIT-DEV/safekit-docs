@@ -9,7 +9,7 @@ hashpart: "eviden-safekit"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
-image_alt: "Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores"
+image_alt: "Sala de controlo de videovigilância protegida pelo SafeKit: parede de vídeo e câmaras ligadas a dois servidores redundantes com replicação em tempo real"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -31,7 +31,7 @@ Consulte as informações abaixo para mais detalhes.
 
 </div>
 
-![Biblioteca de módulos SafeKit prontos a usar, com o módulo de videovigilância instalado num cluster replicado de dois servidores](/images/en/safekit-high-availability-solutions-vms.webp)
+![Sala de controlo de videovigilância protegida pelo SafeKit: parede de vídeo e câmaras ligadas a dois servidores redundantes com replicação em tempo real](/images/en/safekit-high-availability-solutions-vms.webp)
 
 </div>
 

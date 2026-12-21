@@ -8,7 +8,7 @@ topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适�
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移"
+image_alt: "SafeKit 容器高可用性：容器在两台服务器之间实时复制，并自动进行故障转移"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 </div>
 
-![用于容器的 SafeKit 高可用性模块，在集群中的两台服务器之间提供实时复制和自动故障转移](/images/en/safekit-high-availability-solutions-containers.webp)
+![SafeKit 容器高可用性：容器在两台服务器之间实时复制，并自动进行故障转移](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

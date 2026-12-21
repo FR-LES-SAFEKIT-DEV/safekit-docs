@@ -8,7 +8,7 @@ topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 �
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
-image_alt: "실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈"
+image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ SafeKit을 사용한 Podman 고가용성: 컨테이너 데이터의 동기식 �
 
 </div>
 
-![실시간 복제와 자동 장애 조치를 통해 클러스터의 두 서버 간 컨테이너를 보호하는 SafeKit 고가용성 모듈](/images/en/safekit-high-availability-solutions-containers.webp)
+![SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행](/images/en/safekit-high-availability-solutions-containers.webp)
 
 </div>
 

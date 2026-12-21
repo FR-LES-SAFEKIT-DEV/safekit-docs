@@ -9,7 +9,7 @@ hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations,
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
-image_alt: "Módulo SafeKit para máquinas virtuales Hyper-V o KVM conectado a un clúster de dos servidores con replicación de máquinas virtuales en tiempo real y conmutación por error automática para dispositivos cliente"
+image_alt: "Alta disponibilidad de máquinas virtuales con SafeKit: máquinas virtuales replicadas entre dos hosts de hipervisor y reiniciadas en el segundo tras un fallo"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -30,7 +30,7 @@ Alta disponibilidad de KVM sin SAN: SafeKit replica las máquinas virtuales Linu
 
 </div>
 
-![Módulo SafeKit para máquinas virtuales Hyper-V o KVM conectado a un clúster de dos servidores con replicación de máquinas virtuales en tiempo real y conmutación por error automática para dispositivos cliente](/images/en/safekit-high-availability-solutions-vm.webp)
+![Alta disponibilidad de máquinas virtuales con SafeKit: máquinas virtuales replicadas entre dos hosts de hipervisor y reiniciadas en el segundo tras un fallo](/images/en/safekit-high-availability-solutions-vm.webp)
 
 </div>
 
