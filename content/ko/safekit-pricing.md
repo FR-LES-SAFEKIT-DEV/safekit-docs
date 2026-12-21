@@ -7,11 +7,19 @@ lang: "ko"
 topics: "라이선스 모델 및 가격 책정, 표준 지원 및 유지보수, 견적 요청"
 hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 50 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-pricing.jpg"
+display_image: "/images/en/safekit-pricing.webp"
+image_alt: "SafeKit 가격: 간단하고 예측 가능한 고가용성 라이선스를 나타내는 확인된 가격표, 동전 및 라이선스 키"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
-# SafeKit 가격 {#safekit-pricing}
+# ![SafeKit 가격: 간단하고 예측 가능한 고가용성 라이선스를 나타내는 확인된 가격표, 동전 및 라이선스 키](/images/en/safekit-pricing.webp "w:120") SafeKit 가격 {#safekit-pricing}
 
 ## 라이선스 모델 및 가격 책정 {#licensing-model-and-pricing}
 

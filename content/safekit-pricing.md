@@ -6,11 +6,19 @@ category: "home"
 lang: "en"
 topics: "Licensing model and pricing, Standard support and maintenance, Request a quote"
 hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-pricing.jpg"
+display_image: "/images/en/safekit-pricing.webp"
+image_alt: "SafeKit pricing: a validated price tag with coins and a license key for simple, predictable high availability licensing"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
-# SafeKit pricing {#safekit-pricing}
+# ![SafeKit pricing: a validated price tag with coins and a license key for simple, predictable high availability licensing](/images/en/safekit-pricing.webp "w:120") SafeKit pricing {#safekit-pricing}
 
 ## Licensing model and pricing {#licensing-model-and-pricing}
 

@@ -185,8 +185,12 @@ footer { text-align: center; padding: 2rem 1rem; margin-top: 2rem; border-top: 1
 .toc-toggle:hover { color: #0066cc; }
 
 /* --- Userguide Iframe Container --- */
-.userguide-page article h1 { display: flow-root; }
-.userguide-page article h1 img { float: right; margin-left: 0.75rem; }
+.userguide-page article h1,
+article h1#contact-us-about-safekit,
+article h1#safekit-pricing { display: flow-root; }
+.userguide-page article h1 img,
+article h1#contact-us-about-safekit img,
+article h1#safekit-pricing img { float: right; margin-left: 0.75rem; }
 .userguide-container { display: flex; height: 85vh; width: 100%; gap: 0; }
 .userguide-container .index-container { width: 20%; height: 100%; }
 .userguide-container .doc-container { width: 80%; height: 100%; }

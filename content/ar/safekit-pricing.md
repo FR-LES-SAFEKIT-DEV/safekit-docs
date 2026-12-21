@@ -7,11 +7,19 @@ lang: "ar"
 topics: "نموذج الترخيص والتسعير, الدعم والصيانة القياسية, اطلب عرض سعر"
 hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 43 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-pricing.jpg"
+display_image: "/images/en/safekit-pricing.webp"
+image_alt: "أسعار SafeKit: بطاقة سعر معتمدة وعملات ومفتاح ترخيص لتراخيص توفر عالٍ بسيطة ويمكن توقع تكلفتها"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
-# أسعار SafeKit {#safekit-pricing}
+# ![أسعار SafeKit: بطاقة سعر معتمدة وعملات ومفتاح ترخيص لتراخيص توفر عالٍ بسيطة ويمكن توقع تكلفتها](/images/en/safekit-pricing.webp "w:120") أسعار SafeKit {#safekit-pricing}
 
 ## نموذج الترخيص والتسعير {#licensing-model-and-pricing}
 

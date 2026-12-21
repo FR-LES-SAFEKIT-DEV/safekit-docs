@@ -7,11 +7,19 @@ lang: "ja"
 topics: "ライセンスモデルと価格, 標準サポートおよびメンテナンス, お見積もりを依頼する"
 hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-pricing.jpg"
+display_image: "/images/en/safekit-pricing.webp"
+image_alt: "SafeKit の価格：シンプルで予測しやすい高可用性ライセンスを表す、確認済みの値札、硬貨、ライセンスキー"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
-# SafeKit の価格 {#safekit-pricing}
+# ![SafeKit の価格：シンプルで予測しやすい高可用性ライセンスを表す、確認済みの値札、硬貨、ライセンスキー](/images/en/safekit-pricing.webp "w:120") SafeKit の価格 {#safekit-pricing}
 
 ## ライセンスモデルと価格 {#licensing-model-and-pricing}
 

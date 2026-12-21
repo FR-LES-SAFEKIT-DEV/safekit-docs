@@ -5,10 +5,18 @@ description: "就适用于 Windows 和 Linux 的 SafeKit 高可用性软件联�
 lang: "zh-hans"
 category: "home"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-contact-us.jpg"
+display_image: "/images/en/safekit-contact-us.webp"
+image_alt: "联系 SafeKit 团队：通过电子邮件、聊天和支持耳机联系高可用性专家"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "ContactPage"
 ---
 
-# 联系我们，了解 SafeKit {#contact-us-about-safekit}
+# ![联系 SafeKit 团队：通过电子邮件、聊天和支持耳机联系高可用性专家](/images/en/safekit-contact-us.webp "w:120") 联系我们，了解 SafeKit {#contact-us-about-safekit}
 
 {{< contact-marketo-form preferredLanguage="ZH-HANS" interestedIn="High Availability" enquiryType="" destination="/zh-hans/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="China" businessPhone="0123456789" visibleFields="" >}}

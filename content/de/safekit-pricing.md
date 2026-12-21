@@ -7,11 +7,19 @@ lang: "de"
 topics: "Lizenzmodell und Preise, Standard-Support und -Wartung, Angebot anfordern"
 hashpart: "licensing-model-and-pricing, standard-support-and-maintenance, information-to-include-in-your-quote-request"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-18.3 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-pricing.jpg"
+display_image: "/images/en/safekit-pricing.webp"
+image_alt: "SafeKit-Preise: ein bestätigtes Preisschild mit Münzen und Lizenzschlüssel für eine einfache, planbare Hochverfügbarkeitslizenzierung"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "WebPage"
 ---
 
-# SafeKit-Preise {#safekit-pricing}
+# ![SafeKit-Preise: ein bestätigtes Preisschild mit Münzen und Lizenzschlüssel für eine einfache, planbare Hochverfügbarkeitslizenzierung](/images/en/safekit-pricing.webp "w:120") SafeKit-Preise {#safekit-pricing}
 
 ## Lizenzmodell und Preise {#licensing-model-and-pricing}
 

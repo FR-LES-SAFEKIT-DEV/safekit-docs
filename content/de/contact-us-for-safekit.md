@@ -5,10 +5,18 @@ description: "Kontaktieren Sie Eviden zur Hochverf체gbarkeitssoftware SafeKit f�
 lang: "de"
 category: "home"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
-image: "/images/en/safekit-icon-512x512-1.png"
+image: "/images/en/safekit-contact-us.jpg"
+display_image: "/images/en/safekit-contact-us.webp"
+image_alt: "Kontakt zum SafeKit-Team: E-Mail, Chat und Support-Headset f체r den Austausch mit Hochverf체gbarkeitsexperten"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "ContactPage"
 ---
 
-# Kontaktieren Sie uns zu SafeKit {#contact-us-about-safekit}
+# ![Kontakt zum SafeKit-Team: E-Mail, Chat und Support-Headset f체r den Austausch mit Hochverf체gbarkeitsexperten](/images/en/safekit-contact-us.webp "w:120") Kontaktieren Sie uns zu SafeKit {#contact-us-about-safekit}
 
 {{< contact-marketo-form preferredLanguage="German" interestedIn="High Availability" enquiryType="" destination="/de/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Germany" businessPhone="0123456789" visibleFields="" >}}
