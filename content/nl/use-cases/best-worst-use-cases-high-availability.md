@@ -7,13 +7,31 @@ lang: "nl"
 topics: "Beste gebruiksscenario's, Beperkingen SafeKit High Availability"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 49 expressions"
-image: "/images/nl/safekit-best-use-cases.jpg"
+image: "/images/en/safekit-best-use-cases-high-availability.jpg"
+display_image: "/images/en/safekit-best-use-cases-high-availability.webp"
+image_alt: "Beste toepassingen van SafeKit-hoge beschikbaarheid: softwareleveranciers die het als OEM integreren, verspreide ondernemingen met veel vestigingen en twee externe locaties"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Beste en slechtste toepassingen van HA {#best-and-worst-use-cases-for-high-availability}
 
-![SafeKit-toepassingen: OEM-software, edgelocaties en twee externe locaties](/images/nl/safekit-best-use-cases.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Beste en slechtste use cases voor SafeKit: waar softwareclustering op Windows en Linux goed past, en wanneer gedeelde opslag of een andere aanpak beter is.
+
+</div>
+
+![Beste toepassingen van SafeKit-hoge beschikbaarheid: softwareleveranciers die het als OEM integreren, verspreide ondernemingen met veel vestigingen en twee externe locaties](/images/en/safekit-best-use-cases-high-availability.webp)
+
+</div>
 
 ## Beste gebruiksscenario's {#best-use-cases}
 

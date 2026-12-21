@@ -7,13 +7,31 @@ lang: "ko"
 topics: "최고의 사용 사례, SafeKit 고가용성 제한 사항"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/images/ko/safekit-best-use-cases.jpg"
+image: "/images/en/safekit-best-use-cases-high-availability.jpg"
+display_image: "/images/en/safekit-best-use-cases-high-availability.webp"
+image_alt: "SafeKit 고가용성의 주요 활용 사례: OEM으로 내장하는 소프트웨어 공급업체, 지점이 많은 분산 기업, 두 원격 사이트"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 고가용성의 최적 및 최악 사용 사례 {#best-and-worst-use-cases-for-high-availability}
 
-![SafeKit 사용 사례: OEM 소프트웨어, 엣지 사이트 및 두 원격 사이트](/images/ko/safekit-best-use-cases.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit의 최적 및 부적합 사용 사례: Windows 및 Linux 소프트웨어 클러스터링이 적합한 경우와 공유 스토리지 등 다른 방식이 나은 경우.
+
+</div>
+
+![SafeKit 고가용성의 주요 활용 사례: OEM으로 내장하는 소프트웨어 공급업체, 지점이 많은 분산 기업, 두 원격 사이트](/images/en/safekit-best-use-cases-high-availability.webp)
+
+</div>
 
 ## 최고의 사용 사례 {#best-use-cases}
 

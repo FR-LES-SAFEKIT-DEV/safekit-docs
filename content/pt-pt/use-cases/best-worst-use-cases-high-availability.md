@@ -7,13 +7,31 @@ lang: "pt-pt"
 topics: "Melhores casos de uso, Limitações de Alta Disponibilidade SafeKit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 50 expressions"
-image: "/images/pt-pt/safekit-best-use-cases.jpg"
+image: "/images/en/safekit-best-use-cases-high-availability.jpg"
+display_image: "/images/en/safekit-best-use-cases-high-availability.webp"
+image_alt: "Melhores casos de utilização de alta disponibilidade do SafeKit: fornecedores de software que o integram como OEM, empresas distribuídas com muitas filiais e dois locais remotos"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Melhores e piores casos de alta disponibilidade {#best-and-worst-use-cases-for-high-availability}
 
-![Casos de utilização do SafeKit: software OEM, locais edge e dois locais remotos](/images/pt-pt/safekit-best-use-cases.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Melhores e piores casos de utilização do SafeKit: onde o clustering de software em Windows e Linux é adequado e quando o armazenamento partilhado ou outra abordagem é melhor.
+
+</div>
+
+![Melhores casos de utilização de alta disponibilidade do SafeKit: fornecedores de software que o integram como OEM, empresas distribuídas com muitas filiais e dois locais remotos](/images/en/safekit-best-use-cases-high-availability.webp)
+
+</div>
 
 ## Melhores casos de uso {#best-use-cases}
 

@@ -6,13 +6,31 @@ category: "use-cases"
 lang: "en"
 topics: "Best use cases, SafeKit High Availability Limitations"
 hashpart: "best-use-cases, safekit-ha-limitations"
-image: "/images/en/safekit-best-use-cases.jpg"
+image: "/images/en/safekit-best-use-cases-high-availability.jpg"
+display_image: "/images/en/safekit-best-use-cases-high-availability.webp"
+image_alt: "Best SafeKit high availability use cases: software vendors embedding it as OEM, distributed enterprises with many branches, and two remote sites"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # Best and worst use cases for high availability {#best-and-worst-use-cases-for-high-availability}
 
-![SafeKit high availability use cases: OEM software, edge sites and two sites](/images/en/safekit-best-use-cases.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+Best and worst use cases for SafeKit: where software clustering on Windows and Linux fits well, and when shared storage or another approach is better.
+
+</div>
+
+![Best SafeKit high availability use cases: software vendors embedding it as OEM, distributed enterprises with many branches, and two remote sites](/images/en/safekit-best-use-cases-high-availability.webp)
+
+</div>
 
 ## Best use cases {#best-use-cases}
 

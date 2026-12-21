@@ -7,13 +7,31 @@ lang: "ja"
 topics: "最適なユースケース, SafeKit High Availability の制限事項"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 49 expressions"
-image: "/images/ja/safekit-best-use-cases.jpg"
+image: "/images/en/safekit-best-use-cases-high-availability.jpg"
+display_image: "/images/en/safekit-best-use-cases-high-availability.webp"
+image_alt: "SafeKit の高可用性に最適なユースケース：OEM として組み込むソフトウェアベンダー、多数の支店を持つ分散企業、2 つの遠隔拠点"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
 # 高可用性のベストユースケースとワーストユースケース {#best-and-worst-use-cases-for-high-availability}
 
-![SafeKit の用途：OEM ソフトウェア、エッジ拠点、2 つの遠隔拠点](/images/ja/safekit-best-use-cases.jpg "w:512")
+<div class="hero">
+
+<div class="hero-copy">
+
+SafeKit の最適・不適なユースケース：Windows と Linux のソフトウェアクラスタリングが適する場面と、共有ストレージや別の方式が適する場面。
+
+</div>
+
+![SafeKit の高可用性に最適なユースケース：OEM として組み込むソフトウェアベンダー、多数の支店を持つ分散企業、2 つの遠隔拠点](/images/en/safekit-best-use-cases-high-availability.webp)
+
+</div>
 
 ## 最適なユースケース {#best-use-cases}
 
