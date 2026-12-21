@@ -54,4 +54,4 @@ SafeKit はオフラインでのライセンス認証に対応しているため
 
 **注：** VM レベルの HA の場合、`hyperv.safe` および `kvm.safe` は、複製および再起動される仮想マシンの数に関係なく、2 つのハイパーバイザーホストに対して 2 つの SafeKit ライセンスのみを必要とします。
 
-{{< contact-marketo-form preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="Price Quote" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}

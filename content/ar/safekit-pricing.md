@@ -54,4 +54,4 @@ schemaType: "WebPage"
 
 **ملاحظة:** بالنسبة للتوافر العالي على مستوى الجهاز الظاهري، يتطلب كل من `hyperv.safe` و `kvm.safe` ترخيصين فقط من SafeKit لمضيفي برنامج المحاكاة الافتراضية، بغض النظر عن عدد الأجهزة الظاهرية التي يتم نسخها وإعادة تشغيلها.
 
-{{< contact-marketo-form preferredLanguage="AR" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/ar/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form preferredLanguage="AR" interestedIn="High Availability" enquiryType="Price Quote" destination="/ar/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}

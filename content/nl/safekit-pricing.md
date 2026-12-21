@@ -54,4 +54,4 @@ Live ondersteuning is beschikbaar via het Europese ondersteuningscentrum, van ma
 
 **Opmerking:** voor HA op VM-niveau vereisen `hyperv.safe` en `kvm.safe` slechts twee SafeKit-licenties voor de twee hypervisor-hosts, ongeacht het aantal gerepliceerde en opnieuw gestarte virtuele machines.
 
-{{< contact-marketo-form preferredLanguage="Dutch" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/nl/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Netherlands" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form preferredLanguage="Dutch" interestedIn="High Availability" enquiryType="Price Quote" destination="/nl/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Netherlands" businessPhone="0123456789" visibleFields="" >}}

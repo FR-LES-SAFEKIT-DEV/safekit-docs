@@ -54,4 +54,4 @@ O suporte ao vivo está disponível no Centro de Suporte Europeu, de segunda a s
 
 **Observação:** Para HA em nível de VM, `hyperv.safe` e `kvm.safe` exigem apenas duas licenças SafeKit para os dois hosts de hipervisor, independentemente do número de máquinas virtuais replicadas e reiniciadas.
 
-{{< contact-marketo-form preferredLanguage="Brazilian Portuguese" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/pt-br/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Brazil" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form preferredLanguage="Brazilian Portuguese" interestedIn="High Availability" enquiryType="Price Quote" destination="/pt-br/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Brazil" businessPhone="0123456789" visibleFields="" >}}

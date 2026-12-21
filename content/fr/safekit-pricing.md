@@ -54,4 +54,4 @@ Le support en direct est disponible auprès du Centre de support européen, du l
 
 **Remarque :** Pour la haute disponibilité au niveau de la machine virtuelle, `hyperv.safe` et `kvm.safe` ne nécessitent que deux licences SafeKit pour les deux hôtes hyperviseurs, quel que soit le nombre de machines virtuelles répliquées et redémarrées.
 
-{{< contact-marketo-form preferredLanguage="French" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/fr/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="France" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form preferredLanguage="French" interestedIn="High Availability" enquiryType="Price Quote" destination="/fr/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="France" businessPhone="0123456789" visibleFields="" >}}

@@ -53,4 +53,4 @@ Live support is available from the European Support Centre, Monday to Friday, 9:
 
 **Note:** For VM-level HA, `hyperv.safe` and `kvm.safe` require only two SafeKit licenses for the two hypervisor hosts, regardless of the number of virtual machines replicated and restarted.
 
-{{< contact-marketo-form formId="8680" preferredLanguage="English US" interestedIn="High Availability" enquiryType="Price Quote" visibleFields="enquiryType" destination="/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
+{{< contact-marketo-form formId="8680" preferredLanguage="English US" interestedIn="High Availability" enquiryType="Price Quote" destination="/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
