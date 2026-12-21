@@ -1,0 +1,51 @@
+---
+title: "Une journée avec SafeKit | Des systèmes critiques toujours disponibles"
+canonical: "https://safekit.eviden.com/fr/use-cases/one-day-with-safekit/"
+description: "Du décollage à la porte d’entrée : une journée ordinaire rendue possible par des systèmes critiques toujours disponibles. SafeKit d’Eviden réunit haute disponibilité et équilibrage de charge pour Windows et Linux : réplication en temps réel, basculement automatique et équilibrage réseau, sans stockage partagé (SAN) ni matériel spécialisé."
+category: "use-cases"
+lang: "fr"
+topics: "Une journée avec SafeKit"
+hashpart: "one-day-with-safekit"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "Un voyageur avec ses courses et sa valise, entouré de logistique automatisée, d’une tour de contrôle aérien, d’un métro, de caméras de surveillance et d’un contrôle d’accès"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
+schemaType: "Article"
+---
+
+# Une journée avec SafeKit | Des systèmes critiques toujours disponibles {#one-day-with-safekit-critical-systems-always-available}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+## Une journée avec SafeKit {#one-day-with-safekit}
+
+Du décollage à la porte d’entrée : une journée ordinaire rendue possible par des systèmes critiques toujours disponibles. SafeKit d’Eviden réunit haute disponibilité et équilibrage de charge pour Windows et Linux : réplication en temps réel, basculement automatique et équilibrage réseau, sans stockage partagé (SAN) ni matériel spécialisé.
+
+🎬 [Voir Une journée avec SafeKit](https://youtu.be/2je2l05IPoQ)
+
+Dans cette vidéo, suivez un voyageur tout au long de sa journée :
+
+  * ✈️ 08:30 – Dans l’avion, il commande ses courses pour le soir
+  * 🤖 14:00 – Des robots préparent sa commande : une logistique automatisée toujours disponible
+  * 🛬 18:00 – Le contrôle aérien assure l’atterrissage de son avion
+  * 🚇 18:30 – Un métro sans conducteur lui fait traverser la ville, à l’heure
+  * 📹 19:00 – La vidéosurveillance (VMS) veille sur les rues
+  * 🔑 19:15 – Son badge lui ouvre immédiatement la porte : c’est le contrôle d’accès au bâtiment
+  * 📦 19:20 – Ses courses l’attendent dans un casier
+
+</div>
+
+![Un voyageur avec ses courses et sa valise, entouré de logistique automatisée, d’une tour de contrôle aérien, d’un métro, de caméras de surveillance et d’un contrôle d’accès](/images/en/one-day-with-safekit.webp)
+
+</div>
+
+{{%  insert-safekit-hub-fr  %}}
+
+{{%  insert-safekit-4-buttons-fr  %}}

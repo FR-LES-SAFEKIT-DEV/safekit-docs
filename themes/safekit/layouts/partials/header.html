@@ -30,6 +30,9 @@
                                 {{ with or ($localSite.GetPage "/use-cases/high-availability-software-ha-cluster-windows-linux") ($enSite.GetPage "/use-cases/high-availability-software-ha-cluster-windows-linux") }}
                                 <a href="{{ .RelPermalink }}">Elevator pitch</a>
                                 {{ end }}
+                                {{ with or ($localSite.GetPage "/use-cases/one-day-with-safekit") ($enSite.GetPage "/use-cases/one-day-with-safekit") }}
+                                <a href="{{ .RelPermalink }}">One day with SafeKit</a>
+                                {{ end }}
                                 <a href="{{ "use-cases/" | relLangURL }}">Customer use cases</a>
                             </div>
                             <div class="mega-column">

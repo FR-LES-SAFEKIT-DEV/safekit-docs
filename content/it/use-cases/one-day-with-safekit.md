@@ -1,0 +1,51 @@
+---
+title: "Un giorno con SafeKit | Sistemi critici sempre disponibili"
+canonical: "https://safekit.eviden.com/it/use-cases/one-day-with-safekit/"
+description: "Dal decollo alla porta di casa: una giornata ordinaria resa possibile da sistemi critici che non si fermano mai. SafeKit di Eviden riunisce alta disponibilità e bilanciamento del carico per Windows e Linux: replica in tempo reale, failover automatico e bilanciamento del carico di rete, senza storage condiviso (SAN) né hardware specializzato."
+category: "use-cases"
+lang: "it"
+topics: "Un giorno con SafeKit"
+hashpart: "one-day-with-safekit"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "Un viaggiatore con la spesa e una valigia, circondato da logistica automatizzata, una torre di controllo aereo, una metropolitana, telecamere di sorveglianza e un controllo accessi"
+primary_image: true
+large_image_preview: true
+socialImageWidth: 1200
+socialImageHeight: 675
+socialImageType: "image/jpeg"
+twitterCard: "summary_large_image"
+schemaType: "Article"
+---
+
+# Un giorno con SafeKit | Sistemi critici sempre disponibili {#one-day-with-safekit-critical-systems-always-available}
+
+<div class="hero">
+
+<div class="hero-copy">
+
+## Un giorno con SafeKit {#one-day-with-safekit}
+
+Dal decollo alla porta di casa: una giornata ordinaria resa possibile da sistemi critici che non si fermano mai. SafeKit di Eviden riunisce alta disponibilità e bilanciamento del carico per Windows e Linux: replica in tempo reale, failover automatico e bilanciamento del carico di rete, senza storage condiviso (SAN) né hardware specializzato.
+
+🎬 [Guarda Un giorno con SafeKit](https://youtu.be/2je2l05IPoQ)
+
+In questo video, segui un viaggiatore durante la sua giornata:
+
+  * ✈️ 08:30 – Dall’aereo ordina la spesa per la sera
+  * 🤖 14:00 – I robot preparano il suo ordine: logistica automatizzata sempre disponibile
+  * 🛬 18:00 – Il controllo del traffico aereo guida il suo aereo a un atterraggio sicuro
+  * 🚇 18:30 – Una metropolitana senza conducente lo porta in città, puntuale
+  * 📹 19:00 – La videosorveglianza (VMS) controlla le strade
+  * 🔑 19:15 – Il suo badge gli apre subito la porta: controllo accessi all’edificio
+  * 📦 19:20 – La sua spesa lo aspetta nell’armadietto
+
+</div>
+
+![Un viaggiatore con la spesa e una valigia, circondato da logistica automatizzata, una torre di controllo aereo, una metropolitana, telecamere di sorveglianza e un controllo accessi](/images/en/one-day-with-safekit.webp)
+
+</div>
+
+{{%  insert-safekit-hub-it  %}}
+
+{{%  insert-safekit-4-buttons-it  %}}
