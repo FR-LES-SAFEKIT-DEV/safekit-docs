@@ -28,7 +28,7 @@ schemaType: "Article"
 
 Van het opstijgen tot aan de voordeur: een gewone dag, mogelijk gemaakt door kritieke systemen die nooit stoppen. SafeKit van Eviden combineert hoge beschikbaarheid en load balancing voor Windows en Linux: realtime replicatie, automatische failover en netwerkloadbalancing, zonder gedeelde opslag (SAN) of gespecialiseerde hardware.
 
-🎬 [Bekijk Een dag met SafeKit](https://youtu.be/2je2l05IPoQ)
+🎬 [Bekijk Een dag met SafeKit](https://youtu.be/WaczsfQbvws)
 
 Volg in deze video een reiziger tijdens zijn dag:
 
