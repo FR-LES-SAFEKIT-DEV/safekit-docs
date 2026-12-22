@@ -28,7 +28,7 @@ schemaType: "Article"
 
 从飞机起飞到家门口，平凡的一天离不开持续运行的关键系统。Eviden SafeKit 是适用于 Windows 和 Linux 的一体化高可用性与负载均衡软件，提供实时复制、自动故障切换和网络负载均衡，无需共享存储（SAN）或专用硬件。
 
-🎬 [观看《与 SafeKit 共度的一天》](https://youtu.be/2je2l05IPoQ)
+🎬 [观看《与 SafeKit 共度的一天》](https://youtu.be/aJwitp_lOD8)
 
 在这段视频中，跟随一位旅客度过他的一天：
 

@@ -28,7 +28,7 @@ schemaType: "Article"
 
 비행기 이륙부터 집 앞까지, 멈추지 않는 핵심 시스템이 뒷받침하는 평범한 하루입니다. Eviden의 SafeKit은 Windows와 Linux를 위한 통합 고가용성 및 부하 분산 소프트웨어로, 공유 스토리지(SAN)나 특수 하드웨어 없이 실시간 복제, 자동 장애 조치 및 네트워크 부하 분산을 제공합니다.
 
-🎬 [SafeKit과 함께하는 하루 보기](https://youtu.be/2je2l05IPoQ)
+🎬 [SafeKit과 함께하는 하루 보기](https://youtu.be/xdzoTWxLBBY)
 
 이 영상에서 한 여행자의 하루를 따라가 보세요.
 

@@ -28,7 +28,7 @@ schemaType: "Article"
 
 離陸から自宅の玄関まで、止まることのない重要システムに支えられた何気ない一日。Eviden の SafeKit は、リアルタイムレプリケーション、自動フェイルオーバー、ネットワーク負荷分散を備えた Windows・Linux 向けの高可用性・負荷分散ソフトウェアです。共有ストレージ（SAN）や専用ハードウェアは不要です。
 
-🎬 [SafeKit と過ごす一日を見る](https://youtu.be/2je2l05IPoQ)
+🎬 [SafeKit と過ごす一日を見る](https://youtu.be/VdzxnNspRdc)
 
 この動画では、ある旅行者の一日を追います。
 

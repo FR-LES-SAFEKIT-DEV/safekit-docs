@@ -28,7 +28,7 @@ schemaType: "Article"
 
 Dal decollo alla porta di casa: una giornata ordinaria resa possibile da sistemi critici che non si fermano mai. SafeKit di Eviden riunisce alta disponibilità e bilanciamento del carico per Windows e Linux: replica in tempo reale, failover automatico e bilanciamento del carico di rete, senza storage condiviso (SAN) né hardware specializzato.
 
-🎬 [Guarda Un giorno con SafeKit](https://youtu.be/2je2l05IPoQ)
+🎬 [Guarda Un giorno con SafeKit](https://youtu.be/C52nYUg9ywg)
 
 In questo video, segui un viaggiatore durante la sua giornata:
 

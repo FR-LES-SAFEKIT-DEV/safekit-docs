@@ -28,7 +28,7 @@ schemaType: "Article"
 
 Vom Abflug bis zur Haustür: Ein gewöhnlicher Tag, ermöglicht durch stets verfügbare kritische Systeme. SafeKit von Eviden vereint Hochverfügbarkeit und Lastverteilung für Windows und Linux: Echtzeitreplikation, automatisches Failover und Netzwerklastverteilung ohne gemeinsamen Speicher (SAN) oder Spezialhardware.
 
-🎬 [Ein Tag mit SafeKit ansehen](https://youtu.be/2je2l05IPoQ)
+🎬 [Ein Tag mit SafeKit ansehen](https://youtu.be/y02jG5dKNXY)
 
 Begleiten Sie in diesem Video einen Reisenden durch seinen Tag:
 

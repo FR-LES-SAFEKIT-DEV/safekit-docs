@@ -28,7 +28,7 @@ schemaType: "Article"
 
 Du décollage à la porte d’entrée : une journée ordinaire rendue possible par des systèmes critiques toujours disponibles. SafeKit d’Eviden réunit haute disponibilité et équilibrage de charge pour Windows et Linux : réplication en temps réel, basculement automatique et équilibrage réseau, sans stockage partagé (SAN) ni matériel spécialisé.
 
-🎬 [Voir Une journée avec SafeKit](https://youtu.be/2je2l05IPoQ)
+🎬 [Voir Une journée avec SafeKit](https://youtu.be/-JSZaBkv6kw)
 
 Dans cette vidéo, suivez un voyageur tout au long de sa journée :
 
