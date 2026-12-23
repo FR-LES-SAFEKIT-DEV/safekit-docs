@@ -58,6 +58,7 @@ disableKinds = ["taxonomy", "term"]
     weight = 9
     [languages.ko.params]
       label = "한국어"
+      favicon = "images/en/safekit-favicon.svg"
   [languages.pt-br]
     weight = 10
     [languages.pt-br.params]
@@ -155,6 +156,8 @@ disableKinds = ["taxonomy", "term"]
 [params]
   sitemapBaseURL = "https://safekit.eviden.com/"
   socialImage = "images/en/safekit-icon-512x512-1.png"
+  # Favicon: "images/en/computer-safekit-icon-svg.svg" (default) or "images/en/safekit-favicon.svg"
+  favicon = "images/en/computer-safekit-icon-svg.svg"
 
 [outputFormats.ImageSitemap]
   mediaType = "application/xml"
