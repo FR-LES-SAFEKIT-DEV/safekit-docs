@@ -4,11 +4,11 @@ canonical: "https://safekit.eviden.com/use-cases/"
 description: "SafeKit customer use cases: high availability for OEM software, edge sites, VMS, access control, SCADA, building management, air traffic and metro control."
 category: "use-cases"
 lang: "en"
-topics: "SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM"
-hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
-image: "/images/en/safekit-oem.jpg"
-display_image: "/images/en/safekit-oem.webp"
-image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
+topics: "One day with SafeKit, SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM"
+hashpart: "one-day-with-safekit, safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "A traveller with groceries and luggage surrounded by automated logistics, air traffic control, a metro, surveillance cameras and building access control"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -19,6 +19,18 @@ schemaType: "Article"
 
 # SafeKit customer use cases {#safekit-customer-use-cases}
 
+
+## One day with SafeKit {#one-day-with-safekit}
+
+From take-off to the front door: one ordinary day, powered by critical systems that never stop. SafeKit by Eviden is the all-in-one high availability and load balancing software for Windows and Linux: real-time replication, automatic failover and network load balancing, with no shared storage (SAN) and no specialized hardware.
+
+
+![A traveller with groceries and luggage surrounded by automated logistics, air traffic control, a metro, surveillance cameras and building access control](/images/en/one-day-with-safekit.webp)
+
+
+🎬 [Watch One Day with SafeKit](https://youtu.be/2je2l05IPoQ)
+
+📚 **Related pages**: [One day with SafeKit](/use-cases/one-day-with-safekit/)
 
 ## SafeKit for VMS {#safekit-for-vms}
 

@@ -4,12 +4,12 @@ canonical: "https://safekit.eviden.com/ja/use-cases/"
 description: "SafeKit の導入事例：OEM ソフトウェア、エッジサイト、VMS、入退室管理、SCADA、ビル管理、航空管制、地下鉄管制の高可用性。"
 category: "use-cases"
 lang: "ja"
-topics: "VMS 用 SafeKit, EACS 用 SafeKit, SCADA 用 SafeKit, BMS 用 SafeKit, ATC 用 SafeKit, OCC 用 SafeKit, Edge 向け SafeKit, OEM 向け SafeKit"
-hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
+topics: "SafeKit と過ごす一日, VMS 用 SafeKit, EACS 用 SafeKit, SCADA 用 SafeKit, BMS 用 SafeKit, ATC 用 SafeKit, OCC 用 SafeKit, Edge 向け SafeKit, OEM 向け SafeKit"
+hashpart: "one-day-with-safekit, safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-oem.jpg"
-display_image: "/images/en/safekit-oem.webp"
-image_alt: "ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "買い物袋とスーツケースを持つ旅行者の周囲に、自動物流設備、航空管制塔、地下鉄、監視カメラ、入退室管理設備がある"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -20,6 +20,18 @@ schemaType: "Article"
 
 # SafeKit 顧客導入事例 {#safekit-customer-use-cases}
 
+
+## SafeKit と過ごす一日 {#one-day-with-safekit}
+
+離陸から自宅の玄関まで、止まることのない重要システムに支えられた何気ない一日。Eviden の SafeKit は、リアルタイムレプリケーション、自動フェイルオーバー、ネットワーク負荷分散を備えた Windows・Linux 向けの高可用性・負荷分散ソフトウェアです。共有ストレージ（SAN）や専用ハードウェアは不要です。
+
+
+![買い物袋とスーツケースを持つ旅行者の周囲に、自動物流設備、航空管制塔、地下鉄、監視カメラ、入退室管理設備がある](/images/en/one-day-with-safekit.webp)
+
+
+🎬 [SafeKit と過ごす一日を見る](https://youtu.be/VdzxnNspRdc)
+
+📚**関連ページ**： [SafeKit と過ごす一日](/ja/use-cases/one-day-with-safekit/)
 
 ## VMS 用 SafeKit {#safekit-for-vms}
 

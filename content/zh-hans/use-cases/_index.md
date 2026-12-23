@@ -4,12 +4,12 @@ canonical: "https://safekit.eviden.com/zh-hans/use-cases/"
 description: "SafeKit 客户用例：为 OEM 软件、边缘站点、VMS、门禁、SCADA、楼宇管理、空中交通和地铁控制提供高可用性。"
 category: "use-cases"
 lang: "zh-hans"
-topics: "适用于 VMS 的 SafeKit, EACS 的 SafeKit, SCADA 的 SafeKit, BMS 专用 SafeKit, ATC 的 SafeKit, 适用于 OCC 的 SafeKit, 适用于边缘计算的 SafeKit, OEM 版 SafeKit"
-hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
+topics: "与 SafeKit 共度的一天, 适用于 VMS 的 SafeKit, EACS 的 SafeKit, SCADA 的 SafeKit, BMS 专用 SafeKit, ATC 的 SafeKit, 适用于 OCC 的 SafeKit, 适用于边缘计算的 SafeKit, OEM 版 SafeKit"
+hashpart: "one-day-with-safekit, safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 51 expressions"
-image: "/images/en/safekit-oem.jpg"
-display_image: "/images/en/safekit-oem.webp"
-image_alt: "软件供应商的关键应用，在两台服务器上以 OEM 选项形式集成 SafeKit 高可用性"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "一位提着食品和行李箱的旅客，周围有自动化物流设施、航空管制塔、地铁、监控摄像头和门禁系统"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -20,6 +20,18 @@ schemaType: "Article"
 
 # SafeKit 客户用例 {#safekit-customer-use-cases}
 
+
+## 与 SafeKit 共度的一天 {#one-day-with-safekit}
+
+从飞机起飞到家门口，平凡的一天离不开持续运行的关键系统。Eviden SafeKit 是适用于 Windows 和 Linux 的一体化高可用性与负载均衡软件，提供实时复制、自动故障切换和网络负载均衡，无需共享存储（SAN）或专用硬件。
+
+
+![一位提着食品和行李箱的旅客，周围有自动化物流设施、航空管制塔、地铁、监控摄像头和门禁系统](/images/en/one-day-with-safekit.webp)
+
+
+🎬 [观看《与 SafeKit 共度的一天》](https://youtu.be/aJwitp_lOD8)
+
+📚**相关页面**： [与 SafeKit 共度的一天](/zh-hans/use-cases/one-day-with-safekit/)
 
 ## 适用于 VMS 的 SafeKit {#safekit-for-vms}
 

@@ -4,12 +4,12 @@ canonical: "https://safekit.eviden.com/it/use-cases/"
 description: "Casi d’uso dei clienti SafeKit: alta disponibilità per software OEM, siti edge, VMS, controllo accessi, SCADA, gestione edifici, traffico aereo e controllo metro."
 category: "use-cases"
 lang: "it"
-topics: "SafeKit per VMS, SafeKit per EACS, SafeKit per SCADA, SafeKit per BMS, SafeKit per ATC, SafeKit per OCC, SafeKit per Edge, SafeKit per OEM"
-hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
+topics: "Un giorno con SafeKit, SafeKit per VMS, SafeKit per EACS, SafeKit per SCADA, SafeKit per BMS, SafeKit per ATC, SafeKit per OCC, SafeKit per Edge, SafeKit per OEM"
+hashpart: "one-day-with-safekit, safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 40 expressions"
-image: "/images/en/safekit-oem.jpg"
-display_image: "/images/en/safekit-oem.webp"
-image_alt: "Applicazione critica di un fornitore software con alta disponibilità SafeKit integrata come opzione OEM su due server"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "Un viaggiatore con la spesa e una valigia, circondato da logistica automatizzata, una torre di controllo aereo, una metropolitana, telecamere di sorveglianza e un controllo accessi"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -20,6 +20,18 @@ schemaType: "Article"
 
 # Casi d’uso dei clienti SafeKit {#safekit-customer-use-cases}
 
+
+## Un giorno con SafeKit {#one-day-with-safekit}
+
+Dal decollo alla porta di casa: una giornata ordinaria resa possibile da sistemi critici che non si fermano mai. SafeKit di Eviden riunisce alta disponibilità e bilanciamento del carico per Windows e Linux: replica in tempo reale, failover automatico e bilanciamento del carico di rete, senza storage condiviso (SAN) né hardware specializzato.
+
+
+![Un viaggiatore con la spesa e una valigia, circondato da logistica automatizzata, una torre di controllo aereo, una metropolitana, telecamere di sorveglianza e un controllo accessi](/images/en/one-day-with-safekit.webp)
+
+
+🎬 [Guarda Un giorno con SafeKit](https://youtu.be/C52nYUg9ywg)
+
+📚 **Pagine correlate**: [Un giorno con SafeKit](/it/use-cases/one-day-with-safekit/)
 
 ## SafeKit per VMS {#safekit-for-vms}
 

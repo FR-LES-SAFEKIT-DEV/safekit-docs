@@ -4,12 +4,12 @@ canonical: "https://safekit.eviden.com/nl/use-cases/"
 description: "Klantcases van SafeKit: hoge beschikbaarheid voor OEM-software, edge-locaties, VMS, toegangscontrole, SCADA, gebouwbeheer, luchtverkeersleiding en metrobesturing."
 category: "use-cases"
 lang: "nl"
-topics: "SafeKit voor VMS, SafeKit voor EACS, SafeKit voor SCADA, SafeKit voor BMS, SafeKit voor ATC, SafeKit voor OCC, SafeKit voor Edge, SafeKit voor OEM"
-hashpart: "safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
+topics: "Een dag met SafeKit, SafeKit voor VMS, SafeKit voor EACS, SafeKit voor SCADA, SafeKit voor BMS, SafeKit voor ATC, SafeKit voor OCC, SafeKit voor Edge, SafeKit voor OEM"
+hashpart: "one-day-with-safekit, safekit-for-vms, safekit-for-eacs, safekit-for-scada, safekit-for-bms, safekit-for-atc, safekit-for-occ, safekit-for-edge, safekit-for-oem"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.18 | Translation LLM | 49 expressions"
-image: "/images/en/safekit-oem.jpg"
-display_image: "/images/en/safekit-oem.webp"
-image_alt: "Kritieke applicatie van een softwareleverancier met SafeKit-hoge beschikbaarheid ingebouwd als OEM-optie op twee servers"
+image: "/images/en/one-day-with-safekit.jpg"
+display_image: "/images/en/one-day-with-safekit.webp"
+image_alt: "Een reiziger met boodschappen en een koffer, omringd door geautomatiseerde logistiek, een verkeerstoren, een metro, bewakingscamera’s en toegangscontrole"
 large_image_preview: true
 socialImageWidth: 1200
 socialImageHeight: 675
@@ -20,6 +20,18 @@ schemaType: "Article"
 
 # Gebruiksscenario's van SafeKit-klanten {#safekit-customer-use-cases}
 
+
+## Een dag met SafeKit {#one-day-with-safekit}
+
+Van het opstijgen tot aan de voordeur: een gewone dag, mogelijk gemaakt door kritieke systemen die nooit stoppen. SafeKit van Eviden combineert hoge beschikbaarheid en load balancing voor Windows en Linux: realtime replicatie, automatische failover en netwerkloadbalancing, zonder gedeelde opslag (SAN) of gespecialiseerde hardware.
+
+
+![Een reiziger met boodschappen en een koffer, omringd door geautomatiseerde logistiek, een verkeerstoren, een metro, bewakingscamera’s en toegangscontrole](/images/en/one-day-with-safekit.webp)
+
+
+🎬 [Bekijk Een dag met SafeKit](https://youtu.be/WaczsfQbvws)
+
+📚 **Gerelateerde pagina's**: [Een dag met SafeKit](/nl/use-cases/one-day-with-safekit/)
 
 ## SafeKit voor VMS {#safekit-for-vms}
 
