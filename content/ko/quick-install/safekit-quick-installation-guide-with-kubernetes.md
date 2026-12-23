@@ -57,11 +57,11 @@ schemaType: "TechArticle"
 
 [SafeKit (Linux) 다운로드 >](</ko/resources/safekit-free-trial/>)
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_linux/k3s.safe" download="k3s.safe">k3s.safe 다운로드(Linux) ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_linux/k3s.safe" download="k3s.safe">k3s.safe 다운로드(Linux) ></a> 
 
-[k3sconfig.sh 다운로드 >](</wp-content/uploads/downloads_safekit/version-82/modules_linux/k3sconfig.sh>)
+[k3sconfig.sh 다운로드 >](</downloads/version-82/modules_linux/k3sconfig.sh>)
 
-[설명서(pdf) >](</wp-content/uploads/documents/safekit-k3s-en.pdf>)
+[설명서(pdf) >](</downloads/docs/safekit-k3s-en.pdf>)
 
 ### 2. 두 노드 모두에서 먼저 {#2-first-on-both-nodes}
 

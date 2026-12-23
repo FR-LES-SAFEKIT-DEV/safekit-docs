@@ -40,7 +40,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 **قم بتنزيل وحدة SiveillanceVMS.safe وانتقل إلى تثبيت 💡 [Milestone](</ar/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) مع استبدال milestone.safe بـ SiveillanceVMS.safe في التعليمات.**
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">وحدة Siemens Siveillance VMS ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">وحدة Siemens Siveillance VMS ></a> 
 
 
 {{%  insert-safekit-solution-mirror-2-ar app="Milestone XProtect" guide="/ar/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/ar/safekit-milestone-xprotect-1024.svg"  %}}

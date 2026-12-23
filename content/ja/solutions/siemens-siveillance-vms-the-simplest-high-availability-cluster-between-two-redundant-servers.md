@@ -40,7 +40,7 @@ Siemens Siveillance VMS の高可用性：SafeKit の SiveillanceVMS.safe モジ
 
 **SiveillanceVMS.safe モジュールをダウンロードし、💡 [Milestone インストール](</ja/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)手順で milestone.safe を SiveillanceVMS.safe に置き換えてください**。
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS モジュール ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS モジュール ></a> 
 
 
 {{%  insert-safekit-solution-mirror-2-ja app="Milestone XProtect" guide="/ja/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/ja/safekit-milestone-xprotect-1024.svg"  %}}

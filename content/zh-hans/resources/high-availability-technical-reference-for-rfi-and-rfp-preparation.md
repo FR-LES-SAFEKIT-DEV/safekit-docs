@@ -243,7 +243,7 @@ OEM | 是的 | 否 | 否 | 否
 链接 | 网址  
 ---|---  
 产品主页 | [https://safekit.eviden.com](/zh-hans/)  
-技术概述（包含文本和图表的 Word 文档） | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+技术概述（包含文本和图表的 Word 文档） | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 免费试用 | [https://safekit.eviden.com/resources/safekit-free-trial/](</zh-hans/resources/safekit-free-trial/>)  
 获取报价 | [https://safekit.eviden.com/safekit-pricing/](</zh-hans/safekit-pricing/>)  
 支持门户 | <https://customercare.evidian.com>  

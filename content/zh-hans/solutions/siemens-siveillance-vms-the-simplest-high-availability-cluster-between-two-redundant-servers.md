@@ -40,7 +40,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 **下载 SiveillanceVMS.safe 模块，然后转到 💡 [Milestone 安装，](</zh-hans/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)在说明中将 milestone.safe 替换为 SiveillanceVMS.safe**。
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 模块 ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 模块 ></a> 
 
 
 {{%  insert-safekit-solution-mirror-2-zh-hans app="Milestone XProtect" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/zh-hans/safekit-milestone-xprotect-1024.svg"  %}}

@@ -243,7 +243,7 @@ OEM | 네 | 아니요 | 아니요 | 아니요
 링크 | URL  
 ---|---  
 제품 홈페이지 | [https://safekit.eviden.com](/ko/)  
-기술 개요(텍스트 및 다이어그램이 포함된 Word 문서) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+기술 개요(텍스트 및 다이어그램이 포함된 Word 문서) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 무료 체험 | [https://safekit.eviden.com/resources/safekit-free-trial/](</ko/resources/safekit-free-trial/>)  
 견적 받기 | [https://safekit.eviden.com/safekit-pricing/](</ko/safekit-pricing/>)  
 지원 포털 | <https://customercare.evidian.com>  

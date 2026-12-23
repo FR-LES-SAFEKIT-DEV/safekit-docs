@@ -57,11 +57,11 @@ schemaType: "TechArticle"
 
 [تنزيل SafeKit (Linux) >](</ar/resources/safekit-free-trial/>)
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_linux/k3s.safe" download="k3s.safe">تنزيل k3s.safe (Linux) ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_linux/k3s.safe" download="k3s.safe">تنزيل k3s.safe (Linux) ></a> 
 
-[تنزيل k3sconfig.sh >](</wp-content/uploads/downloads_safekit/version-82/modules_linux/k3sconfig.sh>)
+[تنزيل k3sconfig.sh >](</downloads/version-82/modules_linux/k3sconfig.sh>)
 
-[الوثائق (pdf) >](</wp-content/uploads/documents/safekit-k3s-en.pdf>)
+[الوثائق (pdf) >](</downloads/docs/safekit-k3s-en.pdf>)
 
 ### 2. أولاً على كلتا العقدتين {#2-first-on-both-nodes}
 

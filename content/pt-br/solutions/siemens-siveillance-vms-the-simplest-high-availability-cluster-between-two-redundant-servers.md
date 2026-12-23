@@ -40,7 +40,7 @@ Explore a solução e os detalhes de configuração abaixo.
 
 **Baixe o módulo SiveillanceVMS.safe e vá para a [Milestone](</pt-br/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) 💡, substituindo milestone.safe por SiveillanceVMS.safe nas instruções.**
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Módulo Siemens Siveillance VMS ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Módulo Siemens Siveillance VMS ></a> 
 
 
 {{%  insert-safekit-solution-mirror-2-pt-br app="Milestone XProtect" guide="/pt-br/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/pt-br/safekit-milestone-xprotect-1024.svg"  %}}

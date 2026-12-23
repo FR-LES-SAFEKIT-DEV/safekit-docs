@@ -41,7 +41,7 @@ schemaType: "TechArticle"
 {{%  insert-safekit-mirror-guide-ar app="Nedap" mod="nedap"  %}}
  
 
-**📘 [إعداد نظام Nedap AOES باستخدام SafeKit (ملف PDF)](</wp-content/uploads/documents/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**: جميع التفاصيل موجودة في هذا المستند.
+**📘 [إعداد نظام Nedap AOES باستخدام SafeKit (ملف PDF)](</downloads/docs/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**: جميع التفاصيل موجودة في هذا المستند.
 
 ## نظرة عامة على حل SafeKit/Nedap {#overview-of-the-safekit--nedap-solution}
 

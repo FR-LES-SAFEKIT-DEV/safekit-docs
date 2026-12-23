@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 STATIC = ROOT / "static"
 DEFAULT_ZIP = ROOT.parent / "safekit-docs-en-md.zip"
-NON_EN_DIRS = {"ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans", "images", "wp-content"}
+NON_EN_DIRS = {"ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans", "images", "wp-content", "downloads"}
 GH = "https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/"
 GH_PDFS = (
     "SafeKit_8.2_Knowledge_Base.pdf",
@@ -64,20 +64,20 @@ def main():
         print(f"EN markdown pages: {len(pages)}")
 
         files = {}
-        modules = STATIC / "wp-content" / "uploads" / "downloads_safekit" / "version-82"
+        modules = STATIC / "downloads" / "version-82"
         for path in modules.rglob("*"):
             if path.suffix in (".safe", ".sh"):
                 copy_static(path.relative_to(STATIC).as_posix(), stage, files)
 
         # Only the two English HTML documents, without their scripts and images
         for rel in (
-            "wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm",
-            "wp-content/uploads/downloads_safekit/version-82/safekitreleasenoteshtml-github/releasenotes/safekitreleasenotes.htm",
+            "downloads/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm",
+            "downloads/version-82/safekitreleasenoteshtml-github/releasenotes/safekitreleasenotes.htm",
         ):
             copy_static(rel, stage, files)
 
         referenced = re.findall(
-            r"https://safekit\.eviden\.com/(wp-content/uploads/documents/[^\s)>\"'\]#]+\.(?:pdf|docx))",
+            r"https://safekit\.eviden\.com/(downloads/docs/[^\s)>\"'\]#]+\.(?:pdf|docx))",
             "\n".join(texts.values()),
         )
         for rel in sorted(set(referenced)):

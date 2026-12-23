@@ -243,7 +243,7 @@ OEM | نعم | لا | لا | لا
 رابط | رابط URL  
 ---|---  
 الصفحة الرئيسية للمنتج | [https://safekit.eviden.com](/ar/)  
-نظرة عامة فنية (مستند Word يحتوي على نصوص ورسوم بيانية) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+نظرة عامة فنية (مستند Word يحتوي على نصوص ورسوم بيانية) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 تجربة مجانية | [https://safekit.eviden.com/resources/safekit-free-trial/](</ar/resources/safekit-free-trial/>)  
 احصل على عرض سعر | [https://safekit.eviden.com/safekit-pricing/](</ar/safekit-pricing/>)  
 بوابة الدعم | <https://customercare.evidian.com>  

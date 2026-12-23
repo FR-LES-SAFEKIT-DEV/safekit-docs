@@ -41,7 +41,7 @@ schemaType: "TechArticle"
 {{%  insert-safekit-mirror-guide-zh-hans app="Nedap" mod="nedap"  %}}
  
 
-**📘 [Nedap AOES 与 SafeKit 的配置 (PDF)](</wp-content/uploads/documents/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**：所有详细信息均包含在此文档中。
+**📘 [Nedap AOES 与 SafeKit 的配置 (PDF)](</downloads/docs/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**：所有详细信息均包含在此文档中。
 
 ## SafeKit/Nedap 解决方案概述 {#overview-of-the-safekit--nedap-solution}
 

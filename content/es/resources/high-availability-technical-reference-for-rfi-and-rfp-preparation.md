@@ -243,7 +243,7 @@ Administración | Un producto gestionado a través de una consola web | Alto: re
 Enlace | URL  
 ---|---  
 Página de inicio del producto | [https://safekit.eviden.com](/es/)  
-Descripción técnica (documento de Word con texto y diagramas) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+Descripción técnica (documento de Word con texto y diagramas) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 Prueba gratuita | [https://safekit.eviden.com/resources/safekit-free-trial/](</es/resources/safekit-free-trial/>)  
 Obtener un presupuesto | [https://safekit.eviden.com/safekit-pricing/](</es/safekit-pricing/>)  
 Portal de soporte | <https://customercare.evidian.com>  

@@ -243,7 +243,7 @@ Verwaltung | Ein Produkt, das über eine Webkonsole verwaltet wird | Hoch: erfor
 Link | URL  
 ---|---  
 Produkt-Startseite | [https://safekit.eviden.com](/de/)  
-Technische Übersicht (Word-Dokument mit Text und Diagrammen) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+Technische Übersicht (Word-Dokument mit Text und Diagrammen) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 Kostenlose Testversion | [https://safekit.eviden.com/resources/safekit-free-trial/](</de/resources/safekit-free-trial/>)  
 Angebot einholen | [https://safekit.eviden.com/safekit-pricing/](</de/safekit-pricing/>)  
 Support-Portal | <https://customercare.evidian.com>  

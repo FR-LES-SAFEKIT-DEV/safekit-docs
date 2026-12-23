@@ -57,11 +57,11 @@ Hinweis: Das Skript k3sconfig.sh installiert K3S, MariaDB, NFS und SafeKit auf 2
 
 [SafeKit (Linux) herunterladen >](</de/resources/safekit-free-trial/>)
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_linux/k3s.safe" download="k3s.safe">k3s.safe (Linux) herunterladen ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_linux/k3s.safe" download="k3s.safe">k3s.safe (Linux) herunterladen ></a> 
 
-[k3sconfig.sh herunterladen >](</wp-content/uploads/downloads_safekit/version-82/modules_linux/k3sconfig.sh>)
+[k3sconfig.sh herunterladen >](</downloads/version-82/modules_linux/k3sconfig.sh>)
 
-[Dokumentation (PDF) >](</wp-content/uploads/documents/safekit-k3s-en.pdf>)
+[Dokumentation (PDF) >](</downloads/docs/safekit-k3s-en.pdf>)
 
 ### 2. Zuerst auf beiden Knoten {#2-first-on-both-nodes}
 

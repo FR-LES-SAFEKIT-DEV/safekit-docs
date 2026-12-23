@@ -243,7 +243,7 @@ OEM | はい | いいえ | いいえ | いいえ
 リンク | URL  
 ---|---  
 製品ホームページ | [https://safekit.eviden.com](/ja/)  
-技術概要（テキストと図表を含む Word 文書） | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+技術概要（テキストと図表を含む Word 文書） | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 無料トライアル | [https://safekit.eviden.com/resources/safekit-free-trial/](</ja/resources/safekit-free-trial/>)  
 お見積もり | [https://safekit.eviden.com/safekit-pricing/](</ja/safekit-pricing/>)  
 サポートポータル | <https://customercare.evidian.com>  

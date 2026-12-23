@@ -242,7 +242,7 @@ Administration | One product managed through a web console | High: requires Acti
 Link | URL  
 ---|---  
 Product home page | [https://safekit.eviden.com](/)  
-Technical overview (Word document with text and diagrams) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+Technical overview (Word document with text and diagrams) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 Free trial | [https://safekit.eviden.com/resources/safekit-free-trial/](</resources/safekit-free-trial/>)  
 Get a quote | [https://safekit.eviden.com/safekit-pricing/](</safekit-pricing/>)  
 Support portal | <https://customercare.evidian.com>  

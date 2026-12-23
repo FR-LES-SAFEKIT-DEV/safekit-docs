@@ -243,7 +243,7 @@ Administratie | Eén product dat wordt beheerd via een webconsole | Hoog: vereis
 Link | URL  
 ---|---  
 Productstartpagina | [https://safekit.eviden.com](/nl/)  
-Technisch overzicht (Word-document met tekst en diagrammen) | [https://safekit.eviden.com/wp-content/uploads/documents/safekit-technical-overview-en.docx](</wp-content/uploads/documents/safekit-technical-overview-en.docx>)  
+Technisch overzicht (Word-document met tekst en diagrammen) | [https://safekit.eviden.com/downloads/docs/safekit-technical-overview-en.docx](</downloads/docs/safekit-technical-overview-en.docx>)  
 Gratis proefversie | [https://safekit.eviden.com/resources/safekit-free-trial/](</nl/resources/safekit-free-trial/>)  
 Vraag een offerte aan | [https://safekit.eviden.com/safekit-pricing/](</nl/safekit-pricing/>)  
 Ondersteuningsportaal | <https://customercare.evidian.com>  

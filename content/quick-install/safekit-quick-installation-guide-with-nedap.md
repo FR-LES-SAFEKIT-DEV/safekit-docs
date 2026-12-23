@@ -40,7 +40,7 @@ See the information below for further details.
 {{%  insert-safekit-mirror-guide-en app="Nedap" mod="nedap"  %}}
  
 
-**📘[Configuration of Nedap AOES with SafeKit (PDF)](</wp-content/uploads/documents/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**: all details are in this document.
+**📘[Configuration of Nedap AOES with SafeKit (PDF)](</downloads/docs/NEDAP_AEOS_CLUSTER_SAFEKIT.pdf>)**: all details are in this document.
 
 ## Overview of the SafeKit / Nedap solution {#overview-of-the-safekit--nedap-solution}
 

@@ -57,11 +57,11 @@ schemaType: "TechArticle"
 
 [下载 SafeKit (Linux) >](</zh-hans/resources/safekit-free-trial/>)
 
-<a class="btn-download" href="/wp-content/uploads/downloads_safekit/version-82/modules_linux/k3s.safe" download="k3s.safe">下载 k3s.safe (Linux) ></a> 
+<a class="btn-download" href="/downloads/version-82/modules_linux/k3s.safe" download="k3s.safe">下载 k3s.safe (Linux) ></a> 
 
-[下载 k3sconfig.sh >](</wp-content/uploads/downloads_safekit/version-82/modules_linux/k3sconfig.sh>)
+[下载 k3sconfig.sh >](</downloads/version-82/modules_linux/k3sconfig.sh>)
 
-[文档 (pdf) >](</wp-content/uploads/documents/safekit-k3s-en.pdf>)
+[文档 (pdf) >](</downloads/docs/safekit-k3s-en.pdf>)
 
 ### 2. 首先在两个节点上 {#2-first-on-both-nodes}
 
