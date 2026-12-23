@@ -57,8 +57,7 @@ disableKinds = ["taxonomy", "term"]
   [languages.ko]
     weight = 9
     [languages.ko.params]
-      label = "한국어"
-      favicon = "images/en/safekit-favicon.svg"
+      label = "한국어"
   [languages.pt-br]
     weight = 10
     [languages.pt-br.params]
