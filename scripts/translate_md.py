@@ -761,7 +761,7 @@ def make_link_fixer(target, lang, missing, host):
             base, raw = m.group(1), m.group(2) or "/"
         path, _, frag = raw.partition("#")
         first = path.strip("/").split("/")[0].lower()
-        if not path.startswith("/") or path.startswith("//") or path.startswith(("/wp-content/", "/downloads/")) \
+        if not path.startswith("/") or path.startswith("//") or path.startswith("/downloads/") \
                 or first in langs or re.search(r"\.\w{2,4}$", path):
             return dest
         new = base + f"/{lang}{path}" + (f"#{frag}" if frag else "")

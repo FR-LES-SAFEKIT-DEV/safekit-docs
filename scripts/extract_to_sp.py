@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 STATIC = ROOT / "static"
 DEFAULT_ZIP = ROOT.parent / "safekit-docs-en-md.zip"
-NON_EN_DIRS = {"ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans", "images", "wp-content", "downloads"}
+NON_EN_DIRS = {"ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans", "images", "downloads"}
 GH = "https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/"
 GH_PDFS = (
     "SafeKit_8.2_Knowledge_Base.pdf",
