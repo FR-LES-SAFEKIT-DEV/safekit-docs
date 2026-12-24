@@ -18,6 +18,12 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
+videos:
+  - id: "T_6PsS4f9OQ"
+    name: "SafeKit HA: SQL Cluster in a Few Minutes"
+    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    uploadDate: "2026-02-26"
+    duration: 528
 ---
 
 # 데이터 손실 없는 SQL Server 고가용성 {#sql-server-high-availability-with-zero-data-loss}

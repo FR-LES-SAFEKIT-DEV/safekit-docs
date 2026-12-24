@@ -17,6 +17,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+videos:
+  - id: "T_6PsS4f9OQ"
+    name: "SafeKit HA: SQL Cluster in a Few Minutes"
+    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    uploadDate: "2026-02-26"
+    duration: 528
 ---
 
 # Instalar SafeKit: alta disponibilidad de Nedap AEOS (nedap.safe) {#install-safekit-for-nedap-aeos-high-availability-nedapsafe}

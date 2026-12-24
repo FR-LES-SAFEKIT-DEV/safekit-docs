@@ -136,6 +136,11 @@
     {{ end }}
     <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $questions | jsonify | safeJS }}</script>
     {{ end }}
+    {{ range .Params.videos }}
+    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ with .duration }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
+    <script type="application/ld+json">{{ $video | jsonify | safeJS }}</script>
+    {{ end }}
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SafeKit">
     <meta property="og:title" content="{{ .Title }}">

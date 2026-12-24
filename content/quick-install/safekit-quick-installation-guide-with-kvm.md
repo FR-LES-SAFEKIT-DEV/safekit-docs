@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+videos:
+  - id: "foo6YKg5Dmw"
+    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
+    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    uploadDate: "2026-02-26"
+    duration: 315
 ---
 
 # Install SafeKit for KVM high availability (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}

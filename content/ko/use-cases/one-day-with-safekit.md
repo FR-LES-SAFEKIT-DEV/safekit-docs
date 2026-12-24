@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "xdzoTWxLBBY"
+    name: "SafeKit과 함께하는 하루 | 핵심 시스템, 언제나 이용 가능"
+    description: "SafeKit과 함께하는 하루: 핵심 시스템, 언제나 이용 가능.파리로 돌아가는 한 여행자. 그의 하루 모든 순간은 결코 멈춰서는 안 되는 핵심 시스템에 의존합니다. 온라인 주문, 자동화 물류, 항공 교통 관제, 무인 지하철, 영상 감시, 출입 통제. 그 모든 시스템 뒤에서 Saf..."
+    uploadDate: "2026-12-22"
+    duration: 54
 ---
 
 # SafeKit과 함께하는 하루 | 언제나 사용 가능한 핵심 시스템 {#one-day-with-safekit-critical-systems-always-available}

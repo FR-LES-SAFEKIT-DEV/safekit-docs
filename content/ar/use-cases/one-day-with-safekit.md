@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "rR701b-42WI"
+    name: "يوم مع SafeKit | أنظمة حيوية، متاحة دائمًا"
+    description: "يوم مع SafeKit: أنظمة حيوية، متاحة دائمًا.مسافر في طريق عودته إلى باريس. دون أن يدري، تعتمد كل لحظة من يومه على أنظمة حيوية لا يمكنها التوقف: الطلبات عبر الإ..."
+    uploadDate: "2026-12-22"
+    duration: 54
 ---
 
 # يوم مع SafeKit | أنظمة حيوية متاحة دائمًا {#one-day-with-safekit-critical-systems-always-available}

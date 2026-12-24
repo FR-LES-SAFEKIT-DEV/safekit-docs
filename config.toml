@@ -164,6 +164,12 @@ disableKinds = ["taxonomy", "term"]
   isPlainText = true
   notAlternative = true
 
+[outputFormats.VideoSitemap]
+  mediaType = "application/xml"
+  baseName = "sitemap-videos"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
   home = ["HTML"]
   section = ["HTML"]

@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "-JSZaBkv6kw"
+    name: "Une journée avec SafeKit | Systèmes critiques, toujours disponibles"
+    description: "Une journée avec SafeKit : des systèmes critiques, toujours disponibles.Un voyageur rentre à Paris. Sans qu'il le sache, chaque étape de sa journée repose su..."
+    uploadDate: "2026-12-21"
+    duration: 54
 ---
 
 # Cas d’usage clients SafeKit {#safekit-customer-use-cases}

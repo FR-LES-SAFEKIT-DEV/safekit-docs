@@ -17,6 +17,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "zME3RnJGCCg"
+    name: "SafeKit Pitch: 100% Software High Availability"
+    description: "Learn how to ensure 24/7 uptime with SafeKit, a 100% software-based high availability solution. In this elevator pitch, Sam demonstrates how to:- Implement a..."
+    uploadDate: "2026-02-26"
+    duration: 30
 ---
 
 # Windows と Linux 向け高可用性ソフトウェア {#high-availability-software-for-windows-and-linux}

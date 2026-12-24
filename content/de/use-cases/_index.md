@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "y02jG5dKNXY"
+    name: "Ein Tag mit SafeKit | Kritische Systeme, immer verfügbar"
+    description: "Ein Tag mit SafeKit: kritische Systeme, immer verfügbar.Ein Reisender ist auf dem Heimweg nach Paris. Ohne dass er es merkt, hängt jeder Moment seines Tages ..."
+    uploadDate: "2026-12-22"
+    duration: 54
 ---
 
 # SafeKit-Anwendungsfälle von Kunden {#safekit-customer-use-cases}

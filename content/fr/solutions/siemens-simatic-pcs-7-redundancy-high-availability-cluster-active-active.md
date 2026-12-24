@@ -18,6 +18,12 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC PCS7"]
+videos:
+  - id: "foo6YKg5Dmw"
+    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
+    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    uploadDate: "2026-02-26"
+    duration: 315
 ---
 
 # Redondance Siemens SIMATIC PCS 7 avec basculement automatique {#siemens-simatic-pcs-7-redundancy-with-automatic-failover}

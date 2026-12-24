@@ -18,6 +18,12 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
+videos:
+  - id: "XSMV_eM-jgk"
+    name: "SafeKit: Deploying High-Availability Farm Clusters"
+    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    uploadDate: "2026-02-26"
+    duration: 304
 ---
 
 # Balanceo de carga y failover integrados para NGINX {#built-in-load-balancing-and-failover-for-nginx}

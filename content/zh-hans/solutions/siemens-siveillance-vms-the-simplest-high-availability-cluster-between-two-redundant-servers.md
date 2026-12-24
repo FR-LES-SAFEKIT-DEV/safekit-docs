@@ -18,6 +18,12 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
+videos:
+  - id: "T_6PsS4f9OQ"
+    name: "SafeKit HA: SQL Cluster in a Few Minutes"
+    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    uploadDate: "2026-02-26"
+    duration: 528
 ---
 
 # Siemens Siveillance VMS 冗余与自动故障转移 {#siemens-siveillance-vms-redundancy-with-automatic-failover}

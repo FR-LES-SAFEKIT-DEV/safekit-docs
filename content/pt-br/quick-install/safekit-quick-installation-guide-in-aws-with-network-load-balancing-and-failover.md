@@ -17,6 +17,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+videos:
+  - id: "XSMV_eM-jgk"
+    name: "SafeKit: Deploying High-Availability Farm Clusters"
+    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    uploadDate: "2026-02-26"
+    duration: 304
 ---
 
 # Instalar SafeKit para balanceamento de carga de AWS (farm.safe) {#install-safekit-for-aws-load-balancing-farmsafe}

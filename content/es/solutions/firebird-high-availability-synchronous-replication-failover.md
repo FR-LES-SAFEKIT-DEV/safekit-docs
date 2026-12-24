@@ -18,6 +18,12 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Firebird"]
+videos:
+  - id: "T_6PsS4f9OQ"
+    name: "SafeKit HA: SQL Cluster in a Few Minutes"
+    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    uploadDate: "2026-02-26"
+    duration: 528
 ---
 
 # Alta disponibilidad de Firebird sin pérdida de datos {#firebird-high-availability-with-zero-data-loss}

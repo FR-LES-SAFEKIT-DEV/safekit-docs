@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "WaczsfQbvws"
+    name: "Een dag met SafeKit | Kritieke systemen, altijd beschikbaar"
+    description: "Van het vliegtuig tot de voordeur: een gewone dag hangt af van tientallen kritieke systemen die nooit mogen uitvallen. Automatische logistiek, luchtverkeersl..."
+    uploadDate: "2026-12-22"
+    duration: 54
 ---
 
 # Gebruiksscenario's van SafeKit-klanten {#safekit-customer-use-cases}
