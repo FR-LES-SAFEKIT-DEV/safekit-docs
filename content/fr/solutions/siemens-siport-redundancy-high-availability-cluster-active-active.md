@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["Siemens SIPORT"]
 videos:
   - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    name: "SafeKit HA : déployer un cluster Hyper-V en 5 minutes"
+    description: "Déployez et gérez un cluster Hyper-V avec réplication en temps réel de machines virtuelles entières et basculement automatique."
     uploadDate: "2026-02-26"
     duration: 315
 ---

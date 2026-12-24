@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
 videos:
   - id: "XSMV_eM-jgk"
-    name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    name: "SafeKit: implementar clusters farm de alta disponibilidade"
+    description: "Como o SafeKit implementa um cluster farm com balanceamento de carga de rede e failover automático."
     uploadDate: "2026-02-26"
     duration: 304
 ---

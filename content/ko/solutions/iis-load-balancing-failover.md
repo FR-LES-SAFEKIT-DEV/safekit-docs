@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 videos:
   - id: "XSMV_eM-jgk"
-    name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    name: "SafeKit: 고가용성 farm 클러스터 배포"
+    description: "SafeKit이 네트워크 로드 밸런싱과 자동 장애 조치를 갖춘 farm 클러스터를 구현하는 방식을 소개합니다."
     uploadDate: "2026-02-26"
     duration: 304
 ---

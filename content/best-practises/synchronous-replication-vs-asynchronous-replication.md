@@ -20,7 +20,7 @@ schemaFaq: [{"question": "Does SafeKit send the full file over the network every
 videos:
   - id: "T_6PsS4f9OQ"
     name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    description: "How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover."
     uploadDate: "2026-02-26"
     duration: 528
 ---

@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["Siemens Desigo CC"]
 videos:
   - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    name: "SafeKit HA: 5분 만에 Hyper-V 클러스터 배포"
+    description: "가상 머신 전체의 실시간 복제와 자동 장애 조치를 갖춘 Hyper-V 클러스터를 배포하고 관리합니다."
     uploadDate: "2026-02-26"
     duration: 315
 ---

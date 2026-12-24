@@ -20,12 +20,12 @@ schemaFaq: [{"question": "Can RPO and RTO be zero?", "answer": "**Yes.** Achievi
 videos:
   - id: "T_6PsS4f9OQ"
     name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    description: "How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover."
     uploadDate: "2026-02-26"
     duration: 528
   - id: "XSMV_eM-jgk"
     name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    description: "How SafeKit implements a farm cluster with network load balancing and automatic failover."
     uploadDate: "2026-02-26"
     duration: 304
 ---

@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["KVM"]
 videos:
   - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    name: "SafeKit HA: نشر مجموعة Hyper-V في 5 دقائق"
+    description: "انشر مجموعة Hyper-V وأدرها مع النسخ المتماثل في الوقت الفعلي للأجهزة الافتراضية كاملةً والتحويل التلقائي عند الفشل."
     uploadDate: "2026-02-26"
     duration: 315
 ---

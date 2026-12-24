@@ -20,7 +20,7 @@ schemaFaq: [{"question": "What is a virtual IP and how is it different from a ph
 videos:
   - id: "XSMV_eM-jgk"
     name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    description: "How SafeKit implements a farm cluster with network load balancing and automatic failover."
     uploadDate: "2026-02-26"
     duration: 304
 ---

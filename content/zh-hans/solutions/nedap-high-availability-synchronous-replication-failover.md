@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
 videos:
   - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    name: "SafeKit HA：几分钟搭建 SQL 集群"
+    description: "介绍 SafeKit mirror 集群如何与 Microsoft SQL Server 配合工作：实时复制和自动故障转移。"
     uploadDate: "2026-02-26"
     duration: 528
 ---

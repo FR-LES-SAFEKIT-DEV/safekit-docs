@@ -19,8 +19,8 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    name: "SafeKit HA: implementar um cluster Hyper-V em 5 minutos"
+    description: "Implemente e faça a gestão de um cluster Hyper-V com replicação em tempo real de máquinas virtuais inteiras e failover automático."
     uploadDate: "2026-02-26"
     duration: 315
 ---

@@ -19,8 +19,8 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "XSMV_eM-jgk"
-    name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "In this demonstration, we will show how SafeKit implements a farm cluster with network load balancing and automatic failover.0:00 Deploy and manage a farm cl..."
+    name: "SafeKit：高可用性 farm クラスターの展開"
+    description: "SafeKit がネットワーク負荷分散と自動フェイルオーバーを備えた farm クラスターをどのように実現するかを紹介します。"
     uploadDate: "2026-02-26"
     duration: 304
 ---

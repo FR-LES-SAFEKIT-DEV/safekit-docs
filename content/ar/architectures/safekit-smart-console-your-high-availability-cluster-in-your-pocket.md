@@ -19,13 +19,13 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "SafeKit Web App for Cluster Management"
-    description: "In this video, we dive into the powerful capabilities of the SafeKit web application—a robust solution for managing high-availability clusters with real-time..."
+    name: "تطبيق SafeKit على الويب لإدارة المجموعات"
+    description: "تطبيق SafeKit على الويب لإدارة مجموعات التوافر العالي مع مراقبة في الوقت الفعلي، من المتصفح أو من الهاتف الذكي."
     uploadDate: "2025-08-20"
     duration: 41
   - id: "arSUU45_AJs"
-    name: "Email Notifications on Failover with SafeKit"
-    description: "Watch how SafeKit ensures high availability with automatic failover and instant email notifications. In this demo, a primary server fails, triggering a seaml..."
+    name: "إشعارات البريد الإلكتروني عند التحويل عند الفشل مع SafeKit"
+    description: "عند تعطل الخادم الأساسي، يُطلق SafeKit تحويلاً تلقائياً عند الفشل ويرسل إشعارات فورية عبر البريد الإلكتروني."
     uploadDate: "2025-08-19"
     duration: 56
 ---

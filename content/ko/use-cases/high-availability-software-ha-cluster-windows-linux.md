@@ -19,8 +19,8 @@ twitterCard: "summary_large_image"
 schemaType: "Article"
 videos:
   - id: "zME3RnJGCCg"
-    name: "SafeKit Pitch: 100% Software High Availability"
-    description: "Learn how to ensure 24/7 uptime with SafeKit, a 100% software-based high availability solution. In this elevator pitch, Sam demonstrates how to:- Implement a..."
+    name: "SafeKit 피치: 100% 소프트웨어 고가용성"
+    description: "연중무휴 가동을 보장하는 100% 소프트웨어 기반 고가용성 솔루션 SafeKit을 짧게 소개합니다."
     uploadDate: "2026-02-26"
     duration: 30
 ---

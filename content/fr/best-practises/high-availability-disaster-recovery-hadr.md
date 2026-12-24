@@ -19,8 +19,8 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "g5zcTjiY7T4"
-    name: "How to Implement High Availability and Disaster Recovery (HADR) with SafeKit"
-    description: "Learn how to combine High Availability (HA) and Disaster Recovery (DR) into a single HADR strategy using SafeKit.In this video, we break down the technical a..."
+    name: "Comment mettre en œuvre la haute disponibilité et la reprise après sinistre (HADR) avec SafeKit"
+    description: "Comment combiner haute disponibilité (HA) et reprise après sinistre (DR) dans une stratégie HADR unique avec SafeKit."
     uploadDate: "2026-03-03"
     duration: 460
 ---

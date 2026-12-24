@@ -20,8 +20,8 @@ schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 videos:
   - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    name: "SafeKit HA: SQL-Cluster in wenigen Minuten"
+    description: "So funktioniert der SafeKit-Mirror-Cluster mit Microsoft SQL Server: Echtzeit-Replikation und automatischer Failover."
     uploadDate: "2026-02-26"
     duration: 528
 ---

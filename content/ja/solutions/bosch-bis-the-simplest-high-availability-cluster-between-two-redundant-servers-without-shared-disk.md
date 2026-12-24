@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["Bosch BIS"]
 videos:
   - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "SafeKit demonstration. Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.0:00 Deploy and manag..."
+    name: "SafeKit HA：5 分で Hyper-V クラスターを展開"
+    description: "仮想マシン全体のリアルタイムレプリケーションと自動フェイルオーバーを備えた Hyper-V クラスターを展開し、管理します。"
     uploadDate: "2026-02-26"
     duration: 315
 ---

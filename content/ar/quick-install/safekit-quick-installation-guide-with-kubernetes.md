@@ -19,8 +19,8 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    name: "SafeKit HA: مجموعة SQL في دقائق"
+    description: "كيف تعمل مجموعة mirror في SafeKit مع Microsoft SQL Server: النسخ المتماثل في الوقت الفعلي والتحويل التلقائي عند الفشل."
     uploadDate: "2026-02-26"
     duration: 528
 ---

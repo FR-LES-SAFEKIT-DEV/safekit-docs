@@ -20,8 +20,8 @@ schemaType: "TechArticle"
 schemaApplications: ["Oracle"]
 videos:
   - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "In this demonstration, we will show how SafeKit's mirror cluster works using the example of Microsoft SQL Server. The product's real-time replication and aut..."
+    name: "SafeKit HA: een SQL-cluster in enkele minuten"
+    description: "Hoe het SafeKit mirror-cluster werkt met Microsoft SQL Server: realtime replicatie en automatische failover."
     uploadDate: "2026-02-26"
     duration: 528
 ---
