@@ -186,7 +186,8 @@
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
     {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
     {{ $contact := dict "@type" "ContactPoint" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
-    {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "url" "https://eviden.com/" "logo" $logo "contactPoint" $contact }}
+    {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit" }}
+    {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "url" "https://eviden.com/" "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
     <script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
     {{ end }}
     {{ if and (not .IsHome) (ne .Layout "userguide") }}
