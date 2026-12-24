@@ -169,11 +169,15 @@
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
     {{ if or .IsHome $isProductPage .Params.schemaTrial }}
-    {{ $publisher := dict "@type" "Organization" "name" "Eviden" }}
-    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "publisher" $publisher }}
+    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "publisher" (dict "@id" $organizationID) }}
+    {{ with $.Site.Home }}
+    {{ $software = merge $software (dict "url" (.Params.canonical | default (replace .Permalink $.Site.BaseURL $realBase))) }}
+    {{ with .Params.description }}{{ $software = merge $software (dict "description" .) }}{{ end }}
+    {{ end }}
+    {{ with .Site.Params.socialImage }}{{ $software = merge $software (dict "image" (replace (absURL .) $.Site.BaseURL $realBase)) }}{{ end }}
     {{ if .Params.schemaTrial }}
     {{ $software = merge $software (dict "downloadUrl" .Params.schemaDownloads "offers" (dict "@type" "Offer" "name" .Title "price" 0 "url" $pageURL)) }}
-    {{ else if $isProductPage }}
+    {{ else if or $isProductPage .IsHome }}
     {{ with .Site.GetPage "/resources/safekit-free-trial" }}
     {{ $trialURL := .Params.canonical | default (replace .Permalink .Site.BaseURL $realBase) }}
     {{ $software = merge $software (dict "offers" (dict "@type" "Offer" "name" .Title "price" 0 "url" $trialURL)) }}
@@ -182,10 +186,10 @@
     <script type="application/ld+json">{{ $software | jsonify | safeJS }}</script>
     {{ end }}
     {{ if and .IsHome (eq .Lang "en") }}
-    {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "url" $pageURL "publisher" (dict "@id" $organizationID) }}
+    {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "alternateName" "Eviden SafeKit" "inLanguage" "en" "url" $pageURL "publisher" (dict "@id" $organizationID) }}
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
     {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
-    {{ $contact := dict "@type" "ContactPoint" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
+    {{ $contact := dict "@type" "ContactPoint" "contactType" "customer support" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
     {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit" }}
     {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "url" "https://eviden.com/" "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
     <script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
