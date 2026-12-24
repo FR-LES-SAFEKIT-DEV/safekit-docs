@@ -165,7 +165,7 @@ SafeKit ウェブコンソールは、ネイティブブラウザの機能を活
 
 ### SafeKit ビデオ：スマートフォンでのコンソール操作 (0:42) {#demo-console}
 
-  * 🎬 [クラスター管理用スマートフォンコンソール](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [クラスター管理用スマートフォンコンソール](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### SafeKit で自動メールアラートを設定するにはどうすればよいですか？ {#how-can-i-set-up-automated-email-alerts-in-safekit}

@@ -165,7 +165,7 @@ SafeKit Web 控制台利用原生浏览器功能，在模块状态发生变化�
 
 ### SafeKit 视频：智能手机上的控制台 (0:42) {#demo-console}
 
-  * 🎬 [用于集群管理的智能手机控制台](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [用于集群管理的智能手机控制台](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### 如何在 SafeKit 中设置自动电子邮件警报？ {#how-can-i-set-up-automated-email-alerts-in-safekit}

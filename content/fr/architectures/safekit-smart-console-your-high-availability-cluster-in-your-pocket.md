@@ -165,7 +165,7 @@ Ce mécanisme alerte immédiatement les utilisateurs en cas d’événements cri
 
 ### Vidéo SafeKit : Console sur smartphone (0:42) {#demo-console}
 
-  * 🎬 [Console sur smartphone pour la gestion du cluster](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [Console sur smartphone pour la gestion du cluster](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### Comment configurer des alertes e-mail automatiques dans SafeKit ? {#how-can-i-set-up-automated-email-alerts-in-safekit}

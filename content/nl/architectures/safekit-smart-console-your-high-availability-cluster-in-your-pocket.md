@@ -165,7 +165,7 @@ Dit mechanisme waarschuwt gebruikers onmiddellijk voor kritieke gebeurtenissen, 
 
 ### SafeKit-video: Console op smartphone (0:42) {#demo-console}
 
-  * 🎬 [Smartphoneconsole voor clusterbeheer](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [Smartphoneconsole voor clusterbeheer](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### Hoe kan ik geautomatiseerde e-mailwaarschuwingen instellen in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}

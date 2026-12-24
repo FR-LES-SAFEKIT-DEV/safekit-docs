@@ -165,7 +165,7 @@ Dieser Mechanismus benachrichtigt Benutzer sofort über kritische Ereignisse, wo
 
 ### SafeKit-Video: Konsole auf dem Smartphone (0:42) {#demo-console}
 
-  * 🎬 [Smartphone-Konsole zur Clusterverwaltung](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [Smartphone-Konsole zur Clusterverwaltung](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### Wie kann ich in SafeKit automatisierte E-Mail-Benachrichtigungen einrichten? {#how-can-i-set-up-automated-email-alerts-in-safekit}

@@ -16,4 +16,7 @@
   <sitemap>
     <loc>{{ $realBase }}sitemap-images.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>{{ $realBase }}sitemap-videos.xml</loc>
+  </sitemap>
 </sitemapindex>

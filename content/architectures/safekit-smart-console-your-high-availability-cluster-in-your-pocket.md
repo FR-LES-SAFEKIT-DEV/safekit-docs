@@ -164,7 +164,7 @@ This mechanism alerts users immediately about critical events, enhancing prompt 
 
 ### SafeKit Video: Console on Smartphone (0:42) {#demo-console}
 
-  * 🎬 [Console on Smartphone for Cluster Management](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [Console on Smartphone for Cluster Management](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 ### How can I set up automated email alerts in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
 

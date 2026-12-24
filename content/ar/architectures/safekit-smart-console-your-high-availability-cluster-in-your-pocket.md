@@ -165,7 +165,7 @@ SafeKit Smart Console: اضبط مجموعات التوفر العالي ورا�
 
 ### فيديو SafeKit: وحدة التحكم على الهاتف الذكي (0:42) {#demo-console}
 
-  * 🎬 [وحدة التحكم على الهاتف الذكي لإدارة العنقود](https://www.youtube.com/watch?v=W_qaeZmEozAs&t=0s) (0:42)
+  * 🎬 [وحدة التحكم على الهاتف الذكي لإدارة العنقود](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
 
 
 ### كيف يمكنني إعداد تنبيهات البريد الإلكتروني التلقائية في SafeKit؟ {#how-can-i-set-up-automated-email-alerts-in-safekit}
