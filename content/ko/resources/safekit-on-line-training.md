@@ -85,27 +85,27 @@ SafeKit 온라인 교육은 고가용성 및 애플리케이션 클러스터링�
 
 ### 시연 {#demonstrations}
 
-Hyper-V 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+Hyper-V 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [Hyper-V 노드 2개와 가상 머신 2대](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [클러스터 및 두 개의 hyperv.safe 모듈 구성](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [가상 머신 복제, 마이그레이션, 충돌 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [Hyper-V 노드 2개와 가상 머신 2대](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [클러스터 및 두 개의 hyperv.safe 모듈 구성](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [가상 머신 복제, 마이그레이션, 충돌 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [SQL Server가 설치된 노드 2개](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [SQL 복제, 마이그레이션, 장애 조치 시작 및 테스트](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [SQL Server가 설치된 노드 2개](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [SQL 복제, 마이그레이션, 장애 조치 시작 및 테스트](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-<span class="notranslate farm-term" translate="no">Farm</span> 클러스터 시연: 🎬 [비디오](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+<span class="notranslate farm-term" translate="no">Farm</span> 클러스터 시연: 🎬 [비디오](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [Apache를 사용하는 2개 노드](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [클러스터 및 farm.safe 모듈 구성](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [네트워크 로드 밸런싱 및 장애 발생 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [Apache를 사용하는 2개 노드](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [클러스터 및 farm.safe 모듈 구성](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [네트워크 로드 밸런싱 및 장애 발생 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 

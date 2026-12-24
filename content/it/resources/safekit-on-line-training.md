@@ -85,27 +85,27 @@ Si noti che questa non è la <a href="https://training.my.evidian.com/mod/page/v
 
 ### Manifestazioni {#demonstrations}
 
-Dimostrazione di un cluster Hyper-V: 🎬 [video](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+Dimostrazione di un cluster Hyper-V: 🎬 [video](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [2 nodi Hyper-V e 2 macchine virtuali](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [Configurare il cluster e due moduli hyperv.safe](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [Avvia e testa la replica, la migrazione e il failover delle macchine virtuali in caso di arresto anomalo](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [2 nodi Hyper-V e 2 macchine virtuali](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [Configurare il cluster e due moduli hyperv.safe](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [Avvia e testa la replica, la migrazione e il failover delle macchine virtuali in caso di arresto anomalo](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-Dimostrazione di un cluster SQL Server: 🎬 [video](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+Dimostrazione di un cluster SQL Server: 🎬 [video](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [2 nodi con SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [Configurare il cluster e il modulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [Avvia e testa la replica SQL, la migrazione e il failover in caso di arresto anomalo](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [2 nodi con SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [Configurare il cluster e il modulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [Avvia e testa la replica SQL, la migrazione e il failover in caso di arresto anomalo](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-Dimostrazione di un gruppo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [video](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+Dimostrazione di un gruppo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [video](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [2 nodi con Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [Configurare il cluster e il modulo farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [Avvia e testa il bilanciamento del carico di rete, failover in caso di arresto anomalo](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [2 nodi con Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [Configurare il cluster e il modulo farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [Avvia e testa il bilanciamento del carico di rete, failover in caso di arresto anomalo](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 

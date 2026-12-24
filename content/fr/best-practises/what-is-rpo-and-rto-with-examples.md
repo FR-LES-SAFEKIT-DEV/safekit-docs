@@ -232,28 +232,28 @@ Cluster <span class="notranslate farm-term" translate="no">farm</span> | Équili
   
 ## Haute disponibilité en action : démonstrations en temps réel de la perte de données nulle et des temps d’arrêt quasi nuls {#safekit-rpo-rto-video-demos}
 
-### Vidéo : Atteindre un RPO nul et un RTO faible dans un cluster mirror SafeKit (8:47) {#demo-mirror-cluster-rpo-rto}
+### Vidéo : Atteindre un RPO nul et un RTO faible dans un cluster mirror SafeKit (8:48) {#demo-mirror-cluster-rpo-rto}
 
 Découvrez comment SafeKit gère une défaillance critique. Cette vidéo montre **la réplication synchrone** garantissant qu’aucune donnée n’est perdue (RPO 0) dans une base de données SQL et le **redémarrage automatique** des services sur le nœud secondaire (RTO faible).
 
 
 #### Chapitres {#chapters}
 
-  1. 🎬 [2 nœuds avec SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configurer le cluster et le module mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Démarrer et tester la réplication, la migration et le basculement SQL en cas de panne](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nœuds avec SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Configurer le cluster et le module mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [Démarrer et tester la réplication, la migration et le basculement SQL en cas de panne](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Essai gratuit ici](</fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Vidéo : Atteindre un RTO proche de zéro dans un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:03) {#demo-farm-cluster-rpo-rto}
+### Vidéo : Atteindre un RTO proche de zéro dans un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:04) {#demo-farm-cluster-rpo-rto}
 
 Découvrez comment SafeKit gère une <span class="notranslate farm-term" translate="no">farm</span> web fonctionnant Apache pour assurer à la fois la mise à l’échelle des performances et le basculement instantané en cas de panne.
 
 #### Chapitres {#chapters-1}
 
-  1. 🎬 [2 nœuds avec Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Configurer le cluster et le module farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Démarrer et tester l’équilibrage de charge réseau, le basculement en cas de panne](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 nœuds avec Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Configurer le cluster et le module farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Démarrer et tester l’équilibrage de charge réseau, le basculement en cas de panne](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Essai gratuit ici](</fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

@@ -232,28 +232,28 @@ Clúster <span class="notranslate farm-term" translate="no">farm</span> | Balanc
   
 ## Alta disponibilidad en acción: demostraciones en tiempo real de cero pérdida de datos y tiempo de inactividad casi nulo {#safekit-rpo-rto-video-demos}
 
-### Vídeo: Cómo lograr un RPO de cero y un RTO bajo en un clúster mirror SafeKit (8:47) {#demo-mirror-cluster-rpo-rto}
+### Vídeo: Cómo lograr un RPO de cero y un RTO bajo en un clúster mirror SafeKit (8:48) {#demo-mirror-cluster-rpo-rto}
 
 Vea cómo SafeKit gestiona un fallo crítico. Este vídeo demuestra **la replicación síncrona** que garantiza que no se pierdan datos (RPO 0) en una base de datos SQL y el **reinicio automático** de los servicios en el nodo secundario (RTO bajo).
 
 
 #### Capítulos {#chapters}
 
-  1. 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configura el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Iniciar y probar la replicación, migración y conmutación por error de SQL en caso de fallo](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Configura el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [Iniciar y probar la replicación, migración y conmutación por error de SQL en caso de fallo](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Prueba gratuita aquí](</es/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Vídeo: Cómo lograr un RTO cercano a cero en un clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:03) {#demo-farm-cluster-rpo-rto}
+### Vídeo: Cómo lograr un RTO cercano a cero en un clúster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:04) {#demo-farm-cluster-rpo-rto}
 
 Vea cómo SafeKit gestiona una <span class="notranslate farm-term" translate="no">farm</span> web con Apache para proporcionar escalabilidad de rendimiento y conmutación por error instantánea.
 
 #### Capítulos {#chapters-1}
 
-  1. 🎬 [2 nodos con Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Configura el clúster y el módulo farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Iniciar y probar el equilibrio de carga de la red, conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 nodos con Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Configura el clúster y el módulo farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Iniciar y probar el equilibrio de carga de la red, conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Prueba gratuita aquí](</es/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

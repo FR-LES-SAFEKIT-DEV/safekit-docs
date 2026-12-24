@@ -177,15 +177,15 @@ SafeKit クラスターには、スプリットブレインチェッカーが含
 
 ## ビデオガイド：SafeKit mirror HA クラスターの構成 {#videoguide-safekit-mirror-cluster}
 
-### SafeKit ビデオ：アプリケーションレベルのクラスタリング（8:47） {#demo-mirror-ha-cluster}
+### SafeKit ビデオ：アプリケーションレベルのクラスタリング（8:48） {#demo-mirror-ha-cluster}
 
 このビデオでは Microsoft SQL Server を例に SafeKit の高可用性を紹介していますが、SafeKit が K3s を保護するしくみの概要としても役立ちます。SafeKit は、どのデータベースや重要なアプリケーションでも同じように動作します。
 
 ### ビデオのハイライト {#video-highlights}
 
-  1. 🎬 [SQL Server を実行する 2 つのノード](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [クラスターと mirror.safe モジュールの構成](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL のレプリケーション、移行、クラッシュ時のフェイルオーバーの開始とテスト](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [SQL Server を実行する 2 つのノード](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [クラスターと mirror.safe モジュールの構成](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL のレプリケーション、移行、クラッシュ時のフェイルオーバーの開始とテスト](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 ## FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？ {#safekit-mirror-k3s-cluster}
 

@@ -85,27 +85,27 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
 
 ### Demonstraties {#demonstrations}
 
-Demonstratie van een Hyper-V-cluster: 🎬 [video](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+Demonstratie van een Hyper-V-cluster: 🎬 [video](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [2 Hyper-V-nodes en 2 virtuele machines](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [Configureer het cluster en twee hyperv.safe modules](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [Start en test VM-replicatie, -migratie en failover bij een crash](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [2 Hyper-V-nodes en 2 virtuele machines](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [Configureer het cluster en twee hyperv.safe modules](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [Start en test VM-replicatie, -migratie en failover bij een crash](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-SQL Server-clusterdemonstratie: 🎬 [video](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+SQL Server-clusterdemonstratie: 🎬 [video](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [2 knooppunten met SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [Configureer het cluster en de mirror.safe -module](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [Start en test SQL-replicatie, -migratie en failover bij een crash](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [2 knooppunten met SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [Configureer het cluster en de mirror.safe -module](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [Start en test SQL-replicatie, -migratie en failover bij een crash](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-Demonstratie van <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [video](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+Demonstratie van <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [video](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [2 knooppunten met Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [Configureer het cluster en de farm.safe -module](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [Start en test netwerkbelastingverdeling, failover bij crash](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [2 knooppunten met Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [Configureer het cluster en de farm.safe -module](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [Start en test netwerkbelastingverdeling, failover bij crash](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 

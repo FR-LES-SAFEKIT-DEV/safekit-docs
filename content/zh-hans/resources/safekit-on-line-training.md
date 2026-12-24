@@ -85,27 +85,27 @@ SafeKit 在线培训是一个自定进度、内容全面的学习资源，旨在
 
 ### 示威游行 {#demonstrations}
 
-Hyper-V 集群演示：🎬[视频](<https://www.youtube.com/watch?v=H18s_-_CpmU>)(5:15)
+Hyper-V 集群演示：🎬[视频](<https://www.youtube.com/watch?v=foo6YKg5Dmw>)(5:15)
 
-  * 🎬 [2 个 Hyper-V 节点和 2 台虚拟机](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>)(0:49)
-  * 🎬[配置集群和两个hyperv.safe模块](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>)(1:59)
-  * 🎬[启动并测试虚拟机复制、迁移和崩溃时故障转移](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>)（2:26）
+  * 🎬 [2 个 Hyper-V 节点和 2 台虚拟机](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>)(0:49)
+  * 🎬[配置集群和两个hyperv.safe模块](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>)(1:59)
+  * 🎬[启动并测试虚拟机复制、迁移和崩溃时故障转移](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>)（2:26）
   * （ [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) ）
 
 
-SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=mGwEguDnnH0>)(8:47)
+SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>)(8:48)
 
-  * 🎬 [2 个节点，SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬[配置集群和mirror.safe模块](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>)(3:58)
-  * 🎬[启动并测试 SQL 复制、迁移和崩溃时故障转移](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>)(4:17)
+  * 🎬 [2 个节点，SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬[配置集群和mirror.safe模块](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>)(3:58)
+  * 🎬[启动并测试 SQL 复制、迁移和崩溃时故障转移](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>)(4:17)
   * （ [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) ）
 
 
-<span class="notranslate farm-term" translate="no">Farm</span>集群演示：🎬[视频](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>)(5:03)
+<span class="notranslate farm-term" translate="no">Farm</span>集群演示：🎬[视频](<https://www.youtube.com/watch?v=XSMV_eM-jgk>)(5:04)
 
-  * 🎬 [2 个 Apache 节点](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>)(0:13)
-  * 🎬[配置集群和farm.safe模块](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>)(2:20)
-  * 🎬[启动并测试网络负载均衡、崩溃时故障转移](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>)(2:30)
+  * 🎬 [2 个 Apache 节点](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>)(0:12)
+  * 🎬[配置集群和farm.safe模块](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>)(2:21)
+  * 🎬[启动并测试网络负载均衡、崩溃时故障转移](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>)(2:31)
   * （ [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) ）
 
 

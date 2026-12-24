@@ -177,15 +177,15 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 ## دليل الفيديو: إعداد مجموعة mirror HA من SafeKit {#videoguide-safekit-mirror-cluster}
 
-### فيديو SafeKit: التجميع على مستوى التطبيق (8:47) {#demo-mirror-ha-cluster}
+### فيديو SafeKit: التجميع على مستوى التطبيق (8:48) {#demo-mirror-ha-cluster}
 
 يعرض هذا الفيديو التوافر العالي من SafeKit لـ Microsoft SQL Server، لكنه يقدم أيضًا نظرة عامة جيدة على كيفية حماية SafeKit لـ K3s. يعمل SafeKit بالطريقة نفسها مع أي قاعدة بيانات أو تطبيق حرج.
 
 ### أبرز ما في الفيديو {#video-highlights}
 
-  1. 🎬 [عقدتان مع SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [إعداد المجموعة والوحدة mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [بدء نسخ SQL واختباره، والترحيل، وتجاوز الفشل عند التعطل](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [عقدتان مع SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [إعداد المجموعة والوحدة mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [بدء نسخ SQL واختباره، والترحيل، وتجاوز الفشل عند التعطل](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 ## الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟ {#safekit-mirror-k3s-cluster}
 

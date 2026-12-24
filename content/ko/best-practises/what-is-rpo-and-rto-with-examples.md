@@ -232,28 +232,28 @@ Mirror 클러스터 | 실시간 복제 | 약 1분 (하트비트 + 재시작) | 0
   
 ## 실무에 적용된 고가용성: 데이터 손실 제로 및 다운타임 거의 없는 실시간 데모 {#safekit-rpo-rto-video-demos}
 
-### 동영상: SafeKit mirror 클러스터에서 RPO 0 및 낮은 RTO를 달성 (8:47) {#demo-mirror-cluster-rpo-rto}
+### 동영상: SafeKit mirror 클러스터에서 RPO 0 및 낮은 RTO를 달성 (8:48) {#demo-mirror-cluster-rpo-rto}
 
 SafeKit은 치명적인 장애를 어떻게 처리하는지 확인해 보세요. 이 비디오는 SQL 데이터베이스에서 데이터 손실이 없도록 보장하는 **동기 복제** (RPO 0)와 보조 노드에서 서비스의 **자동 재시작** (낮은 RTO)을 보여줍니다.
 
 
 #### 챕터 {#chapters}
 
-  1. 🎬 [SQL Server가 있는 2개의 노드](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL 복제, 마이그레이션, 충돌 시 장애 조치 시작 및 테스트](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [SQL Server가 있는 2개의 노드](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL 복제, 마이그레이션, 충돌 시 장애 조치 시작 및 테스트](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [여기서 무료 체험](</ko/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### 동영상: SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터에서 거의 제로에 가까운 RTO를 달성 (5:03) {#demo-farm-cluster-rpo-rto}
+### 동영상: SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터에서 거의 제로에 가까운 RTO를 달성 (5:04) {#demo-farm-cluster-rpo-rto}
 
 SafeKit이 Apache를 실행하는 웹 <span class="notranslate farm-term" translate="no">farm</span>을 관리하여 성능 확장과 즉각적인 장애 조치를 모두 제공하는 방법을 확인해 보세요.
 
 #### 챕터 {#chapters-1}
 
-  1. 🎬 [Apache가 설치된 노드 2개](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [클러스터 및 farm.safe 모듈 구성](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [네트워크 부하 분산 시작 및 테스트, 충돌 시 장애 조치](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [Apache가 설치된 노드 2개](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [클러스터 및 farm.safe 모듈 구성](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [네트워크 부하 분산 시작 및 테스트, 충돌 시 장애 조치](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [여기서 무료 체험](</ko/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

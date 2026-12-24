@@ -232,28 +232,28 @@ Mirror 集群 | 实时复制 | 约 1 分钟（心跳+重启） | 0（无数据�
   
 ## 高可用性实践：零数据丢失和近乎零停机的实时演示 {#safekit-rpo-rto-video-demos}
 
-### 视频：在 SafeKit mirror 集群中实现零 RPO 和低 RTO (8:47) {#demo-mirror-cluster-rpo-rto}
+### 视频：在 SafeKit mirror 集群中实现零 RPO 和低 RTO (8:48) {#demo-mirror-cluster-rpo-rto}
 
 了解 SafeKit 如何处理严重故障。此视频演示了**同步复制**，确保 SQL 数据库中没有数据丢失（RPO 0），以及辅助节点上服务的**自动重启**（低 RTO）。
 
 
 #### 章节 {#chapters}
 
-  1. 🎬 [2 个带有 SQL Server 节点](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [配置集群和 mirror.safe 模块](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [启动和测试 SQL 复制、迁移、崩溃时故障转移](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 个带有 SQL Server 节点](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [配置集群和 mirror.safe 模块](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [启动和测试 SQL 复制、迁移、崩溃时故障转移](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [在此免费试用](</zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### 视频：在 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群中实现近乎零的 RTO (5:03) {#demo-farm-cluster-rpo-rto}
+### 视频：在 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群中实现近乎零的 RTO (5:04) {#demo-farm-cluster-rpo-rto}
 
 观看 SafeKit 如何管理运行 Apache 的 Web <span class="notranslate farm-term" translate="no">farm</span>，以提供性能扩展和即时故障转移。
 
 #### 章节 {#chapters-1}
 
-  1. 🎬 [2 个节点与 Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [配置集群和 farm.safe 模块](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [启动并测试网络负载均衡，崩溃时故障转移](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 个节点与 Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [配置集群和 farm.safe 模块](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [启动并测试网络负载均衡，崩溃时故障转移](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [在此免费试用](</zh-hans/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

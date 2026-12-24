@@ -177,15 +177,15 @@ Beheer | Eenvoudig: één webconsole, geen Kubernetes-expert nodig. | Gespeciali
 
 ## Videogids: een SafeKit mirror HA-cluster configureren {#videoguide-safekit-mirror-cluster}
 
-### SafeKit-video: clustering op applicatieniveau (8:47) {#demo-mirror-ha-cluster}
+### SafeKit-video: clustering op applicatieniveau (8:48) {#demo-mirror-ha-cluster}
 
 Deze video toont SafeKit-hoge beschikbaarheid voor Microsoft SQL Server, maar geeft ook een goed overzicht van hoe SafeKit K3s beschermt. SafeKit werkt op dezelfde manier voor elke database of kritieke applicatie.
 
 ### Hoogtepunten van de video {#video-highlights}
 
-  1. 🎬 [2 nodes met SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Het cluster en de mirror.safe-module configureren](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL-replicatie, migratie en failover bij een crash starten en testen](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nodes met SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Het cluster en de mirror.safe-module configureren](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL-replicatie, migratie en failover bij een crash starten en testen](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 ## FAQ: hoe implementeert SafeKit een Kubernetes K3s-cluster voor hoge beschikbaarheid? {#safekit-mirror-k3s-cluster}
 

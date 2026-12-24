@@ -232,28 +232,28 @@ Mirror-cluster | Realtime replicatie | ~1 min (heartbeat + herstart) | 0 (geen g
   
 ## Hoge beschikbaarheid in de praktijk: realtime demo's van nul gegevensverlies en bijna nul downtime {#safekit-rpo-rto-video-demos}
 
-### Video: Een RPO van nul en een lage RTO bereiken in een SafeKit mirror-cluster (8:47) {#demo-mirror-cluster-rpo-rto}
+### Video: Een RPO van nul en een lage RTO bereiken in een SafeKit mirror-cluster (8:48) {#demo-mirror-cluster-rpo-rto}
 
 Bekijk hoe SafeKit omgaat met een kritieke storing. Deze video toont **synchrone replicatie**, waardoor er geen gegevens verloren gaan (RPO 0) in een SQL-database, en de **automatische herstart** van services op de secundaire node (lage RTO).
 
 
 #### Hoofdstukken {#chapters}
 
-  1. 🎬 [2 nodes met SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configureer het cluster en de mirror.safe-module](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL-replicatie, -migratie en -failover bij een crash starten en testen](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nodes met SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Configureer het cluster en de mirror.safe-module](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL-replicatie, -migratie en -failover bij een crash starten en testen](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Gratis proefversie hier](</nl/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Video: Een bijna-nul RTO bereiken in een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster (5:03) {#demo-farm-cluster-rpo-rto}
+### Video: Een bijna-nul RTO bereiken in een SafeKit <span class="notranslate farm-term" translate="no">farm</span>-cluster (5:04) {#demo-farm-cluster-rpo-rto}
 
 Bekijk hoe SafeKit een <span class="notranslate farm-term" translate="no">farm</span> met Apache beheert om zowel prestaties te schalen als een onmiddellijke failover te bieden.
 
 #### Hoofdstukken {#chapters-1}
 
-  1. 🎬 [2 nodes met Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Configureer het cluster en de farm.safe-module](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Netwerktaakverdeling en failover bij een crash starten en testen](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 nodes met Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Configureer het cluster en de farm.safe-module](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Netwerktaakverdeling en failover bij een crash starten en testen](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Gratis proefversie hier](</nl/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

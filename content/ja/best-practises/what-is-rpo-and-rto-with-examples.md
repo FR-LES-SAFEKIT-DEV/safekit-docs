@@ -232,28 +232,28 @@ Mirror クラスター | リアルタイムレプリケーション | 約 1 分�
   
 ## 高可用性の実演：データ損失ゼロとダウンタイムほぼゼロのリアルタイムデモ {#safekit-rpo-rto-video-demos}
 
-### ビデオ：SafeKit mirror クラスターで RPO ゼロと低い RTO を実現する (8:47) {#demo-mirror-cluster-rpo-rto}
+### ビデオ：SafeKit mirror クラスターで RPO ゼロと低い RTO を実現する (8:48) {#demo-mirror-cluster-rpo-rto}
 
 SafeKit は重大な障害をどのように処理するかをご覧ください。このビデオでは、SQL データベースでデータ損失がないことを保証する**同期レプリケーション**（RPO 0）と、セカンダリノードでのサービスの**自動再起動**（低 RTO）を実演します。
 
 
 #### 章 {#chapters}
 
-  1. 🎬 [SQL Server を使用する 2 つのノード](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [クラスターと mirror.safe モジュールを構成する](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL レプリケーション、移行、クラッシュ時のフェイルオーバーを開始してテストする](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [SQL Server を使用する 2 つのノード](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [クラスターと mirror.safe モジュールを構成する](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL レプリケーション、移行、クラッシュ時のフェイルオーバーを開始してテストする](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [無料トライアルはこちら](</ja/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### ビデオ：SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターでほぼゼロの RTO を実現 (5:03) {#demo-farm-cluster-rpo-rto}
+### ビデオ：SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターでほぼゼロの RTO を実現 (5:04) {#demo-farm-cluster-rpo-rto}
 
 SafeKit が Apache で稼働する Web <span class="notranslate farm-term" translate="no">farm</span> を管理し、パフォーマンスのスケーリングと瞬時のフェイルオーバーの両方を提供する方法をご覧ください。
 
 #### 章 {#chapters-1}
 
-  1. 🎬 [Apache を搭載した 2 つのノード](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [クラスターと farm.safe モジュールを構成する](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [ネットワーク負荷分散開始とテスト、クラッシュ時のフェイルオーバー](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [Apache を搭載した 2 つのノード](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [クラスターと farm.safe モジュールを構成する](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [ネットワーク負荷分散開始とテスト、クラッシュ時のフェイルオーバー](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [無料トライアルはこちら](</ja/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

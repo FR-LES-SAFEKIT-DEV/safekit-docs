@@ -177,15 +177,15 @@ SafeKit 클러스터에는 스플릿 브레인 체커가 포함되어 있어, �
 
 ## 비디오 가이드: SafeKit mirror HA 클러스터 구성 {#videoguide-safekit-mirror-cluster}
 
-### SafeKit 비디오: 애플리케이션 수준 클러스터링(8:47) {#demo-mirror-ha-cluster}
+### SafeKit 비디오: 애플리케이션 수준 클러스터링(8:48) {#demo-mirror-ha-cluster}
 
 이 비디오는 Microsoft SQL Server의 SafeKit 고가용성을 보여 주지만, SafeKit이 K3s를 보호하는 방식에 대한 개요로도 유용합니다. SafeKit은 모든 데이터베이스나 중요한 애플리케이션에서 동일한 방식으로 작동합니다.
 
 ### 비디오 주요 내용 {#video-highlights}
 
-  1. 🎬 [SQL Server를 실행하는 2개 노드](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL 복제, 마이그레이션, 충돌 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [SQL Server를 실행하는 2개 노드](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL 복제, 마이그레이션, 충돌 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 ## FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까? {#safekit-mirror-k3s-cluster}
 

@@ -232,28 +232,28 @@ Mirror-Cluster | Echtzeit-Replikation | ~1 Min. (Heartbeat + Neustart) | 0 (Kein
   
 ## Hochverfügbarkeit in Aktion: Echtzeit-Demos für null Datenverlust und nahezu null Ausfallzeiten {#safekit-rpo-rto-video-demos}
 
-### Video: Erreichen eines RPO von Null und eines niedrigen RTO in einem SafeKit-Mirror-Cluster (8:47) {#demo-mirror-cluster-rpo-rto}
+### Video: Erreichen eines RPO von Null und eines niedrigen RTO in einem SafeKit-Mirror-Cluster (8:48) {#demo-mirror-cluster-rpo-rto}
 
 Sehen Sie, wie SafeKit einen kritischen Fehler behandelt. Dieses Video zeigt **die synchrone Replikation**, die sicherstellt, dass keine Daten in einer SQL-Datenbank verloren gehen (RPO 0), und den **automatischen Neustart** von Diensten auf dem sekundären Knoten (niedriger RTO).
 
 
 #### Kapitel {#chapters}
 
-  1. 🎬 [2 Knoten mit SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Konfigurieren Sie den Cluster und das Modul mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [SQL-Replikation, -Migration und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 Knoten mit SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Konfigurieren Sie den Cluster und das Modul mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [SQL-Replikation, -Migration und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Kostenlose Testversion hier](</de/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Video: Erreichen eines RTO nahe null in einem SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster (5:03) {#demo-farm-cluster-rpo-rto}
+### Video: Erreichen eines RTO nahe null in einem SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster (5:04) {#demo-farm-cluster-rpo-rto}
 
 Sehen Sie, wie SafeKit eine <span class="notranslate farm-term" translate="no">farm</span> mit Apache verwaltet, um sowohl Leistungsskalierung als auch sofortiges Failover zu ermöglichen.
 
 #### Kapitel {#chapters-1}
 
-  1. 🎬 [2 Knoten mit Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Konfigurieren Sie den Cluster und das Modul farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Netzwerk-Lastausgleich und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 Knoten mit Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Konfigurieren Sie den Cluster und das Modul farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Netzwerk-Lastausgleich und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Kostenlose Testversion hier](</de/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

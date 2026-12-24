@@ -85,27 +85,27 @@ Tenga en cuenta que esta no es la <a href="https://training.my.evidian.com/mod/p
 
 ### Manifestaciones {#demonstrations}
 
-Demostración de clúster Hyper-V: 🎬 [vídeo](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+Demostración de clúster Hyper-V: 🎬 [vídeo](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [2 nodos Hyper-V y 2 máquinas virtuales](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [Configurar el clúster y dos módulos hyperv.safe](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [Iniciar y probar la replicación de máquinas virtuales, la migración y la conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [2 nodos Hyper-V y 2 máquinas virtuales](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [Configurar el clúster y dos módulos hyperv.safe](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [Iniciar y probar la replicación de máquinas virtuales, la migración y la conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-Demostración de clúster de SQL Server: 🎬 [vídeo](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+Demostración de clúster de SQL Server: 🎬 [vídeo](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [Configurar el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [Iniciar y probar la replicación SQL, la migración y la conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [Configurar el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [Iniciar y probar la replicación SQL, la migración y la conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-Demostración de un grupo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+Demostración de un grupo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [2 nodos con Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [Configurar el clúster y el módulo farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [Iniciar y probar el balanceo de carga de red, conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [2 nodos con Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [Configurar el clúster y el módulo farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [Iniciar y probar el balanceo de carga de red, conmutación por error en caso de fallo](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 

@@ -177,15 +177,15 @@ SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额
 
 ## 视频指南：配置 SafeKit mirror HA 集群 {#videoguide-safekit-mirror-cluster}
 
-### SafeKit 视频：应用级集群（8:47） {#demo-mirror-ha-cluster}
+### SafeKit 视频：应用级集群（8:48） {#demo-mirror-ha-cluster}
 
 该视频展示的是 SafeKit 为 Microsoft SQL Server 提供的高可用性，但也很好地概述了 SafeKit 如何保护 K3s。SafeKit 对任何数据库或关键应用程序的工作方式都相同。
 
 ### 视频要点 {#video-highlights}
 
-  1. 🎬 [2 个运行 SQL Server 的节点](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [配置集群和 mirror.safe 模块](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [启动并测试 SQL 复制、迁移和崩溃时的故障转移](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 个运行 SQL Server 的节点](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [配置集群和 mirror.safe 模块](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [启动并测试 SQL 复制、迁移和崩溃时的故障转移](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 ## 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？ {#safekit-mirror-k3s-cluster}
 

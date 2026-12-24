@@ -232,28 +232,28 @@ schemaFaq: [{"question": "هل يمكن أن تكون RPO و RTO صفرًا؟", 
   
 ## التوافر العالي قيد التنفيذ: عروض توضيحية في الوقت الفعلي لعدم فقدان البيانات ووقت التعطل شبه المعدوم {#safekit-rpo-rto-video-demos}
 
-### فيديو: تحقيق RPO صفرية وزمن RTO منخفض في مجموعة mirror SafeKit (8:47) {#demo-mirror-cluster-rpo-rto}
+### فيديو: تحقيق RPO صفرية وزمن RTO منخفض في مجموعة mirror SafeKit (8:48) {#demo-mirror-cluster-rpo-rto}
 
 شاهد كيف يتعامل SafeKit مع عطل حرج. يوضح هذا الفيديو **النسخ المتماثل المتزامن** الذي يضمن عدم فقدان أي بيانات (RPO 0) في قاعدة بيانات SQL **وإعادة التشغيل التلقائي** للخدمات على العقدة الثانوية (RTO منخفض).
 
 
 #### الفصول {#chapters}
 
-  1. 🎬 [عقدتان مع SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [إعداد المجموعة ووحدة mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [بدء واختبار النسخ المتماثل لـ SQL، والترحيل، وتجاوز الفشل عند التعطل](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [عقدتان مع SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [إعداد المجموعة ووحدة mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [بدء واختبار النسخ المتماثل لـ SQL، والترحيل، وتجاوز الفشل عند التعطل](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [تجربة مجانية هنا](</ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### فيديو: تحقيق RTO قريب من الصفر في مجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span> (5:03) {#demo-farm-cluster-rpo-rto}
+### فيديو: تحقيق RTO قريب من الصفر في مجموعة SafeKit <span class="notranslate farm-term" translate="no">farm</span> (5:04) {#demo-farm-cluster-rpo-rto}
 
 شاهد كيف يدير SafeKit <span class="notranslate farm-term" translate="no">farm</span> ويب تعمل على Apache لتوفير كل من قابلية التوسع في الأداء والتحويل التلقائي في حالة الفشل.
 
 #### الفصول {#chapters-1}
 
-  1. 🎬 [عقدتان مع Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [إعداد المجموعة ووحدة farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [بدء واختبار موازنة تحميل الشبكة، وتجاوز الأعطال عند الانهيار](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [عقدتان مع Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [إعداد المجموعة ووحدة farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [بدء واختبار موازنة تحميل الشبكة، وتجاوز الأعطال عند الانهيار](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [تجربة مجانية هنا](</ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

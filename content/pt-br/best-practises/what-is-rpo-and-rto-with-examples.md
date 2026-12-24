@@ -232,28 +232,28 @@ Cluster <span class="notranslate farm-term" translate="no">farm</span> | Balance
   
 ## Alta Disponibilidade em Ação: Demonstrações em Tempo Real de Perda de Dados Zero e Tempo de Inatividade Próximo de Zero {#safekit-rpo-rto-video-demos}
 
-### Vídeo: Como atingir um RPO de zero e um RTO baixo em um cluster mirror SafeKit (8:47) {#demo-mirror-cluster-rpo-rto}
+### Vídeo: Como atingir um RPO de zero e um RTO baixo em um cluster mirror SafeKit (8:48) {#demo-mirror-cluster-rpo-rto}
 
 Veja como SafeKit lida com uma falha crítica. Este vídeo demonstra **a replicação síncrona**, garantindo que nenhum dado seja perdido (RPO 0) em um banco de dados SQL e a **reinicialização automática** dos serviços no nó secundário (RTO baixo).
 
 
 #### Capítulos {#chapters}
 
-  1. 🎬 [2 nós com SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configure o cluster e o módulo mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Inicie e teste a replicação, migração e failover do SQL em caso de falha](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nós com SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Configure o cluster e o módulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [Inicie e teste a replicação, migração e failover do SQL em caso de falha](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Teste grátis aqui](</pt-br/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Vídeo: Como atingir um RTO próximo de zero em um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:03) {#demo-farm-cluster-rpo-rto}
+### Vídeo: Como atingir um RTO próximo de zero em um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (5:04) {#demo-farm-cluster-rpo-rto}
 
 Veja como SafeKit gerencia uma <span class="notranslate farm-term" translate="no">farm</span> de servidores rodando Apache para fornecer escalabilidade de desempenho e failover instantâneo.
 
 #### Capítulos {#chapters-1}
 
-  1. 🎬 [2 nós com Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Configure o cluster e o módulo farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Inicie e teste o balanceamento de carga da rede, failover em caso de falha](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 nós com Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Configure o cluster e o módulo farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Inicie e teste o balanceamento de carga da rede, failover em caso de falha](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Teste grátis aqui](</pt-br/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

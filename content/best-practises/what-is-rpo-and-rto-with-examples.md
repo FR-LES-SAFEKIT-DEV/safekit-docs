@@ -231,28 +231,28 @@ Mirror Cluster | Real-time replication | ~1 min (Heartbeat + Restart) | 0 (No Da
   
 ## High Availability in Action: Real-Time Demos of Zero Data Loss and Near-Zero Downtime {#safekit-rpo-rto-video-demos}
 
-### Video: Achieving an RPO of Zero and a Low RTO in a SafeKit Mirror Cluster (8:47) {#demo-mirror-cluster-rpo-rto}
+### Video: Achieving an RPO of Zero and a Low RTO in a SafeKit Mirror Cluster (8:48) {#demo-mirror-cluster-rpo-rto}
 
 See how SafeKit handles a critical failure. This video demonstrates **synchronous replication** ensuring no data is lost (RPO 0) in a SQL database and the **automatic restart** of services on the secondary node (Low RTO).
 
 
 #### Chapters {#chapters}
 
-  1. 🎬 [2 nodes with SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  2. 🎬 [Configure the cluster and the mirror.safe module](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  3. 🎬 [Start and test SQL replication, migration, failover on crash](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  1. 🎬 [2 nodes with SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  2. 🎬 [Configure the cluster and the mirror.safe module](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  3. 🎬 [Start and test SQL replication, migration, failover on crash](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
 
 [Free trial here](</quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/>)
 
-### Video: Achieving a Near-Zero RTO in a SafeKit <span class="notranslate farm-term" translate="no">Farm</span> Cluster (5:03) {#demo-farm-cluster-rpo-rto}
+### Video: Achieving a Near-Zero RTO in a SafeKit <span class="notranslate farm-term" translate="no">Farm</span> Cluster (5:04) {#demo-farm-cluster-rpo-rto}
 
 Watch how SafeKit manages a web <span class="notranslate farm-term" translate="no">farm</span> running Apache to provide both performance scaling and instantaneous failover.
 
 #### Chapters {#chapters-1}
 
-  1. 🎬 [2 nodes with Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  2. 🎬 [Configure the cluster and the farm.safe module](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  3. 🎬 [Start and test network load balancing, failover on crash](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  1. 🎬 [2 nodes with Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  2. 🎬 [Configure the cluster and the farm.safe module](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  3. 🎬 [Start and test network load balancing, failover on crash](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
 
 [Free trial here](</quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/>)
 

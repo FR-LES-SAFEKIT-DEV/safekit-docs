@@ -85,27 +85,27 @@ schemaType: "Course"
 
 ### المظاهرات {#demonstrations}
 
-عرض توضيحي لمجموعة Hyper-V: 🎬 [فيديو](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+عرض توضيحي لمجموعة Hyper-V: 🎬 [فيديو](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [عقدتان من نوع Hyper-V وجهازان افتراضيان](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [قم بتكوين المجموعة ووحدتي hyperv.safe](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [بدء واختبار نسخ الأجهزة الافتراضية، والترحيل، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [عقدتان من نوع Hyper-V وجهازان افتراضيان](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [قم بتكوين المجموعة ووحدتي hyperv.safe](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [بدء واختبار نسخ الأجهزة الافتراضية، والترحيل، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-عرض توضيحي لمجموعة خوادم SQL: 🎬 [فيديو](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+عرض توضيحي لمجموعة خوادم SQL: 🎬 [فيديو](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [عقدتان مع خادم SQL](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [تكوين المجموعة ووحدة mirror.safe](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [بدء واختبار نسخ SQL، والترحيل، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [عقدتان مع خادم SQL](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [تكوين المجموعة ووحدة mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [بدء واختبار نسخ SQL، والترحيل، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-عرض توضيحي لمجموعة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+عرض توضيحي لمجموعة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [عقدتان مع أباتشي](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [قم بتهيئة المجموعة ووحدة farm.safe](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [بدء واختبار موازنة تحميل الشبكة، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [عقدتان مع أباتشي](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [قم بتهيئة المجموعة ووحدة farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [بدء واختبار موازنة تحميل الشبكة، والتحويل التلقائي في حالة التعطل](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 

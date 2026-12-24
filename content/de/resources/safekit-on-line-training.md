@@ -85,27 +85,27 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
 
 ### Vorführungen {#demonstrations}
 
-Hyper-V-Cluster-Demonstration: 🎬 [Video](<https://www.youtube.com/watch?v=H18s_-_CpmU>) (5:15)
+Hyper-V-Cluster-Demonstration: 🎬 [Video](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
 
-  * 🎬 [2 Hyper-V-Knoten und 2 virtuelle Maschinen](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=0s>) (0:49)
-  * 🎬 [Cluster und zwei hyperv.safe -Module konfigurieren](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=49s>) (1:59)
-  * 🎬 [VM-Replikation, Migration und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=H18s_-_CpmU&t=168s>) (2:26)
+  * 🎬 [2 Hyper-V-Knoten und 2 virtuelle Maschinen](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
+  * 🎬 [Cluster und zwei hyperv.safe -Module konfigurieren](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
+  * 🎬 [VM-Replikation, Migration und Failover bei Absturz starten und testen](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-SQL Server Cluster-Demonstration: 🎬 [Video](<https://www.youtube.com/watch?v=mGwEguDnnH0>) (8:47)
+SQL Server Cluster-Demonstration: 🎬 [Video](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
 
-  * 🎬 [2 Knoten mit SQL Server](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=0s>) (0:32)
-  * 🎬 [Cluster und mirror.safe -Modul konfigurieren](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=32s>) (3:58)
-  * 🎬 [Starten und Testen der SQL-Replikation, Migration und des Failovers bei einem Absturz](<https://www.youtube.com/watch?v=mGwEguDnnH0&t=270s>) (4:17)
+  * 🎬 [2 Knoten mit SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
+  * 🎬 [Cluster und mirror.safe -Modul konfigurieren](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
+  * 🎬 [Starten und Testen der SQL-Replikation, Migration und des Failovers bei einem Absturz](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-Demonstration <span class="notranslate farm-term" translate="no">Farm</span> Clusters: 🎬 [Video](<https://www.youtube.com/watch?v=1Ww2-cXHNx4>) (5:03)
+Demonstration <span class="notranslate farm-term" translate="no">Farm</span> Clusters: 🎬 [Video](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
 
-  * 🎬 [2 Knoten mit Apache](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=0s>) (0:13)
-  * 🎬 [Cluster und farm.safe -Modul konfigurieren](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=13s>) (2:20)
-  * 🎬 [Starten und Testen des Netzwerk-Lastausgleichs, Failover bei Absturz](<https://www.youtube.com/watch?v=1Ww2-cXHNx4&t=153s>) (2:30)
+  * 🎬 [2 Knoten mit Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
+  * 🎬 [Cluster und farm.safe -Modul konfigurieren](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
+  * 🎬 [Starten und Testen des Netzwerk-Lastausgleichs, Failover bei Absturz](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>) )
 
 
