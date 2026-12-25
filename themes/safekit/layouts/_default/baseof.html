@@ -169,7 +169,7 @@
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
     {{ if or .IsHome $isProductPage .Params.schemaTrial }}
-    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "publisher" (dict "@id" $organizationID) }}
+    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2"     "publisher" (dict "@id" $organizationID) "creator" (dict "@id" $organizationID) }}
     {{ with $.Site.Home }}
     {{ $software = merge $software (dict "url" (.Params.canonical | default (replace .Permalink $.Site.BaseURL $realBase))) }}
     {{ with .Params.description }}{{ $software = merge $software (dict "description" .) }}{{ end }}
