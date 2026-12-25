@@ -43,13 +43,12 @@
     {{ $isArticle := in (slice "Article" "TechArticle") $schemaType }}
     {{ $fragment := "webpage" }}
     {{ if $isArticle }}{{ $fragment = "article" }}{{ end }}
-    {{ $author := dict "@id" $organizationID "@type" "Organization" "name" "Eviden" "url" "https://eviden.com/" }}
-    {{ $pageSchema := dict "@context" "https://schema.org" "@type" $schemaType "@id" (printf "%s#%s" $pageURL $fragment) "url" $pageURL "name" .Title "inLanguage" .Lang "author" $author "isPartOf" (dict "@id" $websiteID) }}
+        {{ $pageSchema := dict "@context" "https://schema.org" "@type" $schemaType "@id" (printf "%s#%s" $pageURL $fragment) "url" $pageURL "name" .Title "inLanguage" .Lang "author" (dict "@id" $organizationID) "isPartOf" (dict "@id" $websiteID) }}
     {{ with .Params.description }}{{ $pageSchema = merge $pageSchema (dict "description" .) }}{{ end }}
     {{ with .Params.image }}
     {{ $imageURL := replace (absURL .) $.Site.BaseURL $realBase }}
     {{ $pageSchema = merge $pageSchema (dict "image" $imageURL) }}
-    {{ if $.Params.primary_image }}{{ $pageSchema = merge $pageSchema (dict "primaryImageOfPage" $imageURL) }}{{ end }}
+    {{ if and $.Params.primary_image (not $isArticle) }}{{ $pageSchema = merge $pageSchema (dict "primaryImageOfPage" $imageURL) }}{{ end }}
     {{ end }}
     {{ if $isArticle }}{{ $pageSchema = merge $pageSchema (dict "headline" .Title "mainEntityOfPage" $pageURL) }}{{ end }}
     {{ with .Params.hashpart }}
@@ -96,7 +95,7 @@
     {{ if or $isProductPage .Params.schemaTrial }}
     {{ $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@id" $softwareID)) }}
     {{ else if eq $schemaType "Course" }}
-    {{ $pageSchema = merge $pageSchema (dict "provider" (dict "@id" $organizationID) "offers" (dict "@type" "Offer" "price" 0)) }}
+    {{ $pageSchema = merge $pageSchema (dict "provider" (dict "@id" $organizationID) "offers" (dict "@type" "Offer" "price" 0 "priceCurrency" "EUR")) }}
     {{ else if and .IsPage .File (eq .File.TranslationBaseName "safekit-support") }}
     {{ $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@type" "Service" "name" .Title "provider" (dict "@id" $organizationID))) }}
     {{ end }}
@@ -169,18 +168,18 @@
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
     {{ if or .IsHome $isProductPage .Params.schemaTrial }}
-    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2"     "publisher" (dict "@id" $organizationID) "creator" (dict "@id" $organizationID) }}
+    {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "sameAs" (slice "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit")     "publisher" (dict "@id" $organizationID) "creator" (dict "@id" $organizationID) }}
     {{ with $.Site.Home }}
     {{ $software = merge $software (dict "url" (.Params.canonical | default (replace .Permalink $.Site.BaseURL $realBase))) }}
     {{ with .Params.description }}{{ $software = merge $software (dict "description" .) }}{{ end }}
     {{ end }}
     {{ with .Site.Params.socialImage }}{{ $software = merge $software (dict "image" (replace (absURL .) $.Site.BaseURL $realBase)) }}{{ end }}
     {{ if .Params.schemaTrial }}
-    {{ $software = merge $software (dict "downloadUrl" .Params.schemaDownloads "offers" (dict "@type" "Offer" "name" .Title "price" 0 "url" $pageURL)) }}
+    {{ $software = merge $software (dict "downloadUrl" .Params.schemaDownloads "offers" (dict "@type" "Offer" "name" .Title "price" 0 "priceCurrency" "EUR" "url" $pageURL)) }}
     {{ else if or $isProductPage .IsHome }}
     {{ with .Site.GetPage "/resources/safekit-free-trial" }}
     {{ $trialURL := .Params.canonical | default (replace .Permalink .Site.BaseURL $realBase) }}
-    {{ $software = merge $software (dict "offers" (dict "@type" "Offer" "name" .Title "price" 0 "url" $trialURL)) }}
+    {{ $software = merge $software (dict "offers" (dict "@type" "Offer" "name" .Title "price" 0 "priceCurrency" "EUR" "url" $trialURL)) }}
     {{ end }}
     {{ end }}
     <script type="application/ld+json">{{ $software | jsonify | safeJS }}</script>
@@ -190,8 +189,8 @@
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
     {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
     {{ $contact := dict "@type" "ContactPoint" "contactType" "customer support" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
-    {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit" }}
-    {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "description" "Eviden is a world-class leader in cybersecurity, mission-critical systems and Vision AI, and part of the Atos Group. It delivers sovereign, certified technology to governments, critical infrastructure operators and global enterprises." "url" "https://eviden.com/" "parentOrganization" (dict "@type" "Organization" "name" "Atos Group" "url" "https://www.atosgroup.com/") "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
+    {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" }}
+    {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "description" "Eviden, part of the Atos Group, provides cybersecurity, mission-critical systems and Vision AI technology to governments, critical infrastructure operators and enterprises." "url" "https://eviden.com/" "parentOrganization" (dict "@type" "Organization" "name" "Atos Group" "url" "https://www.atosgroup.com/") "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
     <script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
     {{ end }}
     {{ if and (not .IsHome) (ne .Layout "userguide") }}
