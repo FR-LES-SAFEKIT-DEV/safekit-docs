@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "Aplicação web SafeKit para a gestão de clusters"
+    name: "Consola no Smartphone para Gestão de Cluster"
     description: "A aplicação web do SafeKit para gerir clusters de alta disponibilidade com monitorização em tempo real, a partir de um navegador ou de um smartphone."
     uploadDate: "2025-08-20"
     duration: 41
@@ -176,7 +176,7 @@ Este mecanismo alerta os utilizadores imediatamente sobre eventos críticos, mel
 
 ### Vídeo SafeKit: Consola no Smartphone (0:42) {#demo-console}
 
-  * 🎬 [Consola no smartphone para gestão do cluster](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
+  * 🎬 [Consola no smartphone para gestão do cluster](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:41)
 
 
 ### Como posso configurar alertas de e-mail automáticos no SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}

@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "تطبيق SafeKit على الويب لإدارة المجموعات"
+    name: "وحدة تحكم على الهاتف الذكي لإدارة المجموعات"
     description: "تطبيق SafeKit على الويب لإدارة مجموعات التوافر العالي مع مراقبة في الوقت الفعلي، من المتصفح أو من الهاتف الذكي."
     uploadDate: "2025-08-20"
     duration: 41
@@ -176,7 +176,7 @@ SafeKit Smart Console: اضبط مجموعات التوفر العالي ورا�
 
 ### فيديو SafeKit: وحدة التحكم على الهاتف الذكي (0:42) {#demo-console}
 
-  * 🎬 [وحدة التحكم على الهاتف الذكي لإدارة العنقود](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
+  * 🎬 [وحدة التحكم على الهاتف الذكي لإدارة العنقود](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:41)
 
 
 ### كيف يمكنني إعداد تنبيهات البريد الإلكتروني التلقائية في SafeKit؟ {#how-can-i-set-up-automated-email-alerts-in-safekit}

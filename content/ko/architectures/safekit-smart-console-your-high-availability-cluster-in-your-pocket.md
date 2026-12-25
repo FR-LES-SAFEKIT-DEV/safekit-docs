@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "클러스터 관리를 위한 SafeKit 웹 앱"
+    name: "클러스터 관리를 위한 스마트폰 콘솔"
     description: "브라우저나 스마트폰에서 실시간 모니터링으로 고가용성 클러스터를 관리하는 SafeKit 웹 애플리케이션을 소개합니다."
     uploadDate: "2025-08-20"
     duration: 41
@@ -176,7 +176,7 @@ SafeKit 웹 콘솔은 기본 브라우저 기능을 활용하여 모듈 상태�
 
 ### SafeKit 동영상: 스마트폰 콘솔 (0:42) {#demo-console}
 
-  * 🎬 [클러스터 관리를 위한 스마트폰 콘솔](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
+  * 🎬 [클러스터 관리를 위한 스마트폰 콘솔](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:41)
 
 
 ### SafeKit에서 자동 이메일 알림을 설정하려면 어떻게 해야 하나요? {#how-can-i-set-up-automated-email-alerts-in-safekit}

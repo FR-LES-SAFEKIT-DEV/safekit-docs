@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "SafeKit-webapp voor clusterbeheer"
+    name: "Console op smartphone voor clusterbeheer"
     description: "De SafeKit-webapplicatie voor het beheren van clusters met hoge beschikbaarheid en realtime bewaking, vanuit een browser of op een smartphone."
     uploadDate: "2025-08-20"
     duration: 41
@@ -176,7 +176,7 @@ Dit mechanisme waarschuwt gebruikers onmiddellijk voor kritieke gebeurtenissen, 
 
 ### SafeKit-video: Console op smartphone (0:42) {#demo-console}
 
-  * 🎬 [Smartphoneconsole voor clusterbeheer](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
+  * 🎬 [Smartphoneconsole voor clusterbeheer](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:41)
 
 
 ### Hoe kan ik geautomatiseerde e-mailwaarschuwingen instellen in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}

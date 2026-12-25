@@ -108,6 +108,11 @@
     {{ end }}
     {{ with $downloads }}{{ $pageSchema = merge $pageSchema (dict "associatedMedia" .) }}{{ end }}
     {{ end }}
+    {{ with .Params.videos }}
+    {{ $refs := slice }}
+    {{ range . }}{{ $refs = $refs | append (dict "@id" (printf "%s#video-%s" $pageURL .id)) }}{{ end }}
+    {{ $pageSchema = merge $pageSchema (dict "video" $refs) }}
+    {{ end }}
     <script type="application/ld+json">{{ $pageSchema | jsonify | safeJS }}</script>
     {{ if and .IsSection (eq $schemaType "CollectionPage") (in (slice "use-cases" "solutions" "quick-install" "best-practises" "architectures") .Section) }}
     {{ $pages := .RegularPages }}
@@ -136,7 +141,7 @@
     <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $questions | jsonify | safeJS }}</script>
     {{ end }}
     {{ range .Params.videos }}
-    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
     {{ with .duration }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
     <script type="application/ld+json">{{ $video | jsonify | safeJS }}</script>
     {{ end }}
@@ -167,7 +172,6 @@
     {{ with $.Params.socialImageType }}<meta property="og:image:type" content="{{ . }}">{{ end }}
     <meta name="twitter:image" content="{{ $imageURL }}">
     {{ end }}
-    {{ if or .IsHome $isProductPage .Params.schemaTrial }}
     {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "sameAs" (slice "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit")     "publisher" (dict "@id" $organizationID) "creator" (dict "@id" $organizationID) }}
     {{ with $.Site.Home }}
     {{ $software = merge $software (dict "url" (.Params.canonical | default (replace .Permalink $.Site.BaseURL $realBase))) }}
@@ -176,22 +180,28 @@
     {{ with .Site.Params.socialImage }}{{ $software = merge $software (dict "image" (replace (absURL .) $.Site.BaseURL $realBase)) }}{{ end }}
     {{ if .Params.schemaTrial }}
     {{ $software = merge $software (dict "downloadUrl" .Params.schemaDownloads "offers" (dict "@type" "Offer" "name" .Title "price" 0 "priceCurrency" "EUR" "url" $pageURL)) }}
-    {{ else if or $isProductPage .IsHome }}
+    {{ else }}
     {{ with .Site.GetPage "/resources/safekit-free-trial" }}
     {{ $trialURL := .Params.canonical | default (replace .Permalink .Site.BaseURL $realBase) }}
     {{ $software = merge $software (dict "offers" (dict "@type" "Offer" "name" .Title "price" 0 "priceCurrency" "EUR" "url" $trialURL)) }}
     {{ end }}
     {{ end }}
+    {{ if or .IsHome $isProductPage .Params.schemaTrial }}
     <script type="application/ld+json">{{ $software | jsonify | safeJS }}</script>
+    {{ else }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "url" (index $software "url") | jsonify | safeJS }}</script>
     {{ end }}
+    {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "inLanguage" .Lang "url" (printf "%s/" (strings.TrimSuffix "/" $realBase)) "publisher" (dict "@id" $organizationID) }}
     {{ if and .IsHome (eq .Lang "en") }}
-    {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "inLanguage" "en" "url" $pageURL "publisher" (dict "@id" $organizationID) }}
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
-    {{ $logo := dict "@type" "ImageObject" "url" (replace ("images/en/safekit-logo-256x256.png" | absURL) .Site.BaseURL $realBase) "width" 256 "height" 256 }}
+    {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
     {{ $contact := dict "@type" "ContactPoint" "contactType" "customer support" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
     {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" }}
     {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "description" "Eviden, part of the Atos Group, provides cybersecurity, mission-critical systems and Vision AI technology to governments, critical infrastructure operators and enterprises." "url" "https://eviden.com/" "parentOrganization" (dict "@type" "Organization" "name" "Atos Group" "url" "https://www.atosgroup.com/") "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
     <script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
+    {{ else }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "url" (index $website "url") | jsonify | safeJS }}</script>
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "url" "https://eviden.com/" | jsonify | safeJS }}</script>
     {{ end }}
     {{ if and (not .IsHome) (ne .Layout "userguide") }}
     {{ $elements := slice }}

@@ -18,7 +18,7 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 videos:
   - id: "W_qaeZmEozA"
-    name: "SafeKit Web App for Cluster Management"
+    name: "Console on Smartphone for Cluster Management"
     description: "The SafeKit web application for managing high availability clusters with real-time monitoring, from a browser or a smartphone."
     uploadDate: "2025-08-20"
     duration: 41
@@ -175,7 +175,7 @@ This mechanism alerts users immediately about critical events, enhancing prompt 
 
 ### SafeKit Video: Console on Smartphone (0:42) {#demo-console}
 
-  * 🎬 [Console on Smartphone for Cluster Management](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:42)
+  * 🎬 [Console on Smartphone for Cluster Management](https://www.youtube.com/watch?v=W_qaeZmEozA&t=0s) (0:41)
 
 ### How can I set up automated email alerts in SafeKit? {#how-can-i-set-up-automated-email-alerts-in-safekit}
 
