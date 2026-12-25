@@ -187,7 +187,7 @@
     {{ if and .IsHome (eq .Lang "en") }}
     {{ $website := dict "@context" "https://schema.org" "@type" "WebSite" "@id" $websiteID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "inLanguage" "en" "url" $pageURL "publisher" (dict "@id" $organizationID) }}
     <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
-    {{ $logo := replace ("images/en/logo_eviden_orange-256w.png" | absURL) .Site.BaseURL $realBase }}
+    {{ $logo := dict "@type" "ImageObject" "url" (replace ("images/en/safekit-logo-256x256.png" | absURL) .Site.BaseURL $realBase) "width" 256 "height" 256 }}
     {{ $contact := dict "@type" "ContactPoint" "contactType" "customer support" "url" (printf "%s/contact-us-for-safekit/" (strings.TrimSuffix "/" $realBase)) }}
     {{ $sameAs := slice "https://fr.linkedin.com/company/eviden" }}
     {{ $organization := dict "@context" "https://schema.org" "@type" "Organization" "@id" $organizationID "name" "Eviden" "description" "Eviden, part of the Atos Group, provides cybersecurity, mission-critical systems and Vision AI technology to governments, critical infrastructure operators and enterprises." "url" "https://eviden.com/" "parentOrganization" (dict "@type" "Organization" "name" "Atos Group" "url" "https://www.atosgroup.com/") "logo" $logo "contactPoint" $contact "sameAs" $sameAs }}
