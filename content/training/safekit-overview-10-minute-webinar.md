@@ -4,28 +4,51 @@ canonical: "https://safekit.eviden.com/training/safekit-overview-10-minute-webin
 description: "A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications."
 category: "training"
 lang: "en"
-topics: "Watch the video, What you will learn, Video chapters, Download the material, Related pages"
-hashpart: "watch-the-video, what-you-will-learn, chapters, download, related"
-image: "https://i.ytimg.com/vi/bMRyNq3egLQ/hqdefault.jpg"
+topics: "Watch the video, Overview, What you will learn, Video chapters, Download the material, Related pages"
+hashpart: "watch-the-video, overview, what-you-will-learn, chapters, download, related"
+image: "https://i.ytimg.com/vi/bMRyNq3egLQ/maxresdefault.jpg"
 image_alt: "SafeKit overview: 10-minute webinar"
 schemaType: "TechArticle"
 videos:
   - id: "bMRyNq3egLQ"
     name: "SafeKit: 10-minute webinar"
     description: "A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications."
-    uploadDate: "2026-02-26"
+    uploadDate: "2026-02-26T00:00:00+01:00"
     duration: 583
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "Introduction"
+        start: 0
+      - name: "Demonstration of SafeKit"
+        start: 38
+      - name: "Examples of redundancy and high availability solution"
+        start: 139
+      - name: "SafeKit sold in many different countries with Milestone"
+        start: 259
+      - name: "Choose between 2 solutions: virtual machine or application cluster"
+        start: 308
+      - name: "Distinctive advantages"
+        start: 457
 ---
 
 # SafeKit overview: 10-minute webinar {#safekit-overview-10-minute-webinar}
 
-A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications. It starts with a demonstration, then gives examples of redundancy solutions and explains how to choose between a virtual machine cluster and an application cluster.
+A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications.
 
 ## Watch the video {#watch-the-video}
 
-{{< safekit-video id="bMRyNq3egLQ" title="SafeKit: 10-minute webinar" >}}
+{{< safekit-video >}}
 
-Duration: 9:43. Language: English. This video is part of the [SafeKit free online training and certification](/training/).
+## Overview {#overview}
+
+A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications. It starts with a demonstration, then gives examples of redundancy solutions and explains how to choose between a virtual machine cluster and an application cluster.
+
+It is the best starting point if you do not know SafeKit yet. The demonstration shows a cluster at work, the examples show how redundancy and high availability are obtained with SafeKit, and the last chapters help you decide between a virtual machine cluster and an application cluster and recall what makes SafeKit different from other solutions. The video also mentions that SafeKit is sold in many countries with Milestone.
+
+The video is divided into 6 chapters: Introduction, Demonstration of SafeKit, Examples of redundancy and high availability solution, SafeKit sold in many different countries with Milestone, Choose between 2 solutions: virtual machine or application cluster and Distinctive advantages.
+
+The video lasts 9:43 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 
@@ -61,6 +84,32 @@ Click a chapter to open the video at this point on YouTube.
 - [VM HA vs. Application HA](/best-practises/vm-ha-vs-application-ha/)
 - [One day with SafeKit](/use-cases/one-day-with-safekit/)
 - [All SafeKit training videos](/training/)
+
+{{%  insert-safekit-hub-en  %}}
+
+{{%  insert-safekit-4-buttons-en  %}}
+
+## Video chapters {#chapters}
+
+Click a chapter to open the video at this point on YouTube.
+
+{{< safekit-video-chapters >}}
+
+## Download the material {#download}
+
+- [PowerPoint slides (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>)
+- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
+
+## Related pages {#related}
+
+- [Elevator pitch](/use-cases/high-availability-software-ha-cluster-windows-linux/)
+- [VM HA vs. Application HA](/best-practises/vm-ha-vs-application-ha/)
+- [One day with SafeKit](/use-cases/one-day-with-safekit/)
+- [All SafeKit training videos](/training/)
+
+{{%  insert-safekit-hub-en  %}}
+
+{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

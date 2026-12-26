@@ -14,7 +14,7 @@
     <loc>{{ $pageURL | htmlEscape }}</loc>
         {{- range .Params.videos }}
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/{{ .id }}/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/{{ .id }}/{{ .thumbnail | default "hqdefault" }}.jpg</video:thumbnail_loc>
       <video:title>{{ .name | htmlEscape }}</video:title>
       <video:description>{{ .description | htmlEscape }}</video:description>
       <video:player_loc>https://www.youtube.com/embed/{{ .id }}</video:player_loc>

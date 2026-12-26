@@ -1,0 +1,12 @@
+{{- with index .Page.Params.videos 0 -}}
+{{- $v := . -}}
+{{- $chapters := .chapters -}}
+<ul class="video-chapters">
+{{- range $i, $c := $chapters }}
+{{- $end := int $v.duration }}
+{{- if lt (add $i 1) (len $chapters) }}{{ $end = int (index $chapters (add $i 1)).start }}{{ end }}
+{{- $len := sub $end (int $c.start) }}
+<li>🎬 <a href="https://www.youtube.com/watch?v={{ $v.id }}&amp;t={{ int $c.start }}s" target="_blank" rel="noopener">{{ $c.name }}</a> ({{ printf "%d:%02d" (div $len 60) (mod $len 60) }})</li>
+{{- end }}
+</ul>
+{{- end -}}

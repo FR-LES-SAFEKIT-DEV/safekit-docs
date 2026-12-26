@@ -114,7 +114,7 @@
     {{ $pageSchema = merge $pageSchema (dict "video" $refs) }}
     {{ end }}
     <script type="application/ld+json">{{ $pageSchema | jsonify | safeJS }}</script>
-    {{ if and .IsSection (eq $schemaType "CollectionPage") (in (slice "use-cases" "solutions" "quick-install" "best-practises" "architectures") .Section) }}
+    {{ if and .IsSection (eq $schemaType "CollectionPage") (in (slice "use-cases" "solutions" "quick-install" "best-practises" "architectures" "training") .Section) }}
     {{ $pages := .RegularPages }}
     {{ $listItems := slice }}
     {{ $listedPages := slice }}
@@ -141,8 +141,20 @@
     <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $questions | jsonify | safeJS }}</script>
     {{ end }}
     {{ range .Params.videos }}
-    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ $vid := . }}
+    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/%s.jpg" .id (.thumbnail | default "hqdefault")) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ with .language }}{{ $video = merge $video (dict "inLanguage" .) }}{{ end }}
     {{ with .duration }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
+    {{ with .chapters }}
+    {{ $chapters := . }}
+    {{ $clips := slice }}
+    {{ range $i, $c := $chapters }}
+    {{ $end := int $vid.duration }}
+    {{ if lt (add $i 1) (len $chapters) }}{{ $end = int (index $chapters (add $i 1)).start }}{{ end }}
+    {{ $clips = $clips | append (dict "@type" "Clip" "name" $c.name "startOffset" (int $c.start) "endOffset" $end "url" (printf "https://www.youtube.com/watch?v=%s&t=%ds" $vid.id (int $c.start))) }}
+    {{ end }}
+    {{ $video = merge $video (dict "hasPart" $clips) }}
+    {{ end }}
     <script type="application/ld+json">{{ $video | jsonify | safeJS }}</script>
     {{ end }}
     <meta property="og:type" content="website">

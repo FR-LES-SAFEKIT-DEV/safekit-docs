@@ -4,28 +4,54 @@ canonical: "https://safekit.eviden.com/training/safekit-installation-and-setup/"
 description: "The installation of SafeKit: package installation, configuration of the nodes in the cluster, and the upgrade procedure."
 category: "training"
 lang: "en"
-topics: "Watch the video, What you will learn, Video chapters, Download the material, Related pages"
-hashpart: "watch-the-video, what-you-will-learn, chapters, download, related"
-image: "https://i.ytimg.com/vi/iP8sd28GBnM/hqdefault.jpg"
+topics: "Watch the video, Overview, What you will learn, Video chapters, Download the material, Related pages"
+hashpart: "watch-the-video, overview, what-you-will-learn, chapters, download, related"
+image: "https://i.ytimg.com/vi/iP8sd28GBnM/maxresdefault.jpg"
 image_alt: "SafeKit installation and setup"
 schemaType: "TechArticle"
 videos:
   - id: "iP8sd28GBnM"
     name: "SafeKit Installation"
     description: "The installation of SafeKit: package installation, configuration of the nodes in the cluster, and the upgrade procedure."
-    uploadDate: "2026-02-28"
+    uploadDate: "2026-02-28T00:00:00+01:00"
     duration: 865
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "Overview"
+        start: 0
+      - name: "Prerequisites"
+        start: 47
+      - name: "Install the SafeKit Package"
+        start: 223
+      - name: "Configure SafeKit Nodes"
+        start: 363
+      - name: "Upgrade"
+        start: 647
 ---
-
 # SafeKit installation and setup {#safekit-installation-and-setup}
 
-The installation of SafeKit step by step: prerequisites, installation of the package, configuration of the nodes in the cluster and the upgrade procedure.
+The installation of SafeKit: package installation, configuration of the nodes in the cluster, and the upgrade procedure.
 
 ## Watch the video {#watch-the-video}
 
-{{< safekit-video id="iP8sd28GBnM" title="SafeKit Installation" >}}
+{{< safekit-video >}}
 
-Duration: 14:25. Language: English. This video is part of the [SafeKit free online training and certification](/training/).
+## Overview {#overview}
+
+SafeKit is installed on two nodes, which can be virtual machines or physical servers running Windows or Linux. This video covers the whole procedure, from the prerequisites to the upgrade of an existing cluster.
+
+**On Windows**, run the installer, select **Set console credentials and firewall rules now**, then set a password for the **admin** user of the SafeKit console. Set the same password on all nodes. The default installation directory is `C:/safekit/`: exclude it from antivirus scans, together with all the replicated folders.
+
+**On Linux**, download the `safekit_xx.bin` package and execute it to extract the rpm and the `safekitinstall` script, then execute `safekitinstall`. Answer **yes** to the automatic firewall configuration and set the password for the web console and the default user **admin**, again identical on all nodes.
+
+Installation packages are available for Windows Intel 64-bit (EXE and MSI), Linux Intel 64-bit and Linux ARM 64-bit. The free version includes all SafeKit features, and permanent license keys can be activated at the end of the trial without uninstalling the package.
+
+- Supported operating system versions: [À compléter]
+- Network ports to open between the nodes: [À compléter]
+- Administrator rights required for the installation: [À compléter]
+
+At the end of the video, the nodes are configured in the SafeKit cluster and you know how to upgrade SafeKit. For the installation of a specific application, follow the [quick installation guides](/quick-install/).
 
 ## What you will learn {#what-you-will-learn}
 
@@ -38,37 +64,7 @@ Duration: 14:25. Language: English. This video is part of the [SafeKit free onli
 
 Click a chapter to open the video at this point on YouTube.
 
-  - 🎬 [Overview](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>) (0:47)
-  - 🎬 [Prerequisites](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>) (2:56)
-  - 🎬 [Install the SafeKit Package](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
-  - 🎬 [Configure SafeKit Nodes](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
-  - 🎬 [Upgrade](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
-- Web console: 🎬 [video](<https://www.youtube.com/watch?v=UPZK61eE5uA>) (34:02) 
-  - 🎬 [Overview](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
-  - 🎬 [Configuration of the cluster](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
-  - 🎬 [Configuration of a new module](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
-    - 🎬 [Overview of the module configuration](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (02:03)
-    - 🎬 [Edit module configuration](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (03:44)
-    - 🎬 [Other steps of configuration](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (02:47)
-  - 🎬 [Modules monitoring](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>) (10:40) 
-    - 🎬 [Overview of the monitoring console](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (01:59)
-    - 🎬 [How a mirror module works in the console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (02:52)
-    - 🎬 [How a <span class="notranslate farm-term" translate="no">farm</span> module works in the console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (01:43)
-    - 🎬 [Module states timeline](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (00:55)
-    - 🎬 [Module logs](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (02:16)
-    - 🎬 [Module resources](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (00:52)
-  - 🎬 [Support and maintenance](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>) (1:58)
-  - 🎬 [Advanced usage](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
-  - 🎬 [Securing the web console](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
-- Command line: 🎬 [video](<https://www.youtube.com/watch?v=QWMCdI2PF0s>) (15:52) 
-  - 🎬 [Overview](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
-  - 🎬 [Configure the SafeKit cluster](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
-  - 🎬 [Configure a SafeKit module](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>) (8:16) 
-    - 🎬 [Presented scenario](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=274s>) (0:30)
-    - 🎬 [Install and configure on node 1](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=304s>) (3:40)
-    - 🎬 [Install, configure node 2 from node 1](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>) (1:14)
-    - 🎬 [Start, stop the module on both nodes](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>) (2:48)
-  - 🎬 [Control and monitor](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>) (3:05)
+{{< safekit-video-chapters >}}
 
 ## Download the material {#download}
 
@@ -78,10 +74,12 @@ Click a chapter to open the video at this point on YouTube.
 ## Related pages {#related}
 
 - [Quick installation guides](/quick-install/)
+- [Quick installation guide for a new Windows application with real-time replication](/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/)
+- [Quick installation guide for a new Linux application with real-time replication](/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/)
 - [SafeKit user's guide](/resources/safekit-user-guide-82/)
 - [SafeKit free trial](/resources/safekit-free-trial/)
 - [All SafeKit training videos](/training/)
 
-{{%  insert-safekit-hub-en  %}}
+{%  insert-safekit-hub-en  %}
 
-{{%  insert-safekit-4-buttons-en  %}}
+{%  insert-safekit-4-buttons-en  %}

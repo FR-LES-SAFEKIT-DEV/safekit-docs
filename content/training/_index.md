@@ -17,7 +17,7 @@ socialImageWidth: 1200
 socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
-schemaType: "Course"
+schemaType: "CollectionPage"
 ---
 
 # SafeKit training: free online certification {#safekit-training-free-online-certification}
