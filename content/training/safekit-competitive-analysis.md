@@ -38,7 +38,7 @@ The distinctive advantages of the SafeKit high availability software compared to
 
 ## Overview {#overview}
 
-The distinctive advantages of the SafeKit high availability software compared to the competition. The analysis covers the three kinds of clusters: virtual machine clusters, mirror clusters with real-time replication, and farm clusters with network load balancing.
+The distinctive advantages of the SafeKit high availability software compared to the competition: virtual machine clusters, mirror clusters and farm clusters.
 
 SafeKit is compared with the usual alternatives, from clusters of virtual machines to the mirror cluster, which replicates files in real time between two servers, and the farm cluster, which balances the network load between several servers. The longest chapter is dedicated to the mirror cluster, the architecture used for databases and file servers.
 
@@ -57,31 +57,6 @@ The video lasts 13:20 and is in English. The powerpoint slides used in the video
 
 Click a chapter to open the video at this point on YouTube.
 
-- 🎬 [Introduction](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
-- 🎬 [Cluster of virtual machines](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
-- 🎬 [Mirror cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
-- 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>) (1:46)
-
-## Download the material {#download}
-
-- [PowerPoint slides (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>)
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [Mirror cluster architecture](/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
-- [Farm cluster architecture](/architectures/network-load-balancing-cluster/)
-- [Software clustering vs hardware clustering](/best-practises/clustering-software-vs-hardware-clustering/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
 {{< safekit-video-chapters >}}
 
 ## Download the material {#download}
@@ -95,10 +70,6 @@ Click a chapter to open the video at this point on YouTube.
 - [Farm cluster architecture](/architectures/network-load-balancing-cluster/)
 - [Software clustering vs hardware clustering](/best-practises/clustering-software-vs-hardware-clustering/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

@@ -46,7 +46,7 @@ The SafeKit mirror module in detail: restart scripts, internal parameters in use
 
 ## Overview {#overview}
 
-The SafeKit mirror module in detail: restart scripts, internal parameters in userconfig.xml, and how the module operates, from heartbeats to state transitions.
+The SafeKit mirror module in detail: restart scripts, internal parameters in userconfig.xml, and operation.
 
 This is a deep dive for people who configure their own modules. It walks through the userconfig.xml file of a mirror module: the heartbeats, the virtual IP address, the real-time file replication and how it works, then the start_prim and stop_prim restart scripts and the mirror state transitions. Basic knowledge of the web console is recommended.
 
@@ -65,42 +65,6 @@ The video lasts 26:54 and is in English. The powerpoint slides used in the video
 
 Click a chapter to open the video at this point on YouTube.
 
-  - 🎬 [Overview](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>) (2:59)
-  - 🎬 [Overview of userconfig.xml](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>) (0:38)
-  - 🎬 [Heartbeats (&lt;hearbeat&gt;)](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
-  - 🎬 [Virtual IP address (&lt;vip&gt;)](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=292s>) (4:51)
-  - 🎬 [Real-time file replication (&lt;rfs&gt;)](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=583s>) (2:35)
-  - 🎬 [How real-time file replication works?](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>) (3:47)
-  - 🎬 [start_prim / stop_prim scripts](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
-  - 🎬 [Mirror state transitions](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
-- <span class="notranslate farm-term" translate="no">Farm</span> module: 🎬 [video](<https://www.youtube.com/watch?v=tFYXIa_KRHc>) (16:16) 
-  - 🎬 [Overview](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
-  - 🎬 [Overview of userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
-  - 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> heartbeats (&lt;farm&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
-  - 🎬 [Virtual IP address and load balancing rules (&lt;vip&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>) (6:03)
-  - 🎬 [start_both / stop_both scripts](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>) (2:37)
-  - 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> state transitions](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>) (4:21)
-
-## Download the material {#download}
-
-- [PowerPoint slides (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [Mirror cluster architecture](/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
-- [How a virtual IP address works](/best-practises/how-a-virtual-ip-address-works/)
-- [Testing the primary/backup virtual IP address](/best-practises/test-primary-backup-vip-mirror/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
 {{< safekit-video-chapters >}}
 
 ## Download the material {#download}
@@ -114,10 +78,6 @@ Click a chapter to open the video at this point on YouTube.
 - [How a virtual IP address works](/best-practises/how-a-virtual-ip-address-works/)
 - [Testing the primary/backup virtual IP address](/best-practises/test-primary-backup-vip-mirror/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

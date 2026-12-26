@@ -36,7 +36,7 @@ Deploy and manage a Hyper-V cluster with real-time replication of entire virtual
 
 ## Overview {#overview}
 
-Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover. The demonstration starts from two Hyper-V nodes and ends with a tested failover.
+Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover.
 
 The scenario starts with two Hyper-V nodes hosting two virtual machines. You configure the cluster and the two hyperv.safe modules, start the replication, then test a migration and a failover after a crash of one node. It is the fastest way to see what SafeKit brings to a Hyper-V infrastructure, without shared storage.
 
@@ -54,29 +54,6 @@ The video lasts 5:15 and is in English. The demonstration video used in the vide
 
 Click a chapter to open the video at this point on YouTube.
 
-- 🎬 [2 Hyper-V nodes and 2 virtual machines](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
-- 🎬 [Configure the cluster and two hyperv.safe modules](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
-- 🎬 [Start and test VM replication, migration, failover on crash](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=168s>) (2:26)
-
-## Download the material {#download}
-
-- [Demonstration video (mp4)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>)
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [Hyper-V replication, automatic failover and load balancing](/solutions/hyper-v-replication-automatic-failover-load-balancing/)
-- [Quick installation guide with Hyper-V](/quick-install/safekit-quick-installation-guide-with-hyper-v/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
 {{< safekit-video-chapters >}}
 
 ## Download the material {#download}
@@ -89,10 +66,6 @@ Click a chapter to open the video at this point on YouTube.
 - [Hyper-V replication, automatic failover and load balancing](/solutions/hyper-v-replication-automatic-failover-load-balancing/)
 - [Quick installation guide with Hyper-V](/quick-install/safekit-quick-installation-guide-with-hyper-v/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

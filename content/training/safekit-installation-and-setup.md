@@ -80,6 +80,6 @@ Click a chapter to open the video at this point on YouTube.
 - [SafeKit free trial](/resources/safekit-free-trial/)
 - [All SafeKit training videos](/training/)
 
-{%  insert-safekit-hub-en  %}
+{{%  insert-safekit-hub-en  %}}
 
-{%  insert-safekit-4-buttons-en  %}
+{{%  insert-safekit-4-buttons-en  %}}

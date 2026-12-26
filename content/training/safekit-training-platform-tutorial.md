@@ -38,7 +38,7 @@ How to navigate the SafeKit training platform, its training modules and certific
 
 ## Overview {#overview}
 
-This tutorial shows how to use the SafeKit training platform: browse the training modules, take the quizzes and earn a SafeKit certificate for free. You can then share the certificate on LinkedIn.
+How to navigate the SafeKit training platform, its training modules and certifications, and earn a certificate for free.
 
 The tutorial is aimed at anyone who wants to learn SafeKit at their own pace. It explains how the training platform is organized into modules, how the quizzes at the end of the modules lead to certificates at different levels, and how to publish your certificate on your LinkedIn profile. To get your credentials, click Contact in the top menu of the training platform.
 
@@ -57,29 +57,6 @@ The video lasts 6:12 and is in English. To go further, follow the related pages 
 
 Click a chapter to open the video at this point on YouTube.
 
-- 🎬 [The Training and Certification Platform](<https://www.youtube.com/watch?v=ijH4zXtn_3s&t=0s>) (1:41)
-- 🎬 [What is a SafeKit Training Module?](<https://www.youtube.com/watch?v=ijH4zXtn_3s&t=101s>) (1:57)
-- 🎬 [How to Earn a SafeKit Certificate?](<https://www.youtube.com/watch?v=ijH4zXtn_3s&t=218s>) (1:40)
-- 🎬 [Share Your Certificate on LinkedIn](<https://www.youtube.com/watch?v=ijH4zXtn_3s&t=318s>) (0:53)
-
-## Download the material {#download}
-
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [SafeKit free trial](/resources/safekit-free-trial/)
-- [SafeKit overview: 10-minute webinar](/training/safekit-overview-10-minute-webinar/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
 {{< safekit-video-chapters >}}
 
 ## Download the material {#download}
@@ -91,10 +68,6 @@ Click a chapter to open the video at this point on YouTube.
 - [SafeKit free trial](/resources/safekit-free-trial/)
 - [SafeKit overview: 10-minute webinar](/training/safekit-overview-10-minute-webinar/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

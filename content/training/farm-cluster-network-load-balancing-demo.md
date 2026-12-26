@@ -36,7 +36,7 @@ How SafeKit implements a farm cluster with network load balancing and automatic 
 
 ## Overview {#overview}
 
-How SafeKit implements a farm cluster with network load balancing and automatic failover, using two nodes running Apache.
+How SafeKit implements a farm cluster with network load balancing and automatic failover.
 
 The scenario uses two nodes running the Apache web server. You configure the cluster and the farm.safe module, then start the module and check how the network traffic is distributed between the nodes. The last chapter tests the failover when a node crashes: the remaining node keeps serving the requests.
 
@@ -49,30 +49,6 @@ The video lasts 5:04 and is in English. The demonstration video used in the vide
 - How to configure the cluster and the farm.safe module
 - How network load balancing distributes the traffic
 - How to test failover on a crash
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
-- 🎬 [2 nodes with Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
-- 🎬 [Configure the cluster and the farm.safe module](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
-- 🎬 [Start and test network load balancing, failover on crash](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=153s>) (2:31)
-
-## Download the material {#download}
-
-- [Demonstration video (mp4)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-farm-demo.mp4>)
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [Farm cluster architecture](/architectures/network-load-balancing-cluster/)
-- [Apache load balancing and failover](/solutions/apache-load-balancing-failover-2/)
-- [Testing the load balancing virtual IP address](/best-practises/test-load-balancing-vip-farm/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 ## Video chapters {#chapters}
 
@@ -91,10 +67,6 @@ Click a chapter to open the video at this point on YouTube.
 - [Apache load balancing and failover](/solutions/apache-load-balancing-failover-2/)
 - [Testing the load balancing virtual IP address](/best-practises/test-load-balancing-vip-farm/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 

@@ -36,7 +36,7 @@ How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replic
 
 ## Overview {#overview}
 
-How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover between two servers, without shared storage.
+How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover.
 
 The scenario uses two nodes with Microsoft SQL Server. You configure the cluster and the mirror.safe module, start the replication of the SQL Server data, then test a migration and a failover after a crash. The data stays available on the second server without any shared storage or SQL Server Always On configuration.
 
@@ -49,30 +49,6 @@ The video lasts 8:48 and is in English. The demonstration video used in the vide
 - How to configure the cluster and the mirror.safe module
 - How SQL Server data is replicated in real time
 - How to test migration and failover on a crash
-
-## Video chapters {#chapters}
-
-Click a chapter to open the video at this point on YouTube.
-
-- 🎬 [2 nodes with SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-- 🎬 [Configure the cluster and the mirror.safe module](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-- 🎬 [Start and test SQL replication, migration, failover on crash](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
-
-## Download the material {#download}
-
-- [Demonstration video (mp4)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>)
-- [SafeKit training platform](<https://training.my.evidian.com/>), with quizzes and free certification
-
-## Related pages {#related}
-
-- [SQL Server high availability with synchronous replication](/solutions/sql-server-high-availability-synchronous-replication-failover/)
-- [Quick installation guide with Microsoft SQL Server](/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/)
-- [Alternative to SQL Server Always On](/best-practises/alternative-always-on-sql-server-express-standard-editions/)
-- [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 ## Video chapters {#chapters}
 
@@ -91,10 +67,6 @@ Click a chapter to open the video at this point on YouTube.
 - [Quick installation guide with Microsoft SQL Server](/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/)
 - [Alternative to SQL Server Always On](/best-practises/alternative-always-on-sql-server-express-standard-editions/)
 - [All SafeKit training videos](/training/)
-
-{{%  insert-safekit-hub-en  %}}
-
-{{%  insert-safekit-4-buttons-en  %}}
 
 {{%  insert-safekit-hub-en  %}}
 
