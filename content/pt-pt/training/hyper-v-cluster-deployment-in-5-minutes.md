@@ -43,13 +43,11 @@ Implemente e gira um cluster Hyper-V com replicação em tempo real de máquinas
 
 ## Resumo {#overview}
 
-Implemente e gira um cluster Hyper-V com replicação em tempo real de máquinas virtuais completas e failover automático.
-
 O cenário começa com dois nós Hyper-V que alojam duas máquinas virtuais. Configura o cluster e os dois módulos hyperv.safe, inicia a replicação e depois testa uma migração e um failover após a falha de um nó. É a forma mais rápida de ver o que o SafeKit traz a uma infraestrutura Hyper-V, sem armazenamento partilhado.
 
 O vídeo está dividido em 3 capítulos: 2 nós Hyper-V e 2 máquinas virtuais, Configurar o cluster e dois módulos hyperv.safe e Iniciar e testar a replicação de VM, migração, failover em caso de falha.
 
-O vídeo tem a duração de 5:15 e está em inglês. O vídeo de demonstração utilizado no vídeo pode ser descarregado abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
+O vídeo de demonstração utilizado no vídeo pode ser descarregado abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
 
 ## O que vai aprender {#what-you-will-learn}
 

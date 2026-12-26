@@ -51,13 +51,11 @@ La console web SafeKit : configuration du cluster, configuration et supervision 
 
 ## Présentation {#overview}
 
-La console web SafeKit : configuration du cluster, configuration et supervision des modules, et sécurisation de la console.
-
 Cette vidéo est la référence pour l'utilisation quotidienne de SafeKit. Elle couvre la configuration du cluster et d'un nouveau module, la supervision des modules mirror et farm dans la console, la chronologie des états du module, les journaux et les ressources, puis le support et la maintenance, l'usage avancé et la sécurité de la console web.
 
 La vidéo est divisée en 7 chapitres : Présentation, Configuration du cluster, Configuration d'un nouveau module, Supervision des modules, Support et maintenance, Usage avancé et Sécurisation de la console web.
 
-La vidéo dure 34:03 et est en anglais. Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

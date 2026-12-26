@@ -53,13 +53,11 @@ De SafeKit mirror-module in detail: herstartscripts, interne parameters in userc
 
 ## Overzicht {#overview}
 
-De SafeKit mirror-module in detail: herstartscripts, interne parameters in userconfig.xml en werking.
-
 Dit is een verdiepende video voor wie eigen modules configureert. De video doorloopt het bestand userconfig.xml van een mirror-module: de heartbeats, het virtuele IP-adres, de realtime bestandsreplicatie en hoe die werkt, daarna de herstartscripts start_prim en stop_prim en de mirror-statusovergangen. Basiskennis van de webconsole wordt aanbevolen.
 
 De video is verdeeld in 8 hoofdstukken: Overzicht, Overzicht van userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Virtueel IP-adres (&lt;vip&gt;), Realtime bestandsreplicatie (&lt;rfs&gt;), Hoe werkt realtime bestandsreplicatie?, Scripts start_prim / stop_prim en Mirror-statusovergangen.
 
-De video duurt 26:54 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

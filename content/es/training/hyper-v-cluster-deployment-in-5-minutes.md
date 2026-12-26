@@ -43,13 +43,11 @@ Despliegue y gestione un clúster Hyper-V con replicación en tiempo real de má
 
 ## Resumen {#overview}
 
-Despliegue y gestione un clúster Hyper-V con replicación en tiempo real de máquinas virtuales completas y failover automático.
-
 El escenario parte de dos nodos Hyper-V que alojan dos máquinas virtuales. Se configuran el clúster y los dos módulos hyperv.safe, se inicia la replicación y después se prueban una migración y un failover tras la caída de uno de los nodos. Es la forma más rápida de ver lo que SafeKit aporta a una infraestructura Hyper-V, sin almacenamiento compartido.
 
 El vídeo se divide en 3 capítulos: 2 nodos Hyper-V y 2 máquinas virtuales, Configurar el clúster y dos módulos hyperv.safe y Iniciar y probar la replicación de VM, la migración y el failover ante una caída.
 
-El vídeo dura 5:15 y está en inglés. El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
+El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
 
 ## Qué aprenderá {#what-you-will-learn}
 

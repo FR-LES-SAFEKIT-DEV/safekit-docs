@@ -43,13 +43,11 @@ Come SafeKit implementa un cluster farm con bilanciamento del carico di rete e f
 
 ## Panoramica {#overview}
 
-Come SafeKit implementa un cluster farm con bilanciamento del carico di rete e failover automatico.
-
 Lo scenario utilizza due nodi che eseguono il server web Apache. Configurate il cluster e il modulo farm.safe, avviate il modulo e verificate come il traffico di rete viene distribuito tra i nodi. L'ultimo capitolo testa il failover in caso di crash di un nodo: il nodo rimanente continua a servire le richieste.
 
 Il video è suddiviso in 3 capitoli: 2 nodi con Apache, Configurare il cluster e il modulo farm.safe e Avviare e testare il bilanciamento del carico di rete, failover in caso di crash.
 
-Il video dura 5:04 ed è in inglese. Il video di dimostrazione utilizzato nel video può essere scaricato qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Il video di dimostrazione utilizzato nel video può essere scaricato qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

@@ -45,13 +45,11 @@ Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur
 
 ## Überblick {#overview}
 
-Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, mirror-Cluster und farm-Cluster.
-
 SafeKit wird mit den üblichen Alternativen verglichen: von Clustern virtueller Maschinen über den mirror-Cluster, der Dateien in Echtzeit zwischen zwei Servern repliziert, bis zum farm-Cluster, der die Netzwerklast auf mehrere Server verteilt. Das längste Kapitel ist dem mirror-Cluster gewidmet, der Architektur für Datenbanken und Dateiserver.
 
 Das Video ist in 4 Kapitel unterteilt: Einführung, Cluster virtueller Maschinen, Mirror-Cluster und Farm-Cluster.
 
-Das Video dauert 13:20 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

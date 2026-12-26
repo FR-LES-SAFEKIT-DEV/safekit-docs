@@ -53,13 +53,11 @@ Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userco
 
 ## Überblick {#overview}
 
-Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb.
-
 Dies ist ein vertiefender Einblick für alle, die eigene Module konfigurieren. Das Video führt durch die Datei userconfig.xml eines mirror-Moduls: die Heartbeats, die virtuelle IP-Adresse, die Echtzeit-Dateireplikation und ihre Funktionsweise, dann die Neustartskripte start_prim und stop_prim sowie die Zustandsübergänge des mirror. Grundkenntnisse der Webkonsole werden empfohlen.
 
 Das Video ist in 8 Kapitel unterteilt: Überblick, Überblick über userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Virtuelle IP-Adresse (&lt;vip&gt;), Echtzeit-Dateireplikation (&lt;rfs&gt;), Wie funktioniert die Echtzeit-Dateireplikation?, Skripte start_prim / stop_prim und Zustandsübergänge des mirror.
 
-Das Video dauert 26:54 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

@@ -43,13 +43,11 @@ Cómo funciona el clúster mirror de SafeKit con Microsoft SQL Server: replicaci
 
 ## Resumen {#overview}
 
-Cómo funciona el clúster mirror de SafeKit con Microsoft SQL Server: replicación en tiempo real y failover automático.
-
 El escenario utiliza dos nodos con Microsoft SQL Server. Se configuran el clúster y el módulo mirror.safe, se inicia la replicación de los datos de SQL Server y después se prueban una migración y un failover tras una caída. Los datos permanecen disponibles en el segundo servidor sin almacenamiento compartido ni configuración de SQL Server Always On.
 
 El vídeo se divide en 3 capítulos: 2 nodos con SQL Server, Configurar el clúster y el módulo mirror.safe y Iniciar y probar la replicación de SQL, la migración y el failover ante una caída.
 
-El vídeo dura 8:48 y está en inglés. El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
+El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
 
 ## Qué aprenderá {#what-you-will-learn}
 

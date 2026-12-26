@@ -49,13 +49,11 @@ Een introductie van 10 minuten over SafeKit, de software voor hoge beschikbaarhe
 
 ## Overzicht {#overview}
 
-Een introductie van 10 minuten over SafeKit, de software voor hoge beschikbaarheid die 24/7 uptime garandeert voor bedrijfskritische toepassingen.
-
 Dit is het beste startpunt als u SafeKit nog niet kent. De demonstratie toont een cluster in actie, de voorbeelden laten zien hoe redundantie en hoge beschikbaarheid met SafeKit worden bereikt, en de laatste hoofdstukken helpen u kiezen tussen een cluster van virtuele machines en een toepassingscluster en benadrukken wat SafeKit onderscheidt van andere oplossingen. De video vermeldt ook dat SafeKit in veel landen wordt verkocht met Milestone.
 
 De video is verdeeld in 6 hoofdstukken: Inleiding, Demonstratie van SafeKit, Voorbeelden van oplossingen voor redundantie en hoge beschikbaarheid, SafeKit wordt in veel landen verkocht met Milestone, Kies tussen 2 oplossingen: virtuele machine of toepassingscluster en Onderscheidende voordelen.
 
-De video duurt 9:43 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

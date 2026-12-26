@@ -51,13 +51,11 @@ De SafeKit-webconsole: clusterconfiguratie, moduleconfiguratie en -bewaking, en 
 
 ## Overzicht {#overview}
 
-De SafeKit-webconsole: clusterconfiguratie, moduleconfiguratie en -bewaking, en beveiliging van de console.
-
 De video is de referentie voor het dagelijkse gebruik van SafeKit. Hij behandelt de configuratie van het cluster en van een nieuwe module, de bewaking van mirror- en farm-modules in de console, de tijdlijn van modulestatussen, de logbestanden en de resources, vervolgens support en onderhoud, geavanceerd gebruik en de beveiliging van de webconsole.
 
 De video is verdeeld in 7 hoofdstukken: Overzicht, Configuratie van het cluster, Configuratie van een nieuwe module, Modulebewaking, Support en onderhoud, Geavanceerd gebruik en De webconsole beveiligen.
 
-De video duurt 34:03 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

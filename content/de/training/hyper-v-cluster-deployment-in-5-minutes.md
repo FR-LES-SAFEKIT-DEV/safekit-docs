@@ -43,13 +43,11 @@ Bereitstellen und Verwalten eines Hyper-V-Clusters mit Echtzeit-Replikation ganz
 
 ## Überblick {#overview}
 
-Bereitstellen und Verwalten eines Hyper-V-Clusters mit Echtzeit-Replikation ganzer virtueller Maschinen und automatischem Failover.
-
 Das Szenario beginnt mit zwei Hyper-V-Knoten, die zwei virtuelle Maschinen hosten. Sie konfigurieren den Cluster und die beiden hyperv.safe-Module, starten die Replikation und testen dann eine Migration sowie ein Failover nach dem Absturz eines Knotens. So sehen Sie am schnellsten, was SafeKit einer Hyper-V-Infrastruktur bringt – ohne Shared Storage.
 
 Das Video ist in 3 Kapitel unterteilt: 2 Hyper-V-Knoten und 2 virtuelle Maschinen, Cluster und zwei hyperv.safe-Module konfigurieren und VM-Replikation, Migration und Failover bei Absturz starten und testen.
 
-Das Video dauert 5:15 und ist in englischer Sprache. Das im Video verwendete Demonstrationsvideo kann unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Das im Video verwendete Demonstrationsvideo kann unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

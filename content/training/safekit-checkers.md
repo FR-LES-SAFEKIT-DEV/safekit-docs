@@ -44,13 +44,11 @@ The SafeKit checkers, which apply to both mirror and farm modules, including the
 
 ## Overview {#overview}
 
-The SafeKit checkers, which apply to both mirror and farm modules, including the restart checkers.
-
 Checkers are the part of a module that detects failures and decides on a restart or a failover. The video presents the errd checker for processes and services, the interface and virtual IP address checkers, custom checkers based on a user script, the split brain checker used in case of network isolation, the tcp, ping and module checkers, and how the module state changes with checkers.
 
 The video is divided into 7 chapters: Overview, Process and service monitoring checker (&lt;errd&gt;), Network interface and virtual IP checkers (&lt;intf&gt; and &lt;ip&gt;), Custom checker based on a user script (&lt;custom&gt;), Split brain checker in case of network isolation (&lt;splitbrain&gt;), &lt;tcp&gt;, &lt;ping&gt;, &lt;module&gt; checkers and Module state transitions with checkers.
 
-The video lasts 20:34 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

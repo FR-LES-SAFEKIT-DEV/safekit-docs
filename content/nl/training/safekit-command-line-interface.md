@@ -45,13 +45,11 @@ De SafeKit-opdrachtregelinterface: clusterconfiguratie, moduleconfiguratie, en b
 
 ## Overzicht {#overview}
 
-De SafeKit-opdrachtregelinterface: clusterconfiguratie, moduleconfiguratie, en bewaking en beheer van modules.
-
 De opdrachtregel is handig om het beheer van een SafeKit-cluster te automatiseren en te scripten. De video toont een volledig scenario op twee nodes: een module installeren en configureren op node 1, node 2 configureren vanaf node 1, de module starten en stoppen op beide nodes, en vervolgens het cluster beheren en bewaken.
 
 De video is verdeeld in 4 hoofdstukken: Overzicht, Het SafeKit-cluster configureren, Een SafeKit-module configureren en Beheren en bewaken.
 
-De video duurt 15:53 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

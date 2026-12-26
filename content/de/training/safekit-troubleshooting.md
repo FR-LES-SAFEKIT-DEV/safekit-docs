@@ -55,13 +55,11 @@ So beheben Sie Probleme mit SafeKit durch die Analyse von Logs und deren Meldung
 
 ## Überblick {#overview}
 
-So beheben Sie Probleme mit SafeKit durch die Analyse von Logs und deren Meldungen, damit Sie Störungen selbst lösen können.
-
 Das Video zeigt, wie Sie die Ursache eines Problems selbst finden, bevor Sie den Support kontaktieren. Es erklärt, wie Sie die Logs analysieren, eine Anwendung ohne SafeKit ausführen sowie Module-Snapshots erstellen und diagnostizieren, und geht dann die typischen Probleme der Webkonsole, der Befehlszeile, der mirror-Module, der farm-Module und der Checker durch.
 
 Das Video ist in 9 Kapitel unterteilt: Einführung, Logs selbst analysieren, Eine Anwendung ohne SafeKit ausführen, Module-Snapshots erstellen und diagnostizieren, Probleme mit der Webkonsole, Probleme mit der Befehlszeile, mirror-Probleme, farm-Probleme und Checker-Probleme.
 
-Das Video dauert 31:24 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

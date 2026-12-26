@@ -43,13 +43,11 @@ Wie SafeKit einen Farm-Cluster mit Netzwerk-Lastverteilung und automatischem Fai
 
 ## Überblick {#overview}
 
-Wie SafeKit einen Farm-Cluster mit Netzwerk-Lastverteilung und automatischem Failover umsetzt.
-
 Das Szenario verwendet zwei Knoten mit dem Webserver Apache. Sie konfigurieren den Cluster und das Modul farm.safe, starten das Modul und prüfen, wie der Netzwerkverkehr auf die Knoten verteilt wird. Das letzte Kapitel testet das Failover beim Absturz eines Knotens: Der verbleibende Knoten bedient weiterhin die Anfragen.
 
 Das Video ist in 3 Kapitel unterteilt: 2 Knoten mit Apache, Cluster und farm.safe-Modul konfigurieren und Netzwerk-Lastverteilung starten und testen, Failover bei Absturz.
 
-Das Video dauert 5:04 und ist in englischer Sprache. Das im Video verwendete Demonstrationsvideo kann unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Das im Video verwendete Demonstrationsvideo kann unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

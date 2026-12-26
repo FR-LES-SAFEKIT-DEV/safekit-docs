@@ -38,13 +38,11 @@ How to navigate the SafeKit training platform, its training modules and certific
 
 ## Overview {#overview}
 
-How to navigate the SafeKit training platform, its training modules and certifications, and earn a certificate for free.
-
 The tutorial is aimed at anyone who wants to learn SafeKit at their own pace. It explains how the training platform is organized into modules, how the quizzes at the end of the modules lead to certificates at different levels, and how to publish your certificate on your LinkedIn profile. To get your credentials, click Contact in the top menu of the training platform.
 
 The video is divided into 4 chapters: The Training and Certification Platform, What is a SafeKit Training Module?, How to Earn a SafeKit Certificate? and Share Your Certificate on LinkedIn.
 
-The video lasts 6:12 and is in English. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

@@ -51,13 +51,11 @@ La console web di SafeKit: configurazione del cluster, configurazione e monitora
 
 ## Panoramica {#overview}
 
-La console web di SafeKit: configurazione del cluster, configurazione e monitoraggio dei moduli e messa in sicurezza della console.
-
 Il video è il riferimento per l'uso quotidiano di SafeKit. Copre la configurazione del cluster e di un nuovo modulo, il monitoraggio dei moduli mirror e farm nella console, la timeline degli stati dei moduli, i log e le risorse, poi il supporto e la manutenzione, l'uso avanzato e la sicurezza della console web.
 
 Il video è suddiviso in 7 capitoli: Panoramica, Configurazione del cluster, Configurazione di un nuovo modulo, Monitoraggio dei moduli, Supporto e manutenzione, Uso avanzato e Messa in sicurezza della console web.
 
-Il video dura 34:03 ed è in inglese. Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

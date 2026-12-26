@@ -49,13 +49,11 @@ De SafeKit farm-module in detail: netwerkbelastingverdeling, failover, herstarts
 
 ## Overzicht {#overview}
 
-De SafeKit farm-module in detail: netwerkbelastingverdeling, failover, herstartscripts en interne parameters.
-
 Dit is een verdiepende video voor wie eigen farm-modules configureert. De video doorloopt het bestand userconfig.xml van een farm-module: de farm-heartbeats, het virtuele IP-adres en de regels voor belastingverdeling, daarna de herstartscripts start_both en stop_both en de farm-statusovergangen. Basiskennis van de webconsole wordt aanbevolen.
 
 De video is verdeeld in 6 hoofdstukken: Overzicht, Overzicht van userconfig.xml, Farm-heartbeats (&lt;farm&gt;), Virtueel IP-adres en regels voor belastingverdeling (&lt;vip&gt;), Scripts start_both / stop_both en Farm-statusovergangen.
 
-De video duurt 16:17 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

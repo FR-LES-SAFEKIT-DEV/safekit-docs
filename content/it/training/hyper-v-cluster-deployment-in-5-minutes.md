@@ -43,13 +43,11 @@ Distribuite e gestite un cluster Hyper-V con replica in tempo reale di intere ma
 
 ## Panoramica {#overview}
 
-Distribuite e gestite un cluster Hyper-V con replica in tempo reale di intere macchine virtuali e failover automatico.
-
 Lo scenario parte da due nodi Hyper-V che ospitano due macchine virtuali. Configurate il cluster e i due moduli hyperv.safe, avviate la replica, poi testate una migrazione e un failover dopo il crash di un nodo. È il modo più rapido per vedere cosa SafeKit apporta a un'infrastruttura Hyper-V, senza storage condiviso.
 
 Il video è suddiviso in 3 capitoli: 2 nodi Hyper-V e 2 macchine virtuali, Configurare il cluster e due moduli hyperv.safe e Avviare e testare la replica delle VM, migrazione, failover in caso di crash.
 
-Il video dura 5:15 ed è in inglese. Il video di dimostrazione utilizzato nel video può essere scaricato qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Il video di dimostrazione utilizzato nel video può essere scaricato qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

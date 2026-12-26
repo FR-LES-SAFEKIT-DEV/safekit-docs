@@ -43,13 +43,11 @@ videos:
 
 ## 概述 {#overview}
 
-了解 SafeKit mirror 集群如何与 Microsoft SQL Server 配合工作:实时复制和自动故障切换。
-
 该场景使用两个运行 Microsoft SQL Server 的节点。您需要配置集群和 mirror.safe 模块,启动 SQL Server 数据的复制,然后测试迁移和崩溃后的故障切换。数据在第二台服务器上保持可用,无需任何共享存储或 SQL Server Always On 配置。
 
 本视频分为 3 个章节:2 个运行 SQL Server 的节点、配置集群和 mirror.safe 模块、启动并测试 SQL 复制、迁移、崩溃时的故障切换。
 
-视频时长 8:48,语言为英语。视频中使用的演示视频可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
+视频中使用的演示视频可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
 
 ## 您将学到什么 {#what-you-will-learn}
 

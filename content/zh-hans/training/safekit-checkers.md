@@ -51,13 +51,11 @@ SafeKit checker 同时适用于 mirror 和 farm 模块,包括重启 checker。
 
 ## 概述 {#overview}
 
-SafeKit checker 同时适用于 mirror 和 farm 模块,包括重启 checker。
-
 Checker 是模块中负责检测故障并决定重启或故障切换的部分。本视频介绍用于进程和服务的 errd checker、接口和虚拟 IP 地址 checker、基于用户脚本的自定义 checker、网络隔离时使用的 split brain checker、tcp、ping 和 module checker,以及模块状态如何随 checker 变化。
 
 本视频分为 7 个章节:概述、进程和服务监控 checker (&lt;errd&gt;)、网络接口和虚拟 IP checker (&lt;intf&gt; 和 &lt;ip&gt;)、基于用户脚本的自定义 checker (&lt;custom&gt;)、网络隔离时的 split brain checker (&lt;splitbrain&gt;)、&lt;tcp&gt;、&lt;ping&gt;、&lt;module&gt; checker、借助 checker 实现的模块状态转换。
 
-视频时长 20:34,语言为英语。视频中使用的 PowerPoint 幻灯片可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
+视频中使用的 PowerPoint 幻灯片可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
 
 ## 您将学到什么 {#what-you-will-learn}
 

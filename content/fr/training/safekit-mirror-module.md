@@ -53,13 +53,11 @@ Le module mirror SafeKit en détail : scripts de redémarrage, paramètres inter
 
 ## Présentation {#overview}
 
-Le module mirror SafeKit en détail : scripts de redémarrage, paramètres internes dans userconfig.xml et fonctionnement.
-
 Cette vidéo approfondie s'adresse à ceux qui configurent leurs propres modules. Elle parcourt le fichier userconfig.xml d'un module mirror : les heartbeats, l'adresse IP virtuelle, la réplication de fichiers en temps réel et son fonctionnement, puis les scripts de redémarrage start_prim et stop_prim et les transitions d'état mirror. Une connaissance de base de la console web est recommandée.
 
 La vidéo est divisée en 8 chapitres : Présentation, Présentation de userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Adresse IP virtuelle (&lt;vip&gt;), Réplication de fichiers en temps réel (&lt;rfs&gt;), Comment fonctionne la réplication de fichiers en temps réel ?, Scripts start_prim / stop_prim et Transitions d'état mirror.
 
-La vidéo dure 26:54 et est en anglais. Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

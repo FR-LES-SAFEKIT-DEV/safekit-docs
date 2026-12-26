@@ -36,13 +36,11 @@ How SafeKit implements a farm cluster with network load balancing and automatic 
 
 ## Overview {#overview}
 
-How SafeKit implements a farm cluster with network load balancing and automatic failover.
-
 The scenario uses two nodes running the Apache web server. You configure the cluster and the farm.safe module, then start the module and check how the network traffic is distributed between the nodes. The last chapter tests the failover when a node crashes: the remaining node keeps serving the requests.
 
 The video is divided into 3 chapters: 2 nodes with Apache, Configure the cluster and the farm.safe module and Start and test network load balancing, failover on crash.
 
-The video lasts 5:04 and is in English. The demonstration video used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The demonstration video used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

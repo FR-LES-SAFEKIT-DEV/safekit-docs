@@ -45,13 +45,11 @@ Comment naviguer sur la plateforme de formation SafeKit, ses modules de formatio
 
 ## Présentation {#overview}
 
-Comment naviguer sur la plateforme de formation SafeKit, ses modules de formation et ses certifications, et obtenir gratuitement un certificat.
-
 Ce tutoriel s'adresse à toute personne souhaitant apprendre SafeKit à son rythme. Il explique comment la plateforme de formation est organisée en modules, comment les quiz en fin de module mènent à des certificats de différents niveaux, et comment publier votre certificat sur votre profil LinkedIn. Pour obtenir vos identifiants, cliquez sur Contact dans le menu supérieur de la plateforme de formation.
 
 La vidéo est divisée en 4 chapitres : La plateforme de formation et de certification, Qu'est-ce qu'un module de formation SafeKit ?, Comment obtenir un certificat SafeKit ? et Partagez votre certificat sur LinkedIn.
 
-La vidéo dure 6:12 et est en anglais. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

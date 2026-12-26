@@ -38,13 +38,11 @@ The distinctive advantages of the SafeKit high availability software compared to
 
 ## Overview {#overview}
 
-The distinctive advantages of the SafeKit high availability software compared to the competition: virtual machine clusters, mirror clusters and farm clusters.
-
 SafeKit is compared with the usual alternatives, from clusters of virtual machines to the mirror cluster, which replicates files in real time between two servers, and the farm cluster, which balances the network load between several servers. The longest chapter is dedicated to the mirror cluster, the architecture used for databases and file servers.
 
 The video is divided into 4 chapters: Introduction, Cluster of virtual machines, Mirror cluster and Farm cluster.
 
-The video lasts 13:20 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

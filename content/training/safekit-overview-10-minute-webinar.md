@@ -42,13 +42,11 @@ A 10-minute introduction to SafeKit, the high availability software that ensures
 
 ## Overview {#overview}
 
-A 10-minute introduction to SafeKit, the high availability software that ensures 24/7 uptime for business-critical applications.
-
 It is the best starting point if you do not know SafeKit yet. The demonstration shows a cluster at work, the examples show how redundancy and high availability are obtained with SafeKit, and the last chapters help you decide between a virtual machine cluster and an application cluster and recall what makes SafeKit different from other solutions. The video also mentions that SafeKit is sold in many countries with Milestone.
 
 The video is divided into 6 chapters: Introduction, Demonstration of SafeKit, Examples of redundancy and high availability solution, SafeKit sold in many different countries with Milestone, Choose between 2 solutions: virtual machine or application cluster and Distinctive advantages.
 
-The video lasts 9:43 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

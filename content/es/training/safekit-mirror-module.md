@@ -53,13 +53,11 @@ El módulo mirror de SafeKit en detalle: scripts de reinicio, parámetros intern
 
 ## Resumen {#overview}
 
-El módulo mirror de SafeKit en detalle: scripts de reinicio, parámetros internos en userconfig.xml y funcionamiento.
-
 Es un análisis en profundidad para quienes configuran sus propios módulos. Recorre el archivo userconfig.xml de un módulo mirror: los heartbeats, la dirección IP virtual, la replicación de archivos en tiempo real y su funcionamiento, y después los scripts de reinicio start_prim y stop_prim y las transiciones de estado de mirror. Se recomienda tener conocimientos básicos de la consola web.
 
 El vídeo se divide en 8 capítulos: Introducción, Descripción general de userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Dirección IP virtual (&lt;vip&gt;), Replicación de archivos en tiempo real (&lt;rfs&gt;), ¿Cómo funciona la replicación de archivos en tiempo real?, Scripts start_prim / stop_prim y Transiciones de estado de mirror.
 
-El vídeo dura 26:54 y está en inglés. Las diapositivas de PowerPoint utilizadas en el vídeo se pueden descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
+Las diapositivas de PowerPoint utilizadas en el vídeo se pueden descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
 
 ## Qué aprenderá {#what-you-will-learn}
 

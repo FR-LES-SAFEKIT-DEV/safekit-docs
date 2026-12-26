@@ -49,13 +49,11 @@ Le module farm SafeKit en détail : équilibrage de charge réseau, failover, sc
 
 ## Présentation {#overview}
 
-Le module farm SafeKit en détail : équilibrage de charge réseau, failover, scripts de redémarrage et paramètres internes.
-
 Cette vidéo approfondie s'adresse à ceux qui configurent leurs propres modules farm. Elle parcourt le fichier userconfig.xml d'un module farm : les heartbeats farm, l'adresse IP virtuelle et les règles d'équilibrage de charge, puis les scripts de redémarrage start_both et stop_both et les transitions d'état farm. Une connaissance de base de la console web est recommandée.
 
 La vidéo est divisée en 6 chapitres : Présentation, Présentation de userconfig.xml, Heartbeats farm (&lt;farm&gt;), Adresse IP virtuelle et règles d'équilibrage de charge (&lt;vip&gt;), Scripts start_both / stop_both et Transitions d'état farm.
 
-La vidéo dure 16:17 et est en anglais. Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

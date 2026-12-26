@@ -55,13 +55,11 @@ Hoe u SafeKit troubleshoot door logbestanden en hun berichten te analyseren, zod
 
 ## Overzicht {#overview}
 
-Hoe u SafeKit troubleshoot door logbestanden en hun berichten te analyseren, zodat u problemen zelf kunt oplossen.
-
 De video leert u hoe u zelf de oorzaak van een probleem vindt voordat u contact opneemt met de support. Hij toont hoe u de logbestanden analyseert, hoe u een toepassing zonder SafeKit uitvoert, hoe u module snapshots maakt en diagnosticeert, en behandelt daarna de typische problemen met de webconsole, de opdrachtregel, mirror-modules, farm-modules en checkers.
 
 De video is verdeeld in 9 hoofdstukken: Inleiding, De logbestanden zelf analyseren, Een toepassing zonder SafeKit uitvoeren, Module snapshots maken en diagnosticeren, Problemen met de webconsole, Problemen met de opdrachtregel, Mirror-problemen, Farm-problemen en Checker-problemen.
 
-De video duurt 31:24 en is in het Engels. De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De PowerPoint-slides die in de video worden gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

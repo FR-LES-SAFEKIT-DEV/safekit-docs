@@ -45,13 +45,11 @@ L'interfaccia a riga di comando di SafeKit: configurazione del cluster, configur
 
 ## Panoramica {#overview}
 
-L'interfaccia a riga di comando di SafeKit: configurazione del cluster, configurazione dei moduli, monitoraggio e controllo dei moduli.
-
 La riga di comando è utile per automatizzare e scriptare l'amministrazione di un cluster SafeKit. Il video presenta uno scenario completo su due nodi: installare e configurare un modulo sul nodo 1, configurare il nodo 2 dal nodo 1, avviare e arrestare il modulo su entrambi i nodi, quindi controllare e monitorare il cluster.
 
 Il video è suddiviso in 4 capitoli: Panoramica, Configurare il cluster SafeKit, Configurare un modulo SafeKit e Controllo e monitoraggio.
 
-Il video dura 15:53 ed è in inglese. Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

@@ -49,13 +49,11 @@ Eine 10-minütige Einführung in SafeKit, die Hochverfügbarkeitssoftware, die e
 
 ## Überblick {#overview}
 
-Eine 10-minütige Einführung in SafeKit, die Hochverfügbarkeitssoftware, die einen 24/7-Betrieb geschäftskritischer Anwendungen sicherstellt.
-
 Es ist der beste Einstieg, wenn Sie SafeKit noch nicht kennen. Die Demonstration zeigt einen Cluster im Betrieb, die Beispiele zeigen, wie mit SafeKit Redundanz und Hochverfügbarkeit erreicht werden, und die letzten Kapitel helfen Ihnen bei der Entscheidung zwischen einem Cluster virtueller Maschinen und einem Anwendungscluster und rufen in Erinnerung, was SafeKit von anderen Lösungen unterscheidet. Das Video erwähnt außerdem, dass SafeKit in vielen Ländern mit Milestone vertrieben wird.
 
 Das Video ist in 6 Kapitel unterteilt: Einführung, Demonstration von SafeKit, Beispiele für Redundanz- und Hochverfügbarkeitslösungen, SafeKit wird in vielen Ländern mit Milestone vertrieben, Die Wahl zwischen 2 Lösungen: virtuelle Maschine oder Anwendungscluster und Besondere Vorteile.
 
-Das Video dauert 9:43 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

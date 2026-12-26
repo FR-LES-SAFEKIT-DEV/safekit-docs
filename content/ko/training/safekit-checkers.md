@@ -51,13 +51,11 @@ mirror 모듈과 farm 모듈 모두에 적용되는 SafeKit checker와 재시작
 
 ## 개요 {#overview}
 
-mirror 모듈과 farm 모듈 모두에 적용되는 SafeKit checker와 재시작 checker를 설명합니다.
-
 checker는 장애를 감지하고 재시작 또는 failover 여부를 결정하는 모듈의 구성 요소입니다. 이 동영상에서는 프로세스와 서비스용 errd checker, 인터페이스 및 가상 IP 주소 checker, 사용자 스크립트 기반의 사용자 정의 checker, 네트워크 격리 시 사용하는 split brain checker, tcp, ping, module checker, 그리고 checker에 따라 모듈 상태가 변경되는 방식을 소개합니다.
 
 동영상은 7개의 챕터로 구성되어 있습니다: 개요, 프로세스 및 서비스 모니터링 checker (&lt;errd&gt;), 네트워크 인터페이스 및 가상 IP checker (&lt;intf&gt; 및 &lt;ip&gt;), 사용자 스크립트 기반 사용자 정의 checker (&lt;custom&gt;), 네트워크 격리 시 split brain checker (&lt;splitbrain&gt;), &lt;tcp&gt;, &lt;ping&gt;, &lt;module&gt; checker, checker에 따른 모듈 상태 전환.
 
-동영상 길이는 20:34이며 영어로 제공됩니다. 동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
+동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
 
 ## 학습 내용 {#what-you-will-learn}
 

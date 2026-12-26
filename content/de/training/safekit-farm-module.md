@@ -49,13 +49,11 @@ Das SafeKit-farm-Modul im Detail: Netzwerk-Lastverteilung, Failover, Neustartskr
 
 ## Überblick {#overview}
 
-Das SafeKit-farm-Modul im Detail: Netzwerk-Lastverteilung, Failover, Neustartskripte und interne Parameter.
-
 Dies ist ein vertiefender Einblick für alle, die eigene farm-Module konfigurieren. Das Video führt durch die Datei userconfig.xml eines farm-Moduls: die Farm-Heartbeats, die virtuelle IP-Adresse und die Lastverteilungsregeln, dann die Neustartskripte start_both und stop_both sowie die Zustandsübergänge der Farm. Grundkenntnisse der Webkonsole werden empfohlen.
 
 Das Video ist in 6 Kapitel unterteilt: Überblick, Überblick über userconfig.xml, Farm-Heartbeats (&lt;farm&gt;), Virtuelle IP-Adresse und Lastverteilungsregeln (&lt;vip&gt;), Skripte start_both / stop_both und Zustandsübergänge der Farm.
 
-Das Video dauert 16:17 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

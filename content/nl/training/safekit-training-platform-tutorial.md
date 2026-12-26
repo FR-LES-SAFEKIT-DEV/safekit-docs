@@ -45,13 +45,11 @@ Hoe u navigeert op het SafeKit-trainingsplatform, de trainingsmodules en certifi
 
 ## Overzicht {#overview}
 
-Hoe u navigeert op het SafeKit-trainingsplatform, de trainingsmodules en certificeringen, en gratis een certificaat behaalt.
-
 De tutorial is bedoeld voor iedereen die SafeKit in eigen tempo wil leren. Hij legt uit hoe het trainingsplatform in modules is georganiseerd, hoe de quizzen aan het einde van de modules leiden tot certificaten op verschillende niveaus en hoe u uw certificaat op uw LinkedIn-profiel publiceert. Klik voor uw inloggegevens op Contact in het bovenste menu van het trainingsplatform.
 
 De video is verdeeld in 4 hoofdstukken: Het trainings- en certificeringsplatform, Wat is een SafeKit-trainingsmodule?, Hoe behaalt u een SafeKit-certificaat? en Deel uw certificaat op LinkedIn.
 
-De video duurt 6:12 en is in het Engels. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

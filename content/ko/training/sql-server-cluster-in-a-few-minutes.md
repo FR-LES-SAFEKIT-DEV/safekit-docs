@@ -43,13 +43,11 @@ SafeKit mirror 클러스터가 Microsoft SQL Server와 함께 동작하는 방�
 
 ## 개요 {#overview}
 
-SafeKit mirror 클러스터가 Microsoft SQL Server와 함께 동작하는 방법: 실시간 복제와 자동 failover.
-
 이 시나리오에서는 Microsoft SQL Server가 설치된 두 개의 노드를 사용합니다. 클러스터와 mirror.safe 모듈을 구성하고 SQL Server 데이터의 복제를 시작한 다음, 마이그레이션과 장애 후 failover를 테스트합니다. 공유 스토리지나 SQL Server Always On 구성 없이도 두 번째 서버에서 데이터를 계속 사용할 수 있습니다.
 
 동영상은 3개의 챕터로 구성되어 있습니다: SQL Server가 있는 2개 노드, 클러스터 및 mirror.safe 모듈 구성, SQL 복제 시작 및 테스트, 마이그레이션, 장애 시 failover.
 
-동영상 길이는 8:48이며 영어로 제공됩니다. 동영상에 사용된 시연 동영상은 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
+동영상에 사용된 시연 동영상은 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
 
 ## 학습 내용 {#what-you-will-learn}
 

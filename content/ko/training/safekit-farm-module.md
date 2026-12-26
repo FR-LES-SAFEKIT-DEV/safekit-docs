@@ -49,13 +49,11 @@ SafeKit farm 모듈 상세 설명: 네트워크 로드 밸런싱, failover, 재�
 
 ## 개요 {#overview}
 
-SafeKit farm 모듈 상세 설명: 네트워크 로드 밸런싱, failover, 재시작 스크립트, 내부 파라미터.
-
 자체 farm 모듈을 구성하는 사용자를 위한 심층 설명입니다. farm 모듈의 userconfig.xml 파일을 따라가며 farm heartbeat, 가상 IP 주소, 로드 밸런싱 규칙을 살펴본 다음 start_both 및 stop_both 재시작 스크립트와 farm 상태 전환을 설명합니다. 웹 콘솔에 대한 기본 지식이 있으면 좋습니다.
 
 동영상은 6개의 챕터로 구성되어 있습니다: 개요, userconfig.xml 개요, Farm heartbeat (&lt;farm&gt;), 가상 IP 주소 및 로드 밸런싱 규칙 (&lt;vip&gt;), start_both / stop_both 스크립트, Farm 상태 전환.
 
-동영상 길이는 16:17이며 영어로 제공됩니다. 동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
+동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
 
 ## 학습 내용 {#what-you-will-learn}
 

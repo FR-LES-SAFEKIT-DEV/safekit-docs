@@ -43,13 +43,11 @@ Hoe SafeKit een farm-cluster implementeert met netwerkbelastingverdeling en auto
 
 ## Overzicht {#overview}
 
-Hoe SafeKit een farm-cluster implementeert met netwerkbelastingverdeling en automatische failover.
-
 Het scenario gebruikt twee nodes met de Apache-webserver. U configureert het cluster en de farm.safe-module, start vervolgens de module en controleert hoe het netwerkverkeer over de nodes wordt verdeeld. Het laatste hoofdstuk test de failover wanneer een node crasht: de overgebleven node blijft de aanvragen afhandelen.
 
 De video is verdeeld in 3 hoofdstukken: 2 nodes met Apache, Het cluster en de farm.safe-module configureren en Netwerkbelastingverdeling starten en testen, failover bij crash.
 
-De video duurt 5:04 en is in het Engels. De demonstratievideo die in de video wordt gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De demonstratievideo die in de video wordt gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 

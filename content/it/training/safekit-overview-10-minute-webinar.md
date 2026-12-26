@@ -49,13 +49,11 @@ Un'introduzione di 10 minuti a SafeKit, il software di alta disponibilità che g
 
 ## Panoramica {#overview}
 
-Un'introduzione di 10 minuti a SafeKit, il software di alta disponibilità che garantisce la continuità operativa 24/7 delle applicazioni business-critical.
-
 È il miglior punto di partenza se non conoscete ancora SafeKit. La dimostrazione mostra un cluster in funzione, gli esempi illustrano come si ottengono ridondanza e alta disponibilità con SafeKit, e gli ultimi capitoli aiutano a scegliere tra un cluster di macchine virtuali e un cluster applicativo e ricordano che cosa distingue SafeKit dalle altre soluzioni. Il video menziona anche che SafeKit è venduto in molti paesi con Milestone.
 
 Il video è suddiviso in 6 capitoli: Introduzione, Dimostrazione di SafeKit, Esempi di soluzioni di ridondanza e alta disponibilità, SafeKit venduto in molti paesi con Milestone, Scegliere tra 2 soluzioni: macchina virtuale o cluster applicativo e Vantaggi distintivi.
 
-Il video dura 9:43 ed è in inglese. Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

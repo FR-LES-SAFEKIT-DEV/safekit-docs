@@ -42,13 +42,11 @@ The SafeKit farm module in detail: network load balancing, failover, restart scr
 
 ## Overview {#overview}
 
-The SafeKit farm module in detail: network load balancing, failover, restart scripts and internal parameters.
-
 This is a deep dive for people who configure their own farm modules. It walks through the userconfig.xml file of a farm module: the farm heartbeats, the virtual IP address and the load balancing rules, then the start_both and stop_both restart scripts and the farm state transitions. Basic knowledge of the web console is recommended.
 
 The video is divided into 6 chapters: Overview, Overview of userconfig.xml, Farm heartbeats (&lt;farm&gt;), Virtual IP address and load balancing rules (&lt;vip&gt;), start_both / stop_both scripts and Farm state transitions.
 
-The video lasts 16:17 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

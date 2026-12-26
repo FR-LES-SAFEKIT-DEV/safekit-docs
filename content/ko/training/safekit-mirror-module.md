@@ -53,13 +53,11 @@ SafeKit mirror 모듈 상세 설명: 재시작 스크립트, userconfig.xml의 �
 
 ## 개요 {#overview}
 
-SafeKit mirror 모듈 상세 설명: 재시작 스크립트, userconfig.xml의 내부 파라미터, 운영.
-
 자체 모듈을 구성하는 사용자를 위한 심층 설명입니다. mirror 모듈의 userconfig.xml 파일을 따라가며 heartbeat, 가상 IP 주소, 실시간 파일 복제와 그 동작 방식을 살펴본 다음 start_prim 및 stop_prim 재시작 스크립트와 mirror 상태 전환을 설명합니다. 웹 콘솔에 대한 기본 지식이 있으면 좋습니다.
 
 동영상은 8개의 챕터로 구성되어 있습니다: 개요, userconfig.xml 개요, Heartbeat (&lt;hearbeat&gt;), 가상 IP 주소 (&lt;vip&gt;), 실시간 파일 복제 (&lt;rfs&gt;), 실시간 파일 복제는 어떻게 동작합니까?, start_prim / stop_prim 스크립트, Mirror 상태 전환.
 
-동영상 길이는 26:54이며 영어로 제공됩니다. 동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
+동영상에 사용된 PowerPoint 슬라이드는 아래에서 다운로드할 수 있습니다. 더 알아보려면 이 페이지 하단의 관련 페이지를 참고하거나 SafeKit 교육 플랫폼에서 무료 퀴즈를 풀어 보십시오.
 
 ## 학습 내용 {#what-you-will-learn}
 

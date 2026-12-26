@@ -51,13 +51,11 @@ La consola web de SafeKit: configuración del clúster, configuración y supervi
 
 ## Resumen {#overview}
 
-La consola web de SafeKit: configuración del clúster, configuración y supervisión de módulos, y protección de la consola.
-
 El vídeo es la referencia para el uso diario de SafeKit. Cubre la configuración del clúster y de un módulo nuevo, la supervisión de los módulos mirror y farm en la consola, la cronología de los estados de los módulos, los logs y los recursos, y después el soporte y el mantenimiento, el uso avanzado y la seguridad de la consola web.
 
 El vídeo se divide en 7 capítulos: Introducción, Configuración del clúster, Configuración de un módulo nuevo, Supervisión de módulos, Soporte y mantenimiento, Uso avanzado y Protección de la consola web.
 
-El vídeo dura 34:03 y está en inglés. Las diapositivas de PowerPoint utilizadas en el vídeo se pueden descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
+Las diapositivas de PowerPoint utilizadas en el vídeo se pueden descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
 
 ## Qué aprenderá {#what-you-will-learn}
 

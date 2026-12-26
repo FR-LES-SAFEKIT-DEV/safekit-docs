@@ -45,13 +45,11 @@ A interface de linha de comandos do SafeKit: configuração do cluster, configur
 
 ## Resumo {#overview}
 
-A interface de linha de comandos do SafeKit: configuração do cluster, configuração de módulos, e monitorização e controlo dos módulos.
-
 A linha de comandos é útil para automatizar e criar scripts de administração de um cluster SafeKit. O vídeo apresenta um cenário completo com dois nós: instalar e configurar um módulo no nó 1, configurar o nó 2 a partir do nó 1, iniciar e parar o módulo em ambos os nós e, por fim, controlar e monitorizar o cluster.
 
 O vídeo está dividido em 4 capítulos: Visão geral, Configurar o cluster SafeKit, Configurar um módulo SafeKit e Controlar e monitorizar.
 
-O vídeo tem a duração de 15:53 e está em inglês. Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
+Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
 
 ## O que vai aprender {#what-you-will-learn}
 

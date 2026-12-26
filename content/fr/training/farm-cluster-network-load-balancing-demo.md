@@ -43,13 +43,11 @@ Comment SafeKit met en œuvre un cluster farm avec équilibrage de charge résea
 
 ## Présentation {#overview}
 
-Comment SafeKit met en œuvre un cluster farm avec équilibrage de charge réseau et failover automatique.
-
 Le scénario utilise deux nœuds exécutant le serveur web Apache. Vous configurez le cluster et le module farm.safe, puis vous démarrez le module et vérifiez comment le trafic réseau est réparti entre les nœuds. Le dernier chapitre teste le failover lors de la panne d'un nœud : le nœud restant continue de traiter les requêtes.
 
 La vidéo est divisée en 3 chapitres : 2 nœuds avec Apache, Configurer le cluster et le module farm.safe et Démarrer et tester l'équilibrage de charge réseau, failover en cas de panne.
 
-La vidéo dure 5:04 et est en anglais. La vidéo de démonstration utilisée dans la vidéo peut être téléchargée ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+La vidéo de démonstration utilisée dans la vidéo peut être téléchargée ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

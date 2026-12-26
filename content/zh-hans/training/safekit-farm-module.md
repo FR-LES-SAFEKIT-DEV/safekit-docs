@@ -49,13 +49,11 @@ videos:
 
 ## 概述 {#overview}
 
-详解 SafeKit farm 模块:网络负载均衡、故障切换、重启脚本和内部参数。
-
 本视频面向需要自行配置 farm 模块的用户,进行深入讲解。内容涵盖 farm 模块的 userconfig.xml 文件:farm heartbeat、虚拟 IP 地址和负载均衡规则,然后是 start_both 和 stop_both 重启脚本以及 farm 状态转换。建议具备 Web 控制台的基础知识。
 
 本视频分为 6 个章节:概述、userconfig.xml 概述、Farm heartbeat (&lt;farm&gt;)、虚拟 IP 地址和负载均衡规则 (&lt;vip&gt;)、start_both / stop_both 脚本、Farm 状态转换。
 
-视频时长 16:17,语言为英语。视频中使用的 PowerPoint 幻灯片可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
+视频中使用的 PowerPoint 幻灯片可在下方下载。如需深入了解,请查看本页末尾的相关页面,或在 SafeKit 培训平台上完成免费测验。
 
 ## 您将学到什么 {#what-you-will-learn}
 

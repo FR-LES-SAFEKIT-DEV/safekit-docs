@@ -55,13 +55,11 @@ Comment dépanner SafeKit en analysant les journaux et leurs messages, afin de r
 
 ## Présentation {#overview}
 
-Comment dépanner SafeKit en analysant les journaux et leurs messages, afin de résoudre vous-même les problèmes.
-
 La vidéo apprend à trouver soi-même la cause d'un problème avant de contacter le support. Elle montre comment analyser les journaux, comment exécuter une application sans SafeKit, comment réaliser et diagnostiquer des snapshots de module, puis passe en revue les problèmes typiques de la console web, de la ligne de commande, des modules mirror, des modules farm et des checkers.
 
 La vidéo est divisée en 9 chapitres : Introduction, Analyser soi-même les journaux, Exécuter une application sans SafeKit, Réaliser et diagnostiquer des snapshots de module, Problèmes de la console web, Problèmes de la ligne de commande, Problèmes mirror, Problèmes farm et Problèmes de checkers.
 
-La vidéo dure 31:24 et est en anglais. Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+Les diapositives PowerPoint utilisées dans la vidéo peuvent être téléchargées ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

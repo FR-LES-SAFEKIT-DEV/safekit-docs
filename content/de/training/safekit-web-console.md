@@ -51,13 +51,11 @@ Die SafeKit-Webkonsole: Cluster-Konfiguration, Modulkonfiguration und -überwach
 
 ## Überblick {#overview}
 
-Die SafeKit-Webkonsole: Cluster-Konfiguration, Modulkonfiguration und -überwachung sowie Absicherung der Konsole.
-
 Das Video ist die Referenz für die tägliche Arbeit mit SafeKit. Es behandelt die Konfiguration des Clusters und eines neuen Moduls, die Überwachung von mirror- und farm-Modulen in der Konsole, die Zeitleiste der Modulzustände, die Logs und die Ressourcen sowie anschließend Support und Wartung, die erweiterte Nutzung und die Sicherheit der Webkonsole.
 
 Das Video ist in 7 Kapitel unterteilt: Überblick, Konfiguration des Clusters, Konfiguration eines neuen Moduls, Modulüberwachung, Support und Wartung, Erweiterte Nutzung und Webkonsole absichern.
 
-Das Video dauert 34:03 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

@@ -43,13 +43,11 @@ Déployez et gérez un cluster Hyper-V avec réplication temps réel de machines
 
 ## Présentation {#overview}
 
-Déployez et gérez un cluster Hyper-V avec réplication temps réel de machines virtuelles entières et failover automatique.
-
 Le scénario commence avec deux nœuds Hyper-V hébergeant deux machines virtuelles. Vous configurez le cluster et les deux modules hyperv.safe, démarrez la réplication, puis testez une migration et un failover après la panne d'un nœud. C'est le moyen le plus rapide de voir ce que SafeKit apporte à une infrastructure Hyper-V, sans stockage partagé.
 
 La vidéo est divisée en 3 chapitres : 2 nœuds Hyper-V et 2 machines virtuelles, Configurer le cluster et deux modules hyperv.safe et Démarrer et tester la réplication des VM, migration, failover en cas de panne.
 
-La vidéo dure 5:15 et est en anglais. La vidéo de démonstration utilisée dans la vidéo peut être téléchargée ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
+La vidéo de démonstration utilisée dans la vidéo peut être téléchargée ci-dessous. Pour aller plus loin, consultez les pages associées en bas de cette page ou passez les quiz gratuits sur la plateforme de formation SafeKit.
 
 ## Ce que vous allez apprendre {#what-you-will-learn}
 

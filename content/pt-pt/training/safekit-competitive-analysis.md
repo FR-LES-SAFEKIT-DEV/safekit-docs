@@ -45,13 +45,11 @@ As vantagens distintivas do software de alta disponibilidade SafeKit face à con
 
 ## Resumo {#overview}
 
-As vantagens distintivas do software de alta disponibilidade SafeKit face à concorrência: clusters de máquinas virtuais, clusters mirror e clusters farm.
-
 O SafeKit é comparado com as alternativas habituais, desde os clusters de máquinas virtuais até ao cluster mirror, que replica ficheiros em tempo real entre dois servidores, e ao cluster farm, que equilibra a carga de rede entre vários servidores. O capítulo mais longo é dedicado ao cluster mirror, a arquitetura utilizada para bases de dados e servidores de ficheiros.
 
 O vídeo está dividido em 4 capítulos: Introdução, Cluster de máquinas virtuais, Cluster mirror e Cluster farm.
 
-O vídeo tem a duração de 13:20 e está em inglês. Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
+Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
 
 ## O que vai aprender {#what-you-will-learn}
 

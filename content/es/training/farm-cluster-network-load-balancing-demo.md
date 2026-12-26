@@ -43,13 +43,11 @@ Cómo SafeKit implementa un clúster farm con balanceo de carga de red y failove
 
 ## Resumen {#overview}
 
-Cómo SafeKit implementa un clúster farm con balanceo de carga de red y failover automático.
-
 El escenario utiliza dos nodos que ejecutan el servidor web Apache. Se configuran el clúster y el módulo farm.safe, se inicia el módulo y se comprueba cómo se distribuye el tráfico de red entre los nodos. El último capítulo prueba el failover cuando un nodo se cae: el nodo restante sigue atendiendo las solicitudes.
 
 El vídeo se divide en 3 capítulos: 2 nodos con Apache, Configurar el clúster y el módulo farm.safe y Iniciar y probar el balanceo de carga de red y el failover ante una caída.
 
-El vídeo dura 5:04 y está en inglés. El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
+El vídeo de demostración utilizado se puede descargar a continuación. Para profundizar, consulte las páginas relacionadas al final de esta página o realice los cuestionarios gratuitos de la plataforma de formación de SafeKit.
 
 ## Qué aprenderá {#what-you-will-learn}
 

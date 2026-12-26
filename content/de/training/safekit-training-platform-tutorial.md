@@ -45,13 +45,11 @@ So navigieren Sie auf der SafeKit-Schulungsplattform, finden Schulungsmodule und
 
 ## Überblick {#overview}
 
-So navigieren Sie auf der SafeKit-Schulungsplattform, finden Schulungsmodule und Zertifizierungen und erwerben kostenlos ein Zertifikat.
-
 Das Tutorial richtet sich an alle, die SafeKit in ihrem eigenen Tempo lernen möchten. Es erklärt, wie die Schulungsplattform in Module gegliedert ist, wie die Quizfragen am Ende der Module zu Zertifikaten auf verschiedenen Stufen führen und wie Sie Ihr Zertifikat in Ihrem LinkedIn-Profil veröffentlichen. Um Ihre Zugangsdaten zu erhalten, klicken Sie im oberen Menü der Schulungsplattform auf Contact.
 
 Das Video ist in 4 Kapitel unterteilt: Die Schulungs- und Zertifizierungsplattform, Was ist ein SafeKit-Schulungsmodul?, Wie erwirbt man ein SafeKit-Zertifikat? und Zertifikat auf LinkedIn teilen.
 
-Das Video dauert 6:12 und ist in englischer Sprache. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

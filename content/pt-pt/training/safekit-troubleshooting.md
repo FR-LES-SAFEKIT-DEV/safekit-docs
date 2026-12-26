@@ -55,13 +55,11 @@ Como resolver problemas do SafeKit analisando os logs e as suas mensagens, para 
 
 ## Resumo {#overview}
 
-Como resolver problemas do SafeKit analisando os logs e as suas mensagens, para que possa resolver questões por si próprio.
-
 O vídeo ensina a encontrar sozinho a causa de um problema antes de contactar o suporte. Mostra como analisar os logs, como executar uma aplicação sem o SafeKit, como criar e diagnosticar snapshots de módulo, e depois revê os problemas típicos da consola web, da linha de comandos, dos módulos mirror, dos módulos farm e dos checkers.
 
 O vídeo está dividido em 9 capítulos: Introdução, Analisar os logs por si próprio, Executar uma aplicação sem o SafeKit, Criar e diagnosticar snapshots de módulo, Problemas da consola web, Problemas da linha de comandos, Problemas do mirror, Problemas da farm e Problemas dos checkers.
 
-O vídeo tem a duração de 31:24 e está em inglês. Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
+Os diapositivos PowerPoint utilizados no vídeo podem ser descarregados abaixo. Para ir mais longe, consulte as páginas relacionadas no final desta página ou responda aos questionários gratuitos na plataforma de formação SafeKit.
 
 ## O que vai aprender {#what-you-will-learn}
 

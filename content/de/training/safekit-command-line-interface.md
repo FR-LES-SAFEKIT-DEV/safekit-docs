@@ -45,13 +45,11 @@ Die SafeKit-Befehlszeilenschnittstelle: Cluster-Konfiguration, Modulkonfiguratio
 
 ## Überblick {#overview}
 
-Die SafeKit-Befehlszeilenschnittstelle: Cluster-Konfiguration, Modulkonfiguration sowie Überwachung und Steuerung von Modulen.
-
 Die Befehlszeile eignet sich, um die Administration eines SafeKit-Clusters zu automatisieren und zu skripten. Das Video zeigt ein vollständiges Szenario auf zwei Knoten: ein Modul auf Knoten 1 installieren und konfigurieren, Knoten 2 von Knoten 1 aus konfigurieren, das Modul auf beiden Knoten starten und stoppen und anschließend den Cluster steuern und überwachen.
 
 Das Video ist in 4 Kapitel unterteilt: Überblick, SafeKit-Cluster konfigurieren, SafeKit-Modul konfigurieren und Steuern und überwachen.
 
-Das Video dauert 15:53 und ist in englischer Sprache. Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
+Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 

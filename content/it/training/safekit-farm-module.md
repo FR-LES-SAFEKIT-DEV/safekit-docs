@@ -49,13 +49,11 @@ Il modulo farm di SafeKit in dettaglio: bilanciamento del carico di rete, failov
 
 ## Panoramica {#overview}
 
-Il modulo farm di SafeKit in dettaglio: bilanciamento del carico di rete, failover, script di riavvio e parametri interni.
-
 È un approfondimento per chi configura i propri moduli farm. Il video esamina il file userconfig.xml di un modulo farm: gli heartbeat della farm, l'indirizzo IP virtuale e le regole di bilanciamento del carico, poi gli script di riavvio start_both e stop_both e le transizioni di stato della farm. Si consiglia una conoscenza di base della console web.
 
 Il video è suddiviso in 6 capitoli: Panoramica, Panoramica di userconfig.xml, Heartbeat della farm (&lt;farm&gt;), Indirizzo IP virtuale e regole di bilanciamento del carico (&lt;vip&gt;), Script start_both / stop_both e Transizioni di stato della farm.
 
-Il video dura 16:17 ed è in inglese. Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
+Le slide PowerPoint utilizzate nel video possono essere scaricate qui sotto. Per approfondire, consultate le pagine correlate in fondo a questa pagina o svolgete i quiz gratuiti sulla piattaforma di formazione SafeKit.
 
 ## Cosa imparerete {#what-you-will-learn}
 

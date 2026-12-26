@@ -38,13 +38,11 @@ The SafeKit command line interface: cluster configuration, module configuration,
 
 ## Overview {#overview}
 
-The SafeKit command line interface: cluster configuration, module configuration, and monitoring and control of modules.
-
 The command line is useful to automate and script the administration of a SafeKit cluster. The video presents a complete scenario on two nodes: install and configure a module on node 1, configure node 2 from node 1, start and stop the module on both nodes, then control and monitor the cluster.
 
 The video is divided into 4 chapters: Overview, Configure the SafeKit cluster, Configure a SafeKit module and Control and monitor.
 
-The video lasts 15:53 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
+The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 
 ## What you will learn {#what-you-will-learn}
 

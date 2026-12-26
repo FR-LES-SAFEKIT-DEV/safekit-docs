@@ -43,13 +43,11 @@ Implementeer en beheer een Hyper-V-cluster met realtime replicatie van complete 
 
 ## Overzicht {#overview}
 
-Implementeer en beheer een Hyper-V-cluster met realtime replicatie van complete virtuele machines en automatische failover.
-
 Het scenario begint met twee Hyper-V-nodes die twee virtuele machines hosten. U configureert het cluster en de twee hyperv.safe-modules, start de replicatie en test daarna een migratie en een failover na een crash van één node. Het is de snelste manier om te zien wat SafeKit toevoegt aan een Hyper-V-infrastructuur, zonder gedeelde opslag.
 
 De video is verdeeld in 3 hoofdstukken: 2 Hyper-V-nodes en 2 virtuele machines, Het cluster en twee hyperv.safe-modules configureren en VM-replicatie, migratie en failover bij crash starten en testen.
 
-De video duurt 5:15 en is in het Engels. De demonstratievideo die in de video wordt gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
+De demonstratievideo die in de video wordt gebruikt, kunt u hieronder downloaden. Volg voor meer informatie de gerelateerde pagina's onderaan deze pagina of doe de gratis quizzen op het SafeKit-trainingsplatform.
 
 ## Wat u gaat leren {#what-you-will-learn}
 
