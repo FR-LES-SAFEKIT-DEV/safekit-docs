@@ -88,7 +88,7 @@ O SafeKit disponibiliza formação e certificação online gratuitas. O programa
   * Receberá um certificado quando concluir o programa.
   * 12 vídeos (cerca de 3 horas e 40 minutos) abordam uma introdução, demonstrações, instalação, configuração avançada e resolução de problemas.
 
-[Formação e certificação gratuitas](</pt-pt/resources/safekit-on-line-training/>)
+[Formação e certificação gratuitas](</pt-pt/training/>)
 
 
 {{%  insert-safekit-hub-pt-pt  %}}

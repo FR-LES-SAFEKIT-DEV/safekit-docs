@@ -220,7 +220,7 @@ Portale di supporto | <https://customercare.evidian.com>
 Risorsa gratuita | Dettagli  
 ---|---  
 Assistente AI per il supporto | Usa [la chat AI SafeKit](</it/resources/safekit-support/#ai-support>) su safekit.eviden.com.   
-Formazione e certificazione online | [Impara al tuo ritmo](/it/resources/safekit-on-line-training/) con video gratuiti per un totale di circa 4 ore. Ricevi un certificato al completamento della formazione.  
+Formazione e certificazione online | [Impara al tuo ritmo](/it/training/) con video gratuiti per un totale di circa 4 ore. Ricevi un certificato al completamento della formazione.  
 Documentazione | Guida per l’utente, note di rilascio, knowledge base e guide rapide all’installazione [qui](/it/resources/safekit-free-trial/)  
   
 ## Confronto con altre soluzioni {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ Prova gratuita | [https://safekit.eviden.com/resources/safekit-free-trial/](</it
 Richiedi un preventivo | [https://safekit.eviden.com/safekit-pricing/](</it/safekit-pricing/>)  
 Portale di supporto | <https://customercare.evidian.com>  
 Supporto AI gratuito | [https://safekit.eviden.com/resources/safekit-support/](</it/resources/safekit-support/>)  
-Formazione e certificazione gratuite | [https://safekit.eviden.com/resources/safekit-on-line-training/](</it/resources/safekit-on-line-training/>)  
+Formazione e certificazione gratuite | [https://safekit.eviden.com/training/](</it/training/>)  
 Contattaci | [https://safekit.eviden.com/contact-us-for-safekit/](</it/contact-us-for-safekit/>)  
   
 

@@ -1,6 +1,8 @@
 ---
 title: "SafeKit-training: gratis online certificering"
-canonical: "https://safekit.eviden.com/nl/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/nl/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "Gratis online training en certificering voor SafeKit: installatie, webconsole, opdrachtregel, geavanceerde configuratie en probleemoplossing van HA-clusters."
 category: "resources"
 lang: "nl"

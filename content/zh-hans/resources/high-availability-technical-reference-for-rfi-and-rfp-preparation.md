@@ -220,7 +220,7 @@ Web 控制台 | 通过 Web 应用程序或渐进式 Web 应用程序 (PWA) 配�
 免费资源 | 详情  
 ---|---  
 AI 助理支持 | 请在 safekit.eviden.com 上使用[SafeKit AI 聊天](</zh-hans/resources/safekit-support/#ai-support>)。   
-在线培训和认证 | 通过总时长约 4 小时的免费视频[，按照自己的节奏学习](/zh-hans/resources/safekit-on-line-training/)。完成培训后，您将获得证书。  
+在线培训和认证 | 通过总时长约 4 小时的免费视频[，按照自己的节奏学习](/zh-hans/training/)。完成培训后，您将获得证书。  
 文档 | 用户指南、发行说明、知识库和快速安装指南[请见此处](/zh-hans/resources/safekit-free-trial/)  
   
 ## 与其他解决方案的比较 {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ OEM | 是的 | 否 | 否 | 否
 获取报价 | [https://safekit.eviden.com/safekit-pricing/](</zh-hans/safekit-pricing/>)  
 支持门户 | <https://customercare.evidian.com>  
 免费人工智能支持 | [https://safekit.eviden.com/resources/safekit-support/](</zh-hans/resources/safekit-support/>)  
-免费培训和认证 | [https://safekit.eviden.com/resources/safekit-on-line-training/](</zh-hans/resources/safekit-on-line-training/>)  
+免费培训和认证 | [https://safekit.eviden.com/training/](</zh-hans/training/>)  
 联系我们 | [https://safekit.eviden.com/contact-us-for-safekit/](</zh-hans/contact-us-for-safekit/>)  
   
 

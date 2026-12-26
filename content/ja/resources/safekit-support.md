@@ -91,7 +91,7 @@ SafeKitは無料のオンライン研修・認定プログラムを提供して�
   * 12本の動画（約3時間40分）で、概要、デモ、インストール、高度な設定、トラブルシューティングを学べます。
 
 
-[無料トレーニングと認定](</ja/resources/safekit-on-line-training/>)
+[無料トレーニングと認定](</ja/training/>)
 
 
 {{%  insert-safekit-hub-ja  %}}

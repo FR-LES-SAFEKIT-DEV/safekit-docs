@@ -1,6 +1,8 @@
 ---
 title: "SafeKit-Schulung: kostenlose Online-Zertifizierung"
-canonical: "https://safekit.eviden.com/de/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/de/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "Kostenlose SafeKit-Online-Schulung und -Zertifizierung: Installation, Webkonsole, Befehlszeile, erweiterte Konfiguration und Fehlerbehebung von HA-Clustern."
 category: "resources"
 lang: "de"

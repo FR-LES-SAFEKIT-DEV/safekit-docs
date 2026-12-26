@@ -91,7 +91,7 @@ SafeKit은 무료 온라인 교육 및 인증 프로그램을 제공합니다. �
   * 소개, 시연, 설치, 고급 구성 및 문제 해결을 다루는 동영상 12개(약 3시간 40분)가 제공됩니다.
 
 
-[ 무료 교육 및 인증 ](</ko/resources/safekit-on-line-training/>)
+[ 무료 교육 및 인증 ](</ko/training/>)
 
 
 {{%  insert-safekit-hub-ko  %}}

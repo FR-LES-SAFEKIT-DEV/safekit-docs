@@ -220,7 +220,7 @@ SCADA および産業用制御 | 工場、変電所、浄水場 | Windows また
 無料リソース | 詳細  
 ---|---  
 サポート用 AI アシスタント | [SafeKit AI チャット](</ja/resources/safekit-support/#ai-support>)は safekit.eviden.com でご利用ください。   
-オンライン研修と認定 | 合計約 4 時間の無料動画で、[ご自身のペースで学習できます](/ja/resources/safekit-on-line-training/)。トレーニングを修了すると、修了証が発行されます。  
+オンライン研修と認定 | 合計約 4 時間の無料動画で、[ご自身のペースで学習できます](/ja/training/)。トレーニングを修了すると、修了証が発行されます。  
 ドキュメント | ユーザーガイド、リリースノート、ナレッジベース、クイックインストールガイド[はこちら](/ja/resources/safekit-free-trial/)  
   
 ## 他のソリューションとの比較 {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ OEM | はい | いいえ | いいえ | いいえ
 お見積もり | [https://safekit.eviden.com/safekit-pricing/](</ja/safekit-pricing/>)  
 サポートポータル | <https://customercare.evidian.com>  
 無料の AI サポート | [https://safekit.eviden.com/resources/safekit-support/](</ja/resources/safekit-support/>)  
-無料のトレーニングと認定 | [https://safekit.eviden.com/resources/safekit-on-line-training/](</ja/resources/safekit-on-line-training/>)  
+無料のトレーニングと認定 | [https://safekit.eviden.com/training/](</ja/training/>)  
 お問い合わせ | [https://safekit.eviden.com/contact-us-for-safekit/](</ja/contact-us-for-safekit/>)  
   
 

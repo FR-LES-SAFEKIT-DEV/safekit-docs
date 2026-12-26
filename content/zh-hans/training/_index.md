@@ -1,6 +1,8 @@
 ---
 title: "SafeKit 培训：免费在线认证"
-canonical: "https://safekit.eviden.com/zh-hans/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/zh-hans/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "免费 SafeKit 在线培训与认证：HA 集群的安装、Web 控制台、命令行、高级配置和故障排除。"
 category: "resources"
 lang: "zh-hans"

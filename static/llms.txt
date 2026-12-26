@@ -288,8 +288,47 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 - [SafeKit 8.2.6.5 Third-Party Software for Windows](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit-8.2.6.5-windows_ThirdParty_Software.md)
   Topics: Third-party components, versions, and licenses included with SafeKit for Windows
 
-- [SafeKit High Availability Training: Free Online Certification Program](https://safekit.eviden.com/resources/safekit-on-line-training/)
+- [SafeKit High Availability Training: Free Online Certification Program](https://safekit.eviden.com/training/)
   Topics: How to Access the Training Platform?, Get SafeKit 8 Training Materials
+
+- [SafeKit free certification: training platform tutorial](https://safekit.eviden.com/training/safekit-training-platform-tutorial/)
+  Topics: Training and certification platform, training modules, earning a free SafeKit certificate, sharing it on LinkedIn
+
+- [SafeKit overview: 10-minute webinar](https://safekit.eviden.com/training/safekit-overview-10-minute-webinar/)
+  Topics: SafeKit demonstration, redundancy examples, virtual machine cluster or application cluster, distinctive advantages
+
+- [SafeKit competitive analysis: VM, mirror and farm clusters](https://safekit.eviden.com/training/safekit-competitive-analysis/)
+  Topics: SafeKit compared with the competition, virtual machine clusters, mirror clusters, farm clusters
+
+- [SafeKit Hyper-V cluster: deployment in 5 minutes](https://safekit.eviden.com/training/hyper-v-cluster-deployment-in-5-minutes/)
+  Topics: Hyper-V cluster, hyperv.safe modules, virtual machine replication, migration, failover on crash
+
+- [SafeKit SQL Server cluster in a few minutes](https://safekit.eviden.com/training/sql-server-cluster-in-a-few-minutes/)
+  Topics: SQL Server mirror cluster, mirror.safe module, real-time replication, failover on crash
+
+- [SafeKit farm cluster: network load balancing demo](https://safekit.eviden.com/training/farm-cluster-network-load-balancing-demo/)
+  Topics: Apache farm cluster, farm.safe module, network load balancing, failover on crash
+
+- [SafeKit installation and setup](https://safekit.eviden.com/training/safekit-installation-and-setup/)
+  Topics: Prerequisites, package installation, node configuration, upgrade
+
+- [SafeKit web console: configuration and monitoring](https://safekit.eviden.com/training/safekit-web-console/)
+  Topics: Cluster and module configuration, module monitoring, states timeline, logs, resources, securing the web console
+
+- [SafeKit command line interface](https://safekit.eviden.com/training/safekit-command-line-interface/)
+  Topics: Cluster configuration, module configuration, start and stop of modules, control and monitoring
+
+- [SafeKit mirror module: userconfig.xml and scripts](https://safekit.eviden.com/training/safekit-mirror-module/)
+  Topics: Heartbeats, virtual IP address, real-time file replication, start_prim and stop_prim scripts, mirror state transitions
+
+- [SafeKit farm module: network load balancing and failover](https://safekit.eviden.com/training/safekit-farm-module/)
+  Topics: Farm heartbeats, virtual IP address and load balancing rules, start_both and stop_both scripts, farm state transitions
+
+- [SafeKit checkers: failure detection and restart](https://safekit.eviden.com/training/safekit-checkers/)
+  Topics: errd, intf, ip, custom, splitbrain, tcp, ping and module checkers, module state transitions
+
+- [SafeKit troubleshooting: logs and module snapshots](https://safekit.eviden.com/training/safekit-troubleshooting/)
+  Topics: Log analysis, running an application without SafeKit, module snapshots, web console, command line, mirror, farm and checker issues
 
 - [SafeKit AI & Support](https://safekit.eviden.com/resources/safekit-support/)
   Topics: Free AI Level 1 Support, SafeKit MCP server for querying technical and pre-sales documentation and analyzing SafeKit snapshots, setup guides for VS Code, Claude Desktop, and GitHub Copilot Desktop, snapshot anonymization and personal data warning, Standard Support & Maintenance, Free Certification & Training Program

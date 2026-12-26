@@ -91,7 +91,7 @@ SafeKit 提供免费的在线培训和认证计划，内容包括高可用性、
   * 12 个视频（约 3 小时 40 分钟），内容包括介绍、演示、安装、高级配置和故障排除。
 
 
-[免费培训和认证](</zh-hans/resources/safekit-on-line-training/>)
+[免费培训和认证](</zh-hans/training/>)
 
 
 {{%  insert-safekit-hub-zh-hans  %}}

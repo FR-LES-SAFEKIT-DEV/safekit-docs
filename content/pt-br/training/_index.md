@@ -1,14 +1,16 @@
 ---
-title: "Formação SafeKit: certificação online gratuita"
-canonical: "https://safekit.eviden.com/pt-pt/resources/safekit-on-line-training/"
-description: "Formação e certificação online gratuitas SafeKit: instalação, consola web, linha de comandos, configuração avançada e resolução de problemas de clusters HA."
+title: "Treinamento SafeKit: certificação online gratuita"
+canonical: "https://safekit.eviden.com/pt-br/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
+description: "Treinamento e certificação online gratuitos do SafeKit: instalação, console web, linha de comando, configuração avançada e solução de problemas de clusters HA."
 category: "resources"
-lang: "pt-pt"
+lang: "pt-br"
 topics: "Como acessar a plataforma de treinamento?, Vídeos de treinamento do SafeKit"
 hashpart: "certif, training82"
 image: "/images/en/safekit-on-line-training.jpg"
 display_image: "/images/en/safekit-on-line-training.webp"
-image_alt: "Formação e certificação online gratuitas SafeKit sobre clusters de alta disponibilidade, com um curso num portátil e um certificado"
+image_alt: "Treinamento e certificação online gratuitos SafeKit sobre clusters de alta disponibilidade, com um curso em um notebook e um certificado"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -84,17 +86,17 @@ videos:
     duration: 1884
 ---
 
-# Formação SafeKit: certificação online gratuita {#safekit-training-free-online-certification}
+# Treinamento SafeKit: certificação online gratuita {#safekit-training-free-online-certification}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-Formação e certificação online gratuitas SafeKit: instalação, consola web, linha de comandos, configuração avançada e resolução de problemas de clusters HA.
+Treinamento e certificação online gratuitos do SafeKit: instalação, console web, linha de comando, configuração avançada e solução de problemas de clusters HA.
 
 </div>
 
-![Formação e certificação online gratuitas SafeKit sobre clusters de alta disponibilidade, com um curso num portátil e um certificado](/images/en/safekit-on-line-training.webp)
+![Treinamento e certificação online gratuitos SafeKit sobre clusters de alta disponibilidade, com um curso em um notebook e um certificado](/images/en/safekit-on-line-training.webp)
 
 </div>
 
@@ -263,6 +265,6 @@ Demonstração de agrupamento <span class="notranslate farm-term" translate="no"
 
 
 
-{{%  insert-safekit-hub-pt-pt  %}}
+{{%  insert-safekit-hub-pt-br  %}}
 
-{{%  insert-safekit-4-buttons-pt-pt  %}}
+{{%  insert-safekit-4-buttons-pt-br  %}}

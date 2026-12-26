@@ -220,7 +220,7 @@ SCADA 및 산업 제어 | 공장, 변전소, 정수장 | Windows 또는 Linux에
 무료 자료 | 세부 정보  
 ---|---  
 지원용 AI 비서 | safekit.eviden.com에서 [SafeKit AI 챗](</ko/resources/safekit-support/#ai-support>)을 사용하세요.   
-온라인 교육 및 자격증 | 총 4시간 분량의 무료 동영상으로 [원하는 속도에 맞춰 학습하세요](/ko/resources/safekit-on-line-training/). 교육을 이수하면 수료증을 받게 됩니다.  
+온라인 교육 및 자격증 | 총 4시간 분량의 무료 동영상으로 [원하는 속도에 맞춰 학습하세요](/ko/training/). 교육을 이수하면 수료증을 받게 됩니다.  
 문서 | 사용자 가이드, 릴리스 노트, 기술 자료 및 빠른 설치 가이드는 [여기에서](/ko/resources/safekit-free-trial/) 확인하세요  
   
 ## 다른 솔루션과의 비교 {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ OEM | 네 | 아니요 | 아니요 | 아니요
 견적 받기 | [https://safekit.eviden.com/safekit-pricing/](</ko/safekit-pricing/>)  
 지원 포털 | <https://customercare.evidian.com>  
 무료 AI 지원 | [https://safekit.eviden.com/resources/safekit-support/](</ko/resources/safekit-support/>)  
-무료 교육 및 자격증 | [https://safekit.eviden.com/resources/safekit-on-line-training/](</ko/resources/safekit-on-line-training/>)  
+무료 교육 및 자격증 | [https://safekit.eviden.com/training/](</ko/training/>)  
 문의하기 | [https://safekit.eviden.com/contact-us-for-safekit/](</ko/contact-us-for-safekit/>)  
   
 

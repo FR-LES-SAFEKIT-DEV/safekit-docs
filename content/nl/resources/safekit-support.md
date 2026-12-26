@@ -88,7 +88,7 @@ SafeKit biedt gratis online training en certificering. Het programma behandelt h
   * Na afloop ontvang je een certificaat.
   * 12 video's (ongeveer 3 uur en 40 minuten) behandelen een introductie, demonstraties, installatie, geavanceerde configuratie en probleemoplossing.
 
-[Gratis training en certificering](</nl/resources/safekit-on-line-training/>)
+[Gratis training en certificering](</nl/training/>)
 
 {{%  insert-safekit-hub-nl  %}}
 

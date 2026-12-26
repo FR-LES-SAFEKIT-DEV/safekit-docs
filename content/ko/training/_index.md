@@ -1,6 +1,8 @@
 ---
 title: "SafeKit 교육: 무료 온라인 인증"
-canonical: "https://safekit.eviden.com/ko/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/ko/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "무료 SafeKit 온라인 교육 및 인증: HA 클러스터의 설치, 웹 콘솔, 명령줄, 고급 구성, 문제 해결."
 category: "resources"
 lang: "ko"

@@ -219,7 +219,7 @@ Support portal | <https://customercare.evidian.com>
 Free resource | Details  
 ---|---  
 AI assistant for support | Use [SafeKit AI chat](</resources/safekit-support/#ai-support>) on safekit.eviden.com.   
-Online training and certification | [Learn at your own pace](/resources/safekit-on-line-training/) with free videos lasting about 4 hours in total. Receive a certificate when you complete the training.  
+Online training and certification | [Learn at your own pace](/training/) with free videos lasting about 4 hours in total. Receive a certificate when you complete the training.  
 Documentation | User guide, release notes, knowledge base, and quick installation guides [here](/resources/safekit-free-trial/)  
   
 ## Comparison with other solutions {#comparison-vs-alternatives}
@@ -247,7 +247,7 @@ Free trial | [https://safekit.eviden.com/resources/safekit-free-trial/](</resour
 Get a quote | [https://safekit.eviden.com/safekit-pricing/](</safekit-pricing/>)  
 Support portal | <https://customercare.evidian.com>  
 Free AI support | [https://safekit.eviden.com/resources/safekit-support/](</resources/safekit-support/>)  
-Free training and certification | [https://safekit.eviden.com/resources/safekit-on-line-training/](</resources/safekit-on-line-training/>)  
+Free training and certification | [https://safekit.eviden.com/training/](</training/>)  
 Contact us | [https://safekit.eviden.com/contact-us-for-safekit/](</contact-us-for-safekit/>)  
   
 

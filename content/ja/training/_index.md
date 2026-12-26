@@ -1,6 +1,8 @@
 ---
 title: "SafeKit トレーニング：無料オンライン認定"
-canonical: "https://safekit.eviden.com/ja/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/ja/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "SafeKit の無料オンライントレーニングと認定：HA クラスターのインストール、Web コンソール、コマンドライン、高度な設定、トラブルシューティング。"
 category: "resources"
 lang: "ja"

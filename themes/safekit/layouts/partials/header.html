@@ -1,7 +1,7 @@
 <header>
     <nav class="navbar">
         <a href="https://eviden.com" class="logo" target="_blank" rel="noopener">
-            <img width="265" height="53" src="{{ "images/en/logo_eviden_white-256w.png" | relURL }}" alt="Eviden Logo">
+            <img width="265" height="53" src="{{ "images/en/logo_eviden_256w.png" | relURL }}" alt="Eviden Logo">
         </a>
         <input type="checkbox" id="nav-toggle" class="nav-toggle">
         <div class="nav-menu">
@@ -9,8 +9,8 @@
             <a href="{{ .Site.Home.RelPermalink }}" class="nav-brand{{ if .IsHome }} active{{ end }}">SafeKit</a>
             {{ $enSite := index (where hugo.Sites "Language.Lang" "en") 0 }}
             {{ $localSite := .Site }}
-            {{ $sections := slice "solutions" "use-cases" "architectures" "best-practises" "quick-install" "resources" }}
-            {{ $labels := dict "solutions" "Solutions" "use-cases" "Use Cases" "architectures" "Architectures" "best-practises" "Best Practices" "quick-install" "Quick Install" "resources" "Resources" }}
+            {{ $sections := slice "solutions" "use-cases" "architectures" "best-practises" "quick-install" "training" "resources" }}
+            {{ $labels := dict "solutions" "Solutions" "use-cases" "Use Cases" "architectures" "Architectures" "best-practises" "Best Practices" "quick-install" "Quick Install" "training" "Training" "resources" "Resources" }}
             {{ $currentSection := "" }}
             {{ with $currentPage.Section }}{{ $currentSection = . }}{{ end }}
             {{ if not $currentSection }}{{ $currentSection = index (split (strings.TrimPrefix "/" $currentPage.RelPermalink) "/") 0 }}{{ end }}
@@ -470,6 +470,38 @@
                     </div>
                 </div>
                 {{ end }}
+                {{ else if eq $sectionName "training" }}
+                {{ with $localSite.GetPage "/training" }}
+                {{ if $localSite.GetPage "/training/safekit-overview-10-minute-webinar" }}
+                <div class="dropdown">
+                    <a href="{{ .RelPermalink }}" class="dropdown-toggle{{ if eq $currentSection "training" }} active{{ end }}">Training</a><button class="dropdown-expand" type="button" aria-label="Show Training submenu" aria-expanded="false">+</button>
+                    <div class="mega-panel">
+                        <div class="mega-columns">
+                            <div class="mega-column">
+                                <h4 class="mega-column-title">Introduction and demonstrations</h4>
+                                {{ range slice (dict "slug" "safekit-training-platform-tutorial" "label" "Free certification platform tutorial") (dict "slug" "safekit-overview-10-minute-webinar" "label" "SafeKit overview: 10-minute webinar") (dict "slug" "safekit-competitive-analysis" "label" "Competitive analysis") (dict "slug" "hyper-v-cluster-deployment-in-5-minutes" "label" "Hyper-V cluster in 5 minutes") (dict "slug" "sql-server-cluster-in-a-few-minutes" "label" "SQL Server cluster in a few minutes") (dict "slug" "farm-cluster-network-load-balancing-demo" "label" "Farm cluster with load balancing") }}
+                                {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
+                                {{ end }}
+                            </div>
+                            <div class="mega-column">
+                                <h4 class="mega-column-title">Installation, console and CLI</h4>
+                                {{ range slice (dict "slug" "safekit-installation-and-setup" "label" "Installation and setup") (dict "slug" "safekit-web-console" "label" "Web console") (dict "slug" "safekit-command-line-interface" "label" "Command line interface") }}
+                                {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
+                                {{ end }}
+                            </div>
+                            <div class="mega-column">
+                                <h4 class="mega-column-title">Advanced configuration and troubleshooting</h4>
+                                {{ range slice (dict "slug" "safekit-mirror-module" "label" "Mirror module") (dict "slug" "safekit-farm-module" "label" "Farm module") (dict "slug" "safekit-checkers" "label" "Checkers") (dict "slug" "safekit-troubleshooting" "label" "Troubleshooting") }}
+                                {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
+                                {{ end }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{ else }}
+                <a href="{{ .RelPermalink }}" class="nav-brand{{ if eq $currentSection "training" }} active{{ end }}">Training</a>
+                {{ end }}
+                {{ end }}
                 {{ else if eq $sectionName "resources" }}
                 {{ with or ($localSite.GetPage "/resources") ($enSite.GetPage "/resources") }}
                 <div class="dropdown">
@@ -490,7 +522,7 @@
                                 {{ with or ($localSite.GetPage "/resources/safekit-support") ($enSite.GetPage "/resources/safekit-support") }}
                                 <a href="{{ .RelPermalink }}">Support</a>
                                 {{ end }}
-                                {{ with or ($localSite.GetPage "/resources/safekit-on-line-training") ($enSite.GetPage "/resources/safekit-on-line-training") }}
+                                {{ with or ($localSite.GetPage "/training") ($enSite.GetPage "/training") }}
                                 <a href="{{ .RelPermalink }}">Free Training & Certification</a>
                                 {{ end }}
                             </div>

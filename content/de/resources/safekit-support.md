@@ -88,7 +88,7 @@ SafeKit bietet kostenlose Online-Schulungen und Zertifizierungen an. Das Program
   * Nach Abschluss erhalten Sie ein Zertifikat.
   * 12 Videos (etwa 3 Stunden und 40 Minuten) behandeln eine Einführung, Vorführungen, Installation, erweiterte Konfiguration und Fehlerbehebung.
 
-[Kostenlose Schulungen und Zertifizierungen](</de/resources/safekit-on-line-training/>)
+[Kostenlose Schulungen und Zertifizierungen](</de/training/>)
 
 {{%  insert-safekit-hub-de  %}}
 

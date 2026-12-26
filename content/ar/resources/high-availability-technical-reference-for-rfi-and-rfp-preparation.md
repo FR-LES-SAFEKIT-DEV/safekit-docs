@@ -220,7 +220,7 @@ farm.safe | تعمل عدة خوادم في نفس الوقت. يوزع SafeKit 
 مصدر مجاني | التفاصيل  
 ---|---  
 مساعد الذكاء الاصطناعي للدعم | استخدم [دردشة SafeKit AI](</ar/resources/safekit-support/#ai-support>) على safekit.eviden.com.   
-التدريب والشهادات عبر الإنترنت | [تعلّم بالوتيرة التي تناسبك](/ar/resources/safekit-on-line-training/) من خلال مقاطع فيديو مجانية مدتها الإجمالية حوالي 4 ساعات. احصل على شهادة عند إتمام التدريب.  
+التدريب والشهادات عبر الإنترنت | [تعلّم بالوتيرة التي تناسبك](/ar/training/) من خلال مقاطع فيديو مجانية مدتها الإجمالية حوالي 4 ساعات. احصل على شهادة عند إتمام التدريب.  
 التوثيق | دليل المستخدم، وملاحظات الإصدار، وقاعدة المعارف، وأدلة التثبيت السريع [هنا](/ar/resources/safekit-free-trial/)  
   
 ## مقارنة مع الحلول الأخرى {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ OEM | نعم | لا | لا | لا
 احصل على عرض سعر | [https://safekit.eviden.com/safekit-pricing/](</ar/safekit-pricing/>)  
 بوابة الدعم | <https://customercare.evidian.com>  
 دعم مجاني بالذكاء الاصطناعي | [https://safekit.eviden.com/resources/safekit-support/](</ar/resources/safekit-support/>)  
-تدريب وشهادات مجانية | [https://safekit.eviden.com/resources/safekit-on-line-training/](</ar/resources/safekit-on-line-training/>)  
+تدريب وشهادات مجانية | [https://safekit.eviden.com/training/](</ar/training/>)  
 اتصل بنا | [https://safekit.eviden.com/contact-us-for-safekit/](</ar/contact-us-for-safekit/>)  
   
 

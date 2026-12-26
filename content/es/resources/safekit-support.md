@@ -88,7 +88,7 @@ SafeKit ofrece formación y certificación en línea gratuitas. El programa abar
   * Recibirá un certificado al completarlo.
   * 12 vídeos (aproximadamente 3 horas y 40 minutos) cubren una introducción, demostraciones, instalación, configuración avanzada y resolución de problemas.
 
-[Formación y certificación gratuitas](</es/resources/safekit-on-line-training/>)
+[Formación y certificación gratuitas](</es/training/>)
 
 
 {{%  insert-safekit-hub-es  %}}

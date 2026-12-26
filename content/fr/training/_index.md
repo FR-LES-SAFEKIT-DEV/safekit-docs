@@ -1,6 +1,8 @@
 ---
 title: "Formation SafeKit : certification en ligne gratuite"
-canonical: "https://safekit.eviden.com/fr/resources/safekit-on-line-training/"
+canonical: "https://safekit.eviden.com/fr/training/"
+aliases:
+  - "/resources/safekit-on-line-training/"
 description: "Formation et certification SafeKit gratuites en ligne : installation, console web, ligne de commande, configuration avancée et dépannage des clusters HA."
 category: "resources"
 lang: "fr"

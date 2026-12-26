@@ -88,7 +88,7 @@ O SafeKit oferece treinamento e certificação online gratuitos. O programa abor
   * Você recebe um certificado ao concluir o programa.
   * 12 vídeos (cerca de 3 horas e 40 minutos) abrangem uma introdução, demonstrações, instalação, configuração avançada e solução de problemas.
 
-[Treinamento e certificação gratuitos](</pt-br/resources/safekit-on-line-training/>)
+[Treinamento e certificação gratuitos](</pt-br/training/>)
 
 
 {{%  insert-safekit-hub-pt-br  %}}

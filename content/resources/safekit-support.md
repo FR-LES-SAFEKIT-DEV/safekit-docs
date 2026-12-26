@@ -91,7 +91,7 @@ SafeKit offers free online training and certification. The program covers high a
   * 12 videos (about 3 hours and 40 minutes) cover an introduction, demonstrations, installation, advanced configuration, and troubleshooting.
 
 
-[ Free training and certification  ](</resources/safekit-on-line-training/>)
+[ Free training and certification  ](</training/>)
 
 
 {{%  insert-safekit-hub-en  %}}

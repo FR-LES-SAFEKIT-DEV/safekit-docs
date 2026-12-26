@@ -88,7 +88,7 @@ SafeKit propose une formation et une certification en ligne gratuites. Le progra
   * Vous recevez un certificat à la fin de la formation.
   * 12 vidéos (environ 3 heures et 40 minutes) présentent une introduction, des démonstrations, l’installation, la configuration avancée et le dépannage.
 
-[Formation et certification gratuites](</fr/resources/safekit-on-line-training/>)
+[Formation et certification gratuites](</fr/training/>)
 
 
 {{%  insert-safekit-hub-fr  %}}

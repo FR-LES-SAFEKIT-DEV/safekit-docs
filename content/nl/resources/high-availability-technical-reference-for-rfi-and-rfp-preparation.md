@@ -220,7 +220,7 @@ Ondersteuningsportaal | <https://customercare.evidian.com>
 Gratis hulpmiddel | Details  
 ---|---  
 AI-assistent voor ondersteuning | Gebruik [SafeKit AI-chat](</nl/resources/safekit-support/#ai-support>) op safekit.eviden.com.   
-Online training en certificering | [Leer in je eigen tempo](/nl/resources/safekit-on-line-training/) met gratis video's van in totaal ongeveer 4 uur. Je ontvangt een certificaat als je de training hebt afgerond.  
+Online training en certificering | [Leer in je eigen tempo](/nl/training/) met gratis video's van in totaal ongeveer 4 uur. Je ontvangt een certificaat als je de training hebt afgerond.  
 Documentatie | Gebruikershandleiding, releaseopmerkingen, kennisbank en snelle installatiegidsen vindt u [hier](/nl/resources/safekit-free-trial/)  
   
 ## Vergelijking met andere oplossingen {#comparison-vs-alternatives}
@@ -248,7 +248,7 @@ Gratis proefversie | [https://safekit.eviden.com/resources/safekit-free-trial/](
 Vraag een offerte aan | [https://safekit.eviden.com/safekit-pricing/](</nl/safekit-pricing/>)  
 Ondersteuningsportaal | <https://customercare.evidian.com>  
 Gratis AI-ondersteuning | [https://safekit.eviden.com/resources/safekit-support/](</nl/resources/safekit-support/>)  
-Gratis training en certificering | [https://safekit.eviden.com/resources/safekit-on-line-training/](</nl/resources/safekit-on-line-training/>)  
+Gratis training en certificering | [https://safekit.eviden.com/training/](</nl/training/>)  
 Neem contact met ons op | [https://safekit.eviden.com/contact-us-for-safekit/](</nl/contact-us-for-safekit/>)  
   
 
