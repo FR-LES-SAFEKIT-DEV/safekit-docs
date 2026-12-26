@@ -54,7 +54,7 @@ The SafeKit on-line training is a self-paced, comprehensive resource designed to
 
 ### SafeKit Video: Free Certification Platform Tutorial (6:12) {#demo-certification}
 
-🎬 [Video page](/training/safekit-training-platform-tutorial/)
+🎬 [Free certification platform tutorial](/training/safekit-training-platform-tutorial/) (6:12)
 
 #### Chapters {#chapters}
 
@@ -71,7 +71,7 @@ Note that this is not the <a href="https://training.my.evidian.com/mod/page/view
 
 ### Introduction {#introduction}
 
-  1. Overview: 🎬 [video page](/training/safekit-overview-10-minute-webinar/) (9:43) 
+  1. 🎬 [Overview](/training/safekit-overview-10-minute-webinar/) (9:43) 
      * 🎬 [Introduction](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>) (0:38)
      * 🎬 [Demonstration of SafeKit](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>) (1:41)
      * 🎬 [Examples of redundancy and high availability solution](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>) (2:00)
@@ -79,7 +79,7 @@ Note that this is not the <a href="https://training.my.evidian.com/mod/page/view
      * 🎬 [Choose between 2 solutions: virtual machine or application cluster](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [Distinctive advantages](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
      * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
-  2. Competition: 🎬 [video page](/training/safekit-competitive-analysis/) (13:20) 
+  2. 🎬 [Competitive analysis](/training/safekit-competitive-analysis/) (13:20) 
      * 🎬 [Introduction](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [Cluster of virtual machines](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [Mirror cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
@@ -89,7 +89,7 @@ Note that this is not the <a href="https://training.my.evidian.com/mod/page/view
 
 ### Demonstrations {#demonstrations}
 
-Hyper-V cluster demonstration: 🎬 [video page](/training/hyper-v-cluster-deployment-in-5-minutes/) (5:15)
+🎬 [Hyper-V cluster demonstration](/training/hyper-v-cluster-deployment-in-5-minutes/) (5:15)
 
   * 🎬 [2 Hyper-V nodes and 2 virtual machines](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
   * 🎬 [Configure the cluster and two hyperv.safe modules](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
@@ -97,7 +97,7 @@ Hyper-V cluster demonstration: 🎬 [video page](/training/hyper-v-cluster-deplo
   * ([mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>))
 
 
-SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster-in-a-few-minutes/) (8:48)
+🎬 [SQL Server cluster demonstration](/training/sql-server-cluster-in-a-few-minutes/) (8:48)
 
   * 🎬 [2 nodes with SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
   * 🎬 [Configure the cluster and the mirror.safe module](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
@@ -105,7 +105,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
   * ([mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>))
 
 
-<span class="notranslate farm-term" translate="no">Farm</span> cluster demonstration: 🎬 [video page](/training/farm-cluster-network-load-balancing-demo/) (5:04)
+🎬 [<span class="notranslate farm-term" translate="no">Farm</span> cluster demonstration](/training/farm-cluster-network-load-balancing-demo/) (5:04)
 
   * 🎬 [2 nodes with Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
   * 🎬 [Configure the cluster and the farm.safe module](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
@@ -115,14 +115,14 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
 
 ### Installation, Console, CLI {#installation-console-cli}
 
-  3. Install and setup: 🎬 [video page](/training/safekit-installation-and-setup/) (14:26) 
+  3. 🎬 [Install and setup](/training/safekit-installation-and-setup/) (14:26) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>) (0:47)
      * 🎬 [Prerequisites](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>) (2:56)
      * 🎬 [Install the SafeKit Package](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [Configure SafeKit Nodes](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [Upgrade](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
      * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
-  4. Web console: 🎬 [video page](/training/safekit-web-console/) (34:02) 
+  4. 🎬 [Web console](/training/safekit-web-console/) (34:02) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [Configuration of the cluster](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [Configuration of a new module](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
@@ -140,7 +140,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
      * 🎬 [Advanced usage](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [Securing the web console](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
      * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
-  5. Command line: 🎬 [video page](/training/safekit-command-line-interface/) (15:52) 
+  5. 🎬 [Command line](/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [Configure the SafeKit cluster](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
      * 🎬 [Configure a SafeKit module](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>) (8:16) 
@@ -154,7 +154,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
 
 ### Advanced configuration {#advanced-configuration}
 
-  6. Mirror module: 🎬 [video page](/training/safekit-mirror-module/) (26:52) 
+  6. 🎬 [Mirror module](/training/safekit-mirror-module/) (26:52) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>) (2:59)
      * 🎬 [Overview of userconfig.xml](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>) (0:38)
      * 🎬 [Heartbeats (&lt;hearbeat&gt;)](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -164,7 +164,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
      * 🎬 [start_prim / stop_prim scripts](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [Mirror state transitions](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
      * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
-  7. <span class="notranslate farm-term" translate="no">Farm</span> module: 🎬 [video page](/training/safekit-farm-module/) (16:16) 
+  7. 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> module](/training/safekit-farm-module/) (16:16) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [Overview of userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> heartbeats (&lt;farm&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
@@ -174,7 +174,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
      * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
-  8. Checkers: 🎬 [video page](/training/safekit-checkers/) (20:34) 
+  8. 🎬 [Checkers](/training/safekit-checkers/) (20:34) 
      * 🎬 [Overview](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>) (4:08)
      * 🎬 [Process and service monitoring checker (&lt;errd&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) (2:50)
      * 🎬 [Network interface and virtual IP checkers (&lt;intf&gt; and &lt;ip&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) (1:13)
@@ -187,7 +187,7 @@ SQL Server cluster demonstration: 🎬 [video page](/training/sql-server-cluster
 
 ### Troubleshooting {#troubleshooting}
 
-  9. Troubleshooting: 🎬 [video page](/training/safekit-troubleshooting/) (31:24) 
+  9. 🎬 [Troubleshooting](/training/safekit-troubleshooting/) (31:24) 
      * 🎬 [Introduction](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>) (0:58)
      * 🎬 [Analyze yourself the logs](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>) (7:50)
      * 🎬 [Running an application without SafeKit](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>) (1:14)
