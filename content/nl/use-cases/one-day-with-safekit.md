@@ -19,8 +19,8 @@ schemaType: "Article"
 videos:
   - id: "WaczsfQbvws"
     name: "Een dag met SafeKit | Kritieke systemen, altijd beschikbaar"
-    description: "Van het vliegtuig tot de voordeur: een gewone dag hangt af van tientallen kritieke systemen die nooit mogen uitvallen. Automatische logistiek, luchtverkeersl..."
-    uploadDate: "2026-12-22"
+    description: "Van het opstijgen tot aan de voordeur: een gewone dag, mogelijk gemaakt door kritieke systemen die nooit stoppen. SafeKit van Eviden combineert hoge beschikbaarheid en load balancing voor Windows en Linux: realtime replicatie, automatische failover en netwerkloadbalancing, zonder gedeelde opslag (SAN) of gespecialiseerde hardware."
+    uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
 ---
 

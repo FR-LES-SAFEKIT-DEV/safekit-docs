@@ -19,8 +19,8 @@ schemaType: "Article"
 videos:
   - id: "aJwitp_lOD8"
     name: "与 SafeKit 共度一天 | 关键系统，始终可用"
-    description: "与 SafeKit 共度一天：关键系统，始终可用。一位旅行者正在返回巴黎的途中。他一天中的每一个环节，都依赖于绝不能中断的关键系统：在线订购、自动化物流、空中交通管制、无人驾驶地铁、视频监控和门禁控制。在这一切的背后，SafeKit 确保了高可用性。Eviden 的 SafeKit 是一款适用于 Windows ..."
-    uploadDate: "2026-12-22"
+    description: "从飞机起飞到家门口，平凡的一天离不开持续运行的关键系统。Eviden SafeKit 是适用于 Windows 和 Linux 的一体化高可用性与负载均衡软件，提供实时复制、自动故障切换和网络负载均衡，无需共享存储（SAN）或专用硬件。"
+    uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
 ---
 

@@ -19,8 +19,8 @@ schemaType: "Article"
 videos:
   - id: "fQsH35ci_Nw"
     name: "Un día con SafeKit | Sistemas críticos, siempre disponibles"
-    description: "Un día con SafeKit: sistemas críticos, siempre disponibles.Un viajero vuelve a París. Sin que él lo sepa, cada momento de su día depende de sistemas críticos..."
-    uploadDate: "2026-12-22"
+    description: "Del despegue a la puerta de casa: un día cualquiera, impulsado por sistemas críticos que nunca se detienen. SafeKit de Eviden reúne alta disponibilidad y equilibrio de carga para Windows y Linux: replicación en tiempo real, conmutación por error automática y equilibrio de carga de red, sin almacenamiento compartido (SAN) ni hardware especializado."
+    uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
 ---
 

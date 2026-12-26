@@ -4,13 +4,15 @@
 {{ $page := .page }}
 {{ $navItems := .navItems }}
 {{ $hasNav := gt (len $navItems) 0 }}
+{{ $hasToc := and $page.TableOfContents (gt (len (findRE `<h[2-4][ >]` $page.Content)) 0) }}
+{{ $tocLabels := dict "en" "On this page" "fr" "Sur cette page" "de" "Auf dieser Seite" "es" "En esta página" "it" "In questa pagina" "ja" "このページの内容" "ko" "이 페이지 내용" "nl" "Op deze pagina" "pt-br" "Nesta página" "pt-pt" "Nesta página" "zh-hans" "本页内容" "ar" "في هذه الصفحة" }}
 <div class="page-with-toc">
-    {{ if or $page.TableOfContents $hasNav }}
+    {{ if or $hasToc $hasNav }}
     <aside class="toc-sidebar">
         <nav class="toc-nav">
-            {{ if $page.TableOfContents }}
+            {{ if $hasToc }}
             <div class="sidebar-section open" id="sidebar-toc">
-                <h3 class="sidebar-toggle no-collapse" data-target="sidebar-toc"><a id="toc-label" href="#">On this page</a></h3>
+                <h3 class="sidebar-toggle no-collapse" data-target="sidebar-toc"><a id="toc-label" href="#">{{ index $tocLabels $page.Lang | default "On this page" }}</a></h3>
                 <div class="sidebar-content">
                     <nav id="TableOfContents"></nav>
                 </div>
@@ -33,7 +35,7 @@
         </nav>
     </aside>
     {{ end }}
-    <article{{ if or $page.TableOfContents $hasNav }} class="has-toc"{{ end }}>
+    <article{{ if or $hasToc $hasNav }} class="has-toc"{{ end }}>
         {{ with .h1 }}<h1>{{ . }}</h1>{{ end }}
         {{ $page.Content }}
     </article>

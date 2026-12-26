@@ -78,7 +78,7 @@
     {{ $parts = $parts | append (dict "@type" "WebPageElement" "@id" $sectionURL "url" $sectionURL "name" $topic) }}
     {{ end }}
     {{ end }}
-    {{ $pageSchema = merge $pageSchema (dict "hasPart" $parts) }}
+    {{ if gt (len $parts) 1 }}{{ $pageSchema = merge $pageSchema (dict "hasPart" $parts) }}{{ end }}
     {{ end }}
     {{ end }}
     {{ $subjects := slice (dict "@id" $softwareID) }}
@@ -142,7 +142,7 @@
     {{ end }}
     {{ range .Params.videos }}
     {{ $vid := . }}
-    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/%s.jpg" .id (.thumbnail | default "hqdefault")) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "inLanguage" (.language | default $.Params.lang | default "en") "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/%s.jpg" .id (.thumbnail | default "hqdefault")) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
     {{ with .language }}{{ $video = merge $video (dict "inLanguage" .) }}{{ end }}
     {{ with .duration }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
     {{ with .chapters }}
