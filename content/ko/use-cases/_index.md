@@ -15,7 +15,7 @@ socialImageWidth: 1200
 socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
-schemaType: "Article"
+schemaType: "CollectionPage"
 videos:
   - id: "xdzoTWxLBBY"
     name: "SafeKit과 함께하는 하루 | 핵심 시스템, 언제나 이용 가능"

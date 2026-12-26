@@ -174,7 +174,7 @@
     {{ end }}
     {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "@id" $softwareID "name" "SafeKit" "alternateName" (slice "Eviden SafeKit" "Evidian SafeKit") "dateCreated" "2000" "applicationCategory" "BusinessApplication" "operatingSystem" "Windows, Linux" "softwareVersion" "8.2" "sameAs" (slice "https://www.youtube.com/@EvidenSafeKit" "https://github.com/FR-LES-SAFEKIT-DEV" "https://eviden.com/en/solutions/safekit")     "publisher" (dict "@id" $organizationID) "creator" (dict "@id" $organizationID) }}
     {{ with $.Site.Home }}
-    {{ $software = merge $software (dict "url" (.Params.canonical | default (replace .Permalink $.Site.BaseURL $realBase))) }}
+    {{ $software = merge $software (dict "url" (printf "%s/" (strings.TrimSuffix "/" $realBase))) }}
     {{ with .Params.description }}{{ $software = merge $software (dict "description" .) }}{{ end }}
     {{ end }}
     {{ with .Site.Params.socialImage }}{{ $software = merge $software (dict "image" (replace (absURL .) $.Site.BaseURL $realBase)) }}{{ end }}

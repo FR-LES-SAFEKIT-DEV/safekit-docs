@@ -15,7 +15,7 @@ socialImageWidth: 1200
 socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
-schemaType: "Article"
+schemaType: "CollectionPage"
 videos:
   - id: "y02jG5dKNXY"
     name: "Ein Tag mit SafeKit | Kritische Systeme, immer verfügbar"
