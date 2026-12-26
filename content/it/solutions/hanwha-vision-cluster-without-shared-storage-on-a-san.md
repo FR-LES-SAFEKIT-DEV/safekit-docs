@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hanwha Vision"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: distribuzione di un cluster Hyper-V in 5 minuti"
-    description: "Distribuisci e gestisci un cluster Hyper-V con replica in tempo reale di intere macchine virtuali e failover automatico."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Ridondanza per Hanwha Vision VMS con failover automatico {#hanwha-vision-vms-redundancy-with-automatic-failover}

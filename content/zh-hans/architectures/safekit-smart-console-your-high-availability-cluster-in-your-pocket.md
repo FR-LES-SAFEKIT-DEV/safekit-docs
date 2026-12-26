@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "智能手机上的集群管理控制台"
-    description: "介绍 SafeKit Web 应用程序，可通过浏览器或智能手机对高可用性集群进行实时监控和管理。"
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "SafeKit 故障转移时的电子邮件通知"
-    description: "主服务器发生故障时，SafeKit 会自动触发故障转移，并立即发送电子邮件通知。"
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console：用手机管理集群 {#safekit-smart-console-manage-your-cluster-from-your-phone}

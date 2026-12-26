@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SiPass"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分で Hyper-V クラスターを展開"
-    description: "仮想マシン全体のリアルタイムレプリケーションと自動フェイルオーバーを備えた Hyper-V クラスターを展開し、管理します。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Siemens SiPass の冗長化（自動フェイルオーバー） {#siemens-sipass-redundancy-with-automatic-failover}

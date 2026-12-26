@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分で Hyper-V クラスターを展開"
-    description: "仮想マシン全体のリアルタイムレプリケーションと自動フェイルオーバーを備えた Hyper-V クラスターを展開し、管理します。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # SafeKit のインストール：Hyper-V の高可用性（hyperv.safe） {#install-safekit-for-hyper-v-high-availability-hypervsafe}

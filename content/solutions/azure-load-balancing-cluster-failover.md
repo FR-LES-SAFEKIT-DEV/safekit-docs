@@ -16,12 +16,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: Deploying High-Availability Farm Clusters"
-    description: "How SafeKit implements a farm cluster with network load balancing and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Azure load balancing with automatic failover {#azure-load-balancing-with-automatic-failover}

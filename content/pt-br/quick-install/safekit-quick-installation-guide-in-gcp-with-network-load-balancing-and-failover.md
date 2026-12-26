@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: implementar clusters farm de alta disponibilidade"
-    description: "Como o SafeKit implementa um cluster farm com balanceamento de carga de rede e failover automático."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Instalar SafeKit para balanceamento de carga de Google Cloud (farm.safe) {#install-safekit-for-google-cloud-load-balancing-farmsafe}

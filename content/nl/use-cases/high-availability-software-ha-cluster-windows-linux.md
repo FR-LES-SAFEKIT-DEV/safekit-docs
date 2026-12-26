@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "SafeKit-pitch: 100% software voor hoge beschikbaarheid"
-    description: "Een korte pitch van SafeKit, de 100% softwareoplossing voor hoge beschikbaarheid die 24/7 beschikbaarheid garandeert."
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Software voor hoge beschikbaarheid: Windows en Linux {#high-availability-software-for-windows-and-linux}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "SafeKit-Pitch: Hochverfügbarkeit zu 100 % per Software"
-    description: "Ein kurzer Pitch zu SafeKit, der reinen Software-Lösung für Hochverfügbarkeit, die den Betrieb rund um die Uhr sicherstellt."
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Hochverfügbarkeitssoftware für Windows und Linux {#high-availability-software-for-windows-and-linux}

@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA：几分钟搭建 SQL 集群"
-    description: "介绍 SafeKit mirror 集群如何与 Microsoft SQL Server 配合工作：实时复制和自动故障转移。"
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # SQL Server 零数据丢失高可用 {#sql-server-high-availability-with-zero-data-loss}

@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: un cluster SQL in pochi minuti"
-    description: "Come funziona il cluster mirror di SafeKit con Microsoft SQL Server: replica in tempo reale e failover automatico."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Alta disponibilità per SQL Server senza perdita di dati {#sql-server-high-availability-with-zero-data-loss}

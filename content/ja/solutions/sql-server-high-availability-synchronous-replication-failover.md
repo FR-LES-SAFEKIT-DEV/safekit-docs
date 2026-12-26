@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Microsoft SQL Server"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA：数分で構築する SQL クラスター"
-    description: "SafeKit の mirror クラスターが Microsoft SQL Server とどのように連携するかを紹介します。リアルタイムレプリケーションと自動フェイルオーバーを実現します。"
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # SQL Server の高可用性（データ損失ゼロ） {#sql-server-high-availability-with-zero-data-loss}

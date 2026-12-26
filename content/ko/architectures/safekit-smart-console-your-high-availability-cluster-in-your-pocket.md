@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "클러스터 관리를 위한 스마트폰 콘솔"
-    description: "브라우저나 스마트폰에서 실시간 모니터링으로 고가용성 클러스터를 관리하는 SafeKit 웹 애플리케이션을 소개합니다."
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "SafeKit 장애 조치 시 이메일 알림"
-    description: "기본 서버에 장애가 발생하면 SafeKit이 자동 장애 조치를 수행하고 즉시 이메일 알림을 보냅니다."
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console: 휴대폰으로 클러스터 관리 {#safekit-smart-console-manage-your-cluster-from-your-phone}

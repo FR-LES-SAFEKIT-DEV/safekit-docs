@@ -16,12 +16,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
-videos:
-  - id: "VdzxnNspRdc"
-    name: "SafeKitとともに過ごす一日 | 重要システムを、いつでも利用可能に"
-    description: "SafeKitとともに過ごす一日：重要システムを、いつでも利用可能に。パリへ帰る一人の旅行者。彼の一日のあらゆる場面は、決して止まることが許されない重要システムに支えられています。オンライン注文、自動化された物流、航空管制、無人運転の地下鉄、映像監視、入退室管理。そのすべての背後で、SafeKitが高可用性を実現..."
-    uploadDate: "2026-12-22"
-    duration: 54
 ---
 
 # SafeKit 顧客導入事例 {#safekit-customer-use-cases}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "SafeKit 피치: 100% 소프트웨어 고가용성"
-    description: "연중무휴 가동을 보장하는 100% 소프트웨어 기반 고가용성 솔루션 SafeKit을 짧게 소개합니다."
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Windows 및 Linux용 고가용성 소프트웨어 {#high-availability-software-for-windows-and-linux}

@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIPORT"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: نشر مجموعة Hyper-V في 5 دقائق"
-    description: "انشر مجموعة Hyper-V وأدرها مع النسخ المتماثل في الوقت الفعلي للأجهزة الافتراضية كاملةً والتحويل التلقائي عند الفشل."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # التكرار لـ Siemens SIPORT مع تجاوز الفشل التلقائي {#siemens-siport-redundancy-with-automatic-failover}

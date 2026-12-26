@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "Consola en el smartphone para la gestión de clústeres"
-    description: "La aplicación web de SafeKit para gestionar clústeres de alta disponibilidad con supervisión en tiempo real, desde un navegador o un smartphone."
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "Notificaciones por correo electrónico en una conmutación por error con SafeKit"
-    description: "Un servidor primario falla: SafeKit activa una conmutación por error automática y envía notificaciones por correo electrónico al instante."
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console: gestione su clúster desde el móvil {#safekit-smart-console-manage-your-cluster-from-your-phone}

@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: despliegue de clústeres farm de alta disponibilidad"
-    description: "Cómo SafeKit implementa un clúster farm con equilibrio de carga de red y conmutación por error automática."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Balanceo de carga y failover integrados para NGINX {#built-in-load-balancing-and-failover-for-nginx}

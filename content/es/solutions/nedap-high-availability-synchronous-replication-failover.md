@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Nedap"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: un clúster SQL en pocos minutos"
-    description: "Cómo funciona el clúster mirror de SafeKit con Microsoft SQL Server: replicación en tiempo real y conmutación por error automática."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Redundancia de Nedap AEOS con failover automático {#nedap-aeos-redundancy-with-automatic-failover}

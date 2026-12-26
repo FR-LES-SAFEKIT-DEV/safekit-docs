@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["IIS"]
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: 고가용성 farm 클러스터 배포"
-    description: "SafeKit이 네트워크 로드 밸런싱과 자동 장애 조치를 갖춘 farm 클러스터를 구현하는 방식을 소개합니다."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # IIS용 내장 부하 분산 및 장애 조치 {#built-in-load-balancing-and-failover-for-iis}

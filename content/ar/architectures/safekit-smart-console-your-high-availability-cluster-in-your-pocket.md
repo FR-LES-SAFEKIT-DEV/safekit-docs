@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "وحدة تحكم على الهاتف الذكي لإدارة المجموعات"
-    description: "تطبيق SafeKit على الويب لإدارة مجموعات التوافر العالي مع مراقبة في الوقت الفعلي، من المتصفح أو من الهاتف الذكي."
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "إشعارات البريد الإلكتروني عند التحويل عند الفشل مع SafeKit"
-    description: "عند تعطل الخادم الأساسي، يُطلق SafeKit تحويلاً تلقائياً عند الفشل ويرسل إشعارات فورية عبر البريد الإلكتروني."
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console: إدارة مجموعتك من هاتفك {#safekit-smart-console-manage-your-cluster-from-your-phone}

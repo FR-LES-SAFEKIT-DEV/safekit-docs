@@ -48,7 +48,7 @@ Volg in deze video een reiziger tijdens zijn dag:
 
 </div>
 
-![Een reiziger met boodschappen en een koffer, omringd door geautomatiseerde logistiek, een verkeerstoren, een metro, bewakingscamera’s en toegangscontrole](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/WaczsfQbvws" title="Een dag met SafeKit | Kritieke systemen, altijd beschikbaar" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

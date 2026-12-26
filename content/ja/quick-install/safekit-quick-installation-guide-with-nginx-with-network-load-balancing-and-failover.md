@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit：高可用性 farm クラスターの展開"
-    description: "SafeKit がネットワーク負荷分散と自動フェイルオーバーを備えた farm クラスターをどのように実現するかを紹介します。"
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # SafeKit のインストール：NGINX の負荷分散（farm.safe） {#install-safekit-for-nginx-load-balancing-farmsafe}

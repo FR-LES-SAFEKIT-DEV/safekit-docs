@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分で Hyper-V クラスターを展開"
-    description: "仮想マシン全体のリアルタイムレプリケーションと自動フェイルオーバーを備えた Hyper-V クラスターを展開し、管理します。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # 共有ストレージ不要の Linux KVM フェイルオーバークラスター {#linux-kvm-failover-cluster-without-shared-storage}

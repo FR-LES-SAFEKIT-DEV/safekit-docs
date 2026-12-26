@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分钟部署 Hyper-V 集群"
-    description: "部署并管理 Hyper-V 集群，实现整台虚拟机的实时复制和自动故障转移。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # 安装 SafeKit：KVM 高可用（kvm.safe） {#install-safekit-for-kvm-high-availability-kvmsafe}

@@ -17,12 +17,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Oracle"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Oracle high availability with zero data loss {#oracle-high-availability-with-zero-data-loss}

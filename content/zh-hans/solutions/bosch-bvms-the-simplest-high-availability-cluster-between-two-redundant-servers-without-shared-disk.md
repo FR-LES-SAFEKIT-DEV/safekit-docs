@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch BVMS"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分钟部署 Hyper-V 集群"
-    description: "部署并管理 Hyper-V 集群，实现整台虚拟机的实时复制和自动故障转移。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Bosch BVMS 冗余与自动故障转移 {#bosch-bvms-redundancy-with-automatic-failover}

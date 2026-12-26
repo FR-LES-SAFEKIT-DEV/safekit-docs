@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "如何使用 SafeKit 实现高可用性和灾难恢复（HADR）"
-    description: "介绍如何使用 SafeKit 将高可用性（HA）与灾难恢复（DR）整合为统一的 HADR 策略。"
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # 使用 SafeKit 实现高可用与灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}

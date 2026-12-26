@@ -15,12 +15,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
-videos:
-  - id: "2je2l05IPoQ"
-    name: "One Day with SafeKit | Critical Systems, Always Available"
-    description: "From take-off to the front door: one ordinary day, powered by critical systems that never stop. SafeKit by Eviden is the all-in-one high availability and loa..."
-    uploadDate: "2026-12-21"
-    duration: 54
 ---
 
 # SafeKit customer use cases {#safekit-customer-use-cases}

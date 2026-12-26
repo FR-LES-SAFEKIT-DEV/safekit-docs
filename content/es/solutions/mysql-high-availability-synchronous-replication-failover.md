@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["MySQL"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: un clúster SQL en pocos minutos"
-    description: "Cómo funciona el clúster mirror de SafeKit con Microsoft SQL Server: replicación en tiempo real y conmutación por error automática."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Alta disponibilidad de MySQL sin pérdida de datos {#mysql-high-availability-with-zero-data-loss}

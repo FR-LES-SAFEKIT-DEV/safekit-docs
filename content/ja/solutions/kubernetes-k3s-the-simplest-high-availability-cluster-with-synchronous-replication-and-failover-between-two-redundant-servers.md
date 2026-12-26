@@ -18,12 +18,6 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA：数分で構築する SQL クラスター"
-    description: "SafeKit の mirror クラスターが Microsoft SQL Server とどのように連携するかを紹介します。リアルタイムレプリケーションと自動フェイルオーバーを実現します。"
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # わずか 2 ノードで実現する Kubernetes K3s の高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}

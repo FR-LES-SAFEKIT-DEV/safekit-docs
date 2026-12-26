@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "Comment mettre en œuvre la haute disponibilité et la reprise après sinistre (HADR) avec SafeKit"
-    description: "Comment combiner haute disponibilité (HA) et reprise après sinistre (DR) dans une stratégie HADR unique avec SafeKit."
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # Haute disponibilité et reprise après sinistre avec SafeKit {#high-availability-and-disaster-recovery-with-safekit}

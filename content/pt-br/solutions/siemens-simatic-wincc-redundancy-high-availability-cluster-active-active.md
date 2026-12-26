@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SIMATIC WinCC"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: implementar um cluster Hyper-V em 5 minutos"
-    description: "Implemente e faça a gestão de um cluster Hyper-V com replicação em tempo real de máquinas virtuais inteiras e failover automático."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Siemens SIMATIC WinCC: redundância com failover automático {#siemens-simatic-wincc-redundancy-with-automatic-failover}

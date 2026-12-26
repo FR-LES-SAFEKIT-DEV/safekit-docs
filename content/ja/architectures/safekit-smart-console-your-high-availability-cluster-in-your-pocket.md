@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "スマートフォンでクラスターを管理するコンソール"
-    description: "ブラウザーやスマートフォンから、リアルタイム監視で高可用性クラスターを管理できる SafeKit の Web アプリケーションを紹介します。"
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "SafeKit のフェイルオーバー時のメール通知"
-    description: "プライマリサーバーが故障すると、SafeKit が自動フェイルオーバーを実行し、すぐにメール通知を送信します。"
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console：スマートフォンでクラスターを管理 {#safekit-smart-console-manage-your-cluster-from-your-phone}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit : déployer des clusters farm à haute disponibilité"
-    description: "Comment SafeKit met en œuvre un cluster farm avec équilibrage de charge réseau et basculement automatique."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit : équilibrage de charge et basculement {#safekit-farm-cluster-network-load-balancing-and-failover}

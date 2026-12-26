@@ -18,12 +18,6 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: un cluster SQL in pochi minuti"
-    description: "Come funziona il cluster mirror di SafeKit con Microsoft SQL Server: replica in tempo reale e failover automatico."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Alta disponibilità per Kubernetes K3s con solo due nodi {#kubernetes-k3s-high-availability-with-just-two-nodes}

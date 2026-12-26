@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "Pitch SafeKit: alta disponibilità 100% software"
-    description: "Una breve presentazione di SafeKit, la soluzione di alta disponibilità 100% software che garantisce la continuità 24/7."
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Software di alta disponibilità per Windows e Linux {#high-availability-software-for-windows-and-linux}

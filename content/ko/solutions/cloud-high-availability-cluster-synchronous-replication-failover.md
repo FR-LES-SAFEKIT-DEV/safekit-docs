@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: 몇 분 만에 구성하는 SQL 클러스터"
-    description: "SafeKit mirror 클러스터가 Microsoft SQL Server와 함께 동작하는 방식을 소개합니다: 실시간 복제와 자동 장애 조치."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # 데이터 손실 없는 클라우드 고가용성 {#cloud-high-availability-with-zero-data-loss}

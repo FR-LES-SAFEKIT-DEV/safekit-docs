@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "SafeKit ピッチ：100% ソフトウェアによる高可用性"
-    description: "24 時間 365 日の稼働を保証する、100% ソフトウェアベースの高可用性ソリューション SafeKit を短く紹介します。"
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Windows と Linux 向け高可用性ソフトウェア {#high-availability-software-for-windows-and-linux}

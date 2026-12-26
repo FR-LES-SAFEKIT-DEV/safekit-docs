@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA：数分で構築する SQL クラスター"
-    description: "SafeKit の mirror クラスターが Microsoft SQL Server とどのように連携するかを紹介します。リアルタイムレプリケーションと自動フェイルオーバーを実現します。"
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Siemens Siveillance VMS の冗長化（自動フェイルオーバー） {#siemens-siveillance-vms-redundancy-with-automatic-failover}

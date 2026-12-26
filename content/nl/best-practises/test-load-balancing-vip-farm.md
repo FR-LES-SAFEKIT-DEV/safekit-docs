@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: farm-clusters met hoge beschikbaarheid implementeren"
-    description: "Hoe SafeKit een farm-cluster implementeert met netwerkbelastingverdeling en automatische failover."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Het virtuele IP-adres van een SafeKit farm-cluster testen {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}

@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch BIS"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: Hyper-V-Cluster in 5 Minuten bereitstellen"
-    description: "Stellen Sie einen Hyper-V-Cluster bereit und verwalten Sie ihn – mit Echtzeit-Replikation ganzer virtueller Maschinen und automatischem Failover."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Bosch BIS: Redundanz mit automatischem Failover {#bosch-bis-redundancy-with-automatic-failover}

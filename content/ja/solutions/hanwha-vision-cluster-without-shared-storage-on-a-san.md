@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hanwha Vision"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA：5 分で Hyper-V クラスターを展開"
-    description: "仮想マシン全体のリアルタイムレプリケーションと自動フェイルオーバーを備えた Hyper-V クラスターを展開し、管理します。"
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Hanwha Vision VMS の冗長化（自動フェイルオーバー） {#hanwha-vision-vms-redundancy-with-automatic-failover}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: een Hyper-V-cluster implementeren in 5 minuten"
-    description: "Implementeer en beheer een Hyper-V-cluster met realtime replicatie van complete virtuele machines en automatische failover."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # KVM: SafeKit installeren voor hoge beschikbaarheid (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}

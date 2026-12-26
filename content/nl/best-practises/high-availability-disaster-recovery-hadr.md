@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "Hoge beschikbaarheid en disaster recovery (HADR) implementeren met SafeKit"
-    description: "Hoe u hoge beschikbaarheid (HA) en disaster recovery (DR) combineert tot één HADR-strategie met SafeKit."
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # Hoge beschikbaarheid en noodherstel met SafeKit {#high-availability-and-disaster-recovery-with-safekit}

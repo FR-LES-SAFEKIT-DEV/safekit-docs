@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens Siveillance VMS"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: مجموعة SQL في دقائق"
-    description: "كيف تعمل مجموعة mirror في SafeKit مع Microsoft SQL Server: النسخ المتماثل في الوقت الفعلي والتحويل التلقائي عند الفشل."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # التكرار لـ Siemens Siveillance VMS مع تجاوز الفشل التلقائي {#siemens-siveillance-vms-redundancy-with-automatic-failover}

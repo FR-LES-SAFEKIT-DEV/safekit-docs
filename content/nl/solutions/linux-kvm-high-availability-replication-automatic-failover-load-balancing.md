@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: een Hyper-V-cluster implementeren in 5 minuten"
-    description: "Implementeer en beheer een Hyper-V-cluster met realtime replicatie van complete virtuele machines en automatische failover."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Linux KVM-failovercluster zonder gedeelde opslag {#linux-kvm-failover-cluster-without-shared-storage}

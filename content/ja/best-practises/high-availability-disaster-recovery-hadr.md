@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "SafeKit で高可用性とディザスタリカバリ（HADR）を実現する方法"
-    description: "SafeKit を使って、高可用性（HA）とディザスタリカバリ（DR）を 1 つの HADR 戦略として組み合わせる方法を紹介します。"
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # SafeKit による高可用性とディザスタリカバリ {#high-availability-and-disaster-recovery-with-safekit}

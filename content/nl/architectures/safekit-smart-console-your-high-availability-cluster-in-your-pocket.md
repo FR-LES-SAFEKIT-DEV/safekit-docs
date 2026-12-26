@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "Console op smartphone voor clusterbeheer"
-    description: "De SafeKit-webapplicatie voor het beheren van clusters met hoge beschikbaarheid en realtime bewaking, vanuit een browser of op een smartphone."
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "E-mailmeldingen bij failover met SafeKit"
-    description: "Een primaire server valt uit: SafeKit start automatisch een failover en verstuurt direct e-mailmeldingen."
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console: beheer uw cluster met uw telefoon {#safekit-smart-console-manage-your-cluster-from-your-phone}

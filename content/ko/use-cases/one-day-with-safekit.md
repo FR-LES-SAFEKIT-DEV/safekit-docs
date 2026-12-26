@@ -48,7 +48,7 @@ videos:
 
 </div>
 
-![식료품과 여행 가방을 든 여행자 주변에 자동화 물류 시설, 항공 관제탑, 지하철, 감시 카메라와 출입 통제 장치가 있다](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/xdzoTWxLBBY" title="SafeKit과 함께하는 하루 | 핵심 시스템, 언제나 이용 가능" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

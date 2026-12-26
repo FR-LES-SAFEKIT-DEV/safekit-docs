@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: implementar clusters farm de alta disponibilidade"
-    description: "Como o SafeKit implementa um cluster farm com balanceamento de carga de rede e failover automático."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Apache: balanceamento de carga e failover integrados {#built-in-load-balancing-and-failover-for-apache}

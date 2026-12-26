@@ -48,7 +48,7 @@ En este vídeo, acompaña a un viajero durante su día:
 
 </div>
 
-![Un viajero con la compra y una maleta, rodeado de logística automatizada, una torre de control aéreo, un metro, cámaras de vigilancia y un control de acceso](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/fQsH35ci_Nw" title="Un día con SafeKit | Sistemas críticos, siempre disponibles" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

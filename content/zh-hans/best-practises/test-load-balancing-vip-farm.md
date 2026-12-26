@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit：部署高可用性 farm 集群"
-    description: "介绍 SafeKit 如何实现具有网络负载均衡和自动故障转移功能的 farm 集群。"
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # 测试 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群的虚拟 IP 地址 {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}

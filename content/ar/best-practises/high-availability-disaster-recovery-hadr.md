@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "كيفية تنفيذ التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit"
-    description: "كيفية الجمع بين التوافر العالي (HA) والتعافي من الكوارث (DR) في استراتيجية HADR واحدة باستخدام SafeKit."
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # التوافر العالي والتعافي من الكوارث مع SafeKit {#high-availability-and-disaster-recovery-with-safekit}

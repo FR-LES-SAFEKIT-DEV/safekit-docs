@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA : déployer un cluster Hyper-V en 5 minutes"
-    description: "Déployez et gérez un cluster Hyper-V avec réplication en temps réel de machines virtuelles entières et basculement automatique."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Cluster de basculement Linux KVM sans disque partagé {#linux-kvm-failover-cluster-without-shared-storage}

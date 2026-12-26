@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hyper-V"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: نشر مجموعة Hyper-V في 5 دقائق"
-    description: "انشر مجموعة Hyper-V وأدرها مع النسخ المتماثل في الوقت الفعلي للأجهزة الافتراضية كاملةً والتحويل التلقائي عند الفشل."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # مجموعة تجاوز الفشل لـ Hyper-V بدون تخزين مشترك {#hyper-v-failover-cluster-without-shared-storage}

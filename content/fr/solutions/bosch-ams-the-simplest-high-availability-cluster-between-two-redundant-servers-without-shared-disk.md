@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch AMS"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA : déployer un cluster Hyper-V en 5 minutes"
-    description: "Déployez et gérez un cluster Hyper-V avec réplication en temps réel de machines virtuelles entières et basculement automatique."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Redondance Bosch AMS avec basculement automatique {#bosch-ams-redundancy-with-automatic-failover}

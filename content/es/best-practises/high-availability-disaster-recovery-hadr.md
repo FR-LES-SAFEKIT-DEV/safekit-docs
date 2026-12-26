@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "g5zcTjiY7T4"
-    name: "Cómo implementar alta disponibilidad y recuperación ante desastres (HADR) con SafeKit"
-    description: "Cómo combinar la alta disponibilidad (HA) y la recuperación ante desastres (DR) en una única estrategia HADR con SafeKit."
-    uploadDate: "2026-03-03"
-    duration: 460
 ---
 
 # Alta disponibilidad y recuperación de desastres con SafeKit {#high-availability-and-disaster-recovery-with-safekit}

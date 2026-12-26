@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Apache"]
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: نشر مجموعات farm عالية التوافر"
-    description: "كيف يُنفّذ SafeKit مجموعة farm مع موازنة الحمل على الشبكة والتحويل التلقائي عند الفشل."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # موازنة حمل وتجاوز فشل مدمجان لـ Apache {#built-in-load-balancing-and-failover-for-apache}

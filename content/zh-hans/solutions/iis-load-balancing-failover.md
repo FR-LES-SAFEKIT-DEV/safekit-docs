@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["IIS"]
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit：部署高可用性 farm 集群"
-    description: "介绍 SafeKit 如何实现具有网络负载均衡和自动故障转移功能的 farm 集群。"
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # 面向 IIS 的内置负载均衡与故障转移 {#built-in-load-balancing-and-failover-for-iis}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit：高可用性 farm クラスターの展開"
-    description: "SafeKit がネットワーク負荷分散と自動フェイルオーバーを備えた farm クラスターをどのように実現するかを紹介します。"
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Windows 向け組み込み型の負荷分散とフェイルオーバー {#built-in-load-balancing-and-failover-for-windows}

@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: despliegue de clústeres farm de alta disponibilidad"
-    description: "Cómo SafeKit implementa un clúster farm con equilibrio de carga de red y conmutación por error automática."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Instalar SafeKit: balanceo de carga de Apache (apache_farm.safe) {#install-safekit-for-apache-load-balancing-apache_farmsafe}

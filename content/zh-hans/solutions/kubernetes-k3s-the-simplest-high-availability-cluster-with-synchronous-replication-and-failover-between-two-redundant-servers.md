@@ -18,12 +18,6 @@ twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA：几分钟搭建 SQL 集群"
-    description: "介绍 SafeKit mirror 集群如何与 Microsoft SQL Server 配合工作：实时复制和自动故障转移。"
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # 仅需两个节点即可实现 Kubernetes K3s 高可用性 {#kubernetes-k3s-high-availability-with-just-two-nodes}

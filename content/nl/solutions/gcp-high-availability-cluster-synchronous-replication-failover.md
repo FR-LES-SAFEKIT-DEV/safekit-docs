@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: een SQL-cluster in enkele minuten"
-    description: "Hoe het SafeKit mirror-cluster werkt met Microsoft SQL Server: realtime replicatie en automatische failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Google Cloud: hoge beschikbaarheid zonder dataverlies {#google-cloud-high-availability-with-zero-data-loss}

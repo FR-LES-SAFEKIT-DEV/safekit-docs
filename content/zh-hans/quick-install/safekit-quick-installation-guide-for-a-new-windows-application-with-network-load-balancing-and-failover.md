@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit：部署高可用性 farm 集群"
-    description: "介绍 SafeKit 如何实现具有网络负载均衡和自动故障转移功能的 farm 集群。"
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # 安装 SafeKit：Windows 负载均衡（farm.safe） {#install-safekit-for-windows-load-balancing-farmsafe}

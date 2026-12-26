@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: farm-clusters met hoge beschikbaarheid implementeren"
-    description: "Hoe SafeKit een farm-cluster implementeert met netwerkbelastingverdeling en automatische failover."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # IIS: SafeKit installeren voor load balancing (iis_farm.safe) {#install-safekit-for-iis-load-balancing-iis_farmsafe}

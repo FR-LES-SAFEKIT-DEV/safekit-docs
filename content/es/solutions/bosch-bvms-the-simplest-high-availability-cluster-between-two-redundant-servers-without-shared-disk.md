@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch BVMS"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: despliegue de un clúster Hyper-V en 5 minutos"
-    description: "Despliegue y gestione un clúster Hyper-V con replicación en tiempo real de máquinas virtuales completas y conmutación por error automática."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Redundancia de Bosch BVMS con failover automático {#bosch-bvms-redundancy-with-automatic-failover}

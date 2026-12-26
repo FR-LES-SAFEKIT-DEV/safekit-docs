@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["MariaDB"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL-Cluster in wenigen Minuten"
-    description: "So funktioniert der SafeKit-Mirror-Cluster mit Microsoft SQL Server: Echtzeit-Replikation und automatischer Failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # MariaDB: Hochverfügbarkeit ohne Datenverlust {#mariadb-high-availability-with-zero-data-loss}

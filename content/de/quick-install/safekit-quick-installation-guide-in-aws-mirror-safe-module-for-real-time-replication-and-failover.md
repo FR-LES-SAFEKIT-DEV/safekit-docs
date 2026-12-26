@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL-Cluster in wenigen Minuten"
-    description: "So funktioniert der SafeKit-Mirror-Cluster mit Microsoft SQL Server: Echtzeit-Replikation und automatischer Failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # SafeKit installieren: Hochverfügbarkeit für AWS (mirror.safe) {#install-safekit-for-aws-high-availability-mirrorsafe}

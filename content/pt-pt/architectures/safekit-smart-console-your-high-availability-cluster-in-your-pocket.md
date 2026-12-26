@@ -17,17 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "W_qaeZmEozA"
-    name: "Consola no Smartphone para Gestão de Cluster"
-    description: "A aplicação web do SafeKit para gerir clusters de alta disponibilidade com monitorização em tempo real, a partir de um navegador ou de um smartphone."
-    uploadDate: "2025-08-20"
-    duration: 41
-  - id: "arSUU45_AJs"
-    name: "Notificações por e-mail em caso de failover com o SafeKit"
-    description: "Um servidor primário falha: o SafeKit desencadeia um failover automático e envia notificações por e-mail instantâneas."
-    uploadDate: "2025-08-19"
-    duration: 56
 ---
 
 # SafeKit Smart Console: gerir o cluster no telemóvel {#safekit-smart-console-manage-your-cluster-from-your-phone}

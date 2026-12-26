@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: نشر مجموعة Hyper-V في 5 دقائق"
-    description: "انشر مجموعة Hyper-V وأدرها مع النسخ المتماثل في الوقت الفعلي للأجهزة الافتراضية كاملةً والتحويل التلقائي عند الفشل."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # تثبيت SafeKit للتوافر العالي لـ Hyper-V (hyperv.safe) {#install-safekit-for-hyper-v-high-availability-hypervsafe}

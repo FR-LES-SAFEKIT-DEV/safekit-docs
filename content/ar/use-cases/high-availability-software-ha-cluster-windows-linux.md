@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "عرض SafeKit: توافر عالٍ بالبرمجيات بنسبة 100%"
-    description: "عرض موجز لـ SafeKit، حل التوافر العالي القائم على البرمجيات بنسبة 100% والذي يضمن التشغيل على مدار الساعة."
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}

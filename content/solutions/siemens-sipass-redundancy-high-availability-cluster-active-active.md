@@ -17,12 +17,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Siemens SiPass"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Siemens SiPass redundancy with automatic failover {#siemens-sipass-redundancy-with-automatic-failover}

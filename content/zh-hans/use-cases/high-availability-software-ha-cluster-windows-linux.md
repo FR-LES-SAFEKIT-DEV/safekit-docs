@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "zME3RnJGCCg"
-    name: "SafeKit 简介：100% 软件实现的高可用性"
-    description: "简要介绍 SafeKit，这款 100% 基于软件的高可用性解决方案可确保 24/7 不间断运行。"
-    uploadDate: "2026-02-26"
-    duration: 30
 ---
 
 # Windows/Linux 高可用性软件 {#high-availability-software-for-windows-and-linux}

@@ -48,7 +48,7 @@ videos:
 
 </div>
 
-![買い物袋とスーツケースを持つ旅行者の周囲に、自動物流設備、航空管制塔、地下鉄、監視カメラ、入退室管理設備がある](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/VdzxnNspRdc" title="SafeKitとともに過ごす一日 | 重要システムを、いつでも利用可能に" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

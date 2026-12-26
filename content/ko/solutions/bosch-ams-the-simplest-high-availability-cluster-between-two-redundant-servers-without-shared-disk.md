@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Bosch AMS"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5분 만에 Hyper-V 클러스터 배포"
-    description: "가상 머신 전체의 실시간 복제와 자동 장애 조치를 갖춘 Hyper-V 클러스터를 배포하고 관리합니다."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # 자동 장애 조치를 지원하는 Bosch AMS 이중화 {#bosch-ams-redundancy-with-automatic-failover}

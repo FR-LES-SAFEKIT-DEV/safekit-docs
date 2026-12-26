@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: Hochverfügbare Farm-Cluster bereitstellen"
-    description: "So setzt SafeKit einen Farm-Cluster mit Netzwerk-Lastverteilung und automatischem Failover um."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Windows: integrierte Lastverteilung und Failover {#built-in-load-balancing-and-failover-for-windows}

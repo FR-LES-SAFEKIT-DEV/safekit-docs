@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: implementar um cluster Hyper-V em 5 minutos"
-    description: "Implemente e faça a gestão de um cluster Hyper-V com replicação em tempo real de máquinas virtuais inteiras e failover automático."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Instalar SafeKit para alta disponibilidade de KVM (kvm.safe) {#install-safekit-for-kvm-high-availability-kvmsafe}

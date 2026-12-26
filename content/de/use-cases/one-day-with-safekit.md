@@ -48,7 +48,7 @@ Begleiten Sie in diesem Video einen Reisenden durch seinen Tag:
 
 </div>
 
-![Ein Reisender mit Einkäufen und Koffer, umgeben von automatisierter Logistik, einem Flugsicherungsturm, einer Metro, Überwachungskameras und einer Zutrittskontrolle](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/y02jG5dKNXY" title="Ein Tag mit SafeKit | Kritische Systeme, immer verfügbar" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

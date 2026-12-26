@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: distribuire cluster farm ad alta disponibilità"
-    description: "Come SafeKit implementa un cluster farm con bilanciamento del carico di rete e failover automatico."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Installa SafeKit per il bilanciamento del carico nel cloud (farm.safe) {#install-safekit-for-cloud-load-balancing-farmsafe}

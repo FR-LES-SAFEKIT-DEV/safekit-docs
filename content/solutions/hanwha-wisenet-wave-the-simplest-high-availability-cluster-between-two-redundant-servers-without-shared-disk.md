@@ -17,12 +17,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Hanwha Wisenet"]
-videos:
-  - id: "foo6YKg5Dmw"
-    name: "SafeKit HA: 5-Minute Hyper-V Cluster Deployment"
-    description: "Deploy and manage a Hyper-V cluster with real-time replication of entire virtual machines and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 315
 ---
 
 # Hanwha Wisenet WAVE redundancy with automatic failover {#hanwha-wisenet-wave-redundancy-with-automatic-failover}

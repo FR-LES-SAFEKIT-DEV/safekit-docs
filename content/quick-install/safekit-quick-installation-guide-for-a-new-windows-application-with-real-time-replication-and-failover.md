@@ -16,12 +16,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Install SafeKit for Windows high availability (mirror.safe) {#install-safekit-for-windows-high-availability-mirrorsafe}

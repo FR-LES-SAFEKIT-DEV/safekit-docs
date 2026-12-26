@@ -17,12 +17,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "XSMV_eM-jgk"
-    name: "SafeKit: distribuire cluster farm ad alta disponibilità"
-    description: "Come SafeKit implementa un cluster farm con bilanciamento del carico di rete e failover automatico."
-    uploadDate: "2026-02-26"
-    duration: 304
 ---
 
 # Test dell’indirizzo IP virtuale di un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#testing-the-virtual-ip-address-of-a-safekit-farm-cluster}

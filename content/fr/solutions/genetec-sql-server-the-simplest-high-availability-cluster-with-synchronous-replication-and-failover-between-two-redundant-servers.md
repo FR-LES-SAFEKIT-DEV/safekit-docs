@@ -18,12 +18,6 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Genetec SQL"]
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA : un cluster SQL en quelques minutes"
-    description: "Comment le cluster mirror SafeKit fonctionne avec Microsoft SQL Server : réplication en temps réel et basculement automatique."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Haute disponibilité Genetec SQL Server sans perte de données {#genetec-sql-server-high-availability-with-zero-data-loss}

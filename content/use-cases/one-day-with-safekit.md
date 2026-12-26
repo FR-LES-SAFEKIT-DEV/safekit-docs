@@ -34,8 +34,6 @@ videos:
 
 From take-off to the front door: one ordinary day, powered by critical systems that never stop. SafeKit by Eviden is the all-in-one high availability and load balancing software for Windows and Linux: real-time replication, automatic failover and network load balancing, with no shared storage (SAN) and no specialized hardware.
 
-<div class="video-embed" style="position:relative;width:100%;max-width:900px;aspect-ratio:16/9;margin:1rem 0"><iframe src="https://www.youtube-nocookie.com/embed/2je2l05IPoQ" title="One Day with SafeKit | Critical Systems, Always Available" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-
 🎬 [Watch on YouTube](https://youtu.be/2je2l05IPoQ)
 
 In this video, follow one traveller through his day:
@@ -50,7 +48,7 @@ In this video, follow one traveller through his day:
 
 </div>
 
-![A traveller with groceries and luggage surrounded by automated logistics, air traffic control, a metro, surveillance cameras and building access control](/images/en/one-day-with-safekit.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/2je2l05IPoQ" title="One Day with SafeKit | Critical Systems, Always Available" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

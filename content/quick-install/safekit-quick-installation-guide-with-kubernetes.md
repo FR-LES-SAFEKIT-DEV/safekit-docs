@@ -16,12 +16,6 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-videos:
-  - id: "T_6PsS4f9OQ"
-    name: "SafeKit HA: SQL Cluster in a Few Minutes"
-    description: "How the SafeKit mirror cluster works with Microsoft SQL Server: real-time replication and automatic failover."
-    uploadDate: "2026-02-26"
-    duration: 528
 ---
 
 # Install SafeKit for Kubernetes K3s high availability (k3s.safe) {#install-safekit-for-kubernetes-k3s-high-availability-k3ssafe}
