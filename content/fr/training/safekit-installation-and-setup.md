@@ -55,10 +55,6 @@ SafeKit s'installe sur deux nœuds, qui peuvent être des machines virtuelles ou
 
 Des packages d'installation sont disponibles pour Windows Intel 64 bits (EXE et MSI), Linux Intel 64 bits et Linux ARM 64 bits. La version gratuite inclut toutes les fonctionnalités de SafeKit, et des clés de licence permanentes peuvent être activées à la fin de la période d'essai sans désinstaller le package.
 
-- Versions de système d'exploitation prises en charge : [À compléter]
-- Ports réseau à ouvrir entre les nœuds : [À compléter]
-- Droits d'administrateur requis pour l'installation : [À compléter]
-
 À la fin de la vidéo, les nœuds sont configurés dans le cluster SafeKit et vous savez comment mettre à niveau SafeKit. Pour l'installation d'une application spécifique, suivez les [guides d'installation rapide](/fr/quick-install/).
 
 ## Ce que vous allez apprendre {#what-you-will-learn}

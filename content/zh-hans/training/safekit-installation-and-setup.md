@@ -55,10 +55,6 @@ SafeKit 安装在两个节点上,节点可以是运行 Windows 或 Linux 的虚�
 
 安装包适用于 Windows Intel 64 位(EXE 和 MSI)、Linux Intel 64 位和 Linux ARM 64 位。免费版包含 SafeKit 的所有功能,试用结束时无需卸载软件包即可激活永久许可证密钥。
 
-- 支持的操作系统版本:[待补充]
-- 节点之间需要开放的网络端口:[待补充]
-- 安装所需的管理员权限:[待补充]
-
 视频结束时,节点已在 SafeKit 集群中完成配置,您也将掌握如何升级 SafeKit。若要安装特定应用,请参阅[快速安装指南](/zh-hans/quick-install/)。
 
 ## 您将学到什么 {#what-you-will-learn}

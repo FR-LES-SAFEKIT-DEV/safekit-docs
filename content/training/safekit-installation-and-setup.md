@@ -47,10 +47,6 @@ SafeKit is installed on two nodes, which can be virtual machines or physical ser
 
 Installation packages are available for Windows Intel 64-bit (EXE and MSI), Linux Intel 64-bit and Linux ARM 64-bit. The free version includes all SafeKit features, and permanent license keys can be activated at the end of the trial without uninstalling the package.
 
-- Supported operating system versions: [À compléter]
-- Network ports to open between the nodes: [À compléter]
-- Administrator rights required for the installation: [À compléter]
-
 At the end of the video, the nodes are configured in the SafeKit cluster and you know how to upgrade SafeKit. For the installation of a specific application, follow the [quick installation guides](/quick-install/).
 
 ## What you will learn {#what-you-will-learn}

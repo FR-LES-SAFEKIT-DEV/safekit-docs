@@ -55,10 +55,6 @@ SafeKit se instala en dos nodos, que pueden ser máquinas virtuales o servidores
 
 Hay paquetes de instalación disponibles para Windows Intel de 64 bits (EXE y MSI), Linux Intel de 64 bits y Linux ARM de 64 bits. La versión gratuita incluye todas las funciones de SafeKit, y las claves de licencia permanentes se pueden activar al final del periodo de prueba sin desinstalar el paquete.
 
-- Versiones compatibles del sistema operativo: [Pendiente de completar]
-- Puertos de red que hay que abrir entre los nodos: [Pendiente de completar]
-- Derechos de administrador necesarios para la instalación: [Pendiente de completar]
-
 Al final del vídeo, los nodos están configurados en el clúster SafeKit y usted sabe cómo actualizar SafeKit. Para la instalación de una aplicación específica, siga las [guías de instalación rápida](/es/quick-install/).
 
 ## Qué aprenderá {#what-you-will-learn}

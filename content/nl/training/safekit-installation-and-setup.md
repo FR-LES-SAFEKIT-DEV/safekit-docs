@@ -55,10 +55,6 @@ SafeKit wordt geïnstalleerd op twee nodes, die virtuele machines of fysieke ser
 
 Installatiepakketten zijn beschikbaar voor Windows Intel 64-bit (EXE en MSI), Linux Intel 64-bit en Linux ARM 64-bit. De gratis versie bevat alle SafeKit-functies en permanente licentiesleutels kunnen na afloop van de proefperiode worden geactiveerd zonder het pakket te verwijderen.
 
-- Ondersteunde versies van het besturingssysteem: [Nog aan te vullen]
-- Netwerkpoorten die tussen de nodes moeten worden geopend: [Nog aan te vullen]
-- Beheerdersrechten die voor de installatie vereist zijn: [Nog aan te vullen]
-
 Aan het einde van de video zijn de nodes geconfigureerd in het SafeKit-cluster en weet u hoe u SafeKit upgradet. Volg voor de installatie van een specifieke toepassing de [snelle installatiehandleidingen](/nl/quick-install/).
 
 ## Wat u gaat leren {#what-you-will-learn}

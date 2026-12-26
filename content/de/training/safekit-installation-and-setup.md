@@ -55,10 +55,6 @@ SafeKit wird auf zwei Knoten installiert, bei denen es sich um virtuelle Maschin
 
 Installationspakete sind verfügbar für Windows Intel 64-Bit (EXE und MSI), Linux Intel 64-Bit und Linux ARM 64-Bit. Die kostenlose Version enthält alle SafeKit-Funktionen, und permanente Lizenzschlüssel können am Ende der Testphase aktiviert werden, ohne das Paket zu deinstallieren.
 
-- Unterstützte Betriebssystemversionen: [Noch zu ergänzen]
-- Netzwerkports, die zwischen den Knoten geöffnet werden müssen: [Noch zu ergänzen]
-- Für die Installation erforderliche Administratorrechte: [Noch zu ergänzen]
-
 Am Ende des Videos sind die Knoten im SafeKit-Cluster konfiguriert, und Sie wissen, wie Sie SafeKit aktualisieren. Für die Installation einer bestimmten Anwendung folgen Sie den [Schnellinstallationsanleitungen](/de/quick-install/).
 
 ## Was Sie lernen werden {#what-you-will-learn}
