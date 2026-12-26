@@ -69,7 +69,7 @@ SafeKit 在线培训是一个自定进度、内容全面的学习资源，旨在
 
 ### 介绍 {#introduction}
 
-  1. 概述：🎬[视频](<https://www.youtube.com/watch?v=bMRyNq3egLQ>)(9:43) 
+  1. 概述：🎬[视频](/zh-hans/training/safekit-overview-10-minute-webinar/)(9:43) 
      * 🎬[引言](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>)(0:38)
      * 🎬 [SafeKit演示](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>)（1:41）
      * 🎬[冗余和高可用性解决方案示例](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>)(2:00)
@@ -77,7 +77,7 @@ SafeKit 在线培训是一个自定进度、内容全面的学习资源，旨在
      * 🎬[选择两种解决方案：虚拟机或应用集群](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>)(2:29)
      * 🎬[独特优势](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>)(2:06)
      * （ [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>) ）
-  2. 比赛：🎬[视频](<https://www.youtube.com/watch?v=DKra6YVLGZk>)(13:21) 
+  2. 比赛：🎬[视频](/zh-hans/training/safekit-competitive-analysis/)(13:21) 
      * 🎬[引言](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>)(4:10)
      * 🎬[虚拟机集群](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>)(1:20)
      * 🎬[镜像集群](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>)(6:04)
@@ -87,7 +87,7 @@ SafeKit 在线培训是一个自定进度、内容全面的学习资源，旨在
 
 ### 示威游行 {#demonstrations}
 
-Hyper-V 集群演示：🎬[视频](<https://www.youtube.com/watch?v=foo6YKg5Dmw>)(5:15)
+Hyper-V 集群演示：🎬[视频](/zh-hans/training/hyper-v-cluster-deployment-in-5-minutes/)(5:15)
 
   * 🎬 [2 个 Hyper-V 节点和 2 台虚拟机](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>)(0:49)
   * 🎬[配置集群和两个hyperv.safe模块](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>)(1:59)
@@ -95,7 +95,7 @@ Hyper-V 集群演示：🎬[视频](<https://www.youtube.com/watch?v=foo6YKg5Dmw
   * （ [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) ）
 
 
-SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>)(8:48)
+SQL Server 集群演示：🎬[视频](/zh-hans/training/sql-server-cluster-in-a-few-minutes/)(8:48)
 
   * 🎬 [2 个节点，SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
   * 🎬[配置集群和mirror.safe模块](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>)(3:58)
@@ -103,7 +103,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
   * （ [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) ）
 
 
-<span class="notranslate farm-term" translate="no">Farm</span>集群演示：🎬[视频](<https://www.youtube.com/watch?v=XSMV_eM-jgk>)(5:04)
+<span class="notranslate farm-term" translate="no">Farm</span>集群演示：🎬[视频](/zh-hans/training/farm-cluster-network-load-balancing-demo/)(5:04)
 
   * 🎬 [2 个 Apache 节点](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>)(0:12)
   * 🎬[配置集群和farm.safe模块](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>)(2:21)
@@ -113,14 +113,14 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
 
 ### 安装、控制台、命令行界面 {#installation-console-cli}
 
-  3. 安装和设置：🎬[视频](<https://www.youtube.com/watch?v=iP8sd28GBnM>)(14:26) 
+  3. 安装和设置：🎬[视频](/zh-hans/training/safekit-installation-and-setup/)(14:26) 
      * 🎬[概述](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>)(0:47)
      * 🎬[先决条件](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>)(2:56)
      * 🎬[安装 SafeKit 软件包](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>)(2:20)
      * 🎬[配置 SafeKit 节点](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>)(4:44)
      * 🎬[升级](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>)(3:39)
      * （ [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>) ）
-  4. Web 控制台：🎬[视频](<https://www.youtube.com/watch?v=UPZK61eE5uA>)(34:02) 
+  4. Web 控制台：🎬[视频](/zh-hans/training/safekit-web-console/)(34:02) 
      * 🎬[概述](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>)(1:40)
      * 🎬[集群配置](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>)(3:10)
      * 🎬[新模块配置](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>)(8:38) 
@@ -138,7 +138,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
      * 🎬[高级用法](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>)(3:41)
      * 🎬[保护 Web 控制台](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>)(4:15)
      * （ [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>) ）
-  5. 命令行：🎬[视频](<https://www.youtube.com/watch?v=QWMCdI2PF0s>)(15:52) 
+  5. 命令行：🎬[视频](/zh-hans/training/safekit-command-line-interface/)(15:52) 
      * 🎬[概述](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>)(1:14)
      * 🎬[配置 SafeKit 集群](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>)(3:17)
      * 🎬[配置 SafeKit 模块](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>)(8:16) 
@@ -152,7 +152,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
 
 ### 高级配置 {#advanced-configuration}
 
-  6. 镜像模块：🎬[视频](<https://www.youtube.com/watch?v=SmWwVUYsx9Q>)(26:52) 
+  6. 镜像模块：🎬[视频](/zh-hans/training/safekit-mirror-module/)(26:52) 
      * 🎬[概述](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>)(2:59)
      * 🎬 [userconfig.xml概览](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>)(0:38)
      * 🎬[心跳 ( &lt;hearbeat&gt; )](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -162,7 +162,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
      * 🎬 [start_prim / stop_prim 脚本](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>)(3:01)
      * 🎬[镜像状态转换](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>)(7:46)
      * （ [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>) ）
-  7. <span class="notranslate farm-term" translate="no">Farm</span>模块：🎬[视频](<https://www.youtube.com/watch?v=tFYXIa_KRHc>)(16:16) 
+  7. <span class="notranslate farm-term" translate="no">Farm</span>模块：🎬[视频](/zh-hans/training/safekit-farm-module/)(16:16) 
      * 🎬[概述](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>)(2:05)
      * 🎬 [userconfig.xml概览](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>)(0:36)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>心跳 ( &lt;farm&gt; )](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
@@ -172,7 +172,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
      * （ [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>) ）
 
 
-  8. 跳棋：🎬[视频](<https://www.youtube.com/watch?v=Ru-YyPmIQa0>)(20:34) 
+  8. 跳棋：🎬[视频](/zh-hans/training/safekit-checkers/)(20:34) 
      * 🎬[概述](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>)(4:08)
      * 🎬[进程和服务监控检查器（ &lt;errd&gt; ）](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) （2:50）
      * 🎬[网络接口和虚拟 IP 检测器（ &lt;intf&gt;和&lt;ip&gt; ）](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) （1:13）
@@ -185,7 +185,7 @@ SQL Server 集群演示：🎬[视频](<https://www.youtube.com/watch?v=T_6PsS4f
 
 ### 故障排除 {#troubleshooting}
 
-  9. 故障排除：🎬[视频](<https://www.youtube.com/watch?v=H1mxvpC3mP8>)(31:24) 
+  9. 故障排除：🎬[视频](/zh-hans/training/safekit-troubleshooting/)(31:24) 
      * 🎬[引言](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>)(0:58)
      * 🎬 [自行分析日志](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>)（7:50）
      * 🎬[在没有 SafeKit 的情况下运行应用程序](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>)(1:14)

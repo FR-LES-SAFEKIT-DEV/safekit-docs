@@ -69,7 +69,7 @@ SafeKit 온라인 교육은 고가용성 및 애플리케이션 클러스터링�
 
 ### 소개 {#introduction}
 
-  1. 개요: 🎬 [비디오](<https://www.youtube.com/watch?v=bMRyNq3egLQ>) (9:43) 
+  1. 개요: 🎬 [비디오](/ko/training/safekit-overview-10-minute-webinar/) (9:43) 
      * 🎬 [소개](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>) (0:38)
      * 🎬 [SafeKit 시연](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>) (1:41)
      * 🎬 [중복성 및 고가용성 솔루션 사례](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>) (2:00)
@@ -77,7 +77,7 @@ SafeKit 온라인 교육은 고가용성 및 애플리케이션 클러스터링�
      * 🎬 [두 가지 솔루션 중에서 선택하세요: 가상 머신 또는 애플리케이션 클러스터](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [차별화된 장점](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>) )
-  2. 경쟁: 🎬 [비디오](<https://www.youtube.com/watch?v=DKra6YVLGZk>) (13:21) 
+  2. 경쟁: 🎬 [비디오](/ko/training/safekit-competitive-analysis/) (13:21) 
      * 🎬 [소개](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [가상 머신 클러스터](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [미러 클러스터](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
@@ -87,7 +87,7 @@ SafeKit 온라인 교육은 고가용성 및 애플리케이션 클러스터링�
 
 ### 시연 {#demonstrations}
 
-Hyper-V 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
+Hyper-V 클러스터 데모: 🎬 [비디오](/ko/training/hyper-v-cluster-deployment-in-5-minutes/) (5:15)
 
   * 🎬 [Hyper-V 노드 2개와 가상 머신 2대](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
   * 🎬 [클러스터 및 두 개의 hyperv.safe 모듈 구성](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
@@ -95,7 +95,7 @@ Hyper-V 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=f
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
+SQL Server 클러스터 데모: 🎬 [비디오](/ko/training/sql-server-cluster-in-a-few-minutes/) (8:48)
 
   * 🎬 [SQL Server가 설치된 노드 2개](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
   * 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
@@ -103,7 +103,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-<span class="notranslate farm-term" translate="no">Farm</span> 클러스터 시연: 🎬 [비디오](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
+<span class="notranslate farm-term" translate="no">Farm</span> 클러스터 시연: 🎬 [비디오](/ko/training/farm-cluster-network-load-balancing-demo/) (5:04)
 
   * 🎬 [Apache를 사용하는 2개 노드](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
   * 🎬 [클러스터 및 farm.safe 모듈 구성](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
@@ -113,14 +113,14 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
 
 ### 설치, 콘솔, CLI {#installation-console-cli}
 
-  3. 설치 및 설정: 🎬 [동영상](<https://www.youtube.com/watch?v=iP8sd28GBnM>) (14:26) 
+  3. 설치 및 설정: 🎬 [동영상](/ko/training/safekit-installation-and-setup/) (14:26) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>) (0:47)
      * 🎬 [필수 조건](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>) (2:56)
      * 🎬 [SafeKit 패키지 설치](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [SafeKit 노드 구성](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [업그레이드](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>) )
-  4. 웹 콘솔: 🎬 [비디오](<https://www.youtube.com/watch?v=UPZK61eE5uA>) (34:02) 
+  4. 웹 콘솔: 🎬 [비디오](/ko/training/safekit-web-console/) (34:02) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [클러스터 구성](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [새 모듈 설정](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
@@ -138,7 +138,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
      * 🎬 [고급 사용법](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [웹 콘솔 보안 설정](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>) )
-  5. 명령줄: 🎬 [비디오](<https://www.youtube.com/watch?v=QWMCdI2PF0s>) (15:52) 
+  5. 명령줄: 🎬 [비디오](/ko/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [SafeKit 클러스터 구성](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
      * 🎬 [SafeKit 모듈 구성하기](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>) (8:16) 
@@ -152,7 +152,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
 
 ### 고급 구성 {#advanced-configuration}
 
-  6. 미러 모듈: 🎬 [비디오](<https://www.youtube.com/watch?v=SmWwVUYsx9Q>) (26:52) 
+  6. 미러 모듈: 🎬 [비디오](/ko/training/safekit-mirror-module/) (26:52) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>) (2:59)
      * 🎬 [userconfig.xml 개요](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>) (0:38)
      * 🎬 [하트비트( &lt;hearbeat&gt; )](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -162,7 +162,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
      * 🎬 [start_prim / stop_prim 스크립트](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [미러 상태 전환](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>) )
-  7. <span class="notranslate farm-term" translate="no">Farm</span> 모듈: 🎬 [비디오](<https://www.youtube.com/watch?v=tFYXIa_KRHc>) (16:16) 
+  7. <span class="notranslate farm-term" translate="no">Farm</span> 모듈: 🎬 [비디오](/ko/training/safekit-farm-module/) (16:16) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [userconfig.xml 개요](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> 심장 박동 ( &lt;farm&gt; )](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
@@ -172,7 +172,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>) )
 
 
-  8. 체커: 🎬 [비디오](<https://www.youtube.com/watch?v=Ru-YyPmIQa0>) (20:34) 
+  8. 체커: 🎬 [비디오](/ko/training/safekit-checkers/) (20:34) 
      * 🎬 [개요](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>) (4:08)
      * 🎬 [프로세스 및 서비스 모니터링 검사기( &lt;errd&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) (2:50)
      * 🎬 [네트워크 인터페이스 및 가상 IP 검사기( &lt;intf&gt; 및 &lt;ip&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) (1:13)
@@ -185,7 +185,7 @@ SQL Server 클러스터 데모: 🎬 [비디오](<https://www.youtube.com/watch?
 
 ### 문제 해결 {#troubleshooting}
 
-  9. 문제 해결: 🎬 [동영상](<https://www.youtube.com/watch?v=H1mxvpC3mP8>) (31:24) 
+  9. 문제 해결: 🎬 [동영상](/ko/training/safekit-troubleshooting/) (31:24) 
      * 🎬 [소개](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>) (0:58)
      * 🎬 [로그를 직접 분석해 보세요](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>) (7:50)
      * 🎬 [SafeKit 없이 애플리케이션 실행하기](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>) (1:14)

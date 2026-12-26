@@ -50,7 +50,7 @@ The SafeKit mirror module in detail: restart scripts, internal parameters in use
 
 This is a deep dive for people who configure their own modules. It walks through the userconfig.xml file of a mirror module: the heartbeats, the virtual IP address, the real-time file replication and how it works, then the start_prim and stop_prim restart scripts and the mirror state transitions. Basic knowledge of the web console is recommended.
 
-The video is divided into 8 chapters: Overview, Overview of userconfig.xml, Heartbeats (<hearbeat>), Virtual IP address (<vip>), Real-time file replication (<rfs>), How real-time file replication works?, start_prim / stop_prim scripts and Mirror state transitions.
+The video is divided into 8 chapters: Overview, Overview of userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Virtual IP address (&lt;vip&gt;), Real-time file replication (&lt;rfs&gt;), How real-time file replication works?, start_prim / stop_prim scripts and Mirror state transitions.
 
 The video lasts 26:54 and is in English. The powerpoint slides used in the video can be downloaded below. To go further, follow the related pages at the end of this page or take the free quizzes on the SafeKit training platform.
 

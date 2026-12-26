@@ -69,7 +69,7 @@ SafeKitのオンライン研修は、高可用性とアプリケーションク�
 
 ### 導入 {#introduction}
 
-  1. 概要：🎬[動画](<https://www.youtube.com/watch?v=bMRyNq3egLQ>)（9:43） 
+  1. 概要：🎬[動画](/ja/training/safekit-overview-10-minute-webinar/)（9:43） 
      * 🎬[はじめに](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>)(0:38)
      * 🎬 [SafeKitのデモンストレーション](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>)（1:41）
      * 🎬[冗長性と高可用性ソリューションの例](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>)（2:00）
@@ -77,7 +77,7 @@ SafeKitのオンライン研修は、高可用性とアプリケーションク�
      * 🎬[仮想マシンまたはアプリケーションクラスタの2つのソリューションから選択してください](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>)（2:29）
      * 🎬[際立った利点](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>)(2:06)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>) )
-  2. コンテスト：🎬[動画](<https://www.youtube.com/watch?v=DKra6YVLGZk>)（13:21） 
+  2. コンテスト：🎬[動画](/ja/training/safekit-competitive-analysis/)（13:21） 
      * 🎬[はじめに](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>)(4:10)
      * 🎬[仮想マシンのクラスタ](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>)(1:20)
      * 🎬[ミラークラスター](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>)(6:04)
@@ -87,7 +87,7 @@ SafeKitのオンライン研修は、高可用性とアプリケーションク�
 
 ### 実演 {#demonstrations}
 
-Hyper-Vクラスターのデモ：🎬[ビデオ](<https://www.youtube.com/watch?v=foo6YKg5Dmw>)（5:15）
+Hyper-Vクラスターのデモ：🎬[ビデオ](/ja/training/hyper-v-cluster-deployment-in-5-minutes/)（5:15）
 
   * 🎬 [2 つの Hyper-V ノードと 2 つの仮想マシン](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>)(0:49)
   * 🎬[クラスターと 2 つのhyperv.safeモジュールの設定](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>)(1:59)
@@ -95,7 +95,7 @@ Hyper-Vクラスターのデモ：🎬[ビデオ](<https://www.youtube.com/watch
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>)（8:48）
+SQL Serverクラスタのデモ：🎬[ビデオ](/ja/training/sql-server-cluster-in-a-few-minutes/)（8:48）
 
   * 🎬 [SQL Serverを搭載した2つのノード](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>)(0:32)
   * 🎬[クラスターとmirror.safeモジュールの設定](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>)(3:58)
@@ -103,7 +103,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-<span class="notranslate farm-term" translate="no">Farm</span>クラスターの実演：🎬[動画](<https://www.youtube.com/watch?v=XSMV_eM-jgk>)（5:04）
+<span class="notranslate farm-term" translate="no">Farm</span>クラスターの実演：🎬[動画](/ja/training/farm-cluster-network-load-balancing-demo/)（5:04）
 
   * 🎬 [Apache を使用した 2 つのノード](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>)(0:12)
   * 🎬[クラスターとfarm.safeモジュールの設定](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>)(2:21)
@@ -113,14 +113,14 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
 
 ### インストール、コンソール、CLI {#installation-console-cli}
 
-  3. インストールとセットアップ：🎬[動画](<https://www.youtube.com/watch?v=iP8sd28GBnM>)（14:26） 
+  3. インストールとセットアップ：🎬[動画](/ja/training/safekit-installation-and-setup/)（14:26） 
      * 🎬[概要](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>)（0:47）
      * 🎬[前提条件](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>)(2:56)
      * 🎬 [SafeKitパッケージをインストールする](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>)（2:20）
      * 🎬 [SafeKitノードの設定](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>)(4:44)
      * 🎬[アップグレード](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>)(3:39)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>) )
-  4. ウェブコンソール：🎬[動画](<https://www.youtube.com/watch?v=UPZK61eE5uA>)（34:02） 
+  4. ウェブコンソール：🎬[動画](/ja/training/safekit-web-console/)（34:02） 
      * 🎬[概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>)（1:40）
      * 🎬[クラスターの設定](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>)(3:10)
      * 🎬[新しいモジュールの設定](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>)(8:38) 
@@ -138,7 +138,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
      * 🎬[上級者向け使い方](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>)(3:41)
      * 🎬 [Webコンソールのセキュリティ保護](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>)(4:15)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>) )
-  5. コマンドライン: 🎬[ビデオ](<https://www.youtube.com/watch?v=QWMCdI2PF0s>)(15:52) 
+  5. コマンドライン: 🎬[ビデオ](/ja/training/safekit-command-line-interface/)(15:52) 
      * 🎬[概要](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>)（1:14）
      * 🎬 [SafeKitクラスタの設定](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>)(3:17)
      * 🎬 [SafeKitモジュールの設定](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>)(8:16) 
@@ -152,7 +152,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
 
 ### 詳細設定 {#advanced-configuration}
 
-  6. ミラーモジュール：🎬[ビデオ](<https://www.youtube.com/watch?v=SmWwVUYsx9Q>)（26:52） 
+  6. ミラーモジュール：🎬[ビデオ](/ja/training/safekit-mirror-module/)（26:52） 
      * 🎬[概要](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>)（2:59）
      * 🎬 [userconfig.xmlの概要](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>)(0:38)
      * 🎬[ハートビート ( &lt;hearbeat&gt; )](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -162,7 +162,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
      * 🎬 [start_prim / stop_prim スクリプト](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>)(3:01)
      * 🎬[ミラー状態遷移](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>)(7:46)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>) )
-  7. <span class="notranslate farm-term" translate="no">Farm</span>モジュール：🎬[動画](<https://www.youtube.com/watch?v=tFYXIa_KRHc>)（16:16） 
+  7. <span class="notranslate farm-term" translate="no">Farm</span>モジュール：🎬[動画](/ja/training/safekit-farm-module/)（16:16） 
      * 🎬[概要](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>)（2:05）
      * 🎬 [userconfig.xmlの概要](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>)(0:36)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>鼓動（ &lt;farm&gt; ）](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) （0:34）
@@ -172,7 +172,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>) )
 
 
-  8. チェッカー：🎬[動画](<https://www.youtube.com/watch?v=Ru-YyPmIQa0>)（20:34） 
+  8. チェッカー：🎬[動画](/ja/training/safekit-checkers/)（20:34） 
      * 🎬[概要](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>)（4:08）
      * 🎬[プロセスおよびサービス監視チェッカー（ &lt;errd&gt; ）](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) （2:50）
      * 🎬[ネットワークインターフェースと仮想IPチェッカー（ &lt;intf&gt;と&lt;ip&gt; ）](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) （1:13）
@@ -185,7 +185,7 @@ SQL Serverクラスタのデモ：🎬[ビデオ](<https://www.youtube.com/watch
 
 ### トラブルシューティング {#troubleshooting}
 
-  9. トラブルシューティング：🎬[動画](<https://www.youtube.com/watch?v=H1mxvpC3mP8>)（31:24） 
+  9. トラブルシューティング：🎬[動画](/ja/training/safekit-troubleshooting/)（31:24） 
      * 🎬[はじめに](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>)(0:58)
      * 🎬 [ログを自分で分析してみましょう](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>)(7:50)
      * 🎬 [SafeKitなしでアプリケーションを実行する](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>)（1:14）

@@ -69,7 +69,7 @@ schemaType: "CollectionPage"
 
 ### مقدمة {#introduction}
 
-  1. نظرة عامة: 🎬 [فيديو](<https://www.youtube.com/watch?v=bMRyNq3egLQ>) (9:43) 
+  1. نظرة عامة: 🎬 [فيديو](/ar/training/safekit-overview-10-minute-webinar/) (9:43) 
      * 🎬 [مقدمة](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>) (0:38)
      * 🎬 [عرض توضيحي لـ SafeKit](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>) (1:41)
      * 🎬 [أمثلة على حلول التكرار والتوافر العالي](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>) (2:00)
@@ -77,7 +77,7 @@ schemaType: "CollectionPage"
      * 🎬 [اختر بين حلين: جهاز افتراضي أو مجموعة تطبيقات](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [مزايا مميزة](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>) )
-  2. المسابقة: 🎬 [فيديو](<https://www.youtube.com/watch?v=DKra6YVLGZk>) (13:21) 
+  2. المسابقة: 🎬 [فيديو](/ar/training/safekit-competitive-analysis/) (13:21) 
      * 🎬 [مقدمة](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [مجموعة من الأجهزة الافتراضية](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [مجموعة المرايا](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
@@ -87,7 +87,7 @@ schemaType: "CollectionPage"
 
 ### المظاهرات {#demonstrations}
 
-عرض توضيحي لمجموعة Hyper-V: 🎬 [فيديو](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
+عرض توضيحي لمجموعة Hyper-V: 🎬 [فيديو](/ar/training/hyper-v-cluster-deployment-in-5-minutes/) (5:15)
 
   * 🎬 [عقدتان من نوع Hyper-V وجهازان افتراضيان](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
   * 🎬 [قم بتكوين المجموعة ووحدتي hyperv.safe](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
@@ -95,7 +95,7 @@ schemaType: "CollectionPage"
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-عرض توضيحي لمجموعة خوادم SQL: 🎬 [فيديو](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
+عرض توضيحي لمجموعة خوادم SQL: 🎬 [فيديو](/ar/training/sql-server-cluster-in-a-few-minutes/) (8:48)
 
   * 🎬 [عقدتان مع خادم SQL](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
   * 🎬 [تكوين المجموعة ووحدة mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
@@ -103,7 +103,7 @@ schemaType: "CollectionPage"
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-عرض توضيحي لمجموعة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
+عرض توضيحي لمجموعة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](/ar/training/farm-cluster-network-load-balancing-demo/) (5:04)
 
   * 🎬 [عقدتان مع أباتشي](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
   * 🎬 [قم بتهيئة المجموعة ووحدة farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
@@ -113,14 +113,14 @@ schemaType: "CollectionPage"
 
 ### التثبيت، وحدة التحكم، واجهة سطر الأوامر {#installation-console-cli}
 
-  3. التثبيت والإعداد: 🎬 [فيديو](<https://www.youtube.com/watch?v=iP8sd28GBnM>) (14:26) 
+  3. التثبيت والإعداد: 🎬 [فيديو](/ar/training/safekit-installation-and-setup/) (14:26) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>) (0:47)
      * 🎬 [المتطلبات الأساسية](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>) (2:56)
      * 🎬 [تثبيت حزمة SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [تكوين عقد SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [ترقية](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>) )
-  4. وحدة تحكم الويب: 🎬 [فيديو](<https://www.youtube.com/watch?v=UPZK61eE5uA>) (34:02) 
+  4. وحدة تحكم الويب: 🎬 [فيديو](/ar/training/safekit-web-console/) (34:02) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [تكوين المجموعة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [تهيئة وحدة جديدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
@@ -138,7 +138,7 @@ schemaType: "CollectionPage"
      * 🎬 [الاستخدام المتقدم](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [تأمين وحدة التحكم عبر الويب](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>) )
-  5. سطر الأوامر: 🎬 [فيديو](<https://www.youtube.com/watch?v=QWMCdI2PF0s>) (15:52) 
+  5. سطر الأوامر: 🎬 [فيديو](/ar/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [تكوين مجموعة SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
      * 🎬 [تكوين وحدة SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>) (8:16) 
@@ -152,7 +152,7 @@ schemaType: "CollectionPage"
 
 ### الإعدادات المتقدمة {#advanced-configuration}
 
-  6. وحدة المرآة: 🎬 [فيديو](<https://www.youtube.com/watch?v=SmWwVUYsx9Q>) (26:52) 
+  6. وحدة المرآة: 🎬 [فيديو](/ar/training/safekit-mirror-module/) (26:52) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>) (2:59)
      * 🎬 [نظرة عامة على userconfig.xml](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>) (0:38)
      * 🎬 [نبضات القلب ( &lt;hearbeat&gt; )](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -162,7 +162,7 @@ schemaType: "CollectionPage"
      * 🎬 [نصوص بدء التشغيل / إيقاف التشغيل](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [انتقالات حالة المرآة](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>) )
-  7. وحدة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](<https://www.youtube.com/watch?v=tFYXIa_KRHc>) (16:16) 
+  7. وحدة <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [فيديو](/ar/training/safekit-farm-module/) (16:16) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [نظرة عامة على userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
      * 🎬 [دقات قلب <span class="notranslate farm-term" translate="no">Farm</span> ( &lt;farm&gt; )](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
@@ -172,7 +172,7 @@ schemaType: "CollectionPage"
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>) )
 
 
-  8. لعبة الداما: 🎬 [فيديو](<https://www.youtube.com/watch?v=Ru-YyPmIQa0>) (20:34) 
+  8. لعبة الداما: 🎬 [فيديو](/ar/training/safekit-checkers/) (20:34) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>) (4:08)
      * 🎬 [مدقق مراقبة العمليات والخدمات ( &lt;errd&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) (2:50)
      * 🎬 [واجهة الشبكة وفاحصات عناوين IP الافتراضية ( &lt;intf&gt; و &lt;ip&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) (1:13)
@@ -185,7 +185,7 @@ schemaType: "CollectionPage"
 
 ### استكشاف الأخطاء وإصلاحها {#troubleshooting}
 
-  9. استكشاف الأخطاء وإصلاحها: 🎬 [فيديو](<https://www.youtube.com/watch?v=H1mxvpC3mP8>) (31:24) 
+  9. استكشاف الأخطاء وإصلاحها: 🎬 [فيديو](/ar/training/safekit-troubleshooting/) (31:24) 
      * 🎬 [مقدمة](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>) (0:58)
      * 🎬 [قم بتحليل السجلات بنفسك](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>) (7:50)
      * 🎬 [تشغيل تطبيق بدون SafeKit](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>) (1:14)

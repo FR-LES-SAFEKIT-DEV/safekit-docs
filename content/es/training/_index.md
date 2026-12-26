@@ -69,7 +69,7 @@ Tenga en cuenta que esta no es la <a href="https://training.my.evidian.com/mod/p
 
 ### Introducción {#introduction}
 
-  1. Resumen: 🎬 [video](<https://www.youtube.com/watch?v=bMRyNq3egLQ>) (9:43) 
+  1. Resumen: 🎬 [video](/es/training/safekit-overview-10-minute-webinar/) (9:43) 
      * 🎬 [Introducción](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=0s>) (0:38)
      * 🎬 [Demostración de SafeKit](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=38s>) (1:41)
      * 🎬 [Ejemplos de redundancia y soluciones de alta disponibilidad](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=139s>) (2:00)
@@ -77,7 +77,7 @@ Tenga en cuenta que esta no es la <a href="https://training.my.evidian.com/mod/p
      * 🎬 [Elija entre 2 soluciones: máquina virtual o clúster de aplicaciones](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [Ventajas distintivas](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>) )
-  2. Concurso: 🎬 [vídeo](<https://www.youtube.com/watch?v=DKra6YVLGZk>) (13:21) 
+  2. Concurso: 🎬 [vídeo](/es/training/safekit-competitive-analysis/) (13:21) 
      * 🎬 [Introducción](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [Clúster de máquinas virtuales](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [Grupo de espejos](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
@@ -87,7 +87,7 @@ Tenga en cuenta que esta no es la <a href="https://training.my.evidian.com/mod/p
 
 ### Manifestaciones {#demonstrations}
 
-Demostración de clúster Hyper-V: 🎬 [vídeo](<https://www.youtube.com/watch?v=foo6YKg5Dmw>) (5:15)
+Demostración de clúster Hyper-V: 🎬 [vídeo](/es/training/hyper-v-cluster-deployment-in-5-minutes/) (5:15)
 
   * 🎬 [2 nodos Hyper-V y 2 máquinas virtuales](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=0s>) (0:49)
   * 🎬 [Configurar el clúster y dos módulos hyperv.safe](<https://www.youtube.com/watch?v=foo6YKg5Dmw&t=49s>) (1:59)
@@ -95,7 +95,7 @@ Demostración de clúster Hyper-V: 🎬 [vídeo](<https://www.youtube.com/watch?
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-hyperv-demo.mp4>) )
 
 
-Demostración de clúster de SQL Server: 🎬 [vídeo](<https://www.youtube.com/watch?v=T_6PsS4f9OQ>) (8:48)
+Demostración de clúster de SQL Server: 🎬 [vídeo](/es/training/sql-server-cluster-in-a-few-minutes/) (8:48)
 
   * 🎬 [2 nodos con SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
   * 🎬 [Configurar el clúster y el módulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
@@ -103,7 +103,7 @@ Demostración de clúster de SQL Server: 🎬 [vídeo](<https://www.youtube.com/
   * ( [mp4](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/safekit-mirror-demo.mp4>) )
 
 
-Demostración de un grupo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](<https://www.youtube.com/watch?v=XSMV_eM-jgk>) (5:04)
+Demostración de un grupo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](/es/training/farm-cluster-network-load-balancing-demo/) (5:04)
 
   * 🎬 [2 nodos con Apache](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=0s>) (0:12)
   * 🎬 [Configurar el clúster y el módulo farm.safe](<https://www.youtube.com/watch?v=XSMV_eM-jgk&t=12s>) (2:21)
@@ -113,14 +113,14 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
 
 ### Instalación, Consola, CLI {#installation-console-cli}
 
-  3. Instalación y configuración: 🎬 [vídeo](<https://www.youtube.com/watch?v=iP8sd28GBnM>) (14:26) 
+  3. Instalación y configuración: 🎬 [vídeo](/es/training/safekit-installation-and-setup/) (14:26) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=0s>) (0:47)
      * 🎬 [Requisitos previos](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=47s>) (2:56)
      * 🎬 [Instala el paquete SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [Configurar nodos SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [Actualización](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>) )
-  4. Consola web: 🎬 [vídeo](<https://www.youtube.com/watch?v=UPZK61eE5uA>) (34:02) 
+  4. Consola web: 🎬 [vídeo](/es/training/safekit-web-console/) (34:02) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [Configuración del clúster](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [Configuración de un nuevo módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
@@ -138,7 +138,7 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
      * 🎬 [Uso avanzado](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [Protegiendo la consola web](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>) )
-  5. Línea de comandos: 🎬 [video](<https://www.youtube.com/watch?v=QWMCdI2PF0s>) (15:52) 
+  5. Línea de comandos: 🎬 [video](/es/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [Configurar el clúster SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
      * 🎬 [Configurar un módulo SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=271s>) (8:16) 
@@ -152,7 +152,7 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
 
 ### Configuración avanzada {#advanced-configuration}
 
-  6. Módulo espejo: 🎬 [vídeo](<https://www.youtube.com/watch?v=SmWwVUYsx9Q>) (26:52) 
+  6. Módulo espejo: 🎬 [vídeo](/es/training/safekit-mirror-module/) (26:52) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=0s>) (2:59)
      * 🎬 [Descripción general de userconfig.xml](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=179s>) (0:38)
      * 🎬 [Latidos del corazón ( &lt;hearbeat&gt; )](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=217s>) (1:15)
@@ -162,7 +162,7 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
      * 🎬 [Scripts start_prim / stop_prim](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [Transiciones de estado espejo](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>) )
-  7. Módulo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](<https://www.youtube.com/watch?v=tFYXIa_KRHc>) (16:16) 
+  7. Módulo <span class="notranslate farm-term" translate="no">Farm</span> : 🎬 [vídeo](/es/training/safekit-farm-module/) (16:16) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [Descripción general de userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
      * 🎬 [Latidos <span class="notranslate farm-term" translate="no">Farm</span> ( &lt;farm&gt; )](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=161s>) (0:34)
@@ -172,7 +172,7 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
      * ( [pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>) )
 
 
-  8. Damas: 🎬 [vídeo](<https://www.youtube.com/watch?v=Ru-YyPmIQa0>) (20:34) 
+  8. Damas: 🎬 [vídeo](/es/training/safekit-checkers/) (20:34) 
      * 🎬 [Resumen](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=0s>) (4:08)
      * 🎬 [Comprobador de monitorización de procesos y servicios ( &lt;errd&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=248s>) (2:50)
      * 🎬 [Comprobadores de interfaz de red e IP virtual ( &lt;intf&gt; y &lt;ip&gt; )](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=418s>) (1:13)
@@ -185,7 +185,7 @@ Demostración de un grupo <span class="notranslate farm-term" translate="no">Far
 
 ### Solución de problemas {#troubleshooting}
 
-  9. Solución de problemas: 🎬 [video](<https://www.youtube.com/watch?v=H1mxvpC3mP8>) (31:24) 
+  9. Solución de problemas: 🎬 [video](/es/training/safekit-troubleshooting/) (31:24) 
      * 🎬 [Introducción](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>) (0:58)
      * 🎬 [Analice usted mismo los registros](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>) (7:50)
      * 🎬 [Ejecutando una aplicación sin SafeKit](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>) (1:14)
