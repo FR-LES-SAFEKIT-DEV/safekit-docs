@@ -4,7 +4,6 @@ canonical: "https://safekit.eviden.com/ja/use-cases/high-availability-software-h
 description: "Windows と Linux 向け高可用性ソフトウェア：SafeKit クラスターは共有ストレージなしでリアルタイムレプリケーション、フェイルオーバー、負荷分散を提供します。"
 category: "use-cases"
 lang: "ja"
-date: "2026-12-27T01:29:28-08:00"
 topics: "SafeKit の 30 秒エレベーターピッチ, SafeKit が重要なアプリケーションを稼働し続ける仕組み"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
@@ -20,7 +19,7 @@ schemaType: "Article"
 video:
   id: "gt1T7MBMpWo"
   name: "SafeKit ピッチ：100%ソフトウェアによる高可用性（日本語）"
-  description: "サムは重要なアプリケーションを担当しています。 突然、重要なアプリケーションが利用できなくなりました！ SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間年中無休で利用可能に保ちます。"
+  description: "サムは重要なアプリケーションを担当しています。突然、重要なアプリケーションが利用できなくなりました！SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間 365 日利用可能に保ちます。"
   duration: "PT30S"
   uploadDate: "2026-12-27T01:29:28-08:00"
 ---
@@ -37,7 +36,7 @@ video:
 
   * サムは重要なアプリケーションを担当しています。
   * 突然、重要なアプリケーションが利用できなくなりました！
-  * SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間年中無休で利用可能に保ちます。
+  * SafeKit はインスタントフェイルオーバーにより、アプリケーションを 24 時間 365 日利用可能に保ちます。
 
 </div>
 
@@ -47,7 +46,7 @@ video:
 
 ## SafeKit が重要なアプリケーションを稼働し続ける仕組み {#how-safekit-keeps-critical-applications-available}
 
-Sam は、ビデオ監視、入退室管理、SCADA、業務ソフトウェアなど、組織の重要なアプリケーションを運用しています。ある朝、サーバーに障害が発生してすべての画面が赤くなります。アプリケーションは利用できなくなり、業務が止まります。
+サムは、ビデオ監視、入退室管理、SCADA、業務ソフトウェアなど、組織の重要なアプリケーションを運用しています。ある朝、サーバーに障害が発生してすべての画面が赤くなります。アプリケーションは利用できなくなり、業務が止まります。
 
 SafeKit を使えば、この停止はわずか数秒で済みます。SafeKit は、Windows と Linux 向けの 100% ソフトウェア型高可用性ソリューションです。SAN、共有ストレージ、専用ハードウェアは不要で、物理または仮想の標準的な 2 台のサーバー上で動作します。
 

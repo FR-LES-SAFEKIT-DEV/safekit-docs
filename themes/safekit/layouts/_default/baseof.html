@@ -52,7 +52,9 @@
     {{ end }}
     {{ if $isArticle }}
     {{ $pageSchema = merge $pageSchema (dict "headline" .Title "mainEntityOfPage" $pageURL) }}
-    {{ if not .PublishDate.IsZero }}{{ $pageSchema = merge $pageSchema (dict "datePublished" (.PublishDate.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
+    {{ $published := .PublishDate }}
+    {{ if $published.IsZero }}{{ range .AllTranslations }}{{ if and (eq .Lang "en") (not .PublishDate.IsZero) }}{{ $published = .PublishDate }}{{ end }}{{ end }}{{ end }}
+    {{ if not $published.IsZero }}{{ $pageSchema = merge $pageSchema (dict "datePublished" ($published.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
     {{ if not .Lastmod.IsZero }}{{ $pageSchema = merge $pageSchema (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
     {{ end }}
     {{ with .Params.hashpart }}
@@ -414,7 +416,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         }
 
-        if (!toc) return;
+        if (!toc || toc.querySelector('ul')) return; // already rendered server-side
 
         // h1 is excluded here — it's already shown as the sidebar label
         // above (see tocLabel), so including it would duplicate it as

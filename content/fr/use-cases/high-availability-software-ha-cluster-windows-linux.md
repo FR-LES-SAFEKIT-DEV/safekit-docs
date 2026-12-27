@@ -1,10 +1,9 @@
 ---
-title: "Pitch SafeKit en 30 secondes : haute disponibilité pour Windows et Linux"
+title: "Pitch SafeKit en 30 s : haute disponibilité Windows et Linux"
 canonical: "https://safekit.eviden.com/fr/use-cases/high-availability-software-ha-cluster-windows-linux/"
-description: "Logiciel de haute disponibilité pour Windows et Linux : les clusters SafeKit assurent réplication en temps réel, basculement et équilibrage de charge sans stockage partagé."
+description: "SafeKit : haute disponibilité 100 % logicielle pour Windows et Linux, avec réplication temps réel et basculement, sans stockage partagé."
 category: "use-cases"
 lang: "fr"
-date: "2026-12-27T01:58:35-08:00"
 topics: "Présentation de SafeKit en 30 secondes, Comment SafeKit maintient les applications critiques disponibles"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 58 expressions"

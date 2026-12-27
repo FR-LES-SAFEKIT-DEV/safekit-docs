@@ -4,7 +4,6 @@ canonical: "https://safekit.eviden.com/ar/use-cases/high-availability-software-h
 description: "برنامج التوفر العالي لـ Windows و Linux: توفر مجموعات SafeKit النسخ في الوقت الفعلي وتجاوز الفشل وموازنة الأحمال دون تخزين مشترك."
 category: "use-cases"
 lang: "ar"
-date: "2026-12-27T01:36:56-08:00"
 topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية, كيف يحافظ SafeKit على توافر التطبيقات الحرجة"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"

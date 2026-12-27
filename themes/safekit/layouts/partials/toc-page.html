@@ -4,7 +4,20 @@
 {{ $page := .page }}
 {{ $navItems := .navItems }}
 {{ $hasNav := gt (len $navItems) 0 }}
-{{ $hasToc := and $page.TableOfContents (gt (len (findRE `<h[2-4][ >]` $page.Content)) 0) }}
+{{/* Built from the rendered content so headings produced by shortcodes are included. */}}
+{{ $tocHTML := "" }}
+{{ $prev := 1 }}
+{{ range findRESubmatch `(?s)<h([2-4])[^>]*?\sid="([^"]+)"[^>]*>(.*?)</h[2-4]>` $page.Content }}
+{{ $level := int (index . 1) }}
+{{ $item := printf `<li><a href="#%s">%s</a>` (index . 2) (index . 3 | plainify) }}
+{{ if gt $level $prev }}{{ $tocHTML = printf "%s%s%s" $tocHTML (strings.Repeat (sub $level $prev) "<ul>") $item }}
+{{ else if lt $level $prev }}{{ $tocHTML = printf "%s%s</li>%s" $tocHTML (strings.Repeat (sub $prev $level) "</li></ul>") $item }}
+{{ else if $tocHTML }}{{ $tocHTML = printf "%s</li>%s" $tocHTML $item }}
+{{ else }}{{ $tocHTML = printf "<ul>%s" $item }}{{ end }}
+{{ $prev = $level }}
+{{ end }}
+{{ if $tocHTML }}{{ $tocHTML = printf "%s%s" $tocHTML (strings.Repeat (sub $prev 1) "</li></ul>") }}{{ end }}
+{{ $hasToc := ne $tocHTML "" }}
 {{ $tocLabels := dict "en" "On this page" "fr" "Sur cette page" "de" "Auf dieser Seite" "es" "En esta página" "it" "In questa pagina" "ja" "このページの内容" "ko" "이 페이지 내용" "nl" "Op deze pagina" "pt-br" "Nesta página" "pt-pt" "Nesta página" "zh-hans" "本页内容" "ar" "في هذه الصفحة" }}
 <div class="page-with-toc">
     {{ if or $hasToc $hasNav }}
@@ -14,7 +27,7 @@
             <div class="sidebar-section open" id="sidebar-toc">
                 <div class="sidebar-toggle no-collapse" data-target="sidebar-toc"><a id="toc-label" href="#">{{ index $tocLabels $page.Lang | default "On this page" }}</a></div>
                 <div class="sidebar-content">
-                    <nav id="TableOfContents"></nav>
+                    <nav id="TableOfContents">{{ $tocHTML | safeHTML }}</nav>
                 </div>
             </div>
             {{ end }}

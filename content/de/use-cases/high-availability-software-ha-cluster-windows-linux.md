@@ -4,7 +4,6 @@ canonical: "https://safekit.eviden.com/de/use-cases/high-availability-software-h
 description: "Hochverfügbarkeitssoftware für Windows und Linux: SafeKit-Cluster bieten Echtzeit-Replikation, Failover und Lastverteilung ohne gemeinsamen Speicher."
 category: "use-cases"
 lang: "de"
-date: "2026-12-27T01:39:14-08:00"
 topics: "30-Sekunden-Elevator-Pitch für SafeKit, So hält SafeKit kritische Anwendungen verfügbar"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 47 expressions"
