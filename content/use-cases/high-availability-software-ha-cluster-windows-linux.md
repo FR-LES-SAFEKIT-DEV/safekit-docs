@@ -8,7 +8,6 @@ date: "2026-02-26T22:46:17-08:00"
 topics: "30 seconds elevator pitch for SafeKit, How SafeKit keeps critical applications available"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "Server failure with red alerts on every screen: without high availability, critical applications are no longer available"
 primary_image: true
 large_image_preview: true

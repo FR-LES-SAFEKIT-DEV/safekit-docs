@@ -9,7 +9,6 @@ topics: "SafeKit の 30 秒エレベーターピッチ, SafeKit が重要なア�
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "すべての画面に赤い警告が表示されたサーバー障害：高可用性がなければ重要なアプリケーションを利用できない"
 primary_image: true
 large_image_preview: true

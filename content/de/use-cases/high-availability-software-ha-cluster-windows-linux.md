@@ -9,7 +9,6 @@ topics: "30-Sekunden-Elevator-Pitch für SafeKit, So hält SafeKit kritische Anw
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 47 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "Serverausfall mit roten Warnungen auf allen Bildschirmen: Ohne Hochverfügbarkeit sind kritische Anwendungen nicht mehr verfügbar"
 primary_image: true
 large_image_preview: true

@@ -9,7 +9,6 @@ topics: "SafeKit 30초 엘리베이터 스피치, SafeKit이 중요 애플리케
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "모든 화면에 빨간색 경고가 표시된 서버 장애: 고가용성이 없으면 중요 애플리케이션을 사용할 수 없음"
 primary_image: true
 large_image_preview: true

@@ -9,7 +9,6 @@ topics: "SafeKit 30 秒电梯演讲, SafeKit 如何确保关键应用持续可�
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 51 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "服务器故障，所有屏幕显示红色警报：没有高可用性，关键应用程序将无法使用"
 primary_image: true
 large_image_preview: true

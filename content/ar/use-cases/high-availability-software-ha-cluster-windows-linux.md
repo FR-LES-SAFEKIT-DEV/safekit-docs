@@ -9,7 +9,6 @@ topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية, كيف ي
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "تعطّل خادم مع تنبيهات حمراء على جميع الشاشات: من دون التوافر العالي، تصبح التطبيقات الحرجة غير متاحة"
 primary_image: true
 large_image_preview: true

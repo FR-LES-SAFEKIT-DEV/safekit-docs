@@ -9,7 +9,6 @@ topics: "Présentation de SafeKit en 30 secondes, Comment SafeKit maintient les 
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 58 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
-display_image: "/images/en/critical-applications-unavailable.webp"
 image_alt: "Panne de serveur et alertes rouges sur tous les écrans : sans haute disponibilité, les applications critiques ne sont plus disponibles"
 primary_image: true
 large_image_preview: true
