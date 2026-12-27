@@ -17,6 +17,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "FvICN9t6tyM"
+    name: "SafeKit Pitch: alta disponibilidad 100 % software (Español)"
+    description: "Software de alta disponibilidad para Windows y Linux: los clústeres SafeKit ofrecen replicación en tiempo real, conmutación y equilibrio de carga sin disco compartido."
+    uploadDate: "2026-12-27T01:41:37-08:00"
+    duration: 30
+    language: "es"
 ---
 
 # Software de alta disponibilidad para Windows y Linux {#high-availability-software-for-windows-and-linux}
@@ -27,7 +34,7 @@ schemaType: "Article"
 
 ## Presentación de SafeKit en 30 segundos {#30-seconds-elevator-pitch-for-safekit}
 
-🎬 [Vídeo SafeKit: Presentación de 30 segundos (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+🎬 [Vídeo SafeKit: Presentación de 30 segundos (0:30)](<https://www.youtube.com/watch?v=FvICN9t6tyM>)
 
   * Sam es responsable de las aplicaciones críticas.
   * ¡De repente, las aplicaciones críticas ya no están disponibles!
@@ -35,7 +42,7 @@ schemaType: "Article"
 
 </div>
 
-![Fallo del servidor con alertas rojas en todas las pantallas: sin alta disponibilidad, las aplicaciones críticas dejan de estar disponibles](/images/en/critical-applications-unavailable.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/FvICN9t6tyM" title="SafeKit Pitch: alta disponibilidad 100 % software (Español)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

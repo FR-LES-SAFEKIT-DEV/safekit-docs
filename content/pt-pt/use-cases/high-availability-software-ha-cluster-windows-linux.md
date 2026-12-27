@@ -17,6 +17,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "VALyiuxI4so"
+    name: "SafeKit Pitch: alta disponibilidade 100% software (Português – Portugal)"
+    description: "Software de alta disponibilidade para Windows e Linux: os clusters SafeKit oferecem replicação em tempo real, failover e balanceamento de carga sem armazenamento partilhado."
+    uploadDate: "2026-12-27T01:34:02-08:00"
+    duration: 30
+    language: "pt-PT"
 ---
 
 # Software de alta disponibilidade Windows e Linux {#high-availability-software-for-windows-and-linux}
@@ -27,7 +34,7 @@ schemaType: "Article"
 
 ## Apresentação rápida de 30 segundos do SafeKit {#30-seconds-elevator-pitch-for-safekit}
 
-🎬 [Vídeo SafeKit: Apresentação em 30 segundos (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+🎬 [Vídeo SafeKit: Apresentação em 30 segundos (0:30)](<https://www.youtube.com/watch?v=VALyiuxI4so>)
 
   * O Sam é responsável pelas aplicações críticas.
   * De repente, as aplicações críticas deixaram de estar disponíveis!
@@ -35,7 +42,7 @@ schemaType: "Article"
 
 </div>
 
-![Falha de servidor com alertas vermelhos em todos os ecrãs: sem alta disponibilidade, as aplicações críticas deixam de estar disponíveis](/images/en/critical-applications-unavailable.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/VALyiuxI4so" title="SafeKit Pitch: alta disponibilidade 100% software (Português – Portugal)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 

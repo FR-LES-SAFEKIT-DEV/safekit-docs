@@ -17,6 +17,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+videos:
+  - id: "CFgDeuk_kdg"
+    name: "عرض SafeKit: توافر عالٍ برمجي بنسبة 100% (العربية)"
+    description: "برنامج التوفر العالي لـ Windows و Linux: توفر مجموعات SafeKit النسخ في الوقت الفعلي وتجاوز الفشل وموازنة الأحمال دون تخزين مشترك."
+    uploadDate: "2026-12-27T01:36:56-08:00"
+    duration: 30
+    language: "ar"
 ---
 
 # برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}
@@ -27,7 +34,7 @@ schemaType: "Article"
 
 ## عرض تقديمي موجز لـ SafeKit في 30 ثانية {#30-seconds-elevator-pitch-for-safekit}
 
-🎬 [فيديو SafeKit: عرض تقديمي مدته 30 ثانية (0:30)](<https://www.youtube.com/watch?v=zME3RnJGCCg>)
+🎬 [فيديو SafeKit: عرض تقديمي مدته 30 ثانية (0:30)](<https://www.youtube.com/watch?v=CFgDeuk_kdg>)
 
   * سام مسؤول عن التطبيقات الهامة.
   * فجأة، لم تعد التطبيقات الهامة متاحة!
@@ -35,7 +42,7 @@ schemaType: "Article"
 
 </div>
 
-![تعطّل خادم مع تنبيهات حمراء على جميع الشاشات: من دون التوافر العالي، تصبح التطبيقات الحرجة غير متاحة](/images/en/critical-applications-unavailable.webp)
+<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/CFgDeuk_kdg" title="عرض SafeKit: توافر عالٍ برمجي بنسبة 100% (العربية)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 </div>
 
