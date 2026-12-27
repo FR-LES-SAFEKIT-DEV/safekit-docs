@@ -63,7 +63,7 @@ header { position: sticky; top: 0; z-index: 2000; background: #fff; }
 .site-search-dialog { width: min(44rem, calc(100vw - 2rem)); max-height: min(82vh, 48rem); padding: 0; border: 0; border-top: 4px solid #ff5638; background: #fff; color: #172d39; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.3); }
 .site-search-dialog::backdrop { background: rgba(0, 24, 32, 0.72); }
 .site-search-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid #d8e0e2; }
-.site-search-dialog-header h2 { margin: 0; color: #002f3b; font-size: 1.15rem; }
+.site-search-title { margin: 0; color: #002f3b; font-size: 1.15rem; font-weight: 700; }
 .site-search-close { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; padding: 0; border: 1px solid #c7d1d4; background: #fff; color: #243b43; cursor: pointer; }
 .site-search-dialog-body { max-height: calc(82vh - 4rem); overflow: auto; padding: 1rem 1.25rem 1.5rem; }
 .site-search-dialog .gsc-control-cse { padding: 0; border: 0; background: transparent; }
@@ -172,7 +172,7 @@ footer { text-align: center; padding: 2rem 1rem; margin-top: 2rem; border-top: 1
 .sidebar-section { margin-bottom: 1rem; }
 .sidebar-section .sidebar-content { display: none; }
 .sidebar-section.open .sidebar-content { display: block; }
-.sidebar-toggle { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #999; margin-bottom: 0.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; user-select: none; }
+.sidebar-toggle { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #999; margin-bottom: 0.5rem; cursor: pointer; display: flex; align-items: center; justify-content: space-between; user-select: none; }
 .sidebar-toggle::after { content: '+'; font-weight: 700; font-size: 0.9rem; color: #999; }
 .sidebar-section.open > .sidebar-toggle::after { content: '-'; color: #0066cc; }
 .sidebar-toggle:hover { color: #0066cc; }

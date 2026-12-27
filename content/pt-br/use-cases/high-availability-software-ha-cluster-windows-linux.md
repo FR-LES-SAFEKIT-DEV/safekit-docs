@@ -1,11 +1,12 @@
 ---
-title: "Software de alta disponibilidade para Windows e Linux"
+title: "SafeKit em 30 segundos: alta disponibilidade para Windows e Linux"
 canonical: "https://safekit.eviden.com/pt-br/use-cases/high-availability-software-ha-cluster-windows-linux/"
 description: "Software de alta disponibilidade para Windows e Linux: clusters SafeKit com replicação em tempo real, failover e balanceamento de carga sem armazenamento compartilhado."
 category: "use-cases"
 lang: "pt-br"
-topics: "Apresentação rápida de 30 segundos do SafeKit"
-hashpart: "30-seconds-elevator-pitch-for-safekit"
+date: "2026-12-27T01:53:52-08:00"
+topics: "Apresentação rápida de 30 segundos do SafeKit, Como o SafeKit mantém as aplicações críticas disponíveis"
+hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
 display_image: "/images/en/critical-applications-unavailable.webp"
@@ -17,16 +18,15 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "XBpmdAEC5UM"
-    name: "SafeKit Pitch: alta disponibilidade 100% software (Português – Brasil)"
-    description: "Software de alta disponibilidade para Windows e Linux: clusters SafeKit com replicação em tempo real, failover e balanceamento de carga sem armazenamento compartilhado."
-    uploadDate: "2026-12-27T01:53:52-08:00"
-    duration: 30
-    language: "pt-BR"
+video:
+  id: "XBpmdAEC5UM"
+  name: "SafeKit Pitch: alta disponibilidade 100% software (Português – Brasil)"
+  description: "Sam é responsável pelas aplicações críticas. De repente, os aplicativos essenciais não estão mais disponíveis! Com o failover instantâneo, SafeKit mantém os aplicativos disponíveis 24 horas por dia, 7 dias por semana."
+  duration: "PT30S"
+  uploadDate: "2026-12-27T01:53:52-08:00"
 ---
 
-# Software de alta disponibilidade para Windows e Linux {#high-availability-software-for-windows-and-linux}
+# SafeKit em 30 segundos: alta disponibilidade para Windows e Linux {#high-availability-software-for-windows-and-linux}
 
 <div class="hero">
 
@@ -42,12 +42,21 @@ videos:
 
 </div>
 
-<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/XBpmdAEC5UM" title="SafeKit Pitch: alta disponibilidade 100% software (Português – Brasil)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+{{< page-video >}}
 
 </div>
 
+## Como o SafeKit mantém as aplicações críticas disponíveis {#how-safekit-keeps-critical-applications-available}
 
+Sam cuida das aplicações críticas da sua organização: videomonitoramento, controle de acesso, SCADA ou software de negócios. Certa manhã, um servidor falha e todas as telas ficam vermelhas: as aplicações deixam de estar disponíveis e a operação para.
 
+Com o SafeKit, essa indisponibilidade dura apenas segundos. O SafeKit é uma solução de alta disponibilidade 100% software para Windows e Linux. Ele roda em dois servidores padrão, físicos ou virtuais, sem SAN, sem armazenamento compartilhado e sem hardware especializado.
+
+Em um [cluster mirror](/pt-br/architectures/file-replication-byte-level-with-failover-mirror-cluster/), o SafeKit replica em tempo real os dados da aplicação do servidor primário para o secundário. Se o primário falhar, o SafeKit reinicia automaticamente a aplicação no secundário, com dados atualizados e o mesmo endereço IP virtual. Os usuários se reconectam sem mudar nada.
+
+Em um [cluster farm](/pt-br/architectures/network-load-balancing-cluster/), o SafeKit distribui o tráfego de rede entre vários servidores e remove automaticamente um servidor com falha do balanceamento de carga.
+
+O resultado: failover instantâneo e aplicações críticas que permanecem disponíveis para os usuários 24 horas por dia, 7 dias por semana.
 
 {{%  insert-safekit-hub-pt-br  %}}
 

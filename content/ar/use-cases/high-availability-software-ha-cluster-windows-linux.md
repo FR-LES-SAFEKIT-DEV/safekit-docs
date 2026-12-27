@@ -1,11 +1,12 @@
 ---
-title: "برنامج التوافر العالي لـ Windows و Linux"
+title: "SafeKit في 30 ثانية: التوافر العالي لنظامي Windows وLinux"
 canonical: "https://safekit.eviden.com/ar/use-cases/high-availability-software-ha-cluster-windows-linux/"
 description: "برنامج التوفر العالي لـ Windows و Linux: توفر مجموعات SafeKit النسخ في الوقت الفعلي وتجاوز الفشل وموازنة الأحمال دون تخزين مشترك."
 category: "use-cases"
 lang: "ar"
-topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية"
-hashpart: "30-seconds-elevator-pitch-for-safekit"
+date: "2026-12-27T01:36:56-08:00"
+topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية, كيف يحافظ SafeKit على توافر التطبيقات الحرجة"
+hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
 display_image: "/images/en/critical-applications-unavailable.webp"
@@ -17,16 +18,15 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "CFgDeuk_kdg"
-    name: "عرض SafeKit: توافر عالٍ برمجي بنسبة 100% (العربية)"
-    description: "برنامج التوفر العالي لـ Windows و Linux: توفر مجموعات SafeKit النسخ في الوقت الفعلي وتجاوز الفشل وموازنة الأحمال دون تخزين مشترك."
-    uploadDate: "2026-12-27T01:36:56-08:00"
-    duration: 30
-    language: "ar"
+video:
+  id: "CFgDeuk_kdg"
+  name: "عرض SafeKit: توافر عالٍ برمجي بنسبة 100% (العربية)"
+  description: "سام مسؤول عن التطبيقات الهامة. فجأة، لم تعد التطبيقات الهامة متاحة! بفضل ميزة تجاوز الفشل الفوري، يضمن SafeKit توفر التطبيقات على مدار الساعة طوال أيام الأسبوع."
+  duration: "PT30S"
+  uploadDate: "2026-12-27T01:36:56-08:00"
 ---
 
-# برنامج التوافر العالي لـ Windows و Linux {#high-availability-software-for-windows-and-linux}
+# SafeKit في 30 ثانية: التوافر العالي لنظامي Windows وLinux {#high-availability-software-for-windows-and-linux}
 
 <div class="hero">
 
@@ -42,12 +42,21 @@ videos:
 
 </div>
 
-<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/CFgDeuk_kdg" title="عرض SafeKit: توافر عالٍ برمجي بنسبة 100% (العربية)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+{{< page-video >}}
 
 </div>
 
+## كيف يحافظ SafeKit على توافر التطبيقات الحرجة {#how-safekit-keeps-critical-applications-available}
 
+يتولى Sam إدارة التطبيقات الحرجة في مؤسسته: المراقبة بالفيديو، والتحكم في الدخول، وأنظمة SCADA، وبرمجيات الأعمال. في صباح أحد الأيام يتعطل أحد الخوادم فتتحول جميع الشاشات إلى اللون الأحمر: لم تعد التطبيقات متاحة وتتوقف العمليات.
 
+مع SafeKit لا يستمر هذا الانقطاع إلا ثوانيَ معدودة. SafeKit هو حل توافر عالٍ برمجي بنسبة 100% لنظامي Windows وLinux. ويعمل على خادمين قياسيين، فعليين أو افتراضيين، دون SAN ودون تخزين مشترك ودون أجهزة متخصصة.
+
+في [مجموعة mirror](/ar/architectures/file-replication-byte-level-with-failover-mirror-cluster/) ينسخ SafeKit بيانات التطبيق فورياً من الخادم الأساسي إلى الخادم الثانوي. وإذا تعطل الخادم الأساسي، يعيد SafeKit تشغيل التطبيق تلقائياً على الخادم الثانوي، مع بيانات محدّثة وعنوان IP الافتراضي نفسه. ويعيد المستخدمون الاتصال دون تغيير أي شيء.
+
+في [مجموعة farm](/ar/architectures/network-load-balancing-cluster/) يوزّع SafeKit حركة الشبكة على عدة خوادم ويستبعد الخادم المعطّل من موازنة الحمل تلقائياً.
+
+النتيجة: تجاوز فوري للفشل وتطبيقات حرجة تبقى متاحة للمستخدمين على مدار الساعة طوال أيام الأسبوع.
 
 {{%  insert-safekit-hub-ar  %}}
 

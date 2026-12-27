@@ -1,11 +1,12 @@
 ---
-title: "Logiciel de haute disponibilité Windows et Linux"
+title: "Pitch SafeKit en 30 secondes : haute disponibilité pour Windows et Linux"
 canonical: "https://safekit.eviden.com/fr/use-cases/high-availability-software-ha-cluster-windows-linux/"
 description: "Logiciel de haute disponibilité pour Windows et Linux : les clusters SafeKit assurent réplication en temps réel, basculement et équilibrage de charge sans stockage partagé."
 category: "use-cases"
 lang: "fr"
-topics: "Présentation de SafeKit en 30 secondes"
-hashpart: "30-seconds-elevator-pitch-for-safekit"
+date: "2026-12-27T01:58:35-08:00"
+topics: "Présentation de SafeKit en 30 secondes, Comment SafeKit maintient les applications critiques disponibles"
+hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 58 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
 display_image: "/images/en/critical-applications-unavailable.webp"
@@ -17,16 +18,15 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "I6tJQkfd6Fo"
-    name: "SafeKit Pitch : haute disponibilité 100 % logicielle (Français)"
-    description: "Logiciel de haute disponibilité pour Windows et Linux : les clusters SafeKit assurent réplication en temps réel, basculement et équilibrage de charge sans stockage partagé."
-    uploadDate: "2026-12-27T01:58:35-08:00"
-    duration: 30
-    language: "fr"
+video:
+  id: "I6tJQkfd6Fo"
+  name: "SafeKit Pitch : haute disponibilité 100 % logicielle (Français)"
+  description: "Sam est responsable des applications critiques. Soudain, les applications critiques ne sont plus disponibles ! Grâce au basculement instantané, SafeKit assure la disponibilité des applications 24h/24 et 7j/7."
+  duration: "PT30S"
+  uploadDate: "2026-12-27T01:58:35-08:00"
 ---
 
-# Logiciel de haute disponibilité Windows et Linux {#high-availability-software-for-windows-and-linux}
+# Pitch SafeKit en 30 secondes : haute disponibilité pour Windows et Linux {#high-availability-software-for-windows-and-linux}
 
 <div class="hero">
 
@@ -42,12 +42,21 @@ videos:
 
 </div>
 
-<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/I6tJQkfd6Fo" title="SafeKit Pitch : haute disponibilité 100 % logicielle (Français)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+{{< page-video >}}
 
 </div>
 
+## Comment SafeKit maintient les applications critiques disponibles {#how-safekit-keeps-critical-applications-available}
 
+Sam gère les applications critiques de son organisation : vidéosurveillance, contrôle d'accès, SCADA ou logiciels métier. Un matin, un serveur tombe en panne et tous les écrans passent au rouge : les applications ne sont plus disponibles et l'activité s'arrête.
 
+Avec SafeKit, cette panne ne dure que quelques secondes. SafeKit est une solution de haute disponibilité 100 % logicielle pour Windows et Linux. Elle s'exécute sur deux serveurs standard, physiques ou virtuels, sans SAN, sans stockage partagé et sans matériel spécialisé.
+
+Dans un [cluster mirror](/fr/architectures/file-replication-byte-level-with-failover-mirror-cluster/), SafeKit réplique en temps réel les données de l'application du serveur principal vers le serveur secondaire. Si le principal tombe en panne, SafeKit redémarre automatiquement l'application sur le secondaire, avec des données à jour et la même adresse IP virtuelle. Les utilisateurs se reconnectent sans rien changer.
+
+Dans un [cluster farm](/fr/architectures/network-load-balancing-cluster/), SafeKit répartit le trafic réseau entre plusieurs serveurs et retire automatiquement un serveur défaillant de la répartition de charge.
+
+Résultat : un basculement instantané et des applications critiques qui restent disponibles pour les utilisateurs 24h/24 et 7j/7.
 
 {{%  insert-safekit-hub-fr  %}}
 

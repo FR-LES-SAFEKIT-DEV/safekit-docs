@@ -26,7 +26,7 @@
                     <div class="mega-panel">
                         <div class="mega-columns">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">SafeKit</h4>
+                                <div class="mega-column-title">SafeKit</div>
                                 {{ with or ($localSite.GetPage "/use-cases/high-availability-software-ha-cluster-windows-linux") ($enSite.GetPage "/use-cases/high-availability-software-ha-cluster-windows-linux") }}
                                 <a href="{{ .RelPermalink }}">Elevator pitch</a>
                                 {{ end }}
@@ -36,7 +36,7 @@
                                 <a href="{{ "use-cases/" | relLangURL }}">Customer use cases</a>
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Use cases</h4>
+                                <div class="mega-column-title">Use cases</div>
                                 {{ with or ($localSite.GetPage "/use-cases/best-worst-use-cases-high-availability") ($enSite.GetPage "/use-cases/best-worst-use-cases-high-availability") }}
                                 <a href="{{ .RelPermalink }}">Best/Worst Use Cases</a>
                                 {{ end }}
@@ -54,7 +54,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">High Availability in Physical Security Market</h4>
+                                <div class="mega-column-title">High Availability in Physical Security Market</div>
                                 {{ with or ($localSite.GetPage "/use-cases/physical-security-software-redundancy") ($enSite.GetPage "/use-cases/physical-security-software-redundancy") }}
                                 <a href="{{ .RelPermalink }}">Physical Security Software</a>
                                 {{ end }}
@@ -72,7 +72,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Transportation & Infrastructure</h4>
+                                <div class="mega-column-title">Transportation & Infrastructure</div>
                                 {{ with or ($localSite.GetPage "/use-cases/high-availability-public-transport-centralized-control-room") ($enSite.GetPage "/use-cases/high-availability-public-transport-centralized-control-room") }}
                                 <a href="{{ .RelPermalink }}">Public Transport Control Room</a>
                                 {{ end }}
@@ -91,14 +91,14 @@
                     <div class="mega-panel">
                         <div class="mega-columns mega-columns-6">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">New application (real-time replication and failover)</h4>
+                                <div class="mega-column-title">New application (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/windows-high-availability-software-synchronous-replication-failover") ($enSite.GetPage "/solutions/windows-high-availability-software-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Windows (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/solutions/linux-high-availability-software-synchronous-replication-failover") ($enSite.GetPage "/solutions/linux-high-availability-software-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Linux (mirror.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">New application (network load balancing and failover)</h4>
+                                <div class="mega-column-subtitle">New application (network load balancing and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/windows-load-balancing-failover") ($enSite.GetPage "/solutions/windows-load-balancing-failover") }}
                                 <a href="{{ .RelPermalink }}">Windows (farm.safe)</a>
                                 {{ end }}
@@ -107,7 +107,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Full VM or container real-time replication and failover</h4>
+                                <div class="mega-column-title">Full VM or container real-time replication and failover</div>
                                 {{ with or ($localSite.GetPage "/solutions/hyper-v-replication-automatic-failover-load-balancing") ($enSite.GetPage "/solutions/hyper-v-replication-automatic-failover-load-balancing") }}
                                 <a href="{{ .RelPermalink }}">Hyper-V (hyperv.safe)</a>
                                 {{ end }}
@@ -125,7 +125,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Database (real-time replication and failover)</h4>
+                                <div class="mega-column-title">Database (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/sql-server-high-availability-synchronous-replication-failover") ($enSite.GetPage "/solutions/sql-server-high-availability-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Microsoft SQL Server (sqlserver.safe)</a>
                                 {{ end }}
@@ -144,7 +144,7 @@
                                 {{ with or ($localSite.GetPage "/solutions/firebird-high-availability-synchronous-replication-failover") ($enSite.GetPage "/solutions/firebird-high-availability-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Firebird (firebird.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Web (network load balancing and failover)</h4>
+                                <div class="mega-column-subtitle">Web (network load balancing and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/apache-load-balancing-failover-2") ($enSite.GetPage "/solutions/apache-load-balancing-failover-2") }}
                                 <a href="{{ .RelPermalink }}">Apache (apache_farm.safe)</a>
                                 {{ end }}
@@ -156,28 +156,28 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Amazon AWS</h4>
+                                <div class="mega-column-title">Amazon AWS</div>
                                 {{ with or ($localSite.GetPage "/solutions/aws-high-availability-cluster-synchronous-replication-failover") ($enSite.GetPage "/solutions/aws-high-availability-cluster-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">AWS (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/solutions/aws-load-balancing-cluster-failover") ($enSite.GetPage "/solutions/aws-load-balancing-cluster-failover") }}
                                 <a href="{{ .RelPermalink }}">AWS (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Google GCP</h4>
+                                <div class="mega-column-subtitle">Google GCP</div>
                                 {{ with or ($localSite.GetPage "/solutions/gcp-high-availability-cluster-synchronous-replication-failover") ($enSite.GetPage "/solutions/gcp-high-availability-cluster-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">GCP (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/solutions/gcp-load-balancing-cluster-failover") ($enSite.GetPage "/solutions/gcp-load-balancing-cluster-failover") }}
                                 <a href="{{ .RelPermalink }}">GCP (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Microsoft Azure</h4>
+                                <div class="mega-column-subtitle">Microsoft Azure</div>
                                 {{ with or ($localSite.GetPage "/solutions/azure-high-availability-cluster-synchronous-replication-failover") ($enSite.GetPage "/solutions/azure-high-availability-cluster-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Azure (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/solutions/azure-load-balancing-cluster-failover") ($enSite.GetPage "/solutions/azure-load-balancing-cluster-failover") }}
                                 <a href="{{ .RelPermalink }}">Azure (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Other clouds</h4>
+                                <div class="mega-column-subtitle">Other clouds</div>
                                 {{ with or ($localSite.GetPage "/solutions/cluster-in-cloud-computing-generic-solution-amazon-aws-microsoft-azure-google-gcp-other-clouds") ($enSite.GetPage "/solutions/cluster-in-cloud-computing-generic-solution-amazon-aws-microsoft-azure-google-gcp-other-clouds") }}
                                 <a href="{{ .RelPermalink }}">All cloud solutions</a>
                                 {{ end }}
@@ -189,7 +189,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Physical security (real-time replication and failover)</h4>
+                                <div class="mega-column-title">Physical security (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover") ($enSite.GetPage "/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover") }}
                                 <a href="{{ .RelPermalink }}">Milestone XProtect (milestone.safe)</a>
                                 {{ end }}
@@ -216,7 +216,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Siemens (real-time replication and failover)</h4>
+                                <div class="mega-column-title">Siemens (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/solutions/siemens-siveillance-redundancy-high-availability-cluster-active-active") ($enSite.GetPage "/solutions/siemens-siveillance-redundancy-high-availability-cluster-active-active") }}
                                 <a href="{{ .RelPermalink }}">Siemens Siveillance suite (hyperv.safe)</a>
                                 {{ end }}
@@ -250,7 +250,7 @@
                     <div class="mega-panel">
                         <div class="mega-columns">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Basic architectures</h4>
+                                <div class="mega-column-title">Basic architectures</div>
                                 {{ with or ($localSite.GetPage "/architectures/file-replication-byte-level-with-failover-mirror-cluster") ($enSite.GetPage "/architectures/file-replication-byte-level-with-failover-mirror-cluster") }}
                                 <a href="{{ .RelPermalink }}">Mirror Cluster</a>
                                 {{ end }}
@@ -262,7 +262,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Advanced architectures</h4>
+                                <div class="mega-column-title">Advanced architectures</div>
                                 {{ with or ($localSite.GetPage "/architectures/clustering-software-load-balancing-mirroring") ($enSite.GetPage "/architectures/clustering-software-load-balancing-mirroring") }}
                                 <a href="{{ .RelPermalink }}">Farm+Mirror Cluster</a>
                                 {{ end }}
@@ -284,14 +284,14 @@
                     <div class="mega-panel">
                         <div class="mega-columns mega-columns-6">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">New application (real-time replication and failover)</h4>
+                                <div class="mega-column-title">New application (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Windows (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Linux (mirror.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">New application (network load balancing and failover)</h4>
+                                <div class="mega-column-subtitle">New application (network load balancing and failover)</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Windows (farm.safe)</a>
                                 {{ end }}
@@ -300,7 +300,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Full VM or container</h4>
+                                <div class="mega-column-title">Full VM or container</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-with-hyper-v") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-with-hyper-v") }}
                                 <a href="{{ .RelPermalink }}">Hyper-V (hyperv.safe)</a>
                                 {{ end }}
@@ -318,7 +318,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Database (real-time replication and failover)</h4>
+                                <div class="mega-column-title">Database (real-time replication and failover)</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server") }}
                                 <a href="{{ .RelPermalink }}">Microsoft SQL Server (sqlserver.safe)</a>
                                 {{ end }}
@@ -337,7 +337,7 @@
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-with-firebird") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-with-firebird") }}
                                 <a href="{{ .RelPermalink }}">Firebird (firebird.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Web (network load balancing and failover)</h4>
+                                <div class="mega-column-subtitle">Web (network load balancing and failover)</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Apache (apache_farm.safe)</a>
                                 {{ end }}
@@ -349,28 +349,28 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Amazon AWS</h4>
+                                <div class="mega-column-title">Amazon AWS</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-aws-mirror-safe-module-for-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">AWS (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-aws-with-network-load-balancing-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-aws-with-network-load-balancing-and-failover") }}
                                 <a href="{{ .RelPermalink }}">AWS (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Google GCP</h4>
+                                <div class="mega-column-subtitle">Google GCP</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-gcp-with-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-gcp-with-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">GCP (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover") }}
                                 <a href="{{ .RelPermalink }}">GCP (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Microsoft Azure</h4>
+                                <div class="mega-column-subtitle">Microsoft Azure</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-azure-with-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Azure (mirror.safe)</a>
                                 {{ end }}
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-azure-with-network-load-balancing-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-azure-with-network-load-balancing-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Azure (farm.safe)</a>
                                 {{ end }}
-                                <h4 class="mega-column-subtitle">Other clouds</h4>
+                                <div class="mega-column-subtitle">Other clouds</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover") }}
                                 <a href="{{ .RelPermalink }}">Cloud (mirror.safe)</a>
                                 {{ end }}
@@ -379,7 +379,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Physical security</h4>
+                                <div class="mega-column-title">Physical security</div>
                                 {{ with or ($localSite.GetPage "/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server") ($enSite.GetPage "/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server") }}
                                 <a href="{{ .RelPermalink }}">Milestone XProtect (milestone.safe)</a>
                                 {{ end }}
@@ -398,7 +398,7 @@
                     <div class="mega-panel">
                         <div class="mega-columns">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">High availability best practises</h4>
+                                <div class="mega-column-title">High availability best practises</div>
                                 {{ with or ($localSite.GetPage "/best-practises/high-availability-architectures-and-best-practices") ($enSite.GetPage "/best-practises/high-availability-architectures-and-best-practices") }}
                                 <a href="{{ .RelPermalink }}">High Availability Architectures & Software Clustering Best Practices</a>
                                 {{ end }}
@@ -422,7 +422,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Replication best practises</h4>
+                                <div class="mega-column-title">Replication best practises</div>
                                 {{ with or ($localSite.GetPage "/best-practises/data-replication-techniques") ($enSite.GetPage "/best-practises/data-replication-techniques") }}
                                 <a href="{{ .RelPermalink }}">Data Replication Techniques for High Availability: A Complete Comparison</a>
                                 {{ end }}
@@ -440,7 +440,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Clustering best practises</h4>
+                                <div class="mega-column-title">Clustering best practises</div>
                                 {{ with or ($localSite.GetPage "/best-practises/how-a-virtual-ip-address-works") ($enSite.GetPage "/best-practises/how-a-virtual-ip-address-works") }}
                                 <a href="{{ .RelPermalink }}">How a Virtual IP Address (VIP) Works in High Availability Clustering?</a>
                                 {{ end }}
@@ -478,19 +478,19 @@
                     <div class="mega-panel">
                         <div class="mega-columns">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Introduction and demonstrations</h4>
+                                <div class="mega-column-title">Introduction and demonstrations</div>
                                 {{ range slice (dict "slug" "safekit-training-platform-tutorial" "label" "Free certification platform tutorial") (dict "slug" "safekit-overview-10-minute-webinar" "label" "SafeKit overview: 10-minute webinar") (dict "slug" "safekit-competitive-analysis" "label" "Competitive analysis") (dict "slug" "hyper-v-cluster-deployment-in-5-minutes" "label" "Hyper-V cluster in 5 minutes") (dict "slug" "sql-server-cluster-in-a-few-minutes" "label" "SQL Server cluster in a few minutes") (dict "slug" "farm-cluster-network-load-balancing-demo" "label" "Farm cluster with load balancing") }}
                                 {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Installation, console and CLI</h4>
+                                <div class="mega-column-title">Installation, console and CLI</div>
                                 {{ range slice (dict "slug" "safekit-installation-and-setup" "label" "Installation and setup") (dict "slug" "safekit-web-console" "label" "Web console") (dict "slug" "safekit-command-line-interface" "label" "Command line interface") }}
                                 {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Advanced configuration and troubleshooting</h4>
+                                <div class="mega-column-title">Advanced configuration and troubleshooting</div>
                                 {{ range slice (dict "slug" "safekit-mirror-module" "label" "Mirror module") (dict "slug" "safekit-farm-module" "label" "Farm module") (dict "slug" "safekit-checkers" "label" "Checkers") (dict "slug" "safekit-troubleshooting" "label" "Troubleshooting") }}
                                 {{ $item := . }}{{ with $localSite.GetPage (printf "/training/%s" $item.slug) }}<a href="{{ .RelPermalink }}">{{ $item.label }}</a>{{ end }}
                                 {{ end }}
@@ -509,7 +509,7 @@
                     <div class="mega-panel">
                         <div class="mega-columns">
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Free trial</h4>
+                                <div class="mega-column-title">Free trial</div>
                                 {{ with or ($localSite.GetPage "/resources/safekit-free-trial") ($enSite.GetPage "/resources/safekit-free-trial") }}
                                 <a href="{{ .RelPermalink }}">SafeKit free trial</a>
                                 {{ end }}
@@ -527,7 +527,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Technical documentations</h4>
+                                <div class="mega-column-title">Technical documentations</div>
                                 {{ with or ($localSite.GetPage "/quick-install") ($enSite.GetPage "/quick-install") }}
                                 <a href="{{ .RelPermalink }}">SafeKit quick installation guides</a>
                                 {{ end }}
@@ -544,7 +544,7 @@
                                 {{ end }}
                             </div>
                             <div class="mega-column">
-                                <h4 class="mega-column-title">Product information</h4>
+                                <div class="mega-column-title">Product information</div>
                                 <a href="{{ (cond (eq .Site.Language.Lang "fr") "downloads/docs/high-availability-overview-fr.pdf" "downloads/docs/high-availability-overview.pdf") | relURL }}" target="_blank" rel="noopener">Datasheet</a>
                                 <a href="{{ (cond (eq .Site.Language.Lang "fr") "downloads/docs/wp-safekit-fr.pdf" "downloads/docs/wp-safekit-en.pdf") | relURL }}" target="_blank" rel="noopener">White Paper - Product</a>
                                 <a href="{{ (cond (eq .Site.Language.Lang "fr") "downloads/docs/wp-hadecision-fr.pdf" "downloads/docs/wp-hadecision-en.pdf") | relURL }}" target="_blank" rel="noopener">White Paper - High Availability Guide</a>
@@ -607,7 +607,7 @@
     </nav>
     <dialog class="site-search-dialog" id="site-search-dialog" aria-labelledby="site-search-title">
         <div class="site-search-dialog-header">
-            <h2 id="site-search-title">{{ index $utility "searchTitle" }}</h2>
+            <div id="site-search-title" class="site-search-title">{{ index $utility "searchTitle" }}</div>
             <button class="site-search-close" type="button" aria-label="{{ index $utility "searchClose" }}">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
                     <path d="m18 6-12 12M6 6l12 12"></path>

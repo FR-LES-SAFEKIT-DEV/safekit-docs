@@ -8,17 +8,19 @@
       {{- $sitemapDisabled := false }}
       {{- with .Params.sitemap }}{{ $sitemapDisabled = .disable | default false }}{{ end }}
       {{- $html := .OutputFormats.Get "HTML" }}
-      {{- if and $html .Params.videos (not $sitemapDisabled) (not .Params.noindex) (not .Params.redirectURL) }}
+      {{- $videos := .Params.videos | default slice }}
+      {{- with .Params.video }}{{ if .id }}{{ $videos = slice . }}{{ end }}{{ end }}
+      {{- if and $html $videos (not $sitemapDisabled) (not .Params.noindex) (not .Params.redirectURL) }}
         {{- $pageURL := replace $html.Permalink $siteBase $realBase }}
   <url>
     <loc>{{ $pageURL | htmlEscape }}</loc>
-        {{- range .Params.videos }}
+        {{- range $videos }}
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/{{ .id }}/{{ .thumbnail | default "hqdefault" }}.jpg</video:thumbnail_loc>
       <video:title>{{ .name | htmlEscape }}</video:title>
       <video:description>{{ .description | htmlEscape }}</video:description>
       <video:player_loc>https://www.youtube.com/embed/{{ .id }}</video:player_loc>
-      <video:duration>{{ .duration }}</video:duration>
+      <video:duration>{{ if eq (printf "%T" .duration) "string" }}{{ with findRESubmatch `^PT(?:(\d+)M)?(?:(\d+)S)?$` .duration }}{{ $m := index . 0 }}{{ add (mul (int (index $m 1 | default "0")) 60) (int (index $m 2 | default "0")) }}{{ end }}{{ else }}{{ .duration }}{{ end }}</video:duration>
       <video:publication_date>{{ .uploadDate }}</video:publication_date>
     </video:video>
         {{- end }}

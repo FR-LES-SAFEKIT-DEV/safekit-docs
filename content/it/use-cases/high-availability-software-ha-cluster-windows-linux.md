@@ -1,11 +1,12 @@
 ---
-title: "Software di alta disponibilità per Windows e Linux"
+title: "SafeKit in 30 secondi: alta disponibilità per Windows e Linux"
 canonical: "https://safekit.eviden.com/it/use-cases/high-availability-software-ha-cluster-windows-linux/"
 description: "Software di alta disponibilità per Windows e Linux: i cluster SafeKit offrono replica in tempo reale, failover e bilanciamento del carico senza storage condiviso."
 category: "use-cases"
 lang: "it"
-topics: "Elevator pitch di 30 secondi per SafeKit"
-hashpart: "30-seconds-elevator-pitch-for-safekit"
+date: "2026-12-27T01:44:24-08:00"
+topics: "Elevator pitch di 30 secondi per SafeKit, Come SafeKit mantiene disponibili le applicazioni critiche"
+hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 40 expressions"
 image: "/images/en/critical-applications-unavailable.jpg"
 display_image: "/images/en/critical-applications-unavailable.webp"
@@ -17,16 +18,15 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-videos:
-  - id: "ffdBwP8snEA"
-    name: "SafeKit Pitch: alta disponibilità 100% software (Italiano)"
-    description: "Software di alta disponibilità per Windows e Linux: i cluster SafeKit offrono replica in tempo reale, failover e bilanciamento del carico senza storage condiviso."
-    uploadDate: "2026-12-27T01:44:24-08:00"
-    duration: 30
-    language: "it"
+video:
+  id: "ffdBwP8snEA"
+  name: "SafeKit Pitch: alta disponibilità 100% software (Italiano)"
+  description: "Sam è responsabile delle applicazioni critiche. Improvvisamente, le applicazioni critiche non sono più disponibili! Grazie al failover istantaneo, SafeKit mantiene le applicazioni disponibili 24 ore su 24, 7 giorni su 7."
+  duration: "PT30S"
+  uploadDate: "2026-12-27T01:44:24-08:00"
 ---
 
-# Software di alta disponibilità per Windows e Linux {#high-availability-software-for-windows-and-linux}
+# SafeKit in 30 secondi: alta disponibilità per Windows e Linux {#high-availability-software-for-windows-and-linux}
 
 <div class="hero">
 
@@ -42,12 +42,21 @@ videos:
 
 </div>
 
-<div class="video-embed" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/ffdBwP8snEA" title="SafeKit Pitch: alta disponibilità 100% software (Italiano)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+{{< page-video >}}
 
 </div>
 
+## Come SafeKit mantiene disponibili le applicazioni critiche {#how-safekit-keeps-critical-applications-available}
 
+Sam gestisce le applicazioni critiche della sua organizzazione: videosorveglianza, controllo accessi, SCADA o software gestionali. Una mattina un server si guasta e tutti gli schermi diventano rossi: le applicazioni non sono più disponibili e le attività si fermano.
 
+Con SafeKit questo disservizio dura solo pochi secondi. SafeKit è una soluzione di alta disponibilità 100% software per Windows e Linux. Funziona su due server standard, fisici o virtuali, senza SAN, senza storage condiviso e senza hardware specializzato.
+
+In un [cluster mirror](/it/architectures/file-replication-byte-level-with-failover-mirror-cluster/), SafeKit replica in tempo reale i dati dell'applicazione dal server primario al server secondario. Se il primario si guasta, SafeKit riavvia automaticamente l'applicazione sul secondario, con dati aggiornati e lo stesso indirizzo IP virtuale. Gli utenti si riconnettono senza modificare nulla.
+
+In un [cluster farm](/it/architectures/network-load-balancing-cluster/), SafeKit distribuisce il traffico di rete tra più server e rimuove automaticamente dal bilanciamento del carico un server guasto.
+
+Il risultato: failover istantaneo e applicazioni critiche sempre disponibili per gli utenti, 24 ore su 24, 7 giorni su 7.
 
 {{%  insert-safekit-hub-it  %}}
 

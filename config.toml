@@ -9,6 +9,7 @@ googleAnalytics = "G-QFF93L1P94"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
 disableKinds = ["taxonomy", "term"]
+enableGitInfo = true
 
 [markup]
   [markup.goldmark]

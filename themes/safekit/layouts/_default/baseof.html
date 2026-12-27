@@ -50,7 +50,11 @@
     {{ $pageSchema = merge $pageSchema (dict "image" $imageURL) }}
     {{ if and $.Params.primary_image (not $isArticle) }}{{ $pageSchema = merge $pageSchema (dict "primaryImageOfPage" $imageURL) }}{{ end }}
     {{ end }}
-    {{ if $isArticle }}{{ $pageSchema = merge $pageSchema (dict "headline" .Title "mainEntityOfPage" $pageURL) }}{{ end }}
+    {{ if $isArticle }}
+    {{ $pageSchema = merge $pageSchema (dict "headline" .Title "mainEntityOfPage" $pageURL) }}
+    {{ if not .PublishDate.IsZero }}{{ $pageSchema = merge $pageSchema (dict "datePublished" (.PublishDate.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
+    {{ if not .Lastmod.IsZero }}{{ $pageSchema = merge $pageSchema (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
+    {{ end }}
     {{ with .Params.hashpart }}
     {{ $topics := split ($.Params.topics | default "") ", " }}
     {{ $hashparts := split . ", " }}
@@ -108,7 +112,12 @@
     {{ end }}
     {{ with $downloads }}{{ $pageSchema = merge $pageSchema (dict "associatedMedia" .) }}{{ end }}
     {{ end }}
-    {{ with .Params.videos }}
+    {{ $videos := slice }}
+    {{ with .Params.videos }}{{ $videos = . }}{{ end }}
+    {{ with .Params.video }}
+    {{ if .id }}{{ $videos = slice . }}{{ else }}{{ warnf "video.id missing for %s: no VideoObject emitted" $pageURL }}{{ end }}
+    {{ end }}
+    {{ with $videos }}
     {{ $refs := slice }}
     {{ range . }}{{ $refs = $refs | append (dict "@id" (printf "%s#video-%s" $pageURL .id)) }}{{ end }}
     {{ $pageSchema = merge $pageSchema (dict "video" $refs) }}
@@ -140,11 +149,14 @@
     {{ end }}
     <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $questions | jsonify | safeJS }}</script>
     {{ end }}
-    {{ range .Params.videos }}
+    {{ range $videos }}
     {{ $vid := . }}
-    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "inLanguage" (.language | default $.Params.lang | default "en") "thumbnailUrl" (printf "https://i.ytimg.com/vi/%s/%s.jpg" .id (.thumbnail | default "hqdefault")) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
-    {{ with .language }}{{ $video = merge $video (dict "inLanguage" .) }}{{ end }}
-    {{ with .duration }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
+    {{ $thumb := printf "https://i.ytimg.com/vi/%s/%s.jpg" .id (.thumbnail | default "hqdefault") }}
+    {{ if and $.Params.video (not .thumbnail) }}{{ $thumb = slice (printf "https://i.ytimg.com/vi/%s/maxresdefault.jpg" .id) (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" .id) }}{{ end }}
+    {{ $video := dict "@context" "https://schema.org" "@type" "VideoObject" "@id" (printf "%s#video-%s" $pageURL .id) "name" .name "description" .description "uploadDate" .uploadDate "inLanguage" (.language | default $.Lang) "thumbnailUrl" $thumb "contentUrl" (printf "https://www.youtube.com/watch?v=%s" .id) "embedUrl" (printf "https://www.youtube.com/embed/%s" .id) }}
+    {{ with .duration }}
+    {{ if eq (printf "%T" .) "string" }}{{ $video = merge $video (dict "duration" .) }}{{ else }}{{ $video = merge $video (dict "duration" (printf "PT%dM%dS" (div (int .) 60) (mod (int .) 60))) }}{{ end }}
+    {{ end }}
     {{ with .chapters }}
     {{ $chapters := . }}
     {{ $clips := slice }}
@@ -157,7 +169,7 @@
     {{ end }}
     <script type="application/ld+json">{{ $video | jsonify | safeJS }}</script>
     {{ end }}
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="{{ if $isArticle }}article{{ else }}website{{ end }}">
     <meta property="og:site_name" content="SafeKit">
     <meta property="og:title" content="{{ .Title }}">
     {{ with .Params.description }}<meta property="og:description" content="{{ . }}">{{ end }}

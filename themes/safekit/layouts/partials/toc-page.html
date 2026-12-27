@@ -12,7 +12,7 @@
         <nav class="toc-nav">
             {{ if $hasToc }}
             <div class="sidebar-section open" id="sidebar-toc">
-                <h3 class="sidebar-toggle no-collapse" data-target="sidebar-toc"><a id="toc-label" href="#">{{ index $tocLabels $page.Lang | default "On this page" }}</a></h3>
+                <div class="sidebar-toggle no-collapse" data-target="sidebar-toc"><a id="toc-label" href="#">{{ index $tocLabels $page.Lang | default "On this page" }}</a></div>
                 <div class="sidebar-content">
                     <nav id="TableOfContents"></nav>
                 </div>
@@ -20,7 +20,7 @@
             {{ end }}
             {{ if $hasNav }}
             <div class="sidebar-section" id="sidebar-chapters">
-                <h3 class="sidebar-toggle" data-target="sidebar-chapters">{{ .navTitle }}</h3>
+                <div class="sidebar-toggle" data-target="sidebar-chapters">{{ .navTitle }}</div>
                 <div class="sidebar-content">
                     <ul class="chapter-list">
                         {{ range $navItems }}
