@@ -1,13 +1,13 @@
 ---
-title: "SafeKit im Wettbewerbsvergleich: VM-, mirror- und farm-Cluster"
+title: "SafeKit im Wettbewerbsvergleich: VM-, Mirror- und Farm-Cluster"
 canonical: "https://safekit.eviden.com/de/training/safekit-competitive-analysis/"
-description: "Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, mirror-Cluster und farm-Cluster."
+description: "Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, Mirror-Cluster und Farm-Cluster."
 category: "training"
 lang: "de"
 topics: "Video ansehen, Überblick, Was Sie lernen werden, Videokapitel, Material herunterladen, Verwandte Seiten"
 hashpart: "watch-the-video, overview, what-you-will-learn, chapters, download, related"
 image: "https://i.ytimg.com/vi/DKra6YVLGZk/maxresdefault.jpg"
-image_alt: "SafeKit im Wettbewerbsvergleich: VM-, mirror- und farm-Cluster"
+image_alt: "SafeKit im Wettbewerbsvergleich: VM-, Mirror- und Farm-Cluster"
 schemaType: "TechArticle"
 trainingui:
   duration: "Dauer"
@@ -19,7 +19,7 @@ trainingui:
 videos:
   - id: "DKra6YVLGZk"
     name: "SafeKit: Wettbewerbsanalyse"
-    description: "Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, mirror-Cluster und farm-Cluster."
+    description: "Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, Mirror-Cluster und Farm-Cluster."
     uploadDate: "2026-02-26T00:00:00+01:00"
     duration: 800
     language: "en"
@@ -35,9 +35,9 @@ videos:
         start: 694
 ---
 
-# SafeKit im Wettbewerbsvergleich: VM-, mirror- und farm-Cluster {#safekit-competitive-analysis}
+# SafeKit im Wettbewerbsvergleich: VM-, Mirror- und Farm-Cluster {#safekit-competitive-analysis}
 
-Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, mirror-Cluster und farm-Cluster.
+Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur Konkurrenz: Cluster virtueller Maschinen, Mirror-Cluster und Farm-Cluster.
 
 ## Video ansehen {#watch-the-video}
 
@@ -45,7 +45,7 @@ Die besonderen Vorteile der Hochverfügbarkeitssoftware SafeKit im Vergleich zur
 
 ## Überblick {#overview}
 
-SafeKit wird mit den üblichen Alternativen verglichen: von Clustern virtueller Maschinen über den mirror-Cluster, der Dateien in Echtzeit zwischen zwei Servern repliziert, bis zum farm-Cluster, der die Netzwerklast auf mehrere Server verteilt. Das längste Kapitel ist dem mirror-Cluster gewidmet, der Architektur für Datenbanken und Dateiserver.
+SafeKit wird mit den üblichen Alternativen verglichen: von Clustern virtueller Maschinen über den Mirror-Cluster, der Dateien in Echtzeit zwischen zwei Servern repliziert, bis zum Farm-Cluster, der die Netzwerklast auf mehrere Server verteilt. Das längste Kapitel ist dem Mirror-Cluster gewidmet, der Architektur für Datenbanken und Dateiserver.
 
 Das Video ist in 4 Kapitel unterteilt: Einführung, Cluster virtueller Maschinen, Mirror-Cluster und Farm-Cluster.
 
@@ -55,8 +55,8 @@ Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden.
 
 - Wie sich SafeKit im Vergleich zu anderen Hochverfügbarkeitslösungen darstellt
 - Wo Cluster virtueller Maschinen an ihre Grenzen stoßen
-- Die Stärken des mirror-Clusters
-- Die Stärken des farm-Clusters
+- Die Stärken des Mirror-Clusters
+- Die Stärken des Farm-Clusters
 
 ## Videokapitel {#chapters}
 
@@ -66,7 +66,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

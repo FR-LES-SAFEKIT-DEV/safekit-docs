@@ -70,7 +70,7 @@ SafeKit farm 모듈 상세 설명: 네트워크 로드 밸런싱, failover, 재�
 
 ## 자료 다운로드 {#download}
 
-- [PowerPoint 슬라이드 (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
+- [PowerPoint 슬라이드 (pptx, 영어)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
 - [퀴즈와 무료 인증을 제공하는 SafeKit 교육 플랫폼](<https://training.my.evidian.com/>)
 
 ## 관련 페이지 {#related}

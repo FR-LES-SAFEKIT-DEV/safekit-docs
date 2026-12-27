@@ -72,7 +72,7 @@ Haga clic en un capítulo para abrir el vídeo en ese punto en YouTube.
 
 ## Descargar el material {#download}
 
-- [Diapositivas de PowerPoint (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
+- [Diapositivas de PowerPoint (pptx, en inglés)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
 - [Plataforma de formación de SafeKit, con cuestionarios y certificación gratuita](<https://training.my.evidian.com/>)
 
 ## Páginas relacionadas {#related}

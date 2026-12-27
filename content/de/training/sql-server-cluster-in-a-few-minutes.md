@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-SQL-Server-Cluster in wenigen Minuten"
 canonical: "https://safekit.eviden.com/de/training/sql-server-cluster-in-a-few-minutes/"
-description: "Wie der SafeKit-mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover."
+description: "Wie der SafeKit-Mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover."
 category: "training"
 lang: "de"
 topics: "Video ansehen, Überblick, Was Sie lernen werden, Videokapitel, Material herunterladen, Verwandte Seiten"
@@ -19,7 +19,7 @@ trainingui:
 videos:
   - id: "T_6PsS4f9OQ"
     name: "SafeKit HA: SQL-Cluster in wenigen Minuten"
-    description: "Wie der SafeKit-mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover."
+    description: "Wie der SafeKit-Mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover."
     uploadDate: "2026-02-26T00:00:00+01:00"
     duration: 528
     language: "en"
@@ -35,7 +35,7 @@ videos:
 
 # SafeKit-SQL-Server-Cluster in wenigen Minuten {#sql-server-cluster-in-a-few-minutes}
 
-Wie der SafeKit-mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover.
+Wie der SafeKit-Mirror-Cluster mit Microsoft SQL Server funktioniert: Echtzeit-Replikation und automatisches Failover.
 
 ## Video ansehen {#watch-the-video}
 

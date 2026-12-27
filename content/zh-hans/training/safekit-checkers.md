@@ -72,7 +72,7 @@ Checker 是模块中负责检测故障并决定重启或故障切换的部分。
 
 ## 下载资料 {#download}
 
-- [PowerPoint 幻灯片 (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>)
+- [PowerPoint 幻灯片 (pptx，英文)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>)
 - [SafeKit 培训平台,含测验和免费认证](<https://training.my.evidian.com/>)
 
 ## 相关页面 {#related}

@@ -1,5 +1,5 @@
 ---
-title: "SafeKit-Fehlerbehebung: Logs und Module-Snapshots"
+title: "SafeKit-Fehlerbehebung: Logs und Modul-Snapshots"
 canonical: "https://safekit.eviden.com/de/training/safekit-troubleshooting/"
 description: "So beheben Sie Probleme mit SafeKit durch die Analyse von Logs und deren Meldungen, damit Sie Störungen selbst lösen können."
 category: "training"
@@ -7,7 +7,7 @@ lang: "de"
 topics: "Video ansehen, Überblick, Was Sie lernen werden, Videokapitel, Material herunterladen, Verwandte Seiten"
 hashpart: "watch-the-video, overview, what-you-will-learn, chapters, download, related"
 image: "https://i.ytimg.com/vi/H1mxvpC3mP8/maxresdefault.jpg"
-image_alt: "SafeKit-Fehlerbehebung: Logs und Module-Snapshots"
+image_alt: "SafeKit-Fehlerbehebung: Logs und Modul-Snapshots"
 schemaType: "TechArticle"
 trainingui:
   duration: "Dauer"
@@ -31,21 +31,21 @@ videos:
         start: 58
       - name: "Eine Anwendung ohne SafeKit ausführen"
         start: 528
-      - name: "Module-Snapshots erstellen und diagnostizieren"
+      - name: "Modul-Snapshots erstellen und diagnostizieren"
         start: 602
       - name: "Probleme mit der Webkonsole"
         start: 921
       - name: "Probleme mit der Befehlszeile"
         start: 995
-      - name: "mirror-Probleme"
+      - name: "Mirror-Probleme"
         start: 1054
-      - name: "farm-Probleme"
+      - name: "Farm-Probleme"
         start: 1387
       - name: "Checker-Probleme"
         start: 1621
 ---
 
-# SafeKit-Fehlerbehebung: Logs und Module-Snapshots {#safekit-troubleshooting}
+# SafeKit-Fehlerbehebung: Logs und Modul-Snapshots {#safekit-troubleshooting}
 
 So beheben Sie Probleme mit SafeKit durch die Analyse von Logs und deren Meldungen, damit Sie Störungen selbst lösen können.
 
@@ -55,9 +55,9 @@ So beheben Sie Probleme mit SafeKit durch die Analyse von Logs und deren Meldung
 
 ## Überblick {#overview}
 
-Das Video zeigt, wie Sie die Ursache eines Problems selbst finden, bevor Sie den Support kontaktieren. Es erklärt, wie Sie die Logs analysieren, eine Anwendung ohne SafeKit ausführen sowie Module-Snapshots erstellen und diagnostizieren, und geht dann die typischen Probleme der Webkonsole, der Befehlszeile, der mirror-Module, der farm-Module und der Checker durch.
+Das Video zeigt, wie Sie die Ursache eines Problems selbst finden, bevor Sie den Support kontaktieren. Es erklärt, wie Sie die Logs analysieren, eine Anwendung ohne SafeKit ausführen sowie Modul-Snapshots erstellen und diagnostizieren, und geht dann die typischen Probleme der Webkonsole, der Befehlszeile, der Mirror-Module, der Farm-Module und der Checker durch.
 
-Das Video ist in 9 Kapitel unterteilt: Einführung, Logs selbst analysieren, Eine Anwendung ohne SafeKit ausführen, Module-Snapshots erstellen und diagnostizieren, Probleme mit der Webkonsole, Probleme mit der Befehlszeile, mirror-Probleme, farm-Probleme und Checker-Probleme.
+Das Video ist in 9 Kapitel unterteilt: Einführung, Logs selbst analysieren, Eine Anwendung ohne SafeKit ausführen, Modul-Snapshots erstellen und diagnostizieren, Probleme mit der Webkonsole, Probleme mit der Befehlszeile, Mirror-Probleme, Farm-Probleme und Checker-Probleme.
 
 Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
@@ -65,8 +65,8 @@ Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden.
 
 - Wie Sie die Logs selbst analysieren
 - Wie Sie eine Anwendung ohne SafeKit ausführen
-- Wie Sie Module-Snapshots erstellen und diagnostizieren
-- Wie Sie Probleme mit der Webkonsole, der Befehlszeile, mirror, farm und den Checkern beheben
+- Wie Sie Modul-Snapshots erstellen und diagnostizieren
+- Wie Sie Probleme mit der Webkonsole, der Befehlszeile, Mirror, Farm und den Checkern beheben
 
 ## Videokapitel {#chapters}
 
@@ -76,7 +76,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

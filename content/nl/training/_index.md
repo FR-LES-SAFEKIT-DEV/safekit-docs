@@ -78,13 +78,13 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [SafeKit wordt in veel landen verkocht met Milestone](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=259s>) (0:49)
      * 🎬 [Kies tussen 2 oplossingen: virtuele machine of toepassingscluster](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [Onderscheidende voordelen](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
   2. 🎬 [Concurrentieanalyse](/nl/training/safekit-competitive-analysis/) (13:20) 
      * 🎬 [Inleiding](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [Cluster van virtuele machines](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [Mirror-cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>) (1:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
 
 
 ### Demonstraties {#demonstrations}
@@ -121,25 +121,25 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [Het SafeKit-pakket installeren](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [SafeKit-nodes configureren](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [Upgrade](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
   4. 🎬 [Webconsole](/nl/training/safekit-web-console/) (34:02) 
      * 🎬 [Overzicht](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [Configuratie van het cluster](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [Configuratie van een nieuwe module](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
-       * 🎬 [Overzicht van de moduleconfiguratie](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (02:03)
-       * 🎬 [Moduleconfiguratie bewerken](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (03:44)
-       * 🎬 [Andere configuratiestappen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (02:47)
+       * 🎬 [Overzicht van de moduleconfiguratie](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (2:03)
+       * 🎬 [Moduleconfiguratie bewerken](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (3:44)
+       * 🎬 [Andere configuratiestappen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (2:47)
      * 🎬 [Modulebewaking](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>) (10:40) 
-       * 🎬 [Overzicht van de bewakingsconsole](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (01:59)
-       * 🎬 [Hoe werkt een mirror-module in de console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (02:52)
-       * 🎬 [Hoe werkt een <span class="notranslate farm-term" translate="no">farm</span>module in de console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (01:43)
-       * 🎬 [Tijdlijn van de modulestatus](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (00:55)
-       * 🎬 [Modulelogboeken](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (02:16)
-       * 🎬 [Modulebronnen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (00:52)
+       * 🎬 [Overzicht van de bewakingsconsole](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (1:59)
+       * 🎬 [Hoe werkt een mirror-module in de console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (2:52)
+       * 🎬 [Hoe werkt een <span class="notranslate farm-term" translate="no">farm</span>module in de console?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (1:43)
+       * 🎬 [Tijdlijn van de modulestatus](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (0:55)
+       * 🎬 [Modulelogboeken](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (2:16)
+       * 🎬 [Modulebronnen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (0:52)
      * 🎬 [Support en onderhoud](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>) (1:58)
      * 🎬 [Geavanceerd gebruik](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [De webconsole beveiligen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
   5. 🎬 [Opdrachtregel](/nl/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [Overzicht](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [Het SafeKit-cluster configureren](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
@@ -149,7 +149,7 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
        * 🎬 [Node 2 installeren en configureren vanaf node 1](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>) (1:14)
        * 🎬 [De module op beide nodes starten en stoppen](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>) (2:48)
      * 🎬 [Beheren en bewaken](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>) (3:05)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
 
 
 ### Geavanceerde configuratie {#advanced-configuration}
@@ -163,7 +163,7 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [Hoe werkt realtime bestandsreplicatie?](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>) (3:47)
      * 🎬 [Scripts start_prim / stop_prim](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [Mirror-statusovergangen](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
   7. 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-module](/nl/training/safekit-farm-module/) (16:16) 
      * 🎬 [Overzicht](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [Overzicht van userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
@@ -171,7 +171,7 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [Virtueel IP-adres en regels voor belastingverdeling (&lt;vip&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>) (6:03)
      * 🎬 [Scripts start_both / stop_both](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>) (2:37)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-statusovergangen](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>) (4:21)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
   8. 🎬 [Checkers](/nl/training/safekit-checkers/) (20:34) 
@@ -182,7 +182,7 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [Split-brain-checker bij netwerkisolatie (&lt;splitbrain&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=638s>) (2:16)
      * 🎬 [Checkers &lt;tcp&gt;, &lt;ping&gt;, &lt;module&gt;](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=774s>) (3:44)
      * 🎬 [Overgangen van de modulestatus met checkers](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=998s>) (3:55)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
 
 
 ### Probleemoplossing {#troubleshooting}
@@ -197,7 +197,7 @@ Let op: dit is niet het <a href="https://training.my.evidian.com/mod/page/view.p
      * 🎬 [Mirror-problemen](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1054s>) (5:33)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-problemen](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1387s>) (3:54)
      * 🎬 [Checker-problemen](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1621s>) (4:22)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
+     * ([pptx, Engels](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
 
 
 

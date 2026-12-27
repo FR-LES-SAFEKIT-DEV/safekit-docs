@@ -78,13 +78,13 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [SafeKit comercializado em muitos países diferentes com a Milestone](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=259s>) (0:49)
      * 🎬 [Escolher entre 2 soluções: cluster de máquinas virtuais ou de aplicações](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [Vantagens distintivas](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
   2. 🎬 [Análise competitiva](/pt-pt/training/safekit-competitive-analysis/) (13:20) 
      * 🎬 [Introdução](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [Cluster de máquinas virtuais](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [Cluster mirror](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
      * 🎬 [Cluster <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>) (1:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
 
 
 ### Demonstrações {#demonstrations}
@@ -121,25 +121,25 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [Instalar o pacote SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [Configurar os nós SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [Atualização](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
   4. 🎬 [Consola web](/pt-pt/training/safekit-web-console/) (34:02) 
      * 🎬 [Visão geral](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [Configuração do cluster](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [Configuração de um novo módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
-       * 🎬 [Visão geral da configuração do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (02:03)
-       * 🎬 [Editar a configuração do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (03:44)
-       * 🎬 [Outras etapas de configuração](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (02:47)
+       * 🎬 [Visão geral da configuração do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (2:03)
+       * 🎬 [Editar a configuração do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (3:44)
+       * 🎬 [Outras etapas de configuração](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (2:47)
      * 🎬 [Monitorização dos módulos](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>) (10:40) 
-       * 🎬 [Visão geral da consola de monitorização](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (01:59)
-       * 🎬 [Como funciona um módulo mirror na consola?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (02:52)
-       * 🎬 [Como funciona um módulo <span class="notranslate farm-term" translate="no">farm</span> na consola?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (01:43)
-       * 🎬 [Cronologia dos estados do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (00:55)
-       * 🎬 [Logs do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (02:16)
-       * 🎬 [Recursos do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (00:52)
+       * 🎬 [Visão geral da consola de monitorização](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (1:59)
+       * 🎬 [Como funciona um módulo mirror na consola?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (2:52)
+       * 🎬 [Como funciona um módulo <span class="notranslate farm-term" translate="no">farm</span> na consola?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (1:43)
+       * 🎬 [Cronologia dos estados do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (0:55)
+       * 🎬 [Logs do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (2:16)
+       * 🎬 [Recursos do módulo](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (0:52)
      * 🎬 [Suporte e manutenção](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>) (1:58)
      * 🎬 [Utilização avançada](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [Proteção da consola web](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
   5. 🎬 [Linha de comandos](/pt-pt/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [Visão geral](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [Configurar o cluster SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
@@ -149,7 +149,7 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
        * 🎬 [Instalar e configurar o nó 2 a partir do nó 1](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>) (1:14)
        * 🎬 [Iniciar e parar o módulo em ambos os nós](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>) (2:48)
      * 🎬 [Controlar e monitorizar](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>) (3:05)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
 
 
 ### Configuração avançada {#advanced-configuration}
@@ -163,7 +163,7 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [Como funciona a replicação de ficheiros em tempo real?](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>) (3:47)
      * 🎬 [Scripts start_prim / stop_prim](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [Transições de estado do mirror](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
   7. 🎬 [Módulo <span class="notranslate farm-term" translate="no">Farm</span>](/pt-pt/training/safekit-farm-module/) (16:16) 
      * 🎬 [Visão geral](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [Visão geral do userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
@@ -171,7 +171,7 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [Endereço IP virtual e regras de balanceamento de carga (&lt;vip&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>) (6:03)
      * 🎬 [Scripts start_both / stop_both](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>) (2:37)
      * 🎬 [Transições de estado da <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>) (4:21)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
   8. 🎬 [Checkers](/pt-pt/training/safekit-checkers/) (20:34) 
@@ -182,7 +182,7 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [Checker split brain em caso de isolamento da rede (&lt;splitbrain&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=638s>) (2:16)
      * 🎬 [Checkers &lt;tcp&gt;, &lt;ping&gt;, &lt;module&gt;](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=774s>) (3:44)
      * 🎬 [Transições de estado do módulo com checkers](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=998s>) (3:55)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
 
 
 ### Resolução de problemas {#troubleshooting}
@@ -197,7 +197,7 @@ Note que esta não é a própria <a href="https://training.my.evidian.com/mod/pa
      * 🎬 [Problemas do mirror](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1054s>) (5:33)
      * 🎬 [Problemas da <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1387s>) (3:54)
      * 🎬 [Problemas dos checkers](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1621s>) (4:22)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
+     * ([pptx, em inglês](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
 
 
 

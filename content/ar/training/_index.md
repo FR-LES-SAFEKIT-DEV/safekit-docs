@@ -78,13 +78,13 @@ schemaType: "CollectionPage"
      * 🎬 [SafeKit يُباع في بلدان عديدة مع Milestone](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=259s>) (0:49)
      * 🎬 [الاختيار بين حلّين: مجموعة آلات افتراضية أو مجموعة تطبيقات](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [المزايا المميزة](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
   2. 🎬 [التحليل التنافسي](/ar/training/safekit-competitive-analysis/) (13:20) 
      * 🎬 [مقدمة](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [مجموعة من الآلات الافتراضية](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [مجموعة mirror](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
      * 🎬 [مجموعة <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>) (1:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
 
 
 ### العروض التوضيحية {#demonstrations}
@@ -121,25 +121,25 @@ schemaType: "CollectionPage"
      * 🎬 [تثبيت حزمة SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [إعداد عقد SafeKit](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [الترقية](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
   4. 🎬 [وحدة التحكم عبر الويب](/ar/training/safekit-web-console/) (34:02) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [إعداد المجموعة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [إعداد وحدة جديدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
-       * 🎬 [نظرة عامة على إعداد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (02:03)
-       * 🎬 [تعديل إعداد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (03:44)
-       * 🎬 [خطوات الإعداد الأخرى](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (02:47)
+       * 🎬 [نظرة عامة على إعداد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (2:03)
+       * 🎬 [تعديل إعداد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (3:44)
+       * 🎬 [خطوات الإعداد الأخرى](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (2:47)
      * 🎬 [مراقبة الوحدات](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>) (10:40) 
-       * 🎬 [نظرة عامة على وحدة التحكم الخاصة بالمراقبة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (01:59)
-       * 🎬 [كيف تعمل وحدة mirror في وحدة التحكم؟](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (02:52)
-       * 🎬 [كيف تعمل وحدة <span class="notranslate farm-term" translate="no">farm</span> في وحدة التحكم؟](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (01:43)
-       * 🎬 [الجدول الزمني لحالات الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (00:55)
-       * 🎬 [سجلات الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (02:16)
-       * 🎬 [موارد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (00:52)
+       * 🎬 [نظرة عامة على وحدة التحكم الخاصة بالمراقبة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (1:59)
+       * 🎬 [كيف تعمل وحدة mirror في وحدة التحكم؟](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (2:52)
+       * 🎬 [كيف تعمل وحدة <span class="notranslate farm-term" translate="no">farm</span> في وحدة التحكم؟](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (1:43)
+       * 🎬 [الجدول الزمني لحالات الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (0:55)
+       * 🎬 [سجلات الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (2:16)
+       * 🎬 [موارد الوحدة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (0:52)
      * 🎬 [الدعم والصيانة](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>) (1:58)
      * 🎬 [الاستخدام المتقدم](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [تأمين وحدة التحكم عبر الويب](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
   5. 🎬 [سطر الأوامر](/ar/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [إعداد مجموعة SafeKit](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
@@ -149,7 +149,7 @@ schemaType: "CollectionPage"
        * 🎬 [تثبيت العقدة 2 وإعدادها انطلاقًا من العقدة 1](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>) (1:14)
        * 🎬 [تشغيل الوحدة وإيقافها على العقدتين](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>) (2:48)
      * 🎬 [التحكم والمراقبة](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>) (3:05)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
 
 
 ### الإعداد المتقدم {#advanced-configuration}
@@ -163,7 +163,7 @@ schemaType: "CollectionPage"
      * 🎬 [كيف يعمل النسخ المتماثل للملفات في الوقت الفعلي؟](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>) (3:47)
      * 🎬 [سكربتات start_prim / stop_prim](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [انتقالات حالة mirror](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
   7. 🎬 [وحدة <span class="notranslate farm-term" translate="no">Farm</span>](/ar/training/safekit-farm-module/) (16:16) 
      * 🎬 [نظرة عامة](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [نظرة عامة على userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
@@ -171,7 +171,7 @@ schemaType: "CollectionPage"
      * 🎬 [عنوان IP الافتراضي وقواعد موازنة الحمل (&lt;vip&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>) (6:03)
      * 🎬 [سكربتات start_both / stop_both](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>) (2:37)
      * 🎬 [انتقالات حالة <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>) (4:21)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
   8. 🎬 [المدقّقات](/ar/training/safekit-checkers/) (20:34) 
@@ -182,7 +182,7 @@ schemaType: "CollectionPage"
      * 🎬 [مدقّق split brain في حالة عزل الشبكة (&lt;splitbrain&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=638s>) (2:16)
      * 🎬 [المدقّقات &lt;tcp&gt; و&lt;ping&gt; و&lt;module&gt;](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=774s>) (3:44)
      * 🎬 [انتقالات حالة الوحدة مع المدقّقات](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=998s>) (3:55)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
 
 
 ### استكشاف الأعطال وإصلاحها {#troubleshooting}
@@ -197,7 +197,7 @@ schemaType: "CollectionPage"
      * 🎬 [مشكلات mirror](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1054s>) (5:33)
      * 🎬 [مشكلات <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1387s>) (3:54)
      * 🎬 [مشكلات المدقّقات](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1621s>) (4:22)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
+     * ([pptx، بالإنجليزية](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
 
 
 

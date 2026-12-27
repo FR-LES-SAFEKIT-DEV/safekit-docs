@@ -70,7 +70,7 @@ SafeKitをまだご存じない方は、まずこの動画から始めるのが�
 
 ## 資料のダウンロード {#download}
 
-- [PowerPointスライド (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>)
+- [PowerPointスライド (pptx、英語)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>)
 - [クイズと無料認定試験を備えたSafeKitトレーニングプラットフォーム](<https://training.my.evidian.com/>)
 
 ## 関連ページ {#related}

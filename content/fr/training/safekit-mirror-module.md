@@ -74,7 +74,7 @@ Cliquez sur un chapitre pour ouvrir la vidéo à ce moment précis sur YouTube.
 
 ## Télécharger le support {#download}
 
-- [Diapositives PowerPoint (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
+- [Diapositives PowerPoint (pptx, en anglais)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
 - [Plateforme de formation SafeKit, avec quiz et certification gratuite](<https://training.my.evidian.com/>)
 
 ## Pages associées {#related}

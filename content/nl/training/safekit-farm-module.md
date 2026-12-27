@@ -70,7 +70,7 @@ Klik op een hoofdstuk om de video op dit punt te openen op YouTube.
 
 ## Download het materiaal {#download}
 
-- [PowerPoint-slides (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
+- [PowerPoint-slides (pptx, Engels)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
 - [SafeKit-trainingsplatform, met quizzen en gratis certificering](<https://training.my.evidian.com/>)
 
 ## Gerelateerde pagina's {#related}

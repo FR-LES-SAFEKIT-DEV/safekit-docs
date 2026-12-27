@@ -74,7 +74,7 @@ SafeKit mirrorモジュールを詳しく解説：再起動スクリプト、use
 
 ## 資料のダウンロード {#download}
 
-- [PowerPointスライド (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
+- [PowerPointスライド (pptx、英語)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
 - [クイズと無料認定試験を備えたSafeKitトレーニングプラットフォーム](<https://training.my.evidian.com/>)
 
 ## 関連ページ {#related}

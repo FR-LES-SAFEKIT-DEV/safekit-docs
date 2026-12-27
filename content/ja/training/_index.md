@@ -78,13 +78,13 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [Milestone とともに世界各国で販売されている SafeKit](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=259s>)（0:49）
      * 🎬 [2 つのソリューションの選択：仮想マシンクラスターかアプリケーションクラスターか](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>)（2:29）
      * 🎬 [際立った強み](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>)（2:06）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
   2. 🎬 [競合比較](/ja/training/safekit-competitive-analysis/)（13:20）
      * 🎬 [はじめに](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>)（4:10）
      * 🎬 [仮想マシンのクラスター](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>)（1:20）
      * 🎬 [mirror クラスター](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>)（6:04）
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> クラスター](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>)（1:46）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
 
 
 ### デモンストレーション {#demonstrations}
@@ -121,25 +121,25 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [SafeKit パッケージのインストール](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>)（2:20）
      * 🎬 [SafeKit ノードの設定](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>)（4:44）
      * 🎬 [アップグレード](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>)（3:39）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
   4. 🎬 [Web コンソール](/ja/training/safekit-web-console/)（34:02）
      * 🎬 [概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>)（1:40）
      * 🎬 [クラスターの設定](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>)（3:10）
      * 🎬 [新しいモジュールの設定](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>)（8:38）
-       * 🎬 [モジュール設定の概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>)（02:03）
-       * 🎬 [モジュール設定の編集](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>)（03:44）
-       * 🎬 [その他の設定手順](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>)（02:47）
+       * 🎬 [モジュール設定の概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>)（2:03）
+       * 🎬 [モジュール設定の編集](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>)（3:44）
+       * 🎬 [その他の設定手順](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>)（2:47）
      * 🎬 [モジュールの監視](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>)（10:40）
-       * 🎬 [監視コンソールの概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>)（01:59）
-       * 🎬 [コンソールでの mirror モジュールの動作](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>)（02:52）
-       * 🎬 [コンソールでの <span class="notranslate farm-term" translate="no">farm</span> モジュールの動作](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>)（01:43）
-       * 🎬 [モジュールの状態タイムライン](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>)（00:55）
-       * 🎬 [モジュールのログ](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>)（02:16）
-       * 🎬 [モジュールのリソース](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>)（00:52）
+       * 🎬 [監視コンソールの概要](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>)（1:59）
+       * 🎬 [コンソールでの mirror モジュールの動作](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>)（2:52）
+       * 🎬 [コンソールでの <span class="notranslate farm-term" translate="no">farm</span> モジュールの動作](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>)（1:43）
+       * 🎬 [モジュールの状態タイムライン](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>)（0:55）
+       * 🎬 [モジュールのログ](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>)（2:16）
+       * 🎬 [モジュールのリソース](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>)（0:52）
      * 🎬 [サポートとメンテナンス](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>)（1:58）
      * 🎬 [高度な使い方](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>)（3:41）
      * 🎬 [Web コンソールのセキュリティ保護](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>)（4:15）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
   5. 🎬 [コマンドライン](/ja/training/safekit-command-line-interface/)（15:52）
      * 🎬 [概要](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>)（1:14）
      * 🎬 [SafeKit クラスターの設定](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>)（3:17）
@@ -149,7 +149,7 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
        * 🎬 [ノード 1 からのノード 2 のインストールと設定](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>)（1:14）
        * 🎬 [両ノードでのモジュールの起動と停止](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>)（2:48）
      * 🎬 [制御と監視](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>)（3:05）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
 
 
 ### 高度な設定 {#advanced-configuration}
@@ -163,7 +163,7 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [リアルタイムファイルレプリケーションの仕組み](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>)（3:47）
      * 🎬 [start_prim / stop_prim スクリプト](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>)（3:01）
      * 🎬 [mirror の状態遷移](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>)（7:46）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
   7. 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> モジュール](/ja/training/safekit-farm-module/)（16:16）
      * 🎬 [概要](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>)（2:05）
      * 🎬 [userconfig.xml の概要](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>)（0:36）
@@ -171,7 +171,7 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [仮想 IP アドレスとロードバランシングルール（&lt;vip&gt;）](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>)（6:03）
      * 🎬 [start_both / stop_both スクリプト](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>)（2:37）
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> の状態遷移](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>)（4:21）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
   8. 🎬 [チェッカー](/ja/training/safekit-checkers/)（20:34）
@@ -182,7 +182,7 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [ネットワーク分断時の split brain チェッカー（&lt;splitbrain&gt;）](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=638s>)（2:16）
      * 🎬 [&lt;tcp&gt;、&lt;ping&gt;、&lt;module&gt; チェッカー](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=774s>)（3:44）
      * 🎬 [チェッカーによるモジュールの状態遷移](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=998s>)（3:55）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
 
 
 ### トラブルシューティング {#troubleshooting}
@@ -197,7 +197,7 @@ SafeKit オンライントレーニングは、高可用性とアプリケーシ
      * 🎬 [mirror の問題](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1054s>)（5:33）
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span> の問題](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1387s>)（3:54）
      * 🎬 [チェッカーの問題](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1621s>)（4:22）
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
+     * ([pptx、英語](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
 
 
 

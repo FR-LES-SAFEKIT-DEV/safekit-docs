@@ -70,7 +70,7 @@ Clique num capítulo para abrir o vídeo neste ponto no YouTube.
 
 ## Descarregar o material {#download}
 
-- [Diapositivos PowerPoint (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
+- [Diapositivos PowerPoint (pptx, em inglês)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>)
 - [Plataforma de formação SafeKit, com questionários e certificação gratuita](<https://training.my.evidian.com/>)
 
 ## Páginas relacionadas {#related}

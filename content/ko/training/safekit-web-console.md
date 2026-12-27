@@ -72,7 +72,7 @@ SafeKit을 일상적으로 사용할 때 참고하는 기본 동영상입니다.
 
 ## 자료 다운로드 {#download}
 
-- [PowerPoint 슬라이드 (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>)
+- [PowerPoint 슬라이드 (pptx, 영어)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>)
 - [퀴즈와 무료 인증을 제공하는 SafeKit 교육 플랫폼](<https://training.my.evidian.com/>)
 
 ## 관련 페이지 {#related}

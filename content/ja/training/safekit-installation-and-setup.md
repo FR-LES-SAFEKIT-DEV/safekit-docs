@@ -72,7 +72,7 @@ SafeKitは2台のノードにインストールします。ノードには、Win
 
 ## 資料のダウンロード {#download}
 
-- [PowerPointスライド (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
+- [PowerPointスライド (pptx、英語)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
 - [クイズと無料認定試験を備えたSafeKitトレーニングプラットフォーム](<https://training.my.evidian.com/>)
 
 ## 関連ページ {#related}

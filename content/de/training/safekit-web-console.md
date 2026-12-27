@@ -51,7 +51,7 @@ Die SafeKit-Webkonsole: Cluster-Konfiguration, Modulkonfiguration und -überwach
 
 ## Überblick {#overview}
 
-Das Video ist die Referenz für die tägliche Arbeit mit SafeKit. Es behandelt die Konfiguration des Clusters und eines neuen Moduls, die Überwachung von mirror- und farm-Modulen in der Konsole, die Zeitleiste der Modulzustände, die Logs und die Ressourcen sowie anschließend Support und Wartung, die erweiterte Nutzung und die Sicherheit der Webkonsole.
+Das Video ist die Referenz für die tägliche Arbeit mit SafeKit. Es behandelt die Konfiguration des Clusters und eines neuen Moduls, die Überwachung von Mirror- und Farm-Modulen in der Konsole, die Zeitleiste der Modulzustände, die Logs und die Ressourcen sowie anschließend Support und Wartung, die erweiterte Nutzung und die Sicherheit der Webkonsole.
 
 Das Video ist in 7 Kapitel unterteilt: Überblick, Konfiguration des Clusters, Konfiguration eines neuen Moduls, Modulüberwachung, Support und Wartung, Erweiterte Nutzung und Webkonsole absichern.
 
@@ -60,7 +60,7 @@ Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden.
 ## Was Sie lernen werden {#what-you-will-learn}
 
 - Wie Sie den Cluster und ein neues Modul konfigurieren
-- Wie Sie mirror- und farm-Module überwachen
+- Wie Sie Mirror- und Farm-Module überwachen
 - Wie Sie Modulzustände, Logs und Ressourcen lesen
 - Wie Sie die Webkonsole absichern
 
@@ -72,7 +72,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

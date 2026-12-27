@@ -66,7 +66,7 @@ SafeKit 명령줄 인터페이스: 클러스터 구성, 모듈 구성, 모듈 �
 
 ## 자료 다운로드 {#download}
 
-- [PowerPoint 슬라이드 (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>)
+- [PowerPoint 슬라이드 (pptx, 영어)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>)
 - [퀴즈와 무료 인증을 제공하는 SafeKit 교육 플랫폼](<https://training.my.evidian.com/>)
 
 ## 관련 페이지 {#related}

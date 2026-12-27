@@ -76,7 +76,7 @@ videos:
 
 ## تنزيل المواد {#download}
 
-- [شرائح PowerPoint (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>)
+- [شرائح PowerPoint (pptx، بالإنجليزية)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>)
 - [منصة التدريب SafeKit، مع اختبارات وشهادة مجانية](<https://training.my.evidian.com/>)
 
 ## صفحات ذات صلة {#related}

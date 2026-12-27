@@ -72,7 +72,7 @@ SafeKit 安装在两个节点上,节点可以是运行 Windows 或 Linux 的虚�
 
 ## 下载资料 {#download}
 
-- [PowerPoint 幻灯片 (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
+- [PowerPoint 幻灯片 (pptx，英文)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>)
 - [SafeKit 培训平台,含测验和免费认证](<https://training.my.evidian.com/>)
 
 ## 相关页面 {#related}

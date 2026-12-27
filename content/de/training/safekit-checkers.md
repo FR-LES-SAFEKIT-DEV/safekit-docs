@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-Checker: Fehlererkennung und Neustart"
 canonical: "https://safekit.eviden.com/de/training/safekit-checkers/"
-description: "Die SafeKit-Checker, die sowohl für mirror- als auch für farm-Module gelten, einschließlich der Restart-Checker."
+description: "Die SafeKit-Checker, die sowohl für Mirror- als auch für Farm-Module gelten, einschließlich der Restart-Checker."
 category: "training"
 lang: "de"
 topics: "Video ansehen, Überblick, Was Sie lernen werden, Videokapitel, Material herunterladen, Verwandte Seiten"
@@ -19,7 +19,7 @@ trainingui:
 videos:
   - id: "Ru-YyPmIQa0"
     name: "SafeKit-Checker"
-    description: "Die SafeKit-Checker, die sowohl für mirror- als auch für farm-Module gelten, einschließlich der Restart-Checker."
+    description: "Die SafeKit-Checker, die sowohl für Mirror- als auch für Farm-Module gelten, einschließlich der Restart-Checker."
     uploadDate: "2026-03-01T00:00:00+01:00"
     duration: 1234
     language: "en"
@@ -43,7 +43,7 @@ videos:
 
 # SafeKit-Checker: Fehlererkennung und Neustart {#safekit-checkers}
 
-Die SafeKit-Checker, die sowohl für mirror- als auch für farm-Module gelten, einschließlich der Restart-Checker.
+Die SafeKit-Checker, die sowohl für Mirror- als auch für Farm-Module gelten, einschließlich der Restart-Checker.
 
 ## Video ansehen {#watch-the-video}
 
@@ -72,7 +72,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

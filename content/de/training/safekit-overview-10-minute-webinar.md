@@ -70,7 +70,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

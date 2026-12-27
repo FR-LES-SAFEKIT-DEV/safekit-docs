@@ -1,13 +1,13 @@
 ---
-title: "SafeKit-mirror-Modul: userconfig.xml und Skripte"
+title: "SafeKit-Mirror-Modul: userconfig.xml und Skripte"
 canonical: "https://safekit.eviden.com/de/training/safekit-mirror-module/"
-description: "Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb."
+description: "Das SafeKit-Mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb."
 category: "training"
 lang: "de"
 topics: "Video ansehen, Überblick, Was Sie lernen werden, Videokapitel, Material herunterladen, Verwandte Seiten"
 hashpart: "watch-the-video, overview, what-you-will-learn, chapters, download, related"
 image: "https://i.ytimg.com/vi/SmWwVUYsx9Q/maxresdefault.jpg"
-image_alt: "SafeKit-mirror-Modul: userconfig.xml und Skripte"
+image_alt: "SafeKit-Mirror-Modul: userconfig.xml und Skripte"
 schemaType: "TechArticle"
 trainingui:
   duration: "Dauer"
@@ -18,8 +18,8 @@ trainingui:
   part_of_link: "Dieses Video ist Teil der kostenlosen SafeKit-Online-Schulung und -Zertifizierung"
 videos:
   - id: "SmWwVUYsx9Q"
-    name: "SafeKit-mirror-Modul"
-    description: "Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb."
+    name: "SafeKit-Mirror-Modul"
+    description: "Das SafeKit-Mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb."
     uploadDate: "2026-03-01T00:00:00+01:00"
     duration: 1614
     language: "en"
@@ -39,13 +39,13 @@ videos:
         start: 738
       - name: "Skripte start_prim / stop_prim"
         start: 965
-      - name: "Zustandsübergänge des mirror"
+      - name: "Zustandsübergänge des Mirror"
         start: 1146
 ---
 
-# SafeKit-mirror-Modul: userconfig.xml und Skripte {#safekit-mirror-module}
+# SafeKit-Mirror-Modul: userconfig.xml und Skripte {#safekit-mirror-module}
 
-Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb.
+Das SafeKit-Mirror-Modul im Detail: Neustartskripte, interne Parameter in userconfig.xml und Betrieb.
 
 ## Video ansehen {#watch-the-video}
 
@@ -53,18 +53,18 @@ Das SafeKit-mirror-Modul im Detail: Neustartskripte, interne Parameter in userco
 
 ## Überblick {#overview}
 
-Dies ist ein vertiefender Einblick für alle, die eigene Module konfigurieren. Das Video führt durch die Datei userconfig.xml eines mirror-Moduls: die Heartbeats, die virtuelle IP-Adresse, die Echtzeit-Dateireplikation und ihre Funktionsweise, dann die Neustartskripte start_prim und stop_prim sowie die Zustandsübergänge des mirror. Grundkenntnisse der Webkonsole werden empfohlen.
+Dies ist ein vertiefender Einblick für alle, die eigene Module konfigurieren. Das Video führt durch die Datei userconfig.xml eines Mirror-Moduls: die Heartbeats, die virtuelle IP-Adresse, die Echtzeit-Dateireplikation und ihre Funktionsweise, dann die Neustartskripte start_prim und stop_prim sowie die Zustandsübergänge des Mirror. Grundkenntnisse der Webkonsole werden empfohlen.
 
-Das Video ist in 8 Kapitel unterteilt: Überblick, Überblick über userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Virtuelle IP-Adresse (&lt;vip&gt;), Echtzeit-Dateireplikation (&lt;rfs&gt;), Wie funktioniert die Echtzeit-Dateireplikation?, Skripte start_prim / stop_prim und Zustandsübergänge des mirror.
+Das Video ist in 8 Kapitel unterteilt: Überblick, Überblick über userconfig.xml, Heartbeats (&lt;hearbeat&gt;), Virtuelle IP-Adresse (&lt;vip&gt;), Echtzeit-Dateireplikation (&lt;rfs&gt;), Wie funktioniert die Echtzeit-Dateireplikation?, Skripte start_prim / stop_prim und Zustandsübergänge des Mirror.
 
 Die im Video verwendeten PowerPoint-Folien können unten heruntergeladen werden. Weiterführende Informationen finden Sie auf den verwandten Seiten am Ende dieser Seite, oder machen Sie die kostenlosen Quizfragen auf der SafeKit-Schulungsplattform.
 
 ## Was Sie lernen werden {#what-you-will-learn}
 
-- Die Struktur von userconfig.xml für ein mirror-Modul
+- Die Struktur von userconfig.xml für ein Mirror-Modul
 - Wie Heartbeats, die virtuelle IP-Adresse und die Echtzeit-Dateireplikation konfiguriert werden
 - Wie die Skripte start_prim und stop_prim funktionieren
-- Die Zustandsübergänge des mirror
+- Die Zustandsübergänge des Mirror
 
 ## Videokapitel {#chapters}
 
@@ -74,7 +74,7 @@ Klicken Sie auf ein Kapitel, um das Video an dieser Stelle auf YouTube zu öffne
 
 ## Material herunterladen {#download}
 
-- [PowerPoint-Folien (pptx)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
+- [PowerPoint-Folien (pptx, Englisch)](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>)
 - [SafeKit-Schulungsplattform mit Quizfragen und kostenloser Zertifizierung](<https://training.my.evidian.com/>)
 
 ## Verwandte Seiten {#related}

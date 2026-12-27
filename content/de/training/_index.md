@@ -78,13 +78,13 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [SafeKit wird in vielen Ländern mit Milestone vertrieben](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=259s>) (0:49)
      * 🎬 [Die Wahl zwischen 2 Lösungen: virtuelle Maschine oder Anwendungscluster](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=308s>) (2:29)
      * 🎬 [Besondere Vorteile](<https://www.youtube.com/watch?v=bMRyNq3egLQ&t=457s>) (2:06)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/1-overview-en.pptx>))
   2. 🎬 [Wettbewerbsanalyse](/de/training/safekit-competitive-analysis/) (13:20) 
      * 🎬 [Einführung](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=0s>) (4:10)
      * 🎬 [Cluster virtueller Maschinen](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=250s>) (1:20)
      * 🎬 [Mirror-Cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=330s>) (6:04)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-Cluster](<https://www.youtube.com/watch?v=DKra6YVLGZk&t=694s>) (1:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/2-competition-en.pptx>))
 
 
 ### Demonstrationen {#demonstrations}
@@ -121,25 +121,25 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [SafeKit-Paket installieren](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=223s>) (2:20)
      * 🎬 [SafeKit-Knoten konfigurieren](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=363s>) (4:44)
      * 🎬 [Upgrade](<https://www.youtube.com/watch?v=iP8sd28GBnM&t=647s>) (3:39)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/3-install-setup-en.pptx>))
   4. 🎬 [Webkonsole](/de/training/safekit-web-console/) (34:02) 
      * 🎬 [Überblick](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=0s>) (1:40)
      * 🎬 [Konfiguration des Clusters](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=100s>) (3:10)
      * 🎬 [Konfiguration eines neuen Moduls](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=290s>) (8:38) 
-       * 🎬 [Übersicht der Modulkonfiguration](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (02:03)
-       * 🎬 [Modulkonfiguration bearbeiten](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (03:44)
-       * 🎬 [Weitere Konfigurationsschritte](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (02:47)
+       * 🎬 [Übersicht der Modulkonfiguration](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=294s>) (2:03)
+       * 🎬 [Modulkonfiguration bearbeiten](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=417s>) (3:44)
+       * 🎬 [Weitere Konfigurationsschritte](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=641s>) (2:47)
      * 🎬 [Modulüberwachung](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=808s>) (10:40) 
-       * 🎬 [Übersicht der Überwachungskonsole](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (01:59)
-       * 🎬 [Wie funktioniert ein Mirror-Modul in der Konsole?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (02:52)
-       * 🎬 [Wie funktioniert ein <span class="notranslate farm-term" translate="no">Farm</span>-Modul in der Konsole?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (01:43)
-       * 🎬 [Zeitleiste der Modulzustände](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (00:55)
-       * 🎬 [Modulprotokolle](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (02:16)
-       * 🎬 [Modulressourcen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (00:52)
+       * 🎬 [Übersicht der Überwachungskonsole](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=811s>) (1:59)
+       * 🎬 [Wie funktioniert ein Mirror-Modul in der Konsole?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=930s>) (2:52)
+       * 🎬 [Wie funktioniert ein <span class="notranslate farm-term" translate="no">Farm</span>-Modul in der Konsole?](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1102s>) (1:43)
+       * 🎬 [Zeitleiste der Modulzustände](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1205s>) (0:55)
+       * 🎬 [Modulprotokolle](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1260s>) (2:16)
+       * 🎬 [Modulressourcen](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1396s>) (0:52)
      * 🎬 [Support und Wartung](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1448s>) (1:58)
      * 🎬 [Erweiterte Nutzung](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1566s>) (3:41)
      * 🎬 [Webkonsole absichern](<https://www.youtube.com/watch?v=UPZK61eE5uA&t=1787s>) (4:15)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/4-web-console-en.pptx>))
   5. 🎬 [Befehlszeile](/de/training/safekit-command-line-interface/) (15:52) 
      * 🎬 [Überblick](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=0s>) (1:14)
      * 🎬 [SafeKit-Cluster konfigurieren](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=74s>) (3:17)
@@ -149,7 +149,7 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
        * 🎬 [Knoten 2 von Knoten 1 aus installieren und konfigurieren](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=524s>) (1:14)
        * 🎬 [Modul auf beiden Knoten starten und stoppen](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=599s>) (2:48)
      * 🎬 [Steuern und überwachen](<https://www.youtube.com/watch?v=QWMCdI2PF0s&t=767s>) (3:05)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/5-command-line-en.pptx>))
 
 
 ### Erweiterte Konfiguration {#advanced-configuration}
@@ -163,7 +163,7 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [Wie funktioniert die Echtzeit-Dateireplikation?](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=738s>) (3:47)
      * 🎬 [Skripte start_prim / stop_prim](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=965s>) (3:01)
      * 🎬 [Zustandsübergänge des Mirror](<https://www.youtube.com/watch?v=SmWwVUYsx9Q&t=1146s>) (7:46)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/6-mirror-module-en.pptx>))
   7. 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-Modul](/de/training/safekit-farm-module/) (16:16) 
      * 🎬 [Überblick](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=0s>) (2:05)
      * 🎬 [Überblick über userconfig.xml](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=125s>) (0:36)
@@ -171,7 +171,7 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [Virtuelle IP-Adresse und Lastverteilungsregeln (&lt;vip&gt;)](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=195s>) (6:03)
      * 🎬 [Skripte start_both / stop_both](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=558s>) (2:37)
      * 🎬 [Zustandsübergänge der <span class="notranslate farm-term" translate="no">Farm</span>](<https://www.youtube.com/watch?v=tFYXIa_KRHc&t=715s>) (4:21)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/7-farm-module-en.pptx>))
 
 
   8. 🎬 [Checker](/de/training/safekit-checkers/) (20:34) 
@@ -182,7 +182,7 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [Split-Brain-Checker bei Netzwerkisolation (&lt;splitbrain&gt;)](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=638s>) (2:16)
      * 🎬 [Checker &lt;tcp&gt;, &lt;ping&gt;, &lt;module&gt;](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=774s>) (3:44)
      * 🎬 [Zustandsübergänge des Moduls mit Checkern](<https://www.youtube.com/watch?v=Ru-YyPmIQa0&t=998s>) (3:55)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/8-checkers-en.pptx>))
 
 
 ### Fehlerbehebung {#troubleshooting}
@@ -191,13 +191,13 @@ Bitte beachten Sie, dass es sich hierbei nicht um die <a href="https://training.
      * 🎬 [Einführung](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=0s>) (0:58)
      * 🎬 [Logs selbst analysieren](<https://www.youtube.com/watch?v=H1mxvpC3mP8?si=Gsk5Yh5uZSXVAggP&autoplay=1&cc_lang_pref=en&cc_load_policy=58&start=58&end=528>) (7:50)
      * 🎬 [Eine Anwendung ohne SafeKit ausführen](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=528s>) (1:14)
-     * 🎬 [Module-Snapshots erstellen und diagnostizieren](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=602s>) (5:19)
+     * 🎬 [Modul-Snapshots erstellen und diagnostizieren](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=602s>) (5:19)
      * 🎬 [Probleme mit der Webkonsole](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=921s>) (1:14)
      * 🎬 [Probleme mit der Befehlszeile](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=995s>) (0:59)
      * 🎬 [Mirror-Probleme](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1054s>) (5:33)
      * 🎬 [<span class="notranslate farm-term" translate="no">Farm</span>-Probleme](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1387s>) (3:54)
      * 🎬 [Checker-Probleme](<https://www.youtube.com/watch?v=H1mxvpC3mP8&t=1621s>) (4:22)
-     * ([pptx](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
+     * ([pptx, Englisch](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-training/releases/download/v1.0/9-troubleshooting-en.pptx>))
 
 
 
