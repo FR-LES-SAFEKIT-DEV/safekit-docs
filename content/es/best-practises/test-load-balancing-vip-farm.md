@@ -1,7 +1,7 @@
 ---
 title: "Probar la dirección IP virtual de un clúster farm SafeKit"
 canonical: "https://safekit.eviden.com/es/best-practises/test-load-balancing-vip-farm/"
-description: "Cómo probar la IP virtual de equilibrio de carga de un clúster farm SafeKit: distribución del tráfico, conmutación por error, redireccionamiento GARP y comprobaciones de red."
+description: "Cómo probar la IP virtual de balanceo de carga de un clúster farm SafeKit: reparto del tráfico, conmutación por error, redirección GARP y comprobaciones de red."
 category: "best-practises"
 lang: "es"
 topics: "1. Principios clave, 2. Requisito previo: el mosaico de SafeKit, 3. Prueba 1 – Distribución de las conexiones, 4. Prueba 2 – Cambio de servidor de envío, 5. Prueba 3: Comprobación del redireccionamiento GARP con arp -a, 6. Prueba 4: Comprobación de extremo a extremo con Wireshark (Windows) o tcpdump (Linux), 7. Desde qué estaciones de trabajo realizar las pruebas, 8. Resumen de los resultados esperados, 9. Solución de problemas, Demostración de la solución farm de SafeKit"

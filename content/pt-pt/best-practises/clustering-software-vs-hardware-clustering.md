@@ -1,7 +1,7 @@
 ---
 title: "Clustering de software vs. clustering de hardware"
 canonical: "https://safekit.eviden.com/pt-pt/best-practises/clustering-software-vs-hardware-clustering/"
-description: "Clustering de software vs clustering de hardware: porque o SafeKit oferece alta disponibilidade em servidores padrão sem SAN, sem appliance de balanceamento nem perito HA."
+description: "Clustering de software vs clustering de hardware: porque o SafeKit oferece alta disponibilidade em servidores padrão, sem SAN nem appliance de balanceamento de carga."
 category: "best-practises"
 lang: "pt-pt"
 topics: "Qual é a diferença entre o clustering de software e o clustering de hardware?, Clustering de software vs. clustering de hardware: Vantagens e Desvantagens"

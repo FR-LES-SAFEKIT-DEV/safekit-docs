@@ -1,7 +1,7 @@
 ---
 title: "Alta disponibilidad para control de tráfico aéreo"
 canonical: "https://safekit.eviden.com/es/use-cases/high-availability-air-traffic-control-system/"
-description: "Alta disponibilidad en control de tráfico aéreo: ADB SafeGate usa SafeKit en aeropuertos de todo el mundo para replicación en tiempo real y conmutación automática en Windows."
+description: "Alta disponibilidad en control de tráfico aéreo: ADB SafeGate usa SafeKit en aeropuertos de todo el mundo para replicación en tiempo real y failover."
 category: "use-cases"
 lang: "es"
 topics: "Sistemas de control del tráfico aéreo, ¿Por qué es fundamental el control del tráfico aéreo?, Cómo protege SafeKit el control del tráfico aéreo, Implementación en el mundo real en ADB SafeGate"

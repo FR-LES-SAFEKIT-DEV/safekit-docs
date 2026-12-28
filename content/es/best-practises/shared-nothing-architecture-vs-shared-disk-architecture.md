@@ -1,7 +1,7 @@
 ---
 title: "Sin recursos compartidos vs. disco compartido"
 canonical: "https://safekit.eviden.com/es/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Arquitectura sin recursos compartidos frente a arquitectura de disco compartido para alta disponibilidad: cómo SafeKit replica datos entre servidores y evita los costes SAN."
+description: "Arquitectura shared-nothing frente a disco compartido para alta disponibilidad: cómo SafeKit replica los datos entre servidores y evita los costes de una SAN."
 category: "best-practises"
 lang: "es"
 topics: "Arquitectura sin recursos compartidos frente a arquitectura de disco compartido para clústeres de alta disponibilidad, Arquitectura sin recursos compartidos frente a arquitectura de disco compartido: ventajas y desventajas"

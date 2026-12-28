@@ -1,5 +1,5 @@
 ---
-title: "Milestone XProtect 用 SafeKit HA (milestone.safe)"
+title: "Milestone XProtect用SafeKit HA（milestone.safe）"
 canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/"
 description: "手順ガイド：SafeKit の milestone.safe モジュールを導入し、Milestone XProtect Management Server のリアルタイムレプリケーションとフェイルオーバーを実現。"
 category: "quick-install"

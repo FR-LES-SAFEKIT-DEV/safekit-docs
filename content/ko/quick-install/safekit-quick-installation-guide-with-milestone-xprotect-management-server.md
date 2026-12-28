@@ -1,5 +1,5 @@
 ---
-title: "Milestone XProtect용 SafeKit HA (milestone.safe)"
+title: "Milestone XProtect SafeKit HA(milestone.safe)"
 canonical: "https://safekit.eviden.com/ko/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/"
 description: "단계별 가이드: Milestone XProtect Management Server의 실시간 복제 및 장애 조치를 위한 SafeKit milestone.safe 모듈 설치."
 category: "quick-install"

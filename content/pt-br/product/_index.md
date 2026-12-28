@@ -1,7 +1,7 @@
 ---
 title: "SafeKit: software de alta disponibilidade completo sem SAN"
 canonical: "https://safekit.eviden.com/pt-br/product/"
-description: "O SafeKit combina replicação em tempo real, failover automático e balanceamento de carga de rede em um único software para Windows e Linux, sem armazenamento compartilhado."
+description: "O SafeKit combina replicação em tempo real, failover e balanceamento de carga de rede em um único produto para Windows e Linux, sem armazenamento compartilhado."
 category: "product"
 lang: "pt-br"
 topics: "O que é SafeKit?, Por que um produto de alta disponibilidade SANless \"tudo em um\" é essencial?, Escolhendo sua estratégia de alta disponibilidade: HA de VM vs. HA de aplicação, Limitações SafeKit de Alta Disponibilidade, Videoteca SafeKit, Comparação do SafeKit com os Clusters Tradicionais de Alta Disponibilidade (HA), Pacotes de Software SafeKit HA - Versão 8.2, Sistemas operacionais e plataformas compatíveis, Chave de Avaliação SafeKit HA, Guias de configuração SafeKit para o seu cluster de alta disponibilidade, Segurança e conformidade, Suporte SafeKit, Treinamento e Certificação Gratuitos no SafeKit, Documentação de Marketing de Produto, Módulos de HA SafeKit e Guias de Instalação Rápida"

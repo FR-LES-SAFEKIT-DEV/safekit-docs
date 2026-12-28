@@ -1,7 +1,7 @@
 ---
 title: "Soluciones SafeKit"
 canonical: "https://safekit.eviden.com/es/solutions/"
-description: "Soluciones SafeKit: módulos de alta disponibilidad listos para usar para bases de datos, servidores web, máquinas virtuales, contenedores, software en la nube y de seguridad."
+description: "Soluciones SafeKit: módulos de alta disponibilidad listos para usar para bases de datos, servidores web, VM, contenedores, nube y software de seguridad."
 category: "solutions"
 lang: "es"
 topics: "Módulos de alta disponibilidad SafeKit y guías de instalación rápida"

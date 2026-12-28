@@ -1,5 +1,5 @@
 ---
-title: "SafeKit のインストール：SQL Server の高可用性（sqlserver.safe）"
+title: "SafeKit のインストール：SQL Server HA（sqlserver.safe）"
 canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/"
 description: "手順ガイド：SafeKit の sqlserver.safe モジュールを導入し、2 台で Microsoft SQL Server のリアルタイムレプリケーションと自動フェイルオーバーを実現。"
 category: "quick-install"
