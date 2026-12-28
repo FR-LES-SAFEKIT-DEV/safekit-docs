@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-28.1",
+  "version": "2026-12-28.2",
   "keep": [
     "mirror",
     "farm",
@@ -185,7 +185,20 @@
     "Active Directory",
     "Express",
     "WAIT-WAIT",
-    "Smart Console"
+    "Smart Console",
+    "Penguin Solutions",
+    "Stratus ztC Endurance",
+    "Stratus ztC Edge",
+    "Stratus ftServer",
+    "Stratus everRun",
+    "ztC Endurance",
+    "ztC Edge",
+    "ftServer",
+    "everRun",
+    "SplitSite",
+    "Stratus",
+    "vSphere",
+    "VMware FT"
   ],
   "terms": {
     "farm cluster": {
