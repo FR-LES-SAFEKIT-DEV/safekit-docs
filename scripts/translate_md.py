@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-11-25.1"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.1"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -1118,6 +1118,18 @@ def main():
           f" (including {len(rows)} table rows) -> {a.target}")
     if lost:
         print(f"WARNING: {lost} protected element(s) lost by Google, to check.")
+    # length check of the front matter (SEO): warning only, nothing is truncated
+    short_lang = lang in ("ja", "zh-hans", "ko")
+    for key, limit in (("title", 40 if short_lang else 65), ("description", 110 if short_lang else 160)):
+        for l in lines[:fm_end]:
+            m = re.match(rf"{key}:\s*(.*)$", l)
+            if m:
+                val = m.group(1).strip()
+                if len(val) >= 2 and val[0] == val[-1] and val[0] in "\"'":
+                    val = val[1:-1]
+                if len(val) > limit:
+                    print(f"WARNING: {key} too long: {len(val)} characters (max {limit})")
+                break
     if numbers:
         print("WARNING: number(s) lost in translation, lines to check:")
         for ln, miss in numbers:

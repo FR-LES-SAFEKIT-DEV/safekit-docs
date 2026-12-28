@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-25.4",
+  "version": "2026-12-28.1",
   "keep": [
     "mirror",
     "farm",
@@ -4165,6 +4165,22 @@
       [
         "(?<=\\. )Verwendet mit ([^.]+)\\.",
         "Wird mit \\1 verwendet."
+      ],
+      [
+        "(?<![\\w#./\"=-])mirror(?=-(?:Modul|Cluster|Architektur)\\w*)",
+        "Mirror"
+      ],
+      [
+        "(?<![\\w#./\"=-])farm(?=-(?:Modul|Cluster|Architektur)\\w*)",
+        "Farm"
+      ],
+      [
+        "\\b((?:der|die|dem|den|des|einer|einem|eine|einen|ein|diese|dieser|jeder|jede|zur|zum) (?:<span[^>]*>)?)farm(?!\\.\\w|[\\w#/-])",
+        "\\1Farm"
+      ],
+      [
+        "\\b((?:der|die|dem|den|des|einer|einem|eine|einen|ein|diese|dieser|jeder|jede|zur|zum) (?:<span[^>]*>)?)mirror(?!\\.\\w|[\\w#/-])",
+        "\\1Mirror"
       ]
     ],
     "ko": [
