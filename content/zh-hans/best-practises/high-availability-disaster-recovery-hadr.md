@@ -21,7 +21,7 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "使用 SafeKit 将高可用性和灾难恢复结合到单一的 HADR 策略中：同步镜像、故障转移和慢速广域网设计。"
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
+  uploadDate: "2026-03-04T00:00:00+01:00"
 translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
@@ -164,6 +164,11 @@ RPO（数据丢失） | 零 (RPO = 0) | 潜在数据丢失 (RPO > 0)
 ### SafeKit 视频：如何使用 SafeKit 实现高可用性和灾难恢复 (HADR) (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [SafeKit HADR over 扩展 VLAN 简介](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [同步镜像和双重确认的工作原理](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [故障转移机制：免费 ARP (GARP) 和虚拟 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [为慢速广域网设计：高可用性与备份策略](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

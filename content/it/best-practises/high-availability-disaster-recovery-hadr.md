@@ -21,8 +21,8 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "Combina alta disponibilità e disaster recovery in un’unica strategia HADR con SafeKit: mirroring sincrono, failover e progettazione per WAN lente."
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 42 expressions"
+  uploadDate: "2026-03-04T00:00:00+01:00"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 42 expressions"
 ---
 
 # Alta disponibilità e disaster recovery con SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -164,6 +164,11 @@ Scopri come combinare **l’alta disponibilità (HA)** e **il ripristino di emer
 ### Video SafeKit: come implementare l’alta disponibilità e il ripristino di emergenza (HADR) con SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [Introduzione a SafeKit HADR su VLAN estese](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [Come funzionano il mirroring sincrono e il doppio riconoscimento](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [Meccanismi di failover: ARP gratuito (GARP) e IP virtuale](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [Progettare per WAN lente: strategie HA e di backup](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

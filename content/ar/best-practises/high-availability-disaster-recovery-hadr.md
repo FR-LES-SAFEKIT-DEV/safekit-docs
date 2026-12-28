@@ -21,7 +21,7 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "اجمع بين التوافر العالي والتعافي من الكوارث في استراتيجية واحدة للتعافي من الكوارث والتوافر العالي (HADR) باستخدام SafeKit: النسخ المتطابق المتزامن، وتجاوز الأعطال، وتصميم الشبكة الواسعة البطيئة (WAN)."
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
+  uploadDate: "2026-03-04T00:00:00+01:00"
 translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
@@ -164,6 +164,11 @@ RPO (فقدان البيانات) | صفر (RPO = 0) | احتمالية فقدا
 ### فيديو SafeKit: كيفية تطبيق التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [مقدمة إلى SafeKit HADR عبر شبكات VLAN الممتدة](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [كيفية عمل النسخ المتطابق المتزامن والإقرار المزدوج](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [آليات تجاوز الفشل: ARP المجاني (GARP) وعنوان IP الظاهري](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [التصميم لشبكات WAN البطيئة: استراتيجيات التوافر العالي مقابل استراتيجيات النسخ الاحتياطي](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

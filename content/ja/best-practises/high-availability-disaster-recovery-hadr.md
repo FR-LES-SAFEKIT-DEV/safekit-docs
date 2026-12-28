@@ -21,7 +21,7 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "SafeKit を使用して、高可用性とディザスタリカバリを単一の HADR 戦略に統合します。同期ミラーリング、フェイルオーバー、低速 WAN 設計に対応しています。"
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
+  uploadDate: "2026-03-04T00:00:00+01:00"
 translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
@@ -164,6 +164,11 @@ SafeKit を使用して、**高可用性 (HA)** と**ディザスタリカバリ
 ### SafeKit ビデオ：SafeKit で高可用性とディザスタリカバリ（HADR）を実装する方法 (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [SafeKit HADR over ストレッチ VLAN の紹介](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [同期ミラーリングとダブル承認の仕組み](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [フェイルオーバーの仕組み：Gratuitous ARP（GARP）と仮想 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [低速 WAN 向けの設計：HA とバックアップ戦略](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

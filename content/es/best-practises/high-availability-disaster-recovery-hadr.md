@@ -21,8 +21,8 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "Combine alta disponibilidad y recuperación ante desastres en una única estrategia HADR con SafeKit: duplicación síncrona, conmutación por error y diseño de WAN lento."
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+  uploadDate: "2026-03-04T00:00:00+01:00"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # Alta disponibilidad y recuperación ante desastres con SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -164,6 +164,11 @@ Aprenda a combinar **la alta disponibilidad (HA)** y **la recuperación ante des
 ### Vídeo SafeKit: Cómo implementar la alta disponibilidad y la recuperación ante desastres (HADR) con SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [Introducción a SafeKit HADR sobre VLAN extendidas](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [Cómo funcionan la replicación sincrónica y el doble acuse de recibo](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [Mecánica de conmutación por error: ARP gratuito (GARP) y IP virtual](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [Diseño para WAN lentas: HA vs. estrategias de copia de seguridad](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

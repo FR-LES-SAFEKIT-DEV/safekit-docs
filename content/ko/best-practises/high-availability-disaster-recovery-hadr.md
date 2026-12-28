@@ -21,8 +21,8 @@ video:
   name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
   description: "SafeKit을 사용하여 단일 HADR 전략으로 고가용성 및 재해 복구를 결합하세요. 동기식 미러링, 장애 조치 및 느린 WAN 설계를 지원합니다."
   duration: "PT7M40S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+  uploadDate: "2026-03-04T00:00:00+01:00"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # SafeKit을 이용한 고가용성 및 재해 복구 {#high-availability-and-disaster-recovery-with-safekit}
@@ -164,6 +164,11 @@ SafeKit을 사용하여 <strong>고가용성(HA)</strong>과 <strong>재해 복�
 ### SafeKit 동영상: SafeKit을 사용하여 고가용성 및 재해 복구(HADR)를 구현하는 방법 (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
 {{< page-video >}}
+
+  1. 🎬 [확장 VLAN 통한 SafeKit HADR 소개](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
+  2. 🎬 [동기식 미러링 및 이중 확인 작동 방식](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
+  3. 🎬 [장애 조치 메커니즘: Gratuitous ARP (GARP) 및 가상 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
+  4. 🎬 [느린 WAN을 위한 설계: HA 대 백업 전략](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 
