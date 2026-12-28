@@ -1,5 +1,5 @@
 ---
-title: "SafeKit for Kubernetes K3s HA (k3s.safe) をインストールする"
+title: "SafeKit のインストール：Kubernetes K3s の高可用性（k3s.safe）"
 canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installation-guide-with-kubernetes/"
 description: "ステップバイステップガイド：Linux 上の 2 ノード Kubernetes K3s クラスターに、レプリケーションとフェイルオーバー機能を備えた SafeKit k3s.safe モジュールをインストールします。"
 category: "quick-install"
