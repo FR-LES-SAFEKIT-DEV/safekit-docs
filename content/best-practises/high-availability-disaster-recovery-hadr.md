@@ -16,6 +16,12 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "Combine high availability and disaster recovery in a single HADR strategy with SafeKit: synchronous mirroring, failover and slow WAN design."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
 ---
 
 # High availability and disaster recovery with SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -155,6 +161,8 @@ Learn how to combine **High Availability (HA)** and **Disaster Recovery (DR)** i
 
 
 ### SafeKit Video: How to implement High Availability and Disaster Recovery (HADR) with SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 
