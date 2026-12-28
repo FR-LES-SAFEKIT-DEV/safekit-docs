@@ -1,7 +1,7 @@
 ---
 title: "SafeKitの競合比較：VM、mirror、farmクラスター"
 canonical: "https://safekit.eviden.com/ja/training/safekit-competitive-analysis/"
-description: "仮想マシンクラスター、mirrorクラスター、farmクラスターを通じて、他社製品と比べたSafeKit高可用性ソフトウェアの優位性を紹介します。"
+    description: "競合製品と比較した SafeKit 高可用性ソフトウェアの際立った利点：仮想マシンクラスター、mirror クラスター、farm クラスター。"
 category: "training"
 lang: "ja"
 topics: "動画を見る, 概要, 学べること, 動画のチャプター, 資料のダウンロード, 関連ページ"
@@ -33,6 +33,7 @@ videos:
         start: 330
       - name: "farmクラスター"
         start: 694
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKitの競合比較：VM、mirror、farmクラスター {#safekit-competitive-analysis}

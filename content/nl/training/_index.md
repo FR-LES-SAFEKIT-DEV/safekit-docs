@@ -3,7 +3,7 @@ title: "SafeKit-training: gratis online certificering"
 canonical: "https://safekit.eviden.com/nl/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "Gratis online training en certificering voor SafeKit: installatie, webconsole, opdrachtregel, geavanceerde configuratie en probleemoplossing van HA-clusters."
+description: "Gratis online training en certificering SafeKit: installatie, webconsole, opdrachtregel, configuratie en probleemoplossing."
 category: "resources"
 lang: "nl"
 topics: "Hoe krijgt u toegang tot het trainingsplatform?, SafeKit-trainingsvideo's"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-training: gratis online certificering {#safekit-training-free-online-certification}

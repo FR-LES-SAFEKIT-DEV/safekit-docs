@@ -1,12 +1,13 @@
 ---
 title: "30초 SafeKit 소개: Windows 및 Linux 고가용성"
 canonical: "https://safekit.eviden.com/ko/use-cases/high-availability-software-ha-cluster-windows-linux/"
-description: "Windows 및 Linux용 고가용성 소프트웨어: SafeKit 클러스터는 공유 스토리지 없이 실시간 복제, 장애 조치, 부하 분산을 제공합니다."
+  description: "Sam은 중요 애플리케이션을 담당합니다. 갑자기 중요 애플리케이션을 더 이상 사용할 수 없게 됩니다! SafeKit은 즉각적인 장애 조치를 통해 애플리케이션을 연중무휴 24시간 사용할 수 있도록 유지합니다."
 category: "use-cases"
 lang: "ko"
 topics: "SafeKit 30초 엘리베이터 스피치, SafeKit이 중요 애플리케이션을 계속 사용할 수 있게 하는 방법"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "모든 화면에 빨간색 경고가 표시된 서버 장애: 고가용성이 없으면 중요 애플리케이션을 사용할 수 없음"
 primary_image: true

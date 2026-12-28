@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 경쟁 분석: VM, mirror, farm 클러스터"
 canonical: "https://safekit.eviden.com/ko/training/safekit-competitive-analysis/"
-description: "경쟁 제품과 비교한 SafeKit 고가용성 소프트웨어의 차별화된 장점: 가상 머신 클러스터, mirror 클러스터, farm 클러스터."
+    description: "경쟁 제품과 비교했을 때 SafeKit 고가용성 소프트웨어의 독특한 장점: 가상 머신 클러스터, mirror 클러스터 및 farm 클러스터."
 category: "training"
 lang: "ko"
 topics: "동영상 시청, 개요, 학습 내용, 동영상 챕터, 자료 다운로드, 관련 페이지"
@@ -33,6 +33,7 @@ videos:
         start: 330
       - name: "Farm 클러스터"
         start: 694
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 경쟁 분석: VM, mirror, farm 클러스터 {#safekit-competitive-analysis}

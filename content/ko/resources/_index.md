@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 리소스"
 canonical: "https://safekit.eviden.com/ko/resources/"
-description: "SafeKit 자료: Windows 및 Linux 클러스터를 위한 무료 평가판, 사용자 가이드, 릴리스 노트, 빠른 설치 가이드, 교육, 동영상, 기술 참조 자료."
+description: "SafeKit 리소스: 무료 평가판, 사용자 가이드, 릴리스 노트, 설치 가이드, 교육, 비디오 및 기술 참조 자료."
 category: "resources"
 lang: "ko"
 topics: "SafeKit 고가용성 제품 무료 체험 기술 문서 및 제품 정보"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 리소스 {#safekit-resources}

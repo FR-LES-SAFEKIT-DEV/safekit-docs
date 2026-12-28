@@ -1,5 +1,5 @@
 ---
-title: "SafeKit farm 클러스터: 네트워크 로드 밸런싱 데모"
+title: "SafeKit farm 클러스터: 로드 밸런싱 데모"
 canonical: "https://safekit.eviden.com/ko/training/farm-cluster-network-load-balancing-demo/"
 description: "SafeKit이 네트워크 로드 밸런싱과 자동 failover를 갖춘 farm 클러스터를 구현하는 방법을 소개합니다."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "네트워크 로드 밸런싱 시작 및 테스트, 장애 시 failover"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit farm 클러스터: 네트워크 로드 밸런싱 데모 {#farm-cluster-network-load-balancing-demo}

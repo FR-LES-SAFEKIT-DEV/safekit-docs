@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-videodemo's: hoge beschikbaarheid en failover"
 canonical: "https://safekit.eviden.com/nl/resources/high-availability-solutions-ha-solutions-videos/"
-description: "Videodemo's van SafeKit: bekijk clusters met twee nodes met realtime replicatie, automatische failover en loadbalancing voor SQL Server, Hyper-V, VMS en meer."
+description: "SafeKit-videodemo's: clusters met twee nodes met realtime replicatie, failover en load balancing voor SQL Server, Hyper-V, VMS en meer."
 category: "resources"
 lang: "nl"
 topics: "SafeKit-videobibliotheek, Technische failover-tutorials en demo's van SafeKit"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-videodemo's: hoge beschikbaarheid en failover {#safekit-video-demos-high-availability-and-failover}

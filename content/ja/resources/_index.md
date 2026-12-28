@@ -1,7 +1,7 @@
 ---
 title: "SafeKit リソース"
 canonical: "https://safekit.eviden.com/ja/resources/"
-description: "SafeKit リソース：無料トライアル、ユーザーガイド、リリースノート、クイックインストールガイド、トレーニング、動画、Windows・Linux クラスターの技術リファレンス。"
+description: "SafeKit リソース：無料トライアル、ユーザーガイド、リリースノート、インストールガイド、トレーニング、ビデオ、テクニカルリファレンス。"
 category: "resources"
 lang: "ja"
 topics: "SafeKit高可用性の無料トライアル、技術文書、製品情報"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit リソース {#safekit-resources}

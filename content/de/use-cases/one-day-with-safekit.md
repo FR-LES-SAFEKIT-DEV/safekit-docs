@@ -1,7 +1,7 @@
 ---
 title: "Ein Tag mit SafeKit | Kritische Systeme, immer verfügbar"
 canonical: "https://safekit.eviden.com/de/use-cases/one-day-with-safekit/"
-description: "Vom Abflug bis zur Haustür: Ein gewöhnlicher Tag, ermöglicht durch stets verfügbare kritische Systeme. SafeKit von Eviden vereint Hochverfügbarkeit und Lastverteilung für Windows und Linux: Echtzeitreplikation, automatisches Failover und Netzwerklastverteilung ohne gemeinsamen Speicher (SAN) oder Spezialhardware."
+    description: "Vom Start bis zur Haustür: Ein ganz normaler Tag, angetrieben von kritischen Systemen, die niemals stillstehen. SafeKit von Eviden ist die All-in-One-Software für Hochverfügbarkeit und Lastausgleich für Windows und Linux: Echtzeit-Replikation, automatisches Failover und Netzwerk-Lastausgleich, ohne gemeinsam genutzten Speicher (SAN) und ohne spezielle Hardware."
 category: "use-cases"
 lang: "de"
 topics: "Ein Tag mit SafeKit"
@@ -22,6 +22,7 @@ videos:
     description: "Vom Abflug bis zur Haustür: Ein gewöhnlicher Tag, ermöglicht durch stets verfügbare kritische Systeme. SafeKit von Eviden vereint Hochverfügbarkeit und Lastverteilung für Windows und Linux: Echtzeitreplikation, automatisches Failover und Netzwerklastverteilung ohne gemeinsamen Speicher (SAN) oder Spezialhardware."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Ein Tag mit SafeKit | Kritische Systeme, immer verfügbar {#one-day-with-safekit-critical-systems-always-available}

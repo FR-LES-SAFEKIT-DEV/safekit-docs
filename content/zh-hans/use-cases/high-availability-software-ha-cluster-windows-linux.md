@@ -1,12 +1,13 @@
 ---
 title: "30 秒了解 SafeKit：适用于 Windows 和 Linux 的高可用性"
 canonical: "https://safekit.eviden.com/zh-hans/use-cases/high-availability-software-ha-cluster-windows-linux/"
-description: "适用于 Windows 和 Linux 的高可用性软件：SafeKit 集群提供实时复制、故障转移和负载均衡，无需共享存储。"
+  description: "Sam 负责关键应用程序。突然，关键应用程序不再可用！借助即时故障转移，SafeKit 可让应用程序 24/7 全天候可用。"
 category: "use-cases"
 lang: "zh-hans"
 topics: "SafeKit 30 秒电梯演讲, SafeKit 如何确保关键应用程序持续可用"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 51 expressions"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "服务器故障，所有屏幕显示红色警报：没有高可用性，关键应用程序将无法使用"
 primary_image: true

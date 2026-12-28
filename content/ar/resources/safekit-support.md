@@ -1,7 +1,7 @@
 ---
 title: "دعم SafeKit ومساعد الذكاء الاصطناعي"
 canonical: "https://safekit.eviden.com/ar/resources/safekit-support/"
-description: "احصل على المساعدة بشأن SafeKit من مساعد ذكاء اصطناعي أو خادم SafeKit MCP. تعرّف على الدعم والإبلاغ عن الحوادث والتدريب المجاني عبر الإنترنت والشهادات."
+description: "احصل على مساعدة SafeKit من مساعد الذكاء الاصطناعي أو خادم SafeKit MCP. تعرّف على الدعم، والإبلاغ عن الحوادث، والتدريب، والشهادات."
 category: "resources"
 lang: "ar"
 topics: "استخدام SafeKit مع مساعد ذكاء اصطناعي، استخدام خادم SafeKit MCP، الدعم والصيانة، التدريب المجاني والشهادات"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "WebPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # دعم SafeKit ومساعد الذكاء الاصطناعي {#safekit-support-and-ai-assistant}

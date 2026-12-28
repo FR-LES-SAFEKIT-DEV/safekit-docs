@@ -3,7 +3,7 @@ title: "Treinamento SafeKit: certificação online gratuita"
 canonical: "https://safekit.eviden.com/pt-br/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "Treinamento e certificação online gratuitos do SafeKit: instalação, console web, linha de comando, configuração avançada e solução de problemas de clusters HA."
+description: "Treinamento e certificação online gratuitos SafeKit: instalação, console da web, linha de comando, configuração e solução de problemas."
 category: "resources"
 lang: "pt-br"
 topics: "Como acessar a plataforma de treinamento?, Vídeos de treinamento do SafeKit"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Treinamento SafeKit: certificação online gratuita {#safekit-training-free-online-certification}

@@ -1,7 +1,7 @@
 ---
 title: "Analyse concurrentielle SafeKit : clusters VM, mirror et farm"
 canonical: "https://safekit.eviden.com/fr/training/safekit-competitive-analysis/"
-description: "Les avantages distinctifs du logiciel de haute disponibilité SafeKit face à la concurrence : clusters de machines virtuelles, clusters mirror et clusters farm."
+    description: "Les avantages distinctifs du logiciel de haute disponibilité SafeKit par rapport à la concurrence : les clusters de machines virtuelles, clusters mirror et clusters farm."
 category: "training"
 lang: "fr"
 topics: "Regarder la vidéo, Présentation, Ce que vous allez apprendre, Chapitres de la vidéo, Télécharger le support, Pages associées"
@@ -33,6 +33,7 @@ videos:
         start: 330
       - name: "Cluster farm"
         start: 694
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Analyse concurrentielle SafeKit : clusters VM, mirror et farm {#safekit-competitive-analysis}

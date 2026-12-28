@@ -1,7 +1,7 @@
 ---
 title: "Demo video di SafeKit: alta disponibilità e failover"
 canonical: "https://safekit.eviden.com/it/resources/high-availability-solutions-ha-solutions-videos/"
-description: "Video demo SafeKit: guarda cluster a due nodi con replica in tempo reale, failover automatico e bilanciamento del carico per SQL Server, Hyper-V, VMS e altro."
+description: "Demo video SafeKit: cluster a due nodi con replica in tempo reale, failover e bilanciamento del carico per SQL Server, Hyper-V, VMS e altro ancora."
 category: "resources"
 lang: "it"
 topics: "Videoteca SafeKit, Tutorial e demo sul failover tecnico di SafeKit"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Demo video di SafeKit: alta disponibilità e failover {#safekit-video-demos-high-availability-and-failover}

@@ -1,5 +1,5 @@
 ---
-title: "SafeKit-Farm-Cluster: Demo der Netzwerk-Lastverteilung"
+title: "SafeKit-Farm-Cluster: Demo zur Lastverteilung"
 canonical: "https://safekit.eviden.com/de/training/farm-cluster-network-load-balancing-demo/"
 description: "Wie SafeKit einen Farm-Cluster mit Netzwerk-Lastverteilung und automatischem Failover umsetzt."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "Netzwerk-Lastverteilung starten und testen, Failover bei Absturz"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-Farm-Cluster: Demo der Netzwerk-Lastverteilung {#farm-cluster-network-load-balancing-demo}

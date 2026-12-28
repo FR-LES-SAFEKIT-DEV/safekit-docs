@@ -1,5 +1,5 @@
 ---
-title: "Cluster farm SafeKit : démo de l'équilibrage de charge réseau"
+title: "Cluster farm SafeKit : démonstration de l’équilibrage de charge"
 canonical: "https://safekit.eviden.com/fr/training/farm-cluster-network-load-balancing-demo/"
 description: "Comment SafeKit met en œuvre un cluster farm avec équilibrage de charge réseau et failover automatique."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "Démarrer et tester l'équilibrage de charge réseau, failover en cas de panne"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Cluster farm SafeKit : démo de l'équilibrage de charge réseau {#farm-cluster-network-load-balancing-demo}

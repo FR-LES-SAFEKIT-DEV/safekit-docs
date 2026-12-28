@@ -1,5 +1,5 @@
 ---
-title: "SafeKit無料認定：トレーニングプラットフォームのチュートリアル"
+title: "SafeKit 無料認定：プラットフォームチュートリアル"
 canonical: "https://safekit.eviden.com/ja/training/safekit-training-platform-tutorial/"
 description: "SafeKitトレーニングプラットフォームとそのトレーニングモジュール、認定プログラムの使い方と、無料で認定証を取得する方法を紹介します。"
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "LinkedInで認定証を共有"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit無料認定：トレーニングプラットフォームのチュートリアル {#safekit-training-platform-tutorial}

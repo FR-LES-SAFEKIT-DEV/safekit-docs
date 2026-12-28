@@ -3,7 +3,7 @@ title: "SafeKit 培训：免费在线认证"
 canonical: "https://safekit.eviden.com/zh-hans/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "免费的 SafeKit 在线培训与认证：涵盖 HA 集群的安装、Web 控制台、命令行、高级配置和故障排查。"
+description: "免费的 SafeKit 在线培训和认证：安装、Web 控制台、命令行、配置和故障排除。"
 category: "resources"
 lang: "zh-hans"
 topics: "如何访问培训平台？, SafeKit 培训视频"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 培训：免费在线认证 {#safekit-training-free-online-certification}

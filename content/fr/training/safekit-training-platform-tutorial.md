@@ -1,5 +1,5 @@
 ---
-title: "Plateforme de formation SafeKit : tutoriel et certification gratuite"
+title: "Certification gratuite SafeKit : tutoriel de la plateforme"
 canonical: "https://safekit.eviden.com/fr/training/safekit-training-platform-tutorial/"
 description: "Comment naviguer sur la plateforme de formation SafeKit, ses modules de formation et ses certifications, et obtenir gratuitement un certificat."
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "Partagez votre certificat sur LinkedIn"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Certification gratuite SafeKit : tutoriel de la plateforme de formation {#safekit-training-platform-tutorial}

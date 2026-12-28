@@ -1,7 +1,7 @@
 ---
 title: "موارد SafeKit"
 canonical: "https://safekit.eviden.com/ar/resources/"
-description: "موارد SafeKit: نسخة تجريبية مجانية، ودليل المستخدم، وملاحظات الإصدار، وأدلة التثبيت السريع، والتدريب، والفيديوهات، والمرجع التقني لمجموعات Windows و Linux."
+description: "موارد SafeKit: نسخة تجريبية مجانية، ودليل المستخدم، وملاحظات الإصدار، وأدلة التثبيت، والتدريب، ومقاطع الفيديو، والمرجع التقني."
 category: "resources"
 lang: "ar"
 topics: "تجربة مجانية، ووثائق فنية، ومعلومات عن المنتج لـ SafeKit عالي التوفر"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # موارد SafeKit {#safekit-resources}

@@ -1,7 +1,7 @@
 ---
 title: "Une journée avec SafeKit | Des systèmes critiques toujours disponibles"
 canonical: "https://safekit.eviden.com/fr/use-cases/one-day-with-safekit/"
-description: "Du décollage à la porte d’entrée : une journée ordinaire portée par des systèmes critiques toujours disponibles grâce à SafeKit, sous Windows et Linux."
+    description: "Du décollage à la porte d’entrée : une journée ordinaire, alimentée par des systèmes critiques qui ne s’arrêtent jamais. SafeKit by Eviden est le logiciel tout-en-un de haute disponibilité et d’équilibrage de charge pour Windows et Linux : réplication en temps réel, basculement automatique et équilibrage de charge réseau, sans stockage partagé (SAN) ni matériel spécialisé."
 category: "use-cases"
 lang: "fr"
 topics: "Une journée avec SafeKit"
@@ -22,6 +22,7 @@ videos:
     description: "Du décollage à la porte d’entrée : une journée ordinaire rendue possible par des systèmes critiques toujours disponibles. SafeKit d’Eviden réunit haute disponibilité et équilibrage de charge pour Windows et Linux : réplication en temps réel, basculement automatique et équilibrage réseau, sans stockage partagé (SAN) ni matériel spécialisé."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Une journée avec SafeKit | Des systèmes critiques toujours disponibles {#one-day-with-safekit-critical-systems-always-available}

@@ -3,7 +3,7 @@ title: "تدريب SafeKit: شهادة مجانية عبر الإنترنت"
 canonical: "https://safekit.eviden.com/ar/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "تدريب وشهادة SafeKit المجانيان عبر الإنترنت: التثبيت، ووحدة التحكم عبر الويب، وسطر الأوامر، والإعداد المتقدم، واستكشاف أعطال مجموعات التوافر العالي وإصلاحها."
+description: "تدريب وشهادة مجانية عبر الإنترنت SafeKit: التثبيت، ووحدة التحكم بالويب، وواجهة سطر الأوامر، والتهيئة، واستكشاف الأخطاء وإصلاحها."
 category: "resources"
 lang: "ar"
 topics: "كيف تصل إلى منصة التدريب؟, فيديوهات تدريب SafeKit"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # تدريب SafeKit: شهادة مجانية عبر الإنترنت {#safekit-training-free-online-certification}

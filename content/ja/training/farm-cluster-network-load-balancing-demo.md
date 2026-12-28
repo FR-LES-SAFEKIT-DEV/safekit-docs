@@ -1,5 +1,5 @@
 ---
-title: "SafeKit farmクラスター：ネットワークロードバランシングのデモ"
+title: "SafeKit farm クラスター：ロードバランシングデモ"
 canonical: "https://safekit.eviden.com/ja/training/farm-cluster-network-load-balancing-demo/"
 description: "SafeKitがネットワークロードバランシングと自動フェイルオーバーを備えたfarmクラスターをどのように実現するかを紹介します。"
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "ネットワークロードバランシングの開始とテスト、クラッシュ時のフェイルオーバー"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit farmクラスター：ネットワークロードバランシングのデモ {#farm-cluster-network-load-balancing-demo}

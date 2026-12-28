@@ -1,5 +1,5 @@
 ---
-title: "Clúster farm de SafeKit: demostración del balanceo de carga de red"
+title: "Clúster farm SafeKit: demostración de equilibrio de carga"
 canonical: "https://safekit.eviden.com/es/training/farm-cluster-network-load-balancing-demo/"
 description: "Cómo SafeKit implementa un clúster farm con balanceo de carga de red y failover automático."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "Iniciar y probar el balanceo de carga de red y el failover ante una caída"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Clúster farm de SafeKit: demostración del balanceo de carga de red {#farm-cluster-network-load-balancing-demo}

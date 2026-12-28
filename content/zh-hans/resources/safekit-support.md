@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 支持与 AI 助手"
 canonical: "https://safekit.eviden.com/zh-hans/resources/safekit-support/"
-description: "了解如何通过 AI 助手或 SafeKit MCP 服务器获取 SafeKit 帮助。介绍支持服务、事件报告、免费在线培训和认证。"
+description: "通过 AI 助手或 SafeKit MCP 服务器获取 SafeKit 帮助。了解支持、事件报告、培训和认证。"
 category: "resources"
 lang: "zh-hans"
 topics: "使用 AI 助手操作 SafeKit, 使用 SafeKit MCP 服务器, 标准支持与维护, 免费培训和认证"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "WebPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 支持与 AI 助手 {#safekit-support-and-ai-assistant}

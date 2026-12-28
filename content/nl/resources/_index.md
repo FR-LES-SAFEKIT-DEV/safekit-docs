@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-resources"
 canonical: "https://safekit.eviden.com/nl/resources/"
-description: "SafeKit-resources: gratis proefversie, gebruikersgids, release notes, snelle installatiegidsen, training, video's en technische referentie voor Windows- en Linux-clusters."
+description: "SafeKit bronnen: gratis proefversie, gebruikershandleiding, releaseopmerkingen, installatiehandleidingen, training, video's en technische referentie."
 category: "resources"
 lang: "nl"
 topics: "Gratis proefversie technische documentatie en productinformatie voor SafeKit High Availability"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-resources {#safekit-resources}

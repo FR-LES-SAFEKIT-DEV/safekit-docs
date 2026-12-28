@@ -1,5 +1,5 @@
 ---
-title: "مجموعة farm من SafeKit: عرض توضيحي لموازنة حمل الشبكة"
+title: "مجموعة SafeKit farm: عرض توضيحي لموازنة التحميل"
 canonical: "https://safekit.eviden.com/ar/training/farm-cluster-network-load-balancing-demo/"
 description: "كيف يطبّق SafeKit مجموعة farm مع موازنة حمل الشبكة والتحويل التلقائي عند الأعطال (failover)."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "بدء موازنة حمل الشبكة واختبارها، والتحويل التلقائي عند العطل"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # مجموعة farm من SafeKit: عرض توضيحي لموازنة حمل الشبكة {#farm-cluster-network-load-balancing-demo}

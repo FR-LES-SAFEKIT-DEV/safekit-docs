@@ -1,5 +1,5 @@
 ---
-title: "SafeKit 무료 인증: 교육 플랫폼 튜토리얼"
+title: "SafeKit 무료 인증: 플랫폼 튜토리얼"
 canonical: "https://safekit.eviden.com/ko/training/safekit-training-platform-tutorial/"
 description: "SafeKit 교육 플랫폼과 교육 모듈, 인증 과정을 둘러보고 무료로 인증서를 취득하는 방법을 설명합니다."
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "LinkedIn에서 인증서 공유하기"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 무료 인증: 교육 플랫폼 튜토리얼 {#safekit-training-platform-tutorial}

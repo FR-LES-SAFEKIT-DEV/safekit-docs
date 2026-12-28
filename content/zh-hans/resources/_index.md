@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 资源"
 canonical: "https://safekit.eviden.com/zh-hans/resources/"
-description: "SafeKit 资源：免费试用、用户指南、发行说明、快速安装指南、培训、视频及 Windows 和 Linux 集群技术参考。"
+description: "SafeKit 资源：免费试用、用户指南、发行说明、安装指南、培训、视频和技术参考。"
 category: "resources"
 lang: "zh-hans"
 topics: "SafeKit高可用性的免费试用、技术文档和产品信息"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 资源 {#safekit-resources}

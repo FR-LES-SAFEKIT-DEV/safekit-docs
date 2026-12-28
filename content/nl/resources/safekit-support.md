@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-ondersteuning en AI-assistent"
 canonical: "https://safekit.eviden.com/nl/resources/safekit-support/"
-description: "Krijg hulp bij SafeKit van een AI-assistent of de SafeKit MCP-server. Lees meer over ondersteuning, incidentmeldingen, gratis online training en certificering."
+description: "Krijg SafeKit hulp van een AI-assistent of de SafeKit MCP-server. Lees meer over ondersteuning, incidentrapportage, training en certificering."
 category: "resources"
 lang: "nl"
 topics: "SafeKit gebruiken met een AI-assistent, De SafeKit MCP-server gebruiken, Ondersteuning en onderhoud, Gratis training en certificering"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "WebPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-ondersteuning en AI-assistent {#safekit-support-and-ai-assistant}

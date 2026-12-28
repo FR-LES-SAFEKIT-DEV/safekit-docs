@@ -1,7 +1,7 @@
 ---
 title: "Um dia com SafeKit | Sistemas críticos sempre disponíveis"
 canonical: "https://safekit.eviden.com/pt-pt/use-cases/one-day-with-safekit/"
-description: "Da descolagem à porta de casa: um dia comum, possível graças a sistemas críticos que nunca param. O SafeKit da Eviden reúne alta disponibilidade e balanceamento de carga para Windows e Linux: replicação em tempo real, failover automático e balanceamento de carga de rede, sem armazenamento partilhado (SAN) nem hardware especializado."
+    description: "Da descolagem à porta de entrada: um dia normal, impulsionado por sistemas críticos que nunca param. SafeKit da Eviden é o software tudo-em-um de alta disponibilidade e balanceamento de carga para Windows e Linux: replicação em tempo real, failover automático e balanceamento de carga de rede, sem armazenamento partilhado (SAN) e sem hardware especializado."
 category: "use-cases"
 lang: "pt-pt"
 topics: "Um dia com SafeKit"
@@ -22,6 +22,7 @@ videos:
     description: "Da descolagem à porta de casa: um dia comum, possível graças a sistemas críticos que nunca param. O SafeKit da Eviden reúne alta disponibilidade e balanceamento de carga para Windows e Linux: replicação em tempo real, failover automático e balanceamento de carga de rede, sem armazenamento partilhado (SAN) nem hardware especializado."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Um dia com SafeKit | Sistemas críticos sempre disponíveis {#one-day-with-safekit-critical-systems-always-available}

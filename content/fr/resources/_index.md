@@ -1,7 +1,7 @@
 ---
 title: "Ressources SafeKit"
 canonical: "https://safekit.eviden.com/fr/resources/"
-description: "Ressources SafeKit : essai gratuit, guide utilisateur, notes de version, guides d’installation, formation, vidéos et référence technique."
+description: "Ressources SafeKit : essai gratuit, guide de l’utilisateur, notes de version, guides d’installation, formation, vidéos et référence technique."
 category: "resources"
 lang: "fr"
 topics: "Essai gratuit documentation technique et informations produit pour SafeKit Haute disponibilité"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Ressources SafeKit {#safekit-resources}

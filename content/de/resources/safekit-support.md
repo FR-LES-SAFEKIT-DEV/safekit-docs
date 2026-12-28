@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-Support und KI-Assistent"
 canonical: "https://safekit.eviden.com/de/resources/safekit-support/"
-description: "Erhalten Sie Hilfe zu SafeKit von einem KI-Assistenten oder dem SafeKit-MCP-Server. Erfahren Sie mehr über Support, Störungsmeldungen, kostenlose Online-Schulungen und Zertifizierungen."
+description: "Holen Sie sich SafeKit-Hilfe von einem KI-Assistenten oder dem SafeKit MCP-Server. Erfahren Sie mehr über Support, Störungsmeldungen, Schulungen und Zertifizierungen."
 category: "resources"
 lang: "de"
 topics: "SafeKit mit einem KI-Assistenten verwenden, SafeKit-MCP-Server verwenden, Support und Wartung, Kostenlose Schulungen und Zertifizierungen"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "WebPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-Support und KI-Assistent {#safekit-support-and-ai-assistant}

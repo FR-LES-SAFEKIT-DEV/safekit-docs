@@ -1,5 +1,5 @@
 ---
-title: "SafeKit farm-cluster: demo netwerkbelastingverdeling"
+title: "SafeKit farm-cluster: demonstratie van taakverdeling"
 canonical: "https://safekit.eviden.com/nl/training/farm-cluster-network-load-balancing-demo/"
 description: "Hoe SafeKit een farm-cluster implementeert met netwerkbelastingverdeling en automatische failover."
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "Netwerkbelastingverdeling starten en testen, failover bij crash"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit farm-cluster: demo netwerkbelastingverdeling {#farm-cluster-network-load-balancing-demo}

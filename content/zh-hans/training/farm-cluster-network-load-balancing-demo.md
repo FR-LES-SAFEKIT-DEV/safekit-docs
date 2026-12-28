@@ -1,5 +1,5 @@
 ---
-title: "SafeKit farm 集群：网络负载均衡演示"
+title: "SafeKit farm 集群：负载均衡演示"
 canonical: "https://safekit.eviden.com/zh-hans/training/farm-cluster-network-load-balancing-demo/"
 description: "了解 SafeKit 如何通过网络负载均衡和自动故障切换实现 farm 集群。"
 category: "training"
@@ -31,6 +31,7 @@ videos:
         start: 12
       - name: "启动并测试网络负载均衡、崩溃时的故障切换"
         start: 153
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit farm 集群：网络负载均衡演示 {#farm-cluster-network-load-balancing-demo}

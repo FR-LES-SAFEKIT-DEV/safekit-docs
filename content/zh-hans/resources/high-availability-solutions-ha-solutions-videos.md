@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 视频演示：高可用与故障转移"
 canonical: "https://safekit.eviden.com/zh-hans/resources/high-availability-solutions-ha-solutions-videos/"
-description: "SafeKit 视频演示：观看适用于 SQL Server、Hyper-V、VMS 等的双节点集群如何实现实时复制、自动故障转移和负载均衡。"
+description: "SafeKit 视频演示：双节点集群，支持 SQL Server、Hyper-V、VMS 等的实时复制、故障转移和负载均衡。"
 category: "resources"
 lang: "zh-hans"
 topics: "SafeKit 视频库, SafeKit 技术故障转移教程与演示"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 视频演示：高可用与故障转移 {#safekit-video-demos-high-availability-and-failover}

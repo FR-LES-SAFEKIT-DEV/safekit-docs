@@ -1,5 +1,5 @@
 ---
-title: "SafeKit 免费认证：培训平台教程"
+title: "SafeKit 免费认证：平台教程"
 canonical: "https://safekit.eviden.com/zh-hans/training/safekit-training-platform-tutorial/"
 description: "了解如何使用 SafeKit 培训平台、其培训模块和认证，并免费获得证书。"
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "在 LinkedIn 上分享您的证书"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 免费认证：培训平台教程 {#safekit-training-platform-tutorial}

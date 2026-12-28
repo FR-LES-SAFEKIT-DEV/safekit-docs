@@ -3,7 +3,7 @@ title: "SafeKit トレーニング：無料オンライン認定"
 canonical: "https://safekit.eviden.com/ja/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "SafeKit の無料オンライントレーニングと認定：HA クラスターのインストール、Web コンソール、コマンドライン、高度な設定、トラブルシューティング。"
+description: "SafeKit 無料オンライン研修と認定資格：インストール、ウェブコンソール、コマンドライン、設定、トラブルシューティング。"
 category: "resources"
 lang: "ja"
 topics: "トレーニングプラットフォームへのアクセス方法, SafeKit トレーニングビデオ"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit トレーニング：無料オンライン認定 {#safekit-training-free-online-certification}

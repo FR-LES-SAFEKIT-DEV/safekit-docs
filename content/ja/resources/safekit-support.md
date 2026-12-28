@@ -1,7 +1,7 @@
 ---
 title: "SafeKit サポートと AI アシスタント"
 canonical: "https://safekit.eviden.com/ja/resources/safekit-support/"
-description: "AIアシスタントまたはSafeKit MCPサーバーからSafeKitのサポートを受ける方法を紹介します。サポート、インシデント報告、無料のオンライン研修と認定について説明します。"
+description: "AI アシスタントまたは SafeKit MCP サーバーから SafeKit ヘルプを入手してください。サポート、インシデント報告、トレーニング、認定についてご確認ください。"
 category: "resources"
 lang: "ja"
 topics: "AIアシスタントでSafeKitを使用, SafeKit MCPサーバーを使用, 標準サポートおよびメンテナンス, 無料研修と認定"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "WebPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit サポートと AI アシスタント {#safekit-support-and-ai-assistant}

@@ -1,7 +1,7 @@
 ---
 title: "Recursos do SafeKit"
 canonical: "https://safekit.eviden.com/pt-br/resources/"
-description: "Recursos SafeKit: avaliação gratuita, guia do usuário, notas de versão, guias de instalação rápida, treinamento, vídeos e referência técnica para clusters Windows e Linux."
+description: "Recursos SafeKit: avaliação gratuita, guia do usuário, notas de versão, guias de instalação, treinamento, vídeos e referência técnica."
 category: "resources"
 lang: "pt-br"
 topics: "Teste gratuito documentação técnica e informações do produto para SafeKit de alta disponibilidade"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Recursos do SafeKit {#safekit-resources}

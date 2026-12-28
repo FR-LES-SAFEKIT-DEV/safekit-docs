@@ -1,7 +1,7 @@
 ---
 title: "SafeKit-concurrentieanalyse: VM-, mirror- en farm-clusters"
 canonical: "https://safekit.eviden.com/nl/training/safekit-competitive-analysis/"
-description: "De onderscheidende voordelen van de SafeKit-software voor hoge beschikbaarheid ten opzichte van de concurrentie: clusters van virtuele machines, mirror-clusters en farm-clusters."
+    description: "De onderscheidende voordelen van de SafeKit-software voor hoge beschikbaarheid in vergelijking met de concurrentie: clusters van virtuele machines, mirror-clusters en farm-clusters."
 category: "training"
 lang: "nl"
 topics: "Bekijk de video, Overzicht, Wat u gaat leren, Videohoofdstukken, Download het materiaal, Gerelateerde pagina's"
@@ -33,6 +33,7 @@ videos:
         start: 330
       - name: "Farm-cluster"
         start: 694
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit-concurrentieanalyse: VM-, mirror- en farm-clusters {#safekit-competitive-analysis}

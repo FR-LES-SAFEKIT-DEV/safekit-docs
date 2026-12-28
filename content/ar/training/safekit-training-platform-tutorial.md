@@ -1,5 +1,5 @@
 ---
-title: "شهادة SafeKit المجانية: شرح منصة التدريب"
+title: "شهادة SafeKit المجانية: دليل استخدام المنصة"
 canonical: "https://safekit.eviden.com/ar/training/safekit-training-platform-tutorial/"
 description: "كيفية التنقل في منصة التدريب SafeKit ووحدات التدريب والشهادات فيها، والحصول على شهادة مجاناً."
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "شارك شهادتك على LinkedIn"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # شهادة SafeKit المجانية: شرح منصة التدريب {#safekit-training-platform-tutorial}

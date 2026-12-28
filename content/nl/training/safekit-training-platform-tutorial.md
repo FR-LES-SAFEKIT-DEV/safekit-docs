@@ -1,5 +1,5 @@
 ---
-title: "Gratis SafeKit-certificering: tutorial trainingsplatform"
+title: "Gratis certificering SafeKit: platformtutorial"
 canonical: "https://safekit.eviden.com/nl/training/safekit-training-platform-tutorial/"
 description: "Hoe u navigeert op het SafeKit-trainingsplatform, de trainingsmodules en certificeringen, en gratis een certificaat behaalt."
 category: "training"
@@ -33,6 +33,7 @@ videos:
         start: 218
       - name: "Deel uw certificaat op LinkedIn"
         start: 318
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Gratis SafeKit-certificering: tutorial trainingsplatform {#safekit-training-platform-tutorial}

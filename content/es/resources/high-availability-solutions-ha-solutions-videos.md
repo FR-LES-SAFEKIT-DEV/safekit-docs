@@ -1,7 +1,7 @@
 ---
 title: "Demos en vídeo de SafeKit: alta disponibilidad y failover"
 canonical: "https://safekit.eviden.com/es/resources/high-availability-solutions-ha-solutions-videos/"
-description: "Demos en vídeo de SafeKit: clústeres de dos nodos con replicación en tiempo real, conmutación por error automática y equilibrio de carga para SQL Server, Hyper-V, VMS y más."
+description: "Demostraciones en vídeo SafeKit: clústeres de dos nodos con replicación en tiempo real, conmutación por error y equilibrio de carga para SQL Server, Hyper-V, VMS y más."
 category: "resources"
 lang: "es"
 topics: "Videoteca de SafeKit, Tutoriales y demostraciones de conmutación por error técnica de SafeKit"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "CollectionPage"
+translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Demos en vídeo de SafeKit: alta disponibilidad y failover {#safekit-video-demos-high-availability-and-failover}
