@@ -16,12 +16,25 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-video:
-  id: "g5zcTjiY7T4"
-  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
-  description: "Combine high availability and disaster recovery in a single HADR strategy with SafeKit: synchronous mirroring, failover and slow WAN design."
-  duration: "PT7M40S"
-  uploadDate: "2026-03-04T00:00:00+01:00"
+trainingui:
+  part_of: ""
+videos:
+  - id: "g5zcTjiY7T4"
+    name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+    description: "Combine high availability and disaster recovery in a single HADR strategy with SafeKit: synchronous mirroring, failover and slow WAN design."
+    uploadDate: "2026-03-04T00:00:00+01:00"
+    duration: 460
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "Introduction to SafeKit HADR over Stretched VLANs"
+        start: 0
+      - name: "How Synchronous Mirroring & Double-Acknowledgment Works"
+        start: 65
+      - name: "Failover Mechanics: Gratuitous ARP (GARP) & Virtual IP"
+        start: 166
+      - name: "Designing for Slow WAN: HA vs. Backup Strategies"
+        start: 296
 ---
 
 # High availability and disaster recovery with SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -162,7 +175,7 @@ Learn how to combine **High Availability (HA)** and **Disaster Recovery (DR)** i
 
 ### SafeKit Video: How to implement High Availability and Disaster Recovery (HADR) with SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [Introduction to SafeKit HADR over Stretched VLANs](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
   2. 🎬 [How Synchronous Mirroring & Double-Acknowledgment Works](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)

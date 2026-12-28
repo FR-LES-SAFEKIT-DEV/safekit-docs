@@ -16,12 +16,25 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "How a software vendor integrates SafeKit as an OEM high availability option, with a Milestone XProtect example and failover scenarios."
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
+trainingui:
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "How a software vendor integrates SafeKit as an OEM high availability option, with a Milestone XProtect example and failover scenarios."
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
 ---
 
 # OEM high availability: embed SafeKit in your software {#oem-high-availability-embed-safekit-in-your-software}
@@ -66,7 +79,7 @@ You can also combine both modules.
 
 ## SafeKit video: OEM high availability integration (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit for OEM Integration](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [OEM Setup Example: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
