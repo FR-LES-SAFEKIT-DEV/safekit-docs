@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.5"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.6"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -870,6 +870,14 @@ def fm_replace(text, new, sig):
         lines.insert((tr[0] + 1) if tr else end, sig)
     return eol.join(lines), done, [k for k in new if k not in done]
 
+def join_topics(t, sep):
+    # the theme splits topics on the list separator: none may remain inside one title
+    inner = {"、": "，", "، ": ","}.get(sep)
+    items = [x.strip() for x in re.split(r"\s*<br\s*/?>\s*", t)]
+    if inner:
+        items = [x.replace(sep.strip(), inner) for x in items]
+    return sep.join(items)
+
 def selftest():
     fm_src = '---\r\ntitle: "Old"\r\ndescription: "Old desc"\r\ntranslation: "x"\r\n---\r\nBody title: "keep"\r\n'
     got, done, miss = fm_replace(fm_src, {"title": 'title: "New"', "description": 'description: "N d"', "summary": 'summary: "s"'}, 'translation_fm: "v"')
@@ -877,7 +885,8 @@ def selftest():
     fm_bad = 0
     for ok, label in ((got == exp, "fm_replace lines"), (miss == ["summary"], "fm_replace missing"),
                       (fm_replace(got, {"title": 'title: "T2"'}, 'translation_fm: "v2"')[0].count("translation_fm") == 1, "fm_replace update"),
-                      (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter")):
+                      (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter"),
+                      (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B", "join_topics")):
         fm_bad += not ok
         print(("OK   " if ok else "FAIL ") + label)
     cases = [
@@ -1243,7 +1252,7 @@ def main():
         if getattr(ctx, "list_sep", None):
             # no final period on a title of the list ("…SafeKit.، 🔍" / "…。、🔍")
             t = re.sub(r"[.。]\s*(?=<br\s*/?>)", "", t)
-            t = re.sub(r"\s*<br\s*/?>\s*", ctx.list_sep, t)
+            t = join_topics(t, ctx.list_sep)
         # no final period added when the source has none ("[Lire le guide](/x/)。")
         src_vis = re.sub(r"<[^>]+>", "", enc).strip()
         if src_vis and not re.search(r"[.!?。！？]$", src_vis):
