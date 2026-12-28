@@ -49,7 +49,7 @@ ARP 条目将 IP 地址关联到 MAC 地址；MAC 转发条目将 MAC 地址关�
 
 ## Microsoft NLB IGMP 组播 {#microsoft-nlb-igmp-multicast-mode}
 
-在 IGMP 组播模式下，NLB 节点通告其组播组成员身份。支持 **IGMP 侦听（IGMP snooping）**的交换机可以利用这些通告识别需要接收集群流量的端口，而不必依赖手动配置的静态 MAC 转发条目。
+在 IGMP 组播模式下，NLB 节点通告其组播组成员身份。支持 <strong>IGMP 侦听（IGMP snooping）</strong>的交换机可以利用这些通告识别需要接收集群流量的端口，而不必依赖手动配置的静态 MAC 转发条目。
 
 此模式需要兼容的网络设备和正确配置的 IGMP 环境。它不会自动消除所有 ARP 或路由要求：请查阅交换机和路由器厂商的指南。
 

@@ -41,15 +41,15 @@ schemaType: "CollectionPage"
 SafeKit 在线培训是一套可自定进度的综合学习资源，旨在帮助您掌握高可用和应用集群技术。您可以按以下步骤访问该平台：
 
   * 打开 **👉 🎓[SafeKit 在线培训平台](<https://training.my.evidian.com/mod/page/view.php?id=712>)**。该平台是所有学习模块和免费认证项目的统一入口。
-  * **获取登录凭据：**如果您还没有账号，请点击培训平台顶部菜单中的**联系我们**（Contact），申请登录凭据。
+  * **获取登录凭据**：如果您还没有账号，请点击培训平台顶部菜单中的**联系我们**（Contact），申请登录凭据。
   * 平台按主题划分为多个板块，包括：
-    * **架构与简介：**了解 Mirror 集群和 <span class="notranslate farm-term" translate="no">farm</span> 集群的概念。
-    * **演示：**观看 SQL Server、Hyper-V 和 Apache 负载均衡的视频演示场景。
-    * **安装与设置：**学习如何安装软件包，并通过 Web 管理控制台或命令行（CLI）进行配置。
-    * **高级配置：**深入讲解 userconfig.xml、heartbeat、复制和虚拟 IP。
-  * **观看视频课程：**大部分培训内容以托管视频的形式提供。每个视频通常按章节划分（例如先决条件、安装、故障排查），方便您直接跳转到所需主题。
-  * **通过测验获得不同级别的认证：**在各模块结束时检验所学知识，获得对您 SafeKit 专业能力的官方认可。
-  * **获取 SafeKit 8 培训资料：**访问[完整资源包](#training82)，辅助您的学习。
+    * **架构与简介**：了解 Mirror 集群和 <span class="notranslate farm-term" translate="no">farm</span> 集群的概念。
+    * **演示**：观看 SQL Server、Hyper-V 和 Apache 负载均衡的视频演示场景。
+    * **安装与设置**：学习如何安装软件包，并通过 Web 管理控制台或命令行（CLI）进行配置。
+    * **高级配置**：深入讲解 userconfig.xml、heartbeat、复制和虚拟 IP。
+  * **观看视频课程**：大部分培训内容以托管视频的形式提供。每个视频通常按章节划分（例如先决条件、安装、故障排查），方便您直接跳转到所需主题。
+  * **通过测验获得不同级别的认证**：在各模块结束时检验所学知识，获得对您 SafeKit 专业能力的官方认可。
+  * **获取 SafeKit 8 培训资料**：访问[完整资源包](#training82)，辅助您的学习。
 
 
 ### SafeKit 视频：免费认证平台教程 (6:12) {#demo-certification}

@@ -43,7 +43,7 @@ Siemens Siveillance 제품군 고가용성: SafeKit은 Hyper-V 가상 머신을 
 ### 메모 {#notes}
 
   * Siveillance VMS 및 녹화 서버의 경우 SafeKit 아닌 통합 장애 조치 메커니즘을 사용하십시오. 녹화기는 두 물리적 서버 모두에서 호스트 수준으로 실행하거나 두 물리적 서버 모두에서 2개의 가상 머신으로 실행할 수 있습니다(SafeKit으로 복제되지 않음).
-  * **💡 [Siemens Siveillance VMS](</ko/solutions/siemens-siveillance-vms-the-simplest-high-availability-cluster-between-two-redundant-servers/>)**를 위한 또 다른 솔루션은 애플리케이션 수준에서 존재하며, 모든 인프라(물리적 서버, **VMware** 포함한 모든 하이퍼바이저 등)에서 작동할 수 있습니다.
+  * <strong>💡 [Siemens Siveillance VMS](</ko/solutions/siemens-siveillance-vms-the-simplest-high-availability-cluster-between-two-redundant-servers/>)</strong>를 위한 또 다른 솔루션은 애플리케이션 수준에서 존재하며, 모든 인프라(물리적 서버, **VMware** 포함한 모든 하이퍼바이저 등)에서 작동할 수 있습니다.
 
 
 

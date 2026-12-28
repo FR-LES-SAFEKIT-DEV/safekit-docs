@@ -280,7 +280,7 @@ Milestone 2022 R3 버전 이전에는 등록 시 내부 Milestone 파일에서 �
 ![참고](/images/en/note.png)
 
 
-참고: Milestone 2020 R2 이전 버전을 등록하려면 **암호화 설정 변경...**을 사용하십시오.
+참고: Milestone 2020 R2 이전 버전을 등록하려면 <strong>암호화 설정 변경...</strong>을 사용하십시오.
 
 
 ![Milestone 2020+에 관리 서버를 등록합니다](/images/en/milestone-management-server-register-2020.png)

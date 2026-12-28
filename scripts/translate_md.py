@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.1"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.3"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -617,6 +617,8 @@ def decode(text, ctx):
         # states: full-width parentheses, no spaces — never inside a link URL
         parts = re.split(r"(\]\(<[^>]*>\)|\]\([^)\s]*\))", text)
         text = "".join(p if i % 2 else re.sub(r"\s*[（(](Ready|NotReady)[)）]\s*", r"（\1）", p) for i, p in enumerate(parts))
+    if NATIVE:
+        text = fix_cjk_bold_punct(text)
     text = re.sub(r"  +", " ", text)
     text = re.sub(r'(<span[^>]*translate="no"[^>]*>)\s+(?=\[)', r"\1", text)   # "<span notranslate> [farm](...)" -> without space
     text = re.sub(r"\((Windows|Linux)\) \*", r"(\1)*", text)   # "mirror.safe (Linux) *" -> "(Linux)*"
@@ -709,6 +711,158 @@ def _kind(c):
     if unicodedata.category(c)[0] in "PS":
         return "p"
     return "c" if re.match(f"[{CJK_CHAR}]", c) else "l"
+
+_OPEN_CLOSE = {"（": "）", "「": "」", "『": "』", "【": "】", "〔": "〕"}
+_CLOSE_OPEN = {v: k for k, v in _OPEN_CLOSE.items()}
+_SENT_PUNCT = "。、！？：；"
+
+def _only_punct(s):
+    return bool(s.strip()) and all(c.isspace() or unicodedata.category(c)[0] in "PS" for c in s)
+
+def fix_cjk_bold_punct(text):
+    """Bold delimiters stuck to full-width punctuation are not rendered by Markdown:
+    'X）**は' -> 'X**）は' (closing), 'は**「X」**を' -> 'は「**X**」を' (opening),
+    a bold holding only punctuation is removed. Inline code is left untouched."""
+    out = []
+    for line in text.split("\n"):
+        if "**" not in line:
+            out.append(line)
+            continue
+        codes = []
+        def mask(m):
+            codes.append(m.group(0))
+            return "\x00%d\x00" % (len(codes) - 1)
+        work = re.sub(r"`[^`]*`", mask, line)
+        parts = work.split("**")
+        if len(parts) < 3 or len(parts) % 2 == 0:
+            out.append(line)
+            continue
+        drop = set()
+        for k in range(1, len(parts), 2):
+            # opening ** glued before an opening punctuation, after a letter: 'は**「X」' -> 'は「**X」'
+            while (parts[k - 1] and _kind(parts[k - 1][-1]) in "cl" and parts[k][:1] in _OPEN_CLOSE):
+                op = parts[k][0]
+                cl = _OPEN_CLOSE[op]
+                parts[k - 1] += op
+                parts[k] = parts[k][1:]
+                if parts[k].endswith(cl) and parts[k].count(op) < parts[k].count(cl):
+                    parts[k + 1] = cl + parts[k + 1]
+                    parts[k] = parts[k][:-1]
+            # closing ** glued after a closing punctuation, before a letter: 'X）**は' -> 'X**）は'
+            while parts[k] and parts[k + 1][:1] and _kind(parts[k + 1][0]) in "cl":
+                c = parts[k][-1]
+                if c in _SENT_PUNCT:
+                    pass
+                elif c in _CLOSE_OPEN:
+                    op = _CLOSE_OPEN[c]
+                    if parts[k].count(op) >= parts[k].count(c) and parts[k][:1] != op:
+                        break   # the pair lives inside the bold
+                else:
+                    break
+                parts[k] = parts[k][:-1]
+                parts[k + 1] = c + parts[k + 1]
+                if c in _CLOSE_OPEN and parts[k][:1] == _CLOSE_OPEN[c] and parts[k].count(_CLOSE_OPEN[c]) > parts[k].count(c):
+                    parts[k - 1] += parts[k][0]
+                    parts[k] = parts[k][1:]
+            if not parts[k].strip() or _only_punct(parts[k]):
+                drop.add(k)
+        res = parts[0]
+        for k in range(1, len(parts)):
+            res += ("" if (k % 2 and k in drop) or (k % 2 == 0 and k - 1 in drop) else "**") + parts[k]
+        out.append(re.sub("\x00(\\d+)\x00", lambda m: codes[int(m.group(1))], res))
+    return "\n".join(out)
+
+def _ws(c): return c=="" or c.isspace() or unicodedata.category(c)=="Zs"
+def _pu(c): return c!="" and unicodedata.category(c)[0] in "PS"
+def _left(prev, nxt):   # CommonMark left-flanking (can open)
+    return not _ws(nxt) and (not _pu(nxt) or _ws(prev) or _pu(prev))
+def _right(prev, nxt):  # CommonMark right-flanking (can close)
+    return not _ws(prev) and (not _pu(prev) or _ws(nxt) or _pu(nxt))
+def bold_html_fallback(text):
+    """Last resort for ja/zh/ko: a **bold** whose delimiters Markdown cannot open or close
+    (e.g. '**고가용성(HA)**은', '**データ損失ゼロ（RPO=0）**と') becomes <strong>…</strong>,
+    which Goldmark renders (unsafe = true). Inline code is left untouched."""
+    out = []
+    for line in text.split("\n"):
+        if line.count("**") < 2:
+            out.append(line); continue
+        keep = []
+        def mask(m):
+            keep.append(m.group(0)); return "\x00%d\x00" % (len(keep) - 1)
+        w = re.sub(r"`[^`]*`", mask, line)
+        # a Hugo template call renders as text: treat it as a letter
+        view = re.sub(r"\x00\d+\x00", "A", re.sub(r"\{\{.*?\}\}", "A", w))
+        if view.count("**") != w.count("**"):
+            out.append(line); continue
+        parts, vparts = w.split("**"), view.split("**")
+        if len(parts) % 2 == 0:
+            out.append(line); continue
+        res = parts[0]
+        for k in range(1, len(parts), 2):
+            pv, iv, nv = vparts[k-1], vparts[k], vparts[k+1]
+            ok = iv.strip() and _left(pv[-1:] , iv[:1]) and _right(iv[-1:], nv[:1])
+            # a stray '*' next to the run would change the parse: keep as is
+            if ok or "*" in (pv[-1:], iv[:1], iv[-1:], nv[:1]):
+                res += "**" + parts[k] + "**" + parts[k+1]
+            else:
+                res += "<strong>" + parts[k] + "</strong>" + parts[k+1]
+        out.append(re.sub(r"\x00(\d+)\x00", lambda m: keep[int(m.group(1))], res))
+    return "\n".join(out)
+
+def fix_bold_file(path):
+    """--fix-bold: apply the CJK bold fixes to an existing ja/zh-hans/ko file, without translating.
+    Fenced code blocks are left untouched; line endings are kept."""
+    s = open(path, encoding="utf-8", newline="").read()
+    eol = "\r\n" if "\r\n" in s else "\n"
+    blocks, cur, fence = [], [], False
+    for line in s.replace("\r\n", "\n").split("\n"):
+        if line.lstrip().startswith("```"):
+            if cur:
+                blocks.append((fence, cur))
+            blocks.append((True, [line]))
+            cur, fence = [], not fence
+            continue
+        cur.append(line)
+    blocks.append((fence, cur))
+    out = []
+    for code, ls in blocks:
+        t = "\n".join(ls)
+        out.append(t if code else bold_html_fallback(fix_cjk_bold_punct(t)))
+    new = "\n".join(out).replace("\n", eol)
+    if new != s:
+        open(path, "w", encoding="utf-8", newline="").write(new)
+    return new != s
+
+def selftest():
+    cases = [
+        ("**X）**は", "**X**）は"),
+        ("は**「X」**を", "は「**X**」を"),
+        ("**（PRIM）**は", "（**PRIM**）は"),
+        ("**。**テスト", "。テスト"),
+        ("**注意：**テスト", "**注意**：テスト"),
+        ("`a**）**b` と **X）**は", "`a**）**b` と **X**）は"),
+        ("**X**）は **A（B）C**です", "**X**）は **A（B）C**です"),
+    ]
+    fallback = [
+        ("**고가용성(HA)**은", "<strong>고가용성(HA)</strong>은"),
+        ("は**データ損失ゼロ（RPO=0）**と", "は<strong>データ損失ゼロ（RPO=0）</strong>と"),
+        ("**[虚拟 IP](/x/)**如何", "<strong>[虚拟 IP](/x/)</strong>如何"),
+        ("**SAN 不要**の", "**SAN 不要**の"),
+        ("`**(a)**b` **c**", "`**(a)**b` **c**"),
+    ]
+    bad = 0
+    for src, exp in cases:
+        got = fix_cjk_bold_punct(src)
+        ok = got == exp
+        bad += not ok
+        print(("OK   " if ok else "FAIL ") + src + " -> " + got + ("" if ok else "   (expected " + exp + ")"))
+    for src, exp in fallback:
+        got = bold_html_fallback(src)
+        ok = got == exp
+        bad += not ok
+        print(("OK   " if ok else "FAIL ") + src + " -> " + got + ("" if ok else "   (expected " + exp + ")"))
+    print("selftest:", "passed" if not bad else f"{bad} failure(s)")
+    return bad
 
 def cjk_bold(text):
     """Spaces around **bold** in Chinese/Japanese: none between CJK characters,
@@ -1102,6 +1256,8 @@ def main():
         shift = 0 if had else 1
     else:
         shift = 0
+    if NATIVE:   # last step: a bold Markdown cannot open/close becomes <strong>
+        lines = bold_html_fallback("\n".join(lines)).split("\n")
     Path(a.target).parent.mkdir(parents=True, exist_ok=True)
     open(a.target, "w", encoding="utf-8", newline="").write(eol.join(lines))
     raw_dir = os.environ.get("SAFEKIT_RAW_DIR")
@@ -1253,6 +1409,13 @@ if __name__ == "__main__":
             stream.reconfigure(errors="replace", line_buffering=True)
         except Exception:
             pass
+    if "--selftest" in sys.argv:
+        sys.exit(1 if selftest() else 0)
+    if "--fix-bold" in sys.argv:   # python translate_md.py --fix-bold <ja/zh-hans/ko files>
+        files = [f for f in sys.argv[1:] if f != "--fix-bold"]
+        n = sum(fix_bold_file(f) for f in files)
+        print(f"fix-bold {VERSION}: {n} file(s) changed out of {len(files)}")
+        sys.exit(0)
     if "--to" not in sys.argv:   # without --to: the 11 languages
         batch()
     else:

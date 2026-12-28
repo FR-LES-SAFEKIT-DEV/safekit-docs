@@ -136,9 +136,9 @@ SafeKit 能检测“僵尸”状态，即服务器仍在运行，但软件已崩
 
 ### SafeKit 如何在云中实现相同的部署和虚拟 IP？ {#uniform-deployment-cloud-virtual-ip}
 
-SafeKit 不依赖任何云服务商：在本地以及所有主流云服务商中，部署和架构都是相同的。主要区别在于**[虚拟 IP（VIP）](/best-practises/how-a-virtual-ip-address-works/)**如何呈现给网络：
+SafeKit 不依赖任何云服务商：在本地以及所有主流云服务商中，部署和架构都是相同的。主要区别在于<strong>[虚拟 IP（VIP）](/best-practises/how-a-virtual-ip-address-works/)</strong>如何呈现给网络：
 
-  * **本地部署：** SafeKit 通过高效的**内核级过滤**，直接在应用服务器上对虚拟 IP 进行负载均衡。故障切换时，SafeKit 向本地交换机发送 **GARP（免费 ARP）**数据包，交换机会立即将 IP 分配给活动节点。
+  * **本地部署：** SafeKit 通过高效的**内核级过滤**，直接在应用服务器上对虚拟 IP 进行负载均衡。故障切换时，SafeKit 向本地交换机发送 <strong>GARP（免费 ARP）</strong>数据包，交换机会立即将 IP 分配给活动节点。
   * **云中部署：** 云网络不支持 GARP，因此虚拟 IP 由**云负载均衡器**托管。**SafeKit 提供健康检查**，报告每个节点的状态。负载均衡器实时检测活动节点并将流量路由到这些节点，在可用区之间实现自动故障切换。
 
 

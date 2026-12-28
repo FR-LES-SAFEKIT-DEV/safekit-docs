@@ -173,7 +173,7 @@ IP アドレスだけでなく、**パケットの MAC（イーサネット）�
 
 - **ロードバランシングビットマップ：** テストとロードバランシングビットマップの詳細については、SafeKit 8.2 ユーザーガイドのセクション 4.3.5「[仮想 IP アドレスでの TCP ロードバランシングのテスト](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#Mosaic)」を参照してください。
 - **ディスパッチサーバーが停止した後、モザイク応答しなくなります**。GARP GARP、パス上のデバイス（ルーター、ゲートウェイ、仮想スイッチ）によって考慮されません。ネットワークチームに GARP 処理を確認してください。
-- **GARP の定期送信：**`<vip>` セクションの `arpreroute="on"`属性(`arpinterval` および `arpelapse` と共に)は、VIP に対して定期的に GARP を送信します。ユーザーガイドのセクション 13.6.4「[`<vip>` 構文](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)」を参照してください。
+- **GARP の定期送信**：`<vip>` セクションの `arpreroute="on"`属性(`arpinterval` および `arpelapse` と共に)は、VIP に対して定期的に GARP を送信します。ユーザーガイドのセクション 13.6.4「[`<vip>` 構文](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)」を参照してください。
 - **仮想 IP（VIP）と MAC アドレスの解決の診断：** ユーザーガイドのセクション 7.24「[仮想 IP（VIP）と MAC アドレスの解決のトラブルシューティング](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_Issue_with_VIP)」とセクション 7.15「[<span class="notranslate farm-term" translate="no">Farm</span> モジュール UP（Ready）だが、<span class="notranslate farm-term" translate="no">Farm</span> のロードバランシングに問題がある](<https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_Farm_module_UP(Ready)but>)」を参照してください。
 
 ## SafeKit <span class="notranslate farm-term" translate="no">farm</span> ソリューションのデモンストレーション {#demonstration-of-the-safekit-farm-solution}

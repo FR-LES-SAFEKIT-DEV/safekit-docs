@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## SafeKit/Linux 解决方案概述 {#overview-of-the-safekit--linux-solution}
 
-解决方案在此处描述：** 💡 [最简单的 Linux 高可用性：2 节点同步复制和故障转移](</zh-hans/solutions/linux-high-availability-software-synchronous-replication-failover/>)。  
-**
+解决方案在此处描述：**💡 [最简单的 Linux 高可用性：2 节点同步复制和故障转移](</zh-hans/solutions/linux-high-availability-software-synchronous-replication-failover/>)**。
 
 ## 安装 SafeKit/Linux 解决方案 (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

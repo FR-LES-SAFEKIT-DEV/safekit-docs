@@ -173,7 +173,7 @@ schemaType: "TechArticle"
 
 - **负载均衡位图：** 有关测试和负载均衡位图的详细信息，请参阅 SafeKit 8.2 用户指南第 4.3.5 节“[在虚拟 IP 地址上测试 TCP 负载均衡](https://safekit.eviden.com/zh-hans/resources/safekit-user-guide-82/#Mosaic)”。
 - **调度服务器停止后，马赛克不再响应：** 路径上的设备（路由器、网关、虚拟交换机）未考虑 GARP。请与您的网络团队一起检查 GARP 处理。
-- **定期发送 GARP：**`<vip>` 部分的 `arpreroute="on"`属性（带 `arpinterval` 和 `arpelapse`）会定期在 VIP 上发送 GARP。请参阅《用户指南》第 13.6.4 节“ [`<vip>` 语法](https://safekit.eviden.com/zh-hans/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)”。
+- **定期发送 GARP**：`<vip>` 部分的 `arpreroute="on"`属性（带 `arpinterval` 和 `arpelapse`）会定期在 VIP 上发送 GARP。请参阅《用户指南》第 13.6.4 节“ [`<vip>` 语法](https://safekit.eviden.com/zh-hans/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)”。
 - **诊断虚拟 IP (VIP) ↔ MAC 解析：** 请参阅用户指南第 7.24 节“[虚拟 IP (VIP) ↔ MAC 解析故障排除](https://safekit.eviden.com/zh-hans/resources/safekit-user-guide-82/#_Issue_with_VIP)”和第 7.15 节“ [<span class="notranslate farm-term" translate="no">Farm</span> 模块 UP（Ready）但 <span class="notranslate farm-term" translate="no">Farm</span> 中存在负载平衡问题](<https://safekit.eviden.com/zh-hans/resources/safekit-user-guide-82/#_Farm_module_UP(Ready)but>)”。
 
 ## SafeKit <span class="notranslate farm-term" translate="no">farm</span> 解决方案演示 {#demonstration-of-the-safekit-farm-solution}

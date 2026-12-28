@@ -93,7 +93,7 @@ SafeKit PRIM 상태의 노드에서 복제된 디렉터리에 다른 HTML 파일
 
   * SafeKit PRIM 상태의 노드에서 mirror 모듈을 중지합니다
   * 보조 노드에서 컨테이너가 다시 시작되었는지 테스트합니다
-  * **http://vitual-ip:9011/index.html** 및** http://vitual-ip:9011/page.html**에 대한 액세스를 테스트합니다
+  * **http://vitual-ip:9011/index.html** 및<strong> http://vitual-ip:9011/page.html</strong>에 대한 액세스를 테스트합니다
 
 
 ## SafeKit/Podman 솔루션의 단계별 구성 {#step-by-step-configuration-of-the-safekit--podman-solution}

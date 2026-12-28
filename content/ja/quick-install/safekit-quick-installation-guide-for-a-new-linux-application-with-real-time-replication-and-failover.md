@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## SafeKit/Linux ソリューションの概要 {#overview-of-the-safekit--linux-solution}
 
-解決策はこちらで説明されています：** 💡 [最もシンプルな Linux 高可用性：2 ノード同期レプリケーションとフェイルオーバー](</ja/solutions/linux-high-availability-software-synchronous-replication-failover/>)。  
-**
+解決策はこちらで説明されています：**💡 [最もシンプルな Linux 高可用性：2 ノード同期レプリケーションとフェイルオーバー](</ja/solutions/linux-high-availability-software-synchronous-replication-failover/>)**。
 
 ## SafeKit/Linux ソリューションのインストール (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 
