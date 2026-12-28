@@ -6,8 +6,9 @@
 {{- $subtitles := index $names $lang | default $lang -}}
 {{- with index .Page.Params.videos 0 -}}
 <div class="video-embed" style="position:relative;width:100%;max-width:900px;aspect-ratio:16/9;margin:1rem 0"><iframe src="https://www.youtube-nocookie.com/embed/{{ .id }}?cc_load_policy=1&amp;cc_lang_pref={{ $lang }}&amp;hl={{ $lang }}" title="{{ .name }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-{{- $partOf := index $ui "part_of" | default "This video is part of the SafeKit free online training and certification" -}}
+{{- $partOf := "This video is part of the SafeKit free online training and certification" -}}
+{{- if isset $ui "part_of" }}{{ $partOf = index $ui "part_of" }}{{ end -}}
 {{- $partLink := index $ui "part_of_link" | default "SafeKit free online training and certification" -}}
 {{- $link := printf "<a href=\"%s\">%s</a>" ("training/" | relLangURL) $partLink }}
-<p>{{ index $ui "duration" | default "Duration" }}: {{ printf "%d:%02d" (div (int .duration) 60) (mod (int .duration) 60) }}. {{ index $ui "language" | default "Language" }}: {{ index $ui "video_language" | default "English" }}. {{ index $ui "subtitles" | default "Subtitles" }}: {{ $subtitles }}. {{ replace $partOf $partLink $link | safeHTML }}.</p>
+<p>{{ index $ui "duration" | default "Duration" }}: {{ printf "%d:%02d" (div (int .duration) 60) (mod (int .duration) 60) }}. {{ index $ui "language" | default "Language" }}: {{ index $ui "video_language" | default "English" }}. {{ index $ui "subtitles" | default "Subtitles" }}: {{ $subtitles }}.{{ if $partOf }} {{ replace $partOf $partLink $link | safeHTML }}.{{ end }}</p>
 {{- end -}}

@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.6"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.7"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -878,6 +878,23 @@ def join_topics(t, sep):
         items = [x.replace(sep.strip(), inner) for x in items]
     return sep.join(items)
 
+def apply_video_ui(lines, fm_end, lang):
+    """The source declares `trainingui:` (video with its own sentence): fills the labels
+    (duration, language, subtitles, video language) from video_ui.json. Returns (lines, delta)."""
+    try:
+        ui = json.loads(Path(__file__).with_name("video_ui.json").read_text(encoding="utf-8")).get(lang)
+    except (OSError, ValueError):
+        ui = None
+    start = next((i for i in range(1, fm_end) if lines[i].rstrip() == "trainingui:"), None)
+    if not ui or start is None:
+        return lines, 0
+    end = start + 1
+    while end < fm_end and lines[end][:1] in (" ", "\t"):
+        end += 1
+    keep = [l for l in lines[start + 1:end] if not re.match(r"\s+(duration|language|subtitles|video_language):", l)]
+    new = ["trainingui:"] + [f'  {k}: "{ui[k]}"' for k in ("duration", "language", "subtitles", "video_language")] + keep
+    return lines[:start] + new + lines[end:], len(new) - (end - start)
+
 def selftest():
     fm_src = '---\r\ntitle: "Old"\r\ndescription: "Old desc"\r\ntranslation: "x"\r\n---\r\nBody title: "keep"\r\n'
     got, done, miss = fm_replace(fm_src, {"title": 'title: "New"', "description": 'description: "N d"', "summary": 'summary: "s"'}, 'translation_fm: "v"')
@@ -886,7 +903,8 @@ def selftest():
     for ok, label in ((got == exp, "fm_replace lines"), (miss == ["summary"], "fm_replace missing"),
                       (fm_replace(got, {"title": 'title: "T2"'}, 'translation_fm: "v2"')[0].count("translation_fm") == 1, "fm_replace update"),
                       (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter"),
-                      (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B", "join_topics")):
+                      (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B", "join_topics"),
+                      (apply_video_ui(["---", "trainingui:", '  part_of: ""', "videos:", "---"], 4, "fr")[0][2:7] == ['  duration: "Durée"', '  language: "Langue"', '  subtitles: "Sous-titres"', '  video_language: "Anglais"', '  part_of: ""'], "apply_video_ui")):
         fm_bad += not ok
         print(("OK   " if ok else "FAIL ") + label)
     cases = [
@@ -1331,6 +1349,8 @@ def main():
         had = any(l.startswith("translation:") for l in lines[:fm_end])
         lines = [l for l in lines[:fm_end] if not l.startswith("translation:")] + [sig] + lines[fm_end:]
         shift = 0 if had else 1   # reported line numbers follow the written file
+        lines, delta = apply_video_ui(lines, fm_end, lang)
+        shift += delta
     elif lines and lines[0].lstrip().startswith("{{"):
         # shortcode template without front matter: trace in a Go comment (invisible on the site)
         sig = (f'{{{{/* translation: translate_md {VERSION} | glossary {GLOSSARY.get("version", "?")} | '

@@ -1,0 +1,68 @@
+{
+ "fr": {
+  "duration": "Durée",
+  "language": "Langue",
+  "subtitles": "Sous-titres",
+  "video_language": "Anglais"
+ },
+ "de": {
+  "duration": "Dauer",
+  "language": "Sprache",
+  "subtitles": "Untertitel",
+  "video_language": "Englisch"
+ },
+ "es": {
+  "duration": "Duración",
+  "language": "Idioma",
+  "subtitles": "Subtítulos",
+  "video_language": "Inglés"
+ },
+ "it": {
+  "duration": "Durata",
+  "language": "Lingua",
+  "subtitles": "Sottotitoli",
+  "video_language": "Inglese"
+ },
+ "ja": {
+  "duration": "再生時間",
+  "language": "言語",
+  "subtitles": "字幕",
+  "video_language": "英語"
+ },
+ "ko": {
+  "duration": "재생 시간",
+  "language": "언어",
+  "subtitles": "자막",
+  "video_language": "영어"
+ },
+ "nl": {
+  "duration": "Duur",
+  "language": "Taal",
+  "subtitles": "Ondertitels",
+  "video_language": "Engels"
+ },
+ "pt-br": {
+  "duration": "Duração",
+  "language": "Idioma",
+  "subtitles": "Legendas",
+  "video_language": "Inglês"
+ },
+ "pt-pt": {
+  "duration": "Duração",
+  "language": "Idioma",
+  "subtitles": "Legendas",
+  "video_language": "Inglês"
+ },
+ "zh-hans": {
+  "duration": "时长",
+  "language": "语言",
+  "subtitles": "字幕",
+  "video_language": "英语"
+ },
+ "ar": {
+  "duration": "المدة",
+  "language": "اللغة",
+  "subtitles": "الترجمة",
+  "video_language": "الإنجليزية"
+ }
+}
