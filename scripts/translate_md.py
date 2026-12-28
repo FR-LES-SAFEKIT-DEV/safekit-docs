@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.8"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.9"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -856,7 +856,7 @@ def fm_replace(text, new, sig):
         return text, {}, list(new)
     done = {}
     for i in range(1, end):
-        m = re.match(r"^(title|description)\s*[:=]", lines[i])
+        m = re.match(r"^(title|description|schemaFaq)\s*[:=]", lines[i])
         if m and m.group(1) in new:
             done[m.group(1)] = (fm_value(lines[i]), fm_value(new[m.group(1)]))
             lines[i] = new[m.group(1)]
@@ -897,7 +897,34 @@ def apply_video_ui(lines, fm_end, lang):
     new = ["trainingui:"] + [f'  {k}: "{ui[k]}"' for k in ("duration", "language", "subtitles", "video_language")] + keep
     return lines[:start] + new + lines[end:], len(new) - (end - start)
 
+def faq_parse(line):
+    """List of {"question", "answer"} of a front matter line `schemaFaq: [...]` (JSON), else None."""
+    m = re.match(r"^schemaFaq\s*:\s*(\[.*\])\s*$", line)
+    try:
+        data = json.loads(m.group(1)) if m else None
+    except ValueError:
+        return None
+    ok = isinstance(data, list) and all(isinstance(x, dict) and "question" in x and "answer" in x for x in data)
+    return data if ok else None
+
+def faq_texts(data):
+    return [t for it in data for t in (it["question"], it["answer"])]
+
+def faq_build(data, texts):
+    """schemaFaq line with the questions / answers replaced by `texts` (same order as faq_texts)."""
+    items = [dict(it, question=texts[2 * k], answer=texts[2 * k + 1]) for k, it in enumerate(data)]
+    return "schemaFaq: " + json.dumps(items, ensure_ascii=False)
+
+def faq_identical(src_line, out_line):
+    """Number of questions of the translated schemaFaq that are word for word those of the source."""
+    a, b = faq_parse(src_line), faq_parse(out_line)
+    if not a or not b:
+        return 0
+    return len({x["question"] for x in a} & {x["question"] for x in b})
+
 def selftest():
+    faq = 'schemaFaq: [{"question": "Q1?", "answer": "**A** 1"}, {"question": "Q2?", "answer": "A2"}]'
+    faq_fr = faq_build(faq_parse(faq), ["Q1 fr ?", 'R "1"', "Q2?", "R2"])
     fm_src = '---\r\ntitle: "Old"\r\ndescription: "Old desc"\r\ntranslation: "x"\r\n---\r\nBody title: "keep"\r\n'
     got, done, miss = fm_replace(fm_src, {"title": 'title: "New"', "description": 'description: "N d"', "summary": 'summary: "s"'}, 'translation_fm: "v"')
     exp = '---\r\ntitle: "New"\r\ndescription: "N d"\r\ntranslation: "x"\r\ntranslation_fm: "v"\r\n---\r\nBody title: "keep"\r\n'
@@ -906,6 +933,8 @@ def selftest():
                       (fm_replace(got, {"title": 'title: "T2"'}, 'translation_fm: "v2"')[0].count("translation_fm") == 1, "fm_replace update"),
                       (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter"),
                       (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B" and join_topics("A, B<br>C", ", ") == "A / B, C", "join_topics"),
+                      (faq_texts(faq_parse(faq)) == ["Q1?", "**A** 1", "Q2?", "A2"] and faq_parse(faq_fr)[0]["answer"] == 'R "1"'
+                       and faq_identical(faq, faq_fr) == 1 and faq_identical(faq, faq) == 2 and faq_parse("schemaFaq: [oops") is None, "schemaFaq parse/build/identical"),
                       (apply_video_ui(["---", "trainingui:", '  part_of: ""', "videos:", "---"], 4, "fr")[0][2:7] == ['  duration: "Durée"', '  language: "Langue"', '  subtitles: "Sous-titres"', '  video_language: "Anglais"', '  part_of: ""'], "apply_video_ui")):
         fm_bad += not ok
         print(("OK   " if ok else "FAIL ") + label)
@@ -1320,12 +1349,32 @@ def main():
             lines[idx] = before + t + after
     for row, cells in tables.items():
         lines[row] = "|".join(cells)
+    # structured FAQ (JSON in the front matter): questions and answers translated like any other text
+    faq_same = 0
+    for i in range(1, max(fm_end, 0)):
+        data = faq_parse(lines[i]) if (not a.fm_only or "schemaFaq" in a.fields.split(",")) else None
+        if not data:
+            continue
+        fctx = [Ctx(link_fix) for _ in faq_texts(data)]
+        fres = translate([encode(t, c) for t, c in zip(faq_texts(data), fctx)])
+        ftexts = [decode(r, c).strip() for r, c in zip(fres, fctx)]
+        src_faq = lines[i]
+        lines[i] = faq_build(data, ftexts)
+        if NATIVE:
+            lines[i] = bold_html_fallback(lines[i])
+        faq_same += faq_identical(src_faq, lines[i]) if lang.split("-")[0] != a.src.split("-")[0] else 0
+        print(f"schemaFaq: {len(data)} question(s) translated")
+    if faq_same:
+        print(f"WARNING: schemaFaq: {faq_same} question(s) identical to the source (not translated?)")
     if a.fm_only:
         new = {}
         for j in jobs:
             mk = re.match(r"\s*(title|description)\b", lines[j[0]]) if isinstance(j[0], int) else None
             if mk:
                 new[mk.group(1)] = lines[j[0]]
+        for i in range(1, max(fm_end, 0)):
+            if lines[i].startswith("schemaFaq") and "schemaFaq" in a.fields.split(","):
+                new["schemaFaq"] = lines[i]
         sig = f'translation_fm: "translate_md {VERSION} | glossary {GLOSSARY.get("version", "?")} | {time.strftime("%Y-%m-%d")}"'
         tgt = Path(a.target)
         if not tgt.exists():
@@ -1338,7 +1387,7 @@ def main():
         limits = dict(zip(("title", "description"), fm_limits(lang)))
         for k, (ov, nv) in done.items():
             print(f"FM {k}: {len(ov)} -> {len(nv)}")
-            if len(nv) > limits[k]:
+            if len(nv) > limits.get(k, 10**9):
                 print(f"WARNING: {k} too long: {len(nv)} characters (max {limits[k]})")
         if done and not a.dry_run:
             open(tgt, "w", encoding="utf-8", newline="").write(text)
