@@ -61,7 +61,7 @@ translation: "translate_md 2026-12-28.2 | glossary 2026-12-28.1 | Translation LL
   * [仮想 IP に関するよくある質問](#virtual-ip-faq)
   * [🔍 SafeKit を探索する](#hub)
 
-![Eviden SafeKit における仮想 IP の動作比較図：アクティブノードにフローティング IP を表示する mirror クラスター全ノードにネットワーク負荷分散を表示する farm クラスター。](/images/en/vip-3-1024.jpg "w:512")
+![Eviden SafeKit における仮想 IP の動作比較図：アクティブノードにフローティング IP を表示する mirror クラスター vs. 全ノードにネットワーク負荷分散を表示する farm クラスター。](/images/en/vip-3-1024.jpg "w:512")
 
 **SafeKit における mirror クラスターと <span class="notranslate farm-term" translate="no">farm</span> クラスターの仮想 IP 実装**。
 
