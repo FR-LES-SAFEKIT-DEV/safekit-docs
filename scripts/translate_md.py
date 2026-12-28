@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.7"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.8"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -876,6 +876,8 @@ def join_topics(t, sep):
     items = [x.strip() for x in re.split(r"\s*<br\s*/?>\s*", t)]
     if inner:
         items = [x.replace(sep.strip(), inner) for x in items]
+    elif sep == ", ":
+        items = [x.replace(", ", " / ") for x in items]
     return sep.join(items)
 
 def apply_video_ui(lines, fm_end, lang):
@@ -903,7 +905,7 @@ def selftest():
     for ok, label in ((got == exp, "fm_replace lines"), (miss == ["summary"], "fm_replace missing"),
                       (fm_replace(got, {"title": 'title: "T2"'}, 'translation_fm: "v2"')[0].count("translation_fm") == 1, "fm_replace update"),
                       (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter"),
-                      (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B", "join_topics"),
+                      (join_topics("A、B<br>C", "、") == "A，B、C" and join_topics("A<br> B", ", ") == "A, B" and join_topics("A, B<br>C", ", ") == "A / B, C", "join_topics"),
                       (apply_video_ui(["---", "trainingui:", '  part_of: ""', "videos:", "---"], 4, "fr")[0][2:7] == ['  duration: "Durée"', '  language: "Langue"', '  subtitles: "Sous-titres"', '  video_language: "Anglais"', '  part_of: ""'], "apply_video_ui")):
         fm_bad += not ok
         print(("OK   " if ok else "FAIL ") + label)
