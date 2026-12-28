@@ -1,10 +1,10 @@
 ---
-title: "Cluster HA vs. sistema tolerante a falhas"
+title: "SafeKit vs. Stratus: cluster HA ou servidor tolerante a falhas?"
 canonical: "https://safekit.eviden.com/pt-pt/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
 description: "SafeKit vs. Stratus ftServer, everRun e ztC: cluster de alta disponibilidade ou tolerância a falhas? Compare RTO, falhas de software, atualizações, locais e custos."
 category: "best-practises"
 lang: "pt-pt"
-topics: "Resposta rápida: SafeKit vs. Stratus, Índice, Qual é a diferença entre alta disponibilidade e tolerância a falhas?, A linha de produtos tolerantes a falhas Stratus, Prós e contras: SafeKit vs. Stratus vs. VMware FT, Quando escolher o Stratus e quando escolher SafeKit, Perguntas Frequentes: SafeKit vs. Stratus e tolerância a falhas, Fontes"
+topics: "Resposta rápida: SafeKit vs. Stratus, Índice, Qual é a diferença entre alta disponibilidade e tolerância a falhas?, A linha de produtos tolerantes a falhas Stratus, Prós e contras: SafeKit vs. Stratus vs. VMware FT, Quando escolher Stratus e quando escolher SafeKit, Perguntas Frequentes: SafeKit vs. Stratus e tolerância a falhas, Fontes"
 hashpart: "quick-answer-safekit-vs-stratus, table-of-contents, what-is-the-difference-between-high-availability-and-fault-tolerance, stratus-product-line, pros-and-cons-of-high-availability-and-fault-tolerance, when-to-choose-stratus-or-safekit, faq-safekit-vs-stratus, sources"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
@@ -17,10 +17,10 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Is SafeKit an alternative to Stratus everRun?", "answer": "**Yes, for applications that can restart.** Both run on two standard servers. everRun protects whole virtual machines on its own KVM-based host, with an HA level and a fault-tolerant (FT) level. SafeKit runs on your existing Windows or Linux servers, VMs or cloud instances and protects either the application or the VM, with real-time replication and automatic failover in about one minute."}, {"question": "Does fault tolerance protect against software failures?", "answer": "**Not against failures inside the protected system.** A fault-tolerant server or VM runs the operating system and the application as a single image. It masks hardware failures, but a crash or hang of the application or of the guest operating system occurs in that single image. SafeKit detects application failures with checkers and restarts the application, locally or on the other server, in a separate operating system."}, {"question": "What is the recovery time of SafeKit compared with Stratus?", "answer": "On a hardware failure, a fault-tolerant system has a recovery time (RTO) of zero: the application keeps running. SafeKit restarts the application on the other server in about one minute. Both lose no committed data (RPO = 0): SafeKit uses synchronous replication."}, {"question": "Can Stratus or SafeKit run across two sites?", "answer": "**Yes, both, within metro distances.** Stratus documents everRun SplitSite with a mandatory quorum service and a maximum round-trip latency of 10 ms for HA VMs and 2 ms for FT VMs. SafeKit runs its two nodes in two computer rooms or two sites on a low-latency LAN or stretched VLAN. Stratus ftServer and ztC Endurance are single systems located in one place."}, {"question": "Does SafeKit require specific hardware?", "answer": "**No.** SafeKit is software installed on standard physical servers, virtual machines or cloud instances running Windows or Linux, with no shared storage and no dedicated hypervisor."}]
-translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
+translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.2 | Translation LLM | 53 expressions"
 ---
 
-# SafeKit vs. Stratus: cluster de alta disponibilidade ou servidor tolerante a falhas? {#ha-cluster-vs-fault-tolerant-system}
+# SafeKit vs. Stratus: Cluster de alta disponibilidade ou servidor tolerante a falhas? {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 
@@ -36,7 +36,7 @@ SafeKit vs. Stratus ftServer, everRun e ztC: cluster de alta disponibilidade ou 
 
 ## Resposta rápida: SafeKit vs. Stratus {#quick-answer-safekit-vs-stratus}
 
-**A Stratus** vende plataformas tolerantes a falhas (ztC Endurance, ftServer, ztC Edge) e software de tolerância a falhas (everRun). Estas mantêm um servidor ou uma máquina virtual a funcionar através de falhas de hardware **sem reinicialização (RTO = 0)**.
+**Stratus** vende plataformas tolerantes a falhas (ztC Endurance, ftServer, ztC Edge) e software de tolerância a falhas (everRun). Estas mantêm um servidor ou uma máquina virtual a funcionar através de falhas de hardware **sem reinicialização (RTO = 0)**.
 
 **SafeKit** é um software de alta disponibilidade para Windows e Linux. Replica dados de forma síncrona entre dois servidores padrão e **reinicia a aplicação no outro servidor em cerca de um minuto**, sem perda de dados (RPO = 0).
 
@@ -49,7 +49,7 @@ Escolha um sistema tolerante a falhas quando nenhuma interrupção é aceitável
   * [Qual é a diferença entre alta disponibilidade e tolerância a falhas?](#what-is-the-difference-between-high-availability-and-fault-tolerance)
   * [A linha de produtos tolerantes a falhas Stratus](#stratus-product-line)
   * [Prós e contras: SafeKit vs. Stratus vs. VMware FT](#pros-and-cons-of-high-availability-and-fault-tolerance)
-  * [Quando escolher o Stratus e quando escolher SafeKit](#when-to-choose-stratus-or-safekit)
+  * [Quando escolher Stratus e quando escolher SafeKit](#when-to-choose-stratus-or-safekit)
   * [Perguntas Frequentes: SafeKit vs. Stratus e tolerância a falhas](#faq-safekit-vs-stratus)
   * [Fontes](#sources)
   * [🔍 Explore SafeKit](#hub)
@@ -81,38 +81,38 @@ Em todos os três casos, o sistema operativo e a aplicação são executados com
 
 ## A linha de produtos tolerantes a falhas Stratus {#stratus-product-line}
 
-Os produtos Stratus são agora vendidos pela Penguin Solutions. A linha de produtos atual, conforme descrita pelo fornecedor:
+Os produtos Stratus são agora vendidos pela Penguin Solutions. A linha atual de produtos, conforme descrita pelo fornecedor:
 
 Produto | Tipo | Principais características (documentação do fornecedor)  
 ---|---|---  
-**Stratus ztC Endurance** | Hardware tolerante a falhas | Quatro pares de módulos redundantes e substituíveis a quente (computação, armazenamento, E/S, energia) que funcionam como um único sistema. Suporta Windows Server (com Hyper-V opcional), Red Hat Enterprise Linux, Oracle Linux e VMware vSphere. Anunciado com 99,99999% de disponibilidade, sujeito a peças autorizadas, um contrato de suporte ativo e atualizações recomendadas.  
-**Servidor Stratus ft** | Hardware tolerante a falhas | Tolerância a falhas baseada em hardware, sem um único ponto de falha, anunciada com mais de 99,999% de disponibilidade.  
+**Stratus ztC Endurance** | Hardware tolerante a falhas | Quatro pares de módulos redundantes, substituíveis a quente (computação, armazenamento, E/S, energia) que funcionam como um único sistema. Suporta Windows Server (com Hyper-V opcional), Red Hat Enterprise Linux, Oracle Linux e VMware vSphere. Anunciado com 99,99999% de disponibilidade, sujeito a peças autorizadas, um contrato de suporte ativo e atualizações recomendadas.  
+**Stratus ftServer** | Hardware tolerante a falhas | Tolerância a falhas baseada em hardware, sem um único ponto de falha, anunciada com mais de 99,999% de disponibilidade.  
 **Stratus everRun** | Software em dois servidores padrão | Protege máquinas virtuais num anfitrião baseado em KVM instalado em duas máquinas físicas. Dois níveis por VM: **HA** (algumas falhas requerem um reinício automático da VM, para aplicações que toleram interrupções de alguns minutos) e **FT** (sem tempo de inatividade em caso de falha de hardware). Opção SplitSite para dois locais.  
 **Stratus ztC Edge** | Plataforma de ponta | Plataforma de computação de ponta robusta com virtualização integrada e proteção automatizada para locais de tecnologia operacional.  
   
-O produto mais próximo do SafeKit é **o everRun**: ambos utilizam dois servidores padrão. A diferença reside no nível de proteção: o everRun protege **máquinas virtuais** no seu próprio anfitrião de virtualização, enquanto SafeKit protege uma **aplicação ou uma VM** nos seus servidores Windows ou Linux existentes, VMs ou instâncias na nuvem.
+O produto mais próximo do SafeKit é **everRun**: ambos utilizam dois servidores padrão. A diferença reside no nível de proteção: everRun protege **máquinas virtuais** no seu próprio anfitrião de virtualização, enquanto SafeKit protege uma **aplicação ou uma VM** nos seus servidores Windows ou Linux existentes, VMs ou instâncias na nuvem.
 
 ## Prós e contras: SafeKit vs. Stratus vs. VMware FT {#pros-and-cons-of-high-availability-and-fault-tolerance}
 
-**Comparação entre SafeKit, os produtos tolerantes a falhas da Stratus e VMware vSphere Fault Tolerance**
+**Comparação entre SafeKit, os produtos tolerantes a falhas Stratus e VMware vSphere Fault Tolerance**
 
-Critérios | SafeKit (software de cluster de alta disponibilidade) | Stratus ztC Endurance / ftServer | Stratus everRun | VMware vSphere FT  
+Critérios | SafeKit (software de cluster de alta disponibilidade) | Stratus ztC Endurance/ftServer | Stratus everRun | VMware vSphere FT  
 ---|---|---|---|---  
-Hardware | Qualquer servidor físico padrão, máquina virtual ou instância na nuvem | Hardware tolerante a falhas da Stratus | Dois servidores x86 padrão com o anfitrião everRun | Hosts ESXi com CPUs compatíveis com vMotion e uma rede de registo de 10 Gbit  
+Hardware | Qualquer servidor físico padrão, máquina virtual ou instância na nuvem | Hardware tolerante a falhas Stratus | Dois servidores x86 padrão com o anfitrião everRun | Hosts ESXi com CPUs compatíveis com vMotion e uma rede de registo de 10 Gbit  
 Sistemas operativos | Windows e Linux | Windows Server, RHEL, Oracle Linux, VMware vSphere | Máquinas virtuais convidadas no anfitrião everRun baseado em KVM | Máquinas Virtuais Convidado no vSphere  
 O que está protegido | A aplicação (ou uma máquina virtual completa com Hyper-V ou KVM) | O servidor inteiro | Máquinas Virtuais Completas | Máquinas Virtuais Completas  
 Falha de hardware | A aplicação foi reiniciada no outro servidor | Sem interrupções | Nível FT: sem interrupções. Nível HA: algumas falhas requerem reinicialização da VM | Sem interrupções  
-Falha da aplicação ou do sistema operativo | Detetado pelos verificadores; aplicação reiniciada localmente ou no outro servidor, num sistema operativo separado | Não mascarado: imagem única do sistema operativo e da aplicação | Não mascarado ao nível de FT: imagem única de VM | Não mascarado: imagem única da máquina virtual  
+Falha da aplicação ou do sistema operativo | Detetado pelos verificadores; aplicação reiniciada localmente ou no outro servidor, num sistema operativo separado | Cobre falhas de hardware; uma aplicação ou o sistema operativo falha na imagem única do sistema e precisa de ser reiniciado | O nível FT abrange falhas de hardware; uma aplicação ou o sistema operativo convidado falha na imagem da VM única e precisa de ser reiniciado | Cobre falhas do anfitrião; uma aplicação ou o sistema operativo convidado falha na imagem da máquina virtual e precisa de ser reiniciado  
 Tempo de recuperação (RTO) | Cerca de 1 minuto | 0 em caso de falha de hardware | 0 (FT) ou uma reinicialização da VM (HA) | 0 em caso de falha do anfitrião  
 Perda de dados (RPO) | 0 (replicação síncrona) | 0 | 0 | 0  
 Atualizações do sistema operativo e das aplicações | Servidor a servidor; as versões N e N+1 podem coexistir | Imagem única: uma atualização que requer reinicialização interrompe a aplicação | Imagem de máquina virtual única | Imagem de máquina virtual única  
-Dois quartos ou dois locais | Sim, numa LAN de baixa latência ou numa VLAN estendida | Não: um sistema num só lugar | Sim, com SplitSite: quórum necessário, ≤10 ms RTT (VMs HA), ≤2 ms RTT (VMs FT) | Opção de Tolerância a Falhas do Metro Cluster no vSphere 8 (consulte a documentação do fornecedor)  
+Dois quartos ou dois locais | Sim, numa LAN de baixa latência ou numa VLAN estendida | Chassi único: componentes redundantes num único sistema e numa única localização | Sim, com SplitSite: quórum necessário, ≤10 ms RTT (VMs HA), ≤2 ms RTT (VMs FT) | Opção de Tolerância a Falhas do Metro Cluster no vSphere 8 (consulte a documentação do fornecedor)  
 Limites de tamanho | Alguns TB e menos de cerca de 1 milhão de ficheiros replicados por módulo mirror ; até 32 módulos mirror por cluster | Por modelo de plataforma | Por cada sistema everRun | Até 2 vCPUs por VM FT (vSphere Standard/Enterprise), até 8 (Enterprise Plus, VVF)  
-Modelo de custos | Licença de software perpétua por servidor, para os servidores que já possui | Hardware dedicado e contrato de suporte | Licença de software e suporte em dois servidores | Incluído nas edições do vSphere; requer licenciamento do vSphere  
+Modelo de custos | Licença de software perpétua por servidor, para os servidores que já possui | Hardware dedicado e contrato de suporte | Licença de software e suporte em dois servidores | Incluído nas edições vSphere ; requer licenciamento vSphere  
   
 **Em resumo**, os sistemas tolerantes a falhas **não apresentam interrupções em caso de falhas de hardware**. SafeKit permite **um reinício em um minuto**, mas também cobre **falhas de software**, **atualizações contínuas** e **dois locais**, em **servidores padrão** **sem armazenamento partilhado**.
 
-## Quando escolher o Stratus e quando escolher SafeKit {#when-to-choose-stratus-or-safekit}
+## Quando escolher Stratus e quando escolher SafeKit {#when-to-choose-stratus-or-safekit}
 
 ### Quando um sistema tolerante a falhas é a melhor opção {#when-to-choose-fault-tolerance}
 
@@ -136,19 +136,19 @@ Para mais informações sobre os objetivos de recuperação, consulte [RPO e RTO
 
 ### SafeKit é uma alternativa ao Stratus everRun? {#is-safekit-an-alternative-to-stratus-everrun}
 
-**Sim, para aplicações que podem ser reiniciadas.** Ambas funcionam em dois servidores padrão. O everRun protege máquinas virtuais inteiras no seu próprio anfitrião baseado em KVM, com um nível de HA e um nível de tolerância a falhas (FT). SafeKit funciona nos seus servidores Windows ou Linux existentes, VMs ou instâncias na nuvem e protege a aplicação ou a VM, com replicação em tempo real e failover automático em cerca de um minuto.
+**Sim, para aplicações que podem ser reiniciadas.** Ambas funcionam em dois servidores padrão. everRun protege máquinas virtuais inteiras no seu próprio anfitrião baseado em KVM, com um nível de HA e um nível de tolerância a falhas (FT). SafeKit funciona nos seus servidores Windows ou Linux existentes, VMs ou instâncias na nuvem e protege a aplicação ou a VM, com replicação em tempo real e failover automático em cerca de um minuto.
 
 ### A tolerância a falhas protege contra falhas de software? {#does-fault-tolerance-protect-against-software-failures}
 
 **Não contra falhas dentro do sistema protegido.** Um servidor ou máquina virtual tolerante a falhas executa o sistema operativo e a aplicação como uma única imagem. Mascaram-se falhas de hardware, mas uma falha ou bloqueio da aplicação ou do sistema operativo convidado ocorre nessa única imagem. SafeKit deteta falhas da aplicação com verificadores e reinicia a aplicação, localmente ou no outro servidor, num sistema operativo separado.
 
-### Qual é o tempo de recuperação do SafeKit em comparação com o Stratus? {#recovery-time-safekit-vs-stratus}
+### Qual é o tempo de recuperação do SafeKit em comparação com Stratus? {#recovery-time-safekit-vs-stratus}
 
 Em caso de falha de hardware, um sistema tolerante a falhas tem um tempo de recuperação (RTO) de zero: a aplicação continua a funcionar. SafeKit reinicia a aplicação no outro servidor em cerca de um minuto. Ambos não perdem dados confirmados (RPO = 0): SafeKit utiliza replicação síncrona.
 
-### O Stratus ou SafeKit podem ser executados em dois locais diferentes? {#two-sites-stratus-safekit}
+### Stratus ou SafeKit podem ser executados em dois locais diferentes? {#two-sites-stratus-safekit}
 
-**Sim, ambos, dentro de distâncias de metro.** O Stratus documenta o everRun SplitSite com um serviço de quórum obrigatório e uma latência máxima de ida e volta de 10 ms para máquinas virtuais de alta disponibilidade e 2 ms para máquinas virtuais de tolerância a falhas. SafeKit executa os seus dois nós em duas salas de computadores ou dois locais numa LAN de baixa latência ou VLAN estendida. O Stratus ftServer e o ztC Endurance são sistemas únicos localizados num só lugar.
+**Sim, ambos, dentro de distâncias de metro.** Stratus documenta everRun SplitSite com um serviço de quórum obrigatório e uma latência máxima de ida e volta de 10 ms para máquinas virtuais de alta disponibilidade e 2 ms para máquinas virtuais de tolerância a falhas. SafeKit executa os seus dois nós em duas salas de computadores ou dois locais numa LAN de baixa latência ou VLAN estendida. Stratus ftServer e ztC Endurance são sistemas únicos localizados num só lugar.
 
 ### SafeKit requer hardware específico? {#does-safekit-require-specific-hardware}
 
@@ -160,8 +160,8 @@ As informações sobre produtos de terceiros provêm da documentação pública 
 
   * Penguin Solutions: [Plataformas de computação tolerantes a falhas (Stratus)](https://www.penguinsolutions.com/en-us/solutions/fault-tolerant-computing-platforms)
   * Penguin Solutions: [Stratus ztC Endurance](https://www.penguinsolutions.com/en-us/products/stratus-ztc-endurance)
-  * Documentação do Stratus everRun: [Modos de operação](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/N_ModesOfOp.htm), [Operação de alta disponibilidade](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/O_HA_Ops.htm), [Criação de uma configuração SplitSite](https://everrundoc.stratus.com/7.9.4.1/en-us/Content/Help/P02_Support/C03_SysRef/S05_ALSRConfig/N_ALSR.htm)
-  * Broadcom: [Requisitos, limites e licenciamento da Tolerância a Falhas do vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-availability/providing-fault-tolerance-for-virtual-machines/fault-tolerance-requirements-limits-and-licensing.html)
+  * Documentação Stratus everRun: [Modos de operação](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/N_ModesOfOp.htm), [Operação de alta disponibilidade](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/O_HA_Ops.htm), [Criação de uma configuração SplitSite](https://everrundoc.stratus.com/7.9.4.1/en-us/Content/Help/P02_Support/C03_SysRef/S05_ALSRConfig/N_ALSR.htm)
+  * Broadcom: [Requisitos, limites e licenciamento da Tolerância a Falhas vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-availability/providing-fault-tolerance-for-virtual-machines/fault-tolerance-requirements-limits-and-licensing.html)
 
 Stratus, ftServer, everRun, SplitSite e ztC são marcas comerciais da Penguin Solutions. VMware e vSphere são marcas comerciais da Broadcom. Todas as outras marcas comerciais são propriedade dos seus respetivos proprietários.
 

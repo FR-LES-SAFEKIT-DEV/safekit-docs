@@ -1,10 +1,10 @@
 ---
 title: "SafeKit versus Stratus: HA-cluster of fouttolerante server?"
 canonical: "https://safekit.eviden.com/nl/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "SafeKit versus Stratus ftServer, everRun en ztC: HA-cluster of fouttolerantie? Vergelijk RTO, softwarefouten, upgrades, sites en kosten."
+description: "SafeKit versus Stratus ftServer, everRun en ztC: HA-cluster of fouttolerantie? Vergelijk RTO, softwarefouten, upgrades, locaties en kosten."
 category: "best-practises"
 lang: "nl"
-topics: "Snel antwoord: SafeKit versus Stratus, Inhoudsopgave, Wat is het verschil tussen hoge beschikbaarheid en fouttolerantie?, De fouttolerante productlijn van Stratus, Voor- en nadelen: SafeKit vs. Stratus vs. VMware FT, Wanneer kiest u voor Stratus en wanneer voor SafeKit, Veelgestelde vragen: SafeKit versus Stratus en fouttolerantie, Bronnen"
+topics: "Snel antwoord: SafeKit versus Stratus, Inhoudsopgave, Wat is het verschil tussen hoge beschikbaarheid en fouttolerantie?, De fouttolerante productlijn Stratus, Voor- en nadelen: SafeKit vs. Stratus vs. VMware FT, Wanneer kiest u voor Stratus en wanneer voor SafeKit, Veelgestelde vragen: SafeKit versus Stratus en fouttolerantie, Bronnen"
 hashpart: "quick-answer-safekit-vs-stratus, table-of-contents, what-is-the-difference-between-high-availability-and-fault-tolerance, stratus-product-line, pros-and-cons-of-high-availability-and-fault-tolerance, when-to-choose-stratus-or-safekit, faq-safekit-vs-stratus, sources"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Is SafeKit an alternative to Stratus everRun?", "answer": "**Yes, for applications that can restart.** Both run on two standard servers. everRun protects whole virtual machines on its own KVM-based host, with an HA level and a fault-tolerant (FT) level. SafeKit runs on your existing Windows or Linux servers, VMs or cloud instances and protects either the application or the VM, with real-time replication and automatic failover in about one minute."}, {"question": "Does fault tolerance protect against software failures?", "answer": "**Not against failures inside the protected system.** A fault-tolerant server or VM runs the operating system and the application as a single image. It masks hardware failures, but a crash or hang of the application or of the guest operating system occurs in that single image. SafeKit detects application failures with checkers and restarts the application, locally or on the other server, in a separate operating system."}, {"question": "What is the recovery time of SafeKit compared with Stratus?", "answer": "On a hardware failure, a fault-tolerant system has a recovery time (RTO) of zero: the application keeps running. SafeKit restarts the application on the other server in about one minute. Both lose no committed data (RPO = 0): SafeKit uses synchronous replication."}, {"question": "Can Stratus or SafeKit run across two sites?", "answer": "**Yes, both, within metro distances.** Stratus documents everRun SplitSite with a mandatory quorum service and a maximum round-trip latency of 10 ms for HA VMs and 2 ms for FT VMs. SafeKit runs its two nodes in two computer rooms or two sites on a low-latency LAN or stretched VLAN. Stratus ftServer and ztC Endurance are single systems located in one place."}, {"question": "Does SafeKit require specific hardware?", "answer": "**No.** SafeKit is software installed on standard physical servers, virtual machines or cloud instances running Windows or Linux, with no shared storage and no dedicated hypervisor."}]
-translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
+translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.2 | Translation LLM | 53 expressions"
 ---
 
 # SafeKit versus Stratus: HA-cluster of fouttolerante server? {#ha-cluster-vs-fault-tolerant-system}
@@ -26,7 +26,7 @@ translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LL
 
 <div class="hero-copy">
 
-SafeKit versus Stratus ftServer, everRun en ztC: HA-cluster of fouttolerantie? Vergelijk RTO, softwarefouten, upgrades, sites en kosten.
+SafeKit versus Stratus ftServer, everRun en ztC: HA-cluster of fouttolerantie? Vergelijk RTO, softwarefouten, upgrades, locaties en kosten.
 
 </div>
 
@@ -47,7 +47,7 @@ Kies een fouttolerant systeem wanneer geen enkele onderbreking acceptabel is en 
 ## Inhoudsopgave {#table-of-contents}
 
   * [Wat is het verschil tussen hoge beschikbaarheid en fouttolerantie?](#what-is-the-difference-between-high-availability-and-fault-tolerance)
-  * [De fouttolerante productlijn van Stratus](#stratus-product-line)
+  * [De fouttolerante productlijn Stratus](#stratus-product-line)
   * [Voor- en nadelen: SafeKit vs. Stratus vs. VMware FT](#pros-and-cons-of-high-availability-and-fault-tolerance)
   * [Wanneer kiest u voor Stratus en wanneer voor SafeKit](#when-to-choose-stratus-or-safekit)
   * [Veelgestelde vragen: SafeKit versus Stratus en fouttolerantie](#faq-safekit-vs-stratus)
@@ -79,36 +79,36 @@ Fouttolerantie wordt op drie manieren geïmplementeerd:
 
 In alle drie de gevallen worden het besturingssysteem en de toepassing uitgevoerd als **één enkele image**. Fouttolerantie maskeert hardwarestoringen, maar een crash of vastloper van de toepassing of van het gastbesturingssysteem vindt plaats in die ene image en wordt niet gemaskeerd.
 
-## De fouttolerante productlijn van Stratus {#stratus-product-line}
+## De fouttolerante productlijn Stratus {#stratus-product-line}
 
-Stratus-producten worden nu verkocht door Penguin Solutions. Het huidige assortiment, zoals beschreven door de leverancier:
+Stratus producten worden nu verkocht door Penguin Solutions. Het huidige productassortiment, zoals beschreven door de leverancier:
 
 Product | Type | Belangrijkste kenmerken (leveranciersdocumentatie)  
 ---|---|---  
-**Stratus ztC Endurance** | Fouttolerante hardware | Vier paar redundante, hot-swappable modules (rekenkracht, opslag, I/O, stroom) die als één systeem fungeren. Ondersteunt Windows Server (met optionele Hyper-V), Red Hat Enterprise Linux, Oracle Linux en VMware vSphere. Geadverteerd met 99,99999% beschikbaarheid, onder voorbehoud van geautoriseerde onderdelen, een actief ondersteuningscontract en aanbevolen updates.  
+**Stratus ztC Endurance** | Fouttolerante hardware | Vier paar redundante, hot-swappable modules (rekenkracht, opslag, I/O, stroom) die fungeren als één systeem. Ondersteunt Windows Server (met optionele Hyper-V), Red Hat Enterprise Linux, Oracle Linux en VMware vSphere. Geadverteerd met 99,99999% beschikbaarheid, onder voorbehoud van geautoriseerde onderdelen, een actief ondersteuningscontract en aanbevolen updates.  
 **Stratus ftServer** | Fouttolerante hardware | Hardwarematige fouttolerantie zonder single point of failure, geadverteerd met een beschikbaarheid van meer dan 99,999%.  
-**Stratus everRun** | Software op twee standaardservers | Beschermt virtuele machines op een KVM-gebaseerde host die op twee fysieke machines is geïnstalleerd. Twee niveaus per VM: **HA** (sommige storingen vereisen een automatische herstart van de VM, voor toepassingen die onderbrekingen van enkele minuten tolereren) en **FT** (geen downtime bij een hardwarestoring). SplitSite-optie voor twee sites.  
+**Stratus everRun** | Software op twee standaardservers | Beschermt virtuele machines op een KVM-gebaseerde host die op twee fysieke machines is geïnstalleerd. Twee niveaus per VM: **HA** (sommige storingen vereisen een automatische herstart van de VM, voor toepassingen die onderbrekingen van enkele minuten tolereren) en **FT** (geen downtime bij een hardwarestoring). SplitSite optie voor twee sites.  
 **Stratus ztC Edge** | Edgeplatform | Robuust edgecomputingplatform met ingebouwde virtualisatie en geautomatiseerde beveiliging voor OT-locaties.  
   
 Het product dat het meest op SafeKit lijkt, is **everRun**: beide gebruiken twee standaardservers. Het verschil zit in het beschermingsniveau: everRun beschermt **virtuele machines** op zijn eigen virtualisatiehost, terwijl SafeKit een **toepassing of een VM** beschermt op uw bestaande Windows- of Linux-servers, VM's of cloudinstanties.
 
 ## Voor- en nadelen: SafeKit vs. Stratus vs. VMware FT {#pros-and-cons-of-high-availability-and-fault-tolerance}
 
-**Vergelijking van SafeKit, de fouttolerante producten van Stratus en VMware vSphere Fault Tolerance**
+**Vergelijking van SafeKit, de fouttolerante producten Stratus en VMware vSphere Fault Tolerance**
 
-Criteria | SafeKit (software HA-cluster) | Stratus ztC Endurance / ftServer | Stratus everRun | VMware vSphere FT  
+Criteria | SafeKit (software HA-cluster) | Stratus ztC Endurance/ftServer | Stratus everRun | VMware vSphere FT  
 ---|---|---|---|---  
-Hardware | Elke standaard fysieke server, VM of cloudinstantie | Fouttolerante hardware van Stratus | Twee standaard x86-servers met de everRun-host | ESXi-hosts met vMotion-compatibele CPU's en een 10 Gbit-lognetwerk  
-Besturingssystemen | Windows en Linux | Windows Server, RHEL, Oracle Linux, VMware vSphere | Gast-VM's op de KVM-gebaseerde host van everRun | Gast-VM's op vSphere  
+Hardware | Elke standaard fysieke server, VM of cloudinstantie | Fouttolerante hardware Stratus | Twee standaard x86-servers met de everRun host | ESXi-hosts met vMotion-compatibele CPU's en een 10 Gbit-lognetwerk  
+Besturingssystemen | Windows en Linux | Windows Server, RHEL, Oracle Linux, VMware vSphere | Gast-VM's op de KVM-gebaseerde host everRun | Gast-VM's op vSphere  
 Wat is beschermd? | De toepassing (of een volledige VM met Hyper-V of KVM) | De hele server | Volledige VM's | Volledige VM's  
 Hardwarestoring | De toepassing is opnieuw gestart op de andere server | Geen onderbreking | FT-niveau: geen onderbreking. HA-niveau: sommige storingen vereisen een herstart van de VM | Geen onderbreking  
-Toepassings- of besturingssysteemfout | Gedetecteerd door checkers; toepassing opnieuw gestart lokaal of op de andere server, in een afzonderlijk besturingssysteem | Niet gemaskeerd: één OS- en applicatie-image | Niet gemaskeerd op FT-niveau: enkele VM-image | Niet gemaskeerd: enkele VM-image  
+Toepassings- of besturingssysteemfout | Gedetecteerd door checkers; toepassing opnieuw gestart lokaal of op de andere server, in een afzonderlijk besturingssysteem | Dekt hardwarestoringen; een applicatie- of besturingssysteemcrash treedt op in de single system image en vereist een herstart | Het FT-niveau dekt hardwarestoringen; een applicatie of gast-OS crasht in de afzonderlijke VM-image en moet opnieuw worden opgestart | Dekt hoststoringen af; een toepassing of gast-OS crasht in de afzonderlijke VM-image en moet opnieuw worden opgestart  
 Hersteltijd (RTO) | Ongeveer 1 minuut | 0 bij hardwarestoring | 0 (FT) of een VM-herstart (HA) | 0 bij hostfout  
 Gegevensverlies (RPO) | 0 (synchrone replicatie) | 0 | 0 | 0  
 Upgrades van besturingssysteem en applicatie | Server per server; versies N en N+1 kunnen naast elkaar bestaan | Enkele afbeelding: een update die een herstart vereist, onderbreekt de toepassing | Enkele VM-image | Enkele VM-image  
-Twee kamers of twee plaatsen | Ja, op een LAN met lage latentie of stretched VLAN | Nee: één systeem op één plek | Ja, met SplitSite: quorum vereist, ≤10 ms RTT (HA-VM's), ≤2 ms RTT (FT-VM's) | De optie Metro Cluster Fault Tolerance in vSphere 8 (zie de documentatie van de leverancier)  
+Twee kamers of twee plaatsen | Ja, op een LAN met lage latentie of stretched VLAN | Enkel chassis: redundante componenten in één systeem en op één locatie | Ja, met SplitSite: quorum vereist, ≤10 ms RTT (HA-VM's), ≤2 ms RTT (FT-VM's) | De optie Metro Cluster Fault Tolerance in vSphere 8 (zie de documentatie van de leverancier)  
 Groottebeperkingen | Enkele TB's en minder dan ongeveer 1 miljoen gerepliceerde bestanden per mirror-module ; tot 32 mirror-modules per cluster | Per platformmodel | Per everRun-systeem | Tot 2 vCPU's per FT VM (vSphere Standard/Enterprise), tot 8 (Enterprise Plus, VVF)  
-Kostenmodel | Perpetuele softwarelicentie per server, op servers die u al heeft | Toegewijde hardware en ondersteuningscontract | Softwarelicentie en ondersteuning op twee servers | Inbegrepen in vSphere-edities; vereist vSphere-licentieverlening  
+Kostenmodel | Perpetuele softwarelicentie per server, op servers die u al heeft | Toegewijde hardware en ondersteuningscontract | Softwarelicentie en ondersteuning op twee servers | Inbegrepen in vSphere-edities; vereist vSphere licentieverlening  
   
 **Kortom**, fouttolerante systemen geven **nul onderbreking bij hardwarefouten**. SafeKit geeft **een herstart van één minuut**, maar dekt ook **softwarefouten**, **rolling upgrades** en **twee sites**, op **standaardservers** **zonder gedeelde opslag**.
 

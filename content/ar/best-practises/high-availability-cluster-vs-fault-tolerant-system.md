@@ -1,7 +1,7 @@
 ---
 title: "مقارنة بين SafeKit و Stratus: مجموعة HA أم خادم متسامح مع الأخطاء؟"
 canonical: "https://safekit.eviden.com/ar/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة."
+description: "SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر (HA) أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة."
 category: "best-practises"
 lang: "ar"
 topics: "إجابة سريعة: SafeKit مقابل Stratus، جدول المحتويات، ما الفرق بين التوافر العالي وتحمل الأخطاء؟، مجموعة منتجات Stratus المقاومة للأخطاء، إيجابيات وسلبيات: SafeKit مقابل Stratus مقابل VMware FT، متى تختار Stratus ومتى تختار SafeKit، الأسئلة الشائعة: SafeKit مقابل Stratus والتسامح مع الأخطاء، المصادر"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Is SafeKit an alternative to Stratus everRun?", "answer": "**Yes, for applications that can restart.** Both run on two standard servers. everRun protects whole virtual machines on its own KVM-based host, with an HA level and a fault-tolerant (FT) level. SafeKit runs on your existing Windows or Linux servers, VMs or cloud instances and protects either the application or the VM, with real-time replication and automatic failover in about one minute."}, {"question": "Does fault tolerance protect against software failures?", "answer": "**Not against failures inside the protected system.** A fault-tolerant server or VM runs the operating system and the application as a single image. It masks hardware failures, but a crash or hang of the application or of the guest operating system occurs in that single image. SafeKit detects application failures with checkers and restarts the application, locally or on the other server, in a separate operating system."}, {"question": "What is the recovery time of SafeKit compared with Stratus?", "answer": "On a hardware failure, a fault-tolerant system has a recovery time (RTO) of zero: the application keeps running. SafeKit restarts the application on the other server in about one minute. Both lose no committed data (RPO = 0): SafeKit uses synchronous replication."}, {"question": "Can Stratus or SafeKit run across two sites?", "answer": "**Yes, both, within metro distances.** Stratus documents everRun SplitSite with a mandatory quorum service and a maximum round-trip latency of 10 ms for HA VMs and 2 ms for FT VMs. SafeKit runs its two nodes in two computer rooms or two sites on a low-latency LAN or stretched VLAN. Stratus ftServer and ztC Endurance are single systems located in one place."}, {"question": "Does SafeKit require specific hardware?", "answer": "**No.** SafeKit is software installed on standard physical servers, virtual machines or cloud instances running Windows or Linux, with no shared storage and no dedicated hypervisor."}]
-translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
+translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.2 | Translation LLM | 44 expressions"
 ---
 
 # مقارنة بين SafeKit و Stratus: مجموعة HA أم خادم متسامح مع الأخطاء؟ {#ha-cluster-vs-fault-tolerant-system}
@@ -26,7 +26,7 @@ translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LL
 
 <div class="hero-copy">
 
-SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة.
+SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر (HA) أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة.
 
 </div>
 
@@ -36,7 +36,7 @@ SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التو�
 
 ## إجابة سريعة: SafeKit مقابل Stratus {#quick-answer-safekit-vs-stratus}
 
-تبيع **شركة ستراتوس** منصات متسامحة مع الأخطاء (ztC Endurance، وftServer، وztC Edge) وبرامج للتسامح مع الأخطاء (everRun). تحافظ هذه المنتجات على تشغيل الخادم أو الجهاز الافتراضي أثناء أعطال الأجهزة دون **الحاجة إلى إعادة التشغيل (RTO = 0)**.
+تبيع **Stratus** منصات متسامحة مع الأخطاء (ztC Endurance، ftServer، ztC Edge) وبرامج للتسامح مع الأخطاء (everRun). تحافظ هذه المنصات على تشغيل الخادم أو الجهاز الافتراضي أثناء أعطال الأجهزة دون **الحاجة إلى إعادة التشغيل (RTO = 0)**.
 
 **SafeKit** هو برنامج عالي التوافر لأنظمة التشغيل Windows و Linux. يقوم بمزامنة البيانات بين خادمين قياسيين **ويعيد تشغيل التطبيق على الخادم الآخر في حوالي دقيقة واحدة**، دون فقدان أي بيانات (RPO = 0).
 
@@ -85,9 +85,9 @@ SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التو�
 
 المنتج | النوع | الخصائص الرئيسية (وثائق البائع)  
 ---|---|---  
-**ستراتوس ztC Endurance** | أجهزة متسامحة مع الأخطاء | أربعة أزواج من الوحدات النمطية المتكررة والقابلة للتبديل السريع (الحوسبة، والتخزين، والإدخال/الإخراج، والطاقة) تعمل كنظام واحد. يدعم أنظمة تشغيل Windows Server (مع Hyper-V اختياري)، و Red Hat Enterprise Linux، Oracle Linux، و VMware vSphere. يُعلن عن توفر بنسبة 99.99999%، رهناً بقطع الغيار المعتمدة، وعقد دعم نشط، والتحديثات الموصى بها.  
-**خادم Stratus ftServer** | أجهزة متسامحة مع الأخطاء | تحمل الأخطاء على مستوى الأجهزة دون نقطة فشل واحدة، مع توفر بنسبة تزيد عن 99.999%.  
-**ستراتوس إيفر رن** | برنامج على خادمين قياسيين | يحمي الأجهزة الافتراضية على مضيف يعتمد على KVM مثبت على جهازي كمبيوتر ماديين. مستويان لكل جهاز افتراضي: **التوافر العالي** (تتطلب بعض الأخطاء إعادة تشغيل تلقائية للجهاز الافتراضي، للتطبيقات التي تتحمل انقطاعات لبضع دقائق) **والتسامح مع الأخطاء** (لا يوجد وقت تعطل في حالة حدوث خطأ في الأجهزة). خيار SplitSite لموقعين.  
+**Stratus ztC Endurance** | أجهزة متسامحة مع الأخطاء | أربعة أزواج من الوحدات النمطية المتكررة والقابلة للتبديل السريع (الحوسبة، والتخزين، والإدخال/الإخراج، والطاقة) تعمل كنظام واحد. يدعم أنظمة تشغيل Windows Server (مع Hyper-V اختياري)، و Red Hat Enterprise Linux، Oracle Linux، و VMware vSphere. يُعلن عن توفر بنسبة 99.99999%، رهناً بقطع الغيار المعتمدة، وعقد دعم نشط، والتحديثات الموصى بها.  
+**Stratus ftServer** | أجهزة متسامحة مع الأخطاء | تحمل الأخطاء على مستوى الأجهزة دون نقطة فشل واحدة، مع توفر بنسبة تزيد عن 99.999%.  
+**Stratus everRun** | برنامج على خادمين قياسيين | يحمي الأجهزة الافتراضية على مضيف يعتمد على KVM مثبت على جهازي كمبيوتر ماديين. مستويان لكل جهاز افتراضي: **التوافر العالي** (تتطلب بعض الأخطاء إعادة تشغيل تلقائية للجهاز الافتراضي، للتطبيقات التي تتحمل انقطاعات لبضع دقائق) **والتسامح مع الأخطاء** (لا يوجد وقت تعطل في حالة حدوث خطأ في الأجهزة). خيار SplitSite لموقعين.  
 **Stratus ztC Edge** | منصة الحافة | منصة حوسبة حافة متينة مزودة بمحاكاة افتراضية مدمجة وحماية آلية لمواقع تكنولوجيا التشغيل.  
   
 المنتج الأقرب إلى SafeKit هو **everRun**: كلاهما يستخدم خادمين قياسيين. يكمن الاختلاف في مستوى الحماية: يحمي everRun **الأجهزة الافتراضية** على مضيف المحاكاة الافتراضية الخاص به، بينما يحمي SafeKit **تطبيقًا أو جهازًا افتراضيًا** على خوادم Windows أو Linux الموجودة لديك، أو الأجهزة الافتراضية أو مثيلات السحابة.
@@ -96,19 +96,19 @@ SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التو�
 
 **مقارنة بين SafeKit ومنتجات Stratus المتسامحة مع الأخطاء و VMware vSphere Fault Tolerance**
 
-المعايير | SafeKit (برنامج تجميع عالي التوافر) | خوادم Stratus ztC Endurance / ftServer | ستراتوس إيفر رن | VMware vSphere FT  
+المعايير | SafeKit (برنامج تجميع عالي التوافر) | Stratus ztC Endurance/ftServer | Stratus everRun | VMware vSphere FT  
 ---|---|---|---|---  
-الأجهزة | أي خادم مادي قياسي أو جهاز افتراضي أو نسخة سحابية | أجهزة ستراتوس المتسامحة مع الأخطاء | خادمان قياسيان من طراز x86 مع مضيف everRun | مضيفو ESXi مزودون بوحدات معالجة مركزية متوافقة مع vMotion وشبكة تسجيل بسرعة 10 جيجابت  
-أنظمة التشغيل | Windows و Linux | Windows Server، ريد هات إنتربرايز لينكس، Oracle Linux، VMware في سفير | الأجهزة الافتراضية الضيفة على المضيف المستند إلى KVM من everRun | الأجهزة الافتراضية الضيفة على vSphere  
+الأجهزة | أي خادم مادي قياسي أو جهاز افتراضي أو نسخة سحابية | أجهزة Stratus المتسامحة مع الأخطاء | خادمان قياسيان من طراز x86 مع مضيف everRun | مضيفو ESXi مزودون بوحدات معالجة مركزية متوافقة مع vMotion وشبكة تسجيل بسرعة 10 جيجابت  
+أنظمة التشغيل | Windows و Linux | Windows Server، ريد هات إنتربرايز لينكس، Oracle Linux، VMware vSphere | الأجهزة الافتراضية الضيفة على المضيف المستند إلى KVM everRun | الأجهزة الافتراضية الضيفة على vSphere  
 ما هو المحمي؟ | التطبيق (أو جهاز افتراضي كامل باستخدام Hyper-V أو KVM) | الخادم بأكمله | أجهزة افتراضية كاملة | أجهزة افتراضية كاملة  
 عطل في الأجهزة | تمت إعادة تشغيل التطبيق على الخادم الآخر | لا يوجد انقطاع | مستوى التسامح مع الأخطاء (FT): لا يوجد انقطاع. مستوى التوافر العالي (HA): بعض الأخطاء تتطلب إعادة تشغيل الجهاز الافتراضي | لا يوجد انقطاع  
-فشل التطبيق أو نظام التشغيل | تم اكتشافه بواسطة أداة الفحص؛ أعيد تشغيل التطبيق محليًا أو على الخادم الآخر، في نظام تشغيل منفصل | غير مقنّع: صورة نظام تشغيل وتطبيق واحدة | غير مقنع على مستوى FT: صورة VM واحدة | غير مقنّع: صورة جهاز افتراضي واحدة  
+فشل التطبيق أو نظام التشغيل | تم اكتشافه بواسطة أداة الفحص؛ أعيد تشغيل التطبيق محليًا أو على الخادم الآخر، في نظام تشغيل منفصل | يغطي حالات فشل الأجهزة؛ يحدث عطل في التطبيق أو نظام التشغيل في صورة النظام الواحدة ويحتاج إلى إعادة تشغيل | يغطي مستوى التسامح مع الأخطاء (FT) حالات فشل الأجهزة؛ حيث يحدث عطل في تطبيق أو نظام تشغيل ضيف في صورة الجهاز الافتراضي الواحدة ويحتاج إلى إعادة تشغيل | تغطي حالات فشل المضيف؛ يحدث عطل في التطبيق أو نظام التشغيل الضيف في صورة الجهاز الافتراضي الواحدة وتحتاج إلى إعادة تشغيل  
 وقت الاستعادة (RTO) | حوالي دقيقة واحدة | 0 عند فشل الجهاز | 0 (FT) أو إعادة تشغيل الجهاز الظاهري (HA) | 0 عند فشل المضيف  
 فقدان البيانات (RPO البيانات) | 0 (النسخ المتماثل المتزامن) | 0 | 0 | 0  
 تحديثات نظام التشغيل والتطبيقات | يمكن أن يتعايش الإصداران N و N+1 على الخادم نفسه | صورة واحدة: تحديث يتطلب إعادة تشغيل يقطع التطبيق | صورة جهاز افتراضي واحد | صورة جهاز افتراضي واحد  
-غرفتان أو موقعان | نعم، على LAN ذات زمن انتقال منخفض أو شبكة VLAN موسعة | لا: نظام واحد في مكان واحد | نعم مع SplitSite: النصاب مطلوب، زمن انتقال ذهابًا وإيابًا ≤10 مللي ثانية (أجهزة افتراضية HA)، زمن انتقال ذهابًا وإيابًا ≤2 مللي ثانية (أجهزة افتراضية FT) | خيار تحمل أخطاء مجموعة Metro في vSphere 8 (راجع وثائق البائع)  
-حدود الحجم | بضعة تيرابايت وأقل من مليون ملف مكرر لكل وحدة mirror ؛ ما يصل إلى 32 وحدة mirror لكل مجموعة | نموذج لكل منصة | لكل نظام everRun | ما يصل إلى 2 من وحدات المعالجة المركزية الافتراضية لكل جهاز افتراضي يعمل بتقنية التسامح مع الأخطاء (vSphere Standard/Enterprise)، وما يصل إلى 8 (Enterprise Plus, VVF)  
-نموذج التكلفة | ترخيص برنامج دائم لكل خادم، على الخوادم التي لديك بالفعل | جهاز مخصص وعقد دعم | ترخيص ودعم البرمجيات على خادمين | مُضمَّن في إصدارات vSphere؛ يتطلب ترخيص vSphere  
+غرفتان أو موقعان | نعم، على LAN ذات زمن انتقال منخفض أو شبكة VLAN موسعة | هيكل واحد: مكونات احتياطية في نظام واحد وموقع واحد | نعم مع SplitSite: النصاب مطلوب، زمن انتقال ذهابًا وإيابًا ≤10 مللي ثانية (الأجهزة الافتراضية عالية التوفر)، زمن انتقال ذهابًا وإيابًا ≤2 مللي ثانية (الأجهزة الافتراضية للتسامح مع الأخطاء) | خيار تحمل أخطاء مجموعة Metro في vSphere 8 (راجع وثائق البائع)  
+حدود الحجم | بضعة تيرابايت وأقل من مليون ملف مكرر لكل وحدة mirror ؛ ما يصل إلى 32 وحدة mirror لكل مجموعة | نموذج لكل منصة | لكل نظام everRun | ما يصل إلى 2 من وحدات المعالجة المركزية الافتراضية لكل جهاز افتراضي يعمل ببرنامج FT (إصدار vSphere Standard/Enterprise)، وما يصل إلى 8 (إصدار Enterprise Plus, VVF)  
+نموذج التكلفة | ترخيص برنامج دائم لكل خادم، على الخوادم التي لديك بالفعل | جهاز مخصص وعقد دعم | ترخيص ودعم البرمجيات على خادمين | مُضمَّن في إصدارات vSphere ؛ يتطلب ترخيص vSphere  
   
 **باختصار**، توفر الأنظمة المتسامحة مع الأخطاء **انقطاعًا صفريًا في حالات فشل الأجهزة**. يوفر SafeKit **إعادة تشغيل في دقيقة واحدة،** ولكنه يغطي أيضًا **حالات فشل البرامج**، **والترقيات المتنقلة**، **وموقعين**، على **خوادم قياسية** **بدون تخزين مشترك**.
 
@@ -142,13 +142,13 @@ SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التو�
 
 **لا يقاوم الأعطال داخل النظام المحمي.** يقوم الخادم أو الجهاز الظاهري المتسامح مع الأخطاء بتشغيل نظام التشغيل والتطبيق كصورة واحدة. إنه يخفي أعطال الأجهزة، ولكن يحدث تعطل أو توقف للتطبيق أو لنظام التشغيل الضيف في تلك الصورة الواحدة. يكتشف SafeKit أعطال التطبيق باستخدام أدوات الفحص ويعيد تشغيل التطبيق، محليًا أو على الخادم الآخر، في نظام تشغيل منفصل.
 
-### ما هو وقت التعافي في SafeKit مقارنةً بـ Stratus؟ {#recovery-time-safekit-vs-stratus}
+### ما هو وقت الاسترداد في SafeKit مقارنةً بـ Stratus؟ {#recovery-time-safekit-vs-stratus}
 
 في حالة حدوث عطل في الأجهزة، يكون زمن استعادة النظام المتسامح مع الأخطاء (RTO) صفرًا: يستمر التطبيق في العمل. يعيد SafeKit تشغيل التطبيق على الخادم الآخر في حوالي دقيقة واحدة. لا يفقد أي من الخادمين البيانات المؤكدة (RPO = 0): يستخدم SafeKit النسخ المتماثل المتزامن.
 
 ### هل يمكن تشغيل Stratus أو SafeKit عبر موقعين؟ {#two-sites-stratus-safekit}
 
-**نعم، كلاهما، ضمن مسافات المترو.** توثق Stratus نظام everRun SplitSite بخدمة نصاب إلزامي وبحد أقصى لوقت استجابة ذهابًا وإيابًا يبلغ 10 مللي ثانية للأجهزة الافتراضية عالية التوفر (HA VMs) و 2 مللي ثانية للأجهزة الافتراضية التي تتحمل الأخطاء (FT VMs). يقوم SafeKit بتشغيل عقدتيه في غرفتي كمبيوتر أو موقعين على LAN منخفضة الكمون أو شبكة VLAN ممتدة. أما Stratus ftServer و ztC Endurance فهما نظامان منفصلان يقعان في مكان واحد.
+**نعم، كلاهما، ضمن مسافات المترو.** توثق Stratus نظام everRun SplitSite بخدمة نصاب إلزامي وبحد أقصى لوقت استجابة ذهابًا وإيابًا يبلغ 10 مللي ثانية للأجهزة الافتراضية عالية التوفر (HA VMs) و 2 مللي ثانية للأجهزة الافتراضية التي تتحمل الأخطاء (FT VMs). يقوم SafeKit بتشغيل عقدتيه في غرفتي كمبيوتر أو موقعين على LAN منخفضة الكمون أو شبكة VLAN ممتدة. Stratus ftServer و ztC Endurance فهما نظامان منفصلان يقعان في مكان واحد.
 
 ### هل يتطلب SafeKit أجهزة معينة؟ {#does-safekit-require-specific-hardware}
 
@@ -158,12 +158,12 @@ SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التو�
 
 المعلومات المتعلقة بمنتجات الجهات الخارجية مأخوذة من الوثائق العامة لمورديها، وتم التحقق منها بتاريخ 28 ديسمبر 2026:
 
-  * حلول البطريق: [منصات حوسبة متسامحة مع الأخطاء (ستراتوس)](https://www.penguinsolutions.com/en-us/solutions/fault-tolerant-computing-platforms)
-  * حلول البطريق: [Stratus ztC Endurance](https://www.penguinsolutions.com/en-us/products/stratus-ztc-endurance)
+  * Penguin Solutions: [منصات حوسبة متسامحة مع الأخطاء (Stratus)](https://www.penguinsolutions.com/en-us/solutions/fault-tolerant-computing-platforms)
+  * Penguin Solutions: [Stratus ztC Endurance](https://www.penguinsolutions.com/en-us/products/stratus-ztc-endurance)
   * وثائق Stratus everRun: [أوضاع التشغيل](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/N_ModesOfOp.htm)، [تشغيل التوافر العالي](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/O_HA_Ops.htm)، [إنشاء تكوين SplitSite](https://everrundoc.stratus.com/7.9.4.1/en-us/Content/Help/P02_Support/C03_SysRef/S05_ALSRConfig/N_ALSR.htm)
   * برودكوم: [متطلبات وحدود وترخيص vSphere Fault Tolerance](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-availability/providing-fault-tolerance-for-virtual-machines/fault-tolerance-requirements-limits-and-licensing.html)
 
-Stratus وftServer وeverRun وSplitSite وztC هي علامات تجارية لشركة Penguin Solutions. VMware وvSphere هما علامتان تجاريتان لشركة Broadcom. جميع العلامات التجارية الأخرى هي ملك لأصحابها.
+تُعد Stratus و ftServer و everRun و SplitSite وztC علامات تجارية لشركة Penguin Solutions. وتُعد VMware و vSphere علامات تجارية لشركة Broadcom. وجميع العلامات التجارية الأخرى هي ملك لأصحابها.
 
 
 {{%  insert-safekit-hub-ar  %}}
