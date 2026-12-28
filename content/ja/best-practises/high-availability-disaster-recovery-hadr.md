@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/best-practises/high-availability-disas
 description: "SafeKit 高可用性（同期レプリケーション、RPO 0）と非同期バックアップを組み合わせて、Windows および Linux でオフサイトのディザスタリカバリを実現します。"
 category: "best-practises"
 lang: "ja"
-topics: "HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較、目次、同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス、非同期 HADR：低速ネットワーク（WAN）を介したディザスタリカバリ、HADR とバックアップを組み合わせて、システム全体の耐障害性を高める方法、HADR アーキテクチャの比較：高速ネットワークと低速ネットワーク、ビデオガイド：SafeKit で HADR を実装する方法"
+topics: "HA のための同期 SafeKit レプリケーションと DR のための非同期バックアップレプリケーションの比較、目次、同期 HADR：高速ネットワーク（LAN/VLAN）経由でのゼロデータロス、非同期 HADR：低速ネットワーク（WAN）を介したディザスタリカバリ、HADR とバックアップを組み合わせて，システム全体の耐障害性を高める方法、HADR アーキテクチャの比較：高速ネットワークと低速ネットワーク、ビデオガイド：SafeKit で HADR を実装する方法"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
@@ -22,7 +22,7 @@ video:
   description: "SafeKit を使用して、高可用性とディザスタリカバリを単一の HADR 戦略に統合します。同期ミラーリング、フェイルオーバー、低速 WAN 設計に対応しています。"
   duration: "PT7M40S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # SafeKit による高可用性とディザスタリカバリ {#high-availability-and-disaster-recovery-with-safekit}

@@ -22,7 +22,7 @@ video:
   description: "كيف يدمج بائع البرامج SafeKit كخيار للتوفر العالي OEM، مع مثال على Milestone XProtect وسيناريوهات تجاوز الفشل."
   duration: "PT4M22S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
 # التوافر العالي OEM: قم بتضمين SafeKit في برامجك {#oem-high-availability-embed-safekit-in-your-software}

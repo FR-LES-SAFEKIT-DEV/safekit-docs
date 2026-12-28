@@ -22,7 +22,7 @@ video:
   description: "اجمع بين التوافر العالي والتعافي من الكوارث في استراتيجية واحدة للتعافي من الكوارث والتوافر العالي (HADR) باستخدام SafeKit: النسخ المتطابق المتزامن، وتجاوز الأعطال، وتصميم الشبكة الواسعة البطيئة (WAN)."
   duration: "PT7M40S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
 # التوافر العالي والتعافي من الكوارث باستخدام SafeKit {#high-availability-and-disaster-recovery-with-safekit}

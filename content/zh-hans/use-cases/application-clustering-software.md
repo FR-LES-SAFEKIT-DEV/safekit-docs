@@ -22,7 +22,7 @@ video:
   description: "软件供应商如何将 SafeKit 作为 OEM 高可用性选项进行集成，并以 Milestone XProtect 为例，介绍故障转移场景。"
   duration: "PT4M22S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
 # OEM 高可用性：将 SafeKit 嵌入您的软件中 {#oem-high-availability-embed-safekit-in-your-software}

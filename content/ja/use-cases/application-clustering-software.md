@@ -22,7 +22,7 @@ video:
   description: "ソフトウェアベンダーが SafeKit を OEM 高可用性オプションとして統合する方法。Milestone XProtect 例とフェイルオーバーシナリオを交えて解説します。"
   duration: "PT4M22S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # OEM 高可用性：SafeKit ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}

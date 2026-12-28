@@ -22,7 +22,7 @@ video:
   description: "使用 SafeKit 将高可用性和灾难恢复结合到单一的 HADR 策略中：同步镜像、故障转移和慢速广域网设计。"
   duration: "PT7M40S"
   uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
+translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
 # 使用 SafeKit 实现高可用性和灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}
