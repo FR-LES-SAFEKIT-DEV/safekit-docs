@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.3"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.4"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -833,7 +833,53 @@ def fix_bold_file(path):
         open(path, "w", encoding="utf-8", newline="").write(new)
     return new != s
 
+def fm_value(line):
+    """Value of a front matter line 'key: "value"' (quotes removed)."""
+    m = re.match(r"^\s*\w+\s*[:=]\s*(.*?)\s*$", line)
+    v = m.group(1) if m else ""
+    return v[1:-1] if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'" else v
+
+def fm_limits(lang):
+    """(title, description) length limits used for the SEO warnings."""
+    short = lang in ("ja", "zh-hans", "ko")
+    return (40 if short else 65), (110 if short else 160)
+
+def fm_replace(text, new, sig):
+    """Replaces the title/description lines of the front matter of `text` by those of `new`
+    ({key: full line}) and sets the translation_fm line. Body and other fields are untouched.
+    Returns (text, replaced {key: (old value, new value)}, missing [keys])."""
+    eol = "\r\n" if "\r\n" in text else "\n"
+    lines = text.replace("\r\n", "\n").split("\n")
+    end = next((j for j in range(1, len(lines)) if lines and lines[j].strip() == lines[0].strip()), -1) \
+        if lines and lines[0].strip() in ("---", "+++") else -1
+    if end < 0:
+        return text, {}, list(new)
+    done = {}
+    for i in range(1, end):
+        m = re.match(r"^(title|description)\s*[:=]", lines[i])
+        if m and m.group(1) in new:
+            done[m.group(1)] = (fm_value(lines[i]), fm_value(new[m.group(1)]))
+            lines[i] = new[m.group(1)]
+    if not done:
+        return text, {}, list(new)
+    fm = [i for i in range(1, end) if lines[i].startswith("translation_fm:")]
+    if fm:
+        lines[fm[0]] = sig
+    else:
+        tr = [i for i in range(1, end) if lines[i].startswith("translation:")]
+        lines.insert((tr[0] + 1) if tr else end, sig)
+    return eol.join(lines), done, [k for k in new if k not in done]
+
 def selftest():
+    fm_src = '---\r\ntitle: "Old"\r\ndescription: "Old desc"\r\ntranslation: "x"\r\n---\r\nBody title: "keep"\r\n'
+    got, done, miss = fm_replace(fm_src, {"title": 'title: "New"', "description": 'description: "N d"', "summary": 'summary: "s"'}, 'translation_fm: "v"')
+    exp = '---\r\ntitle: "New"\r\ndescription: "N d"\r\ntranslation: "x"\r\ntranslation_fm: "v"\r\n---\r\nBody title: "keep"\r\n'
+    fm_bad = 0
+    for ok, label in ((got == exp, "fm_replace lines"), (miss == ["summary"], "fm_replace missing"),
+                      (fm_replace(got, {"title": 'title: "T2"'}, 'translation_fm: "v2"')[0].count("translation_fm") == 1, "fm_replace update"),
+                      (fm_replace("no front matter", {"title": 'title: "T"'}, "s")[0] == "no front matter", "fm_replace no front matter")):
+        fm_bad += not ok
+        print(("OK   " if ok else "FAIL ") + label)
     cases = [
         ("**X）**は", "**X**）は"),
         ("は**「X」**を", "は「**X**」を"),
@@ -850,7 +896,7 @@ def selftest():
         ("**SAN 不要**の", "**SAN 不要**の"),
         ("`**(a)**b` **c**", "`**(a)**b` **c**"),
     ]
-    bad = 0
+    bad = fm_bad
     for src, exp in cases:
         got = fix_cjk_bold_punct(src)
         ok = got == exp
@@ -971,6 +1017,9 @@ def main():
                     help="llm (default) = Translation LLM, more recent; nmt = classic model, cheaper")
     ap.add_argument("--project", default=os.environ.get("GOOGLE_CLOUD_PROJECT"))
     ap.add_argument("--region", default="us-central1")
+    ap.add_argument("--fm-only", action="store_true",
+                    help="retranslates only title and description of the front matter into the existing target file")
+    ap.add_argument("--fields", default="title,description", help="with --fm-only: fields to retranslate (title, description)")
     a = ap.parse_args()
     if a.model == "llm" and not a.project and not a.dry_run:
         sys.exit("Environment variable GOOGLE_CLOUD_PROJECT is missing (or use --project).")
@@ -1021,6 +1070,8 @@ def main():
             if m and not m.group(3).startswith(f"/{lang}/"):
                 lines[i] = f"{m.group(1)}{m.group(2)}/{lang}{m.group(3)}{m.group(4)}"; continue
             m = re.match(r'^(\s*(?:%s)\s*[:=]\s*)(["\']?)(.+?)\2\s*$' % "|".join(FM_KEYS), line)
+            if m and a.fm_only and re.match(r"\s*(\w+)", m.group(1)).group(1) not in a.fields.split(","):
+                continue
             if m:
                 ctx = Ctx(link_fix)
                 ctx.apos = APOS and m.group(2) != "'"
@@ -1032,7 +1083,7 @@ def main():
                     val = "<br>".join(x.strip() for x in val.split(", "))
                 jobs.append((i, m.group(1) + m.group(2), encode(val, ctx), m.group(2), ctx))
             continue
-        if i <= fm_end:
+        if i <= fm_end or a.fm_only:
             continue
         s = line.strip()
         if s.startswith(("```", "~~~")):
@@ -1240,6 +1291,30 @@ def main():
             lines[idx] = before + t + after
     for row, cells in tables.items():
         lines[row] = "|".join(cells)
+    if a.fm_only:
+        new = {}
+        for j in jobs:
+            mk = re.match(r"\s*(title|description)\b", lines[j[0]]) if isinstance(j[0], int) else None
+            if mk:
+                new[mk.group(1)] = lines[j[0]]
+        sig = f'translation_fm: "translate_md {VERSION} | glossary {GLOSSARY.get("version", "?")} | {time.strftime("%Y-%m-%d")}"'
+        tgt = Path(a.target)
+        if not tgt.exists():
+            print(f"WARNING: translated file not found, skipped: {tgt}")
+            return
+        old_text = open(tgt, encoding="utf-8", newline="").read()
+        text, done, miss = fm_replace(old_text, new, sig)
+        for k in miss:
+            print(f"WARNING: {k} not found in {tgt}, not replaced")
+        limits = dict(zip(("title", "description"), fm_limits(lang)))
+        for k, (ov, nv) in done.items():
+            print(f"FM {k}: {len(ov)} -> {len(nv)}")
+            if len(nv) > limits[k]:
+                print(f"WARNING: {k} too long: {len(nv)} characters (max {limits[k]})")
+        if done and not a.dry_run:
+            open(tgt, "w", encoding="utf-8", newline="").write(text)
+        print(f"{len(done)} field(s) replaced -> {a.target}")
+        return
     # trace in the front matter (ignored by Hugo, useful to check which version translated)
     if fm_end > 0:
         sig = (f'translation: "translate_md {VERSION} | glossary {GLOSSARY.get("version", "?")} | '
@@ -1275,8 +1350,7 @@ def main():
     if lost:
         print(f"WARNING: {lost} protected element(s) lost by Google, to check.")
     # length check of the front matter (SEO): warning only, nothing is truncated
-    short_lang = lang in ("ja", "zh-hans", "ko")
-    for key, limit in (("title", 40 if short_lang else 65), ("description", 110 if short_lang else 160)):
+    for key, limit in zip(("title", "description"), fm_limits(lang)):
         for l in lines[:fm_end]:
             m = re.match(rf"{key}:\s*(.*)$", l)
             if m:
@@ -1369,10 +1443,10 @@ def batch():
                 time.sleep(wait)
         r = subprocess.CompletedProcess(cmd, p.returncode, "\n".join(lines), "")
         out = r.stdout.splitlines()
-        seg = next((x for x in out if "segments translated" in x), "FAILED")
+        seg = next((x for x in out if "segments translated" in x or "field(s) replaced" in x), "FAILED")
         warn, keep = [], False
         for x in out:
-            if x.startswith(("WARNING", "To check", "Shortcodes left", "Localized links")):
+            if x.startswith(("FM ", "WARNING", "To check", "Shortcodes left", "Localized links")):
                 keep = True; warn.append(x.strip())
             elif keep and x.startswith("   "):
                 warn.append("  " + x.strip())
