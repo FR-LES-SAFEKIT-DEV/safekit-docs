@@ -101,11 +101,11 @@ Hardware | Any standard physical server, VM or cloud instance | Stratus fault-to
 Operating systems | Windows and Linux | Windows Server, RHEL, Oracle Linux, VMware vSphere | Guest VMs on the everRun KVM-based host | Guest VMs on vSphere  
 What is protected | The application (or a whole VM with Hyper-V or KVM) | The whole server | Whole VMs | Whole VMs  
 Hardware failure | Application restarted on the other server | No interruption | FT level: no interruption. HA level: some faults need a VM reboot | No interruption  
-Application or OS failure | Detected by checkers; application restarted locally or on the other server, in a separate OS | Not masked: single OS and application image | Not masked at FT level: single VM image | Not masked: single VM image  
+Application or OS failure | Detected by checkers; application restarted locally or on the other server, in a separate OS | Covers hardware failures; an application or OS crash occurs in the single system image and needs a restart | FT level covers hardware failures; an application or guest OS crash occurs in the single VM image and needs a restart | Covers host failures; an application or guest OS crash occurs in the single VM image and needs a restart  
 Recovery time (RTO) | About 1 minute | 0 on hardware failure | 0 (FT) or a VM reboot (HA) | 0 on host failure  
 Data loss (RPO) | 0 (synchronous replication) | 0 | 0 | 0  
 Upgrades of OS and application | Server by server; versions N and N+1 can coexist | Single image: an update that needs a restart interrupts the application | Single VM image | Single VM image  
-Two rooms or two sites | Yes, on a low-latency LAN or stretched VLAN | No: one system in one place | Yes with SplitSite: quorum required, ≤10 ms RTT (HA VMs), ≤2 ms RTT (FT VMs) | Metro Cluster Fault Tolerance option in vSphere 8 (see vendor documentation)  
+Two rooms or two sites | Yes, on a low-latency LAN or stretched VLAN | Single chassis: redundant components in one system and one location | Yes with SplitSite: quorum required, ≤10 ms RTT (HA VMs), ≤2 ms RTT (FT VMs) | Metro Cluster Fault Tolerance option in vSphere 8 (see vendor documentation)  
 Size limits | A few TB and fewer than about 1 million replicated files per mirror module; up to 32 mirror modules per cluster | Per platform model | Per everRun system | Up to 2 vCPUs per FT VM (vSphere Standard/Enterprise), up to 8 (Enterprise Plus, VVF)  
 Cost model | Perpetual software licence per server, on servers you already have | Dedicated hardware and support contract | Software licence and support on two servers | Included in vSphere editions; requires vSphere licensing  
   
