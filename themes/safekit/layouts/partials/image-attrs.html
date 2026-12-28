@@ -1,0 +1,52 @@
+{{- /* Attributes of a local image for render-image.html, without the alt text.
+       Called through partialCached (key: image path and title), so the SVG
+       viewBox parsing and the raster resizes run once per image per build.
+       Returns: plain (SVG/GIF served as-is), src, srcset, sizes, w, h. */ -}}
+{{- $img := .img -}}
+{{- $title := .title -}}
+{{- $r := dict -}}
+{{- if or (eq $img.MediaType.Type "image/svg+xml") (eq $img.MediaType.Type "image/gif") -}}
+  {{- $w := 0 -}}
+  {{- $h := 0 -}}
+  {{- if eq $img.MediaType.Type "image/svg+xml" -}}
+    {{- with findRESubmatch `viewBox="[-\d.]+[ ,]+[-\d.]+[ ,]+([\d.]+)[ ,]+([\d.]+)"` $img.Content 1 -}}
+      {{- $w = int (float (index (index . 0) 1)) -}}
+      {{- $h = int (float (index (index . 0) 2)) -}}
+    {{- end -}}
+  {{- else if reflect.IsImageResource $img -}}
+    {{- $w = $img.Width -}}
+    {{- $h = $img.Height -}}
+  {{- end -}}
+  {{- $r = dict "plain" true "src" $img.RelPermalink "w" $w "h" $h -}}
+{{- else -}}
+  {{- $quality := 82 -}}
+  {{- $fallbackWidth := 900 -}}
+  {{- $wpWidth := 0 -}}
+  {{- if and $title (strings.HasPrefix $title "w:") -}}
+    {{- $n := strings.TrimPrefix "w:" $title | int -}}
+    {{- if gt $n 0 -}}{{- $wpWidth = $n -}}{{- end -}}
+  {{- end -}}
+  {{- $displayWidth := $fallbackWidth -}}
+  {{- if $wpWidth -}}{{- $displayWidth = $wpWidth -}}{{- end -}}
+  {{- if gt $displayWidth $img.Width -}}{{- $displayWidth = $img.Width -}}{{- end -}}
+  {{- $half := div $displayWidth 2 -}}
+  {{- $double := mul $displayWidth 2 -}}
+  {{- $widths := slice $half $displayWidth $double -}}
+  {{- $variants := slice -}}
+  {{- range $w := $widths -}}
+    {{- if and (gt $w 0) (lt $w $img.Width) -}}
+      {{- $variants = $variants | append ($img.Resize (printf "%dx q%d" $w $quality)) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $variants = $variants | append $img -}}
+  {{- $srcsetParts := slice -}}
+  {{- range $v := $variants -}}
+    {{- $srcsetParts = $srcsetParts | append (printf "%s %dw" $v.RelPermalink $v.Width) -}}
+  {{- end -}}
+  {{- $default := $img -}}
+  {{- if gt $img.Width $displayWidth -}}
+    {{- $default = $img.Resize (printf "%dx q%d" $displayWidth $quality) -}}
+  {{- end -}}
+  {{- $r = dict "plain" false "src" $default.RelPermalink "srcset" (delimit $srcsetParts ", ") "sizes" (printf "(max-width: %dpx) 100vw, %dpx" $displayWidth $displayWidth) "w" $default.Width "h" $default.Height -}}
+{{- end -}}
+{{- return $r -}}
