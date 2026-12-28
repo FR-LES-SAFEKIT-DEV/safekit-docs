@@ -182,10 +182,6 @@ Découvrez comment combiner **la haute disponibilité (HA)** et **la reprise apr
 
 {{< safekit-video >}}
 
-  1. 🎬 [Introduction à SafeKit HADR sur VLAN étendus](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [Fonctionnement de la mise en miroir synchrone et de la double confirmation](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [Mécanismes de basculement : ARP gratuit (GARP) et IP virtuelle](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [Conception pour les WAN lents : HA ou stratégies de sauvegarde](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

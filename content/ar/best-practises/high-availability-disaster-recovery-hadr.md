@@ -182,10 +182,6 @@ RPO (فقدان البيانات) | صفر (RPO = 0) | احتمالية فقدا
 
 {{< safekit-video >}}
 
-  1. 🎬 [مقدمة إلى SafeKit HADR عبر شبكات VLAN الممتدة](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [كيفية عمل النسخ المتطابق المتزامن والإقرار المزدوج](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [آليات تجاوز الفشل: ARP المجاني (GARP) وعنوان IP الظاهري](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [التصميم لشبكات WAN البطيئة: استراتيجيات التوافر العالي مقابل استراتيجيات النسخ الاحتياطي](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

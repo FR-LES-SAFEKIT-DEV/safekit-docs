@@ -182,10 +182,6 @@ Erfahren Sie, wie Sie **Hochverfügbarkeit (HA)** und **Notfallwiederherstellung
 
 {{< safekit-video >}}
 
-  1. 🎬 [Einführung in SafeKit HADR über Stretched VLANs](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [So funktionieren synchrone Spiegelung und doppelte Bestätigung](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [Failover-Mechanik: Gratuitous ARP (GARP) & virtuelle IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [Design für langsame WANs: HA- vs. Backup-Strategien](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

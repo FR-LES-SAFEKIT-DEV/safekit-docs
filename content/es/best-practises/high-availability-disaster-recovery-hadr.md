@@ -182,10 +182,6 @@ Aprenda a combinar **la alta disponibilidad (HA)** y **la recuperación ante des
 
 {{< safekit-video >}}
 
-  1. 🎬 [Introducción a SafeKit HADR sobre VLAN extendidas](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [Cómo funcionan la replicación sincrónica y el doble acuse de recibo](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [Mecánica de conmutación por error: ARP gratuito (GARP) y IP virtual](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [Diseño para WAN lentas: HA vs. estrategias de copia de seguridad](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

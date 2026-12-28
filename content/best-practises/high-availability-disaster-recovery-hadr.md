@@ -177,10 +177,6 @@ Learn how to combine **High Availability (HA)** and **Disaster Recovery (DR)** i
 
 {{< safekit-video >}}
 
-  1. 🎬 [Introduction to SafeKit HADR over Stretched VLANs](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [How Synchronous Mirroring & Double-Acknowledgment Works](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [Failover Mechanics: Gratuitous ARP (GARP) & Virtual IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [Designing for Slow WAN: HA vs. Backup Strategies](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

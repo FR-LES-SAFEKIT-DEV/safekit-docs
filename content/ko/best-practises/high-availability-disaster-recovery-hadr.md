@@ -182,10 +182,6 @@ SafeKit을 사용하여 <strong>고가용성(HA)</strong>과 <strong>재해 복�
 
 {{< safekit-video >}}
 
-  1. 🎬 [확장 VLAN 통한 SafeKit HADR 소개](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [동기식 미러링 및 이중 확인 작동 방식](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [장애 조치 메커니즘: Gratuitous ARP (GARP) 및 가상 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [느린 WAN을 위한 설계: HA 대 백업 전략](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

@@ -182,10 +182,6 @@ RPO（数据丢失） | 零 (RPO = 0) | 潜在数据丢失 (RPO > 0)
 
 {{< safekit-video >}}
 
-  1. 🎬 [SafeKit HADR over 扩展 VLAN 简介](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [同步镜像和双重确认的工作原理](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [故障转移机制：免费 ARP (GARP) 和虚拟 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [为慢速广域网设计：高可用性与备份策略](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

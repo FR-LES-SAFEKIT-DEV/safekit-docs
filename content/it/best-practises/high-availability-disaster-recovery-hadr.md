@@ -182,10 +182,6 @@ Scopri come combinare **l’alta disponibilità (HA)** e **il ripristino di emer
 
 {{< safekit-video >}}
 
-  1. 🎬 [Introduzione a SafeKit HADR su VLAN estese](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [Come funzionano il mirroring sincrono e il doppio riconoscimento](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [Meccanismi di failover: ARP gratuito (GARP) e IP virtuale](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [Progettare per WAN lente: strategie HA e di backup](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 

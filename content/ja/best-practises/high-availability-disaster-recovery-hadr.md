@@ -182,10 +182,6 @@ SafeKit を使用して、**高可用性 (HA)** と**ディザスタリカバリ
 
 {{< safekit-video >}}
 
-  1. 🎬 [SafeKit HADR over ストレッチ VLAN の紹介](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
-  2. 🎬 [同期ミラーリングとダブル承認の仕組み](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
-  3. 🎬 [フェイルオーバーの仕組み：Gratuitous ARP（GARP）と仮想 IP](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=166s>) (2:10)
-  4. 🎬 [低速 WAN 向けの設計：HA とバックアップ戦略](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=296s>) (2:45)
 
 
 
