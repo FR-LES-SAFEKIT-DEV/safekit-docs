@@ -1,16 +1,14 @@
 ---
-title: "OEM 高可用性：SafeKit を自社ソフトウェアに組み込む"
+title: "OEM 高可用性：SafeKit ソフトウェアに組み込む"
 canonical: "https://safekit.eviden.com/ja/use-cases/application-clustering-software/"
 description: "OEM 高可用性：SafeKit レプリケーションとフェイルオーバーをソフトウェアに組み込み、お客様に Windows または Linux クラスターを提供します。"
 category: "use-cases"
 lang: "ja"
-topics: "OEM 高可用性ユースケース"
-hashpart: "the-oem-high-availability-use-case"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 49 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+topics: "OEM 高可用性ユースケース、SafeKit ビデオ：OEM 高可用性統合"
+hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -18,19 +16,26 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+video:
+  id: "dxiPG5ILC-0"
+  name: "SafeKit OEM: embed high availability in your software catalog"
+  description: "ソフトウェアベンダーが SafeKit を OEM 高可用性オプションとして統合する方法。Milestone XProtect 例とフェイルオーバーシナリオを交えて解説します。"
+  duration: "PT4M22S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
-# OEM 高可用性：SafeKit を自社ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
+# OEM 高可用性：SafeKit ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-OEM 向け高可用性：SafeKit のレプリケーションとフェイルオーバーを自社ソフトに組み込み、HA の専門知識不要の Windows または Linux クラスターを提供。
+OEM 高可用性：SafeKit レプリケーションとフェイルオーバーをソフトウェアに組み込み、HA の専門知識がなくても Windows または Linux クラスターをお客様に提供します。
 
 </div>
 
-![ソフトウェアベンダーの重要なアプリケーションにSafeKit高可用性をOEMオプションとして組み込み、2台のサーバーで稼働](/images/en/safekit-oem.webp)
+![ソフトウェアベンダーの基幹アプリケーションに、SafeKit 高可用性機能を OEM オプションとして 2 台のサーバーに組み込み](/images/en/safekit-oem.webp)
 
 </div>
 
@@ -48,7 +53,7 @@ SafeKit は特定のハードウェアに依存しません。あらゆる物理
 
 ますます多くのソフトウェアベンダーが、OEM 高可用性オプションとして SafeKit をカタログに掲載しています。彼らが SafeKit を選ぶのは、シンプルで費用対効果の高いアプリケーションクラスタリングソフトウェアだからです。
 
-ソフトウェアベンダー様で、ご自身のソフトウェアに簡単に組み込めるアプリケーションクラスタリングが必要な場合は、当社の OEM プログラムにご参加ください。SafeKit を貴社のソフトウェア製品にバンドルできます。貴社のアプリケーションに変更を加える必要はありません。
+ソフトウェアベンダー様で、アプリケーションクラスタリング機能を自社ソフトウェアに容易に組み込みたい場合は、当社の OEM プログラムにご参加ください。SafeKit ソフトウェア製品にバンドルできます。お客様のアプリケーションに変更は必要ありません。
 
 ### リアルタイムレプリケーション、ロードバランシング、フェイルオーバーを備えたアプリケーションクラスタリング {#application-clustering-with-real-time-replication-load-balancing-and-failover}
 
@@ -59,6 +64,15 @@ SafeKit ソフトウェアには、アプリケーションクラスタリング
 [<span class="notranslate farm-term" translate="no">farm</span> モジュール](/ja/architectures/network-load-balancing-cluster/)はネットワーク負荷分散とアプリケーションフェイルオーバーを実装します。Web サービスを伴うアプリケーションに適しています。
 
 両方のモジュールを組み合わせることも可能です。
+
+## SafeKit ビデオ：OEM 高可用性統合 (4:22) {#safekit-video-oem-high-availability-integration}
+
+{{< page-video >}}
+
+  1. 🎬 [OEM 統合用 SafeKit](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
+  2. 🎬 [OEM セットアップ例：Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
+  3. 🎬 [フェイルオーバーシナリオの説明](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=138s>) (1:49)
+  4. 🎬 [まとめ：OEM HA をカタログに追加する](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=247s>) (0:15)
 
 
 {{%  insert-safekit-hub-ja  %}}

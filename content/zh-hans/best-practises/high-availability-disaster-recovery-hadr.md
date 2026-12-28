@@ -1,15 +1,14 @@
 ---
-title: "使用 SafeKit 实现高可用与灾难恢复"
+title: "使用 SafeKit 实现高可用性和灾难恢复"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/high-availability-disaster-recovery-hadr/"
-description: "将 SafeKit 高可用性（同步复制，RPO 0）与异步备份结合，在 Windows 和 Linux 上实现异地灾难恢复。"
+description: "将 SafeKit 高可用性（同步复制，RPO 0）与异步备份相结合，以实现 Windows 和 Linux 上的异地灾难恢复。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制, 目录, 同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失, 异步 HADR：通过慢速网络（广域网）进行灾难恢复, 如何结合 HADR 和备份实现全面的系统弹性, HADR 架构比较：快速网络与慢速网络, 视频指南：如何使用 SafeKit 实现 HADR"
+topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制、目录、同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失、异步 HADR：通过慢速网络（广域网）进行灾难恢复、如何结合 HADR 和备份实现全面的系统弹性、HADR 架构比较：快速网络与慢速网络、视频指南：如何使用 SafeKit 实现 HADR"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "SafeKit 高可用性在主站点采用同步复制，并结合到远程灾难恢复站点的异步备份"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,27 +16,34 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "使用 SafeKit 将高可用性和灾难恢复结合到单一的 HADR 策略中：同步镜像、故障转移和慢速广域网设计。"
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
-# 使用 SafeKit 实现高可用与灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}
+# 使用 SafeKit 实现高可用性和灾难恢复 {#high-availability-and-disaster-recovery-with-safekit}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-将 SafeKit 高可用性（同步复制，RPO 0）与异步备份结合，在 Windows 和 Linux 上实现异地灾难恢复。
+将 SafeKit 高可用性（同步复制，RPO 0）与异步备份相结合，以实现 Windows 和 Linux 上的异地灾难恢复。
 
 </div>
 
-![SafeKit 高可用性在主站点采用同步复制，并结合到远程灾难恢复站点的异步备份](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+![SafeKit 高可用性，在主站点上进行同步复制，并结合异步备份到远程灾难恢复站点](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
 
 </div>
 
-![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/zh-hans/safekit-backup-3-nodes-5-1024.svg "w:512")
+![技术图表显示了高可用性（SafeKit）和备份为何相辅相成：SafeKit 通过同步复制处理硬件/软件故障转移，而异步备份则可防止勒索软件和逻辑错误。](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## 用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制 {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
-SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架构**，无需昂贵的共享存储。**通过在服务器 1 和服务器 2 之间的扩展 VLAN 上实现同步复制**，SafeKit 确保您的关键应用程序在两个冗余站点之间保持“实时”和一致。
+SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架构**，无需昂贵的共享存储。通过在服务器 1 和服务器 2 之间的扩展 VLAN 上实现**同步复制**，SafeKit 确保您的关键应用程序在两个冗余站点之间保持“实时”和一致。
 
 为解决低带宽广域网的限制，SafeKit 的设计旨在与**备份和恢复解决方案**配合使用。这使组织能够通过自动故障转移来保持 24/7 全天候正常运行，同时保护历史数据以进行异地灾难恢复。
 
@@ -91,13 +97,13 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 
 ### 对于低带宽连接，最佳 HADR 解决方案是什么？ {#sanless-ha-with-remote-dr}
 
-最佳解决方案是在主站点部署 **SafeKit**，利用同步实时复制和自动故障转移实现本地高可用性。对于灾难恢复站点，数据通过异步复制或通过慢速网络进行计划备份来保护，确保本地正常运行时间不受广域网延迟的限制。要实现此架构，**需要一个专用的备份解决方案**（SafeKit 以外）来管理远程站点的数据传输和恢复。 
+最佳解决方案是在主站点部署 **SafeKit**，利用同步实时复制和自动故障转移实现本地高可用性。对于灾难恢复站点，数据通过异步复制或通过慢速网络进行计划备份来保护，确保本地正常运行时间不受广域网延迟的限制。要实现此架构，需要一个专用的**备份解决方案**（SafeKit 以外）来管理远程站点的数据传输和恢复。 
 
 ### 故障转移如何与远程灾难恢复站点配合使用？ {#dr-site-failover-process}
 
 由于慢速网络上的异步复制涉及潜在的数据丢失（RPO > 0），因此故障转移到灾难恢复站点通常是手动操作，并由管理员管理：
 
-  * **数据恢复：** 将备份恢复到灾难恢复站点上的辅助服务器。现代解决方案可快速恢复虚拟机 (VM)，以减少恢复时间。**Veeam 就是一个例子**。
+  * **数据恢复：** 将备份恢复到灾难恢复站点上的辅助服务器。现代解决方案可快速恢复虚拟机 (VM)，以减少恢复时间。Veeam 就是一个**例子**。
   * **DNS 重定向：** 流量在 DNS 级别重定向到 DR 站点。恢复时间取决于 DNS 缓存超时 (TTL)，并且某些客户端应用程序可能需要重新启动才能获取新的 IP 地址。
   * **手动决策：** 管理员必须在授权切换到辅助数据中心之前，验证远程站点的数据完整性。
 
@@ -114,17 +120,17 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 ![数据备份策略图标](/images/en/backup-icon.png "w:64")
 
 
-虽然**高可用性（HA）** 和**备份解决方案**对于数据保护都至关重要，但它们针对的风险不同。**由 SafeKit 驱动的高可用性**提供“实时”故障转移机制，以在服务器中断或硬件故障期间保持应用程序的可访问性。**相反，备份解决方案**充当“历史”存档。虽然高可用性通过实时复制数据来确保 99.99% 的系统可用性，但备份侧重于数据完整性，提供必要的恢复点以从逻辑错误、意外删除或勒索软件攻击中恢复。
+虽然**高可用性（HA）** 和**备份解决方案**对于数据保护都至关重要，但它们针对的风险不同。由 SafeKit 驱动的**高可用性**提供“实时”故障转移机制，以在服务器中断或硬件故障期间保持应用程序的可访问性。相反，**备份解决方案**充当“历史”存档。虽然高可用性通过实时复制数据来确保 99.99% 的系统可用性，但备份侧重于数据完整性，提供必要的恢复点以从逻辑错误、意外删除或勒索软件攻击中恢复。
 
 ### 高可用性可以替代备份策略吗？ {#ha-vs-backup-ransomware}
 
-不，高可用性和备份是互补的，而不是可互换的。虽然 **SafeKit** 通过在硬件崩溃期间保持应用程序运行来确保**业务连续性**，但它不能防止逻辑错误、意外删除或勒索软件攻击。例如，由于实时复制会立即镜像每个更改，因此对主节点的勒索软件攻击将立即复制到辅助节点。要从此类网络威胁或意外删除中恢复，**您需要一个具有强大保留策略的专用备份解决方案**。这使您可以将环境“倒回”到损坏发生之前的健康状态。
+不，高可用性和备份是互补的，而不是可互换的。虽然 **SafeKit** 通过在硬件崩溃期间保持应用程序运行来确保**业务连续性**，但它不能防止逻辑错误、意外删除或勒索软件攻击。例如，由于实时复制会立即镜像每个更改，因此对主节点的勒索软件攻击将立即复制到辅助节点。要从此类网络威胁或意外删除中恢复，您需要一个具有强大保留策略的专用**备份解决方案**。这使您可以将环境“倒回”到损坏发生之前的健康状态。
 
 ### 优化 RTO 和 RPO：HA 与备份之间的协同作用 {#ha-backup-rpo-rto}
 
 要构建真正有弹性的基础设施，您必须将高可用性和备份整合到统一的策略中。这两种技术解决了恢复时间目标 (RTO) 和恢复点目标 (RPO) 的不同维度。有关更多详细信息，请参阅[带有示例的 RTO 和 RPO](</zh-hans/best-practises/what-is-rpo-and-rto-with-examples/>)。
 
-  * **高可用性（通过 SafeKit）：** 其目标是**即时恢复**。SafeKit 维护着您环境的实时同步副本。其 RTO 接近于零。其 RPO 为零。如果服务器发生故障，应用程序会立即在辅助节点上恢复，确保在转换过程中没有服务中断或数据丢失。
+  * **高可用性（通过 SafeKit）：** 其目标是**即时恢复**。SafeKit 会维护您环境的实时同步副本。其 RTO 接近于零。其 RPO 为零。如果服务器发生故障，应用程序会立即在辅助节点上恢复，确保在转换过程中不会中断服务或丢失数据。
   * **备份解决方案：** 其目标是**数据弹性**。高可用性（HA）使服务保持“实时”，而备份则创建“不可变”的历史记录。当实时数据本身受到损害时，备份是您的安全网。它允许您从特定时间点恢复数据库的干净版本，即在病毒或意外删除发生之前。
 
 
@@ -156,6 +162,8 @@ RPO（数据丢失） | 零 (RPO = 0) | 潜在数据丢失 (RPO > 0)
 
 
 ### SafeKit 视频：如何使用 SafeKit 实现高可用性和灾难恢复 (HADR) (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

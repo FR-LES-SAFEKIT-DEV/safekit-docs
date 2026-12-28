@@ -1,15 +1,14 @@
 ---
-title: "التوافر العالي والتعافي من الكوارث مع SafeKit"
+title: "التوافر العالي والتعافي من الكوارث باستخدام SafeKit"
 canonical: "https://safekit.eviden.com/ar/best-practises/high-availability-disaster-recovery-hadr/"
-description: "اجمع بين التوفر العالي في SafeKit (نسخ متزامن، RPO 0) والنسخ الاحتياطية غير المتزامنة للتعافي من الكوارث خارج الموقع على Windows و Linux."
+description: "اجمع بين التوافر العالي SafeKit (النسخ المتماثل المتزامن، RPO 0) والنسخ الاحتياطية غير المتزامنة للتعافي من الكوارث خارج الموقع على نظامي التشغيل Windows و Linux."
 category: "best-practises"
 lang: "ar"
-topics: "النسخ المتزامن الآمن لـ SafeKit للتوافر العالي مقابل النسخ الاحتياطي غير المتزامن للتعافي من الكوارث, جدول المحتويات, التوفر العالي للبيانات المتزامن (HADR): لا فقدان للبيانات عبر الشبكات السريعة (LAN/VLAN), التعافي من الكوارث غير المتزامن عبر الشبكات البطيئة (WAN), كيفية الجمع بين ميزة التوفر العالي والتعافي من الكوارث (HADR) والنسخ الاحتياطي لتحقيق المرونة الكاملة للنظام, مقارنة بين معماريات HADR: الشبكات السريعة مقابل الشبكات البطيئة, دليل الفيديو: كيفية تطبيق التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit"
+topics: "النسخ المتزامن الآمن لـ SafeKit للتوافر العالي مقابل النسخ الاحتياطي غير المتزامن للتعافي من الكوارث، جدول المحتويات، التوفر العالي للبيانات المتزامن (HADR): لا فقدان للبيانات عبر الشبكات السريعة (LAN/VLAN)، التعافي من الكوارث غير المتزامن عبر الشبكات البطيئة (WAN)، كيفية الجمع بين ميزة التوفر العالي والتعافي من الكوارث (HADR) والنسخ الاحتياطي لتحقيق المرونة الكاملة للنظام، مقارنة بين معماريات HADR: الشبكات السريعة مقابل الشبكات البطيئة، دليل الفيديو: كيفية تطبيق التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "التوافر العالي مع SafeKit والنسخ المتزامن في الموقع الرئيسي، إلى جانب نسخ احتياطي غير متزامن إلى موقع بعيد للتعافي من الكوارث"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,23 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "اجمع بين التوافر العالي والتعافي من الكوارث في استراتيجية واحدة للتعافي من الكوارث والتوافر العالي (HADR) باستخدام SafeKit: النسخ المتطابق المتزامن، وتجاوز الأعطال، وتصميم الشبكة الواسعة البطيئة (WAN)."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
-# التوافر العالي والتعافي من الكوارث مع SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+# التوافر العالي والتعافي من الكوارث باستخدام SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-اجمع بين التوفر العالي في SafeKit (نسخ متزامن، RPO 0) والنسخ الاحتياطية غير المتزامنة للتعافي من الكوارث خارج الموقع على Windows و Linux.
+اجمع بين التوافر العالي SafeKit (النسخ المتماثل المتزامن، RPO 0) والنسخ الاحتياطية غير المتزامنة للتعافي من الكوارث خارج الموقع على نظامي التشغيل Windows و Linux.
 
 </div>
 
-![التوافر العالي مع SafeKit والنسخ المتزامن في الموقع الرئيسي، إلى جانب نسخ احتياطي غير متزامن إلى موقع بعيد للتعافي من الكوارث](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+![التوافر العالي SafeKit مع النسخ المتماثل المتزامن على الموقع الرئيسي، بالإضافة إلى النسخ الاحتياطي غير المتزامن لموقع التعافي من الكوارث عن بعد](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
 
 </div>
 
-![رسم بياني فني يوضح سبب كون التوافر العالي (SafeKit) والنسخ الاحتياطية مكملين لبعضهما البعض: يتولى SafeKit مهام تجاوز الفشل في الأجهزة/البرامج عبر النسخ المتماثل المتزامن، بينما تحمي النسخ الاحتياطية غير المتزامنة من برامج الفدية والأخطاء المنطقية.](/images/ar/safekit-backup-3-nodes-5-1024.svg "w:512")
+![رسم بياني فني يوضح سبب كون التوافر العالي (SafeKit) والنسخ الاحتياطية مكملين لبعضهما البعض: يتولى SafeKit مهام تجاوز الفشل في الأجهزة/البرامج عبر النسخ المتماثل المتزامن، بينما تحمي النسخ الاحتياطية غير المتزامنة من برامج الفدية والأخطاء المنطقية.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## النسخ المتزامن الآمن لـ SafeKit للتوافر العالي مقابل النسخ الاحتياطي غير المتزامن للتعافي من الكوارث {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -124,7 +130,7 @@ schemaType: "TechArticle"
 
 لبناء بنية تحتية مرنة حقًا، يجب عليك دمج كل من التوافر العالي والنسخ الاحتياطي في استراتيجية موحدة. تعالج هاتان التقنيتان أبعادًا مختلفة لهدف وقت الاسترداد (RTO) وهدف نقطة الاسترداد (RPO). لمزيد من التفاصيل، راجع [RTO و RPO مع الأمثلة](</ar/best-practises/what-is-rpo-and-rto-with-examples/>).
 
-  * **التوافر العالي (عبر SafeKit):** هدفه هو **الاسترداد الفوري**. يحتفظ SafeKit بنسخة متزامنة وحية من بيئتك. RTO الخاص به قريب من الصفر. RPO الخاصة به هي صفر. إذا تعطل خادم، تستأنف التطبيقات عملها على العقدة الثانوية على الفور، مما يضمن عدم حدوث انقطاع في الخدمة أو فقدان للبيانات أثناء الانتقال.
+  * **التوافر العالي (عبر SafeKit:** هدفه هو **الاسترداد الفوري**. يحتفظ SafeKit بنسخة متزامنة وحية من بيئتك. RTO الخاص به قريب من الصفر. RPO الخاصة به هي صفر. إذا تعطل خادم، تستأنف التطبيقات عملها على العقدة الثانوية على الفور، مما يضمن عدم حدوث انقطاع في الخدمة أو فقدان للبيانات أثناء الانتقال.
   * **حلول النسخ الاحتياطي:** هدفها هو **مرونة البيانات**. فبينما تحافظ خاصية التوافر العالي على الخدمة "قيد التشغيل"، ينشئ النسخ الاحتياطي سجلًا "غير قابل للتغيير". ويُعد النسخ الاحتياطي شبكة الأمان الخاصة بك عندما تتعرض البيانات الحية نفسها للخطر. فهو يتيح لك استعادة نسخة نظيفة من قاعدة البيانات الخاصة بك من نقطة زمنية محددة، قبل حدوث فيروس أو حذف عرضي.
 
 
@@ -156,6 +162,8 @@ RPO (فقدان البيانات) | صفر (RPO = 0) | احتمالية فقدا
 
 
 ### فيديو SafeKit: كيفية تطبيق التوافر العالي والتعافي من الكوارث (HADR) باستخدام SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

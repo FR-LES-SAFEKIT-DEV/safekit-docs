@@ -1,15 +1,14 @@
 ---
 title: "Hoge beschikbaarheid en noodherstel met SafeKit"
 canonical: "https://safekit.eviden.com/nl/best-practises/high-availability-disaster-recovery-hadr/"
-description: "Combineer hoge beschikbaarheid van SafeKit (synchrone replicatie, RPO 0) met asynchrone back-ups voor disaster recovery op een externe locatie, op Windows en Linux."
+description: "Combineer de hoge beschikbaarheid SafeKit (synchrone replicatie, RPO 0) met asynchrone back-ups voor herstel na noodgevallen op afstand op Windows en Linux."
 category: "best-practises"
 lang: "nl"
 topics: "Synchrone SafeKit replicatie voor HA versus asynchrone back-upreplicatie voor DR, Inhoudsopgave, Synchrone HADR: nul gegevensverlies via snelle netwerken (LAN/VLAN), Asynchrone HADR: herstel na noodgevallen via trage netwerken (WAN), HADR en back-up combineren voor totale systeemveerkracht, Vergelijking van HADR-architecturen: snelle versus trage netwerken, Videogids: HADR implementeren met SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "SafeKit-hoge beschikbaarheid met synchrone replicatie op de hoofdlocatie, gecombineerd met asynchrone back-up naar een externe noodherstelsite"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,6 +16,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "Combineer hoge beschikbaarheid en noodherstel in één HADR-strategie met SafeKit: synchrone spiegeling, failover en een traag WAN-ontwerp."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
 ---
 
 # Hoge beschikbaarheid en noodherstel met SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -25,15 +31,15 @@ schemaType: "TechArticle"
 
 <div class="hero-copy">
 
-Combineer hoge beschikbaarheid van SafeKit (synchrone replicatie, RPO 0) met asynchrone back-ups voor disaster recovery op een externe locatie, op Windows en Linux.
+Combineer de hoge beschikbaarheid SafeKit (synchrone replicatie, RPO 0) met asynchrone back-ups voor herstel na noodgevallen op afstand op Windows en Linux.
 
 </div>
 
-![SafeKit-hoge beschikbaarheid met synchrone replicatie op de hoofdlocatie, gecombineerd met asynchrone back-up naar een externe noodherstelsite](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+![SafeKit hoge beschikbaarheid met synchrone replicatie op de hoofdlocatie, gecombineerd met asynchrone back-up naar een externe noodherstellocatie](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
 
 </div>
 
-![Een technisch diagram dat laat zien waarom hoge beschikbaarheid (SafeKit) en back-ups elkaar aanvullen: SafeKit beheert hardware-/software-failover via synchrone replicatie, terwijl asynchrone back-up beschermt tegen ransomware en logische fouten.](/images/nl/safekit-backup-3-nodes-5-1024.svg "w:512")
+![Een technisch diagram dat laat zien waarom hoge beschikbaarheid (SafeKit) en back-ups elkaar aanvullen: SafeKit beheert hardware-/software-failover via synchrone replicatie, terwijl asynchrone back-up beschermt tegen ransomware en logische fouten.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Synchrone SafeKit replicatie voor HA versus asynchrone back-upreplicatie voor DR {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -64,17 +70,17 @@ Daardoor wordt de omgeving via SafeKit beschermd tegen hardware- of softwarefout
 ![Architectuur die hoge beschikbaarheid en noodherstel (HADR) combineert zonder gedeelde schijven](/images/en/remote-datacenters.png "w:256")
 
 
-Om HADR over een snel netwerk te implementeren, implementeert u twee knooppunten op externe locaties om tegelijkertijd hoge beschikbaarheid en noodherstel te bieden. Deze configuratie zorgt ervoor dat uw toepassing beschikbaar blijft, zelfs als een hele locatie uitvalt, zonder de complexiteit van een gedeelde opslaginfrastructuur.
+Om HADR over een snel netwerk te implementeren, implementeert u twee nodes op externe locaties om tegelijkertijd hoge beschikbaarheid en noodherstel te bieden. Deze configuratie zorgt ervoor dat uw toepassing beschikbaar blijft, zelfs als een hele locatie uitvalt, zonder de complexiteit van een gedeelde opslaginfrastructuur.
 
 ### Waarom een SANless HADR-oplossing gebruiken voor snelle netwerken? {#sanless-hadr-solution}
 
-Een SANless-oplossing zoals SafeKit is essentieel omdat het gegevens synchroon en in realtime repliceert tussen twee knooppunten zonder gedeelde schijven. Omdat synchrone replicatie geen gegevensverlies garandeert (RPO = 0), kan de software onmiddellijk een automatische failover van de toepassing activeren als er een hardware- of softwarestoring optreedt.
+Een SANless-oplossing zoals SafeKit is essentieel omdat het gegevens synchroon en in realtime repliceert tussen twee nodes zonder gedeelde schijven. Omdat synchrone replicatie geen gegevensverlies garandeert (RPO = 0), kan de software onmiddellijk een automatische failover van de toepassing activeren als er een hardware- of softwarestoring optreedt.
 
 ### Wat zijn de netwerkvereisten voor synchrone HADR? {#extended-lan-vlan-requirements}
 
 Synchrone HADR vereist een uitgebreid LAN of een stretched VLAN om drie cruciale redenen:
 
-  * **Virtuele IP-failover:** Er is één subnet vereist. Het [virtuele IP-adres](</nl/best-practises/how-a-virtual-ip-address-works/>) kan dan automatisch tussen knooppunten worden verplaatst.
+  * **Virtuele IP-failover:** Er is één subnet vereist. Het [virtuele IP-adres](</nl/best-practises/how-a-virtual-ip-address-works/>) kan dan automatisch tussen nodes worden verplaatst.
   * **Lage latentie:** [Synchrone replicatie](</nl/best-practises/synchronous-replication-vs-asynchronous-replication/>) zonder gegevensverlies vereist doorgaans een netwerkroundtriptijd van minder dan 5 ms.
   * **Hoge bandbreedte:** Een verbinding van 1 Gb/s of meer is vereist om een snelle gegevensresynchronisatie tijdens een failback te garanderen.
 
@@ -87,7 +93,7 @@ Synchrone HADR vereist een uitgebreid LAN of een stretched VLAN om drie cruciale
 ![HADR-architectuur die hoge beschikbaarheid scheidt van herstel na noodgevallen](/images/en/hadr-slow-network-1.png "w:256")
 
 
-Om HADR over een traag netwerk (WAN) te implementeren, scheidt de architectuur doorgaans **hoge beschikbaarheid** van **herstel na noodgevallen**. In dit scenario worden twee knooppunten op de primaire locatie geïmplementeerd voor lokale redundantie, terwijl een afzonderlijke back-up- of asynchrone replicatiestrategie wordt gebruikt om gegevens op een externe locatie te beschermen.
+Om HADR over een traag netwerk (WAN) te implementeren, scheidt de architectuur doorgaans **hoge beschikbaarheid** van **herstel na noodgevallen**. In dit scenario worden twee nodes op de primaire locatie geïmplementeerd voor lokale redundantie, terwijl een afzonderlijke back-up- of asynchrone replicatiestrategie wordt gebruikt om gegevens op een externe locatie te beschermen.
 
 ### Wat is de beste HADR-oplossing voor verbindingen met een lage bandbreedte? {#sanless-ha-with-remote-dr}
 
@@ -156,6 +162,8 @@ Leer hoe u **hoge beschikbaarheid (HA)** en **noodherstel (DR)** kunt combineren
 
 
 ### SafeKit-video: Hoge beschikbaarheid en noodherstel (HADR) implementeren met SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

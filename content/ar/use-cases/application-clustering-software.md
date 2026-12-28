@@ -1,16 +1,14 @@
 ---
-title: "التوافر العالي لـ OEM: دمج SafeKit في برنامجك"
+title: "التوافر العالي OEM: قم بتضمين SafeKit في برامجك"
 canonical: "https://safekit.eviden.com/ar/use-cases/application-clustering-software/"
 description: "التوافر العالي OEM: قم بتضمين ميزة النسخ المتماثل وتجاوز الأعطال SafeKit في برنامجك وقدم لعملائك مجموعة حوسبة Windows أو Linux."
 category: "use-cases"
 lang: "ar"
-topics: "حالة استخدام التوافر العالي OEM"
-hashpart: "the-oem-high-availability-use-case"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 43 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+topics: "حالة استخدام التوافر العالي OEM، فيديو SafeKit: تكامل OEM عالي التوافر"
+hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "تطبيق حرج لمورّد برامج يتضمن التوافر العالي من SafeKit كخيار OEM على خادمين"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -18,19 +16,26 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+video:
+  id: "dxiPG5ILC-0"
+  name: "SafeKit OEM: embed high availability in your software catalog"
+  description: "كيف يدمج بائع البرامج SafeKit كخيار للتوفر العالي OEM، مع مثال على Milestone XProtect وسيناريوهات تجاوز الفشل."
+  duration: "PT4M22S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
-# التوافر العالي لـ OEM: دمج SafeKit في برنامجك {#oem-high-availability-embed-safekit-in-your-software}
+# التوافر العالي OEM: قم بتضمين SafeKit في برامجك {#oem-high-availability-embed-safekit-in-your-software}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-التوفر العالي لمصنّعي OEM: ادمج نسخ SafeKit وتجاوز الفشل في برنامجك وقدّم لعملائك مجموعة Windows أو Linux دون الحاجة إلى خبرة HA.
+التوافر العالي OEM: قم بتضمين ميزة النسخ المتماثل وتجاوز الأعطال SafeKit في برنامجك وقدم لعملائك مجموعة حوسبة Windows أو Linux دون الحاجة إلى خبرة في التوافر العالي.
 
 </div>
 
-![تطبيق حرج لمورّد برامج يتضمن التوافر العالي من SafeKit كخيار OEM على خادمين](/images/en/safekit-oem.webp)
+![تطبيق حاسم لمزود برمجيات مع ميزة التوافر العالي SafeKit مدمجة كخيار OEM على خادمين](/images/en/safekit-oem.webp)
 
 </div>
 
@@ -59,6 +64,15 @@ schemaType: "Article"
 تنفذ [وحدة <span class="notranslate farm-term" translate="no">farm</span>](/ar/architectures/network-load-balancing-cluster/) موازنة تحميل الشبكة وتجاوز الأعطال للتطبيقات. وهي مناسبة للتطبيقات التي تحتوي على خدمات ويب.
 
 يمكنك أيضًا الجمع بين كلتا الوحدتين.
+
+## فيديو SafeKit: تكامل التوافر العالي OEM (4:22) {#safekit-video-oem-high-availability-integration}
+
+{{< page-video >}}
+
+  1. 🎬 [SafeKit لدمج الشركات المصنعة OEM](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
+  2. 🎬 [مثال على إعداد OEM: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
+  3. 🎬 [شرح سيناريوهات تجاوز الفشل](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=138s>) (1:49)
+  4. 🎬 [الخلا약: OEM HA를 카탈로그에 추가하기](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=247s>) (0:15)
 
 
 {{%  insert-safekit-hub-ar  %}}

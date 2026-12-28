@@ -1,15 +1,14 @@
 ---
 title: "Alta disponibilidade e recuperação de desastres com SafeKit"
 canonical: "https://safekit.eviden.com/pt-br/best-practises/high-availability-disaster-recovery-hadr/"
-description: "Combine a alta disponibilidade do SafeKit (replicação síncrona, RPO 0) com backups assíncronos para recuperação de desastres externa no Windows e Linux."
+description: "Combine a alta disponibilidade SafeKit (replicação síncrona, RPO 0) com backups assíncronos para recuperação de desastres fora do local no Windows e Linux."
 category: "best-practises"
 lang: "pt-br"
 topics: "Replicação Síncrona SafeKit para HA vs. Replicação de Backup Assíncrona para DR, Índice, HADR Síncrono: Perda de Dados Zero em Redes Rápidas (LAN/VLAN), HADR assíncrono: recuperação de desastres em redes lentas (WAN), Como combinar HADR e backup para resiliência total do sistema, Comparação de Arquiteturas HADR: Redes Rápidas vs. Lentas, Guia em vídeo: Como implementar HADR com SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "Alta disponibilidade SafeKit com replicação síncrona no site principal, combinada com backup assíncrono para um site remoto de recuperação de desastres"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,6 +16,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "Combine alta disponibilidade e recuperação de desastres em uma única estratégia HADR com SafeKit: espelhamento síncrono, failover e design de WAN lenta."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
 ---
 
 # Alta disponibilidade e recuperação de desastres com SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -25,7 +31,7 @@ schemaType: "TechArticle"
 
 <div class="hero-copy">
 
-Combine a alta disponibilidade do SafeKit (replicação síncrona, RPO 0) com backups assíncronos para recuperação de desastres externa no Windows e Linux.
+Combine a alta disponibilidade SafeKit (replicação síncrona, RPO 0) com backups assíncronos para recuperação de desastres fora do local no Windows e Linux.
 
 </div>
 
@@ -33,7 +39,7 @@ Combine a alta disponibilidade do SafeKit (replicação síncrona, RPO 0) com ba
 
 </div>
 
-![Um diagrama técnico que mostra por que a alta disponibilidade (SafeKit) e os backups são complementares: SafeKit lida com failover de hardware/software por meio de replicação síncrona, enquanto o backup assíncrono protege contra ransomware e erros lógicos.](/images/pt-br/safekit-backup-3-nodes-5-1024.svg "w:512")
+![Um diagrama técnico que mostra por que a alta disponibilidade (SafeKit) e os backups são complementares: SafeKit lida com failover de hardware/software por meio de replicação síncrona, enquanto o backup assíncrono protege contra ransomware e erros lógicos.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Replicação Síncrona SafeKit para HA vs. Replicação de Backup Assíncrona para DR {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -156,6 +162,8 @@ Aprenda a combinar **Alta Disponibilidade (HA)** e **Recuperação de Desastres 
 
 
 ### Vídeo SafeKit: Como implementar Alta Disponibilidade e Recuperação de Desastres (HADR) com SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

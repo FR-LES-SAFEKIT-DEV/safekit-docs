@@ -1,15 +1,14 @@
 ---
 title: "Haute disponibilité et reprise après sinistre avec SafeKit"
 canonical: "https://safekit.eviden.com/fr/best-practises/high-availability-disaster-recovery-hadr/"
-description: "Combinez la haute disponibilité SafeKit (réplication synchrone, RPO 0) et des sauvegardes asynchrones pour une reprise après sinistre hors site sous Windows et Linux."
+description: "Combinez la haute disponibilité SafeKit (réplication synchrone, RPO 0) avec des sauvegardes asynchrones pour la reprise après sinistre hors site sous Windows et Linux."
 category: "best-practises"
 lang: "fr"
 topics: "Réplication synchrone SafeKit pour la haute disponibilité (HA) vs. réplication de sauvegarde asynchrone pour la reprise après sinistre (DR), Table des matières, HADR synchrone : aucune perte de données sur les réseaux rapides (LAN/VLAN), HADR asynchrone : reprise après sinistre sur des réseaux lents (WAN), Comment combiner HADR et la sauvegarde pour une résilience système totale, Comparaison des architectures HADR : réseaux rapides et lents, Guide vidéo : Comment mettre en œuvre HADR avec SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 59 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "Haute disponibilité SafeKit avec réplication synchrone sur le site principal, associée à une sauvegarde asynchrone vers un site distant de reprise après sinistre"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,6 +16,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "Combinez la haute disponibilité et la reprise après sinistre dans une stratégie HADR unique avec SafeKit : mise en miroir synchrone, basculement et conception WAN lente."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 60 expressions"
 ---
 
 # Haute disponibilité et reprise après sinistre avec SafeKit {#high-availability-and-disaster-recovery-with-safekit}
@@ -25,15 +31,15 @@ schemaType: "TechArticle"
 
 <div class="hero-copy">
 
-Combinez la haute disponibilité SafeKit (réplication synchrone, RPO 0) et des sauvegardes asynchrones pour une reprise après sinistre hors site sous Windows et Linux.
+Combinez la haute disponibilité SafeKit (réplication synchrone, RPO 0) avec des sauvegardes asynchrones pour la reprise après sinistre hors site sous Windows et Linux.
 
 </div>
 
-![Haute disponibilité SafeKit avec réplication synchrone sur le site principal, associée à une sauvegarde asynchrone vers un site distant de reprise après sinistre](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+![Haute disponibilité SafeKit avec réplication synchrone sur le site principal, combinée à une sauvegarde asynchrone vers un site distant de reprise après sinistre](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
 
 </div>
 
-![Un schéma technique montrant pourquoi la haute disponibilité (SafeKit) et les sauvegardes sont complémentaires : SafeKit gère le basculement matériel/logiciel via la réplication synchrone, tandis que la sauvegarde asynchrone protège contre les rançongiciels et les erreurs logiques.](/images/fr/safekit-backup-3-nodes-5-1024.svg "w:512")
+![Un schéma technique montrant pourquoi la haute disponibilité (SafeKit) et les sauvegardes sont complémentaires : SafeKit gère le basculement matériel/logiciel via la réplication synchrone, tandis que la sauvegarde asynchrone protège contre les rançongiciels et les erreurs logiques.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Réplication synchrone SafeKit pour la haute disponibilité (HA) vs. réplication de sauvegarde asynchrone pour la reprise après sinistre (DR) {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -156,6 +162,8 @@ Découvrez comment combiner **la haute disponibilité (HA)** et **la reprise apr
 
 
 ### Vidéo SafeKit : Comment mettre en œuvre la haute disponibilité et la reprise après sinistre (HADR) avec SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

@@ -1,15 +1,14 @@
 ---
-title: "Hochverfügbarkeit und Disaster Recovery mit SafeKit"
+title: "Hochverfügbarkeit und Notfallwiederherstellung mit SafeKit"
 canonical: "https://safekit.eviden.com/de/best-practises/high-availability-disaster-recovery-hadr/"
 description: "Kombinieren Sie SafeKit-Hochverfügbarkeit (synchrone Replikation, RPO 0) mit asynchronen Backups für externes Disaster Recovery unter Windows und Linux."
 category: "best-practises"
 lang: "de"
 topics: "Synchrone SafeKit-Replikation für Hochverfügbarkeit (HA) vs. asynchrone Backup-Replikation für Notfallwiederherstellung (DR), Inhaltsverzeichnis, Synchrones HADR: Null Datenverlust über schnelle Netzwerke (LAN/VLAN), Asynchrones HADR: Disaster Recovery über langsame Netzwerke (WAN), HADR und Backup für vollständige Systemresilienz kombinieren, Vergleich von HADR-Architekturen: Schnelle vs. langsame Netzwerke, Videoanleitung: Implementierung von HADR mit SafeKit"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
-translation: "translate_md 2026-11-19.2 | glossaire 2026-11-19.28 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"
-image_alt: "SafeKit-Hochverfügbarkeit mit synchroner Replikation am Hauptstandort und asynchroner Sicherung an einem entfernten Notfallstandort"
+image_alt: "SafeKit high availability with synchronous replication on the main site, combined with asynchronous backup to a remote disaster recovery site"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,23 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+video:
+  id: "g5zcTjiY7T4"
+  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+  description: "Kombinieren Sie Hochverfügbarkeit und Disaster Recovery in einer einzigen HADR-Strategie mit SafeKit: synchrone Spiegelung, Failover und langsames WAN-Design."
+  duration: "PT7M40S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 55 expressions"
 ---
 
-# Hochverfügbarkeit und Disaster Recovery mit SafeKit {#high-availability-and-disaster-recovery-with-safekit}
+# Hochverfügbarkeit und Notfallwiederherstellung mit SafeKit {#high-availability-and-disaster-recovery-with-safekit}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-Kombinieren Sie SafeKit-Hochverfügbarkeit (synchrone Replikation, RPO 0) mit asynchronen Backups für externes Disaster Recovery unter Windows und Linux.
+Kombinieren Sie die Hochverfügbarkeit SafeKit (synchrone Replikation, RPO 0) mit asynchronen Backups für die Disaster Recovery außerhalb des Standorts unter Windows und Linux.
 
 </div>
 
-![SafeKit-Hochverfügbarkeit mit synchroner Replikation am Hauptstandort und asynchroner Sicherung an einem entfernten Notfallstandort](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
+![SafeKit-Hochverfügbarkeit mit synchroner Replikation am Hauptstandort, kombiniert mit asynchroner Sicherung an einem externen Disaster-Recovery-Standort](/images/en/safekit-high-availability-disaster-recovery-hadr.webp)
 
 </div>
 
-![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/images/de/safekit-backup-3-nodes-5-1024.svg "w:512")
+![Ein technisches Diagramm, das zeigt, warum Hochverfügbarkeit (SafeKit) und Backups sich ergänzen: SafeKit übernimmt das Hardware-/Software-Failover über synchrone Replikation, während asynchrone Backups vor Ransomware und logischen Fehlern schützen.](/images/en/safekit-backup-3-nodes-5-1024.svg "w:512")
 
 ## Synchrone SafeKit-Replikation für Hochverfügbarkeit (HA) vs. asynchrone Backup-Replikation für Notfallwiederherstellung (DR) {#synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr}
 
@@ -124,7 +130,7 @@ Nein, Hochverfügbarkeit und Backups sind komplementär, nicht austauschbar. Wä
 
 Um eine wirklich ausfallsichere Infrastruktur aufzubauen, müssen Sie sowohl Hochverfügbarkeit als auch Backup in eine einheitliche Strategie integrieren. Diese beiden Technologien befassen sich mit verschiedenen Dimensionen des Wiederherstellungszeitpunkts (RTO) und des Wiederherstellungspunkts (RPO). Weitere Informationen finden Sie unter [RTO und RPO mit Beispielen](</de/best-practises/what-is-rpo-and-rto-with-examples/>).
 
-  * **Hochverfügbarkeit (über SafeKit):** Das Ziel ist **die sofortige Wiederherstellung**. SafeKit verwaltet eine Live-Synchronkopie Ihrer Umgebung. Die RTO liegt nahe bei Null. Die RPO ist Null. Wenn ein Server ausfällt, wird die Anwendung sofort auf dem sekundären Knoten fortgesetzt, wodurch sichergestellt wird, dass es während des Übergangs zu keiner Dienstunterbrechung oder Datenverlust kommt.
+  * **Hochverfügbarkeit (über SafeKit):** Das Ziel ist **die sofortige Wiederherstellung**. SafeKit unterhält eine Live-Kopie Ihrer Umgebung, die synchronisiert wird. Seine RTO liegt nahe bei null. Sein RPO ist null. Fällt ein Server aus, wird die Anwendung sofort auf dem sekundären Knoten fortgesetzt, wodurch sichergestellt wird, dass es während des Übergangs zu keiner Dienstunterbrechung oder Datenverlust kommt.
   * **Backup-Lösungen:** Ihr Ziel ist **die Datenresilienz**. Während HA den Dienst „am Laufen“ hält, erstellt ein Backup eine „unveränderliche“ Historie. Ein Backup ist Ihr Sicherheitsnetz, wenn die Live-Daten selbst kompromittiert werden. Es ermöglicht Ihnen, eine saubere Version Ihrer Datenbank von einem bestimmten Zeitpunkt wiederherzustellen, bevor ein Virus oder eine versehentliche Löschung aufgetreten ist.
 
 
@@ -156,6 +162,8 @@ Erfahren Sie, wie Sie **Hochverfügbarkeit (HA)** und **Notfallwiederherstellung
 
 
 ### SafeKit-Video: So implementieren Sie Hochverfügbarkeit und Notfallwiederherstellung (HADR) mit SafeKit (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
+
+{{< page-video >}}
 
 
 

@@ -1,16 +1,14 @@
 ---
-title: "OEM-Hochverfügbarkeit: SafeKit in Ihre Software einbetten"
+title: "OEM-Hochverfügbarkeit: Integrieren Sie SafeKit in Ihre Software"
 canonical: "https://safekit.eviden.com/de/use-cases/application-clustering-software/"
 description: "OEM-Hochverfügbarkeit: Integrieren Sie SafeKit-Replikation und das Failover in Ihre Software und bieten Sie Ihren Kunden einen Windows- oder Linux-Cluster an."
 category: "use-cases"
 lang: "de"
-topics: "Der OEM-Anwendungsfall für Hochverfügbarkeit"
-hashpart: "the-oem-high-availability-use-case"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 47 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+topics: "Der OEM-Anwendungsfall für Hochverfügbarkeit, SafeKit-Video: OEM-Hochverfügbarkeitsintegration"
+hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -18,19 +16,26 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+video:
+  id: "dxiPG5ILC-0"
+  name: "SafeKit OEM: embed high availability in your software catalog"
+  description: "Wie ein Softwareanbieter SafeKit als OEM-Hochverfügbarkeitsoption integriert, mit einem Beispiel für Milestone XProtect und Failover-Szenarien."
+  duration: "PT4M22S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 55 expressions"
 ---
 
-# OEM-Hochverfügbarkeit: SafeKit in Ihre Software einbetten {#oem-high-availability-embed-safekit-in-your-software}
+# OEM-Hochverfügbarkeit: Integrieren Sie SafeKit in Ihre Software {#oem-high-availability-embed-safekit-in-your-software}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-OEM-Hochverfügbarkeit: Integrieren Sie SafeKit-Replikation und -Failover in Ihre Software und bieten Sie Ihren Kunden einen Windows- oder Linux-Cluster ohne HA-Know-how.
+OEM-Hochverfügbarkeit: Integrieren Sie SafeKit-Replikation und das Failover in Ihre Software und bieten Sie Ihren Kunden einen Windows- oder Linux-Cluster ohne HA-Expertise an.
 
 </div>
 
-![Kritische Anwendung eines Softwareanbieters mit integrierter SafeKit-Hochverfügbarkeit als OEM-Option auf zwei Servern](/images/en/safekit-oem.webp)
+![Kritische Anwendung eines Softwareanbieters mit SafeKit-Hochverfügbarkeit, die als OEM-Option auf zwei Servern eingebettet ist](/images/en/safekit-oem.webp)
 
 </div>
 
@@ -59,6 +64,15 @@ Das [Mirror-Modul](/de/architectures/file-replication-byte-level-with-failover-m
 Das [<span class="notranslate farm-term" translate="no">Farm</span>-Modul](/de/architectures/network-load-balancing-cluster/) implementiert die Netzwerklastverteilung und die Anwendungsfailover. Es ist für Anwendungen mit Webdiensten geeignet.
 
 Sie können auch beide Module kombinieren.
+
+## SafeKit-Video: OEM-Hochverfügbarkeitsintegration (4:22) {#safekit-video-oem-high-availability-integration}
+
+{{< page-video >}}
+
+  1. 🎬 [SafeKit für OEM-Integration](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
+  2. 🎬 [OEM-Setup-Beispiel: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
+  3. 🎬 [Failover-Szenarien erklärt](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=138s>) (1:49)
+  4. 🎬 [Zusammenfassung: OEM HA zu Ihrem Katalog hinzufügen](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=247s>) (0:15)
 
 
 {{%  insert-safekit-hub-de  %}}

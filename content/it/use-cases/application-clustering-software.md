@@ -4,13 +4,11 @@ canonical: "https://safekit.eviden.com/it/use-cases/application-clustering-softw
 description: "Alta disponibilità OEM: integra la replica e il failover SafeKit nel tuo software e offri ai tuoi clienti un cluster Windows o Linux."
 category: "use-cases"
 lang: "it"
-topics: "Il caso d’uso OEM per l’alta disponibilità"
-hashpart: "the-oem-high-availability-use-case"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 40 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+topics: "Il caso d’uso OEM per l’alta disponibilità, Video SafeKit: integrazione OEM per l’alta disponibilità"
+hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "Applicazione critica di un fornitore software con alta disponibilità SafeKit integrata come opzione OEM su due server"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -18,6 +16,13 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+video:
+  id: "dxiPG5ILC-0"
+  name: "SafeKit OEM: embed high availability in your software catalog"
+  description: "In che modo un fornitore di software integra SafeKit come opzione OEM per l’alta disponibilità, con un esempio Milestone XProtect e scenari di failover."
+  duration: "PT4M22S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 42 expressions"
 ---
 
 # Alta disponibilità OEM: integra SafeKit nel tuo software {#oem-high-availability-embed-safekit-in-your-software}
@@ -26,11 +31,11 @@ schemaType: "Article"
 
 <div class="hero-copy">
 
-HA per OEM: integra replica e failover SafeKit nel tuo software e offri ai tuoi clienti un cluster Windows o Linux senza competenze HA.
+Alta disponibilità OEM: integra la replica e il failover SafeKit nel tuo software e offri ai tuoi clienti un cluster Windows o Linux senza competenze in materia di HA.
 
 </div>
 
-![Applicazione critica di un fornitore software con alta disponibilità SafeKit integrata come opzione OEM su due server](/images/en/safekit-oem.webp)
+![Applicazione critica di un fornitore di software con alta disponibilità SafeKit integrata come opzione OEM su due server](/images/en/safekit-oem.webp)
 
 </div>
 
@@ -59,6 +64,15 @@ Il [modulo mirror](/it/architectures/file-replication-byte-level-with-failover-m
 Il [modulo <span class="notranslate farm-term" translate="no">farm</span>](/it/architectures/network-load-balancing-cluster/) implementa il bilanciamento del carico di rete e il failover delle applicazioni. È adatto per applicazioni con servizi web.
 
 È possibile combinare entrambi i moduli.
+
+## Video SafeKit: integrazione OEM per l’alta disponibilità (4:22) {#safekit-video-oem-high-availability-integration}
+
+{{< page-video >}}
+
+  1. 🎬 [SafeKit per l’integrazione OEM](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
+  2. 🎬 [Esempio di configurazione OEM: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
+  3. 🎬 [Spiegazione degli scenari di failover](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=138s>) (1:49)
+  4. 🎬 [Riepilogo: aggiungi OEM HA al tuo catalogo](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=247s>) (0:15)
 
 
 {{%  insert-safekit-hub-it  %}}

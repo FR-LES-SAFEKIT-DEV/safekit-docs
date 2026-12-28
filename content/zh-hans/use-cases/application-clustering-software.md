@@ -1,16 +1,14 @@
 ---
-title: "OEM 高可用：将 SafeKit 嵌入您的软件"
+title: "OEM 高可用性：将 SafeKit 嵌入您的软件中"
 canonical: "https://safekit.eviden.com/zh-hans/use-cases/application-clustering-software/"
 description: "OEM 高可用性：将 SafeKit 复制和故障转移功能嵌入到您的软件中，为您的客户提供 Windows 或 Linux 集群。"
 category: "use-cases"
 lang: "zh-hans"
-topics: "OEM 高可用性用例"
-hashpart: "the-oem-high-availability-use-case"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-17.30 | Translation LLM | 51 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+topics: "OEM 高可用性用例、SafeKit 视频：OEM 高可用性集成"
+hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"
-image_alt: "软件供应商的关键应用，在两台服务器上以 OEM 选项形式集成 SafeKit 高可用性"
+image_alt: "Software vendor's critical application with SafeKit high availability embedded as an OEM option on two servers"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -18,19 +16,26 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
+video:
+  id: "dxiPG5ILC-0"
+  name: "SafeKit OEM: embed high availability in your software catalog"
+  description: "软件供应商如何将 SafeKit 作为 OEM 高可用性选项进行集成，并以 Milestone XProtect 为例，介绍故障转移场景。"
+  duration: "PT4M22S"
+  uploadDate: "2026-02-26T00:00:00+01:00"
+translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
-# OEM 高可用：将 SafeKit 嵌入您的软件 {#oem-high-availability-embed-safekit-in-your-software}
+# OEM 高可用性：将 SafeKit 嵌入您的软件中 {#oem-high-availability-embed-safekit-in-your-software}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-OEM 高可用性：将 SafeKit 复制和故障转移嵌入您的软件，为客户提供无需 HA 专业知识的 Windows 或 Linux 集群。
+OEM 高可用性：将 SafeKit 复制和故障转移功能嵌入到您的软件中，为您的客户提供 Windows 或 Linux 集群，而无需高可用性专业知识。
 
 </div>
 
-![软件供应商的关键应用，在两台服务器上以 OEM 选项形式集成 SafeKit 高可用性](/images/en/safekit-oem.webp)
+![软件供应商的关键应用程序，将 SafeKit 高可用性作为 OEM 选项嵌入到两台服务器上](/images/en/safekit-oem.webp)
 
 </div>
 
@@ -59,6 +64,15 @@ SafeKit 软件为应用程序集群提供了两个通用模块：mirror 模块�
 该[<span class="notranslate farm-term" translate="no">farm</span> 模块](/zh-hans/architectures/network-load-balancing-cluster/)实现了网络负载均衡和应用故障转移。它适用于具有 Web 服务的应用程序。
 
 您也可以同时使用这两个模块。
+
+## SafeKit 视频：OEM 高可用性集成 (4:22) {#safekit-video-oem-high-availability-integration}
+
+{{< page-video >}}
+
+  1. 🎬 [SafeKit OEM 集成](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
+  2. 🎬 [OEM 设置示例：Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)
+  3. 🎬 [故障转移场景详解](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=138s>) (1:49)
+  4. 🎬 [总结：将 OEM HA 添加到您的目录中](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=247s>) (0:15)
 
 
 {{%  insert-safekit-hub-zh-hans  %}}
