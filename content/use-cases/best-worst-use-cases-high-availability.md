@@ -1,7 +1,7 @@
 ---
 title: "Best and worst use cases for high availability"
 canonical: "https://safekit.eviden.com/use-cases/best-worst-use-cases-high-availability/"
-description: "Best and worst use cases for SafeKit: where software clustering on Windows and Linux fits well, and when shared storage or another approach is better."
+description: "Best and worst use cases for SafeKit: where software clustering on Windows and Linux fits, and when shared storage is better."
 category: "use-cases"
 lang: "en"
 topics: "Best use cases, SafeKit High Availability Limitations"

@@ -1,7 +1,7 @@
 ---
 title: "SafeKit competitive analysis: VM, mirror and farm clusters"
 canonical: "https://safekit.eviden.com/training/safekit-competitive-analysis/"
-description: "The distinctive advantages of the SafeKit high availability software compared to the competition: virtual machine clusters, mirror clusters and farm clusters."
+description: "Advantages of SafeKit high availability software over the competition: virtual machine clusters, mirror clusters and farm clusters."
 category: "training"
 lang: "en"
 topics: "Watch the video, Overview, What you will learn, Video chapters, Download the material, Related pages"

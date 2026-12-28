@@ -1,7 +1,7 @@
 ---
 title: "Data replication techniques for high availability"
 canonical: "https://safekit.eviden.com/best-practises/data-replication-techniques/"
-description: "Data replication techniques compared at database, disk and file level, and how SafeKit provides synchronous replication and failover without shared storage."
+description: "Data replication techniques at database, disk and file level, and how SafeKit provides synchronous replication without shared storage."
 category: "best-practises"
 lang: "en"
 topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques"

@@ -1,7 +1,7 @@
 ---
 title: "Heartbeat, failover and quorum in a cluster"
 canonical: "https://safekit.eviden.com/best-practises/heartbeat-failover-quorum-windows-linux-cluster/"
-description: "How heartbeat, failover and quorum work in Windows and Linux clusters, and how SafeKit avoids split brain without a quorum disk or a third server."
+description: "How heartbeat, failover and quorum work in Windows and Linux clusters, and how SafeKit avoids split brain without a quorum disk."
 category: "best-practises"
 lang: "en"
 topics: "What are the different scenarios in case of network isolation in a cluster?, How do heartbeats and failover work in a Windows or Linux cluster?, Split brain and quorum with servers in two remote computer rooms, Simple cluster quorum with the SafeKit split brain checker"

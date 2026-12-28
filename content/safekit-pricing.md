@@ -1,7 +1,7 @@
 ---
 title: "SafeKit pricing"
 canonical: "https://safekit.eviden.com/safekit-pricing/"
-description: "SafeKit pricing: perpetual licences per server, free application modules and no Enterprise editions needed. Request a quote for Windows or Linux clusters."
+description: "SafeKit pricing: perpetual licences per server, free application modules, no Enterprise editions needed. Request a quote."
 category: "home"
 lang: "en"
 topics: "Request a quote, Licensing model and pricing, Standard support and maintenance"

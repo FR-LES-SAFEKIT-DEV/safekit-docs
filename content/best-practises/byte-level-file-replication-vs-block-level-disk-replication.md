@@ -1,7 +1,7 @@
 ---
 title: "File replication vs. disk replication for HA"
 canonical: "https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "Byte-level file replication vs block-level disk replication: how SafeKit replicates only changed data in files for zero data loss and fast failover."
+description: "Byte-level file vs block-level disk replication: how SafeKit replicates only changed data for zero data loss and fast failover."
 category: "best-practises"
 lang: "en"
 topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication"

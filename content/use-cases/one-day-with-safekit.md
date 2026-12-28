@@ -1,7 +1,7 @@
 ---
 title: "One Day with SafeKit | Critical Systems, Always Available"
 canonical: "https://safekit.eviden.com/use-cases/one-day-with-safekit/"
-description: "From take-off to the front door: one ordinary day powered by critical systems that never stop, thanks to SafeKit high availability for Windows and Linux."
+description: "From take-off to the front door: one ordinary day powered by critical systems that never stop, thanks to SafeKit high availability."
 category: "use-cases"
 lang: "en"
 topics: "One day with SafeKit"

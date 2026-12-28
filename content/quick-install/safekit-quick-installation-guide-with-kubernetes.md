@@ -1,7 +1,7 @@
 ---
-title: "Install SafeKit for Kubernetes K3s high availability (k3s.safe)"
+title: "Install SafeKit for Kubernetes K3s HA (k3s.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-kubernetes/"
-description: "Step-by-step guide: install the SafeKit k3s.safe module for a two-node Kubernetes K3s cluster on Linux, with real-time replication and automatic failover."
+description: "Step-by-step guide: install the SafeKit k3s.safe module for a two-node Kubernetes K3s cluster on Linux, with replication and failover."
 category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Kubernetes, SafeKit High Availability Limitations, Overview of the SafeKit / Kubernetes solution, Installation and configuration of the SafeKit / Kubernetes solution on Linux (k3s.safe), What are the different scenarios in case of network isolation in a cluster?, Demonstration of the SafeKit mirror solution"

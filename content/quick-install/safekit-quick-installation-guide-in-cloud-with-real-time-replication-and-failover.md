@@ -1,7 +1,7 @@
 ---
 title: "Install SafeKit for cloud high availability (mirror.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/"
-description: "Step-by-step guide: install the SafeKit mirror.safe module in any cloud for real-time replication and failover between two Windows or Linux virtual machines."
+description: "Step-by-step guide: install the SafeKit mirror.safe module in any cloud for real-time replication and failover between two VMs."
 category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Cloud, SafeKit High Availability Limitations, Overview of the SafeKit / Cloud mirror solution, Installation of the SafeKit / Cloud mirror solution on Windows and Linux (mirror.safe), Step by step configuration of the SafeKit / Cloud mirror solution, Demonstration of the SafeKit mirror solution"

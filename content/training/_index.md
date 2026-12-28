@@ -3,7 +3,7 @@ title: "SafeKit training: free online certification"
 canonical: "https://safekit.eviden.com/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
-description: "Free SafeKit online training and certification: installation, web console, command line, advanced configuration and troubleshooting of HA clusters."
+description: "Free SafeKit online training and certification: installation, web console, command line, configuration and troubleshooting."
 category: "resources"
 lang: "en"
 topics: "How to Access the Training Platform?, SafeKit Training Videos"

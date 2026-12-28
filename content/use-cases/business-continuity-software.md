@@ -1,7 +1,7 @@
 ---
 title: "High availability for companies with many branches"
 canonical: "https://safekit.eviden.com/use-cases/business-continuity-software/"
-description: "High availability for distributed enterprises: deploy the same SafeKit cluster in every branch, with no SAN and no IT staff on site, on Windows or Linux."
+description: "High availability for distributed enterprises: deploy the same SafeKit cluster in every branch, with no SAN and no IT staff on site."
 category: "use-cases"
 lang: "en"
 topics: "Business continuity in a distributed enterprise"

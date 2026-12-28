@@ -1,7 +1,7 @@
 ---
 title: "Testing the virtual IP address of a SafeKit farm cluster"
 canonical: "https://safekit.eviden.com/best-practises/test-load-balancing-vip-farm/"
-description: "How to test the load balancing virtual IP of a SafeKit farm cluster: traffic distribution between nodes, failover, GARP rerouting and network checks."
+description: "How to test the load balancing virtual IP of a SafeKit farm cluster: traffic distribution, failover, GARP rerouting and network checks."
 category: "best-practises"
 lang: "en"
 topics: "1. Key principles, 2. Prerequisite: the SafeKit mosaic, 3. Test 1 – Distribution of connections, 4. Test 2 – Change of dispatching server, 5. Test 3 – Checking GARP rerouting with arp -a, 6. Test 4 – End-to-end check with Wireshark (Windows) or tcpdump (Linux), 7. Which workstations to test from, 8. Summary of expected results, 9. Troubleshooting, Demonstration of the SafeKit farm solution"

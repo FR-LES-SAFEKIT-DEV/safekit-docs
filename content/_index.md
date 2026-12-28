@@ -1,7 +1,7 @@
 ---
 title: "SafeKit: high availability software for Windows and Linux"
 canonical: "https://safekit.eviden.com/"
-description: "SafeKit high availability software for Windows and Linux: synchronous replication, automatic failover and load balancing on two standard servers, no SAN."
+description: "SafeKit high availability software for Windows and Linux: synchronous replication, failover and load balancing, no SAN."
 category: "home"
 lang: "en"
 outputs: ["HTML", "ImageSitemap", "VideoSitemap"]

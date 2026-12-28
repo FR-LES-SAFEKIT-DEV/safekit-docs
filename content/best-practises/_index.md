@@ -1,7 +1,7 @@
 ---
 title: "High availability best practices"
 canonical: "https://safekit.eviden.com/best-practises/"
-description: "High availability best practices: HA architectures, synchronous and asynchronous replication, virtual IP failover, quorum, RPO and RTO, explained with SafeKit."
+description: "High availability best practices: HA architectures, replication, virtual IP failover, quorum, RPO and RTO, explained with SafeKit."
 category: "best-practises"
 lang: "en"
 topics: "SafeKit Clustering Best Practices: HA Architecture Replication & Redundancy, Architecture & Design Patterns, High Availability & Disaster Recovery, Replication Strategies, Clustering & Failover, Storage & Infrastructure, Implementation & Migration"

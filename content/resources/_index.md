@@ -1,7 +1,7 @@
 ---
 title: "SafeKit resources"
 canonical: "https://safekit.eviden.com/resources/"
-description: "SafeKit resources: free trial, user guide, release notes, quick installation guides, training, videos and technical reference for Windows and Linux clusters."
+description: "SafeKit resources: free trial, user guide, release notes, installation guides, training, videos and technical reference."
 category: "resources"
 lang: "en"
 topics: "Free Trial Technical Documentation & Product Information for SafeKit High Availability"

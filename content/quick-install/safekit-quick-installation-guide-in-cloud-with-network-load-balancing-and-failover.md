@@ -1,7 +1,7 @@
 ---
 title: "Install SafeKit for cloud load balancing (farm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-in-cloud-with-network-load-balancing-and-failover/"
-description: "Step-by-step guide: install the SafeKit farm.safe module in any cloud, where it checks application health for the cloud load balancer and handles failover."
+description: "Step-by-step guide: install the SafeKit farm.safe module in any cloud, where it checks application health for the cloud load balancer."
 category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Cloud, SafeKit High Availability Limitations, Overview of the SafeKit / Cloud solution, Installation of the SafeKit / Cloud solution on Windows and Linux (farm.safe), Step by step configuration of the SafeKit / Cloud solution, Demonstration of the SafeKit farm solution"

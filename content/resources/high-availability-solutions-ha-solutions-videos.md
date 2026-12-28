@@ -1,7 +1,7 @@
 ---
 title: "SafeKit video demos: high availability and failover"
 canonical: "https://safekit.eviden.com/resources/high-availability-solutions-ha-solutions-videos/"
-description: "SafeKit video demos: see two-node clusters with real-time replication, automatic failover and load balancing for SQL Server, Hyper-V, VMS and more."
+description: "SafeKit video demos: two-node clusters with real-time replication, failover and load balancing for SQL Server, Hyper-V, VMS and more."
 category: "resources"
 lang: "en"
 topics: "SafeKit Video Library, SafeKit Technical Failover Tutorials & Demos"

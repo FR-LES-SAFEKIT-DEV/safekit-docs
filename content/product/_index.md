@@ -1,7 +1,7 @@
 ---
 title: "SafeKit: all-in-one high availability software without a SAN"
 canonical: "https://safekit.eviden.com/product/"
-description: "SafeKit combines real-time replication, automatic failover and network load balancing in one software product for Windows and Linux, with no shared storage."
+description: "SafeKit combines real-time replication, failover and network load balancing in one product for Windows and Linux, no shared storage."
 category: "product"
 lang: "en"
 topics: "What is SafeKit?, Why an All-in-One SANless High Availability Product is Essential?, Choosing Your High Availability Strategy: VM HA vs. Application HA, SafeKit High Availability Limitations, SafeKit Video Library, Comparison of SafeKit with Traditional High Availability (HA) Clusters, SafeKit HA Software Packages - Version 8.2, Supported operating systems and platforms, SafeKit HA Trial Key, SafeKit Configuration Guides for Your HA Cluster, Security and compliance, SafeKit Support, Free Training and Certification on SafeKit, Product Marketing Documentation, SafeKit HA Modules & Quick Installation Guides"

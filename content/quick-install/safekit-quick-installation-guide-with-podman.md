@@ -1,7 +1,7 @@
 ---
 title: "Install SafeKit for Podman high availability (mirror.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-podman/"
-description: "Step-by-step guide: install the SafeKit mirror.safe module for Podman on Linux, with real-time replication of container data and automatic failover."
+description: "Step-by-step guide: install the SafeKit mirror.safe module for Podman on Linux, with real-time container data replication and failover."
 category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for Podman, SafeKit High Availability Limitations, Overview of the SafeKit / Podman solution, Installation of the SafeKit / Podman solution on Linux (mirror.safe), Step by step configuration of the SafeKit / Podman solution, Demonstration of the SafeKit mirror solution"

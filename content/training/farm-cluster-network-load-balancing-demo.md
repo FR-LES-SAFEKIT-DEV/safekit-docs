@@ -1,5 +1,5 @@
 ---
-title: "SafeKit farm cluster: network load balancing demo"
+title: "SafeKit farm cluster: load balancing demo"
 canonical: "https://safekit.eviden.com/training/farm-cluster-network-load-balancing-demo/"
 description: "How SafeKit implements a farm cluster with network load balancing and automatic failover."
 category: "training"

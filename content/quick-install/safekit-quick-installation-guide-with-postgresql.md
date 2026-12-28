@@ -1,5 +1,5 @@
 ---
-title: "Install SafeKit for PostgreSQL high availability (postgresql.safe)"
+title: "Install SafeKit for PostgreSQL HA (postgresql.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-postgresql/"
 description: "Step-by-step guide: install the SafeKit postgresql.safe module for real-time replication and automatic failover of PostgreSQL on Windows or Linux."
 category: "quick-install"

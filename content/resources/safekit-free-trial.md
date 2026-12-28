@@ -1,7 +1,7 @@
 ---
 title: "SafeKit free trial"
 canonical: "https://safekit.eviden.com/resources/safekit-free-trial/"
-description: "Download the SafeKit free trial and test application-level or VM-level high availability on Windows and Linux, with replication and automatic failover."
+description: "Download the SafeKit free trial and test application-level or VM-level high availability on Windows and Linux, with failover."
 category: "resources"
 lang: "en"
 topics: "SafeKit HA Software Packages - Version 8.2, Supported operating systems and platforms, SafeKit HA Trial Key, SafeKit Configuration Guides for Your HA Cluster, Security and compliance, SafeKit Support, Free Training and Certification on SafeKit, Product Marketing Documentation"

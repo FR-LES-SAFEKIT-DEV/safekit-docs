@@ -1,7 +1,7 @@
 ---
 title: "High availability for transport control rooms"
 canonical: "https://safekit.eviden.com/use-cases/high-availability-public-transport-centralized-control-room/"
-description: "High availability for public transport control rooms: RATP uses SafeKit for driverless Paris Metro line 1, with replication, failover and load balancing."
+description: "High availability for public transport control rooms: RATP uses SafeKit for driverless Paris Metro line 1, with failover."
 category: "use-cases"
 lang: "en"
 topics: "Public Transport Control Rooms, Why is the control room critical?, SafeKit high availability for public transport, Real-world implementation at RATP"

@@ -1,7 +1,7 @@
 ---
 title: "SafeKit customer use cases"
 canonical: "https://safekit.eviden.com/use-cases/"
-description: "SafeKit customer use cases: high availability for OEM software, edge sites, VMS, access control, SCADA, building management, air traffic and metro control."
+description: "SafeKit customer use cases: high availability for OEM software, VMS, access control, SCADA, building management, air traffic and metro."
 category: "use-cases"
 lang: "en"
 topics: "One day with SafeKit, SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM"

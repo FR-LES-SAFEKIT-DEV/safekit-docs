@@ -1,7 +1,7 @@
 ---
 title: "VM HA vs. application HA"
 canonical: "https://safekit.eviden.com/best-practises/vm-ha-vs-application-ha/"
-description: "VM HA vs application HA: SafeKit offers both, with real-time replication and failover without a shared disk. Compare them to choose the right approach."
+description: "VM HA vs application HA: SafeKit offers both, with real-time replication and failover and no shared disk. Which approach to choose?"
 category: "best-practises"
 lang: "en"
 topics: "Choosing Your High Availability Strategy: VM HA vs. Application HA"

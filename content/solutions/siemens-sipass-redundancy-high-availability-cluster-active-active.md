@@ -1,7 +1,7 @@
 ---
 title: "Siemens SiPass redundancy with automatic failover"
 canonical: "https://safekit.eviden.com/solutions/siemens-sipass-redundancy-high-availability-cluster-active-active/"
-description: "High availability for Siemens SiPass access control: SafeKit replicates its Hyper-V virtual machine between two servers with automatic failover, no SAN."
+description: "High availability for Siemens SiPass access control: SafeKit replicates its Hyper-V virtual machine between two servers, with failover."
 category: "solutions"
 lang: "en"
 topics: "SafeKit: 2-node Hyper-V cluster without a SAN, How does the SafeKit Hyper-V cluster work?, SafeKit High Availability Limitations, Comparison: SafeKit vs. native Hyper-V clustering, Video guide: configuring a SafeKit Hyper-V cluster, How does SafeKit implement a high availability cluster for Siemens SiPass without a SAN?, SafeKit a recognized solution on the security market"

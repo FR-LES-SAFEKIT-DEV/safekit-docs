@@ -1,5 +1,5 @@
 ---
-title: "Install SafeKit for Firebird high availability (firebird.safe)"
+title: "Install SafeKit for Firebird HA (firebird.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-firebird/"
 description: "Step-by-step guide: install the SafeKit firebird.safe module for real-time replication and automatic failover of Firebird on Windows or Linux."
 category: "quick-install"

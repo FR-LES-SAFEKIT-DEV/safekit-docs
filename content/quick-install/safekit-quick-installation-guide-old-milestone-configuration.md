@@ -1,6 +1,6 @@
 ---
 title: "Legacy SafeKit configuration for Milestone"
-description: "Previous step-by-step configuration of SafeKit for Milestone XProtect, including the virtual IP settings required for failover. Kept for reference."
+description: "Previous step-by-step SafeKit configuration for Milestone XProtect, with the virtual IP settings for failover. Kept for reference."
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-old-milestone-configuration/"
 category: "quick-install"
 lang: "en"

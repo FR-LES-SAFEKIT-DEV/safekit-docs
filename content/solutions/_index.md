@@ -1,7 +1,7 @@
 ---
 title: "SafeKit solutions"
 canonical: "https://safekit.eviden.com/solutions/"
-description: "SafeKit solutions: ready-to-use high availability modules for databases, web servers, VMs, containers, cloud and security software, on Windows and Linux."
+description: "SafeKit solutions: ready-to-use high availability modules for databases, web servers, VMs, containers, cloud and security software."
 category: "solutions"
 lang: "en"
 topics: "SafeKit HA Modules & Quick Installation Guides"

@@ -1,5 +1,5 @@
 ---
-title: "Install SafeKit for Google Cloud high availability (mirror.safe)"
+title: "SafeKit high availability on Google Cloud (mirror.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-in-gcp-with-real-time-replication-and-failover/"
 description: "Step-by-step guide: install the SafeKit mirror.safe module in Google Cloud for real-time replication and failover between two Windows or Linux VMs."
 category: "quick-install"

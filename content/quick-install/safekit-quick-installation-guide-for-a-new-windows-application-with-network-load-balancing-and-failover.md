@@ -1,5 +1,5 @@
 ---
-title: "Install SafeKit for Windows load balancing (farm.safe)"
+title: "Install SafeKit: Windows load balancing (farm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-network-load-balancing-and-failover/"
 description: "Step-by-step guide: install the SafeKit farm.safe module on Windows for network load balancing and failover of your application on a virtual IP."
 category: "quick-install"

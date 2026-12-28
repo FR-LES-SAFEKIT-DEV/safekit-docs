@@ -1,7 +1,7 @@
 ---
 title: "High availability for air traffic control systems"
 canonical: "https://safekit.eviden.com/use-cases/high-availability-air-traffic-control-system/"
-description: "High availability for air traffic control: ADB SafeGate uses SafeKit in airports worldwide for real-time replication and automatic failover on Windows."
+description: "High availability for air traffic control: ADB SafeGate uses SafeKit in airports worldwide for real-time replication and failover."
 category: "use-cases"
 lang: "en"
 topics: "Air Traffic Control Systems, Why is air traffic control critical?, How SafeKit protects air traffic control, Real-world implementation at ADB SafeGate"

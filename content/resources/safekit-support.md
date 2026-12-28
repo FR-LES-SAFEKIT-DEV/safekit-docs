@@ -1,7 +1,7 @@
 ---
 title: "SafeKit support and AI assistant"
 canonical: "https://safekit.eviden.com/resources/safekit-support/"
-description: "Get SafeKit help from an AI assistant or the SafeKit MCP server. Learn about support, incident reporting, free online training, and certification."
+description: "Get SafeKit help from an AI assistant or the SafeKit MCP server. Learn about support, incident reporting, training and certification."
 category: "resources"
 lang: "en"
 topics: "AI support, Use SafeKit with an AI assistant, Use the SafeKit MCP server, Support and maintenance, Free training and certification"

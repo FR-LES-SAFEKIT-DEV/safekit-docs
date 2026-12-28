@@ -1,5 +1,5 @@
 ---
-title: "SafeKit free certification: training platform tutorial"
+title: "SafeKit free certification: platform tutorial"
 canonical: "https://safekit.eviden.com/training/safekit-training-platform-tutorial/"
 description: "How to navigate the SafeKit training platform, its training modules and certifications, and earn a certificate for free."
 category: "training"

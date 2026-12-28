@@ -1,7 +1,7 @@
 ---
 title: "Shared-nothing vs. shared-disk architecture"
 canonical: "https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Shared-nothing vs shared-disk architecture for high availability: how SafeKit replicates data between servers to avoid SAN costs and simplify failover."
+description: "Shared-nothing vs shared-disk architecture for high availability: how SafeKit replicates data between servers and avoids SAN costs."
 category: "best-practises"
 lang: "en"
 topics: "Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons"

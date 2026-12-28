@@ -1,7 +1,7 @@
 ---
-title: "Install SafeKit for Google Cloud load balancing (farm.safe)"
+title: "SafeKit load balancing on Google Cloud (farm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-in-gcp-with-network-load-balancing-and-failover/"
-description: "Step-by-step guide: install the SafeKit farm.safe module in Google Cloud, where it checks application health for the GCP load balancer and handles failover."
+description: "Step-by-step guide: install the SafeKit farm.safe module in Google Cloud, where it checks application health for the GCP load balancer."
 category: "quick-install"
 lang: "en"
 topics: "High Availability Quick Installation Guide for GCP, SafeKit High Availability Limitations, Overview of the SafeKit / GCP solution, Installation of the SafeKit / GCP solution on Windows and Linux (farm.safe), Step by step configuration of the SafeKit / GCP solution, Demonstration of the SafeKit farm solution"

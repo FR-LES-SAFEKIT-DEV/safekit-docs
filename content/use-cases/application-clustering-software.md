@@ -1,7 +1,7 @@
 ---
 title: "OEM high availability: embed SafeKit in your software"
 canonical: "https://safekit.eviden.com/use-cases/application-clustering-software/"
-description: "OEM high availability: embed SafeKit replication and failover in your software and offer your customers a Windows or Linux cluster without HA expertise."
+description: "OEM high availability: embed SafeKit replication and failover in your software and offer your customers a Windows or Linux cluster."
 category: "use-cases"
 lang: "en"
 topics: "The OEM high availability use case"
