@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/confirmation-safekit/"
 description: "感谢您就 SafeKit 与我们联系。您的请求已发送，Eviden 团队将尽快回复。"
 lang: "zh-hans"
 category: "home"
+noindex: true
 sitemap:
   disable: true
 translation: "translate_md 2026-11-06.13 | glossaire 2026-11-06.6 | Translation LLM | 27 expressions"

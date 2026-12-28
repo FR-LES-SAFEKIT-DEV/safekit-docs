@@ -1,7 +1,7 @@
 ---
 title: "One Day with SafeKit | Critical Systems, Always Available"
 canonical: "https://safekit.eviden.com/use-cases/one-day-with-safekit/"
-description: "From take-off to the front door: one ordinary day, powered by critical systems that never stop. SafeKit by Eviden is the all-in-one high availability and load balancing software for Windows and Linux: real-time replication, automatic failover and network load balancing, with no shared storage (SAN) and no specialized hardware."
+description: "From take-off to the front door: one ordinary day powered by critical systems that never stop, thanks to SafeKit high availability for Windows and Linux."
 category: "use-cases"
 lang: "en"
 topics: "One day with SafeKit"

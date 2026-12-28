@@ -271,7 +271,7 @@ In einem <span class="notranslate farm-term" translate="no">Farm</span>-Cluster 
 
 #### Failover und Umleitung mit Gratuitous ARP {#failover-and-rerouting-with-gratuitous-arp}
 
-Wenn Server 1 ausfällt, sendet SafeKit eine **Gratuitous ARP Nachricht (GARP)**. Die Clients aktualisieren ihren ARP-Cache mit `mac2` von Server 2. Die Clients werden dann sofort an die anderen Knoten der farm gesendet.
+Wenn Server 1 ausfällt, sendet SafeKit eine **Gratuitous ARP Nachricht (GARP)**. Die Clients aktualisieren ihren ARP-Cache mit `mac2` von Server 2. Die Clients werden dann sofort an die anderen Knoten der Farm gesendet.
 
 #### Einsatz an abgelegenen Standorten {#deployment-in-remote-sites}
 
@@ -290,7 +290,7 @@ Ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster kann 
 
 ![Diagramm eines lastausgeglichenen Farm-Cluster der über zwei verschiedene Subnetze hinweg betrieben wird](/images/en/vip-farm-different-subnet.png "w:256")
 
-Wenn sich die <span class="notranslate farm-term" translate="no">farm</span> in **verschiedenen Subnetzen** befinden (z. B. in mehreren Cloud-Verfügbarkeitszonen), befindet sich die **virtuelle IP-Adresse** auf einem externen **Load Balancer**. Der Load Balancer leitet den Datenverkehr an die physischen IP-Adressen der Server in jedem Subnetz weiter.
+Wenn sich die <span class="notranslate farm-term" translate="no">Farm</span> in **verschiedenen Subnetzen** befinden (z. B. in mehreren Cloud-Verfügbarkeitszonen), befindet sich die **virtuelle IP-Adresse** auf einem externen **Load Balancer**. Der Load Balancer leitet den Datenverkehr an die physischen IP-Adressen der Server in jedem Subnetz weiter.
 
 #### Regeln für die Verkehrssteuerung und Lastausgleichung {#intelligent-traffic-routing--load-balancing-rules}
 
@@ -304,7 +304,7 @@ Der Load Balancer teilt die Client-Anfragen nach zwei Kriterien auf:
 
 #### SafeKit-Zustandsprüfung {#safekit-health-check-mechanism}
 
-SafeKit stellt auf jedem Server der <span class="notranslate farm-term" translate="no">farm</span> eine **Health-Check-URL** bereit. Der Load Balancer liest diese, um den Status jedes Servers zu ermitteln:
+SafeKit stellt auf jedem Server der <span class="notranslate farm-term" translate="no">Farm</span> eine **Health-Check-URL** bereit. Der Load Balancer liest diese, um den Status jedes Servers zu ermitteln:
 
   * **Knoten UP:** Der Integritätstest gibt `HTTP 200 OK` zurück. Der Load Balancer leitet den Datenverkehr an diesen Server weiter.
   * **Knoten DOWN:** Wenn ein Server oder eine Anwendung ausfällt, gibt SafeKit `HTTP 404 NOT FOUND` zurück (oder der Server antwortet nicht). Der Load Balancer stoppt sofort die Übertragung von Datenverkehr an diesen Knoten.

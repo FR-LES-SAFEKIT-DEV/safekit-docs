@@ -72,7 +72,7 @@ Erste Veröffentlichung | 2000. Seit über 20 Jahren in der Produktion im Einsat
 
 ## Vorkonfigurierte Anwendungsmodule {#pre-built-application-modules}
 
-SafeKit enthält gebrauchsfertige `.safe` Module. Es gibt zwei Möglichkeiten, Anwendungen zu schützen. **Die Hochverfügbarkeit von Anwendungen** schützt eine Anwendung direkt mit einem mirror oder <span class="notranslate farm-term" translate="no">Farm</span>-Modul. **Die Hochverfügbarkeit von virtuellen Maschinen** schützt die gesamte virtuelle Maschine mit einem hyperv.safe oder kvm.safe-Modul.
+SafeKit enthält gebrauchsfertige `.safe` Module. Es gibt zwei Möglichkeiten, Anwendungen zu schützen. **Die Hochverfügbarkeit von Anwendungen** schützt eine Anwendung direkt mit einem Mirror oder <span class="notranslate farm-term" translate="no">Farm</span>-Modul. **Die Hochverfügbarkeit von virtuellen Maschinen** schützt die gesamte virtuelle Maschine mit einem hyperv.safe oder kvm.safe-Modul.
 
 Vergleichskriterium | Hochverfügbarkeit der Anwendung | Hochverfügbarkeit von virtuellen Maschinen  
 ---|---|---  

@@ -1,7 +1,7 @@
 ---
 title: "SafeKit Smart Console : gérez votre cluster depuis un mobile"
 canonical: "https://safekit.eviden.com/fr/architectures/safekit-smart-console-your-high-availability-cluster-in-your-pocket/"
-description: "SafeKit Smart Console : configurez et supervisez vos clusters de haute disponibilité depuis un navigateur ou un smartphone, sans code et avec des notifications en temps réel."
+description: "SafeKit Smart Console : configurez et supervisez vos clusters de haute disponibilité depuis un navigateur ou un smartphone, avec alertes en temps réel."
 category: "architectures"
 lang: "fr"
 topics: "Smart Console : haute disponibilité intuitive et sans erreur sur ordinateur et mobile, Table des matières, Comment un cluster mirror SafeKit fonctionne-t-il avec la console web ?, Comment fonctionne un cluster farm SafeKit avec la console web ?, Comment surveiller plusieurs modules et plusieurs clusters via la console web ?, Comment surveiller les alertes dans la console et gérer les notifications par e-mail ?"

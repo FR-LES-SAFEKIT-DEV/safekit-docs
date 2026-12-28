@@ -1,7 +1,7 @@
 ---
 title: "Clustering logiciel ou clustering matériel"
 canonical: "https://safekit.eviden.com/fr/best-practises/clustering-software-vs-hardware-clustering/"
-description: "Clustering logiciel vs clustering matériel : pourquoi SafeKit assure la haute disponibilité sur serveurs standard, sans SAN, ni boîtier d’équilibrage de charge, ni expert HA."
+description: "Clustering logiciel ou matériel : pourquoi SafeKit assure la haute disponibilité sur des serveurs standard, sans SAN ni boîtier d’équilibrage de charge."
 category: "best-practises"
 lang: "fr"
 topics: "Quelle est la différence entre le clustering logiciel et le clustering matériel ?, Clustering logiciel ou clustering matériel : avantages et inconvénients"

@@ -1,7 +1,7 @@
 ---
 title: "Architecture sans partage ou à disque partagé"
 canonical: "https://safekit.eviden.com/fr/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Architecture sans partage vs à disque partagé pour la haute disponibilité : SafeKit réplique les données entre serveurs pour éviter les coûts SAN et simplifier le basculement."
+description: "Architecture sans partage ou à disque partagé : SafeKit réplique les données entre serveurs pour éviter le coût d’un SAN et simplifier le basculement."
 category: "best-practises"
 lang: "fr"
 topics: "Architecture sans partage ou architecture à disque partagé pour clusters de haute disponibilité, Architecture sans partage ou architecture à disque partagé : avantages et inconvénients"

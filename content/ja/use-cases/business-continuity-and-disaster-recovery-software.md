@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
-# 事業継続とディザスタリカバリのソフトウェア {#business-continuity-and-disaster-recovery-software}
+# 事業継続とディザスタリカバリのソフトウェア {#business-continuity-disaster-recovery-2-node-clusters}
 
 <div class="hero">
 

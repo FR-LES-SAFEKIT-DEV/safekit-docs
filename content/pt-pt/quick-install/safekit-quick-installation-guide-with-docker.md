@@ -41,8 +41,7 @@ Guia passo a passo: instale o módulo SafeKit mirror.safe para Docker em Linux, 
 
 ## Visão geral da solução SafeKit/Docker {#overview-of-the-safekit--docker-solution}
 
-A solução é descrita aqui: **💡 [SafeKit: Software de Replicação de Dados em Tempo Real e Alta Disponibilidade Docker](</pt-pt/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)  
-**.
+A solução é descrita aqui: **💡 [SafeKit: Software de Replicação de Dados em Tempo Real e Alta Disponibilidade Docker](</pt-pt/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)**.
 
 ## Instalação da solução SafeKit/Docker no Linux (mirror.safe) {#installation-of-the-safekit--docker-solution-on-linux-mirrorsafe}
 

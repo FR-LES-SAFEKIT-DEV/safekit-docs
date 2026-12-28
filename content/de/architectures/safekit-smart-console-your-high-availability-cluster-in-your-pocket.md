@@ -95,7 +95,7 @@ Bei einem Mirror-Cluster mit zwei Knoten zeigt die Konsole die Rollen der einzel
 Der **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster** ist für Hochverfügbarkeit und Skalierbarkeit von Diensten ausgelegt. Die Konfiguration konzentriert sich auf die gleichzeitige Verteilung des eingehenden Datenverkehrs auf beide Knoten:
 
   * **Lastverteilungsdienste (Registerkarte „Makros“):** Definieren Sie die spezifischen Anwendungsdienste (z. B. Apache, IIS, Nginx), die auf allen Knoten aktiv bleiben sollen.
-  * **Heartbeat-Netzwerk(e):** Kommunikationspfad(e), die verwendet werden, um zu erkennen, ob ein Knoten die <span class="notranslate farm-term" translate="no">farm</span> verlassen hat, wodurch eine sofortige Umverteilung der Last ausgelöst wird.
+  * **Heartbeat-Netzwerk(e):** Kommunikationspfad(e), die verwendet werden, um zu erkennen, ob ein Knoten die <span class="notranslate farm-term" translate="no">Farm</span> verlassen hat, wodurch eine sofortige Umverteilung der Last ausgelöst wird.
   * **Virtuelle IP (<span class="notranslate farm-term" translate="no">farm</span> VIP):** Im Gegensatz zu einem Mirror-Cluster wird die virtuelle IP-Adresse eines <span class="notranslate farm-term" translate="no">Farm</span>-Clusters zwischen allen Knoten gemeinsam genutzt und ein Kernel-Filteralgorithmus verteilt den Netzwerkverkehr.
   * **Lastausgleichsregeln:** Definieren Sie die Richtlinie für die Datenverkehrsverteilung basierend auf der Quell-IP-Adresse oder dem Port.
   * **Checkers:** Überwachen Sie den Zustand der Anwendung und lösen Sie einen automatischen Neustart aus, wenn ein Prozessfehler erkannt wird.

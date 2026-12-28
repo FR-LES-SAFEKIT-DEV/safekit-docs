@@ -49,7 +49,7 @@ Ce guide décrit comment vérifier qu’une <span class="notranslate farm-term" 
 
 Ce que vous devez donc tester :
 
-1. que les connexions sont correctement réparties sur tous les nœuds;
+1. que les connexions sont correctement réparties sur tous les nœuds ;
 2. que le réseau (routeur, passerelle, virtualisation) prenne en compte le GARP lorsque le serveur de répartition change.
 
 ## 2. Prérequis : la mosaïque SafeKit {#2-prerequisite-the-safekit-mosaic}

@@ -1,5 +1,5 @@
 ---
-title: "Installer SafeKit pour la haute disponibilité SQL Server (sqlserver.safe)"
+title: "Installer SafeKit : haute disponibilité SQL Server (sqlserver.safe)"
 canonical: "https://safekit.eviden.com/fr/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/"
 description: "Guide pas à pas : installez le module SafeKit sqlserver.safe pour la réplication en temps réel et le basculement automatique de Microsoft SQL Server sur deux serveurs."
 category: "quick-install"

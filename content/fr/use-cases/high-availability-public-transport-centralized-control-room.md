@@ -1,7 +1,7 @@
 ---
 title: "Haute disponibilité pour les PCC de transport"
 canonical: "https://safekit.eviden.com/fr/use-cases/high-availability-public-transport-centralized-control-room/"
-description: "Haute disponibilité des salles de contrôle : la RATP utilise SafeKit pour la ligne 1 sans conducteur du métro parisien, avec réplication, basculement et équilibrage de charge."
+description: "Haute disponibilité des salles de contrôle : la RATP utilise SafeKit pour la ligne 1 automatique du métro parisien (réplication, basculement, équilibrage)."
 category: "use-cases"
 lang: "fr"
 topics: "Salles de contrôle des transports en commun, Pourquoi la salle de contrôle est-elle essentielle ?, Haute disponibilité SafeKit pour les transports publics, Mise en œuvre concrète à la RATP"

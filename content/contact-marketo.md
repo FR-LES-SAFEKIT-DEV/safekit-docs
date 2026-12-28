@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/contact-marketo/"
 description: "Contact form used to send your SafeKit request to the Eviden team."
 lang: "en"
 category: "home"
+noindex: true
 sitemap:
   disable: true
 image: "/images/en/safekit-icon-512x512-1.png"

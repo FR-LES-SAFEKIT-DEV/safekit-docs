@@ -52,7 +52,7 @@ Was Sie daher testen müssen:
 
 ## 2. Voraussetzung: Konfiguration der virtuellen IP (VIP) {#2-prerequisite-virtual-ip-vip-configuration}
 
-1. Konfigurieren Sie in der `userconfig.xml` des mirror die virtuelle IP (VIP) im Abschnitt `<vip>`. Das Attribut `arpreroute="on"` bewirkt, dass der neue Primärserver nach einem Failover GARPs sendet:
+1. Konfigurieren Sie in der `userconfig.xml` des Mirror die virtuelle IP (VIP) im Abschnitt `<vip>`. Das Attribut `arpreroute="on"` bewirkt, dass der neue Primärserver nach einem Failover GARPs sendet:
 
    ```xml
    <vip>

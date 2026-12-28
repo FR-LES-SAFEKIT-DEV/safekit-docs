@@ -63,7 +63,7 @@ VS Code、Claude Desktop、GitHub Copilot Desktop向けのセットアップガ�
 
 SafeKitのスナップショットには、IPアドレスなどの個人データが含まれる場合があります。スナップショットを匿名化する方法については、[SafeKit 8.2 ユーザーガイド](<https://safekit.eviden.com/resources/safekit-user-guide-82/#_Anonymised_snapshot>)を参照してください。匿名化によって多くのファイルが削除されるため、匿名化したスナップショットの分析は詳細さが低下する場合があります。
 
-詳細: [SafeKit MCPサーバー 1.0.0 リリース](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
+詳細：[SafeKit MCPサーバー 1.0.0 リリース](<https://github.com/FR-LES-SAFEKIT-DEV/safekit-ai/releases/tag/v1.0.0>)
 
 
 ## 標準サポートおよびメンテナンス {#standard-support}

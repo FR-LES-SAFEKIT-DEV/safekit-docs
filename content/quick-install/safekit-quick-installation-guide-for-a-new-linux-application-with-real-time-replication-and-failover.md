@@ -40,8 +40,7 @@ Step-by-step guide: install the SafeKit mirror.safe module on Linux for real-tim
 
 ## Overview of the SafeKit / Linux solution {#overview-of-the-safekit--linux-solution}
 
-The solutions is described here: **💡[The Simplest Linux High Availability: 2-Node Synchronous Replication & Failover](</solutions/linux-high-availability-software-synchronous-replication-failover/>).  
-**
+The solution is described here: **💡[The Simplest Linux High Availability: 2-Node Synchronous Replication & Failover](</solutions/linux-high-availability-software-synchronous-replication-failover/>)**.
 
 ## Installation of the SafeKit / Linux solution (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

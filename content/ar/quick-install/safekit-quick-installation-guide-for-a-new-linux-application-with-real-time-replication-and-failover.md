@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## نظرة عامة على حل SafeKit/Linux {#overview-of-the-safekit--linux-solution}
 
-الحلول موصوفة هنا: **💡 [أبسط حل لضمان التوافر العالي Linux: النسخ المتزامن وإعادة التوجيه بين عقدتين](</ar/solutions/linux-high-availability-software-synchronous-replication-failover/>).  
-**
+الحلول موصوفة هنا: **💡 [أبسط حل لضمان التوافر العالي Linux: النسخ المتزامن وإعادة التوجيه بين عقدتين](</ar/solutions/linux-high-availability-software-synchronous-replication-failover/>)**.
 
 ## تثبيت حل SafeKit/Linux (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

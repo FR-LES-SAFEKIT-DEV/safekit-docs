@@ -43,8 +43,8 @@ SafeKit farm クラスターの負荷分散仮想 IP のテスト方法：ノー
 - 単一ノードである**ディスパッチサーバーは**、仮想 IP（VIP）のネットワークトラフィックを受信します（`vmac_directed` 構成、SafeKit のデフォルト）。その MAC アドレスは、ARP テーブル（ルーター、ゲートウェイ、同じサブネット内のクライアント）で仮想 IP（VIP）に関連付けられているものです。
 - このノードのカーネルフィルタは、パケットの**宛先 MAC アドレスを処理ノードのものに書き換える**ことで、TCP 接続を <span class="notranslate farm-term" translate="no">Farm</span> のノードに分散します（宛先 IP アドレスは仮想 IP（VIP）のままです）。応答は、接続を処理するノードからクライアントに直接送信されます。
 - フィルタによって実行される分散は**決定論的**です。処理ノードは、設定された負荷分散ルールに従って、クライアントの ID から計算されます。
-  - **クライアントの IP アドレス**(`filter="on_addr"`): 指定されたクライアントは常に同じノードによってサービス提供され、セッションアフィニティが保証されます。
-  - **クライアントの TCP ポート**(`filter="on_port"`) の場合: 同じクライアントからの各 TCP 接続は、異なるノードによって処理されます。これはモザイク(セクション 2)で使用されるルールであり、そのため、単一のワークステーションからすべてのノードが表示されます。
+  - **クライアントの IP アドレス**(`filter="on_addr"`)：指定されたクライアントは常に同じノードによってサービス提供され、セッションアフィニティが保証されます。
+  - **クライアントの TCP ポート**(`filter="on_port"`) の場合：同じクライアントからの各 TCP 接続は、異なるノードによって処理されます。これはモザイク(セクション 2)で使用されるルールであり、そのため、単一のワークステーションからすべてのノードが表示されます。
 - ディスパッチサーバーが停止すると、別のノードがこの役割を引き継ぎ、**GARP**（Gratuitous ARP）を送信して、ネットワークが仮想 IP（VIP）を自身の MAC アドレスに関連付けます。
 
 したがって、テストする必要があるのは次のとおりです。
@@ -90,7 +90,7 @@ SafeKit farm クラスターの負荷分散仮想 IP のテスト方法：ノー
 1. すべてのノードで <span class="notranslate farm-term" translate="no">Farm</span> を起動します（UP 状態）。
 2. クライアントワークステーションからモザイクを開きます。
 
-**期待される結果:** モザイク<span class="notranslate farm-term" translate="no">Farm</span> の**すべてのノード**の名前が表示され、各処理ノードには異なる色が付けられます。
+**期待される結果：** モザイク<span class="notranslate farm-term" translate="no">Farm</span> の**すべてのノード**の名前が表示され、各処理ノードには異なる色が付けられます。
 
 これにより、アップストリームのルーターまたはゲートウェイが MAC アドレスを介してノードの 1 つに到達し、このノードが接続を正しく分散することが証明されます。
 
@@ -173,7 +173,7 @@ IP アドレスだけでなく、**パケットの MAC（イーサネット）�
 
 - **ロードバランシングビットマップ：** テストとロードバランシングビットマップの詳細については、SafeKit 8.2 ユーザーガイドのセクション 4.3.5「[仮想 IP アドレスでの TCP ロードバランシングのテスト](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#Mosaic)」を参照してください。
 - **ディスパッチサーバーが停止した後、モザイク応答しなくなります**。GARP GARP、パス上のデバイス（ルーター、ゲートウェイ、仮想スイッチ）によって考慮されません。ネットワークチームに GARP 処理を確認してください。
-- **GARP の定期送信:**`<vip>` セクションの `arpreroute="on"`属性(`arpinterval` および `arpelapse` と共に)は、VIP に対して定期的に GARP を送信します。ユーザーガイドのセクション 13.6.4「[`<vip>` 構文](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)」を参照してください。
+- **GARP の定期送信：**`<vip>` セクションの `arpreroute="on"`属性(`arpinterval` および `arpelapse` と共に)は、VIP に対して定期的に GARP を送信します。ユーザーガイドのセクション 13.6.4「[`<vip>` 構文](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_%3Cvip%3E_Syntax)」を参照してください。
 - **仮想 IP（VIP）と MAC アドレスの解決の診断：** ユーザーガイドのセクション 7.24「[仮想 IP（VIP）と MAC アドレスの解決のトラブルシューティング](https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_Issue_with_VIP)」とセクション 7.15「[<span class="notranslate farm-term" translate="no">Farm</span> モジュール UP（Ready）だが、<span class="notranslate farm-term" translate="no">Farm</span> のロードバランシングに問題がある](<https://safekit.eviden.com/ja/resources/safekit-user-guide-82/#_Farm_module_UP(Ready)but>)」を参照してください。
 
 ## SafeKit <span class="notranslate farm-term" translate="no">farm</span> ソリューションのデモンストレーション {#demonstration-of-the-safekit-farm-solution}

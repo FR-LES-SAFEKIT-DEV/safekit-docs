@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## SafeKit/Docker 솔루션 개요 {#overview-of-the-safekit--docker-solution}
 
-솔루션은 여기에서 설명합니다: **💡 [SafeKit: Docker 고가용성 및 실시간 데이터 복제 소프트웨어](</ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)  
-**.
+솔루션은 여기에서 설명합니다: **💡 [SafeKit: Docker 고가용성 및 실시간 데이터 복제 소프트웨어](</ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)**.
 
 ## Linux에 SafeKit/Docker 솔루션 설치 (mirror.safe) {#installation-of-the-safekit--docker-solution-on-linux-mirrorsafe}
 

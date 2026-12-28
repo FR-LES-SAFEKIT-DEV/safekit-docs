@@ -1,5 +1,5 @@
 ---
-title: "Installer SafeKit pour la haute disponibilité Kubernetes K3s (k3s.safe)"
+title: "Installer SafeKit : haute disponibilité Kubernetes K3s (k3s.safe)"
 canonical: "https://safekit.eviden.com/fr/quick-install/safekit-quick-installation-guide-with-kubernetes/"
 description: "Guide pas à pas : installez le module SafeKit k3s.safe pour un cluster Kubernetes K3s à deux nœuds sous Linux, avec réplication en temps réel et basculement automatique."
 category: "quick-install"

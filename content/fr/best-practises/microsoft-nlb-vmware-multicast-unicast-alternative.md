@@ -1,7 +1,7 @@
 ---
 title: "Équilibrage de charge Microsoft NLB et alternative SafeKit"
 canonical: "https://safekit.eviden.com/fr/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "L’équilibrage de charge Microsoft NLB peut nécessiter des réglages spéciaux des switchs ou routeurs. SafeKit n’en nécessite pas sur un même réseau niveau 2 et sous-réseau IP."
+description: "Microsoft NLB peut exiger des réglages spéciaux sur les switchs et routeurs. SafeKit n’en a pas besoin sur un même réseau de niveau 2 et sous-réseau IP."
 category: "best-practises"
 lang: "fr"
 topics: "Mode multicast de Microsoft NLB, Multicast Microsoft NLB avec IGMP, Mode unicast de Microsoft NLB, Alternative avec SafeKit, Comment fonctionne le cluster farm SafeKit pour Windows ?"

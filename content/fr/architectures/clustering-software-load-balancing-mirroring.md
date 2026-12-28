@@ -1,7 +1,7 @@
 ---
 title: "Cluster à équilibrage de charge et mise en miroir"
 canonical: "https://safekit.eviden.com/fr/architectures/clustering-software-load-balancing-mirroring/"
-description: "Combinez modules farm et mirror SafeKit : l’équilibrage de charge fait évoluer le front-end, la réplication synchrone protège les données du back-end, sous Windows et Linux."
+description: "Combinez les modules farm et mirror de SafeKit : équilibrage de charge pour le front-end, réplication synchrone pour les données du back-end."
 category: "architectures"
 lang: "fr"
 topics: "Haute disponibilité et évolutivité des applications web et de bases de données critiques avec le logiciel de clustering SafeKit"

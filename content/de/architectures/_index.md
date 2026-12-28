@@ -79,9 +79,9 @@ SafeKit-Clusterarchitekturen: Mirror-Cluster mit Echtzeit-Replikation, Farm-Clus
 
 ### Anwendungsmodule verwenden {#use-high-availability-modules}
 
-Ein Anwendungsmodul ist eine Anpassung von SafeKit für eine Anwendung. Es gibt zwei Arten von Modulen: das mirror-Modul mit Echtzeit-Datenreplikation und Failover und das <span class="notranslate farm-term" translate="no">farm</span>-Modul mit Lastausgleich und Failover.
+Ein Anwendungsmodul ist eine Anpassung von SafeKit für eine Anwendung. Es gibt zwei Arten von Modulen: das Mirror-Modul mit Echtzeit-Datenreplikation und Failover und das <span class="notranslate farm-term" translate="no">Farm</span>-Modul mit Lastausgleich und Failover.
 
-Wenn Sie ein mirror-Modul auf 2 Servern bereitstellen, erstellen Sie einen Mirror-Cluster, und wenn Sie ein <span class="notranslate farm-term" translate="no">farm</span>-Modul auf N Servern bereitstellen, erstellen Sie einen <span class="notranslate farm-term" translate="no">Farm</span>-Cluster.
+Wenn Sie ein Mirror-Modul auf 2 Servern bereitstellen, erstellen Sie einen Mirror-Cluster, und wenn Sie ein <span class="notranslate farm-term" translate="no">Farm</span>-Modul auf N Servern bereitstellen, erstellen Sie einen <span class="notranslate farm-term" translate="no">Farm</span>-Cluster.
 
 Mehrere Anwendungsmodule können auf denselben Servern bereitgestellt werden. So können erweiterte Cluster-Architekturen implementiert werden, wie die zuvor vorgestellten (<span class="notranslate farm-term" translate="no">farm</span> + mirror, Active/Active, N-1).
 
@@ -92,8 +92,8 @@ In der Praxis ist ein Anwendungsmodul eine „.Safe“-Datei (Zip-Typ), die Folg
 1 – die Konfigurationsdatei userconfig.xml, die Folgendes enthält:
 
   * virtuelle IP-Adresse des Clusters,
-  * Dateiverzeichnisse, die in Echtzeit repliziert werden sollen (für ein mirror-Modul),
-  * Kriterien für den Netzwerklastenausgleich (für ein <span class="notranslate farm-term" translate="no">farm</span>-Modul)
+  * Dateiverzeichnisse, die in Echtzeit repliziert werden sollen (für ein Mirror-Modul),
+  * Kriterien für den Netzwerklastenausgleich (für ein <span class="notranslate farm-term" translate="no">Farm</span>-Modul)
   * Konfiguration von Software- und Hardwarefehlerdetektoren
 
 

@@ -1,7 +1,7 @@
 ---
 title: "Logiciel de continuité et de reprise d’activité"
 canonical: "https://safekit.eviden.com/fr/use-cases/business-continuity-and-disaster-recovery-software/"
-description: "Continuité d’activité et reprise après sinistre avec SafeKit : un cluster à deux nœuds réparti sur deux salles serveurs, avec réplication synchrone et basculement automatique."
+description: "Continuité d’activité et reprise après sinistre avec SafeKit : un cluster à deux nœuds sur deux salles serveurs, avec réplication synchrone et basculement."
 category: "use-cases"
 lang: "fr"
 topics: "Logiciel de continuité d’activité et de reprise après sinistre"
@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
-# Logiciel de continuité et de reprise d’activité {#business-continuity-and-disaster-recovery-software}
+# Logiciel de continuité et de reprise d’activité {#business-continuity-disaster-recovery-2-node-clusters}
 
 <div class="hero">
 

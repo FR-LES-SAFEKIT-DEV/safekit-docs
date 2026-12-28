@@ -124,8 +124,8 @@ Avec un équilibreur de charge uniquement, les clients se connectent à l’IP v
 
 Certaines applications utilisent l’adresse IP virtuelle comme adresse de serveur. Elles ne fonctionnent correctement que si l’adresse IP virtuelle est également **configurée localement sur le serveur principal**. Dans ce cas :
 
-  * les services peuvent démarrer sur l’adresse IP virtuelle;
-  * le serveur peut atteindre ses propres services avec l’adresse IP virtuelle;
+  * les services peuvent démarrer sur l’adresse IP virtuelle ;
+  * le serveur peut atteindre ses propres services avec l’adresse IP virtuelle ;
   * L’authentification fonctionne avec l’adresse IP virtuelle.
 
  Avec SafeKit, vous pouvez configurer l’adresse IP virtuelle localement sur le serveur principal. La méthode dépend du sous-réseau de l’adresse IP virtuelle :

@@ -29,7 +29,7 @@ schemaApplications: ["Microsoft SQL Server"]
 
 SafeKit は、同期レプリケーションと自動フェイルオーバーを使用する2台のサーバーによる Mirror クラスターで Microsoft SQL Server を保護します。共有ストレージは不要です。
 
-サーバーに障害が発生すると、SafeKit は仮想 IP アドレスを移動し、もう一方のサーバーで SQL Server を再起動します。 このソリューションは SQL Server のすべてのエディションに対応します。
+サーバーに障害が発生すると、SafeKit は仮想 IP アドレスを移動し、もう一方のサーバーで SQL Server を再起動します。このソリューションは SQL Server のすべてのエディションに対応します。
 
 </div>
 

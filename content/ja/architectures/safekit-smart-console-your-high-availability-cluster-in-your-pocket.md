@@ -52,7 +52,7 @@ SafeKit Smart Console：ブラウザーやスマートフォンから高可用�
 ### SafeKit mirror クラスターを構成する方法 {#safekit-mirror-cluster-configure}
 
 
-![SafeKit Web Console:ハートビートネットワーク、仮想 IP 設定、mirror クラスターのリアルタイムディレクトリレプリケーションを表示する高可用性構成ダッシュボード。](/images/en/safekit-mirror-cluster-config.png "w:763")
+![SafeKit Web Console：ハートビートネットワーク、仮想 IP 設定、mirror クラスターのリアルタイムディレクトリレプリケーションを表示する高可用性構成ダッシュボード。](/images/en/safekit-mirror-cluster-config.png "w:763")
 
 
 **SafeKit ウェブコンソールは**、重要なアプリケーションの高可用性をオーケストレーションするための直感的なインターフェースを提供します。数ステップで **SafeKit mirror クラスター**を構成し、事業継続性を確保できます：
@@ -89,7 +89,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスターを構成する方法 {#safekit-farm-cluster-configuration}
 
 
-![SafeKit Web Console:ネットワーク負荷分散と仮想 IP 管理のための farm クラスター構成。](/images/en/safekit-farm-cluster-config.png "w:966")
+![SafeKit Web Console：ネットワーク負荷分散と仮想 IP 管理のための farm クラスター構成。](/images/en/safekit-farm-cluster-config.png "w:966")
 
 
 **SafeKit <span class="notranslate farm-term" translate="no">farm</span> クラスター**は、サービスの高可用性とスケーラビリティを考慮して設計されています。この構成では、両方のノードに同時に着信トラフィックを分散することに重点を置いています：
@@ -122,7 +122,7 @@ SafeKit クラスターには、専用のスプリットブレインチェッカ
 ### 単一クラスター内でのマルチモジュール可視化 {#safekit-multi-module}
 
 
-![SafeKit Web Console: 同じ 2 ノードクラスターに 4 つの Hyper-V モジュールをデプロイ。](/images/en/safekit-hyperv-console-4.jpg "w:966")
+![SafeKit Web Console：同じ 2 ノードクラスターに 4 つの Hyper-V モジュールをデプロイ。](/images/en/safekit-hyperv-console-4.jpg "w:966")
 
 
 単一の 2 ノードクラスターに**複数のモジュールを**デプロイする場合、SafeKit Web コンソールは各モジュールに**個別の監視ウィジェット**を提供します。これは、**SafeKit Hyper-V** ソリューションにとって特に価値があります。 

@@ -1,7 +1,7 @@
 ---
 title: "Équilibrage de charge et basculement intégrés pour Apache"
 canonical: "https://safekit.eviden.com/fr/solutions/apache-load-balancing-failover-2/"
-description: "Équilibrage de charge et haute disponibilité Apache avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique sur serveurs standard, sans matériel NLB."
+description: "Équilibrage de charge et haute disponibilité Apache avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique, sans boîtier NLB."
 category: "solutions"
 lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour Apache ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour Apache ?"

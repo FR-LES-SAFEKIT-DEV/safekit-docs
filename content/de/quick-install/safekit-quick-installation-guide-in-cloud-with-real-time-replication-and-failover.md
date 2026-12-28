@@ -41,7 +41,7 @@ Befolgen Sie die folgenden Schritte, um SafeKit für Ihre Cloud-Umgebung zu konf
 {{%  insert-safekit-mirror-guide-de app="Cloud" mod="mirror"  %}}
  
 
-## Übersicht über die SafeKit /Cloud- mirror-Lösung {#overview-of-the-safekit--cloud-mirror-solution}
+## Übersicht über die SafeKit /Cloud- Mirror-Lösung {#overview-of-the-safekit--cloud-mirror-solution}
 
 Die Lösung wird hier beschrieben: **💡 [Cloud-agnostische Hochverfügbarkeit: SafeKit Synchronous Replication & Failover](</de/solutions/cloud-high-availability-cluster-synchronous-replication-failover/>)**.
 

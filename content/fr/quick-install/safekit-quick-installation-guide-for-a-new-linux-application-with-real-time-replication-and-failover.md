@@ -1,7 +1,7 @@
 ---
 title: "Installer SafeKit pour la haute disponibilité Linux (mirror.safe)"
 canonical: "https://safekit.eviden.com/fr/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/"
-description: "Guide pas à pas : installez le module SafeKit mirror.safe sous Linux pour la réplication en temps réel et le basculement automatique de votre application sur deux serveurs."
+description: "Guide pas à pas : installez le module SafeKit mirror.safe sous Linux pour répliquer en temps réel votre application et basculer entre deux serveurs."
 category: "quick-install"
 lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Linux, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Linux, Installation de la solution SafeKit/Linux (mirror.safe), Configuration pas à pas de la solution SafeKit/Linux, Démonstration de la solution mirror SafeKit"
@@ -41,8 +41,7 @@ Guide pas à pas : installez le module SafeKit mirror.safe sous Linux pour la r�
 
 ## Présentation de la solution SafeKit/Linux {#overview-of-the-safekit--linux-solution}
 
-La solution est décrite ici : **💡 [La haute disponibilité Linux la plus simple : réplication synchrone et basculement à 2 nœuds](</fr/solutions/linux-high-availability-software-synchronous-replication-failover/>).  
-**
+La solution est décrite ici : **💡 [La haute disponibilité Linux la plus simple : réplication synchrone et basculement à 2 nœuds](</fr/solutions/linux-high-availability-software-synchronous-replication-failover/>)**.
 
 ## Installation de la solution SafeKit/Linux (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

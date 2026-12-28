@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
-# برنامج استمرارية الأعمال والتعافي من الكوارث {#business-continuity-and-disaster-recovery-software}
+# برنامج استمرارية الأعمال والتعافي من الكوارث {#business-continuity-disaster-recovery-2-node-clusters}
 
 <div class="hero">
 

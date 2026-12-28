@@ -1,5 +1,5 @@
 ---
-title: "Installer SafeKit pour la haute disponibilité dans le cloud (mirror.safe)"
+title: "Installer SafeKit pour la haute disponibilité cloud (mirror.safe)"
 canonical: "https://safekit.eviden.com/fr/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/"
 description: "Guide pas à pas : installez le module SafeKit mirror.safe dans tout cloud pour la réplication en temps réel et le basculement entre deux VM Windows ou Linux."
 category: "quick-install"

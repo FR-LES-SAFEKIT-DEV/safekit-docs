@@ -1,5 +1,5 @@
-public/
+/public/
 .hugo_build.lock
 __pycache__/
-resources/
+/resources/
 .hugo-validation-*/

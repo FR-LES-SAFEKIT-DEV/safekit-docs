@@ -1,7 +1,7 @@
 ---
 title: "Cluster farm SafeKit : équilibrage de charge et basculement"
 canonical: "https://safekit.eviden.com/fr/architectures/network-load-balancing-cluster/"
-description: "Cluster farm SafeKit : équilibrage de charge réseau sur une IP virtuelle avec basculement automatique entre serveurs Windows ou Linux, sans équilibreur de charge matériel."
+description: "Cluster farm SafeKit : équilibrage de charge réseau sur une IP virtuelle et basculement automatique entre serveurs Windows ou Linux, sans boîtier dédié."
 category: "architectures"
 lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour vos applications critiques ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour vos applications critiques ?"

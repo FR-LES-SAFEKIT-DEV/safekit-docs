@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/contact-safekit/"
 description: "Contact the Eviden team about SafeKit high availability software: questions, quotes, partnerships or a demo."
 lang: "en"
 category: "home"
+noindex: true
 sitemap:
   disable: true
 image: "/images/en/safekit-icon-512x512-1.png"

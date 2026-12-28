@@ -182,26 +182,26 @@ Der **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Clu
 
 Um **die Geschäftskontinuität** in Umgebungen mit hohem Datenverkehr aufrechtzuerhalten, arbeitet der SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster über zwei Kernmechanismen:
 
-  * **Netzwerklastenausgleich:** SafeKit verwendet eine virtuelle IP-Adresse, um eingehenden Netzwerkverkehr auf eine <span class="notranslate farm-term" translate="no">farm</span> von mehreren aktiven Servern zu verteilen. Dies stellt sicher, dass kein einzelner Server überlastet wird und die Leistung der Anwendung maximiert wird.
-  * **Automatische Fehlererkennung und Neukonfiguration:** Wenn ein Knoten in der <span class="notranslate farm-term" translate="no">farm</span> ausfällt, erkennt SafeKit den Fehler über Heartbeats und verteilt den Datenverkehr sofort auf die verbleibenden funktionierenden Knoten. Dies ermöglicht eine nahezu Null-RTO für den gesamten Dienst, da andere Knoten bereits aktiv und bereit sind, die Last zu übernehmen.
+  * **Netzwerklastenausgleich:** SafeKit verwendet eine virtuelle IP-Adresse, um eingehenden Netzwerkverkehr auf eine <span class="notranslate farm-term" translate="no">Farm</span> von mehreren aktiven Servern zu verteilen. Dies stellt sicher, dass kein einzelner Server überlastet wird und die Leistung der Anwendung maximiert wird.
+  * **Automatische Fehlererkennung und Neukonfiguration:** Wenn ein Knoten in der <span class="notranslate farm-term" translate="no">Farm</span> ausfällt, erkennt SafeKit den Fehler über Heartbeats und verteilt den Datenverkehr sofort auf die verbleibenden funktionierenden Knoten. Dies ermöglicht eine nahezu Null-RTO für den gesamten Dienst, da andere Knoten bereits aktiv und bereit sind, die Last zu übernehmen.
 
 
 ### Was ist der RPO eines SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Clusters? {#what-is-rpo-safekit-farm}
 
 Das **RPO (Recovery Point Objective)** für einen **SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster** wird im Allgemeinen als **nicht anwendbar (N/A)** betrachtet. Dies liegt daran, dass ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster speziell für **zustandslose Anwendungen** entwickelt wurde, bei denen Daten nicht lokal auf den Knoten gespeichert werden. 
 
-Da sich ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster auf **den Netzwerklastenausgleich** und nicht auf die Datensynchronisierung konzentriert, gibt es keine Datenreplikation zwischen den Knoten innerhalb des Clusters selbst. In einem typischen **Geschäftskontinuitätsplan**, der eine <span class="notranslate farm-term" translate="no">farm</span>-Architektur beinhaltet: 
+Da sich ein <span class="notranslate farm-term" translate="no">Farm</span>-Cluster auf **den Netzwerklastenausgleich** und nicht auf die Datensynchronisierung konzentriert, gibt es keine Datenreplikation zwischen den Knoten innerhalb des Clusters selbst. In einem typischen **Geschäftskontinuitätsplan**, der eine <span class="notranslate farm-term" translate="no">Farm</span>-Architektur beinhaltet: 
 
-  * **Zustandslose Vorgänge:** Alle Knoten in der <span class="notranslate farm-term" translate="no">farm</span> sind identisch und enthalten keine persistenten Daten. Daher gibt es bei einem Knotenausfall keinen „Datenverlust“, der gemessen werden kann. 
+  * **Zustandslose Vorgänge:** Alle Knoten in der <span class="notranslate farm-term" translate="no">Farm</span> sind identisch und enthalten keine persistenten Daten. Daher gibt es bei einem Knotenausfall keinen „Datenverlust“, der gemessen werden kann. 
   * **Externer Datenspeicher:** Wenn die Anwendung eine Datenpersistenz erfordert, wird diese in der Regel von einem separaten **SafeKit-Mirror-Cluster** im Backend verwaltet. Die RPO ist dann null. 
 
 
 ### Was ist die RTO eines SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Clusters? {#rto-example-safekit-farm-cluster}
 
-In einer <span class="notranslate farm-term" translate="no">farm</span>-Architektur **wird die RTO auf nur wenige Sekunden reduziert**, da alle Knoten typischerweise gleichzeitig aktiv sind. Die Wiederherstellungszeit wird durch die Geschwindigkeit bestimmt, mit der der Cluster seine Datenverkehrsverteilung neu konfiguriert:
+In einer <span class="notranslate farm-term" translate="no">Farm</span>-Architektur **wird die RTO auf nur wenige Sekunden reduziert**, da alle Knoten typischerweise gleichzeitig aktiv sind. Die Wiederherstellungszeit wird durch die Geschwindigkeit bestimmt, mit der der Cluster seine Datenverkehrsverteilung neu konfiguriert:
 
   * **Hardwarefehler:** Der RTO entspricht dem *Fehlererkennungs-Timeout* über die Überwachungskanäle (Standard sind einige Sekunden). Sobald der Heartbeat-Verlust erkannt wird, werden die **virtuellen IP-Lastausgleichsfilter** automatisch neu konfiguriert, um den Datenverkehr auf die verbleibenden funktionierenden Knoten umzuleiten.
-  * **Softwarefehler oder geplanter Neustart:** Die RTO wird als die *Anwendungsstoppzeit* plus die *Anwendungsneustartzeit* auf diesem bestimmten Knoten berechnet, während die anderen Knoten in der <span class="notranslate farm-term" translate="no">farm</span> weiterhin den gesamten eingehenden Datenverkehr verarbeiten.
+  * **Softwarefehler oder geplanter Neustart:** Die RTO wird als die *Anwendungsstoppzeit* plus die *Anwendungsneustartzeit* auf diesem bestimmten Knoten berechnet, während die anderen Knoten in der <span class="notranslate farm-term" translate="no">Farm</span> weiterhin den gesamten eingehenden Datenverkehr verarbeiten.
 
 
 Dieser "Active-Active"-Mechanismus stellt sicher, dass für zustandslose Dienste die Auswirkungen auf die **Geschäftskontinuität** für den Endbenutzer nahezu nicht wahrnehmbar sind, da der Dienst nicht auf einem neuen Standby-Knoten initialisiert werden muss.
@@ -247,7 +247,7 @@ Sehen Sie, wie SafeKit einen kritischen Fehler behandelt. Dieses Video zeigt **d
 
 ### Video: Erreichen eines RTO nahe null in einem SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster (5:04) {#demo-farm-cluster-rpo-rto}
 
-Sehen Sie, wie SafeKit eine <span class="notranslate farm-term" translate="no">farm</span> mit Apache verwaltet, um sowohl Leistungsskalierung als auch sofortiges Failover zu ermöglichen.
+Sehen Sie, wie SafeKit eine <span class="notranslate farm-term" translate="no">Farm</span> mit Apache verwaltet, um sowohl Leistungsskalierung als auch sofortiges Failover zu ermöglichen.
 
 #### Kapitel {#chapters-1}
 

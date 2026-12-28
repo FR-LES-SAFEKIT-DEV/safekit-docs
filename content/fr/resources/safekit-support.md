@@ -1,7 +1,7 @@
 ---
 title: "Support SafeKit et assistant IA"
 canonical: "https://safekit.eviden.com/fr/resources/safekit-support/"
-description: "Obtenez de l’aide pour SafeKit avec un assistant IA ou le serveur MCP SafeKit. Découvrez le support, le signalement des incidents, la formation en ligne gratuite et la certification."
+description: "Support SafeKit : assistant IA, serveur MCP, signalement d’incidents, formation en ligne gratuite et certification."
 category: "resources"
 lang: "fr"
 topics: "Utiliser SafeKit avec un assistant IA, Utiliser le serveur MCP SafeKit, Support et maintenance standard, Formation et certification gratuites"

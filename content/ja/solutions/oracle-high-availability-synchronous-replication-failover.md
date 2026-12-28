@@ -29,7 +29,7 @@ schemaApplications: ["Oracle"]
 
 SafeKit は、同期レプリケーションと自動フェイルオーバーを使用する2台のサーバーによる Mirror クラスターで Oracle を保護します。共有ストレージは不要です。
 
-サーバーに障害が発生すると、SafeKit は仮想 IP アドレスを移動し、もう一方のサーバーで Oracle を再起動します。 このソリューションは Windows と Linux で動作します。
+サーバーに障害が発生すると、SafeKit は仮想 IP アドレスを移動し、もう一方のサーバーで Oracle を再起動します。このソリューションは Windows と Linux で動作します。
 
 </div>
 

@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/ja/confirmation-safekit/"
 description: "SafeKit についてお問い合わせいただきありがとうございます。リクエストは送信されました。Eviden チームより折り返しご連絡いたします。"
 lang: "ja"
 category: "home"
+noindex: true
 sitemap:
   disable: true
 translation: "translate_md 2026-11-06.13 | glossaire 2026-11-06.6 | Translation LLM | 27 expressions"

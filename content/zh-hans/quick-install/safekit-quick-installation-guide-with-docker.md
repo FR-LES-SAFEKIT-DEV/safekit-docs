@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## SafeKit/Docker 解决方案概述 {#overview-of-the-safekit--docker-solution}
 
-解决方案在此处描述：** 💡 [SafeKit：Docker 高可用性和实时数据复制软件](</zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)  
-**。
+解决方案在此处描述：** 💡 [SafeKit：Docker 高可用性和实时数据复制软件](</zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)**。
 
 ## 在 Linux 上安装 SafeKit/Docker 解决方案 (mirror.safe) {#installation-of-the-safekit--docker-solution-on-linux-mirrorsafe}
 

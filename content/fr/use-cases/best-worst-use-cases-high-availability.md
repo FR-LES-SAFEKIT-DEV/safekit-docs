@@ -1,7 +1,7 @@
 ---
 title: "Meilleurs et pires cas d’usage de la HA"
 canonical: "https://safekit.eviden.com/fr/use-cases/best-worst-use-cases-high-availability/"
-description: "Meilleurs et pires cas d’usage de SafeKit : quand le clustering logiciel sous Windows et Linux est adapté, et quand un stockage partagé ou une autre approche est préférable."
+description: "Meilleurs et pires cas d’usage de SafeKit : quand le clustering logiciel Windows et Linux convient, et quand une autre approche est préférable."
 category: "use-cases"
 lang: "fr"
 topics: "Meilleurs cas d’utilisation, Limitations de la haute disponibilité SafeKit"

@@ -1,7 +1,7 @@
 ---
 title: "SafeKit : logiciel de haute disponibilité Windows et Linux"
 canonical: "https://safekit.eviden.com/fr/"
-description: "Logiciel de haute disponibilité SafeKit pour Windows et Linux : réplication synchrone, basculement automatique et équilibrage de charge sur deux serveurs standard, sans SAN."
+description: "Logiciel de haute disponibilité SafeKit pour Windows et Linux : réplication synchrone, basculement automatique et équilibrage de charge, sans SAN."
 category: "home"
 lang: "fr"
 topics: "Ce que fait SafeKit, Choisissez votre niveau de protection, Modules prêts à l’emploi pour vos applications, Cas d’utilisation des clients, Tarification simple et prévisible, Limites à prendre en compte, Vidéothèque SafeKit"

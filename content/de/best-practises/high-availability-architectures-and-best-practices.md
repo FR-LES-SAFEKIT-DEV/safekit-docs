@@ -50,7 +50,7 @@ Es gibt zwei Arten von [Hochverfügbarkeitsarchitekturen](<https://www.techtarge
 
 Hochverfügbarkeitsarchitekturen für das Backend basieren auf 2 Servern. Die Server teilen oder replizieren Daten. Im Falle eines Hardware- oder Softwarefehlers startet ein automatisches Failover die Anwendung auf dem anderen Server neu.
 
-Hochverfügbarkeitsarchitekturen für das Frontend basieren auf einer <span class="notranslate farm-term" translate="no">farm</span> aus 2 oder mehr Servern. Das Lastausgleichsverfahren erfolgt durch Hardware oder Software und verteilt die TCP-Sitzungen auf die verfügbaren Server in der farm.
+Hochverfügbarkeitsarchitekturen für das Frontend basieren auf einer <span class="notranslate farm-term" translate="no">Farm</span> aus 2 oder mehr Servern. Das Lastausgleichsverfahren erfolgt durch Hardware oder Software und verteilt die TCP-Sitzungen auf die verfügbaren Server in der Farm.
 
 Darüber hinaus müssen Sie zwischen Hochverfügbarkeit auf Anwendungsebene oder auf Ebene der virtuellen Maschine wählen.
 

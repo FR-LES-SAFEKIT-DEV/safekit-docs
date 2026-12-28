@@ -41,8 +41,7 @@ Guida passo passo: installa il modulo SafeKit mirror.safe su Linux per la replic
 
 ## Panoramica della soluzione SafeKit/Linux {#overview-of-the-safekit--linux-solution}
 
-La soluzione è descritta qui: **💡 [La più semplice alta disponibilità Linux: replica sincrona a 2 nodi e failover](</it/solutions/linux-high-availability-software-synchronous-replication-failover/>).  
-**
+La soluzione è descritta qui: **💡 [La più semplice alta disponibilità Linux: replica sincrona a 2 nodi e failover](</it/solutions/linux-high-availability-software-synchronous-replication-failover/>)**.
 
 ## Installazione della soluzione SafeKit/Linux (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

@@ -1,7 +1,7 @@
 ---
 title: "Guides d’installation rapide de SafeKit"
 canonical: "https://safekit.eviden.com/fr/quick-install/"
-description: "Guides d’installation rapide SafeKit : configuration pas à pas des modules mirror et farm pour SQL Server, Oracle, Hyper-V, Docker, le cloud et plus, sous Windows et Linux."
+description: "Guides d’installation rapide SafeKit : configuration pas à pas des modules mirror et farm pour SQL Server, Oracle, Hyper-V, Docker, le cloud et plus."
 category: "quick-install"
 lang: "fr"
 topics: "Modules HA SafeKit et guides d’installation rapide"

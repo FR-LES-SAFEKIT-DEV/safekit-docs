@@ -1,7 +1,7 @@
 ---
 title: "Ressources SafeKit"
 canonical: "https://safekit.eviden.com/fr/resources/"
-description: "Ressources SafeKit : essai gratuit, guide utilisateur, notes de version, guides d’installation rapide, formation, vidéos et référence technique pour clusters Windows et Linux."
+description: "Ressources SafeKit : essai gratuit, guide utilisateur, notes de version, guides d’installation, formation, vidéos et référence technique."
 category: "resources"
 lang: "fr"
 topics: "Essai gratuit documentation technique et informations produit pour SafeKit Haute disponibilité"
@@ -38,7 +38,7 @@ Ressources SafeKit : essai gratuit, guide utilisateur, notes de version, guides 
 
 Essai gratuit | Documentation technique | Informations produit  
 ---|---|---  
-• [ SafeKit Essai gratuit ](/fr/resources/safekit-free-trial/) <br> • [ Clé de licence d'un mois ](/fr/resources/high-availability-and-load-balancing-cluster-key/) <br> • [ Démonstrations ](/fr/resources/high-availability-solutions-ha-solutions-videos/) <br> • [ Assistance ](/fr/resources/safekit-support/) <br> • [ Formation et certification gratuites ](/fr/training/) | • 🛠️ [ SafeKit Guides d'installation rapide ](/fr/quick-install/) <br> • 🛠️ [ SafeKit Guide de l'utilisateur ](/fr/resources/safekit-user-guide-82/) <br> • 🛠️ [ SafeKit Notes de version ](/fr/resources/safekit-release-notes-8-2/) <br> • 🛠️ [ SafeKit SRB ](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Software_Release_Bulletin.pdf) <br> • 🛠️ [ Base de connaissances ](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf) | • 📘 [ Flyer ](/downloads/docs/high-availability-overview.pdf) <br> • 📘 [ Livre blanc - Produit ](/downloads/docs/wp-safekit-en.pdf) <br> • 📘 [ Livre blanc - Guide de haute disponibilité ](/downloads/docs/wp-hadecision-en.pdf) <br> • 📘 [ Référence technique pour les demandes d'informations (RFI) et les appels d'offres (RFP) ](/fr/resources/high-availability-technical-reference-for-rfi-and-rfp-preparation/)   
+• [ SafeKit Essai gratuit ](/fr/resources/safekit-free-trial/) <br> • [ Clé de licence d'un mois ](/fr/resources/high-availability-and-load-balancing-cluster-key/) <br> • [ Démonstrations ](/fr/resources/high-availability-solutions-ha-solutions-videos/) <br> • [ Assistance ](/fr/resources/safekit-support/) <br> • [ Formation et certification gratuites ](/fr/training/) | • 🛠️ [ SafeKit Guides d'installation rapide ](/fr/quick-install/) <br> • 🛠️ [ SafeKit Guide de l'utilisateur ](/fr/resources/safekit-user-guide-82/) <br> • 🛠️ [ SafeKit Notes de version ](/fr/resources/safekit-release-notes-8-2/) <br> • 🛠️ [ SafeKit SRB ](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Software_Release_Bulletin.pdf) <br> • 🛠️ [ Base de connaissances ](https://github.com/FR-LES-SAFEKIT-DEV/safekit-packages/releases/download/v8.2/SafeKit_8.2_Knowledge_Base.pdf) | • 📘 [ Flyer ](/downloads/docs/high-availability-overview.pdf) <br> • 📘 [ Livre blanc - Produit ](/downloads/docs/wp-safekit-fr.pdf) <br> • 📘 [ Livre blanc - Guide de haute disponibilité ](/downloads/docs/wp-hadecision-fr.pdf) <br> • 📘 [ Référence technique pour les demandes d'informations (RFI) et les appels d'offres (RFP) ](/fr/resources/high-availability-technical-reference-for-rfi-and-rfp-preparation/)   
   
 
 {{%  insert-safekit-hub-fr  %}}

@@ -19,7 +19,7 @@ twitterCard: "summary_large_image"
 schemaType: "Article"
 ---
 
-# Software de continuidad y recuperación ante desastres {#business-continuity-and-disaster-recovery-software}
+# Software de continuidad y recuperación ante desastres {#business-continuity-disaster-recovery-2-node-clusters}
 
 <div class="hero">
 

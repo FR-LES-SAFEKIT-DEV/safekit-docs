@@ -29,7 +29,7 @@ schemaApplications: ["PostgreSQL"]
 
 SafeKit 使用两台服务器组成的 Mirror 集群，通过同步复制和自动故障转移保护 PostgreSQL，无需共享存储。
 
-如果一台服务器发生故障，SafeKit 会转移虚拟 IP 地址，并在另一台服务器上重新启动 PostgreSQL。 该解决方案适用于 Windows 和 Linux。
+如果一台服务器发生故障，SafeKit 会转移虚拟 IP 地址，并在另一台服务器上重新启动 PostgreSQL。该解决方案适用于 Windows 和 Linux。
 
 </div>
 

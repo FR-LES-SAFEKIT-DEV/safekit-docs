@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## نظرة عامة على حل SafeKit/Docker {#overview-of-the-safekit--docker-solution}
 
-يُوصَف الحل هنا: **💡 [SafeKit: برنامج Docker عالي التوافر ونسخ البيانات في الوقت الفعلي](</ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)  
-**.
+يُوصَف الحل هنا: **💡 [SafeKit: برنامج Docker عالي التوافر ونسخ البيانات في الوقت الفعلي](</ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)**.
 
 ## تثبيت حل SafeKit/Docker على Linux (mirror.safe) {#installation-of-the-safekit--docker-solution-on-linux-mirrorsafe}
 

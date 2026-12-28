@@ -41,8 +41,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module mirror.safe op Linux voor
 
 ## Overzicht van de SafeKit/Linux oplossing {#overview-of-the-safekit--linux-solution}
 
-De oplossing wordt hier beschreven: **💡 [De eenvoudigste Linux High Availability: 2-Node Synchronous Replication & Failover](</nl/solutions/linux-high-availability-software-synchronous-replication-failover/>).  
-**
+De oplossing wordt hier beschreven: **💡 [De eenvoudigste Linux High Availability: 2-Node Synchronous Replication & Failover](</nl/solutions/linux-high-availability-software-synchronous-replication-failover/>)**.
 
 ## Installatie van de SafeKit/Linux-oplossing (mirror.safe) {#installation-of-the-safekit--linux-solution-mirrorsafe}
 

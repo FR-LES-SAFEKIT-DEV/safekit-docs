@@ -50,7 +50,7 @@ Es gibt zwei Arten von Hardware-Clustering-Lösungen. Die erste Art ist für Bac
 
 Hardware-Clustering für Backend-Anwendungen basiert auf 2 Servern, die sich eine Festplatte teilen. Im Falle eines Ausfalls wechselt die Anwendung automatisch zum anderen Server. Ein Beispiel für diese Lösung ist der [Microsoft Failover-Cluster](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>).
 
-Hardware-Clustering für Frontend-Anwendungen basiert auf Load Balancer wie [F5 BIG-IP](<https://www.f5.com/products/big-ip-services/local-traffic-manager>). Die Load Balancer werden vor einer <span class="notranslate farm-term" translate="no">farm</span> von zwei oder mehr Servern platziert. Sie verteilen die TCP-Sitzungen auf die verfügbaren Server in der <span class="notranslate farm-term" translate="no">farm</span>.
+Hardware-Clustering für Frontend-Anwendungen basiert auf Load Balancer wie [F5 BIG-IP](<https://www.f5.com/products/big-ip-services/local-traffic-manager>). Die Load Balancer werden vor einer <span class="notranslate farm-term" translate="no">Farm</span> von zwei oder mehr Servern platziert. Sie verteilen die TCP-Sitzungen auf die verfügbaren Server in der <span class="notranslate farm-term" translate="no">Farm</span>.
 
 ### Was ist Software-Clustering? {#what-is-software-clustering}
 
@@ -58,7 +58,7 @@ Es gibt auch zwei Arten von Software-Clustering-Lösungen. Die erste Art ist fü
 
 Das Software-Clustering für Backend-Anwendungen basiert auf zwei Servern, die Daten in Echtzeit replizieren. Im Falle eines Ausfalls wird die Anwendung automatisch auf den anderen Server umgeschaltet. Ein Beispiel für diese Lösung ist die [Hochverfügbarkeitssoftware SafeKit](</de/>).
 
-Software-Clustering für Frontend-Anwendungen basiert auf Lastausgleich in einer <span class="notranslate farm-term" translate="no">farm</span> von 2 oder mehr Servern. Der Lastausgleich erfolgt per Software. Sie verteilt die TCP-Sitzungen auf die verfügbaren Server in der <span class="notranslate farm-term" translate="no">farm</span>. SafeKit bietet ebenfalls diese Lösung an.
+Software-Clustering für Frontend-Anwendungen basiert auf Lastausgleich in einer <span class="notranslate farm-term" translate="no">Farm</span> von 2 oder mehr Servern. Der Lastausgleich erfolgt per Software. Sie verteilt die TCP-Sitzungen auf die verfügbaren Server in der <span class="notranslate farm-term" translate="no">Farm</span>. SafeKit bietet ebenfalls diese Lösung an.
 
 ## Software-Clustering vs. Hardware-Clustering: Vor- und Nachteile {#software-clustering-vs-hardware-clustering-pros-and-cons}
 

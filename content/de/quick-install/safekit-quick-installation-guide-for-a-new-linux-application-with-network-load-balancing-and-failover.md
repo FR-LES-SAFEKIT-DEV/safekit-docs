@@ -47,7 +47,7 @@ Die Lösung wird hier beschrieben: **💡 [SafeKit: All-in-One-Software Linux La
 
 ### Voraussetzungen {#prerequisites}
 
-  * Die Anwendung, die Sie in einer <span class="notranslate farm-term" translate="no">farm</span> bereitstellen möchten, muss auf mindestens zwei Knoten (virtuelle Maschinen oder physische Server) installiert sein.
+  * Die Anwendung, die Sie in einer <span class="notranslate farm-term" translate="no">Farm</span> bereitstellen möchten, muss auf mindestens zwei Knoten (virtuelle Maschinen oder physische Server) installiert sein.
 
 
 

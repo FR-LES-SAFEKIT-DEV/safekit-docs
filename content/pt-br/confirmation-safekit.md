@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/pt-br/confirmation-safekit/"
 description: "Obrigado por entrar em contato conosco sobre o SafeKit. Sua solicitação foi enviada e a equipe Eviden responderá em breve."
 lang: "pt-br"
 category: "home"
+noindex: true
 sitemap:
   disable: true
 translation: "translate_md 2026-11-06.13 | glossaire 2026-11-06.6 | Translation LLM | 13 expressions"

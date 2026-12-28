@@ -41,8 +41,7 @@ schemaType: "TechArticle"
 
 ## SafeKit/Docker ソリューションの概要 {#overview-of-the-safekit--docker-solution}
 
-ソリューションについては、こちらで説明しています。** 💡 [SafeKit : Docker 高可用性 & リアルタイムデータレプリケーションソフトウェア](</ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)  
-**。
+ソリューションについては、こちらで説明しています。** 💡 [SafeKit : Docker 高可用性 & リアルタイムデータレプリケーションソフトウェア](</ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)**。
 
 ## Linux への SafeKit/Docker ソリューションのインストール (mirror.safe) {#installation-of-the-safekit--docker-solution-on-linux-mirrorsafe}
 

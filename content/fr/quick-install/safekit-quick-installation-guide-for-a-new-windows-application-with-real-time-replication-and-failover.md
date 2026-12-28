@@ -1,7 +1,7 @@
 ---
 title: "Installer SafeKit pour la haute disponibilité Windows (mirror.safe)"
 canonical: "https://safekit.eviden.com/fr/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/"
-description: "Guide pas à pas : installez le module SafeKit mirror.safe sous Windows pour la réplication en temps réel et le basculement automatique de votre application sur deux serveurs."
+description: "Guide pas à pas : installez le module SafeKit mirror.safe sous Windows pour répliquer en temps réel votre application et basculer entre deux serveurs."
 category: "quick-install"
 lang: "fr"
 topics: "Guide d’installation rapide de la haute disponibilité pour Windows, Limitations de la haute disponibilité SafeKit, Présentation de la solution SafeKit/Windows, Installation sur les solutions SafeKit/Windows (mirror.safe), Configuration pas à pas de la solution SafeKit/Windows, Démonstration de la solution mirror SafeKit"
