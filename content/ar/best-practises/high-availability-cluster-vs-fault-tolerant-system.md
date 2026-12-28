@@ -1,15 +1,14 @@
 ---
-title: "مجموعة HA مقابل نظام متسامح مع الأعطال"
+title: "مقارنة بين SafeKit و Stratus: مجموعة HA أم خادم متسامح مع الأخطاء؟"
 canonical: "https://safekit.eviden.com/ar/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "مجموعة HA مقابل نظام متحمل للأعطال: قارن التكاليف والاستعادة والحماية من أعطال البرمجيات، واكتشف كيف يعمل SafeKit على خوادم قياسية."
+description: "SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة."
 category: "best-practises"
 lang: "ar"
-topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء"
-hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
-translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 44 expressions"
+topics: "إجابة سريعة: SafeKit مقابل Stratus، جدول المحتويات، ما الفرق بين التوافر العالي وتحمل الأخطاء؟، مجموعة منتجات Stratus المقاومة للأخطاء، إيجابيات وسلبيات: SafeKit مقابل Stratus مقابل VMware FT، متى تختار Stratus ومتى تختار SafeKit، الأسئلة الشائعة: SafeKit مقابل Stratus والتسامح مع الأخطاء، المصادر"
+hashpart: "quick-answer-safekit-vs-stratus, table-of-contents, what-is-the-difference-between-high-availability-and-fault-tolerance, stratus-product-line, pros-and-cons-of-high-availability-and-fault-tolerance, when-to-choose-stratus-or-safekit, faq-safekit-vs-stratus, sources"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
-image_alt: "عنقود عالي التوافر مع التبديل بين خادمين مقارنة بنظام متحمل للأعطال يعمل بالتزامن"
+image_alt: "High availability cluster with failover between two servers versus a fault tolerant system running in lockstep"
 primary_image: true
 large_image_preview: true
 socialImageWidth: 1200
@@ -17,63 +16,154 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Is SafeKit an alternative to Stratus everRun?", "answer": "**Yes, for applications that can restart.** Both run on two standard servers. everRun protects whole virtual machines on its own KVM-based host, with an HA level and a fault-tolerant (FT) level. SafeKit runs on your existing Windows or Linux servers, VMs or cloud instances and protects either the application or the VM, with real-time replication and automatic failover in about one minute."}, {"question": "Does fault tolerance protect against software failures?", "answer": "**Not against failures inside the protected system.** A fault-tolerant server or VM runs the operating system and the application as a single image. It masks hardware failures, but a crash or hang of the application or of the guest operating system occurs in that single image. SafeKit detects application failures with checkers and restarts the application, locally or on the other server, in a separate operating system."}, {"question": "What is the recovery time of SafeKit compared with Stratus?", "answer": "On a hardware failure, a fault-tolerant system has a recovery time (RTO) of zero: the application keeps running. SafeKit restarts the application on the other server in about one minute. Both lose no committed data (RPO = 0): SafeKit uses synchronous replication."}, {"question": "Can Stratus or SafeKit run across two sites?", "answer": "**Yes, both, within metro distances.** Stratus documents everRun SplitSite with a mandatory quorum service and a maximum round-trip latency of 10 ms for HA VMs and 2 ms for FT VMs. SafeKit runs its two nodes in two computer rooms or two sites on a low-latency LAN or stretched VLAN. Stratus ftServer and ztC Endurance are single systems located in one place."}, {"question": "Does SafeKit require specific hardware?", "answer": "**No.** SafeKit is software installed on standard physical servers, virtual machines or cloud instances running Windows or Linux, with no shared storage and no dedicated hypervisor."}]
+translation: "translate_md 2026-12-28.8 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
-# مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}
+# مقارنة بين SafeKit و Stratus: مجموعة HA أم خادم متسامح مع الأخطاء؟ {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-مجموعة HA مقابل نظام متحمل للأعطال: قارن التكاليف والاستعادة والحماية من أعطال البرمجيات، واكتشف كيف يعمل SafeKit على خوادم قياسية.
+SafeKit و Stratus ftServer و everRun و ztC: مجموعة عالية التوافر أم تحمل الأخطاء؟ قارن بين RTO، وإخفاقات البرامج، والترقيات، والمواقع، والتكلفة.
 
 </div>
 
-![عنقود عالي التوافر مع التبديل بين خادمين مقارنة بنظام متحمل للأعطال يعمل بالتزامن](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
+![مجموعة عالية التوافر مع تجاوز الفشل بين خادمين مقابل نظام متسامح مع الأخطاء يعمل بالتزامن](/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp)
 
 </div>
 
-![مقارنة مجموعة التوافر العالي SafeKit بنظام متسامح مع الأعطال: إعادة تشغيل التطبيق مقابل تجاوز فشل الأجهزة دون انقطاع](/images/ar/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
+## إجابة سريعة: SafeKit مقابل Stratus {#quick-answer-safekit-vs-stratus}
+
+تبيع **شركة ستراتوس** منصات متسامحة مع الأخطاء (ztC Endurance، وftServer، وztC Edge) وبرامج للتسامح مع الأخطاء (everRun). تحافظ هذه المنتجات على تشغيل الخادم أو الجهاز الافتراضي أثناء أعطال الأجهزة دون **الحاجة إلى إعادة التشغيل (RTO = 0)**.
+
+**SafeKit** هو برنامج عالي التوافر لأنظمة التشغيل Windows و Linux. يقوم بمزامنة البيانات بين خادمين قياسيين **ويعيد تشغيل التطبيق على الخادم الآخر في حوالي دقيقة واحدة**، دون فقدان أي بيانات (RPO = 0).
+
+اختر نظامًا متسامحًا مع الأخطاء عندما لا يكون أي انقطاع مقبولًا على الإطلاق ويكون الخطر الرئيسي هو الأجهزة. اختر SafeKit عندما تحتاج أيضًا إلى حماية ضد **أعطال التطبيقات وأنظمة التشغيل**، **والترقيات من خادم إلى خادم**، **وغرفتي حاسوب أو موقعين**، **والأجهزة القياسية، والأجهزة الافتراضية، أو السحابة**.
+
+{{%  insert-safekit-4-buttons-ar  %}}
+
+## جدول المحتويات {#table-of-contents}
+
+  * [ما الفرق بين التوافر العالي وتحمل الأخطاء؟](#what-is-the-difference-between-high-availability-and-fault-tolerance)
+  * [مجموعة منتجات Stratus المقاومة للأخطاء](#stratus-product-line)
+  * [إيجابيات وسلبيات: SafeKit مقابل Stratus مقابل VMware FT](#pros-and-cons-of-high-availability-and-fault-tolerance)
+  * [متى تختار Stratus ومتى تختار SafeKit](#when-to-choose-stratus-or-safekit)
+  * [الأسئلة الشائعة: SafeKit مقابل Stratus والتسامح مع الأخطاء](#faq-safekit-vs-stratus)
+  * [المصادر](#sources)
+  * [🔍 استكشف SafeKit](#hub)
 
 ## ما الفرق بين التوافر العالي وتحمل الأخطاء؟ {#what-is-the-difference-between-high-availability-and-fault-tolerance}
 
-### نظرة عامة {#overview}
-
-تستكشف هذه المقالة إيجابيات وسلبيات مجموعة التوافر العالي مقابل نظام التسامح مع الأخطاء من خلال النظر في قيود الأجهزة، وإخفاقات البرامج، RTO، ونقطة RPO.
-
-توضح الجداول المقارنة التالية بالتفصيل الفرق بين نظام متسامح مع الأخطاء وبرنامج SafeKit عالي التوافر.
+![مقارنة بين مجموعة SafeKit عالية التوافر ونظام متسامح مع الأخطاء: إعادة تشغيل التطبيق مقابل تجاوز الأعطال غير المنقطع للأجهزة](/images/en/high-availability-cluster-vs-fault-tolerant-system.svg "w:728")
 
 ### ما هي درجة التوافر العالية؟ {#what-is-high-availability}
 
-تعتمد مجموعة التوافر العالي على خادمين. تتم إعادة تشغيل التطبيق الحرج في حالة حدوث أعطال في الأجهزة أو البرامج. هناك نوعان من المجموعات: مجموعات الأجهزة ومجموعات البرامج.
+تستخدم **مجموعة التوافر العالي (HA)** خادمين. وعندما يحدث عطل في الأجهزة أو البرامج، تتم **إعادة تشغيل** التطبيق الحرج على الخادم الآخر. ويُعد الانقطاع القصير هو الوقت اللازم لاكتشاف العطل وإعادة تشغيل التطبيق.
 
-تعتمد مجموعات الأجهزة على الأقراص المشتركة، مما يؤدي إلى وجود تبعيات بين الخوادم واتصالاتها بمصفوفات الأقراص المشتركة.
+هناك نوعان من مجموعات التوافر العالي:
 
-تعتمد مجموعات البرامج مثل SafeKit على النسخ المتماثل للبيانات في الوقت الفعلي وهي مستقلة عن الأجهزة: يمكن نشرها على خوادم فعلية أو افتراضية أو في السحابة.
+  * تعتمد **مجموعات الأجهزة** على الأقراص المشتركة، مما يخلق تبعيات بين الخوادم ومجموعة الأقراص المشتركة.
+  * تعتمد **مجموعات البرامج** مثل SafeKit على **النسخ المتماثل للبيانات في الوقت الفعلي** وهي مستقلة عن الأجهزة: فهي تعمل على الخوادم المادية أو الأجهزة الافتراضية أو في السحابة.
 
 ### ما هي القدرة على تحمل الأخطاء؟ {#what-is-fault-tolerance}
 
-يعتمد النظام المتسامح مع الأخطاء إما على أجهزة متخصصة أو على برنامج فائق متخصص لاكتشاف عطل في الأجهزة والتحويل الفوري إلى مكون أجهزة زائد عن الحاجة دون إعادة تشغيل التطبيق.
+يقوم **نظام التسامح مع الأخطاء (FT)** بنسخ الأجهزة أو الجهاز الظاهري، ويحافظ على مزامنة كلتا النسختين. وعندما يفشل أحد المكونات، تستمر النسخة الاحتياطية **دون إعادة تشغيل** نظام التشغيل أو التطبيق.
 
-تتعامل الأنظمة المتسامحة مع الأخطاء مع أعطال الأجهزة فقط وليس أعطال البرامج، وهو السبب الأكثر شيوعًا لتوقف النظام.
+يتم تطبيق تحمل الأخطاء بثلاث طرق:
 
-## إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء {#pros-and-cons-of-high-availability-and-fault-tolerance}
+  * **أجهزة متسامحة مع الأخطاء**: مكونات احتياطية تُعرض كخادم واحد (Stratus ztC Endurance، Stratus ftServer).
+  * **برنامج التسامح مع الأخطاء على خادمين**: تحافظ طبقة المحاكاة الافتراضية المخصصة على مزامنة الجهاز الافتراضي عبر جهازي حاسوب ماديين (مستوى Stratus everRun FT).
+  * **ميزة برنامج التشغيل المجرد**: تتبع نسخة ثانوية من الجهاز الظاهري الجهاز الظاهري الأساسي على مضيف آخر (ميزة تحمل الأخطاء VMware vSphere).
 
-عند حماية التطبيقات الهامة من الأعطال، يوجد منهجان رئيسيان: **تجميع البرامج** **والأنظمة المتسامحة مع الأخطاء**. يقدم كل نهج مقايضات مختلفة من حيث التكلفة والمرونة ووقت الاسترداد ومتطلبات الأجهزة. يساعد فهم هذه الاختلافات في اختيار الحل المناسب لاحتياجاتك الخاصة.
+في جميع الحالات الثلاث، يعمل نظام التشغيل والتطبيق **كصورة واحدة**. تخفي ميزة تحمل الأخطاء أعطال الأجهزة، ولكن حدوث عطل أو توقف للتطبيق أو لنظام التشغيل الضيف يحدث في تلك الصورة الواحدة ولا يتم إخفاؤه.
 
-**مقارنة بين أنظمة تجميع البرمجيات والأنظمة المتسامحة مع الأخطاء**
+## مجموعة منتجات Stratus المقاومة للأخطاء {#stratus-product-line}
 
-المعايير | مجموعة برمجيات عالية التوافر | نظام متسامح مع الأخطاء  
+تُباع منتجات Stratus الآن بواسطة Penguin Solutions. التشكيلة الحالية، كما وصفها البائع:
+
+المنتج | النوع | الخصائص الرئيسية (وثائق البائع)  
 ---|---|---  
-المنتج | [SafeKit على Windows و Linux](</ar/>) | منتجات متسامحة مع الأخطاء  
-الأجهزة / برنامج التشغيل الافتراضي | لا يوجد خادم مخصص، ولا برنامج تشغيل افتراضي مخصص. يعمل مع برنامج التشغيل الافتراضي القياسي والمجاني لنظام التشغيل Windows، Hyper-V، المضمن في نواة Windows للخوادم وأجهزة الكمبيوتر. يعمل مع برنامج التشغيل الافتراضي القياسي والمجاني KVM (آلة افتراضية قائمة على النواة) المدمج في نواة Linux الرئيسية. [يمكن لكل خادم أن يكون خادم تجاوز الفشل للآخر لتطبيقات متعددة](</ar/architectures/active-active-cluster-real-time-replication/>). | جهاز مخصص أو برنامج محاكاة افتراضية مخصص. يُخصص الخادم الثانوي لتنفيذ نفس التطبيق المتزامن على مستوى التعليمات.  
-فشل البرنامج | مدعوم: تتم إعادة تشغيل التطبيق على الخادم الآخر، في بيئة نظام تشغيل أخرى. | غير مدعوم: يحدث استثناء البرنامج نفسه على كلا الخادمين في نفس الوقت، وعلى نفس نظام التشغيل.  
-ترقية/إصلاح سلس للتطبيق ونظام التشغيل | نعم - يمكن إجراء ترقية/إصلاح سلس للتطبيق ونظام التشغيل على الخادم تلو الآخر. يمكن أن تتعايش الإصدارات N و N+1. | لا، نفس التطبيق وصورة نظام التشغيل على كلا الخادمين.  
-RTO/RPO | مع SafeKit، يبلغ وقت الاسترداد حوالي دقيقة واحدة: وهو الوقت اللازم لاكتشاف العطل وإعادة تشغيل التطبيق. انظر [RTO](</ar/best-practises/what-is-rpo-and-rto-with-examples/>). مع SafeKit، لا يوجد فقدان للبيانات لأن النسخ المتماثل متزامن. انظر [RPO](</ar/best-practises/what-is-rpo-and-rto-with-examples/>). | وقت الاسترداد (RTO) لنظام متسامح مع الأخطاء هو صفر. لا تتم إعادة تشغيل التطبيق في حالة الفشل ويستمر تنفيذه على الخادم الثانوي. كما أن فقدان البيانات (RPO) هو صفر أيضًا.  
-المرونة | يمكن تشغيله على أي نوع من الخوادم التي تعمل بنظامي التشغيل Windows و Linux القياسيين | يعتمد على أجهزة معينة أو على برامج محاكاة افتراضية معينة  
-مناسب لـ | [مطوري البرمجيات الذين يرغبون في إضافة خيار بسيط لضمان التوافر العالي لتطبيقاتهم](</ar/use-cases/application-clustering-software/>) | بيئة يكون فيها فشل الأجهزة هو الشاغل الرئيسي  
+**ستراتوس ztC Endurance** | أجهزة متسامحة مع الأخطاء | أربعة أزواج من الوحدات النمطية المتكررة والقابلة للتبديل السريع (الحوسبة، والتخزين، والإدخال/الإخراج، والطاقة) تعمل كنظام واحد. يدعم أنظمة تشغيل Windows Server (مع Hyper-V اختياري)، و Red Hat Enterprise Linux، Oracle Linux، و VMware vSphere. يُعلن عن توفر بنسبة 99.99999%، رهناً بقطع الغيار المعتمدة، وعقد دعم نشط، والتحديثات الموصى بها.  
+**خادم Stratus ftServer** | أجهزة متسامحة مع الأخطاء | تحمل الأخطاء على مستوى الأجهزة دون نقطة فشل واحدة، مع توفر بنسبة تزيد عن 99.999%.  
+**ستراتوس إيفر رن** | برنامج على خادمين قياسيين | يحمي الأجهزة الافتراضية على مضيف يعتمد على KVM مثبت على جهازي كمبيوتر ماديين. مستويان لكل جهاز افتراضي: **التوافر العالي** (تتطلب بعض الأخطاء إعادة تشغيل تلقائية للجهاز الافتراضي، للتطبيقات التي تتحمل انقطاعات لبضع دقائق) **والتسامح مع الأخطاء** (لا يوجد وقت تعطل في حالة حدوث خطأ في الأجهزة). خيار SplitSite لموقعين.  
+**Stratus ztC Edge** | منصة الحافة | منصة حوسبة حافة متينة مزودة بمحاكاة افتراضية مدمجة وحماية آلية لمواقع تكنولوجيا التشغيل.  
   
-**باختصار**، توفر خاصية التوافر العالي للبرمجيات مع SafeKit حلاً فعالاً من حيث التكلفة ومرنًا يعمل على أجهزة قياسية ويدعم الترقيات المتواصلة، مع وقت تعطل شبه معدوم (RTO ~ دقيقة واحدة) وعدم فقدان البيانات. توفر الأنظمة المتسامحة مع الأخطاء تحويلًا فوريًا (RTO = 0) ولكنها تتطلب أجهزة مخصصة وتفتقر إلى المرونة لتحديثات البرامج المستقلة.
+المنتج الأقرب إلى SafeKit هو **everRun**: كلاهما يستخدم خادمين قياسيين. يكمن الاختلاف في مستوى الحماية: يحمي everRun **الأجهزة الافتراضية** على مضيف المحاكاة الافتراضية الخاص به، بينما يحمي SafeKit **تطبيقًا أو جهازًا افتراضيًا** على خوادم Windows أو Linux الموجودة لديك، أو الأجهزة الافتراضية أو مثيلات السحابة.
+
+## إيجابيات وسلبيات: SafeKit مقابل Stratus مقابل VMware FT {#pros-and-cons-of-high-availability-and-fault-tolerance}
+
+**مقارنة بين SafeKit ومنتجات Stratus المتسامحة مع الأخطاء و VMware vSphere Fault Tolerance**
+
+المعايير | SafeKit (برنامج تجميع عالي التوافر) | خوادم Stratus ztC Endurance / ftServer | ستراتوس إيفر رن | VMware vSphere FT  
+---|---|---|---|---  
+الأجهزة | أي خادم مادي قياسي أو جهاز افتراضي أو نسخة سحابية | أجهزة ستراتوس المتسامحة مع الأخطاء | خادمان قياسيان من طراز x86 مع مضيف everRun | مضيفو ESXi مزودون بوحدات معالجة مركزية متوافقة مع vMotion وشبكة تسجيل بسرعة 10 جيجابت  
+أنظمة التشغيل | Windows و Linux | Windows Server، ريد هات إنتربرايز لينكس، Oracle Linux، VMware في سفير | الأجهزة الافتراضية الضيفة على المضيف المستند إلى KVM من everRun | الأجهزة الافتراضية الضيفة على vSphere  
+ما هو المحمي؟ | التطبيق (أو جهاز افتراضي كامل باستخدام Hyper-V أو KVM) | الخادم بأكمله | أجهزة افتراضية كاملة | أجهزة افتراضية كاملة  
+عطل في الأجهزة | تمت إعادة تشغيل التطبيق على الخادم الآخر | لا يوجد انقطاع | مستوى التسامح مع الأخطاء (FT): لا يوجد انقطاع. مستوى التوافر العالي (HA): بعض الأخطاء تتطلب إعادة تشغيل الجهاز الافتراضي | لا يوجد انقطاع  
+فشل التطبيق أو نظام التشغيل | تم اكتشافه بواسطة أداة الفحص؛ أعيد تشغيل التطبيق محليًا أو على الخادم الآخر، في نظام تشغيل منفصل | غير مقنّع: صورة نظام تشغيل وتطبيق واحدة | غير مقنع على مستوى FT: صورة VM واحدة | غير مقنّع: صورة جهاز افتراضي واحدة  
+وقت الاستعادة (RTO) | حوالي دقيقة واحدة | 0 عند فشل الجهاز | 0 (FT) أو إعادة تشغيل الجهاز الظاهري (HA) | 0 عند فشل المضيف  
+فقدان البيانات (RPO البيانات) | 0 (النسخ المتماثل المتزامن) | 0 | 0 | 0  
+تحديثات نظام التشغيل والتطبيقات | يمكن أن يتعايش الإصداران N و N+1 على الخادم نفسه | صورة واحدة: تحديث يتطلب إعادة تشغيل يقطع التطبيق | صورة جهاز افتراضي واحد | صورة جهاز افتراضي واحد  
+غرفتان أو موقعان | نعم، على LAN ذات زمن انتقال منخفض أو شبكة VLAN موسعة | لا: نظام واحد في مكان واحد | نعم مع SplitSite: النصاب مطلوب، زمن انتقال ذهابًا وإيابًا ≤10 مللي ثانية (أجهزة افتراضية HA)، زمن انتقال ذهابًا وإيابًا ≤2 مللي ثانية (أجهزة افتراضية FT) | خيار تحمل أخطاء مجموعة Metro في vSphere 8 (راجع وثائق البائع)  
+حدود الحجم | بضعة تيرابايت وأقل من مليون ملف مكرر لكل وحدة mirror ؛ ما يصل إلى 32 وحدة mirror لكل مجموعة | نموذج لكل منصة | لكل نظام everRun | ما يصل إلى 2 من وحدات المعالجة المركزية الافتراضية لكل جهاز افتراضي يعمل بتقنية التسامح مع الأخطاء (vSphere Standard/Enterprise)، وما يصل إلى 8 (Enterprise Plus, VVF)  
+نموذج التكلفة | ترخيص برنامج دائم لكل خادم، على الخوادم التي لديك بالفعل | جهاز مخصص وعقد دعم | ترخيص ودعم البرمجيات على خادمين | مُضمَّن في إصدارات vSphere؛ يتطلب ترخيص vSphere  
+  
+**باختصار**، توفر الأنظمة المتسامحة مع الأخطاء **انقطاعًا صفريًا في حالات فشل الأجهزة**. يوفر SafeKit **إعادة تشغيل في دقيقة واحدة،** ولكنه يغطي أيضًا **حالات فشل البرامج**، **والترقيات المتنقلة**، **وموقعين**، على **خوادم قياسية** **بدون تخزين مشترك**.
+
+## متى تختار Stratus ومتى تختار SafeKit {#when-to-choose-stratus-or-safekit}
+
+### متى يكون النظام المتسامح مع الأخطاء هو الخيار الأفضل؟ {#when-to-choose-fault-tolerance}
+
+  * **لا يُقبل أي انقطاع**، ولو لدقيقة واحدة: على سبيل المثال، عملية تفقد حالتها أو اتصالاتها عند إعادة تشغيلها.
+  * **لا يمكن إعادة تشغيل التطبيق بشكل سليم** أو لا يمكن برمجته لإعادة التشغيل التلقائي.
+  * أنت تريد **صندوقًا واحدًا** في موقع بعيد أو صناعي، مع أجزاء قابلة للتبديل السريع يتم صيانتها بواسطة موظفين محليين.
+  * **يُعدّ عطل الأجهزة** هو الخطر الرئيسي، أما البرمجيات فهي مستقرة.
+
+### متى يكون SafeKit هو الخيار الأفضل؟ {#when-to-choose-safekit}
+
+  * **تُعاد إعادة تشغيل التطبيق في غضون ثوانٍ أو دقائق قليلة،** ويُعد RTO الذي يبلغ حوالي دقيقة واحدة مقبولًا.
+  * أنت بحاجة إلى حماية ضد **أعطال التطبيقات وأنظمة التشغيل**، وهي الأسباب الأكثر شيوعًا للتوقف عن العمل.
+  * تريد **تحديث الخوادم وترقيتها خادمًا تلو الآخر**، دون أي توقف مخطط له للنظام بأكمله.
+  * يجب أن تكون العقدتان في **غرفتي حاسوب أو موقعين**.
+  * يمكنك استخدام **الخوادم القياسية، أو الأجهزة الافتراضية، أو مثيلات السحابة**، أو أنظمة التشغيل Windows أو Linux، دون الحاجة إلى أجهزة مخصصة أو برنامج إشراف مخصص.
+  * أنت **بائع برمجيات** وترغب في إضافة [خيار بسيط لضمان التوافر العالي لتطبيقك](</ar/use-cases/application-clustering-software/>).
+
+لمزيد من المعلومات حول أهداف الاسترداد، راجع [RPO و RTO](</ar/best-practises/what-is-rpo-and-rto-with-examples/>)، وتوافرية [HA على مستوى الأجهزة الافتراضية HA على مستوى التطبيق](</ar/best-practises/vm-ha-vs-application-ha/>) [توافرية عالية للتطبيق، وتوافرية عالية للحافة](</ar/use-cases/edge-high-availability-without-a-data-center-safekit-for-ot-distributed-sites/>).
+
+## الأسئلة الشائعة: SafeKit مقابل Stratus والتسامح مع الأخطاء {#faq-safekit-vs-stratus}
+
+### هل SafeKit بديل لـ Stratus everRun؟ {#is-safekit-an-alternative-to-stratus-everrun}
+
+**نعم، للتطبيقات التي يمكن إعادة تشغيلها.** يعمل كلاهما على خادمين قياسيين. تحمي everRun أجهزة افتراضية كاملة على مضيفها الخاص القائم على KVM، بمستوى توافر عالٍ (HA) ومستوى تحمل الأخطاء (FT). يعمل SafeKit على خوادم Windows أو Linux الحالية لديك، أو الأجهزة الافتراضية أو مثيلات السحابة ويحمي إما التطبيق أو الجهاز الافتراضي، مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل التلقائي في حوالي دقيقة واحدة.
+
+### هل تحمي خاصية تحمل الأخطاء من أعطال البرامج؟ {#does-fault-tolerance-protect-against-software-failures}
+
+**لا يقاوم الأعطال داخل النظام المحمي.** يقوم الخادم أو الجهاز الظاهري المتسامح مع الأخطاء بتشغيل نظام التشغيل والتطبيق كصورة واحدة. إنه يخفي أعطال الأجهزة، ولكن يحدث تعطل أو توقف للتطبيق أو لنظام التشغيل الضيف في تلك الصورة الواحدة. يكتشف SafeKit أعطال التطبيق باستخدام أدوات الفحص ويعيد تشغيل التطبيق، محليًا أو على الخادم الآخر، في نظام تشغيل منفصل.
+
+### ما هو وقت التعافي في SafeKit مقارنةً بـ Stratus؟ {#recovery-time-safekit-vs-stratus}
+
+في حالة حدوث عطل في الأجهزة، يكون زمن استعادة النظام المتسامح مع الأخطاء (RTO) صفرًا: يستمر التطبيق في العمل. يعيد SafeKit تشغيل التطبيق على الخادم الآخر في حوالي دقيقة واحدة. لا يفقد أي من الخادمين البيانات المؤكدة (RPO = 0): يستخدم SafeKit النسخ المتماثل المتزامن.
+
+### هل يمكن تشغيل Stratus أو SafeKit عبر موقعين؟ {#two-sites-stratus-safekit}
+
+**نعم، كلاهما، ضمن مسافات المترو.** توثق Stratus نظام everRun SplitSite بخدمة نصاب إلزامي وبحد أقصى لوقت استجابة ذهابًا وإيابًا يبلغ 10 مللي ثانية للأجهزة الافتراضية عالية التوفر (HA VMs) و 2 مللي ثانية للأجهزة الافتراضية التي تتحمل الأخطاء (FT VMs). يقوم SafeKit بتشغيل عقدتيه في غرفتي كمبيوتر أو موقعين على LAN منخفضة الكمون أو شبكة VLAN ممتدة. أما Stratus ftServer و ztC Endurance فهما نظامان منفصلان يقعان في مكان واحد.
+
+### هل يتطلب SafeKit أجهزة معينة؟ {#does-safekit-require-specific-hardware}
+
+**لا.** SafeKit هو برنامج يتم تثبيته على خوادم مادية قياسية أو أجهزة افتراضية أو مثيلات سحابية تعمل بنظامي التشغيل Windows أو Linux، بدون تخزين مشترك أو برنامج إشراف مخصص.
+
+## المصادر {#sources}
+
+المعلومات المتعلقة بمنتجات الجهات الخارجية مأخوذة من الوثائق العامة لمورديها، وتم التحقق منها بتاريخ 28 ديسمبر 2026:
+
+  * حلول البطريق: [منصات حوسبة متسامحة مع الأخطاء (ستراتوس)](https://www.penguinsolutions.com/en-us/solutions/fault-tolerant-computing-platforms)
+  * حلول البطريق: [Stratus ztC Endurance](https://www.penguinsolutions.com/en-us/products/stratus-ztc-endurance)
+  * وثائق Stratus everRun: [أوضاع التشغيل](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/N_ModesOfOp.htm)، [تشغيل التوافر العالي](https://everrundoc.stratus.com/7.4.1.0/en-us/Content/Help/P01_Users/C01_EES/S02_ModesOfOp/O_HA_Ops.htm)، [إنشاء تكوين SplitSite](https://everrundoc.stratus.com/7.9.4.1/en-us/Content/Help/P02_Support/C03_SysRef/S05_ALSRConfig/N_ALSR.htm)
+  * برودكوم: [متطلبات وحدود وترخيص vSphere Fault Tolerance](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-availability/providing-fault-tolerance-for-virtual-machines/fault-tolerance-requirements-limits-and-licensing.html)
+
+Stratus وftServer وeverRun وSplitSite وztC هي علامات تجارية لشركة Penguin Solutions. VMware وvSphere هما علامتان تجاريتان لشركة Broadcom. جميع العلامات التجارية الأخرى هي ملك لأصحابها.
 
 
 {{%  insert-safekit-hub-ar  %}}
