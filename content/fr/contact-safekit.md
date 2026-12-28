@@ -5,6 +5,7 @@ description: "Contactez l’équipe Eviden au sujet du logiciel de haute disponi
 lang: "fr"
 category: "home"
 noindex: true
+draft: true
 sitemap:
   disable: true
 image: "/images/en/safekit-icon-512x512-1.png"

@@ -5,6 +5,7 @@ description: "Contact the Eviden team about SafeKit high availability software: 
 lang: "en"
 category: "home"
 noindex: true
+draft: true
 sitemap:
   disable: true
 image: "/images/en/safekit-icon-512x512-1.png"
