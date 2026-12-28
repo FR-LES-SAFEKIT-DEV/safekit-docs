@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "كيف يدمج بائع البرامج SafeKit كخيار للتوفر العالي OEM، مع مثال على Milestone XProtect وسيناريوهات تجاوز الفشل."
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
+trainingui:
+  duration: "المدة"
+  language: "اللغة"
+  subtitles: "الترجمة"
+  video_language: "الإنجليزية"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "كيف يدمج بائع البرامج SafeKit كخيار للتوفر العالي OEM، مع مثال على Milestone XProtect وسيناريوهات تجاوز الفشل."
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 44 expressions"
 ---
 
 # التوافر العالي OEM: قم بتضمين SafeKit في برامجك {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LL
 
 ## فيديو SafeKit: تكامل التوافر العالي OEM (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit لدمج الشركات المصنعة OEM](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [مثال على إعداد OEM: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "Hoe een softwareleverancier SafeKit integreert als een OEM-optie voor hoge beschikbaarheid, met een voorbeeld van Milestone XProtect en failover-scenario's."
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
+trainingui:
+  duration: "Duur"
+  language: "Taal"
+  subtitles: "Ondertitels"
+  video_language: "Engels"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "Hoe een softwareleverancier SafeKit integreert als een OEM-optie voor hoge beschikbaarheid, met een voorbeeld van Milestone XProtect en failover-scenario's."
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 53 expressions"
 ---
 
 # OEM hoge beschikbaarheid: integreer SafeKit in uw software {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ U kunt ook beide modules combineren.
 
 ## SafeKit-video: OEM-integratie voor hoge beschikbaarheid (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit voor OEM-integratie](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [Voorbeeld van OEM-installatie: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

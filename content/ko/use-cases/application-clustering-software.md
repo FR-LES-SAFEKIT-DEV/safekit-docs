@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "소프트웨어 공급업체가 OEM 고가용성 옵션으로 SafeKit 통합하는 방법(Milestone XProtect 예시 및 장애 조치 시나리오 포함)."
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+trainingui:
+  duration: "재생 시간"
+  language: "언어"
+  subtitles: "자막"
+  video_language: "영어"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "소프트웨어 공급업체가 OEM 고가용성 옵션으로 SafeKit 통합하는 방법(Milestone XProtect 예시 및 장애 조치 시나리오 포함)."
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # OEM 고가용성: 소프트웨어에 SafeKit 내장하세요 {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ SafeKit 소프트웨어는 애플리케이션 클러스터링을 위한 두 가�
 
 ## SafeKit 동영상: OEM 고가용성 통합 (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [OEM 통합을 위한 SafeKit](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [OEM 설정 예시: Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

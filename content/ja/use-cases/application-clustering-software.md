@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "ソフトウェアベンダーが SafeKit を OEM 高可用性オプションとして統合する方法。Milestone XProtect 例とフェイルオーバーシナリオを交えて解説します。"
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+trainingui:
+  duration: "再生時間"
+  language: "言語"
+  subtitles: "字幕"
+  video_language: "英語"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "ソフトウェアベンダーが SafeKit を OEM 高可用性オプションとして統合する方法。Milestone XProtect 例とフェイルオーバーシナリオを交えて解説します。"
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # OEM 高可用性：SafeKit ソフトウェアに組み込む {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ SafeKit ソフトウェアには、アプリケーションクラスタリング
 
 ## SafeKit ビデオ：OEM 高可用性統合 (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [OEM 統合用 SafeKit](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [OEM セットアップ例：Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

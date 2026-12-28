@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "软件供应商如何将 SafeKit 作为 OEM 高可用性选项进行集成，并以 Milestone XProtect 为例，介绍故障转移场景。"
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
+trainingui:
+  duration: "时长"
+  language: "语言"
+  subtitles: "字幕"
+  video_language: "英语"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "软件供应商如何将 SafeKit 作为 OEM 高可用性选项进行集成，并以 Milestone XProtect 为例，介绍故障转移场景。"
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 54 expressions"
 ---
 
 # OEM 高可用性：将 SafeKit 嵌入您的软件中 {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ SafeKit 软件为应用程序集群提供了两个通用模块：mirror 模块�
 
 ## SafeKit 视频：OEM 高可用性集成 (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit OEM 集成](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [OEM 设置示例：Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

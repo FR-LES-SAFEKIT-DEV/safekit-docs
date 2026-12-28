@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "Article"
-video:
-  id: "dxiPG5ILC-0"
-  name: "SafeKit OEM: embed high availability in your software catalog"
-  description: "Comment un éditeur de logiciels intègre SafeKit en tant qu’option de haute disponibilité OEM, avec un exemple Milestone XProtect et des scénarios de basculement."
-  duration: "PT4M22S"
-  uploadDate: "2026-02-26T00:00:00+01:00"
-translation: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | Translation LLM | 60 expressions"
+trainingui:
+  duration: "Durée"
+  language: "Langue"
+  subtitles: "Sous-titres"
+  video_language: "Anglais"
+  part_of: ""
+videos:
+  - id: "dxiPG5ILC-0"
+    name: "SafeKit OEM: embed high availability in your software catalog"
+    description: "Comment un éditeur de logiciels intègre SafeKit en tant qu’option de haute disponibilité OEM, avec un exemple Milestone XProtect et des scénarios de basculement."
+    uploadDate: "2026-02-26T00:00:00+01:00"
+    duration: 262
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "SafeKit for OEM Integration"
+        start: 0
+      - name: "OEM Setup Example: Milestone XProtect"
+        start: 9
+      - name: "Failover Scenarios Explained"
+        start: 138
+      - name: "Wrap-Up: Add OEM HA to Your Catalog"
+        start: 247
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 60 expressions"
 ---
 
 # Haute disponibilité OEM : intégrez SafeKit à votre logiciel {#oem-high-availability-embed-safekit-in-your-software}
@@ -67,7 +84,7 @@ Vous pouvez également combiner les deux modules.
 
 ## Vidéo SafeKit : Intégration OEM de la haute disponibilité (4:22) {#safekit-video-oem-high-availability-integration}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit pour l’intégration OEM](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=0s>) (0:09)
   2. 🎬 [Exemple de configuration OEM : Milestone XProtect](<https://www.youtube.com/watch?v=dxiPG5ILC-0&t=9s>) (2:18)

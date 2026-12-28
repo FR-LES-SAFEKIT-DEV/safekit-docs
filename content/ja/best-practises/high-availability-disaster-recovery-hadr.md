@@ -16,13 +16,30 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-video:
-  id: "g5zcTjiY7T4"
-  name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
-  description: "SafeKit を使用して、高可用性とディザスタリカバリを単一の HADR 戦略に統合します。同期ミラーリング、フェイルオーバー、低速 WAN 設計に対応しています。"
-  duration: "PT7M40S"
-  uploadDate: "2026-03-04T00:00:00+01:00"
-translation: "translate_md 2026-12-28.6 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
+trainingui:
+  duration: "再生時間"
+  language: "言語"
+  subtitles: "字幕"
+  video_language: "英語"
+  part_of: ""
+videos:
+  - id: "g5zcTjiY7T4"
+    name: "SafeKit: How to implement High Availability and Disaster Recovery (HADR)"
+    description: "SafeKit を使用して、高可用性とディザスタリカバリを単一の HADR 戦略に統合します。同期ミラーリング、フェイルオーバー、低速 WAN 設計に対応しています。"
+    uploadDate: "2026-03-04T00:00:00+01:00"
+    duration: 460
+    language: "en"
+    thumbnail: "maxresdefault"
+    chapters:
+      - name: "Introduction to SafeKit HADR over Stretched VLANs"
+        start: 0
+      - name: "How Synchronous Mirroring & Double-Acknowledgment Works"
+        start: 65
+      - name: "Failover Mechanics: Gratuitous ARP (GARP) & Virtual IP"
+        start: 166
+      - name: "Designing for Slow WAN: HA vs. Backup Strategies"
+        start: 296
+translation: "translate_md 2026-12-28.7 | glossary 2026-12-28.1 | Translation LLM | 52 expressions"
 ---
 
 # SafeKit による高可用性とディザスタリカバリ {#high-availability-and-disaster-recovery-with-safekit}
@@ -163,7 +180,7 @@ SafeKit を使用して、**高可用性 (HA)** と**ディザスタリカバリ
 
 ### SafeKit ビデオ：SafeKit で高可用性とディザスタリカバリ（HADR）を実装する方法 (7:40) {#safekit-video-how-to-implement-high-availability-and-disaster-recovery-hadr-with-safekit-740}
 
-{{< page-video >}}
+{{< safekit-video >}}
 
   1. 🎬 [SafeKit HADR over ストレッチ VLAN の紹介](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=0s>) (1:06)
   2. 🎬 [同期ミラーリングとダブル承認の仕組み](<https://www.youtube.com/watch?v=g5zcTjiY7T4&t=65s>) (1:41)
