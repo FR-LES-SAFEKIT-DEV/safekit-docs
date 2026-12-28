@@ -1,13 +1,13 @@
 ---
 title: "30 秒でわかる SafeKit：Windows と Linux 向け高可用性"
 canonical: "https://safekit.eviden.com/ja/use-cases/high-availability-software-ha-cluster-windows-linux/"
-  description: "サムは重要なアプリケーションを担当しています。突然、重要なアプリケーションが利用できなくなりました！SafeKit はインスタントフェイルオーバーにより、アプリケーションは 24 時間年中無休で利用可能です。"
+description: "Windows および Linux 向け高可用性ソフトウェア：SafeKit、リアルタイムレプリケーション、フェイルオーバー、ロードバランシングを提供します。SAN 不要です。"
 category: "use-cases"
 lang: "ja"
 topics: "SafeKit の 30 秒エレベーターピッチ, SafeKit が重要なアプリケーションを稼働し続ける仕組み"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "すべての画面に赤い警告が表示されたサーバー障害：高可用性がなければ重要なアプリケーションを利用できない"
 primary_image: true

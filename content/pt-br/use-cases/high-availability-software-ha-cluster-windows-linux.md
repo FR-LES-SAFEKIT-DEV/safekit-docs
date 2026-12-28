@@ -1,13 +1,13 @@
 ---
 title: "SafeKit em 30 segundos: alta disponibilidade para Windows e Linux"
 canonical: "https://safekit.eviden.com/pt-br/use-cases/high-availability-software-ha-cluster-windows-linux/"
-  description: "Sam é responsável por aplicações críticas. De repente, as aplicações críticas não estão mais disponíveis! Com failover instantâneo, SafeKit mantém as aplicações disponíveis 24 horas por dia, 7 dias por semana."
+description: "Software de alta disponibilidade para Windows e Linux: SafeKit oferece replicação em tempo real, failover e balanceamento de carga, sem necessidade de SAN."
 category: "use-cases"
 lang: "pt-br"
 topics: "Apresentação rápida de 30 segundos do SafeKit, Como o SafeKit mantém as aplicações críticas disponíveis"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 50 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "Falha de servidor com alertas vermelhos em todas as telas: sem alta disponibilidade, as aplicações críticas deixam de estar disponíveis"
 primary_image: true

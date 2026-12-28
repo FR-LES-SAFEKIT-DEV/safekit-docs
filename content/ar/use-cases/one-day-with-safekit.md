@@ -1,7 +1,7 @@
 ---
 title: "يوم مع SafeKit | أنظمة حيوية متاحة دائمًا"
 canonical: "https://safekit.eviden.com/ar/use-cases/one-day-with-safekit/"
-    description: "من الإقلاع إلى الباب الأمامي: يوم عادي، مدعوم بأنظمة حيوية لا تتوقف أبدًا. SafeKit من Eviden هو برنامج شامل عالي التوافر وموازنة الأحمال لأنظمة Windows و Linux: النسخ المتماثل في الوقت الفعلي، وتجاوز الفشل التلقائي، وموازنة حمل الشبكة، بدون تخزين مشترك (SAN) وبدون أجهزة متخصصة."
+description: "من الإقلاع إلى الباب الأمامي: يوم عادي مدعوم بأنظمة حيوية لا تتوقف أبدًا، بفضل التوافر العالي SafeKit."
 category: "use-cases"
 lang: "ar"
 topics: "يوم مع SafeKit"
@@ -22,7 +22,7 @@ videos:
     description: "من الإقلاع إلى باب المنزل: يوم عادي تدعمه أنظمة حيوية لا تتوقف. يجمع SafeKit من Eviden بين التوفر العالي وموازنة الأحمال لنظامَي Windows وLinux، مع النسخ المتماثل في الوقت الحقيقي والتحويل التلقائي عند الفشل وموازنة أحمال الشبكة، دون تخزين مشترك (SAN) أو أجهزة متخصصة."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # يوم مع SafeKit | أنظمة حيوية متاحة دائمًا {#one-day-with-safekit-critical-systems-always-available}

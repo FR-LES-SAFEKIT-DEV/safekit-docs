@@ -1,7 +1,7 @@
 ---
 title: "Een dag met SafeKit | Kritieke systemen altijd beschikbaar"
 canonical: "https://safekit.eviden.com/nl/use-cases/one-day-with-safekit/"
-    description: "Van opstijgen tot de voordeur: een gewone dag, mogelijk gemaakt door kritieke systemen die nooit stoppen. SafeKit van Eviden is de alles-in-één software voor hoge beschikbaarheid en taakverdeling voor Windows en Linux: realtime replicatie, automatische failover en netwerklastverdeling, zonder gedeelde opslag (SAN) en zonder gespecialiseerde hardware."
+description: "Van het opstijgen tot aan de voordeur: een doodgewone dag, mogelijk gemaakt door bedrijfskritische systemen die nooit uitvallen, dankzij de hoge beschikbaarheid SafeKit."
 category: "use-cases"
 lang: "nl"
 topics: "Een dag met SafeKit"
@@ -22,7 +22,7 @@ videos:
     description: "Van het opstijgen tot aan de voordeur: een gewone dag, mogelijk gemaakt door kritieke systemen die nooit stoppen. SafeKit van Eviden combineert hoge beschikbaarheid en load balancing voor Windows en Linux: realtime replicatie, automatische failover en netwerkloadbalancing, zonder gedeelde opslag (SAN) of gespecialiseerde hardware."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # Een dag met SafeKit | Kritieke systemen altijd beschikbaar {#one-day-with-safekit-critical-systems-always-available}

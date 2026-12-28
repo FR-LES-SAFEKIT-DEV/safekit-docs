@@ -1,7 +1,7 @@
 ---
 title: "تحليل SafeKit مقارنةً بالمنافسين: مجموعات VM وmirror وfarm"
 canonical: "https://safekit.eviden.com/ar/training/safekit-competitive-analysis/"
-    description: "المزايا الفريدة لبرنامج SafeKit عالي التوافر مقارنةً بالبرامج المنافسة: مجموعات الأجهزة الافتراضية، مجموعات mirror، مجموعات farm."
+description: "مزايا برنامج SafeKit عالي التوافر مقارنةً بالبرامج المنافسة: مجموعات الأجهزة الافتراضية، مجموعات mirror، مجموعات farm."
 category: "training"
 lang: "ar"
 topics: "شاهد الفيديو, نظرة عامة, ما الذي ستتعلمه, فصول الفيديو, تنزيل المواد, صفحات ذات صلة"
@@ -33,7 +33,7 @@ videos:
         start: 330
       - name: "مجموعة farm"
         start: 694
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # تحليل SafeKit مقارنةً بالمنافسين: مجموعات VM وmirror وfarm {#safekit-competitive-analysis}

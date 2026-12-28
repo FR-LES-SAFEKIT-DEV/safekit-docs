@@ -1,13 +1,13 @@
 ---
 title: "SafeKit in 30 seconden: hoge beschikbaarheid voor Windows en Linux"
 canonical: "https://safekit.eviden.com/nl/use-cases/high-availability-software-ha-cluster-windows-linux/"
-  description: "Sam is verantwoordelijk voor bedrijfskritieke applicaties. Plotseling zijn de bedrijfskritieke applicaties niet meer beschikbaar! Met instant failover zorgt SafeKit ervoor dat de applicaties 24/7 beschikbaar blijven."
+description: "High-availability software voor Windows en Linux: SafeKit biedt real-time replicatie, failover en load balancing, zonder SAN."
 category: "use-cases"
 lang: "nl"
 topics: "Elevatorpitch van 30 seconden voor SafeKit, Zo houdt SafeKit kritieke applicaties beschikbaar"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 49 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "Serverstoring met rode waarschuwingen op alle schermen: zonder hoge beschikbaarheid zijn kritieke applicaties niet meer beschikbaar"
 primary_image: true

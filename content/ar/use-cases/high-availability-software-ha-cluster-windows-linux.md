@@ -1,13 +1,13 @@
 ---
 title: "SafeKit في 30 ثانية: التوافر العالي لنظامي Windows وLinux"
 canonical: "https://safekit.eviden.com/ar/use-cases/high-availability-software-ha-cluster-windows-linux/"
-  description: "سام مسؤول عن التطبيقات الهامة. فجأة، لم تعد التطبيقات الهامة متاحة! بفضل ميزة تجاوز الفشل الفوري، يحافظ SafeKit على توفر التطبيقات على مدار الساعة طوال أيام الأسبوع."
+description: "برنامج عالي التوافر لأنظمة Windows و Linux: يوفر SafeKit النسخ المتماثل في الوقت الفعلي، وتجاوز الأعطال، وموازنة التحميل، بدون الحاجة إلى SAN."
 category: "use-cases"
 lang: "ar"
 topics: "عرض تقديمي موجز لـ SafeKit في 30 ثانية, كيف يحافظ SafeKit على توافر التطبيقات الحرجة"
 hashpart: "30-seconds-elevator-pitch-for-safekit, how-safekit-keeps-critical-applications-available"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.7 | Translation LLM | 43 expressions"
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/critical-applications-unavailable.jpg"
 image_alt: "تعطّل خادم مع تنبيهات حمراء على جميع الشاشات: من دون التوافر العالي، تصبح التطبيقات الحرجة غير متاحة"
 primary_image: true

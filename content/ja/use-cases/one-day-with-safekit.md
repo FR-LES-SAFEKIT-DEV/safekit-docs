@@ -1,7 +1,7 @@
 ---
 title: "SafeKit と過ごす一日 | 重要システムをいつでも利用可能に"
 canonical: "https://safekit.eviden.com/ja/use-cases/one-day-with-safekit/"
-    description: "離陸から玄関先まで：止まることのない重要システムに支えられた、ある平凡な一日。Eviden の SafeKit は、Windows および Linux 向けのオールインワン高可用性およびロードバランシングソフトウェアです。共有ストレージ（SAN）や特殊なハードウェアを必要とせず、リアルタイムレプリケーション、自動フェイルオーバー、ネットワーク負荷分散。"
+description: "離陸から玄関先まで：SafeKit 高可用性のおかげで、決して止まらない重要なシステムによって支えられた、ある平凡な一日。"
 category: "use-cases"
 lang: "ja"
 topics: "SafeKit と過ごす一日"
@@ -22,7 +22,7 @@ videos:
     description: "離陸から自宅の玄関まで、止まることのない重要システムに支えられた何気ない一日。Eviden の SafeKit は、リアルタイムレプリケーション、自動フェイルオーバー、ネットワーク負荷分散を備えた Windows・Linux 向けの高可用性・負荷分散ソフトウェアです。共有ストレージ（SAN）や専用ハードウェアは不要です。"
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit と過ごす一日 | 重要システムをいつでも利用可能に {#one-day-with-safekit-critical-systems-always-available}

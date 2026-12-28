@@ -1,7 +1,7 @@
 ---
 title: "SafeKit과 함께하는 하루 | 언제나 사용 가능한 핵심 시스템"
 canonical: "https://safekit.eviden.com/ko/use-cases/one-day-with-safekit/"
-    description: "이륙부터 현관문까지: 멈추지 않는 핵심 시스템으로 구동되는 평범한 하루. Eviden의 SafeKit은 Windows 및 Linux용 올인원 고가용성 및 부하 분산 소프트웨어입니다. 공유 스토리지(SAN)나 특수 하드웨어 없이 실시간 복제, 자동 장애 조치 및 네트워크 부하 분산을 제공합니다."
+description: "이륙부터 현관문까지: SafeKit 고가용성 덕분에 멈추지 않는 중요한 시스템으로 구동되는 평범한 하루."
 category: "use-cases"
 lang: "ko"
 topics: "SafeKit과 함께하는 하루"
@@ -22,7 +22,7 @@ videos:
     description: "비행기 이륙부터 집 앞까지, 멈추지 않는 핵심 시스템이 뒷받침하는 평범한 하루입니다. Eviden의 SafeKit은 Windows와 Linux를 위한 통합 고가용성 및 부하 분산 소프트웨어로, 공유 스토리지(SAN)나 특수 하드웨어 없이 실시간 복제, 자동 장애 조치 및 네트워크 부하 분산을 제공합니다."
     uploadDate: "2026-12-21T00:00:00+01:00"
     duration: 54
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit과 함께하는 하루 | 언제나 사용 가능한 핵심 시스템 {#one-day-with-safekit-critical-systems-always-available}

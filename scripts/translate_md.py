@@ -31,7 +31,7 @@ Warnings: glossary not found, lost numbers, lost sentence endings.
 Glossary (glossary.json next to the script): never-translated terms + per-language fixes.
 xxx-en shortcodes: replaced by xxx-<lang> if layouts/shortcodes/xxx-<lang>.* exists.
 """
-VERSION = "2026-12-28.4"   # script version, printed and written into the translated page
+VERSION = "2026-12-28.5"   # script version, printed and written into the translated page
 
 import argparse, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -1070,8 +1070,8 @@ def main():
             if m and not m.group(3).startswith(f"/{lang}/"):
                 lines[i] = f"{m.group(1)}{m.group(2)}/{lang}{m.group(3)}{m.group(4)}"; continue
             m = re.match(r'^(\s*(?:%s)\s*[:=]\s*)(["\']?)(.+?)\2\s*$' % "|".join(FM_KEYS), line)
-            if m and a.fm_only and re.match(r"\s*(\w+)", m.group(1)).group(1) not in a.fields.split(","):
-                continue
+            if m and a.fm_only and (m.group(1)[:1].isspace() or re.match(r"\s*(\w+)", m.group(1)).group(1) not in a.fields.split(",")):
+                continue   # --fm-only: top-level fields only (not title/description nested in video: etc.)
             if m:
                 ctx = Ctx(link_fix)
                 ctx.apos = APOS and m.group(2) != "'"

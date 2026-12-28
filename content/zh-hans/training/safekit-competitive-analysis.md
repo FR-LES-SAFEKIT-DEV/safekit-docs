@@ -1,7 +1,7 @@
 ---
 title: "SafeKit 竞争分析：虚拟机、mirror 和 farm 集群"
 canonical: "https://safekit.eviden.com/zh-hans/training/safekit-competitive-analysis/"
-    description: "与竞争对手相比，SafeKit 高可用性软件的独特优势：虚拟机集群、mirror 集群和 farm 集群。"
+description: "SafeKit 高可用性软件相对于竞争对手的优势：虚拟机集群、mirror 集群和 farm 集群。"
 category: "training"
 lang: "zh-hans"
 topics: "观看视频, 概述, 您将学到什么, 视频章节, 下载资料, 相关页面"
@@ -33,7 +33,7 @@ videos:
         start: 330
       - name: "Farm 集群"
         start: 694
-translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
+translation_fm: "translate_md 2026-12-28.5 | glossary 2026-12-28.1 | 2026-12-28"
 ---
 
 # SafeKit 竞争分析：虚拟机、mirror 和 farm 集群 {#safekit-competitive-analysis}
