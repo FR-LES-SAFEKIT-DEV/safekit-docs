@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/best-practises/microsoft-nlb-vmware-mu
 description: "Microsoft NLB は非推奨：SafeKit を SLB、HAProxy、NGINX、Keepalived、ハードウェアロードバランサーと比較。スイッチ設定は不要。"
 category: "best-practises"
 lang: "ja"
-topics: "Microsoft NLB のマルチキャストモード, Microsoft NLB の IGMP マルチキャスト, Microsoft NLB のユニキャストモード, SafeKit による代替, その他の負荷分散の代替手段, Windows 向け SafeKit farm クラスターはどのように動作しますか？, FAQ：Microsoft NLB の代替手段"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Microsoft NLB のマルチキャストモード, Microsoft NLB の IGMP マルチキャスト, Microsoft NLB のユニキャストモード, SafeKit による代替, 負荷分散ソリューションの比較, Windows 向け SafeKit farm クラスターはどのように動作しますか？, FAQ：Microsoft NLB の代替手段"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB ではネットワーク管理者によるルーター設定が必要ですが、SafeKit ファームクラスターはネットワーク設定なしで 3 台のサーバーにトラフィックを分散"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-Microsoft NLB の負荷分散にはスイッチやルーターの特別な設定が必要な場合があります。SafeKit は同じレイヤー 2 ネットワークと IP サブネット内であれば特別な設定は不要です。
+Microsoft NLB の負荷分散にはスイッチやルーターの特別な設定が必要な場合があります。SafeKit は同じレイヤー 2 ネットワークと IP サブネット内であれば特別な設定は不要です。SafeKit では Microsoft NLB と同様に、アプリケーションサーバー自体が仮想 IP アドレスのトラフィックを分担するため、追加の負荷分散サーバーは不要です。
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit では、すべてのクラスターサーバーが同じレイヤー 2 
 
 接続の分散と、ディスパッチサーバーが切り替わったときの仮想 IP の経路変更を確認するには、[SafeKit farm クラスターの仮想 IP アドレスをテストする](</ja/best-practises/test-load-balancing-vip-farm/>)を参照してください。
 
-## その他の負荷分散の代替手段 {#other-load-balancing-alternatives}
+## 負荷分散ソリューションの比較 {#load-balancing-solutions-compared}
 
-その他の負荷分散ソリューションでは、各サーバー上のネットワークフィルターではなく、アプリケーションサーバーの前段に専用の負荷分散レイヤーを配置します。
+Microsoft NLB と SafeKit は、アプリケーションサーバー自体で負荷を分散します。その他のソリューションは、アプリケーションサーバーの前段に専用の負荷分散レイヤーを配置します。
 
 | ソリューション | アーキテクチャ | 主な要件 |
 |---|---|---|
+| Microsoft Network Load Balancing（NLB） | 各アプリケーションサーバー上のネットワークフィルター、Windows のみ | モードに応じたスイッチやルーターの設定：静的 ARP エントリと MAC 転送エントリ、IGMP スヌーピング、またはユニキャストフラッディング。Windows Server では非推奨 |
+| SafeKit farm クラスター | 各アプリケーションサーバー上のネットワークフィルター、Windows と Linux | 同じレイヤー 2 ネットワークと IP サブネット上のサーバー。スイッチやルーターの特別な設定は不要 |
 | Microsoft Software Load Balancer（SLB） | マルチプレクサー（MUX）仮想マシンが仮想 IP アドレスのトラフィックを受信 | Network Controller を備えた SDN インフラストラクチャと、BGP で MUX から仮想 IP アドレスを学習するルーター |
 | HAProxy または NGINX と Keepalived | アプリケーションサーバーの前段に配置するリバースプロキシサーバー | 通常は 2 台の追加の負荷分散サーバー。Keepalived（VRRP）がそれらの間で仮想 IP アドレスを移動 |
 | Linux Virtual Server（LVS/IPVS）と Keepalived | ディレクターサーバーの Linux カーネルでのレイヤー 4 負荷分散 | 通常は 2 台のディレクターサーバーと、仮想 IP アドレス用の Keepalived（VRRP） |
 | F5 BIG-IP、NetScaler ADC、Kemp LoadMaster などのハードウェアロードバランサー | 専用アプライアンス。通常は冗長ペアで導入 | [ソフトウェアクラスタリングとハードウェアクラスタリングの比較](</ja/best-practises/clustering-software-vs-hardware-clustering/>)を参照 |
 | Azure Load Balancer や AWS Network Load Balancer などのクラウドロードバランサー | クラウドプロバイダーのマネージドサービス | 対応するクラウドプラットフォームでのみ利用可能 |
-
-SafeKit では Microsoft NLB と同様に、アプリケーションサーバー自体が仮想 IP アドレスのトラフィックを分担するため、追加の負荷分散サーバーは不要です。
 
 
 {{%  insert-safekit-farm-ja app="Windows"  %}}

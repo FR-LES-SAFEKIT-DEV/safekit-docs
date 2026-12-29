@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/zh-hans/best-practises/microsoft-nlb-vmwa
 description: "Microsoft NLB 已弃用：SafeKit 与 SLB、HAProxy、NGINX、Keepalived 和硬件负载均衡器的比较，无需交换机设置。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB 单播模式, SafeKit 替代方案, 其他负载均衡替代方案, 适用于 Windows 的 SafeKit farm 集群如何工作？, FAQ：Microsoft NLB 的替代方案"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB 单播模式, SafeKit 替代方案, 负载均衡解决方案比较, 适用于 Windows 的 SafeKit farm 集群如何工作？, FAQ：Microsoft NLB 的替代方案"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB 需要网络管理员配置路由器，而 SafeKit 农场集群无需网络配置即可将流量分配到三台服务器"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKit 在同一二层网络和 IP 子网内无需此类配置。
+Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKit 在同一二层网络和 IP 子网内无需此类配置。与 Microsoft NLB 一样，使用 SafeKit 时由应用程序服务器本身分担虚拟 IP 地址的流量：无需额外的负载均衡服务器。
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit 要求所有集群服务器位于同一二层网络和 IP 子网内：�
 
 请参阅[测试 SafeKit farm 集群的虚拟 IP 地址](</zh-hans/best-practises/test-load-balancing-vip-farm/>)，验证连接分配以及分发服务器变更时虚拟 IP 的流量重定向。
 
-## 其他负载均衡替代方案 {#other-load-balancing-alternatives}
+## 负载均衡解决方案比较 {#load-balancing-solutions-compared}
 
-其他负载均衡解决方案在应用程序服务器前面使用专用的负载均衡层，而不是在每台服务器上使用网络过滤器：
+Microsoft NLB 和 SafeKit 在应用程序服务器本身上分担负载。其他解决方案则在应用程序服务器前面使用专用的负载均衡层：
 
 | 解决方案 | 架构 | 主要要求 |
 |---|---|---|
+| Microsoft Network Load Balancing（NLB） | 每台应用程序服务器上的网络过滤器，仅限 Windows | 根据模式需要设置交换机或路由器：静态 ARP 和 MAC 转发条目、IGMP 侦听或单播泛洪。在 Windows Server 中已弃用 |
+| SafeKit farm 集群 | 每台应用程序服务器上的网络过滤器，支持 Windows 和 Linux | 服务器位于同一第 2 层网络和 IP 子网，无需对交换机或路由器进行特殊配置 |
 | Microsoft Software Load Balancer（SLB） | 多路复用器（MUX）虚拟机接收虚拟 IP 地址的流量 | 带有 Network Controller 的 SDN 基础结构，以及通过 BGP 从 MUX 学习虚拟 IP 地址的路由器 |
 | HAProxy 或 NGINX 配合 Keepalived | 位于应用程序服务器前面的反向代理服务器 | 通常需要两台额外的负载均衡服务器。Keepalived（VRRP）在它们之间迁移虚拟 IP 地址 |
 | Linux Virtual Server（LVS/IPVS）配合 Keepalived | 在调度服务器的 Linux 内核中进行第 4 层负载均衡 | 通常需要两台调度服务器，并使用 Keepalived（VRRP）管理虚拟 IP 地址 |
 | F5 BIG-IP、NetScaler ADC 或 Kemp LoadMaster 等硬件负载均衡器 | 专用设备，通常成对冗余部署 | 请参阅[软件集群与硬件集群对比](</zh-hans/best-practises/clustering-software-vs-hardware-clustering/>) |
 | Azure Load Balancer 或 AWS Network Load Balancer 等云负载均衡器 | 云提供商的托管服务 | 仅在相应的云平台上可用 |
-
-与 Microsoft NLB 一样，使用 SafeKit 时由应用程序服务器本身分担虚拟 IP 地址的流量：无需额外的负载均衡服务器。
 
 
 {{%  insert-safekit-farm-zh-hans app="Windows"  %}}

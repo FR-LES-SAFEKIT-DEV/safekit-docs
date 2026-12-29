@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-br/best-practises/microsoft-nlb-vmware
 description: "O Microsoft NLB está preterido: SafeKit comparado ao SLB, HAProxy, NGINX, Keepalived e balanceadores de carga de hardware, sem ajustes nos switches."
 category: "best-practises"
 lang: "pt-br"
-topics: "Modo multicast do Microsoft NLB, Multicast do Microsoft NLB com IGMP, Modo unicast do Microsoft NLB, Alternativa com SafeKit, Outras alternativas de balanceamento de carga, Como funciona o cluster farm SafeKit para Windows?, FAQ: alternativas ao Microsoft NLB"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Modo multicast do Microsoft NLB, Multicast do Microsoft NLB com IGMP, Modo unicast do Microsoft NLB, Alternativa com SafeKit, Comparação de soluções de balanceamento de carga, Como funciona o cluster farm SafeKit para Windows?, FAQ: alternativas ao Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "O Microsoft NLB exige que um administrador de rede configure o roteador, enquanto o cluster farm SafeKit distribui o tráfego entre três servidores sem configuração de rede"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-O balanceamento Microsoft NLB pode exigir ajustes especiais de switches ou roteadores. O SafeKit dispensa esses ajustes na mesma rede de camada 2 e sub-rede IP.
+O balanceamento Microsoft NLB pode exigir ajustes especiais de switches ou roteadores. O SafeKit dispensa esses ajustes na mesma rede de camada 2 e sub-rede IP. Com o SafeKit, assim como com o Microsoft NLB, são os próprios servidores de aplicativos que compartilham o tráfego do endereço IP virtual: nenhum servidor de balanceamento de carga adicional é necessário.
 
 </div>
 
@@ -77,19 +77,19 @@ O SafeKit exige que todos os servidores do cluster estejam na mesma rede de cama
 
 Consulte [Testar o endereço IP virtual de um cluster farm SafeKit](</pt-br/best-practises/test-load-balancing-vip-farm/>) para verificar a distribuição das conexões e o redirecionamento do IP virtual quando o servidor distribuidor muda.
 
-## Outras alternativas de balanceamento de carga {#other-load-balancing-alternatives}
+## Comparação de soluções de balanceamento de carga {#load-balancing-solutions-compared}
 
-Outras soluções de balanceamento de carga usam uma camada de balanceamento dedicada na frente dos servidores de aplicativos, em vez de filtros de rede em cada servidor:
+O Microsoft NLB e o SafeKit distribuem a carga nos próprios servidores de aplicativos. As demais soluções usam uma camada de balanceamento de carga dedicada na frente dos servidores de aplicativos:
 
 | Solução | Arquitetura | Principais requisitos |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | Filtro de rede em cada servidor de aplicativos, somente Windows | Ajustes de switches ou roteadores conforme o modo: entradas ARP e de encaminhamento MAC estáticas, IGMP snooping ou inundação unicast. Preterido no Windows Server |
+| Cluster farm do SafeKit | Filtro de rede em cada servidor de aplicativos, Windows e Linux | Servidores na mesma rede de camada 2 e sub-rede IP, sem configuração especial de switches ou roteadores |
 | Microsoft Software Load Balancer (SLB) | Máquinas virtuais multiplexadoras (MUX) recebem o tráfego do endereço IP virtual | Infraestrutura SDN com Network Controller e roteadores que aprendem os endereços IP virtuais dos MUX por BGP |
 | HAProxy ou NGINX com Keepalived | Servidores de proxy reverso na frente dos servidores de aplicativos | Geralmente dois servidores de balanceamento de carga adicionais. O Keepalived (VRRP) move o endereço IP virtual entre eles |
 | Linux Virtual Server (LVS/IPVS) com Keepalived | Balanceamento de carga de camada 4 no kernel Linux de servidores diretores | Geralmente dois servidores diretores, com Keepalived (VRRP) para o endereço IP virtual |
 | Balanceadores de carga de hardware como F5 BIG-IP, NetScaler ADC ou Kemp LoadMaster | Appliances dedicados, geralmente implantados em pares redundantes | Consulte [Clustering de software vs. clustering de hardware](</pt-br/best-practises/clustering-software-vs-hardware-clustering/>) |
 | Balanceadores de carga na nuvem como Azure Load Balancer ou AWS Network Load Balancer | Serviço gerenciado do provedor de nuvem | Disponíveis somente na plataforma de nuvem correspondente |
-
-Com o SafeKit, assim como com o Microsoft NLB, são os próprios servidores de aplicativos que compartilham o tráfego do endereço IP virtual: nenhum servidor de balanceamento de carga adicional é necessário.
 
 
 {{%  insert-safekit-farm-pt-br app="Windows"  %}}

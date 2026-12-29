@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/nl/best-practises/microsoft-nlb-vmware-mu
 description: "Microsoft NLB is afgeschaft: SafeKit vergeleken met SLB, HAProxy, NGINX, Keepalived en hardwareloadbalancers, zonder switchinstellingen."
 category: "best-practises"
 lang: "nl"
-topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Andere alternatieven voor loadbalancing, Hoe werkt het SafeKit-farmcluster voor Windows?, FAQ: alternatieven voor Microsoft NLB"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Loadbalancingoplossingen vergeleken, Hoe werkt het SafeKit-farmcluster voor Windows?, FAQ: alternatieven voor Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB vereist een netwerkbeheerder om de router te configureren, terwijl het SafeKit-farmcluster verkeer over drie servers verdeelt zonder netwerkconfiguratie"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-Microsoft NLB-loadbalancing kan speciale switch- of routerinstellingen vereisen. SafeKit heeft die niet nodig binnen hetzelfde laag 2-netwerk en IP-subnet.
+Microsoft NLB-loadbalancing kan speciale switch- of routerinstellingen vereisen. SafeKit heeft die niet nodig binnen hetzelfde laag 2-netwerk en IP-subnet. Met SafeKit verdelen, net als met Microsoft NLB, de applicatieservers zelf het verkeer van het virtuele IP-adres: er is geen extra loadbalancerserver nodig.
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit vereist dat alle clusterservers zich in hetzelfde laag 2-netwerk en IP-s
 
 Zie [Het virtuele IP-adres van een SafeKit-farmcluster testen](</nl/best-practises/test-load-balancing-vip-farm/>) om de verbindingsverdeling en de omleiding van het virtuele IP-adres bij een wisseling van de verdeelserver te controleren.
 
-## Andere alternatieven voor loadbalancing {#other-load-balancing-alternatives}
+## Loadbalancingoplossingen vergeleken {#load-balancing-solutions-compared}
 
-Andere loadbalancingoplossingen gebruiken een aparte loadbalancinglaag vóór de applicatieservers in plaats van netwerkfilters op elke server:
+Microsoft NLB en SafeKit verdelen de belasting over de applicatieservers zelf. De andere oplossingen gebruiken een aparte loadbalancinglaag vóór de applicatieservers:
 
 | Oplossing | Architectuur | Belangrijkste vereisten |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | Netwerkfilter op elke applicatieserver, alleen Windows | Switch- of routerinstellingen afhankelijk van de modus: statische ARP- en MAC-doorstuurvermeldingen, IGMP-snooping of unicast flooding. Afgeschaft in Windows Server |
+| SafeKit farm-cluster | Netwerkfilter op elke applicatieserver, Windows en Linux | Servers op hetzelfde laag 2-netwerk en IP-subnet, zonder speciale switch- of routerconfiguratie |
 | Microsoft Software Load Balancer (SLB) | Virtuele multiplexermachines (MUX) ontvangen het verkeer van het virtuele IP-adres | SDN-infrastructuur met Network Controller, en routers die de virtuele IP-adressen via BGP van de MUX'en leren |
 | HAProxy of NGINX met Keepalived | Reverse-proxyservers vóór de applicatieservers | Meestal twee extra loadbalancerservers. Keepalived (VRRP) verplaatst het virtuele IP-adres tussen deze servers |
 | Linux Virtual Server (LVS/IPVS) met Keepalived | Loadbalancing op laag 4 in de Linux-kernel van directorservers | Meestal twee directorservers, met Keepalived (VRRP) voor het virtuele IP-adres |
 | Hardwareloadbalancers zoals F5 BIG-IP, NetScaler ADC of Kemp LoadMaster | Speciale appliances, meestal in redundante paren geïmplementeerd | Zie [Softwareclustering versus hardwareclustering](</nl/best-practises/clustering-software-vs-hardware-clustering/>) |
 | Cloudloadbalancers zoals Azure Load Balancer of AWS Network Load Balancer | Beheerde dienst van de cloudprovider | Alleen beschikbaar op het betreffende cloudplatform |
-
-Met SafeKit verdelen, net als met Microsoft NLB, de applicatieservers zelf het verkeer van het virtuele IP-adres: er is geen extra loadbalancerserver nodig.
 
 
 {{%  insert-safekit-farm-nl app="Windows"  %}}

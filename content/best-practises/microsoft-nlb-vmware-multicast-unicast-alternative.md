@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/best-practises/microsoft-nlb-vmware-multi
 description: "Microsoft NLB is deprecated: SafeKit compared with SLB, HAProxy, NGINX, Keepalived and hardware load balancers, no switch settings."
 category: "best-practises"
 lang: "en"
-topics: "Microsoft NLB multicast mode, Microsoft NLB multicast with IGMP, Microsoft NLB unicast mode, Alternative with SafeKit, Other load balancing alternatives, How does the SafeKit farm cluster work for Windows?, FAQ: Microsoft NLB alternatives"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Microsoft NLB multicast mode, Microsoft NLB multicast with IGMP, Microsoft NLB unicast mode, Alternative with SafeKit, Load balancing solutions compared, How does the SafeKit farm cluster work for Windows?, FAQ: Microsoft NLB alternatives"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB requires a network administrator to configure the router, while the SafeKit farm cluster balances traffic across three servers with no network setup"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-Microsoft NLB load balancing may require special switch or router settings. SafeKit load balancing needs none on the same Layer 2 network and IP subnet.
+Microsoft NLB load balancing may require special switch or router settings. SafeKit load balancing needs none on the same Layer 2 network and IP subnet. With SafeKit, as with Microsoft NLB, the application servers themselves share the traffic of the virtual IP address: no additional load balancer server is needed.
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit requires all cluster servers to be on the same Layer 2 network and IP su
 
 See [Testing the virtual IP address of a SafeKit farm cluster](</best-practises/test-load-balancing-vip-farm/>) to verify connection distribution and virtual IP rerouting when the dispatching server changes.
 
-## Other load balancing alternatives {#other-load-balancing-alternatives}
+## Load balancing solutions compared {#load-balancing-solutions-compared}
 
-Other load balancing solutions use a dedicated load balancing layer in front of the application servers, instead of network filters on each server:
+Microsoft NLB and SafeKit balance the load on the application servers themselves. The other solutions use a dedicated load balancing layer in front of the application servers:
 
 | Solution | Architecture | Main requirements |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | Network filter on each application server, Windows only | Switch or router settings depending on the mode: static ARP and MAC forwarding entries, IGMP snooping or unicast flooding. Deprecated in Windows Server |
+| SafeKit farm cluster | Network filter on each application server, Windows and Linux | Servers on the same Layer 2 network and IP subnet, with no special switch or router configuration |
 | Microsoft Software Load Balancer (SLB) | Multiplexer (MUX) virtual machines receive the virtual IP traffic | SDN infrastructure with Network Controller, and routers that learn the virtual IP addresses from the MUXes through BGP |
 | HAProxy or NGINX with Keepalived | Reverse proxy servers in front of the application servers | Usually two additional load balancer servers. Keepalived (VRRP) moves the virtual IP address between them |
 | Linux Virtual Server (LVS/IPVS) with Keepalived | Layer 4 load balancing in the Linux kernel of director servers | Usually two director servers, with Keepalived (VRRP) for the virtual IP address |
 | Hardware load balancers such as F5 BIG-IP, NetScaler ADC or Kemp LoadMaster | Dedicated appliances, usually deployed in redundant pairs | See [Software clustering vs. hardware clustering](</best-practises/clustering-software-vs-hardware-clustering/>) |
 | Cloud load balancers such as Azure Load Balancer or AWS Network Load Balancer | Managed service of the cloud provider | Available only on the corresponding cloud platform |
-
-With SafeKit, as with Microsoft NLB, the application servers themselves share the traffic of the virtual IP address: no additional load balancer server is needed.
 
 
 {{%  insert-safekit-farm-en app="Windows"  %}}

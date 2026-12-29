@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/de/best-practises/microsoft-nlb-vmware-mu
 description: "Microsoft NLB ist veraltet: SafeKit im Vergleich mit SLB, HAProxy, NGINX, Keepalived und Hardware-Load-Balancern, ohne Switch-Einstellungen."
 category: "best-practises"
 lang: "de"
-topics: "Microsoft NLB im Multicast-Modus, Microsoft NLB im Multicast-Modus mit IGMP, Microsoft NLB im Unicast-Modus, Alternative mit SafeKit, Weitere Alternativen für die Lastverteilung, Wie funktioniert der SafeKit-Farm-Cluster für Windows?, FAQ: Alternativen zu Microsoft NLB"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Microsoft NLB im Multicast-Modus, Microsoft NLB im Multicast-Modus mit IGMP, Microsoft NLB im Unicast-Modus, Alternative mit SafeKit, Lastverteilungslösungen im Vergleich, Wie funktioniert der SafeKit-Farm-Cluster für Windows?, FAQ: Alternativen zu Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB benötigt einen Netzwerkadministrator zur Konfiguration des Routers, während der SafeKit-Farm-Cluster den Datenverkehr ohne Netzwerkkonfiguration auf drei Server verteilt"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-Microsoft-NLB-Lastenausgleich kann spezielle Switch- oder Router-Einstellungen erfordern. SafeKit benötigt diese im selben Layer-2-Netzwerk und IP-Subnetz nicht.
+Microsoft-NLB-Lastenausgleich kann spezielle Switch- oder Router-Einstellungen erfordern. SafeKit benötigt diese im selben Layer-2-Netzwerk und IP-Subnetz nicht. Bei SafeKit teilen sich, wie bei Microsoft NLB, die Anwendungsserver selbst den Datenverkehr der virtuellen IP-Adresse: Es wird kein zusätzlicher Load-Balancer-Server benötigt.
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit erfordert, dass sich alle Cluster-Server im selben Layer-2-Netzwerk und 
 
 Unter [Testen der virtuellen IP-Adresse eines SafeKit-Farm-Clusters](</de/best-practises/test-load-balancing-vip-farm/>) erfahren Sie, wie Sie die Verbindungsverteilung und die Umleitung der virtuellen IP-Adresse beim Wechsel des Verteilungsservers prüfen.
 
-## Weitere Alternativen für die Lastverteilung {#other-load-balancing-alternatives}
+## Lastverteilungslösungen im Vergleich {#load-balancing-solutions-compared}
 
-Andere Lastverteilungslösungen verwenden eine eigene Lastverteilungsschicht vor den Anwendungsservern statt Netzwerkfiltern auf jedem Server:
+Microsoft NLB und SafeKit verteilen die Last auf den Anwendungsservern selbst. Die anderen Lösungen verwenden eine eigene Lastverteilungsschicht vor den Anwendungsservern:
 
 | Lösung | Architektur | Wichtigste Voraussetzungen |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | Netzwerkfilter auf jedem Anwendungsserver, nur Windows | Switch- oder Router-Einstellungen je nach Modus: statische ARP- und MAC-Weiterleitungseinträge, IGMP-Snooping oder Unicast-Flooding. In Windows Server veraltet |
+| SafeKit-Farm-Cluster | Netzwerkfilter auf jedem Anwendungsserver, Windows und Linux | Server im selben Layer-2-Netzwerk und IP-Subnetz, ohne spezielle Switch- oder Router-Konfiguration |
 | Microsoft Software Load Balancer (SLB) | Virtuelle Multiplexer-Maschinen (MUX) empfangen den Datenverkehr der virtuellen IP-Adresse | SDN-Infrastruktur mit Network Controller sowie Router, die die virtuellen IP-Adressen per BGP von den MUX lernen |
 | HAProxy oder NGINX mit Keepalived | Reverse-Proxy-Server vor den Anwendungsservern | In der Regel zwei zusätzliche Load-Balancer-Server. Keepalived (VRRP) verschiebt die virtuelle IP-Adresse zwischen ihnen |
 | Linux Virtual Server (LVS/IPVS) mit Keepalived | Lastverteilung auf Schicht 4 im Linux-Kernel von Director-Servern | In der Regel zwei Director-Server, mit Keepalived (VRRP) für die virtuelle IP-Adresse |
 | Hardware-Load-Balancer wie F5 BIG-IP, NetScaler ADC oder Kemp LoadMaster | Dedizierte Appliances, meist in redundanten Paaren bereitgestellt | Siehe [Software-Clustering vs. Hardware-Clustering](</de/best-practises/clustering-software-vs-hardware-clustering/>) |
 | Cloud-Load-Balancer wie Azure Load Balancer oder AWS Network Load Balancer | Verwalteter Dienst des Cloud-Anbieters | Nur auf der jeweiligen Cloud-Plattform verfügbar |
-
-Bei SafeKit teilen sich, wie bei Microsoft NLB, die Anwendungsserver selbst den Datenverkehr der virtuellen IP-Adresse: Es wird kein zusätzlicher Load-Balancer-Server benötigt.
 
 
 {{%  insert-safekit-farm-de app="Windows"  %}}

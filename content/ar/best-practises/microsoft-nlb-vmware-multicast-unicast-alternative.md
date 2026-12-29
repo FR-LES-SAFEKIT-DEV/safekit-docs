@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/best-practises/microsoft-nlb-vmware-mu
 description: "أصبح Microsoft NLB مهملًا: مقارنة SafeKit مع SLB و HAProxy و NGINX و Keepalived وموازنات التحميل المادية، دون إعدادات للمحولات."
 category: "best-practises"
 lang: "ar"
-topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, بدائل أخرى لموازنة التحميل, كيف يعمل عنقود farm من SafeKit لنظام Windows؟, الأسئلة الشائعة: بدائل Microsoft NLB"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, مقارنة حلول موازنة التحميل, كيف يعمل عنقود farm من SafeKit لنظام Windows؟, الأسئلة الشائعة: بدائل Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "يتطلب Microsoft NLB مسؤول شبكة لتهيئة الموجّه، بينما يوازن عنقود SafeKit farm حركة المرور بين ثلاثة خوادم دون إعداد الشبكة"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-قد تتطلب موازنة الأحمال باستخدام Microsoft NLB إعدادات خاصة للمبدّلات أو الموجّهات. لا يحتاج SafeKit إليها ضمن شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما.
+قد تتطلب موازنة الأحمال باستخدام Microsoft NLB إعدادات خاصة للمبدّلات أو الموجّهات. لا يحتاج SafeKit إليها ضمن شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما. مع SafeKit، كما مع Microsoft NLB، تتقاسم خوادم التطبيقات نفسها حركة مرور عنوان IP الافتراضي: لا حاجة إلى أي خادم إضافي لموازنة التحميل.
 
 </div>
 
@@ -77,19 +77,19 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 راجع [اختبار عنوان IP الافتراضي لعنقود farm من SafeKit](</ar/best-practises/test-load-balancing-vip-farm/>) للتحقق من توزيع الاتصالات وإعادة توجيه حركة عنوان IP الافتراضي عند تغيير خادم التوزيع.
 
-## بدائل أخرى لموازنة التحميل {#other-load-balancing-alternatives}
+## مقارنة حلول موازنة التحميل {#load-balancing-solutions-compared}
 
-تستخدم حلول موازنة التحميل الأخرى طبقة موازنة مخصصة أمام خوادم التطبيقات، بدلًا من مرشحات الشبكة على كل خادم:
+يوزع Microsoft NLB و SafeKit الحمل على خوادم التطبيقات نفسها. أما الحلول الأخرى فتستخدم طبقة موازنة تحميل مخصصة أمام خوادم التطبيقات:
 
 | الحل | البنية | المتطلبات الرئيسية |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | مرشح شبكة على كل خادم تطبيقات، Windows فقط | إعدادات للمحولات أو الموجّهات حسب الوضع: إدخالات ARP وإعادة توجيه MAC ثابتة، أو IGMP snooping، أو الإغراق أحادي البث (unicast flooding). مهمل في Windows Server |
+| عنقود farm من SafeKit | مرشح شبكة على كل خادم تطبيقات، Windows و Linux | خوادم على شبكة الطبقة 2 نفسها والشبكة الفرعية IP نفسها، دون تكوين خاص للمحولات أو الموجّهات |
 | Microsoft Software Load Balancer (SLB) | أجهزة افتراضية لتعدد الإرسال (MUX) تستقبل حركة مرور عنوان IP الافتراضي | بنية SDN مع Network Controller، وموجّهات تتعلم عناوين IP الافتراضية من أجهزة MUX عبر BGP |
 | HAProxy أو NGINX مع Keepalived | خوادم وكيل عكسي أمام خوادم التطبيقات | عادةً خادمان إضافيان لموازنة التحميل. وينقل Keepalived (VRRP) عنوان IP الافتراضي بينهما |
 | Linux Virtual Server (LVS/IPVS) مع Keepalived | موازنة التحميل في الطبقة 4 داخل نواة Linux لخوادم التوجيه (director) | عادةً خادما توجيه، مع Keepalived (VRRP) لعنوان IP الافتراضي |
 | موازنات التحميل المادية مثل F5 BIG-IP أو NetScaler ADC أو Kemp LoadMaster | أجهزة مخصصة تُنشر عادةً في أزواج احتياطية | راجع [التجميع البرمجي مقابل التجميع المادي](</ar/best-practises/clustering-software-vs-hardware-clustering/>) |
 | موازنات التحميل السحابية مثل Azure Load Balancer أو AWS Network Load Balancer | خدمة مُدارة من مزود الخدمة السحابية | متاحة فقط على المنصة السحابية المعنية |
-
-مع SafeKit، كما مع Microsoft NLB، تتقاسم خوادم التطبيقات نفسها حركة مرور عنوان IP الافتراضي: لا حاجة إلى أي خادم إضافي لموازنة التحميل.
 
 
 {{%  insert-safekit-farm-ar app="Windows"  %}}

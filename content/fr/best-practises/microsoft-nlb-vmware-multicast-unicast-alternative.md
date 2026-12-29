@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/fr/best-practises/microsoft-nlb-vmware-mu
 description: "Microsoft NLB est déprécié : SafeKit comparé à SLB, HAProxy, NGINX, Keepalived et aux équilibreurs matériels, sans réglage des switchs."
 category: "best-practises"
 lang: "fr"
-topics: "Mode multicast de Microsoft NLB, Multicast Microsoft NLB avec IGMP, Mode unicast de Microsoft NLB, Alternative avec SafeKit, Autres alternatives d’équilibrage de charge, Comment fonctionne le cluster farm SafeKit pour Windows ?, FAQ : alternatives à Microsoft NLB"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
+topics: "Mode multicast de Microsoft NLB, Multicast Microsoft NLB avec IGMP, Mode unicast de Microsoft NLB, Alternative avec SafeKit, Comparaison des solutions d’équilibrage de charge, Comment fonctionne le cluster farm SafeKit pour Windows ?, FAQ : alternatives à Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB nécessite un administrateur réseau pour configurer le routeur, tandis que le cluster farm SafeKit répartit le trafic sur trois serveurs sans configuration réseau"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsof
 
 <div class="hero-copy">
 
-L’équilibrage de charge Microsoft NLB peut nécessiter des réglages spéciaux des switchs ou routeurs. SafeKit n’en nécessite pas sur un même réseau niveau 2 et sous-réseau IP.
+L’équilibrage de charge Microsoft NLB peut nécessiter des réglages spéciaux des switchs ou routeurs. SafeKit n’en nécessite pas sur un même réseau niveau 2 et sous-réseau IP. Avec SafeKit, comme avec Microsoft NLB, ce sont les serveurs applicatifs eux-mêmes qui se partagent le trafic de l’adresse IP virtuelle : aucun serveur d’équilibrage de charge supplémentaire n’est nécessaire.
 
 </div>
 
@@ -77,19 +77,19 @@ SafeKit nécessite que tous les serveurs du cluster se trouvent sur le même ré
 
 Consulter [Tester l’adresse IP virtuelle d’un cluster farm SafeKit](</fr/best-practises/test-load-balancing-vip-farm/>) pour vérifier la répartition des connexions et le reroutage de l’IP virtuelle lors d’un changement de serveur de répartition.
 
-## Autres alternatives d’équilibrage de charge {#other-load-balancing-alternatives}
+## Comparaison des solutions d’équilibrage de charge {#load-balancing-solutions-compared}
 
-D’autres solutions d’équilibrage de charge utilisent une couche d’équilibrage dédiée placée devant les serveurs applicatifs, au lieu de filtres réseau sur chaque serveur :
+Microsoft NLB et SafeKit répartissent la charge sur les serveurs applicatifs eux-mêmes. Les autres solutions utilisent une couche d’équilibrage de charge dédiée placée devant les serveurs applicatifs :
 
 | Solution | Architecture | Principales exigences |
 |---|---|---|
+| Microsoft Network Load Balancing (NLB) | Filtre réseau sur chaque serveur applicatif, Windows uniquement | Réglages des switchs ou routeurs selon le mode : entrées ARP et de transfert MAC statiques, IGMP snooping ou inondation unicast. Déprécié dans Windows Server |
+| Cluster farm SafeKit | Filtre réseau sur chaque serveur applicatif, Windows et Linux | Serveurs sur un même réseau de niveau 2 et sous-réseau IP, sans configuration particulière des switchs ou routeurs |
 | Microsoft Software Load Balancer (SLB) | Des machines virtuelles multiplexeurs (MUX) reçoivent le trafic de l’adresse IP virtuelle | Infrastructure SDN avec Network Controller, et routeurs qui apprennent les adresses IP virtuelles auprès des MUX par BGP |
 | HAProxy ou NGINX avec Keepalived | Serveurs reverse proxy placés devant les serveurs applicatifs | Généralement deux serveurs d’équilibrage de charge supplémentaires. Keepalived (VRRP) déplace l’adresse IP virtuelle entre eux |
 | Linux Virtual Server (LVS/IPVS) avec Keepalived | Équilibrage de charge de niveau 4 dans le noyau Linux de serveurs directeurs | Généralement deux serveurs directeurs, avec Keepalived (VRRP) pour l’adresse IP virtuelle |
 | Équilibreurs de charge matériels tels que F5 BIG-IP, NetScaler ADC ou Kemp LoadMaster | Boîtiers dédiés, généralement déployés en paires redondantes | Voir [Clustering logiciel ou clustering matériel](</fr/best-practises/clustering-software-vs-hardware-clustering/>) |
 | Équilibreurs de charge cloud tels qu’Azure Load Balancer ou AWS Network Load Balancer | Service managé du fournisseur cloud | Disponibles uniquement sur la plateforme cloud correspondante |
-
-Avec SafeKit, comme avec Microsoft NLB, ce sont les serveurs applicatifs eux-mêmes qui se partagent le trafic de l’adresse IP virtuelle : aucun serveur d’équilibrage de charge supplémentaire n’est nécessaire.
 
 
 {{%  insert-safekit-farm-fr app="Windows"  %}}
