@@ -1,11 +1,11 @@
 ---
 title: "Microsoft NLB 负载均衡与 SafeKit 替代方案"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKit 在同一二层网络和 IP 子网内无需此类配置。"
+description: "Microsoft NLB 已弃用：SafeKit 与 SLB、HAProxy、NGINX、Keepalived 和硬件负载均衡器的比较，无需交换机设置。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB 单播模式, SafeKit 替代方案, 适用于 Windows 的 SafeKit farm 集群如何工作？"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+topics: "Microsoft NLB 组播模式, Microsoft NLB IGMP 组播, Microsoft NLB 单播模式, SafeKit 替代方案, 其他负载均衡替代方案, 适用于 Windows 的 SafeKit farm 集群如何工作？, FAQ：Microsoft NLB 的替代方案"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB 需要网络管理员配置路由器，而 SafeKit 农场集群无需网络配置即可将流量分配到三台服务器"
@@ -16,6 +16,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Microsoft NLB 已弃用：有哪些替代方案？", "answer": "**Microsoft 建议使用软件负载均衡器（SLB），但它需要软件定义网络（SDN）基础结构**。NLB 在 Windows Server 中已弃用：它仍随系统提供并受支持，但已不再开发，并可能在将来的版本中删除。其他替代方案会在服务器前面放置专用的负载均衡层：HAProxy 或 NGINX 反向代理或 Linux Virtual Server（配合 Keepalived 管理虚拟 IP 地址）、硬件负载均衡器或云负载均衡器。SafeKit 保留了 NLB 的架构：应用程序服务器上的网络过滤器分担虚拟 IP 地址的流量，无需额外的负载均衡服务器，并且在同一第 2 层网络和 IP 子网内无需对交换机或路由器进行特殊配置。SafeKit 可在 Windows 和 Linux 上运行，并且在检测到故障时还会重新启动应用程序。"}]
+schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsoft"}, {"name": "Microsoft Software Load Balancer", "maker": "Microsoft"}, {"name": "HAProxy", "maker": "HAProxy Technologies"}, {"name": "NGINX", "maker": "F5"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "AWS Network Load Balancer", "maker": "Amazon Web Services"}]
 ---
 
 # Microsoft NLB 负载均衡与 SafeKit 替代方案 {#microsoft-nlb-alternative-for-vmware}
@@ -35,6 +37,8 @@ Microsoft NLB 负载均衡可能需要特殊配置交换机或路由器。SafeKi
 ![Microsoft NLB 网络配置要求与同一二层网络内的 SafeKit 负载均衡对比](/images/zh-hans/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing（NLB）通过共享虚拟 IP 地址在 Windows 服务器之间分配传入流量。它支持三种工作模式：**单播**、**组播**和 **IGMP 组播**。无论使用物理服务器还是虚拟服务器，每种模式都有不同的网络要求。根据模式和网络基础设施的不同，NLB 需要对交换机或路由器进行特殊配置。相比之下，只要所有集群服务器位于同一二层网络和 IP 子网，SafeKit 就无需对交换机或路由器进行特殊配置。
+
+Microsoft 已不再开发 NLB：[Windows Server 中已删除或不再开发的功能](<https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server>)将 NLB 列为已弃用功能，并建议使用面向软件定义网络（SDN）的软件负载均衡器（SLB）作为替代方案。已弃用的功能仍随 Windows Server 提供并受支持，但可能会在将来的版本中删除。
 
 ## Microsoft NLB 组播模式 {#microsoft-nlb-multicast-mode}
 
@@ -73,7 +77,30 @@ SafeKit 要求所有集群服务器位于同一二层网络和 IP 子网内：�
 
 请参阅[测试 SafeKit farm 集群的虚拟 IP 地址](</zh-hans/best-practises/test-load-balancing-vip-farm/>)，验证连接分配以及分发服务器变更时虚拟 IP 的流量重定向。
 
+## 其他负载均衡替代方案 {#other-load-balancing-alternatives}
+
+其他负载均衡解决方案在应用程序服务器前面使用专用的负载均衡层，而不是在每台服务器上使用网络过滤器：
+
+| 解决方案 | 架构 | 主要要求 |
+|---|---|---|
+| Microsoft Software Load Balancer（SLB） | 多路复用器（MUX）虚拟机接收虚拟 IP 地址的流量 | 带有 Network Controller 的 SDN 基础结构，以及通过 BGP 从 MUX 学习虚拟 IP 地址的路由器 |
+| HAProxy 或 NGINX 配合 Keepalived | 位于应用程序服务器前面的反向代理服务器 | 通常需要两台额外的负载均衡服务器。Keepalived（VRRP）在它们之间迁移虚拟 IP 地址 |
+| Linux Virtual Server（LVS/IPVS）配合 Keepalived | 在调度服务器的 Linux 内核中进行第 4 层负载均衡 | 通常需要两台调度服务器，并使用 Keepalived（VRRP）管理虚拟 IP 地址 |
+| F5 BIG-IP、NetScaler ADC 或 Kemp LoadMaster 等硬件负载均衡器 | 专用设备，通常成对冗余部署 | 请参阅[软件集群与硬件集群对比](</zh-hans/best-practises/clustering-software-vs-hardware-clustering/>) |
+| Azure Load Balancer 或 AWS Network Load Balancer 等云负载均衡器 | 云提供商的托管服务 | 仅在相应的云平台上可用 |
+
+与 Microsoft NLB 一样，使用 SafeKit 时由应用程序服务器本身分担虚拟 IP 地址的流量：无需额外的负载均衡服务器。
+
+
 {{%  insert-safekit-farm-zh-hans app="Windows"  %}}
+
+## FAQ：Microsoft NLB 的替代方案 {#faq-microsoft-nlb-alternatives}
+
+### Microsoft NLB 已弃用：有哪些替代方案？ {#microsoft-nlb-is-deprecated-what-are-the-alternatives}
+
+**Microsoft 建议使用软件负载均衡器（SLB），但它需要软件定义网络（SDN）基础结构**。NLB 在 Windows Server 中已弃用：它仍随系统提供并受支持，但已不再开发，并可能在将来的版本中删除。其他替代方案会在服务器前面放置专用的负载均衡层：HAProxy 或 NGINX 反向代理或 Linux Virtual Server（配合 Keepalived 管理虚拟 IP 地址）、硬件负载均衡器或云负载均衡器。SafeKit 保留了 NLB 的架构：应用程序服务器上的网络过滤器分担虚拟 IP 地址的流量，无需额外的负载均衡服务器，并且在同一第 2 层网络和 IP 子网内无需对交换机或路由器进行特殊配置。SafeKit 可在 Windows 和 Linux 上运行，并且在检测到故障时还会重新启动应用程序。
+
+Microsoft、Windows Server 和 Azure 是 Microsoft Corporation 的商标。HAProxy 是 HAProxy Technologies, LLC 的商标。F5、BIG-IP 和 NGINX 是 F5, Inc. 的商标。NetScaler 是 Cloud Software Group, Inc. 的商标。Progress、Kemp 和 LoadMaster 是 Progress Software Corporation 的商标。AWS 是 Amazon.com, Inc. 或其附属公司的商标。
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

@@ -1,11 +1,11 @@
 ---
 title: "Microsoft NLB 부하 분산과 SafeKit 대안"
 canonical: "https://safekit.eviden.com/ko/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "Microsoft NLB 부하 분산에는 스위치나 라우터의 특수 설정이 필요할 수 있습니다. SafeKit은 동일한 계층 2 네트워크와 IP 서브넷에서 이러한 설정이 필요하지 않습니다."
+description: "Microsoft NLB 사용 중단: SafeKit과 SLB, HAProxy, NGINX, Keepalived, 하드웨어 로드 밸런서 비교. 스위치 설정 불필요."
 category: "best-practises"
 lang: "ko"
-topics: "Microsoft NLB 멀티캐스트 모드, IGMP를 사용하는 Microsoft NLB 멀티캐스트, Microsoft NLB 유니캐스트 모드, SafeKit 대안, Windows용 SafeKit farm 클러스터는 어떻게 작동합니까?"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+topics: "Microsoft NLB 멀티캐스트 모드, IGMP를 사용하는 Microsoft NLB 멀티캐스트, Microsoft NLB 유니캐스트 모드, SafeKit 대안, 기타 부하 분산 대안, Windows용 SafeKit farm 클러스터는 어떻게 작동합니까?, FAQ: Microsoft NLB 대안"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB는 네트워크 관리자가 라우터를 구성해야 하지만 SafeKit 팜 클러스터는 네트워크 설정 없이 세 서버에 트래픽을 분산"
@@ -16,6 +16,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Microsoft NLB는 사용 중단되었습니다. 대안은 무엇입니까?", "answer": "**Microsoft는 SLB(Software Load Balancer)를 제안하지만, 이를 사용하려면 SDN(Software Defined Networking) 인프라가 필요합니다**. NLB는 Windows Server에서 사용 중단되었습니다. 여전히 포함되고 지원되지만 더 이상 개발되지 않으며 향후 릴리스에서 제거될 수 있습니다. 다른 대안은 서버 앞에 전용 부하 분산 계층을 둡니다. 가상 IP 주소용 Keepalived를 사용하는 HAProxy 또는 NGINX 리버스 프록시나 Linux Virtual Server, 하드웨어 로드 밸런서, 클라우드 로드 밸런서가 그 예입니다. SafeKit은 NLB의 아키텍처를 유지합니다. 애플리케이션 서버의 네트워크 필터가 가상 IP 주소의 트래픽을 분담하므로 추가 부하 분산 서버가 필요 없고, 같은 계층 2 네트워크와 IP 서브넷에서는 스위치나 라우터의 특별한 구성도 필요 없습니다. SafeKit은 Windows와 Linux에서 실행되며 장애를 감지하면 애플리케이션도 다시 시작합니다."}]
+schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsoft"}, {"name": "Microsoft Software Load Balancer", "maker": "Microsoft"}, {"name": "HAProxy", "maker": "HAProxy Technologies"}, {"name": "NGINX", "maker": "F5"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "AWS Network Load Balancer", "maker": "Amazon Web Services"}]
 ---
 
 # Microsoft NLB 부하 분산과 SafeKit 대안 {#microsoft-nlb-alternative-for-vmware}
@@ -35,6 +37,8 @@ Microsoft NLB 부하 분산에는 스위치나 라우터의 특수 설정이 필
 ![Microsoft NLB의 네트워크 설정 요구 사항과 동일한 계층 2 네트워크에서 작동하는 SafeKit 부하 분산 비교](/images/ko/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing(NLB)은 공유 가상 IP 주소를 통해 들어오는 트래픽을 Windows 서버 간에 분산합니다. **유니캐스트**, **멀티캐스트**, **IGMP 멀티캐스트**의 세 가지 작동 모드를 지원합니다. 물리 서버와 가상 서버 모두 모드에 따라 네트워크 요구 사항이 다릅니다. 모드와 네트워크 인프라에 따라 NLB에는 스위치나 라우터의 특수 설정이 필요합니다. 반면 SafeKit은 모든 클러스터 서버가 동일한 계층 2 네트워크와 IP 서브넷을 공유하면 스위치나 라우터의 특수 설정이 필요하지 않습니다.
+
+Microsoft는 더 이상 NLB를 개발하지 않습니다. NLB는 [Windows Server에서 제거되었거나 더 이상 개발되지 않는 기능](<https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server>)에 사용 중단 기능으로 나와 있으며, 대안으로 SDN(Software Defined Networking)용 SLB(Software Load Balancer)가 제안되어 있습니다. 사용 중단된 기능은 여전히 Windows Server에 포함되고 지원되지만, 향후 릴리스에서 제거될 수 있습니다.
 
 ## Microsoft NLB 멀티캐스트 모드 {#microsoft-nlb-multicast-mode}
 
@@ -73,7 +77,30 @@ SafeKit을 사용하려면 모든 클러스터 서버가 동일한 계층 2 네�
 
 연결 분산과 디스패칭 서버 변경 시 가상 IP 경로 재지정을 확인하려면 [SafeKit farm 클러스터의 가상 IP 주소 테스트](</ko/best-practises/test-load-balancing-vip-farm/>)를 참조하십시오.
 
+## 기타 부하 분산 대안 {#other-load-balancing-alternatives}
+
+다른 부하 분산 솔루션은 각 서버의 네트워크 필터 대신 애플리케이션 서버 앞에 전용 부하 분산 계층을 둡니다.
+
+| 솔루션 | 아키텍처 | 주요 요구 사항 |
+|---|---|---|
+| Microsoft Software Load Balancer(SLB) | 멀티플렉서(MUX) 가상 머신이 가상 IP 주소의 트래픽을 수신 | Network Controller를 갖춘 SDN 인프라와, BGP를 통해 MUX에서 가상 IP 주소를 학습하는 라우터 |
+| HAProxy 또는 NGINX와 Keepalived | 애플리케이션 서버 앞에 배치되는 리버스 프록시 서버 | 일반적으로 추가 부하 분산 서버 2대. Keepalived(VRRP)가 서버 간에 가상 IP 주소를 이동 |
+| Linux Virtual Server(LVS/IPVS)와 Keepalived | 디렉터 서버의 Linux 커널에서 수행되는 계층 4 부하 분산 | 일반적으로 디렉터 서버 2대와 가상 IP 주소용 Keepalived(VRRP) |
+| F5 BIG-IP, NetScaler ADC, Kemp LoadMaster 같은 하드웨어 로드 밸런서 | 전용 어플라이언스로, 일반적으로 이중화 쌍으로 배포 | [소프트웨어 vs. 하드웨어 클러스터링](</ko/best-practises/clustering-software-vs-hardware-clustering/>) 참조 |
+| Azure Load Balancer 또는 AWS Network Load Balancer 같은 클라우드 로드 밸런서 | 클라우드 공급자의 관리형 서비스 | 해당 클라우드 플랫폼에서만 사용 가능 |
+
+SafeKit에서는 Microsoft NLB와 마찬가지로 애플리케이션 서버 자체가 가상 IP 주소의 트래픽을 분담하므로 추가 부하 분산 서버가 필요하지 않습니다.
+
+
 {{%  insert-safekit-farm-ko app="Windows"  %}}
+
+## FAQ: Microsoft NLB 대안 {#faq-microsoft-nlb-alternatives}
+
+### Microsoft NLB는 사용 중단되었습니다. 대안은 무엇입니까? {#microsoft-nlb-is-deprecated-what-are-the-alternatives}
+
+**Microsoft는 SLB(Software Load Balancer)를 제안하지만, 이를 사용하려면 SDN(Software Defined Networking) 인프라가 필요합니다**. NLB는 Windows Server에서 사용 중단되었습니다. 여전히 포함되고 지원되지만 더 이상 개발되지 않으며 향후 릴리스에서 제거될 수 있습니다. 다른 대안은 서버 앞에 전용 부하 분산 계층을 둡니다. 가상 IP 주소용 Keepalived를 사용하는 HAProxy 또는 NGINX 리버스 프록시나 Linux Virtual Server, 하드웨어 로드 밸런서, 클라우드 로드 밸런서가 그 예입니다. SafeKit은 NLB의 아키텍처를 유지합니다. 애플리케이션 서버의 네트워크 필터가 가상 IP 주소의 트래픽을 분담하므로 추가 부하 분산 서버가 필요 없고, 같은 계층 2 네트워크와 IP 서브넷에서는 스위치나 라우터의 특별한 구성도 필요 없습니다. SafeKit은 Windows와 Linux에서 실행되며 장애를 감지하면 애플리케이션도 다시 시작합니다.
+
+Microsoft, Windows Server 및 Azure는 Microsoft Corporation의 상표입니다. HAProxy는 HAProxy Technologies, LLC의 상표입니다. F5, BIG-IP 및 NGINX는 F5, Inc.의 상표입니다. NetScaler는 Cloud Software Group, Inc.의 상표입니다. Progress, Kemp 및 LoadMaster는 Progress Software Corporation의 상표입니다. AWS는 Amazon.com, Inc. 또는 그 계열사의 상표입니다.
 
 {{%  insert-safekit-hub-ko  %}}
 

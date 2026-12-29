@@ -1,11 +1,11 @@
 ---
 title: "Bilanciamento del carico Microsoft NLB e alternativa SafeKit"
 canonical: "https://safekit.eviden.com/it/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "Il bilanciamento Microsoft NLB può richiedere impostazioni speciali di switch o router. SafeKit non ne richiede sulla stessa rete di livello 2 e sottorete IP."
+description: "Microsoft NLB è deprecato: SafeKit a confronto con SLB, HAProxy, NGINX, Keepalived e bilanciatori di carico hardware, senza impostazioni sugli switch."
 category: "best-practises"
 lang: "it"
-topics: "Modalità multicast di Microsoft NLB, Multicast di Microsoft NLB con IGMP, Modalità unicast di Microsoft NLB, Alternativa con SafeKit, Come funziona il cluster farm SafeKit per Windows?"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+topics: "Modalità multicast di Microsoft NLB, Multicast di Microsoft NLB con IGMP, Modalità unicast di Microsoft NLB, Alternativa con SafeKit, Altre alternative per il bilanciamento del carico, Come funziona il cluster farm SafeKit per Windows?, FAQ: alternative a Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "Microsoft NLB richiede un amministratore di rete per configurare il router, mentre il cluster farm SafeKit distribuisce il traffico su tre server senza configurazione di rete"
@@ -16,6 +16,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Microsoft NLB è deprecato: quali sono le alternative?", "answer": "**Microsoft suggerisce Software Load Balancer (SLB), che richiede un’infrastruttura Software Defined Networking (SDN).** NLB è deprecato in Windows Server: è ancora incluso e supportato, ma non viene più sviluppato e potrebbe essere rimosso in una versione futura. Altre alternative collocano un livello di bilanciamento del carico dedicato davanti ai server: reverse proxy HAProxy o NGINX o Linux Virtual Server, con Keepalived per l’indirizzo IP virtuale, bilanciatori di carico hardware o bilanciatori di carico cloud. SafeKit mantiene l’architettura di NLB: filtri di rete sui server applicativi condividono il traffico di un indirizzo IP virtuale, senza server di bilanciamento del carico aggiuntivi e senza configurazioni particolari di switch o router sulla stessa rete di livello 2 e subnet IP. SafeKit funziona su Windows e Linux e riavvia anche l’applicazione quando rileva un guasto."}]
+schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsoft"}, {"name": "Microsoft Software Load Balancer", "maker": "Microsoft"}, {"name": "HAProxy", "maker": "HAProxy Technologies"}, {"name": "NGINX", "maker": "F5"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "AWS Network Load Balancer", "maker": "Amazon Web Services"}]
 ---
 
 # Bilanciamento del carico Microsoft NLB e alternativa SafeKit {#microsoft-nlb-alternative-for-vmware}
@@ -35,6 +37,8 @@ Il bilanciamento Microsoft NLB può richiedere impostazioni speciali di switch o
 ![Requisiti di configurazione di rete di Microsoft NLB a confronto con il bilanciamento del carico SafeKit sulla stessa rete di livello 2](/images/it/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 Microsoft Network Load Balancing (NLB) distribuisce il traffico in ingresso tra server Windows tramite un indirizzo IP virtuale condiviso. Supporta tre modalità operative: **unicast**, **multicast** e **multicast con IGMP**. Ogni modalità ha requisiti di rete diversi, sia per i server fisici sia per quelli virtuali. A seconda della modalità e dell’infrastruttura di rete, NLB richiede una configurazione speciale di switch o router. SafeKit, invece, non richiede alcuna configurazione speciale di switch o router, purché tutti i server del cluster condividano la stessa rete di livello 2 e sottorete IP.
+
+Microsoft non sviluppa più NLB: la funzionalità è elencata come deprecata in [Funzionalità rimosse o non più sviluppate in Windows Server](<https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server>), con Software Load Balancer (SLB) per il Software Defined Networking (SDN) come alternativa suggerita. Una funzionalità deprecata è ancora inclusa in Windows Server ed è ancora supportata, ma potrebbe essere rimossa in una versione futura.
 
 ## Modalità multicast di Microsoft NLB {#microsoft-nlb-multicast-mode}
 
@@ -73,7 +77,30 @@ SafeKit richiede che tutti i server del cluster si trovino sulla stessa rete di 
 
 Consultare [Testare l’indirizzo IP virtuale di un cluster farm SafeKit](</it/best-practises/test-load-balancing-vip-farm/>) per verificare la distribuzione delle connessioni e il reinstradamento dell’IP virtuale quando cambia il server di distribuzione.
 
+## Altre alternative per il bilanciamento del carico {#other-load-balancing-alternatives}
+
+Altre soluzioni di bilanciamento del carico utilizzano un livello di bilanciamento dedicato davanti ai server applicativi, invece di filtri di rete su ogni server:
+
+| Soluzione | Architettura | Requisiti principali |
+|---|---|---|
+| Microsoft Software Load Balancer (SLB) | Macchine virtuali multiplexer (MUX) ricevono il traffico dell’indirizzo IP virtuale | Infrastruttura SDN con Network Controller e router che apprendono gli indirizzi IP virtuali dai MUX tramite BGP |
+| HAProxy o NGINX con Keepalived | Server reverse proxy davanti ai server applicativi | In genere due server di bilanciamento del carico aggiuntivi. Keepalived (VRRP) sposta l’indirizzo IP virtuale tra di essi |
+| Linux Virtual Server (LVS/IPVS) con Keepalived | Bilanciamento del carico di livello 4 nel kernel Linux di server director | In genere due server director, con Keepalived (VRRP) per l’indirizzo IP virtuale |
+| Bilanciatori di carico hardware come F5 BIG-IP, NetScaler ADC o Kemp LoadMaster | Appliance dedicate, in genere distribuite in coppie ridondanti | Vedere [Clustering software vs. clustering hardware](</it/best-practises/clustering-software-vs-hardware-clustering/>) |
+| Bilanciatori di carico cloud come Azure Load Balancer o AWS Network Load Balancer | Servizio gestito del provider cloud | Disponibili solo sulla piattaforma cloud corrispondente |
+
+Con SafeKit, come con Microsoft NLB, sono i server applicativi stessi a condividere il traffico dell’indirizzo IP virtuale: non è necessario alcun server di bilanciamento del carico aggiuntivo.
+
+
 {{%  insert-safekit-farm-it app="Windows"  %}}
+
+## FAQ: alternative a Microsoft NLB {#faq-microsoft-nlb-alternatives}
+
+### Microsoft NLB è deprecato: quali sono le alternative? {#microsoft-nlb-is-deprecated-what-are-the-alternatives}
+
+**Microsoft suggerisce Software Load Balancer (SLB), che richiede un’infrastruttura Software Defined Networking (SDN).** NLB è deprecato in Windows Server: è ancora incluso e supportato, ma non viene più sviluppato e potrebbe essere rimosso in una versione futura. Altre alternative collocano un livello di bilanciamento del carico dedicato davanti ai server: reverse proxy HAProxy o NGINX o Linux Virtual Server, con Keepalived per l’indirizzo IP virtuale, bilanciatori di carico hardware o bilanciatori di carico cloud. SafeKit mantiene l’architettura di NLB: filtri di rete sui server applicativi condividono il traffico di un indirizzo IP virtuale, senza server di bilanciamento del carico aggiuntivi e senza configurazioni particolari di switch o router sulla stessa rete di livello 2 e subnet IP. SafeKit funziona su Windows e Linux e riavvia anche l’applicazione quando rileva un guasto.
+
+Microsoft, Windows Server e Azure sono marchi di Microsoft Corporation. HAProxy è un marchio di HAProxy Technologies, LLC. F5, BIG-IP e NGINX sono marchi di F5, Inc. NetScaler è un marchio di Cloud Software Group, Inc. Progress, Kemp e LoadMaster sono marchi di Progress Software Corporation. AWS è un marchio di Amazon.com, Inc. o delle sue affiliate.
 
 {{%  insert-safekit-hub-it  %}}
 

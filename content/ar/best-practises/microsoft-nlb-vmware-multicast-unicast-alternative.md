@@ -1,11 +1,11 @@
 ---
 title: "موازنة الأحمال باستخدام Microsoft NLB وبديل SafeKit"
 canonical: "https://safekit.eviden.com/ar/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
-description: "قد تتطلب موازنة الأحمال باستخدام Microsoft NLB إعدادات خاصة للمبدّلات أو الموجّهات. لا يحتاج SafeKit إليها ضمن شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما."
+description: "أصبح Microsoft NLB مهملًا: مقارنة SafeKit مع SLB و HAProxy و NGINX و Keepalived وموازنات التحميل المادية، دون إعدادات للمحولات."
 category: "best-practises"
 lang: "ar"
-topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, كيف يعمل عنقود farm من SafeKit لنظام Windows؟"
-hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, safekit-farm-cluster"
+topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, بدائل أخرى لموازنة التحميل, كيف يعمل عنقود farm من SafeKit لنظام Windows؟, الأسئلة الشائعة: بدائل Microsoft NLB"
+hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, other-load-balancing-alternatives, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"
 image_alt: "يتطلب Microsoft NLB مسؤول شبكة لتهيئة الموجّه، بينما يوازن عنقود SafeKit farm حركة المرور بين ثلاثة خوادم دون إعداد الشبكة"
@@ -16,6 +16,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "أصبح Microsoft NLB مهملًا: ما هي البدائل؟", "answer": "**تقترح Microsoft استخدام Software Load Balancer (SLB)، الذي يتطلب بنية شبكات معرّفة بالبرمجيات (SDN).** أصبح NLB مهملًا في Windows Server: فهو لا يزال مضمّنًا ومدعومًا، لكنه لم يعد قيد التطوير وقد يُزال في إصدار مستقبلي. وتضع البدائل الأخرى طبقة موازنة تحميل مخصصة أمام الخوادم: خوادم وكيل عكسي مثل HAProxy أو NGINX أو Linux Virtual Server، مع Keepalived لعنوان IP الافتراضي، أو موازنات التحميل المادية أو السحابية. ويحافظ SafeKit على بنية NLB: إذ تتقاسم مرشحات الشبكة على خوادم التطبيقات حركة مرور عنوان IP افتراضي، دون خادم إضافي لموازنة التحميل ودون تكوين خاص للمحولات أو الموجّهات على شبكة الطبقة 2 نفسها والشبكة الفرعية IP نفسها. ويعمل SafeKit على Windows و Linux، ويعيد أيضًا تشغيل التطبيق عند اكتشاف عطل."}]
+schemaMentions: [{"name": "Microsoft Network Load Balancing", "maker": "Microsoft"}, {"name": "Microsoft Software Load Balancer", "maker": "Microsoft"}, {"name": "HAProxy", "maker": "HAProxy Technologies"}, {"name": "NGINX", "maker": "F5"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "AWS Network Load Balancer", "maker": "Amazon Web Services"}]
 ---
 
 # موازنة الأحمال باستخدام Microsoft NLB وبديل SafeKit {#microsoft-nlb-alternative-for-vmware}
@@ -35,6 +37,8 @@ schemaType: "TechArticle"
 ![مقارنة متطلبات إعداد شبكة Microsoft NLB بموازنة الأحمال باستخدام SafeKit ضمن شبكة الطبقة 2 نفسها](/images/ar/microsoft-nlb-load-balancing-safekit-alternative.svg "w:512")
 
 يوزّع Microsoft Network Load Balancing ‏(NLB) حركة المرور الواردة بين خوادم Windows عبر عنوان IP افتراضي مشترك. ويدعم ثلاثة أوضاع تشغيل: **البث الأحادي** و**البث المتعدد** و**البث المتعدد مع IGMP**. لكل وضع متطلبات شبكة مختلفة، سواء كانت الخوادم فعلية أم افتراضية. وبحسب الوضع والبنية التحتية للشبكة، يتطلب NLB إعداداً خاصاً للمبدّلات أو الموجّهات. في المقابل، لا يتطلب SafeKit إعداداً خاصاً للمبدّلات أو الموجّهات، شريطة أن تشترك جميع خوادم العنقود في شبكة الطبقة 2 وشبكة IP الفرعية نفسيهما.
+
+لم تعد Microsoft تطوّر NLB: فهي مدرجة كميزة مهملة في [الميزات التي أُزيلت أو لم تعد قيد التطوير في Windows Server](<https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server>)، مع اقتراح Software Load Balancer (SLB) الخاص بالشبكات المعرّفة بالبرمجيات (SDN) كبديل. ولا تزال الميزة المهملة مضمّنة في Windows Server ومدعومة، لكن قد تُزال في إصدار مستقبلي.
 
 ## وضع البث المتعدد في Microsoft NLB {#microsoft-nlb-multicast-mode}
 
@@ -73,7 +77,30 @@ schemaType: "TechArticle"
 
 راجع [اختبار عنوان IP الافتراضي لعنقود farm من SafeKit](</ar/best-practises/test-load-balancing-vip-farm/>) للتحقق من توزيع الاتصالات وإعادة توجيه حركة عنوان IP الافتراضي عند تغيير خادم التوزيع.
 
+## بدائل أخرى لموازنة التحميل {#other-load-balancing-alternatives}
+
+تستخدم حلول موازنة التحميل الأخرى طبقة موازنة مخصصة أمام خوادم التطبيقات، بدلًا من مرشحات الشبكة على كل خادم:
+
+| الحل | البنية | المتطلبات الرئيسية |
+|---|---|---|
+| Microsoft Software Load Balancer (SLB) | أجهزة افتراضية لتعدد الإرسال (MUX) تستقبل حركة مرور عنوان IP الافتراضي | بنية SDN مع Network Controller، وموجّهات تتعلم عناوين IP الافتراضية من أجهزة MUX عبر BGP |
+| HAProxy أو NGINX مع Keepalived | خوادم وكيل عكسي أمام خوادم التطبيقات | عادةً خادمان إضافيان لموازنة التحميل. وينقل Keepalived (VRRP) عنوان IP الافتراضي بينهما |
+| Linux Virtual Server (LVS/IPVS) مع Keepalived | موازنة التحميل في الطبقة 4 داخل نواة Linux لخوادم التوجيه (director) | عادةً خادما توجيه، مع Keepalived (VRRP) لعنوان IP الافتراضي |
+| موازنات التحميل المادية مثل F5 BIG-IP أو NetScaler ADC أو Kemp LoadMaster | أجهزة مخصصة تُنشر عادةً في أزواج احتياطية | راجع [التجميع البرمجي مقابل التجميع المادي](</ar/best-practises/clustering-software-vs-hardware-clustering/>) |
+| موازنات التحميل السحابية مثل Azure Load Balancer أو AWS Network Load Balancer | خدمة مُدارة من مزود الخدمة السحابية | متاحة فقط على المنصة السحابية المعنية |
+
+مع SafeKit، كما مع Microsoft NLB، تتقاسم خوادم التطبيقات نفسها حركة مرور عنوان IP الافتراضي: لا حاجة إلى أي خادم إضافي لموازنة التحميل.
+
+
 {{%  insert-safekit-farm-ar app="Windows"  %}}
+
+## الأسئلة الشائعة: بدائل Microsoft NLB {#faq-microsoft-nlb-alternatives}
+
+### أصبح Microsoft NLB مهملًا: ما هي البدائل؟ {#microsoft-nlb-is-deprecated-what-are-the-alternatives}
+
+**تقترح Microsoft استخدام Software Load Balancer (SLB)، الذي يتطلب بنية شبكات معرّفة بالبرمجيات (SDN).** أصبح NLB مهملًا في Windows Server: فهو لا يزال مضمّنًا ومدعومًا، لكنه لم يعد قيد التطوير وقد يُزال في إصدار مستقبلي. وتضع البدائل الأخرى طبقة موازنة تحميل مخصصة أمام الخوادم: خوادم وكيل عكسي مثل HAProxy أو NGINX أو Linux Virtual Server، مع Keepalived لعنوان IP الافتراضي، أو موازنات التحميل المادية أو السحابية. ويحافظ SafeKit على بنية NLB: إذ تتقاسم مرشحات الشبكة على خوادم التطبيقات حركة مرور عنوان IP افتراضي، دون خادم إضافي لموازنة التحميل ودون تكوين خاص للمحولات أو الموجّهات على شبكة الطبقة 2 نفسها والشبكة الفرعية IP نفسها. ويعمل SafeKit على Windows و Linux، ويعيد أيضًا تشغيل التطبيق عند اكتشاف عطل.
+
+Microsoft و Windows Server و Azure علامات تجارية لشركة Microsoft Corporation. و HAProxy علامة تجارية لشركة HAProxy Technologies, LLC. و F5 و BIG-IP و NGINX علامات تجارية لشركة F5, Inc. و NetScaler علامة تجارية لشركة Cloud Software Group, Inc. و Progress و Kemp و LoadMaster علامات تجارية لشركة Progress Software Corporation. و AWS علامة تجارية لشركة Amazon.com, Inc. أو الشركات التابعة لها.
 
 {{%  insert-safekit-hub-ar  %}}
 
