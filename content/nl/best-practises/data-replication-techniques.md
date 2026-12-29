@@ -1,11 +1,11 @@
 ---
 title: "Datareplicatietechnieken voor hoge beschikbaarheid"
 canonical: "https://safekit.eviden.com/nl/best-practises/data-replication-techniques/"
-description: "Technieken voor datareplicatie op database-, schijf- en bestandsniveau, en hoe SafeKit synchrone replicatie biedt zonder gedeelde opslag."
+description: "Database-, schijf- of bestandsreplicatie: SQL Server Always On, Oracle Data Guard, PostgreSQL en MySQL vergeleken met de bestandsreplicatie van SafeKit."
 category: "best-practises"
 lang: "nl"
-topics: "Datareplicatietechnieken op database- schijf- of bestandsniveau?, Vergelijkende tabellen tussen datareplicatietechnieken"
-hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
+topics: "Datareplicatietechnieken op database- schijf- of bestandsniveau?, Vergelijkende tabellen tussen datareplicatietechnieken, FAQ: databasereplicatie of bestandsreplicatie"
+hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques, faq-database-replication-vs-file-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.15 | Translation LLM | 52 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-data-replication-techniques.jpg"
@@ -18,6 +18,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Hoe verhoudt SafeKit zich tot SQL Server Always On, Oracle Data Guard of replicatie van PostgreSQL of MySQL?", "answer": "**SafeKit repliceert de volledige applicatie, niet alleen de database, op twee servers en met standaardedities van de databases.** De beschikbaarheidsgroepen van SQL Server Always On, Oracle Data Guard, PostgreSQL streaming replication en MySQL InnoDB Cluster repliceren het transactielogboek van één database-engine. Hun automatische failover vereist meestal extra componenten: Windows Server Failover Clustering voor SQL Server, Enterprise Edition en een observer op een derde computer voor Oracle Data Guard, een externe tool zoals Patroni voor PostgreSQL, en minstens drie instanties voor MySQL InnoDB Cluster. SafeKit repliceert de databasebestanden samen met de configuratiebestanden en andere applicatiegegevens, synchroon en in realtime. Het herstart de database en de applicatieservices op de andere server en resynchroniseert de defecte server automatisch wanneer die terugkomt. Native databasereplicatie blijft de betere keuze wanneer leesbare replica's of meer dan twee kopieën van de database nodig zijn."}]
+schemaMentions: [{"name": "SQL Server Always On availability groups", "maker": "Microsoft"}, {"name": "Oracle Data Guard", "maker": "Oracle"}, {"name": "PostgreSQL", "maker": "PostgreSQL Global Development Group"}, {"name": "MySQL InnoDB Cluster", "maker": "Oracle"}, {"name": "Patroni", "maker": "Zalando"}, {"name": "DRBD", "maker": "LINBIT"}]
 ---
 
 # Datareplicatietechnieken voor hoge beschikbaarheid {#data-replication-techniques-for-high-availability}
@@ -49,11 +51,20 @@ De onderstaande vergelijkingstabellen lichten de datareplicatietechnieken die do
 
 Het databasebeheersysteem repliceert zijn logbestanden tussen twee servers. Een voorbeeld hiervan is het [transactielogboek SQL Server](<https://learn.microsoft.com/en-us/sql/relational-databases/logs/the-transaction-log-sql-server>).
 
+De meest gebruikte replicatiefuncties voor databases zijn de beschikbaarheidsgroepen van Microsoft SQL Server Always On, Oracle Data Guard, PostgreSQL streaming replication en MySQL InnoDB Cluster. Ze repliceren het transactielogboek naar een of meer standby-servers, en hun automatische failover vereist meestal extra componenten:
+
+| Databasereplicatie | Synchrone modus | Automatische failover | Belangrijkste vereisten |
+|---|---|---|---|
+| Beschikbaarheidsgroepen van SQL Server Always On | Ja (synchrone commit) | Ja | Windows Server Failover Clustering (Pacemaker op Linux). Met de Standard-editie zijn basisbeschikbaarheidsgroepen beperkt tot 2 replica's en 1 database per groep |
+| Oracle Data Guard | Ja (Maximum Availability of Maximum Protection) | Ja, met fast-start failover | Enterprise Edition. Observer op een derde computer. Flashback Database om de vroegere primaire database automatisch opnieuw op te nemen |
+| PostgreSQL streaming replication | Ja, als synchrone standby-servers zijn geconfigureerd | Niet ingebouwd | Externe tool zoals Patroni (met een etcd-cluster), repmgr of pg_auto_failover |
+| MySQL InnoDB Cluster (Group Replication) | Ja (consensus tussen de leden) | Ja | Minstens 3 MySQL-instanties om één storing op te vangen. MySQL Router om clients om te leiden |
+
 Automatische failover vereist synchrone replicatie. Anders gaan de gegevens van de laatst vastgelegde transacties verloren op de secundaire server na een failover.
 
 Deze techniek repliceert een database, maar niet de andere gegevens van een toepassing. De failover van veel toepassingen vereist echter ook dat andere gegevens worden gerepliceerd, zoals configuratiebestanden.
 
-Wanneer een server crasht en een aantal databasebestanden verliest, is de failback niet automatisch. Een ervaren DBA moet de database op de defecte server herstellen.
+Wanneer een server crasht en een aantal databasebestanden verliest, is de failback niet automatisch. Een ervaren DBA moet de database op de defecte server herstellen. Als de databasebestanden intact zijn, kunnen sommige producten de vroegere primaire database automatisch opnieuw opnemen, bijvoorbeeld Oracle Data Guard met Flashback Database.
 
 ### Wat is de datareplicatietechniek op schijfniveau? {#what-is-the-data-replication-technique-at-disk-level}
 
@@ -79,6 +90,14 @@ De oplossing is heel eenvoudig te configureren. U hoeft alleen de paden van de t
 
 
 {{%  insert-safekit-mirror-comparison-table-nl  %}}
+
+## FAQ: databasereplicatie of bestandsreplicatie {#faq-database-replication-vs-file-replication}
+
+### Hoe verhoudt SafeKit zich tot SQL Server Always On, Oracle Data Guard of replicatie van PostgreSQL of MySQL? {#how-does-safekit-compare-with-database-replication}
+
+**SafeKit repliceert de volledige applicatie, niet alleen de database, op twee servers en met standaardedities van de databases.** De beschikbaarheidsgroepen van SQL Server Always On, Oracle Data Guard, PostgreSQL streaming replication en MySQL InnoDB Cluster repliceren het transactielogboek van één database-engine. Hun automatische failover vereist meestal extra componenten: Windows Server Failover Clustering voor SQL Server, Enterprise Edition en een observer op een derde computer voor Oracle Data Guard, een externe tool zoals Patroni voor PostgreSQL, en minstens drie instanties voor MySQL InnoDB Cluster. SafeKit repliceert de databasebestanden samen met de configuratiebestanden en andere applicatiegegevens, synchroon en in realtime. Het herstart de database en de applicatieservices op de andere server en resynchroniseert de defecte server automatisch wanneer die terugkomt. Native databasereplicatie blijft de betere keuze wanneer leesbare replica's of meer dan twee kopieën van de database nodig zijn.
+
+Microsoft, SQL Server en Windows Server zijn handelsmerken van Microsoft Corporation. Oracle en MySQL zijn gedeponeerde handelsmerken van Oracle en/of zijn dochterondernemingen. PostgreSQL is een gedeponeerd handelsmerk van de PostgreSQL Community Association of Canada. DRBD is een gedeponeerd handelsmerk van LINBIT.
 
 {{%  insert-safekit-hub-nl  %}}
 

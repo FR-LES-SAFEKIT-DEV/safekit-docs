@@ -1,11 +1,11 @@
 ---
 title: "Data replication techniques for high availability"
 canonical: "https://safekit.eviden.com/best-practises/data-replication-techniques/"
-description: "Data replication techniques at database, disk and file level, and how SafeKit provides synchronous replication without shared storage."
+description: "Database, disk and file replication compared: SQL Server Always On, Oracle Data Guard, PostgreSQL and MySQL vs SafeKit replication."
 category: "best-practises"
 lang: "en"
-topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques"
-hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques"
+topics: "Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques, FAQ: database replication or file replication"
+hashpart: "data-replication-techniques-at-database-level-disk-level-or-file-level, comparative-tables-between-data-replication-techniques, faq-database-replication-vs-file-replication"
 image: "/images/en/safekit-data-replication-techniques.jpg"
 display_image: "/images/en/safekit-data-replication-techniques.webp"
 image_alt: "Data replication techniques for high availability at database level, file level and disk level"
@@ -16,6 +16,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "How does SafeKit compare with SQL Server Always On, Oracle Data Guard, PostgreSQL or MySQL replication?", "answer": "**SafeKit replicates the whole application, not only the database, on two servers and with standard database editions.** SQL Server Always On availability groups, Oracle Data Guard, PostgreSQL streaming replication and MySQL InnoDB Cluster replicate the transaction log of a single database engine. Their automatic failover usually requires additional components: Windows Server Failover Clustering for SQL Server, Enterprise Edition and an observer on a third computer for Oracle Data Guard, an external tool such as Patroni for PostgreSQL, and at least three instances for MySQL InnoDB Cluster. SafeKit replicates the database files together with the configuration files and other application data, synchronously and in real time. It restarts the database and the application services on the other server, and resynchronizes the failed server automatically when it comes back. Native database replication remains the better choice when readable replicas or more than two copies of the database are required."}]
+schemaMentions: [{"name": "SQL Server Always On availability groups", "maker": "Microsoft"}, {"name": "Oracle Data Guard", "maker": "Oracle"}, {"name": "PostgreSQL", "maker": "PostgreSQL Global Development Group"}, {"name": "MySQL InnoDB Cluster", "maker": "Oracle"}, {"name": "Patroni", "maker": "Zalando"}, {"name": "DRBD", "maker": "LINBIT"}]
 ---
 
 # Data replication techniques for high availability {#data-replication-techniques-for-high-availability}
@@ -47,11 +49,20 @@ The comparison tables below explain in detail the data replication techniques im
 
 The database management system replicates its log files between two servers. An example is the [SQL Server transaction log](<https://learn.microsoft.com/en-us/sql/relational-databases/logs/the-transaction-log-sql-server>).
 
+The most widely used database replication features are Microsoft SQL Server Always On availability groups, Oracle Data Guard, PostgreSQL streaming replication and MySQL InnoDB Cluster. They replicate the transaction log to one or more standby servers, and their automatic failover usually requires additional components:
+
+| Database replication | Synchronous mode | Automatic failover | Main requirements |
+|---|---|---|---|
+| SQL Server Always On availability groups | Yes (synchronous-commit) | Yes | Windows Server Failover Clustering (Pacemaker on Linux). With Standard edition, basic availability groups are limited to 2 replicas and 1 database per group |
+| Oracle Data Guard | Yes (Maximum Availability or Maximum Protection) | Yes, with fast-start failover | Enterprise Edition. Observer on a third computer. Flashback Database to reinstate the former primary automatically |
+| PostgreSQL streaming replication | Yes, when synchronous standbys are configured | Not built in | External tool such as Patroni (with an etcd cluster), repmgr or pg_auto_failover |
+| MySQL InnoDB Cluster (Group Replication) | Yes (consensus between members) | Yes | At least 3 MySQL instances to tolerate one failure. MySQL Router to redirect clients |
+
 Automatic failover requires synchronous replication. Otherwise, the data of the last committed transactions is lost on the secondary server after a failover.
 
 This technique replicates a database, but not the other data of an application. However, the failover of many applications also requires other data to be replicated, such as configuration files.
 
-When a server crashes and loses some database files, the failback is not automatic. A skilled DBA must restore the database on the failed server.
+When a server crashes and loses some database files, the failback is not automatic. A skilled DBA must restore the database on the failed server. When the database files are intact, some products can reinstate the former primary automatically, for example Oracle Data Guard with Flashback Database.
 
 ### What is the data replication technique at disk level? {#what-is-the-data-replication-technique-at-disk-level}
 
@@ -77,6 +88,14 @@ The solution is very simple to configure. You only configure the paths of the di
 
 
 {{%  insert-safekit-mirror-comparison-table-en  %}}
+
+## FAQ: database replication or file replication {#faq-database-replication-vs-file-replication}
+
+### How does SafeKit compare with SQL Server Always On, Oracle Data Guard, PostgreSQL or MySQL replication? {#how-does-safekit-compare-with-database-replication}
+
+**SafeKit replicates the whole application, not only the database, on two servers and with standard database editions.** SQL Server Always On availability groups, Oracle Data Guard, PostgreSQL streaming replication and MySQL InnoDB Cluster replicate the transaction log of a single database engine. Their automatic failover usually requires additional components: Windows Server Failover Clustering for SQL Server, Enterprise Edition and an observer on a third computer for Oracle Data Guard, an external tool such as Patroni for PostgreSQL, and at least three instances for MySQL InnoDB Cluster. SafeKit replicates the database files together with the configuration files and other application data, synchronously and in real time. It restarts the database and the application services on the other server, and resynchronizes the failed server automatically when it comes back. Native database replication remains the better choice when readable replicas or more than two copies of the database are required.
+
+Microsoft, SQL Server and Windows Server are trademarks of Microsoft Corporation. Oracle and MySQL are registered trademarks of Oracle and/or its affiliates. PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada. DRBD is a registered trademark of LINBIT.
 
 {{%  insert-safekit-hub-en  %}}
 
