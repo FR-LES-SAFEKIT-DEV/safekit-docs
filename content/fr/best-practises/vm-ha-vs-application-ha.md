@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/fr/best-practises/vm-ha-vs-application-ha
 description: "HA de VM ou HA applicative : SafeKit offre les deux, avec réplication et basculement en temps réel et sans disque partagé. Quelle approche choisir ?"
 category: "best-practises"
 lang: "fr"
-topics: "Choisir votre stratégie de haute disponibilité : HA de VM ou HA applicative"
-hashpart: "safekit-ha-redundancy-choices"
+topics: "Choisir votre stratégie de haute disponibilité : HA de VM ou HA applicative, Solutions de HA de VM sans SAN, FAQ : HA de VM"
+hashpart: "safekit-ha-redundancy-choices, vm-ha-solutions-without-a-san, faq-vm-ha"
 translation: "translate_md 2026-11-20.8 | glossaire 2026-11-20.19 | Translation LLM | 59 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-vm-ha-vs-application-ha.jpg"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "SafeKit peut-il remplacer vSphere HA, un cluster Hyper-V ou StarWind Virtual SAN pour la HA de VM ?", "answer": "**Sous Hyper-V et KVM, oui, avec deux serveurs et sans stockage partagé.** Les modules Hyper-V et KVM de SafeKit répliquent de façon synchrone les fichiers de la machine virtuelle entre les disques locaux de deux serveurs et redémarrent la machine virtuelle sur l’autre serveur après une panne. La réplication, le basculement et la gestion du split brain sont intégrés dans le même produit. La HA de VM de SafeKit n’est pas compatible avec VMware vSphere. Lorsqu’un cluster d’hyperviseurs est déjà en place avec un SAN, vSAN ou Storage Spaces Direct, sa HA intégrée reste le choix naturel."}]
 ---
 
 # HA de VM ou HA applicative {#vm-ha-vs-application-ha}
@@ -37,6 +38,28 @@ HA de VM vs HA applicative : SafeKit propose les deux, avec réplication en temp
 ![Haute disponibilité de VM ou de l’application avec SafeKit : données répliquées et périmètre de reprise](/images/fr/vm-ha-vs-application-ha.svg "w:728")
 
 {{%  insert-vm-vs-app-ha-fr  %}}
+
+## Solutions de HA de VM sans SAN {#vm-ha-solutions-without-a-san}
+
+D’autres solutions redémarrent aussi les machines virtuelles sur un autre hôte après une panne. La plupart s’appuient sur un stockage partagé, ou sur une couche logicielle qui transforme les disques locaux des hôtes en stockage partagé.
+
+Solution | Stockage des machines virtuelles | Réplication entre hôtes | Basculement
+---|---|---|---
+VMware vSphere HA | Datastore partagé (SAN ou NFS) ou vSAN | Synchrone avec vSAN | Redémarrage de la VM par vSphere HA
+Hyper-V + Windows Server Failover Clustering | Cluster Shared Volumes sur un SAN, ou Storage Spaces Direct | Storage Replica dans un cluster étendu (synchrone ou asynchrone) | Redémarrage de la VM par Windows Server Failover Clustering
+StarWind Virtual SAN | Disques locaux présentés comme stockage partagé iSCSI ou NVMe-oF à Hyper-V, vSphere ou Proxmox VE | Miroir synchrone | Redémarrage de la VM par le cluster de l’hyperviseur
+Proxmox VE HA | Stockage partagé, Ceph ou ZFS local | Ceph, ou réplication de stockage ZFS toutes les minutes ou plus | Redémarrage de la VM par Proxmox VE HA
+SafeKit VM HA (Hyper-V, KVM) | Disques locaux de deux serveurs | Synchrone, au niveau fichier | Redémarrage de la VM par SafeKit
+
+Sous Windows Server Standard, Storage Replica ne réplique qu’un seul volume de 2 To au maximum. Proxmox VE indique que la combinaison de la HA et de la réplication de stockage ZFS peut perdre les données écrites depuis la dernière réplication. StarWind Virtual SAN fait partie de DataCore depuis 2025.
+
+## FAQ : HA de VM {#faq-vm-ha}
+
+### SafeKit peut-il remplacer vSphere HA, un cluster Hyper-V ou StarWind Virtual SAN pour la HA de VM ? {#can-safekit-replace-vsphere-ha-a-hyper-v-cluster-or-starwind}
+
+**Sous Hyper-V et KVM, oui, avec deux serveurs et sans stockage partagé.** Les modules Hyper-V et KVM de SafeKit répliquent de façon synchrone les fichiers de la machine virtuelle entre les disques locaux de deux serveurs et redémarrent la machine virtuelle sur l’autre serveur après une panne. La réplication, le basculement et la gestion du split brain sont intégrés dans le même produit. La HA de VM de SafeKit n’est pas compatible avec VMware vSphere. Lorsqu’un cluster d’hyperviseurs est déjà en place avec un SAN, vSAN ou Storage Spaces Direct, sa HA intégrée reste le choix naturel.
+
+VMware, vSphere et vSAN sont des marques de Broadcom Inc. Microsoft, Windows Server et Hyper-V sont des marques de Microsoft Corporation. StarWind et DataCore sont des marques de DataCore Software Corporation. Proxmox est une marque de Proxmox Server Solutions GmbH. Les autres noms sont des marques de leurs propriétaires respectifs.
 
 {{%  insert-safekit-hub-fr  %}}
 
