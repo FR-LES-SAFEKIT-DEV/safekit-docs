@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/best-practises/shared-nothing-architec
 description: "シェアードナッシングと共有ディスクアーキテクチャによる高可用性：SafeKit サーバー間でデータを複製し、SAN コストを回避する方法。"
 category: "best-practises"
 lang: "ja"
-topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所"
-hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
+topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所, FAQ：シェアードナッシングクラスターと共有ディスククラスター"
+hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons, faq-shared-nothing-vs-shared-disk-cluster"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "SafeKit は Windows Server Failover Clustering や Pacemaker などの共有ディスク型フェイルオーバークラスターの代わりになりますか？", "answer": "**はい、2 台のサーバーで動作し、データをレプリケートできるアプリケーションであれば代わりになります**。Windows Server Failover Clustering、Pacemaker、Veritas InfoScale は通常、アプリケーションデータのために共有ディスクアレイ (SAN) または別のディスクレプリケーション製品を使用します。SafeKit は、2 台の標準サーバーのローカルディスク間でアプリケーションのディレクトリをリアルタイムにレプリケートし、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合しています。SAN もクォーラムディスクも必要ありません。すでに SAN があり、IT チームが非常に大規模なデータベースを管理している場合は、共有ディスククラスターが引き続き適しています。"}]
 ---
 
 # シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}
@@ -49,11 +50,24 @@ schemaType: "TechArticle"
 
 共有ディスクアーキテクチャはディスクを共有する 2 台のサーバーをベースにしています。ハードウェアまたはソフトウェアに障害が発生した場合、アプリケーションは自動的にもう一方のサーバーで再起動します。Microsoft フェイルオーバークラスタリングは、共有ディスクアーキテクチャの一例です。詳細については、[フェイルオーバークラスタリングのハードウェア要件](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>)を参照してください。
 
-このアーキテクチャは、ハードウェア上の制約があります。具体的には、特定の外部共有ストレージ、サーバー内部の特定のカード、およびサーバーと共有ストレージ間の特定のスイッチです。
+その他の一般的な共有ディスク型フェイルオーバークラスターとしては、Red Hat Enterprise Linux High Availability や SUSE Linux Enterprise High Availability などの Pacemaker クラスター、Veritas InfoScale、NEC EXPRESSCLUSTER X、共有データストアを使用する VMware vSphere HA があります。Dell などのサーバーベンダーも、自社のサーバーと共有ストレージアレイを Microsoft フェイルオーバークラスタリングと組み合わせた PowerEdge クラスター構成を文書化しています。仮想マシン全体の高可用性については、[VM HA とアプリケーション HA の比較](</ja/best-practises/vm-ha-vs-application-ha/>)を参照してください。
+
+これらの製品の多くは、共有ストレージを不要にするディスクレプリケーションのオプションも提供しています。
+
+製品 | 共有ディスク構成 | ディスクレプリケーションのオプション
+---|---|---
+Windows Server Failover Clustering | SAN または Cluster Shared Volumes | Storage Replica、Storage Spaces Direct、または SIOS DataKeeper Cluster Edition
+Pacemaker | 共有 LVM ボリュームまたは GFS2 | DRBD
+Veritas InfoScale | 共有ディスクグループ | Veritas InfoScale Volume Replicator
+NEC EXPRESSCLUSTER X | 共有ディスク上のディスクリソース | ミラーディスクリソース、または共有ディスクを別のサイトにミラーリングするハイブリッドディスクリソース
+
+これらのオプションはブロックレベルでデータをレプリケートします。SafeKit のバイトレベルのファイルレプリケーションとの違いについては、[バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの比較](</ja/best-practises/byte-level-file-replication-vs-block-level-disk-replication/>)で説明しています。
+
+このアーキテクチャには、通常、ハードウェア上の制約があります。具体的には、特定の外部共有ストレージ、サーバー内部の特定のカード、およびサーバーと共有ストレージ間の特定のスイッチです。
 
 共有ディスクアーキテクチャはアプリケーションデータの構成に大きな影響を与えます。フェイルオーバー後にアプリケーションを再起動できるように、すべてのアプリケーションデータを共有ディスク上に配置する必要があります。
 
-さらに、フェイルオーバー時には、共有ディスク上でファイルシステムのリカバリ手順を実行する必要があります。これにより、目標復旧時間 (RTO) が長くなります。
+さらに、フェイルオーバー時には、共有ディスク上で通常、ファイルシステムのリカバリ手順が実行されます。これにより、目標復旧時間 (RTO) が長くなります。
 
 最後に、このソリューションは設定が容易ではありません。特定のハードウェアを設定するには、ハードウェアのスキルが必要です。アプリケーションデータを共有ディスクに配置するには、アプリケーションのスキルも必要です。
 
@@ -75,6 +89,15 @@ schemaType: "TechArticle"
 
 
 {{%  insert-safekit-shared-nothing-vs-shared-disk-table-ja  %}}
+
+## FAQ：シェアードナッシングクラスターと共有ディスククラスター {#faq-shared-nothing-vs-shared-disk-cluster}
+
+### SafeKit は Windows Server Failover Clustering や Pacemaker などの共有ディスク型フェイルオーバークラスターの代わりになりますか？ {#can-safekit-replace-a-shared-disk-failover-cluster}
+
+**はい、2 台のサーバーで動作し、データをレプリケートできるアプリケーションであれば代わりになります**。Windows Server Failover Clustering、Pacemaker、Veritas InfoScale は通常、アプリケーションデータのために共有ディスクアレイ (SAN) または別のディスクレプリケーション製品を使用します。SafeKit は、2 台の標準サーバーのローカルディスク間でアプリケーションのディレクトリをリアルタイムにレプリケートし、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合しています。SAN もクォーラムディスクも必要ありません。すでに SAN があり、IT チームが非常に大規模なデータベースを管理している場合は、共有ディスククラスターが引き続き適しています。
+
+Microsoft および Windows Server は Microsoft Corporation の商標です。Red Hat は Red Hat, Inc. の商標です。SUSE は SUSE LLC の商標です。Veritas および InfoScale は、それぞれの所有者の商標です。VMware および vSphere は Broadcom Inc. の商標です。DRBD は LINBIT の商標です。EXPRESSCLUSTER は NEC Corporation の商標です。Dell および PowerEdge は Dell Inc. の商標です。SIOS DataKeeper は SIOS Technology Corp. の商標です。
+
 
 {{%  insert-safekit-hub-ja  %}}
 

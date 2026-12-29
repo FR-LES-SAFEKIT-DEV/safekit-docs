@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/best-practises/shared-nothing-architectur
 description: "Shared-nothing vs shared-disk architecture for high availability: how SafeKit replicates data between servers and avoids SAN costs."
 category: "best-practises"
 lang: "en"
-topics: "Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons"
-hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
+topics: "Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons, FAQ: shared-nothing vs. shared-disk cluster"
+hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons, faq-shared-nothing-vs-shared-disk-cluster"
 image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
 display_image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.webp"
 image_alt: "Shared nothing architecture with replicated local disks versus shared disk architecture with a single disk array"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Can SafeKit replace a shared-disk failover cluster such as Windows Server Failover Clustering or Pacemaker?", "answer": "**Yes, for an application that runs on two servers and whose data can be replicated.** Windows Server Failover Clustering, Pacemaker and Veritas InfoScale usually rely on a shared disk array (SAN), or on a separate disk replication product, for the application data. SafeKit replicates the application directories in real time between the local disks of two standard servers and includes failover, virtual IP and application monitoring in a single product, with no SAN and no quorum disk. A shared-disk cluster remains relevant when a SAN is already in place and an IT team manages very large databases."}]
 ---
 
 # Shared-nothing vs. shared-disk architecture {#shared-nothing-vs-shared-disk-architecture}
@@ -47,11 +48,24 @@ The comparison tables below detail the differences between a shared disk archite
 
 A shared disk architecture is based on two servers that share a disk. In case of hardware or software failure, the application automatically restarts on the other server. Microsoft failover clustering is an example of a shared disk architecture. For details, see [Failover clustering hardware requirements](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>).
 
-This architecture has hardware constraints: specific external shared storage, specific cards inside the servers, and specific switches between the servers and the shared storage.
+Other common shared-disk failover clusters include Pacemaker clusters such as Red Hat Enterprise Linux High Availability and SUSE Linux Enterprise High Availability, Veritas InfoScale, NEC EXPRESSCLUSTER X and VMware vSphere HA with shared datastores. Server vendors such as Dell also document PowerEdge cluster configurations that combine their servers and shared storage arrays with Microsoft failover clustering. For the high availability of whole virtual machines, see [VM HA vs. application HA](</best-practises/vm-ha-vs-application-ha/>).
+
+Most of these products also offer a disk replication option that avoids shared storage:
+
+Product | Shared-disk configuration | Disk replication option
+---|---|---
+Windows Server Failover Clustering | SAN or Cluster Shared Volumes | Storage Replica, Storage Spaces Direct or SIOS DataKeeper Cluster Edition
+Pacemaker | Shared LVM volumes or GFS2 | DRBD
+Veritas InfoScale | Shared disk groups | Veritas InfoScale Volume Replicator
+NEC EXPRESSCLUSTER X | Disk resources on a shared disk | Mirror disk resources, or hybrid disk resources that mirror a shared disk to another site
+
+These options replicate data at block level. The differences with the byte-level file replication of SafeKit are explained in [Byte-level file replication vs. block-level disk replication](</best-practises/byte-level-file-replication-vs-block-level-disk-replication/>).
+
+This architecture usually has hardware constraints: specific external shared storage, specific cards inside the servers, and specific switches between the servers and the shared storage.
 
 A shared disk architecture has a strong impact on the organization of application data. All application data must be located on the shared disk, so that the application can restart after a failover.
 
-Moreover, on failover, a file system recovery procedure must run on the shared disk. This increases the recovery time objective (RTO).
+Moreover, on failover, a file system recovery procedure usually runs on the shared disk. This increases the recovery time objective (RTO).
 
 Finally, the solution is not easy to configure. Hardware skills are required to configure the specific hardware. Application skills are also required to place application data on the shared disk.
 
@@ -73,6 +87,15 @@ Finally, the solution is very simple to configure. You only configure the paths 
 
 
 {{%  insert-safekit-shared-nothing-vs-shared-disk-table-en  %}}
+
+## FAQ: shared-nothing vs. shared-disk cluster {#faq-shared-nothing-vs-shared-disk-cluster}
+
+### Can SafeKit replace a shared-disk failover cluster such as Windows Server Failover Clustering or Pacemaker? {#can-safekit-replace-a-shared-disk-failover-cluster}
+
+**Yes, for an application that runs on two servers and whose data can be replicated.** Windows Server Failover Clustering, Pacemaker and Veritas InfoScale usually rely on a shared disk array (SAN), or on a separate disk replication product, for the application data. SafeKit replicates the application directories in real time between the local disks of two standard servers and includes failover, virtual IP and application monitoring in a single product, with no SAN and no quorum disk. A shared-disk cluster remains relevant when a SAN is already in place and an IT team manages very large databases.
+
+Microsoft and Windows Server are trademarks of Microsoft Corporation. Red Hat is a trademark of Red Hat, Inc. SUSE is a trademark of SUSE LLC. Veritas and InfoScale are trademarks of their respective owners. VMware and vSphere are trademarks of Broadcom Inc. DRBD is a trademark of LINBIT. EXPRESSCLUSTER is a trademark of NEC Corporation. Dell and PowerEdge are trademarks of Dell Inc. SIOS DataKeeper is a trademark of SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-en  %}}
 

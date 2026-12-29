@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-pt/best-practises/shared-nothing-archi
 description: "Arquitetura sem partilha vs. arquitetura de disco partilhado para alta disponibilidade: como SafeKit replica dados entre servidores e evita custos SAN."
 category: "best-practises"
 lang: "pt-pt"
-topics: "Arquitetura sem partilha vs. arquitetura de disco partilhado para clusters de alta disponibilidade, Arquitetura sem partilha vs. arquitetura de disco partilhado: Prós e Contras"
-hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
+topics: "Arquitetura sem partilha vs. arquitetura de disco partilhado para clusters de alta disponibilidade, Arquitetura sem partilha vs. arquitetura de disco partilhado: Prós e Contras, Perguntas frequentes: cluster sem partilha ou cluster de disco partilhado"
+hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons, faq-shared-nothing-vs-shared-disk-cluster"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "O SafeKit pode substituir um cluster de failover de disco partilhado como o Windows Server Failover Clustering ou o Pacemaker?", "answer": "**Sim, para uma aplicação que é executada em dois servidores e cujos dados podem ser replicados.** O Windows Server Failover Clustering, o Pacemaker e o Veritas InfoScale recorrem geralmente a um storage partilhado (SAN), ou a um produto de replicação de disco separado, para os dados da aplicação. O SafeKit replica em tempo real os diretórios da aplicação entre os discos locais de dois servidores padrão e integra num único produto o failover, o endereço IP virtual e a monitorização da aplicação, sem SAN e sem disco de quórum. Um cluster de disco partilhado continua pertinente quando já existe uma SAN e uma equipa de TI gere bases de dados muito grandes."}]
 ---
 
 # Arquitetura sem partilha vs. disco partilhado {#shared-nothing-vs-shared-disk-architecture}
@@ -49,11 +50,24 @@ As tabelas de comparação abaixo detalham as diferenças entre uma arquitetura 
 
 Uma arquitetura de disco partilhado baseia-se em dois servidores que partilham um disco. Em caso de falha de hardware ou software, a aplicação reinicia automaticamente no outro servidor. O clustering de failover Microsoft é um exemplo de uma arquitetura de disco partilhado. Para obter mais detalhes, consulte [Requisitos de hardware para clustering de failover](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>).
 
-Esta arquitetura tem restrições de hardware: armazenamento partilhado externo específico, placas específicas dentro dos servidores e comutadores específicos entre os servidores e o armazenamento partilhado.
+Outros clusters de failover de disco partilhado comuns são os clusters Pacemaker como o Red Hat Enterprise Linux High Availability e o SUSE Linux Enterprise High Availability, o Veritas InfoScale, o NEC EXPRESSCLUSTER X e o VMware vSphere HA com datastores partilhados. Fabricantes de servidores como a Dell também documentam configurações de cluster PowerEdge que combinam os seus servidores e storages partilhados com o clustering de failover Microsoft. Para a alta disponibilidade de máquinas virtuais inteiras, consulte [HA de VM vs. HA de aplicações](</pt-pt/best-practises/vm-ha-vs-application-ha/>).
+
+A maioria destes produtos também oferece uma opção de replicação de disco que dispensa o armazenamento partilhado:
+
+Produto | Configuração de disco partilhado | Opção de replicação de disco
+---|---|---
+Windows Server Failover Clustering | SAN ou Cluster Shared Volumes | Storage Replica, Storage Spaces Direct ou SIOS DataKeeper Cluster Edition
+Pacemaker | Volumes LVM partilhados ou GFS2 | DRBD
+Veritas InfoScale | Grupos de discos partilhados | Veritas InfoScale Volume Replicator
+NEC EXPRESSCLUSTER X | Recursos de disco num disco partilhado | Recursos de disco espelhado, ou recursos de disco híbrido que espelham um disco partilhado noutro local
+
+Estas opções replicam os dados ao nível de bloco. As diferenças em relação à replicação de ficheiros ao nível de byte do SafeKit são explicadas em [Replicação de ficheiros ao nível de byte vs. replicação de disco ao nível de bloco](</pt-pt/best-practises/byte-level-file-replication-vs-block-level-disk-replication/>).
+
+Esta arquitetura tem geralmente restrições de hardware: armazenamento partilhado externo específico, placas específicas dentro dos servidores e comutadores específicos entre os servidores e o armazenamento partilhado.
 
 Uma arquitetura de disco partilhado tem um forte impacto na organização dos dados da aplicação. Todos os dados da aplicação devem estar localizados no disco partilhado, para que a aplicação possa ser reiniciada após um failover.
 
-Além disso, em caso de failover, um procedimento de recuperação do sistema de ficheiros deve ser executado no disco partilhado. Isto aumenta o tempo objetivo de recuperação (RTO).
+Além disso, em caso de failover, um procedimento de recuperação do sistema de ficheiros é geralmente executado no disco partilhado. Isto aumenta o tempo objetivo de recuperação (RTO).
 
 Finalmente, a solução não é fácil de configurar. São necessárias competências de hardware para configurar o hardware específico. São também necessárias competências de aplicação para colocar os dados da aplicação no disco partilhado.
 
@@ -75,6 +89,15 @@ Finalmente, a solução é muito simples de configurar. Basta configurar os cami
 
 
 {{%  insert-safekit-shared-nothing-vs-shared-disk-table-pt-pt  %}}
+
+## Perguntas frequentes: cluster sem partilha ou cluster de disco partilhado {#faq-shared-nothing-vs-shared-disk-cluster}
+
+### O SafeKit pode substituir um cluster de failover de disco partilhado como o Windows Server Failover Clustering ou o Pacemaker? {#can-safekit-replace-a-shared-disk-failover-cluster}
+
+**Sim, para uma aplicação que é executada em dois servidores e cujos dados podem ser replicados.** O Windows Server Failover Clustering, o Pacemaker e o Veritas InfoScale recorrem geralmente a um storage partilhado (SAN), ou a um produto de replicação de disco separado, para os dados da aplicação. O SafeKit replica em tempo real os diretórios da aplicação entre os discos locais de dois servidores padrão e integra num único produto o failover, o endereço IP virtual e a monitorização da aplicação, sem SAN e sem disco de quórum. Um cluster de disco partilhado continua pertinente quando já existe uma SAN e uma equipa de TI gere bases de dados muito grandes.
+
+Microsoft e Windows Server são marcas comerciais da Microsoft Corporation. Red Hat é uma marca comercial da Red Hat, Inc. SUSE é uma marca comercial da SUSE LLC. Veritas e InfoScale são marcas comerciais dos respetivos proprietários. VMware e vSphere são marcas comerciais da Broadcom Inc. DRBD é uma marca comercial da LINBIT. EXPRESSCLUSTER é uma marca comercial da NEC Corporation. Dell e PowerEdge são marcas comerciais da Dell Inc. SIOS DataKeeper é uma marca comercial da SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-pt-pt  %}}
 

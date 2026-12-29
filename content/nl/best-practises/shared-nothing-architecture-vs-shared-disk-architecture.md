@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/nl/best-practises/shared-nothing-architec
 description: "Shared-nothing versus shared-disk-architectuur voor hoge beschikbaarheid: hoe SafeKit gegevens repliceert tussen servers en SAN-kosten vermijdt."
 category: "best-practises"
 lang: "nl"
-topics: "Shared-nothing-architectuur versus architectuur met gedeelde schijf voor high-availability-clusters, Shared-nothing-architectuur versus architectuur met gedeelde schijf: voor- en nadelen"
-hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
+topics: "Shared-nothing-architectuur versus architectuur met gedeelde schijf voor high-availability-clusters, Shared-nothing-architectuur versus architectuur met gedeelde schijf: voor- en nadelen, FAQ: shared-nothing-cluster of cluster met gedeelde schijf"
+hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons, faq-shared-nothing-vs-shared-disk-cluster"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 52 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Kan SafeKit een failovercluster met gedeelde schijf zoals Windows Server Failover Clustering of Pacemaker vervangen?", "answer": "**Ja, voor een applicatie die op twee servers draait en waarvan de gegevens kunnen worden gerepliceerd.** Windows Server Failover Clustering, Pacemaker en Veritas InfoScale steunen voor de applicatiegegevens doorgaans op een gedeelde schijfarray (SAN) of op een apart product voor schijfreplicatie. SafeKit repliceert de mappen van de applicatie in realtime tussen de lokale schijven van twee standaardservers en combineert failover, een virtueel IP-adres en bewaking van de applicatie in één product, zonder SAN en zonder quorumschijf. Een cluster met gedeelde schijf blijft relevant wanneer er al een SAN aanwezig is en een IT-team zeer grote databases beheert."}]
 ---
 
 # Shared-nothing- versus shared-disk-architectuur {#shared-nothing-vs-shared-disk-architecture}
@@ -49,11 +50,24 @@ De onderstaande vergelijkingstabellen beschrijven de verschillen tussen een arch
 
 Een architectuur met gedeelde schijf is gebaseerd op twee servers die een schijf delen. In geval van hardware- of softwarefouten wordt de toepassing automatisch opnieuw gestart op de andere server. Microsoft-failoverclustering is een voorbeeld van een architectuur met gedeelde schijf. Zie [Hardwarevereisten voor failoverclustering](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>) voor meer informatie.
 
-Deze architectuur heeft hardwarebeperkingen: specifieke externe gedeelde opslag, specifieke kaarten in de servers en specifieke switches tussen de servers en de gedeelde opslag.
+Andere veelgebruikte failoverclusters met gedeelde schijf zijn Pacemaker-clusters zoals Red Hat Enterprise Linux High Availability en SUSE Linux Enterprise High Availability, Veritas InfoScale, NEC EXPRESSCLUSTER X en VMware vSphere HA met gedeelde datastores. Serverfabrikanten zoals Dell documenteren ook PowerEdge-clusterconfiguraties die hun servers en gedeelde opslagarrays combineren met Microsoft-failoverclustering. Zie voor de hoge beschikbaarheid van volledige virtuele machines [VM-HA versus applicatie-HA](</nl/best-practises/vm-ha-vs-application-ha/>).
+
+De meeste van deze producten bieden ook een optie voor schijfreplicatie zonder gedeelde opslag:
+
+Product | Configuratie met gedeelde schijf | Optie voor schijfreplicatie
+---|---|---
+Windows Server Failover Clustering | SAN of Cluster Shared Volumes | Storage Replica, Storage Spaces Direct of SIOS DataKeeper Cluster Edition
+Pacemaker | Gedeelde LVM-volumes of GFS2 | DRBD
+Veritas InfoScale | Gedeelde schijfgroepen | Veritas InfoScale Volume Replicator
+NEC EXPRESSCLUSTER X | Schijfresources op een gedeelde schijf | Spiegelschijfresources, of hybride schijfresources die een gedeelde schijf naar een andere locatie spiegelen
+
+Deze opties repliceren gegevens op blokniveau. De verschillen met de bestandsreplicatie op byteniveau van SafeKit worden uitgelegd in [Bestandsreplicatie op byteniveau versus schijfreplicatie op blokniveau](</nl/best-practises/byte-level-file-replication-vs-block-level-disk-replication/>).
+
+Deze architectuur heeft doorgaans hardwarebeperkingen: specifieke externe gedeelde opslag, specifieke kaarten in de servers en specifieke switches tussen de servers en de gedeelde opslag.
 
 Een architectuur met gedeelde schijf heeft een grote invloed op de organisatie van applicatiegegevens. Alle applicatiegegevens moeten zich op de gedeelde schijf bevinden, zodat de applicatie opnieuw kan worden gestart na een failover.
 
-Bovendien moet bij een failover een procedure voor het herstellen van het bestandssysteem op de gedeelde schijf worden uitgevoerd. Dit verlengt de hersteldoelstelling (RTO).
+Bovendien wordt bij een failover doorgaans een procedure voor het herstellen van het bestandssysteem op de gedeelde schijf uitgevoerd. Dit verlengt de hersteldoelstelling (RTO).
 
 Tot slot is de oplossing niet eenvoudig te configureren. Er zijn hardwarevaardigheden vereist om de specifieke hardware te configureren. Er zijn ook applicatievaardigheden vereist om applicatiegegevens op de gedeelde schijf te plaatsen.
 
@@ -75,6 +89,15 @@ Tot slot is de oplossing zeer eenvoudig te configureren. U hoeft alleen de paden
 
 
 {{%  insert-safekit-shared-nothing-vs-shared-disk-table-nl  %}}
+
+## FAQ: shared-nothing-cluster of cluster met gedeelde schijf {#faq-shared-nothing-vs-shared-disk-cluster}
+
+### Kan SafeKit een failovercluster met gedeelde schijf zoals Windows Server Failover Clustering of Pacemaker vervangen? {#can-safekit-replace-a-shared-disk-failover-cluster}
+
+**Ja, voor een applicatie die op twee servers draait en waarvan de gegevens kunnen worden gerepliceerd.** Windows Server Failover Clustering, Pacemaker en Veritas InfoScale steunen voor de applicatiegegevens doorgaans op een gedeelde schijfarray (SAN) of op een apart product voor schijfreplicatie. SafeKit repliceert de mappen van de applicatie in realtime tussen de lokale schijven van twee standaardservers en combineert failover, een virtueel IP-adres en bewaking van de applicatie in één product, zonder SAN en zonder quorumschijf. Een cluster met gedeelde schijf blijft relevant wanneer er al een SAN aanwezig is en een IT-team zeer grote databases beheert.
+
+Microsoft en Windows Server zijn handelsmerken van Microsoft Corporation. Red Hat is een handelsmerk van Red Hat, Inc. SUSE is een handelsmerk van SUSE LLC. Veritas en InfoScale zijn handelsmerken van hun respectieve eigenaars. VMware en vSphere zijn handelsmerken van Broadcom Inc. DRBD is een handelsmerk van LINBIT. EXPRESSCLUSTER is een handelsmerk van NEC Corporation. Dell en PowerEdge zijn handelsmerken van Dell Inc. SIOS DataKeeper is een handelsmerk van SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-nl  %}}
 

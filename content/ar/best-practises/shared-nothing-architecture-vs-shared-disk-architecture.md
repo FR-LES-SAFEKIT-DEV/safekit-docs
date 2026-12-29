@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/best-practises/shared-nothing-architec
 description: "البنية بدون مشاركة مقابل البنية القائمة على القرص المشترك لتحقيق التوافر العالي: كيف ينسخ SafeKit البيانات بين الخوادم ويتجنب تكاليف SAN."
 category: "best-practises"
 lang: "ar"
-topics: "بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك لمجموعات التوافر العالي, بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك: الإيجابيات والسلبيات"
-hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons"
+topics: "بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك لمجموعات التوافر العالي, بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك: الإيجابيات والسلبيات, الأسئلة الشائعة: مجموعة عدم المشاركة أم مجموعة القرص المشترك"
+hashpart: "shared-nothing-architecture-vs-shared-disk-architecture-for-high-availability-clusters, shared-nothing-architecture-vs-shared-disk-architecture-pros-and-cons, faq-shared-nothing-vs-shared-disk-cluster"
 translation: "translate_md 2026-11-20.7 | glossaire 2026-11-20.14 | Translation LLM | 44 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 image: "/images/en/safekit-shared-nothing-vs-shared-disk-architecture.jpg"
@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "هل يمكن لـ SafeKit أن يحل محل مجموعة تجاوز فشل ذات قرص مشترك مثل Windows Server Failover Clustering أو Pacemaker؟", "answer": "**نعم، بالنسبة إلى تطبيق يعمل على خادمين ويمكن نسخ بياناته.** تعتمد Windows Server Failover Clustering و Pacemaker و Veritas InfoScale عادةً على مصفوفة أقراص مشتركة (SAN)، أو على منتج منفصل لنسخ الأقراص المتماثل، لتخزين بيانات التطبيق. أما SafeKit فينسخ مجلدات التطبيق في الوقت الفعلي بين الأقراص المحلية لخادمين قياسيين، ويدمج في منتج واحد التحويل التلقائي (failover) وعنوان IP الافتراضي ومراقبة التطبيق، دون SAN ودون قرص نصاب. وتظل مجموعة القرص المشترك مناسبة عندما تكون شبكة SAN موجودة بالفعل ويدير فريق تقنية المعلومات قواعد بيانات كبيرة جدًا."}]
 ---
 
 # البنية بدون مشاركة مقابل بنية القرص المشترك {#shared-nothing-vs-shared-disk-architecture}
@@ -49,11 +50,24 @@ schemaType: "TechArticle"
 
 تعتمد بنية القرص المشترك على خادمين يتشاركان قرصًا واحدًا. في حالة حدوث عطل في الأجهزة أو البرامج، تتم إعادة تشغيل التطبيق تلقائيًا على الخادم الآخر. تُعد ميزة تجميع تجاوز الفشل Microsoft مثالًا على بنية القرص المشترك. لمزيد من التفاصيل، راجع [متطلبات أجهزة تجميع تجاوز الفشل](<https://learn.microsoft.com/en-us/windows-server/failover-clustering/clustering-requirements>).
 
-تخضع هذه البنية لقيود على الأجهزة: تخزين مشترك خارجي محدد، وبطاقات محددة داخل الخوادم، ومحولات محددة بين الخوادم والتخزين المشترك.
+ومن مجموعات تجاوز الفشل الشائعة الأخرى ذات القرص المشترك مجموعات Pacemaker مثل Red Hat Enterprise Linux High Availability و SUSE Linux Enterprise High Availability، و Veritas InfoScale، و NEC EXPRESSCLUSTER X، و VMware vSphere HA مع مخازن بيانات مشتركة. كما توثّق شركات تصنيع الخوادم مثل Dell تكوينات مجموعات PowerEdge التي تجمع خوادمها ومصفوفات التخزين المشتركة مع ميزة تجميع تجاوز الفشل من Microsoft. وللتوافر العالي للأجهزة الافتراضية بأكملها، راجع [التوافر العالي للأجهزة الافتراضية مقابل التوافر العالي للتطبيقات](</ar/best-practises/vm-ha-vs-application-ha/>).
+
+وتوفر معظم هذه المنتجات أيضًا خيارًا لنسخ الأقراص المتماثل يغني عن التخزين المشترك:
+
+المنتج | تكوين القرص المشترك | خيار نسخ الأقراص المتماثل
+---|---|---
+Windows Server Failover Clustering | SAN أو Cluster Shared Volumes | Storage Replica أو Storage Spaces Direct أو SIOS DataKeeper Cluster Edition
+Pacemaker | وحدات تخزين LVM مشتركة أو GFS2 | DRBD
+Veritas InfoScale | مجموعات أقراص مشتركة | Veritas InfoScale Volume Replicator
+NEC EXPRESSCLUSTER X | موارد أقراص على قرص مشترك | موارد الأقراص المعكوسة، أو موارد الأقراص الهجينة التي تعكس قرصًا مشتركًا إلى موقع آخر
+
+تنسخ هذه الخيارات البيانات على مستوى الكتلة. ويتم شرح الاختلافات مع نسخ الملفات على مستوى البايت في SafeKit في [نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة](</ar/best-practises/byte-level-file-replication-vs-block-level-disk-replication/>).
+
+تخضع هذه البنية عادةً لقيود على الأجهزة: تخزين مشترك خارجي محدد، وبطاقات محددة داخل الخوادم، ومحولات محددة بين الخوادم والتخزين المشترك.
 
 تؤثر بنية القرص المشترك بشكل كبير على تنظيم بيانات التطبيق. يجب أن تكون جميع بيانات التطبيق موجودة على القرص المشترك، بحيث يمكن للتطبيق إعادة التشغيل بعد تجاوز الفشل.
 
-علاوة على ذلك، عند حدوث تجاوز الفشل، يجب تشغيل إجراء استرداد نظام الملفات على القرص المشترك. وهذا يزيد من هدف وقت الاسترداد (RTO).
+علاوة على ذلك، عند حدوث تجاوز الفشل، يتم عادةً تشغيل إجراء استرداد نظام الملفات على القرص المشترك. وهذا يزيد من هدف وقت الاسترداد (RTO).
 
 أخيرًا، ليس من السهل تكوين الحل. تتطلب عملية التكوين مهارات في الأجهزة لتكوين الأجهزة المحددة. كما تتطلب مهارات في التطبيقات لوضع بيانات التطبيقات على القرص المشترك.
 
@@ -75,6 +89,15 @@ schemaType: "TechArticle"
 
 
 {{%  insert-safekit-shared-nothing-vs-shared-disk-table-ar  %}}
+
+## الأسئلة الشائعة: مجموعة عدم المشاركة أم مجموعة القرص المشترك {#faq-shared-nothing-vs-shared-disk-cluster}
+
+### هل يمكن لـ SafeKit أن يحل محل مجموعة تجاوز فشل ذات قرص مشترك مثل Windows Server Failover Clustering أو Pacemaker؟ {#can-safekit-replace-a-shared-disk-failover-cluster}
+
+**نعم، بالنسبة إلى تطبيق يعمل على خادمين ويمكن نسخ بياناته.** تعتمد Windows Server Failover Clustering و Pacemaker و Veritas InfoScale عادةً على مصفوفة أقراص مشتركة (SAN)، أو على منتج منفصل لنسخ الأقراص المتماثل، لتخزين بيانات التطبيق. أما SafeKit فينسخ مجلدات التطبيق في الوقت الفعلي بين الأقراص المحلية لخادمين قياسيين، ويدمج في منتج واحد التحويل التلقائي (failover) وعنوان IP الافتراضي ومراقبة التطبيق، دون SAN ودون قرص نصاب. وتظل مجموعة القرص المشترك مناسبة عندما تكون شبكة SAN موجودة بالفعل ويدير فريق تقنية المعلومات قواعد بيانات كبيرة جدًا.
+
+Microsoft و Windows Server علامتان تجاريتان لشركة Microsoft Corporation. Red Hat علامة تجارية لشركة Red Hat, Inc. SUSE علامة تجارية لشركة SUSE LLC. Veritas و InfoScale علامتان تجاريتان لمالكيهما. VMware و vSphere علامتان تجاريتان لشركة Broadcom Inc. DRBD علامة تجارية لشركة LINBIT. EXPRESSCLUSTER علامة تجارية لشركة NEC Corporation. Dell و PowerEdge علامتان تجاريتان لشركة Dell Inc. SIOS DataKeeper علامة تجارية لشركة SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-ar  %}}
 
