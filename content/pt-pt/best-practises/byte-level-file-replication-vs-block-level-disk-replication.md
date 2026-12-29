@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-pt/best-practises/byte-level-file-repl
 description: "Replicação de ficheiros ao nível do byte vs replicação de disco ao nível do bloco: como o SafeKit replica só os dados alterados, sem perda de dados e com failover rápido."
 category: "best-practises"
 lang: "pt-pt"
-topics: "Replicação de ficheiros ao nível de bytes versus replicação de disco ao nível de blocos num cluster de alta disponibilidade, Vantagens e desvantagens da replicação de ficheiros ao nível de bytes versus a replicação de discos ao nível de blocos"
-hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
+topics: "Replicação de ficheiros ao nível de bytes versus replicação de disco ao nível de blocos num cluster de alta disponibilidade, Vantagens e desvantagens da replicação de ficheiros ao nível de bytes versus a replicação de discos ao nível de blocos, Perguntas frequentes: replicação de ficheiros ou replicação de blocos"
+hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication, faq-file-replication-vs-block-replication"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.9 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.jpg"
 display_image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "O SafeKit é uma alternativa ao DRBD, ao Storage Replica ou ao SIOS DataKeeper?", "answer": "**Sim, para a replicação síncrona entre dois servidores.** O DRBD, o Storage Replica e o SIOS DataKeeper replicam um volume inteiro ao nível de bloco e são geralmente combinados com um gestor de cluster como o Pacemaker ou o Windows Server Failover Clustering. O SafeKit replica apenas os diretórios da aplicação, ao nível de ficheiro, e inclui o seu próprio failover, o seu endereço IP virtual e a monitorização da aplicação. A replicação ao nível de bloco continua a ser adequada quando é necessário replicar um volume inteiro independentemente do seu conteúdo, ou quando os dados abrangem milhões de ficheiros."}]
 ---
 
 # Replicação de ficheiros vs. de disco para HA {#file-replication-vs-disk-replication-for-ha}
@@ -43,6 +44,8 @@ Este artigo compara os prós e os contras da replicação de ficheiros ao nível
 
 
 A tabela comparativa abaixo explica em detalhe a replicação de ficheiros ao nível de byte implementada pelo SafeKit. SafeKit é um produto de software de alta disponibilidade.
+
+Entre os produtos de replicação de disco ao nível de bloco encontram-se o DRBD em Linux, e o Microsoft Storage Replica e o SIOS DataKeeper em Windows.
 
 ### O que é a replicação de ficheiros ao nível de byte? {#what-is-byte-level-file-replication}
 
@@ -83,6 +86,15 @@ Failback |  • Failback automático. <br> • Ressincronização de dados no se
 Quórum e split brain |  • Após um isolamento de rede (split brain), a aplicação é executada num único servidor. <br> • Os dados permanecem consistentes após um split brain. <br> • O split brain é gerido sem uma terceira máquina, um disco de quórum ou uma linha heartbeat especial. <br> • [Mais informações sobre heartbeat, failover e o quorum](/pt-pt/best-practises/heartbeat-failover-quorum-windows-linux-cluster/)  |  • É necessário um disco de quórum especial ou um terceiro servidor de quórum para gerir o split brain.   
 Adequado para |  • [Fornecedores de software que desejam adicionar uma opção simples de alta disponibilidade às suas aplicações](/pt-pt/use-cases/application-clustering-software/)  |  • Empresas com especialistas em clustering nas suas equipas de TI.   
   
+
+## Perguntas frequentes: replicação de ficheiros ou replicação de blocos {#faq-file-replication-vs-block-replication}
+
+### O SafeKit é uma alternativa ao DRBD, ao Storage Replica ou ao SIOS DataKeeper? {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
+
+**Sim, para a replicação síncrona entre dois servidores.** O DRBD, o Storage Replica e o SIOS DataKeeper replicam um volume inteiro ao nível de bloco e são geralmente combinados com um gestor de cluster como o Pacemaker ou o Windows Server Failover Clustering. O SafeKit replica apenas os diretórios da aplicação, ao nível de ficheiro, e inclui o seu próprio failover, o seu endereço IP virtual e a monitorização da aplicação. A replicação ao nível de bloco continua a ser adequada quando é necessário replicar um volume inteiro independentemente do seu conteúdo, ou quando os dados abrangem milhões de ficheiros.
+
+DRBD e LINBIT são marcas comerciais da LINBIT. Microsoft e Windows Server são marcas comerciais da Microsoft Corporation. SIOS DataKeeper é uma marca comercial da SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-pt-pt  %}}
 

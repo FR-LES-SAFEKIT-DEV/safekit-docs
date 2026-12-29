@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/best-practises/byte-level-file-replicatio
 description: "Byte-level file vs block-level disk replication: how SafeKit replicates only changed data for zero data loss and fast failover."
 category: "best-practises"
 lang: "en"
-topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication"
-hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication"
+topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication, FAQ: file replication vs. block replication"
+hashpart: "byte-level-file-replication-vs-block-level-disk-replication-in-a-high-availability-cluster, pros-and-cons-of-byte-level-file-replication-vs-block-level-disk-replication, faq-file-replication-vs-block-replication"
 image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.jpg"
 display_image: "/images/en/safekit-byte-level-file-replication-vs-block-level-disk-replication.webp"
 image_alt: "Byte-level file replication versus block-level disk replication in a high availability cluster"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Is SafeKit an alternative to DRBD, Storage Replica or SIOS DataKeeper?", "answer": "**Yes, for synchronous replication between two servers.** DRBD, Storage Replica and SIOS DataKeeper replicate a whole volume at block level and are usually combined with a cluster manager such as Pacemaker or Windows Server Failover Clustering. SafeKit replicates only the application directories at file level and includes its own failover, virtual IP and application monitoring. Block-level replication remains a good fit when a whole volume must be replicated regardless of its content, or when the data set contains millions of files."}]
 ---
 
 # File replication vs. disk replication for HA {#file-replication-vs-disk-replication-for-ha}
@@ -42,6 +43,8 @@ This article compares the pros and cons of byte-level file replication and block
 
 
 The comparison table below explains in detail the byte-level file replication implemented by SafeKit. SafeKit is a high availability software product.
+
+Examples of block-level disk replication products include DRBD on Linux, and Microsoft Storage Replica and SIOS DataKeeper on Windows.
 
 ### What is byte-level file replication? {#what-is-byte-level-file-replication}
 
@@ -82,6 +85,15 @@ Failback |  • Automatic failback.<br>• Resynchronization of data on the seco
 Quorum and split brain |  • After a network isolation (split brain), the application runs on a single server.<br>• Data stays consistent after a split brain.<br>• Split brain is managed without a third machine, a quorum disk or a special heartbeat line.<br>• [More information on heartbeat, failover and quorum](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/)  |  • A special quorum disk or a third quorum server is required to manage split brain.   
 Suited for |  • [Software vendors who want to add a simple high availability option to their application](/use-cases/application-clustering-software/)  |  • Companies with clustering experts in their IT teams.   
   
+
+## FAQ: file replication vs. block replication {#faq-file-replication-vs-block-replication}
+
+### Is SafeKit an alternative to DRBD, Storage Replica or SIOS DataKeeper? {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
+
+**Yes, for synchronous replication between two servers.** DRBD, Storage Replica and SIOS DataKeeper replicate a whole volume at block level and are usually combined with a cluster manager such as Pacemaker or Windows Server Failover Clustering. SafeKit replicates only the application directories at file level and includes its own failover, virtual IP and application monitoring. Block-level replication remains a good fit when a whole volume must be replicated regardless of its content, or when the data set contains millions of files.
+
+DRBD and LINBIT are trademarks of LINBIT. Microsoft and Windows Server are trademarks of Microsoft Corporation. SIOS DataKeeper is a trademark of SIOS Technology Corp.
+
 
 {{%  insert-safekit-hub-en  %}}
 
