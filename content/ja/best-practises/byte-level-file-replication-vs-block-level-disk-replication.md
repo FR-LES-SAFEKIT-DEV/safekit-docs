@@ -1,7 +1,7 @@
 ---
 title: "HA のファイルレプリケーションとディスクレプリケーションの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "HA のファイルレプリケーションとブロックレプリケーション：SafeKit を DRBD、Storage Replica、SIOS DataKeeper と比較。データ損失ゼロ。"
+description: "ファイルとブロックのレプリケーション：SafeKit を DRBD、Storage Replica、SIOS DataKeeper、OpenText（Carbonite）、Arcserve RHA、Neverfail と比較。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較, バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの長所と短所, FAQ：ファイルレプリケーションとブロックレプリケーション"
@@ -18,8 +18,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit は DRBD、Storage Replica、SIOS DataKeeper の代替になりますか？", "answer": "**はい、2 台のサーバー間の同期レプリケーションであれば代替になります**。DRBD、Storage Replica、SIOS DataKeeper はボリューム全体をブロックレベルでレプリケートします。自動フェイルオーバーは別のクラスターマネージャーが担います。SIOS DataKeeper Cluster Edition とクラスター構成の Storage Replica では Windows Server Failover Clustering、DRBD では通常 Pacemaker です。SafeKit は、アプリケーションのディレクトリのファイルレベルのレプリケーション、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合し、データが同期されているサーバーにのみフェイルオーバーします。内容にかかわらずボリューム全体をレプリケートする必要がある場合や、データが数百万のファイルで構成される場合は、ブロックレベルのレプリケーションが引き続き適しています。"}, {"question": "ブロックレプリケーションと SafeKit では、スプリットブレインはどのように処理されますか？", "answer": "**ブロックレベルのレプリケーションでは、スプリットブレインはクラスターマネージャーが処理します**。2 ノードの Windows Server Failover Clustering クラスターでは、クォーラムを維持するために通常ウィットネス（ディスク、ファイル共有、またはクラウド）を構成し、Pacemaker クラスターはフェンシングまたはクォーラムデバイスに依存します。SafeKit は、3 台目のマシン、クォーラムディスク、専用のハートビート回線なしで、スプリットブレインを自ら処理します。ネットワークが分離された後も、アプリケーションは 1 台のサーバーでのみ実行され、データの整合性は保たれます。"}]
-schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
+schemaFaq: [{"question": "SafeKit は DRBD、Storage Replica、SIOS DataKeeper の代替になりますか？", "answer": "**はい、2 台のサーバー間の同期レプリケーションであれば代替になります**。DRBD、Storage Replica、SIOS DataKeeper はボリューム全体をブロックレベルでレプリケートします。自動フェイルオーバーは別のクラスターマネージャーが担います。SIOS DataKeeper Cluster Edition とクラスター構成の Storage Replica では Windows Server Failover Clustering、DRBD では通常 Pacemaker です。SafeKit は、アプリケーションのディレクトリのファイルレベルのレプリケーション、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合し、データが同期されているサーバーにのみフェイルオーバーします。内容にかかわらずボリューム全体をレプリケートする必要がある場合や、データが数百万のファイルで構成される場合は、ブロックレベルのレプリケーションが引き続き適しています。"}, {"question": "ブロックレプリケーションと SafeKit では、スプリットブレインはどのように処理されますか？", "answer": "**ブロックレベルのレプリケーションでは、スプリットブレインはクラスターマネージャーが処理します**。2 ノードの Windows Server Failover Clustering クラスターでは、クォーラムを維持するために通常ウィットネス（ディスク、ファイル共有、またはクラウド）を構成し、Pacemaker クラスターはフェンシングまたはクォーラムデバイスに依存します。SafeKit は、3 台目のマシン、クォーラムディスク、専用のハートビート回線なしで、スプリットブレインを自ら処理します。ネットワークが分離された後も、アプリケーションは 1 台のサーバーでのみ実行され、データの整合性は保たれます。"}, {"question": "SafeKit は OpenText Availability（Carbonite）、Arcserve RHA、Neverfail と比べてどうですか？", "answer": "**これらの製品もファイルの変更をバイトレベルでレプリケートし、自動的にフェイルオーバーしますが、トレードオフが異なります**。OpenText Availability（旧 Carbonite Availability）と Arcserve RHA は Windows と Linux で非同期にレプリケートするため、レプリカサーバーにまだ送信されていない最新の書き込みはフェイルオーバー時に失われる可能性があります。Arcserve RHA では、既定でチェックの失敗が 5 分間続くとマスターサーバーがダウンしたと見なされます。このタイムアウトは設定可能です。Neverfail Continuous はファイルとレジストリの変更をレプリケートし、サーバーの ID を複製して、両方のサーバーで同じ名前と IP アドレスを使用します。Windows で提供されており、Linux 版はベータプログラムの段階です。SafeKit は Windows と Linux でアプリケーションのディレクトリを同期的にレプリケートするため、フェイルオーバーでコミット済みのデータが失われることはありません。また、同じ製品でネットワーク負荷分散を備えたファームクラスターや、2 つのアプリケーションモジュールによるアクティブ/アクティブのミラークラスターも提供します。レイテンシーのために同期レプリケーションを使えない長距離の災害復旧には、非同期レプリケーション製品が引き続き適しています。"}]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
 # HA のファイルレプリケーションとディスクレプリケーションの比較 {#file-replication-vs-disk-replication-for-ha}
@@ -48,6 +48,8 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 以下の比較表では、SafeKit によって実装されるバイトレベルのファイルレプリケーションについて詳しく説明します。SafeKit は高可用性ソフトウェア製品です。
 
 ブロックレベルのディスクレプリケーション製品の例としては、Linux の DRBD、Windows の Microsoft Storage Replica と SIOS DataKeeper があります。
+
+フェイルオーバー機能を備えたバイトレベルのファイルレプリケーション製品の例としては、SafeKit、OpenText Availability（旧 Carbonite Availability）、Arcserve Replication and High Availability（RHA）、Neverfail Continuous があります。
 
 ### バイトレベルのファイルレプリケーションとは？ {#what-is-byte-level-file-replication}
 
@@ -99,7 +101,11 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 **ブロックレベルのレプリケーションでは、スプリットブレインはクラスターマネージャーが処理します**。2 ノードの Windows Server Failover Clustering クラスターでは、クォーラムを維持するために通常ウィットネス（ディスク、ファイル共有、またはクラウド）を構成し、Pacemaker クラスターはフェンシングまたはクォーラムデバイスに依存します。SafeKit は、3 台目のマシン、クォーラムディスク、専用のハートビート回線なしで、スプリットブレインを自ら処理します。ネットワークが分離された後も、アプリケーションは 1 台のサーバーでのみ実行され、データの整合性は保たれます。
 
-DRBD および LINBIT は LINBIT の商標です。Microsoft および Windows Server は Microsoft Corporation の商標です。SIOS DataKeeper は SIOS Technology Corp. の商標です。
+### SafeKit は OpenText Availability（Carbonite）、Arcserve RHA、Neverfail と比べてどうですか？ {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
+
+**これらの製品もファイルの変更をバイトレベルでレプリケートし、自動的にフェイルオーバーしますが、トレードオフが異なります**。OpenText Availability（旧 Carbonite Availability）と Arcserve RHA は Windows と Linux で非同期にレプリケートするため、レプリカサーバーにまだ送信されていない最新の書き込みはフェイルオーバー時に失われる可能性があります。Arcserve RHA では、既定でチェックの失敗が 5 分間続くとマスターサーバーがダウンしたと見なされます。このタイムアウトは設定可能です。Neverfail Continuous はファイルとレジストリの変更をレプリケートし、サーバーの ID を複製して、両方のサーバーで同じ名前と IP アドレスを使用します。Windows で提供されており、Linux 版はベータプログラムの段階です。SafeKit は Windows と Linux でアプリケーションのディレクトリを同期的にレプリケートするため、フェイルオーバーでコミット済みのデータが失われることはありません。また、同じ製品でネットワーク負荷分散を備えたファームクラスターや、2 つのアプリケーションモジュールによるアクティブ/アクティブのミラークラスターも提供します。レイテンシーのために同期レプリケーションを使えない長距離の災害復旧には、非同期レプリケーション製品が引き続き適しています。
+
+DRBD および LINBIT は LINBIT の商標です。Microsoft および Windows Server は Microsoft Corporation の商標です。SIOS DataKeeper は SIOS Technology Corp. の商標です。OpenText および Carbonite は Open Text Corporation またはその関連会社の商標です。Arcserve は Arcserve, LLC の商標です。Neverfail は Neverfail LLC の商標です。
 
 
 {{%  insert-safekit-hub-ja  %}}

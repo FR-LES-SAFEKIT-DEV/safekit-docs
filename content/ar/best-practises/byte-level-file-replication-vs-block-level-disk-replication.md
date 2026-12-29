@@ -1,7 +1,7 @@
 ---
 title: "نسخ الملفات مقابل نسخ الأقراص لـ HA"
 canonical: "https://safekit.eviden.com/ar/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "نسخ الملفات مقابل نسخ الكتل للتوافر العالي: مقارنة SafeKit مع DRBD و Storage Replica و SIOS DataKeeper دون فقدان بيانات ومع تحويل سريع."
+description: "نسخ الملفات مقابل نسخ الكتل: مقارنة SafeKit مع DRBD و Storage Replica و SIOS DataKeeper و OpenText (Carbonite) و Arcserve RHA و Neverfail."
 category: "best-practises"
 lang: "ar"
 topics: "نسخ الملفات على مستوى البايت مقابل نسخ الأقراص على مستوى الكتلة في مجموعة عالية التوفر, إيجابيات وسلبيات تكرار الملفات على مستوى البايت مقابل تكرار الأقراص على مستوى الكتلة, الأسئلة الشائعة: نسخ الملفات أو نسخ الكتل"
@@ -18,8 +18,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "هل يُعد SafeKit بديلاً عن DRBD أو Storage Replica أو SIOS DataKeeper؟", "answer": "**نعم، بالنسبة إلى النسخ المتماثل المتزامن بين خادمين.** تنسخ DRBD و Storage Replica و SIOS DataKeeper وحدة تخزين كاملة على مستوى الكتلة. ويتولى التحويل التلقائي (failover) مدير عنقود منفصل: Windows Server Failover Clustering لـ SIOS DataKeeper Cluster Edition ولـ Storage Replica ضمن عنقود، وعادةً Pacemaker لـ DRBD. أما SafeKit فيدمج في منتج واحد النسخ على مستوى الملفات لمجلدات التطبيق، والتحويل التلقائي، وعنوان IP الافتراضي، ومراقبة التطبيق، ولا يحوّل التطبيق إلا إلى خادم بياناته متزامنة. ويظل النسخ على مستوى الكتلة مناسباً عندما يجب نسخ وحدة تخزين كاملة بغض النظر عن محتواها، أو عندما تضم البيانات ملايين الملفات."}, {"question": "كيف تتم معالجة انقسام الدماغ (split brain) مع النسخ على مستوى الكتلة ومع SafeKit؟", "answer": "**مع النسخ على مستوى الكتلة، يتولى مدير العنقود معالجة انقسام الدماغ.** يُهيّأ عنقود Windows Server Failover Clustering المكوّن من عقدتين عادةً مع شاهد (قرص أو مشاركة ملفات أو سحابة) للحفاظ على النصاب (quorum)، وتعتمد عناقيد Pacemaker على العزل (fencing) أو على جهاز نصاب. أما SafeKit فيعالج انقسام الدماغ بنفسه، دون جهاز ثالث أو قرص نصاب أو خط نبض (heartbeat) خاص: بعد عزل الشبكة، يعمل التطبيق على خادم واحد فقط وتبقى البيانات متسقة."}]
-schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
+schemaFaq: [{"question": "هل يُعد SafeKit بديلاً عن DRBD أو Storage Replica أو SIOS DataKeeper؟", "answer": "**نعم، بالنسبة إلى النسخ المتماثل المتزامن بين خادمين.** تنسخ DRBD و Storage Replica و SIOS DataKeeper وحدة تخزين كاملة على مستوى الكتلة. ويتولى التحويل التلقائي (failover) مدير عنقود منفصل: Windows Server Failover Clustering لـ SIOS DataKeeper Cluster Edition ولـ Storage Replica ضمن عنقود، وعادةً Pacemaker لـ DRBD. أما SafeKit فيدمج في منتج واحد النسخ على مستوى الملفات لمجلدات التطبيق، والتحويل التلقائي، وعنوان IP الافتراضي، ومراقبة التطبيق، ولا يحوّل التطبيق إلا إلى خادم بياناته متزامنة. ويظل النسخ على مستوى الكتلة مناسباً عندما يجب نسخ وحدة تخزين كاملة بغض النظر عن محتواها، أو عندما تضم البيانات ملايين الملفات."}, {"question": "كيف تتم معالجة انقسام الدماغ (split brain) مع النسخ على مستوى الكتلة ومع SafeKit؟", "answer": "**مع النسخ على مستوى الكتلة، يتولى مدير العنقود معالجة انقسام الدماغ.** يُهيّأ عنقود Windows Server Failover Clustering المكوّن من عقدتين عادةً مع شاهد (قرص أو مشاركة ملفات أو سحابة) للحفاظ على النصاب (quorum)، وتعتمد عناقيد Pacemaker على العزل (fencing) أو على جهاز نصاب. أما SafeKit فيعالج انقسام الدماغ بنفسه، دون جهاز ثالث أو قرص نصاب أو خط نبض (heartbeat) خاص: بعد عزل الشبكة، يعمل التطبيق على خادم واحد فقط وتبقى البيانات متسقة."}, {"question": "كيف يقارن SafeKit مع OpenText Availability (Carbonite) أو Arcserve RHA أو Neverfail؟", "answer": "**تنسخ هذه المنتجات أيضًا تغييرات الملفات على مستوى البايت وتنفذ التحويل التلقائي (failover)، ولكن مع مفاضلات مختلفة.** ينسخ OpenText Availability، المعروف سابقًا باسم Carbonite Availability، و Arcserve RHA البيانات بشكل غير متزامن على Windows و Linux: وقد تُفقد عند التحويل أحدث عمليات الكتابة التي لم تُرسل بعد إلى الخادم المنسوخ. ومع Arcserve RHA، يُعتبر الخادم الرئيسي متوقفًا افتراضيًا بعد 5 دقائق من فشل عمليات التحقق، وهي مهلة قابلة للتكوين. أما Neverfail Continuous فينسخ تغييرات الملفات والسجل (registry) ويستنسخ هوية الخادم، بالاسم نفسه وعنوان IP نفسه على الخادمين؛ وهو متاح على Windows، بينما يخضع إصداره لنظام Linux لبرنامج تجريبي. وينسخ SafeKit مجلدات التطبيق بشكل متزامن على Windows و Linux، فلا يفقد التحويل أي بيانات مؤكدة، ويوفر المنتج نفسه أيضًا عناقيد المزرعة مع موازنة تحميل الشبكة وعناقيد المرآة النشطة/النشطة مع وحدتي تطبيق. وتظل منتجات النسخ المتماثل غير المتزامن مناسبة للتعافي من الكوارث عبر المسافات الطويلة، حيث يحول زمن الانتقال دون النسخ المتماثل المتزامن."}]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
 # نسخ الملفات مقابل نسخ الأقراص لـ HA {#file-replication-vs-disk-replication-for-ha}
@@ -48,6 +48,8 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 يوضح جدول المقارنة أدناه بالتفصيل عملية تكرار الملفات على مستوى البايت التي تنفذها SafeKit. SafeKit هو منتج برمجي عالي التوافر.
 
 من أمثلة منتجات نسخ الأقراص المتماثل على مستوى الكتلة DRBD على Linux، و Microsoft Storage Replica و SIOS DataKeeper على Windows.
+
+ومن أمثلة منتجات نسخ الملفات المتماثل على مستوى البايت مع التحويل التلقائي SafeKit و OpenText Availability (المعروف سابقًا باسم Carbonite Availability) و Arcserve Replication and High Availability (RHA) و Neverfail Continuous.
 
 ### ما هي عملية نسخ الملفات على مستوى البايت؟ {#what-is-byte-level-file-replication}
 
@@ -99,7 +101,11 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 **مع النسخ على مستوى الكتلة، يتولى مدير العنقود معالجة انقسام الدماغ.** يُهيّأ عنقود Windows Server Failover Clustering المكوّن من عقدتين عادةً مع شاهد (قرص أو مشاركة ملفات أو سحابة) للحفاظ على النصاب (quorum)، وتعتمد عناقيد Pacemaker على العزل (fencing) أو على جهاز نصاب. أما SafeKit فيعالج انقسام الدماغ بنفسه، دون جهاز ثالث أو قرص نصاب أو خط نبض (heartbeat) خاص: بعد عزل الشبكة، يعمل التطبيق على خادم واحد فقط وتبقى البيانات متسقة.
 
-DRBD و LINBIT علامتان تجاريتان لشركة LINBIT. Microsoft و Windows Server علامتان تجاريتان لشركة Microsoft Corporation. SIOS DataKeeper علامة تجارية لشركة SIOS Technology Corp.
+### كيف يقارن SafeKit مع OpenText Availability (Carbonite) أو Arcserve RHA أو Neverfail؟ {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
+
+**تنسخ هذه المنتجات أيضًا تغييرات الملفات على مستوى البايت وتنفذ التحويل التلقائي (failover)، ولكن مع مفاضلات مختلفة.** ينسخ OpenText Availability، المعروف سابقًا باسم Carbonite Availability، و Arcserve RHA البيانات بشكل غير متزامن على Windows و Linux: وقد تُفقد عند التحويل أحدث عمليات الكتابة التي لم تُرسل بعد إلى الخادم المنسوخ. ومع Arcserve RHA، يُعتبر الخادم الرئيسي متوقفًا افتراضيًا بعد 5 دقائق من فشل عمليات التحقق، وهي مهلة قابلة للتكوين. أما Neverfail Continuous فينسخ تغييرات الملفات والسجل (registry) ويستنسخ هوية الخادم، بالاسم نفسه وعنوان IP نفسه على الخادمين؛ وهو متاح على Windows، بينما يخضع إصداره لنظام Linux لبرنامج تجريبي. وينسخ SafeKit مجلدات التطبيق بشكل متزامن على Windows و Linux، فلا يفقد التحويل أي بيانات مؤكدة، ويوفر المنتج نفسه أيضًا عناقيد المزرعة مع موازنة تحميل الشبكة وعناقيد المرآة النشطة/النشطة مع وحدتي تطبيق. وتظل منتجات النسخ المتماثل غير المتزامن مناسبة للتعافي من الكوارث عبر المسافات الطويلة، حيث يحول زمن الانتقال دون النسخ المتماثل المتزامن.
+
+DRBD و LINBIT علامتان تجاريتان لشركة LINBIT. Microsoft و Windows Server علامتان تجاريتان لشركة Microsoft Corporation. SIOS DataKeeper علامة تجارية لشركة SIOS Technology Corp. OpenText و Carbonite علامتان تجاريتان لشركة Open Text Corporation أو الشركات التابعة لها. و Arcserve علامة تجارية لشركة Arcserve, LLC. و Neverfail علامة تجارية لشركة Neverfail LLC.
 
 
 {{%  insert-safekit-hub-ar  %}}

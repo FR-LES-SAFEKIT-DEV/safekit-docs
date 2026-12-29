@@ -1,7 +1,7 @@
 ---
 title: "HA용 파일 복제 vs. 디스크 복제"
 canonical: "https://safekit.eviden.com/ko/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "HA용 파일 복제 vs. 블록 복제: 데이터 손실 없는 빠른 장애 조치를 위해 SafeKit을 DRBD, Storage Replica, SIOS DataKeeper와 비교합니다."
+description: "파일 복제 vs. 블록 복제: SafeKit과 DRBD, Storage Replica, SIOS DataKeeper, OpenText(Carbonite), Arcserve RHA, Neverfail 비교."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교, 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점, FAQ: 파일 복제 vs. 블록 복제"
@@ -18,8 +18,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제합니다. 자동 장애 조치는 별도의 클러스터 관리자가 담당합니다. SIOS DataKeeper Cluster Edition과 클러스터 구성의 Storage Replica는 Windows Server Failover Clustering을, DRBD는 일반적으로 Pacemaker를 사용합니다. SafeKit은 애플리케이션 디렉터리의 파일 수준 복제, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}]
-schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
+schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제합니다. 자동 장애 조치는 별도의 클러스터 관리자가 담당합니다. SIOS DataKeeper Cluster Edition과 클러스터 구성의 Storage Replica는 Windows Server Failover Clustering을, DRBD는 일반적으로 Pacemaker를 사용합니다. SafeKit은 애플리케이션 디렉터리의 파일 수준 복제, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}, {"question": "SafeKit은 OpenText Availability(Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까?", "answer": "**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Arcserve RHA에서는 기본적으로 검사 실패가 5분 동안 지속되면 마스터 서버가 다운된 것으로 간주되며, 이 시간 제한은 구성할 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. Windows에서 제공되며, Linux 버전은 베타 프로그램 단계입니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다."}]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
@@ -48,6 +48,8 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 아래 비교표는 SafeKit에서 구현한 바이트 수준 파일 복제에 대해 자세히 설명합니다. SafeKit은 고가용성 소프트웨어 제품입니다.
 
 블록 수준 디스크 복제 제품의 예로는 Linux의 DRBD, Windows의 Microsoft Storage Replica 및 SIOS DataKeeper가 있습니다.
+
+장애 조치 기능을 갖춘 바이트 수준 파일 복제 제품의 예로는 SafeKit, OpenText Availability(구 Carbonite Availability), Arcserve Replication and High Availability(RHA), Neverfail Continuous가 있습니다.
 
 ### 바이트 수준 파일 복제란 무엇인가요? {#what-is-byte-level-file-replication}
 
@@ -99,7 +101,11 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 **블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다.
 
-DRBD 및 LINBIT는 LINBIT의 상표입니다. Microsoft 및 Windows Server는 Microsoft Corporation의 상표입니다. SIOS DataKeeper는 SIOS Technology Corp.의 상표입니다.
+### SafeKit은 OpenText Availability(Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까? {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
+
+**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Arcserve RHA에서는 기본적으로 검사 실패가 5분 동안 지속되면 마스터 서버가 다운된 것으로 간주되며, 이 시간 제한은 구성할 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. Windows에서 제공되며, Linux 버전은 베타 프로그램 단계입니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다.
+
+DRBD 및 LINBIT는 LINBIT의 상표입니다. Microsoft 및 Windows Server는 Microsoft Corporation의 상표입니다. SIOS DataKeeper는 SIOS Technology Corp.의 상표입니다. OpenText 및 Carbonite는 Open Text Corporation 또는 그 계열사의 상표입니다. Arcserve는 Arcserve, LLC의 상표입니다. Neverfail은 Neverfail LLC의 상표입니다.
 
 
 {{%  insert-safekit-hub-ko  %}}
