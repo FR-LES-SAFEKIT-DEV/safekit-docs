@@ -1,7 +1,7 @@
 ---
 title: "HA de VM vs. HA de aplicación"
 canonical: "https://safekit.eviden.com/es/best-practises/vm-ha-vs-application-ha/"
-description: "HA de VM frente a HA de aplicación: SafeKit ofrece ambas opciones, con replicación y conmutación por error en tiempo real y sin disco compartido. ¿Qué enfoque elegir?"
+description: "HA de VM frente a HA de aplicaciones: SafeKit comparado con vSphere HA, clústeres Hyper-V, StarWind VSAN y Proxmox VE HA, sin disco compartido."
 category: "best-practises"
 lang: "es"
 topics: "Cómo elegir su estrategia de alta disponibilidad: HA de VM frente a HA de aplicación, Soluciones de HA de VM sin SAN, Preguntas frecuentes: HA de VM"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "¿Puede SafeKit sustituir a vSphere HA, a un clúster Hyper-V o a StarWind Virtual SAN para la HA de VM?", "answer": "**En Hyper-V y KVM, sí, con dos servidores y sin almacenamiento compartido.** Los módulos Hyper-V y KVM de SafeKit replican de forma síncrona los archivos de la máquina virtual entre los discos locales de dos servidores y reinician la máquina virtual en el otro servidor después de un fallo. La replicación, la conmutación por error y la gestión del split brain están integradas en el mismo producto. La HA de VM de SafeKit no es compatible con VMware vSphere. Cuando ya existe un clúster de hipervisores con una SAN, vSAN o Storage Spaces Direct, su HA integrada sigue siendo la opción natural."}]
-schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
+schemaMentions: [{"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "VMware vSAN", "maker": "Broadcom"}, {"name": "Microsoft Hyper-V", "maker": "Microsoft"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "StarWind Virtual SAN", "maker": "DataCore"}, {"name": "Proxmox VE", "maker": "Proxmox Server Solutions"}]
 ---
 
 # HA de VM vs. HA de aplicación {#vm-ha-vs-application-ha}

@@ -1,7 +1,7 @@
 ---
 title: "HA のファイルレプリケーションとディスクレプリケーションの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーション：SafeKit 変更されたデータのみをレプリケートし、データ損失ゼロと高速フェイルオーバーを実現する方法。"
+description: "HA のファイルレプリケーションとブロックレプリケーション：SafeKit を DRBD、Storage Replica、SIOS DataKeeper と比較。データ損失ゼロ。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性クラスターにおけるバイトレベルファイルレプリケーションとブロックレベルディスクレプリケーションの比較, バイトレベルのファイルレプリケーションとブロックレベルのディスクレプリケーションの長所と短所, FAQ：ファイルレプリケーションとブロックレプリケーション"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit は DRBD、Storage Replica、SIOS DataKeeper の代替になりますか？", "answer": "**はい、2 台のサーバー間の同期レプリケーションであれば代替になります**。DRBD、Storage Replica、SIOS DataKeeper はボリューム全体をブロックレベルでレプリケートします。自動フェイルオーバーは別のクラスターマネージャーが担います。SIOS DataKeeper Cluster Edition とクラスター構成の Storage Replica では Windows Server Failover Clustering、DRBD では通常 Pacemaker です。SafeKit は、アプリケーションのディレクトリのファイルレベルのレプリケーション、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合し、データが同期されているサーバーにのみフェイルオーバーします。内容にかかわらずボリューム全体をレプリケートする必要がある場合や、データが数百万のファイルで構成される場合は、ブロックレベルのレプリケーションが引き続き適しています。"}, {"question": "ブロックレプリケーションと SafeKit では、スプリットブレインはどのように処理されますか？", "answer": "**ブロックレベルのレプリケーションでは、スプリットブレインはクラスターマネージャーが処理します**。2 ノードの Windows Server Failover Clustering クラスターでは、クォーラムを維持するために通常ウィットネス（ディスク、ファイル共有、またはクラウド）を構成し、Pacemaker クラスターはフェンシングまたはクォーラムデバイスに依存します。SafeKit は、3 台目のマシン、クォーラムディスク、専用のハートビート回線なしで、スプリットブレインを自ら処理します。ネットワークが分離された後も、アプリケーションは 1 台のサーバーでのみ実行され、データの整合性は保たれます。"}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # HA のファイルレプリケーションとディスクレプリケーションの比較 {#file-replication-vs-disk-replication-for-ha}

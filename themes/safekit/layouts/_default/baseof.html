@@ -95,7 +95,14 @@
     {{ $pageSchema = merge $pageSchema (dict "about" $subjects) }}
     {{ with .Params.schemaMentions }}
     {{ $mentions := slice }}
-    {{ range . }}{{ $mentions = $mentions | append (dict "@type" "Organization" "name" .) }}{{ end }}
+    {{ $orgs := slice }}
+    {{ range . }}
+    {{ if reflect.IsMap . }}
+    {{ $mentions = $mentions | append (dict "@type" "Thing" "additionalType" (printf "https://schema.org/%s" (index . "type" | default "SoftwareApplication")) "name" (index . "name")) }}
+    {{ with index . "maker" }}{{ if not (in $orgs .) }}{{ $orgs = $orgs | append . }}{{ end }}{{ end }}
+    {{ else }}{{ if not (in $orgs .) }}{{ $orgs = $orgs | append . }}{{ end }}{{ end }}
+    {{ end }}
+    {{ range $orgs }}{{ $mentions = $mentions | append (dict "@type" "Organization" "name" .) }}{{ end }}
     {{ $pageSchema = merge $pageSchema (dict "mentions" $mentions) }}
     {{ end }}
     {{ if or $isProductPage .Params.schemaTrial }}

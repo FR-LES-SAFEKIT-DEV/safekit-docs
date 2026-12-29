@@ -1,7 +1,7 @@
 ---
 title: "비공유(shared-nothing) vs. 공유 디스크 아키텍처"
 canonical: "https://safekit.eviden.com/ko/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "고가용성을 위한 공유 디스크 아키텍처 vs. 비공유(shared-nothing) 아키텍처: SafeKit 서버 간에 데이터를 복제하고 SAN 비용을 피하는 방법."
+description: "비공유 vs. 공유 디스크 클러스터: SafeKit을 Windows 장애 조치 클러스터링, Pacemaker, Veritas InfoScale, NEC EXPRESSCLUSTER와 비교합니다."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성 클러스터를 위한 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처, 비공유(shared-nothing) 아키텍처 vs 공유 디스크 아키텍처: 장단점, FAQ: 비공유 클러스터와 공유 디스크 클러스터"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit이 Windows Server Failover Clustering 또는 Pacemaker와 같은 공유 디스크 장애 조치 클러스터를 대체할 수 있습니까?", "answer": "**예, 두 서버에서 실행되고 데이터를 복제할 수 있는 애플리케이션이라면 대체할 수 있습니다**. Windows Server Failover Clustering, Pacemaker, Veritas InfoScale은 일반적으로 애플리케이션 데이터를 위해 공유 디스크 어레이(SAN) 또는 별도의 디스크 복제 제품을 사용합니다. SafeKit은 두 대의 표준 서버의 로컬 디스크 간에 애플리케이션 디렉터리를 실시간으로 복제하며, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하여 SAN이나 쿼럼 디스크가 필요하지 않습니다. 이미 SAN이 구축되어 있고 IT 팀이 매우 큰 데이터베이스를 관리하는 경우에는 공유 디스크 클러스터가 여전히 적합합니다."}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # 비공유(shared-nothing) vs. 공유 디스크 아키텍처 {#shared-nothing-vs-shared-disk-architecture}

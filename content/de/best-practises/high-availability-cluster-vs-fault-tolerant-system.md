@@ -1,7 +1,7 @@
 ---
 title: "HA-Cluster vs. fehlertolerantes System"
 canonical: "https://safekit.eviden.com/de/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "HA-Cluster vs. fehlertolerantes System: Vergleichen Sie Kosten, Wiederherstellung und Schutz vor Softwarefehlern und sehen Sie, wie SafeKit auf Standardservern arbeitet."
+description: "HA-Cluster vs. fehlertolerantes System: SafeKit im Vergleich mit Stratus ftServer und VMware vSphere FT bei Kosten, Wiederherstellung und Softwarefehlern."
 category: "best-practises"
 lang: "de"
 topics: "Was ist der Unterschied zwischen Hochverfügbarkeit und Fehlertoleranz?, Vor- und Nachteile von Hochverfügbarkeit und Fehlertoleranz, FAQ: HA-Cluster oder fehlertolerantes System"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Kann ein Software-HA-Cluster Stratus ftServer oder VMware vSphere Fault Tolerance ersetzen?", "answer": "**Das hängt von Ihrem Hauptrisiko ab.** Ein fehlertoleranter Server wie Stratus ftServer ist, ebenso wie VMware vSphere Fault Tolerance für eine virtuelle Maschine, darauf ausgelegt, Hardware- oder Hostausfälle ohne Neustart der Anwendung zu überbrücken (RTO = 0). Ein Software-HA-Cluster wie SafeKit startet die Anwendung in etwa einer Minute auf einem zweiten Standardserver neu, dank synchroner Replikation ohne Datenverlust. Er deckt auch Softwarefehler ab und ermöglicht es, die Server nacheinander zu aktualisieren."}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # HA-Cluster vs. fehlertolerantes System {#ha-cluster-vs-fault-tolerant-system}

@@ -1,7 +1,7 @@
 ---
 title: "Cluster HA vs. sistema tolerante a falhas"
 canonical: "https://safekit.eviden.com/pt-br/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "Cluster HA vs sistema tolerante a falhas: compare custos, recuperação e proteção contra falhas de software, e veja como o SafeKit funciona em servidores padrão."
+description: "Cluster HA vs. sistema tolerante a falhas: SafeKit comparado ao Stratus ftServer e ao VMware vSphere FT em custo, recuperação e falhas de software."
 category: "best-practises"
 lang: "pt-br"
 topics: "Qual a diferença entre alta disponibilidade e tolerância a falhas?, Prós e contras da alta disponibilidade e da tolerância a falhas, Perguntas frequentes: cluster HA ou sistema tolerante a falhas"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Um cluster HA por software pode substituir o Stratus ftServer ou o VMware vSphere Fault Tolerance?", "answer": "**Depende do seu principal risco.** Um servidor tolerante a falhas como o Stratus ftServer, assim como o VMware vSphere Fault Tolerance para uma máquina virtual, foi projetado para mascarar falhas de hardware ou de host sem reiniciar a aplicação (RTO = 0). Um cluster HA por software como o SafeKit reinicia a aplicação em um segundo servidor padrão em cerca de um minuto, sem perda de dados graças à replicação síncrona. Ele também cobre falhas de software e permite atualizar os servidores um de cada vez."}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # Cluster HA vs. sistema tolerante a falhas {#ha-cluster-vs-fault-tolerant-system}

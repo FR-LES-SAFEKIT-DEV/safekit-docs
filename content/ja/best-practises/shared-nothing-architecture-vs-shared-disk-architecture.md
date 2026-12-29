@@ -1,7 +1,7 @@
 ---
 title: "シェアードナッシングと共有ディスクアーキテクチャの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "シェアードナッシングと共有ディスクアーキテクチャによる高可用性：SafeKit サーバー間でデータを複製し、SAN コストを回避する方法。"
+description: "シェアードナッシングと共有ディスククラスター：SafeKit を Windows フェイルオーバークラスタリング、Pacemaker、Veritas InfoScale、NEC EXPRESSCLUSTER と比較。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所, FAQ：シェアードナッシングクラスターと共有ディスククラスター"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit は Windows Server Failover Clustering や Pacemaker などの共有ディスク型フェイルオーバークラスターの代わりになりますか？", "answer": "**はい、2 台のサーバーで動作し、データをレプリケートできるアプリケーションであれば代わりになります**。Windows Server Failover Clustering、Pacemaker、Veritas InfoScale は通常、アプリケーションデータのために共有ディスクアレイ (SAN) または別のディスクレプリケーション製品を使用します。SafeKit は、2 台の標準サーバーのローカルディスク間でアプリケーションのディレクトリをリアルタイムにレプリケートし、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合しています。SAN もクォーラムディスクも必要ありません。すでに SAN があり、IT チームが非常に大規模なデータベースを管理している場合は、共有ディスククラスターが引き続き適しています。"}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}

@@ -1,7 +1,7 @@
 ---
 title: "HA على مستوى VM مقابل HA على مستوى التطبيق"
 canonical: "https://safekit.eviden.com/ar/best-practises/vm-ha-vs-application-ha/"
-description: "HA على مستوى الأجهزة الافتراضية مقابل HA على مستوى التطبيق: يوفر SafeKit كلاهما، مع النسخ المتماثل في الوقت الفعلي وتجاوز الفشل وبدون قرص مشترك. أي نهج يجب اختياره؟"
+description: "التوافر العالي للأجهزة الافتراضية مقابل التطبيقات: مقارنة SafeKit مع vSphere HA وعناقيد Hyper-V و StarWind VSAN و Proxmox VE HA دون قرص مشترك."
 category: "best-practises"
 lang: "ar"
 topics: "اختيار استراتيجية التوافر العالي: HA على مستوى الأجهزة الافتراضية مقابل التوافر HA على مستوى التطبيق, حلول التوافر العالي للأجهزة الافتراضية دون SAN, الأسئلة الشائعة: التوافر العالي للأجهزة الافتراضية"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يمكن لـ SafeKit أن يحل محل vSphere HA أو عنقود Hyper-V أو StarWind Virtual SAN للتوافر العالي للأجهزة الافتراضية؟", "answer": "**على Hyper-V و KVM نعم، بخادمين ودون تخزين مشترك.** تنسخ وحدتا Hyper-V و KVM في SafeKit ملفات الجهاز الافتراضي بشكل متزامن بين الأقراص المحلية لخادمين، وتعيدان تشغيل الجهاز الافتراضي على الخادم الآخر بعد حدوث عطل. والنسخ المتماثل والتحويل التلقائي ومعالجة انقسام الدماغ (split brain) مدمجة في المنتج نفسه. والتوافر العالي للأجهزة الافتراضية في SafeKit غير متوافق مع VMware vSphere. وعندما يكون عنقود برنامج مراقبة افتراضية قائمًا بالفعل مع SAN أو vSAN أو Storage Spaces Direct، يظل التوافر العالي المدمج فيه الخيار الطبيعي."}]
-schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
+schemaMentions: [{"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "VMware vSAN", "maker": "Broadcom"}, {"name": "Microsoft Hyper-V", "maker": "Microsoft"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "StarWind Virtual SAN", "maker": "DataCore"}, {"name": "Proxmox VE", "maker": "Proxmox Server Solutions"}]
 ---
 
 # HA على مستوى VM مقابل HA على مستوى التطبيق {#vm-ha-vs-application-ha}

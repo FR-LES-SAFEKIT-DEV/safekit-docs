@@ -1,7 +1,7 @@
 ---
 title: "Architecture sans partage ou à disque partagé"
 canonical: "https://safekit.eviden.com/fr/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Architecture sans partage ou à disque partagé pour une haute disponibilité : comment SafeKit réplique les données entre les serveurs et évite les coûts SAN."
+description: "Cluster sans partage ou à disque partagé : SafeKit comparé au clustering de basculement Windows, à Pacemaker, Veritas InfoScale et NEC EXPRESSCLUSTER."
 category: "best-practises"
 lang: "fr"
 topics: "Architecture sans partage ou architecture à disque partagé pour clusters de haute disponibilité, Architecture sans partage ou architecture à disque partagé : avantages et inconvénients, FAQ : cluster sans partage ou cluster à disque partagé"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit peut-il remplacer un cluster de basculement à disque partagé tel que Windows Server Failover Clustering ou Pacemaker ?", "answer": "**Oui, pour une application qui tourne sur deux serveurs et dont les données peuvent être répliquées.** Windows Server Failover Clustering, Pacemaker et Veritas InfoScale s’appuient généralement sur une baie de disques partagée (SAN), ou sur un produit de réplication de disque distinct, pour les données de l’application. SafeKit réplique en temps réel les répertoires de l’application entre les disques locaux de deux serveurs standard et intègre dans un seul produit le basculement, l’adresse IP virtuelle et la surveillance de l’application, sans SAN ni disque de quorum. Un cluster à disque partagé reste pertinent lorsqu’un SAN est déjà en place et qu’une équipe informatique gère de très grandes bases de données."}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # Architecture sans partage ou à disque partagé {#shared-nothing-vs-shared-disk-architecture}

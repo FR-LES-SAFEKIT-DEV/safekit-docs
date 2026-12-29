@@ -1,7 +1,7 @@
 ---
 title: "Replica di file vs. replica di dischi per l’HA"
 canonical: "https://safekit.eviden.com/it/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "Replica di file a livello di byte o di dischi a livello di blocco: come SafeKit replica solo i dati modificati nei file per zero perdita di dati e failover rapido."
+description: "Replica di file o a blocchi per l’HA: SafeKit a confronto con DRBD, Storage Replica e SIOS DataKeeper, senza perdita di dati e con failover rapido."
 category: "best-practises"
 lang: "it"
 topics: "Replica di file a livello di byte e replica di dischi a livello di blocco in un cluster ad alta disponibilità, Vantaggi e svantaggi della replica di file a livello di byte rispetto alla replica di dischi a livello di blocco, FAQ: replica di file o replica a blocchi"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit è un’alternativa a DRBD, Storage Replica o SIOS DataKeeper?", "answer": "**Sì, per la replica sincrona tra due server.** DRBD, Storage Replica e SIOS DataKeeper replicano un intero volume a livello di blocco. Il failover automatico è fornito da un gestore di cluster separato: Windows Server Failover Clustering per SIOS DataKeeper Cluster Edition e per Storage Replica in cluster, e di solito Pacemaker per DRBD. SafeKit integra in un unico prodotto la replica a livello di file delle directory dell’applicazione, il failover, l’indirizzo IP virtuale e il monitoraggio dell’applicazione, ed esegue il failover solo verso un server i cui dati sono sincronizzati. La replica a livello di blocco resta adatta quando occorre replicare un intero volume indipendentemente dal suo contenuto, o quando i dati comprendono milioni di file."}, {"question": "Come viene gestito lo split brain con la replica a blocchi e con SafeKit?", "answer": "**Con la replica a livello di blocco, lo split brain è gestito dal gestore di cluster.** Un cluster Windows Server Failover Clustering a due nodi è normalmente configurato con un witness (disco, condivisione file o cloud) per mantenere il quorum, e i cluster Pacemaker si basano sul fencing o su un dispositivo di quorum. SafeKit gestisce lo split brain da solo, senza terza macchina, senza disco di quorum e senza linea di heartbeat dedicata: dopo un isolamento di rete, l’applicazione viene eseguita su un solo server e i dati restano coerenti."}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # Replica di file vs. replica di dischi per l’HA {#file-replication-vs-disk-replication-for-ha}

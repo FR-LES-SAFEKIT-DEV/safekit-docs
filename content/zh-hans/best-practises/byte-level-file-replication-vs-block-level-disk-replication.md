@@ -1,7 +1,7 @@
 ---
 title: "HA 文件复制与磁盘复制对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "字节级文件与块级磁盘复制：SafeKit 如何仅复制已更改的数据，以实现零数据丢失和快速故障转移。"
+description: "HA 文件复制与块复制：SafeKit 与 DRBD、Storage Replica 和 SIOS DataKeeper 的比较，零数据丢失，快速故障转移。"
 category: "best-practises"
 lang: "zh-hans"
 topics: "高可用性集群中的字节级文件复制与块级磁盘复制, 字节级文件复制与块级磁盘复制的优缺点, 常见问题：文件复制与块复制"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit 能否替代 DRBD、Storage Replica 或 SIOS DataKeeper？", "answer": "**可以，适用于两台服务器之间的同步复制**。DRBD、Storage Replica 和 SIOS DataKeeper 在块级复制整个卷。自动故障转移由单独的集群管理器提供：SIOS DataKeeper Cluster Edition 和集群模式下的 Storage Replica 使用 Windows Server Failover Clustering，DRBD 通常使用 Pacemaker。SafeKit 将应用程序目录的文件级复制、故障转移、虚拟 IP 地址和应用程序监控集成在一个产品中，并且只会故障转移到数据已同步的服务器。如果必须复制整个卷而不论其内容，或者数据包含数百万个文件，块级复制仍然是合适的选择。"}, {"question": "块复制和 SafeKit 分别如何处理脑裂？", "answer": "**在块级复制中，脑裂由集群管理器处理**。双节点 Windows Server Failover Clustering 集群通常会配置见证（磁盘、文件共享或云）以维持仲裁，Pacemaker 集群则依赖隔离（fencing）或仲裁设备。SafeKit 自行处理脑裂，无需第三台机器、仲裁磁盘或专用心跳线路：网络隔离后，应用程序只在一台服务器上运行，数据保持一致。"}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # HA 文件复制与磁盘复制对比 {#file-replication-vs-disk-replication-for-ha}

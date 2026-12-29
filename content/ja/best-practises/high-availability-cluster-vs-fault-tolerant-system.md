@@ -1,7 +1,7 @@
 ---
 title: "HA クラスターとフォールトトレラントシステムの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "HA クラスターとフォールトトレラントシステムの比較：コスト、復旧、ソフトウェア障害への保護を比べ、標準サーバーで動作する SafeKit の仕組みを紹介します。"
+description: "HA クラスターとフォールトトレラントシステム：SafeKit を Stratus ftServer、VMware vSphere FT とコスト、復旧、ソフトウェア障害で比較。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性とフォールトトレランスの違いは何ですか？, 高可用性とフォールトトレランスの長所と短所, FAQ：HA クラスターとフォールトトレラントシステム"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # HA クラスターとフォールトトレラントシステムの比較 {#ha-cluster-vs-fault-tolerant-system}

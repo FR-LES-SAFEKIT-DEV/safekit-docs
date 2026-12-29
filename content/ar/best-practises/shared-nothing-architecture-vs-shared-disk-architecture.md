@@ -1,7 +1,7 @@
 ---
 title: "البنية بدون مشاركة مقابل بنية القرص المشترك"
 canonical: "https://safekit.eviden.com/ar/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "البنية بدون مشاركة مقابل البنية القائمة على القرص المشترك لتحقيق التوافر العالي: كيف ينسخ SafeKit البيانات بين الخوادم ويتجنب تكاليف SAN."
+description: "مجموعات عدم المشاركة مقابل القرص المشترك: مقارنة SafeKit مع تجميع تجاوز الفشل في Windows و Pacemaker و Veritas InfoScale و NEC EXPRESSCLUSTER."
 category: "best-practises"
 lang: "ar"
 topics: "بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك لمجموعات التوافر العالي, بنية عدم المشاركة (shared-nothing) مقابل بنية القرص المشترك: الإيجابيات والسلبيات, الأسئلة الشائعة: مجموعة عدم المشاركة أم مجموعة القرص المشترك"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يمكن لـ SafeKit أن يحل محل مجموعة تجاوز فشل ذات قرص مشترك مثل Windows Server Failover Clustering أو Pacemaker؟", "answer": "**نعم، بالنسبة إلى تطبيق يعمل على خادمين ويمكن نسخ بياناته.** تعتمد Windows Server Failover Clustering و Pacemaker و Veritas InfoScale عادةً على مصفوفة أقراص مشتركة (SAN)، أو على منتج منفصل لنسخ الأقراص المتماثل، لتخزين بيانات التطبيق. أما SafeKit فينسخ مجلدات التطبيق في الوقت الفعلي بين الأقراص المحلية لخادمين قياسيين، ويدمج في منتج واحد التحويل التلقائي (failover) وعنوان IP الافتراضي ومراقبة التطبيق، دون SAN ودون قرص نصاب. وتظل مجموعة القرص المشترك مناسبة عندما تكون شبكة SAN موجودة بالفعل ويدير فريق تقنية المعلومات قواعد بيانات كبيرة جدًا."}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # البنية بدون مشاركة مقابل بنية القرص المشترك {#shared-nothing-vs-shared-disk-architecture}

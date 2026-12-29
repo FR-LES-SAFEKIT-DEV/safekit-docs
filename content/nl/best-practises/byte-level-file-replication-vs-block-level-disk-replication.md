@@ -1,7 +1,7 @@
 ---
 title: "Bestandsreplicatie versus schijfreplicatie voor HA"
 canonical: "https://safekit.eviden.com/nl/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "Bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau: hoe SafeKit alleen gewijzigde gegevens repliceert voor nul gegevensverlies en snelle failover."
+description: "Bestands- of blokreplicatie voor HA: SafeKit vergeleken met DRBD, Storage Replica en SIOS DataKeeper, zonder gegevensverlies en met snelle failover."
 category: "best-practises"
 lang: "nl"
 topics: "Bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau in een high-availability-cluster, Voor- en nadelen van bestandsreplicatie op byte-niveau versus schijfreplicatie op blokniveau, FAQ: bestandsreplicatie of blokreplicatie"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Is SafeKit een alternatief voor DRBD, Storage Replica of SIOS DataKeeper?", "answer": "**Ja, voor synchrone replicatie tussen twee servers.** DRBD, Storage Replica en SIOS DataKeeper repliceren een volledig volume op blokniveau. De automatische failover komt van een aparte clustermanager: Windows Server Failover Clustering voor SIOS DataKeeper Cluster Edition en voor Storage Replica in een cluster, en doorgaans Pacemaker voor DRBD. SafeKit combineert in één product de replicatie op bestandsniveau van de mappen van de applicatie, de failover, het virtuele IP-adres en de bewaking van de applicatie, en voert alleen een failover uit naar een server waarvan de gegevens gesynchroniseerd zijn. Replicatie op blokniveau blijft geschikt wanneer een volledig volume ongeacht de inhoud moet worden gerepliceerd, of wanneer de gegevens miljoenen bestanden omvatten."}, {"question": "Hoe wordt split brain afgehandeld bij blokreplicatie en bij SafeKit?", "answer": "**Bij replicatie op blokniveau handelt de clustermanager split brain af.** Een Windows Server Failover Clustering-cluster met twee nodes wordt normaal geconfigureerd met een witness (schijf, bestandsshare of cloud) om het quorum te behouden, en Pacemaker-clusters steunen op fencing of op een quorumapparaat. SafeKit handelt split brain zelf af, zonder derde machine, zonder quorumschijf en zonder speciale heartbeatlijn: na een netwerkisolatie draait de applicatie op één server en blijven de gegevens consistent."}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # Bestandsreplicatie versus schijfreplicatie voor HA {#file-replication-vs-disk-replication-for-ha}

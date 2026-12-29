@@ -1,7 +1,7 @@
 ---
 title: "Cluster HA ou système tolérant aux pannes"
 canonical: "https://safekit.eviden.com/fr/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "Cluster HA vs système tolérant aux pannes : comparez coûts, reprise et protection contre les pannes logicielles, et découvrez SafeKit sur des serveurs standard."
+description: "Cluster HA ou système tolérant aux pannes : SafeKit face à Stratus ftServer et VMware vSphere FT sur le coût, la reprise et les pannes logicielles."
 category: "best-practises"
 lang: "fr"
 topics: "Quelle est la différence entre la haute disponibilité et la tolérance aux pannes ?, Avantages et inconvénients de la haute disponibilité et de la tolérance aux pannes, FAQ : cluster HA ou système tolérant aux pannes"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Un cluster HA logiciel peut-il remplacer Stratus ftServer ou VMware vSphere Fault Tolerance ?", "answer": "**Cela dépend de votre risque principal.** Un serveur tolérant aux pannes tel que Stratus ftServer, comme VMware vSphere Fault Tolerance pour une machine virtuelle, est conçu pour masquer les pannes matérielles ou d’hôte sans redémarrer l’application (RTO = 0). Un cluster HA logiciel tel que SafeKit redémarre l’application sur un second serveur standard en une minute environ, sans perte de données grâce à la réplication synchrone. Il couvre aussi les pannes logicielles et permet de mettre à jour les serveurs l’un après l’autre."}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # Cluster HA ou système tolérant aux pannes {#ha-cluster-vs-fault-tolerant-system}

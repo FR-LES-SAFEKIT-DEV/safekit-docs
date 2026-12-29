@@ -1,7 +1,7 @@
 ---
 title: "VM-HA versus applicatie-HA"
 canonical: "https://safekit.eviden.com/nl/best-practises/vm-ha-vs-application-ha/"
-description: "VM-HA versus applicatie-HA: SafeKit biedt beide, met realtime replicatie en failover en zonder gedeelde schijf. Welke aanpak moet u kiezen?"
+description: "VM-HA versus applicatie-HA: SafeKit vergeleken met vSphere HA, Hyper-V-clusters, StarWind VSAN en Proxmox VE HA, zonder gedeelde schijf."
 category: "best-practises"
 lang: "nl"
 topics: "Uw strategie voor hoge beschikbaarheid kiezen: VM-HA versus applicatie-HA, VM-HA-oplossingen zonder SAN, FAQ: VM-HA"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Kan SafeKit vSphere HA, een Hyper-V-cluster of StarWind Virtual SAN vervangen voor VM-HA?", "answer": "**Op Hyper-V en KVM wel, met twee servers en zonder gedeelde opslag.** De Hyper-V- en KVM-modules van SafeKit repliceren de bestanden van de virtuele machine synchroon tussen de lokale schijven van twee servers en starten de virtuele machine na een storing opnieuw op de andere server. Replicatie, failover en afhandeling van split brain zijn in hetzelfde product geïntegreerd. De VM-HA van SafeKit is niet compatibel met VMware vSphere. Als er al een hypervisorcluster met een SAN, vSAN of Storage Spaces Direct aanwezig is, blijft de ingebouwde HA daarvan de logische keuze."}]
-schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
+schemaMentions: [{"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "VMware vSAN", "maker": "Broadcom"}, {"name": "Microsoft Hyper-V", "maker": "Microsoft"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "StarWind Virtual SAN", "maker": "DataCore"}, {"name": "Proxmox VE", "maker": "Proxmox Server Solutions"}]
 ---
 
 # VM-HA versus applicatie-HA {#vm-ha-vs-application-ha}

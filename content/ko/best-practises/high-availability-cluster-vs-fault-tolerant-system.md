@@ -1,7 +1,7 @@
 ---
 title: "HA 클러스터 vs. 내결함성 시스템"
 canonical: "https://safekit.eviden.com/ko/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "HA 클러스터와 내결함성 시스템 비교: 비용, 복구, 소프트웨어 장애 대비 보호를 비교하고 SafeKit이 표준 서버에서 작동하는 방식을 알아보세요."
+description: "HA 클러스터 vs. 내결함성 시스템: 비용, 복구, 소프트웨어 장애 측면에서 SafeKit을 Stratus ftServer, VMware vSphere FT와 비교합니다."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성과 내결함성의 차이점은 무엇인가요?, 고가용성 및 내결함성의 장단점, FAQ: HA 클러스터와 내결함성 시스템"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "소프트웨어 HA 클러스터가 Stratus ftServer 또는 VMware vSphere Fault Tolerance를 대체할 수 있나요?", "answer": "**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다."}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}

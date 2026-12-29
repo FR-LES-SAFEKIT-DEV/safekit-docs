@@ -1,7 +1,7 @@
 ---
 title: "مجموعة HA مقابل نظام متسامح مع الأعطال"
 canonical: "https://safekit.eviden.com/ar/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "مجموعة HA مقابل نظام متحمل للأعطال: قارن التكاليف والاستعادة والحماية من أعطال البرمجيات، واكتشف كيف يعمل SafeKit على خوادم قياسية."
+description: "مجموعة HA مقابل نظام متسامح مع الأخطاء: مقارنة SafeKit مع Stratus ftServer و VMware vSphere FT من حيث التكلفة والاسترداد وأعطال البرامج."
 category: "best-practises"
 lang: "ar"
 topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء, الأسئلة الشائعة: مجموعة HA أم نظام متسامح مع الأخطاء"
@@ -18,7 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يمكن لمجموعة HA برمجية أن تحل محل Stratus ftServer أو VMware vSphere Fault Tolerance؟", "answer": "**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر."}]
-schemaMentions: ["Stratus Technologies", "Broadcom"]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}

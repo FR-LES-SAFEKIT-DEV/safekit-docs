@@ -1,7 +1,7 @@
 ---
 title: "Architettura shared-nothing vs. a disco condiviso"
 canonical: "https://safekit.eviden.com/it/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Architettura shared-nothing vs. shared-disk per l’alta disponibilità: come SafeKit replica i dati tra i server ed evita i costi SAN."
+description: "Cluster shared-nothing o a disco condiviso: SafeKit a confronto con il clustering di failover Windows, Pacemaker, Veritas InfoScale e NEC EXPRESSCLUSTER."
 category: "best-practises"
 lang: "it"
 topics: "Architettura shared-nothing vs. architettura a disco condiviso per cluster ad alta disponibilità, Architettura shared-nothing vs. architettura a disco condiviso: pro e contro, FAQ: cluster shared-nothing o cluster a disco condiviso"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit può sostituire un cluster di failover a disco condiviso come Windows Server Failover Clustering o Pacemaker?", "answer": "**Sì, per un’applicazione che funziona su due server e i cui dati possono essere replicati.** Windows Server Failover Clustering, Pacemaker e Veritas InfoScale si basano di solito su un array di dischi condiviso (SAN), o su un prodotto di replica del disco separato, per i dati dell’applicazione. SafeKit replica in tempo reale le directory dell’applicazione tra i dischi locali di due server standard e integra in un unico prodotto il failover, l’indirizzo IP virtuale e il monitoraggio dell’applicazione, senza SAN e senza disco di quorum. Un cluster a disco condiviso resta pertinente quando una SAN è già presente e un team IT gestisce database molto grandi."}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # Architettura shared-nothing vs. a disco condiviso {#shared-nothing-vs-shared-disk-architecture}

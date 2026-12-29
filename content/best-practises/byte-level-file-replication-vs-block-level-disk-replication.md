@@ -1,7 +1,7 @@
 ---
 title: "File replication vs. disk replication for HA"
 canonical: "https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "Byte-level file vs block-level disk replication: how SafeKit replicates only changed data for zero data loss and fast failover."
+description: "File vs block replication for HA: SafeKit compared with DRBD, Storage Replica and SIOS DataKeeper for zero data loss and fast failover."
 category: "best-practises"
 lang: "en"
 topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication, FAQ: file replication vs. block replication"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Is SafeKit an alternative to DRBD, Storage Replica or SIOS DataKeeper?", "answer": "**Yes, for synchronous replication between two servers.** DRBD, Storage Replica and SIOS DataKeeper replicate a whole volume at block level. Automatic failover comes from a separate cluster manager: Windows Server Failover Clustering for SIOS DataKeeper Cluster Edition and for Storage Replica in a cluster, and usually Pacemaker for DRBD. SafeKit integrates file-level replication of the application directories, failover, virtual IP and application monitoring in a single product, and only fails over to a server whose data is synchronized. Block-level replication remains a good fit when a whole volume must be replicated regardless of its content, or when the data set contains millions of files."}, {"question": "How is split brain handled with block replication and with SafeKit?", "answer": "**With block-level replication, split brain is handled by the cluster manager.** A two-node Windows Server Failover Clustering cluster is normally configured with a witness (disk, file share or cloud) to keep quorum, and Pacemaker clusters rely on fencing or a quorum device. SafeKit handles split brain itself, without a third machine, a quorum disk or a special heartbeat line: after a network isolation, the application runs on a single server and the data stays consistent."}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # File replication vs. disk replication for HA {#file-replication-vs-disk-replication-for-ha}

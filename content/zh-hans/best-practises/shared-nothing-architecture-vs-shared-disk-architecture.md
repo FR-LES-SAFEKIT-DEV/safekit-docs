@@ -1,7 +1,7 @@
 ---
 title: "无共享与共享磁盘架构对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "高可用性无共享与共享磁盘架构：SafeKit 如何在服务器之间复制数据并避免 SAN 成本。"
+description: "无共享与共享磁盘集群：SafeKit 与 Windows 故障转移集群、Pacemaker、Veritas InfoScale 和 NEC EXPRESSCLUSTER 的比较。"
 category: "best-practises"
 lang: "zh-hans"
 topics: "无共享架构与共享磁盘架构在高可用性集群中的比较, 无共享架构与共享磁盘架构：优缺点, 常见问题：无共享集群与共享磁盘集群"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit 能否取代 Windows Server Failover Clustering 或 Pacemaker 等共享磁盘故障转移集群？", "answer": "**可以，适用于在两台服务器上运行且数据可以复制的应用程序**。Windows Server Failover Clustering、Pacemaker 和 Veritas InfoScale 通常依赖共享磁盘阵列 (SAN) 或单独的磁盘复制产品来存放应用程序数据。SafeKit 在两台标准服务器的本地磁盘之间实时复制应用程序目录，并将故障转移、虚拟 IP 地址和应用程序监控集成在一个产品中，无需 SAN，也无需仲裁磁盘。如果已经部署了 SAN，并且 IT 团队管理着非常大的数据库，共享磁盘集群仍然是合适的选择。"}]
-schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
 # 无共享与共享磁盘架构对比 {#shared-nothing-vs-shared-disk-architecture}

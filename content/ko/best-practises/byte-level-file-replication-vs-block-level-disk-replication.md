@@ -1,7 +1,7 @@
 ---
 title: "HA용 파일 복제 vs. 디스크 복제"
 canonical: "https://safekit.eviden.com/ko/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "바이트 수준 파일 복제와 블록 수준 디스크 복제: SafeKit 변경된 데이터만 복제하여 데이터 손실을 방지하고 빠른 장애 조치를 수행하는 방법."
+description: "HA용 파일 복제 vs. 블록 복제: 데이터 손실 없는 빠른 장애 조치를 위해 SafeKit을 DRBD, Storage Replica, SIOS DataKeeper와 비교합니다."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교, 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점, FAQ: 파일 복제 vs. 블록 복제"
@@ -19,7 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제합니다. 자동 장애 조치는 별도의 클러스터 관리자가 담당합니다. SIOS DataKeeper Cluster Edition과 클러스터 구성의 Storage Replica는 Windows Server Failover Clustering을, DRBD는 일반적으로 Pacemaker를 사용합니다. SafeKit은 애플리케이션 디렉터리의 파일 수준 복제, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}]
-schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}]
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
