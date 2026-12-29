@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "O SafeKit pode substituir um cluster de failover de disco partilhado como o Windows Server Failover Clustering ou o Pacemaker?", "answer": "**Sim, para uma aplicação que é executada em dois servidores e cujos dados podem ser replicados.** O Windows Server Failover Clustering, o Pacemaker e o Veritas InfoScale recorrem geralmente a um storage partilhado (SAN), ou a um produto de replicação de disco separado, para os dados da aplicação. O SafeKit replica em tempo real os diretórios da aplicação entre os discos locais de dois servidores padrão e integra num único produto o failover, o endereço IP virtual e a monitorização da aplicação, sem SAN e sem disco de quórum. Um cluster de disco partilhado continua pertinente quando já existe uma SAN e uma equipa de TI gere bases de dados muito grandes."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # Arquitetura sem partilha vs. disco partilhado {#shared-nothing-vs-shared-disk-architecture}

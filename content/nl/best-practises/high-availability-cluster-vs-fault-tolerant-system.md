@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Kan een softwarematig HA-cluster Stratus ftServer of VMware vSphere Fault Tolerance vervangen?", "answer": "**Dat hangt af van uw belangrijkste risico.** Een fouttolerante server zoals Stratus ftServer is, net als VMware vSphere Fault Tolerance voor een virtuele machine, ontworpen om hardware- of hoststoringen op te vangen zonder de applicatie opnieuw te starten (RTO = 0). Een softwarematig HA-cluster zoals SafeKit start de applicatie in ongeveer een minuut opnieuw op een tweede standaardserver, zonder gegevensverlies dankzij synchrone replicatie. Het dekt ook softwarestoringen af en maakt het mogelijk de servers een voor een bij te werken."}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # HA-cluster versus fouttolerant systeem {#ha-cluster-vs-fault-tolerant-system}

@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Kann SafeKit einen Failover-Cluster mit gemeinsam genutzter Festplatte wie Windows Server Failover Clustering oder Pacemaker ersetzen?", "answer": "**Ja, für eine Anwendung, die auf zwei Servern läuft und deren Daten repliziert werden können.** Windows Server Failover Clustering, Pacemaker und Veritas InfoScale stützen sich für die Anwendungsdaten in der Regel auf ein gemeinsam genutztes Festplatten-Array (SAN) oder auf ein separates Produkt zur Festplattenreplikation. SafeKit repliziert die Verzeichnisse der Anwendung in Echtzeit zwischen den lokalen Festplatten zweier Standardserver und vereint Failover, virtuelle IP-Adresse und Überwachung der Anwendung in einem einzigen Produkt, ohne SAN und ohne Quorum-Disk. Ein Shared-Disk-Cluster bleibt sinnvoll, wenn bereits ein SAN vorhanden ist und ein IT-Team sehr große Datenbanken verwaltet."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # Shared-Nothing- vs. Shared-Disk-Architektur {#shared-nothing-vs-shared-disk-architecture}

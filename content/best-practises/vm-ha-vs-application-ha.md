@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Can SafeKit replace vSphere HA, a Hyper-V cluster or StarWind Virtual SAN for VM HA?", "answer": "**On Hyper-V and KVM, yes, with two servers and no shared storage.** The SafeKit Hyper-V and KVM modules replicate the virtual machine files synchronously between the local disks of two servers and restart the virtual machine on the other server after a failure. Replication, failover and split-brain handling are integrated in the same product. SafeKit VM HA is not compatible with VMware vSphere. When a hypervisor cluster is already in place with a SAN, vSAN or Storage Spaces Direct, its built-in HA remains the natural choice."}]
+schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
 ---
 
 # VM HA vs. application HA {#vm-ha-vs-application-ha}

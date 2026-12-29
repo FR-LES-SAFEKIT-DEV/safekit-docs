@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يمكن لـ SafeKit أن يحل محل مجموعة تجاوز فشل ذات قرص مشترك مثل Windows Server Failover Clustering أو Pacemaker؟", "answer": "**نعم، بالنسبة إلى تطبيق يعمل على خادمين ويمكن نسخ بياناته.** تعتمد Windows Server Failover Clustering و Pacemaker و Veritas InfoScale عادةً على مصفوفة أقراص مشتركة (SAN)، أو على منتج منفصل لنسخ الأقراص المتماثل، لتخزين بيانات التطبيق. أما SafeKit فينسخ مجلدات التطبيق في الوقت الفعلي بين الأقراص المحلية لخادمين قياسيين، ويدمج في منتج واحد التحويل التلقائي (failover) وعنوان IP الافتراضي ومراقبة التطبيق، دون SAN ودون قرص نصاب. وتظل مجموعة القرص المشترك مناسبة عندما تكون شبكة SAN موجودة بالفعل ويدير فريق تقنية المعلومات قواعد بيانات كبيرة جدًا."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # البنية بدون مشاركة مقابل بنية القرص المشترك {#shared-nothing-vs-shared-disk-architecture}

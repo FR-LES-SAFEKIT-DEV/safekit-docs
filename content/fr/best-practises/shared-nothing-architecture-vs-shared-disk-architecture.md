@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit peut-il remplacer un cluster de basculement à disque partagé tel que Windows Server Failover Clustering ou Pacemaker ?", "answer": "**Oui, pour une application qui tourne sur deux serveurs et dont les données peuvent être répliquées.** Windows Server Failover Clustering, Pacemaker et Veritas InfoScale s’appuient généralement sur une baie de disques partagée (SAN), ou sur un produit de réplication de disque distinct, pour les données de l’application. SafeKit réplique en temps réel les répertoires de l’application entre les disques locaux de deux serveurs standard et intègre dans un seul produit le basculement, l’adresse IP virtuelle et la surveillance de l’application, sans SAN ni disque de quorum. Un cluster à disque partagé reste pertinent lorsqu’un SAN est déjà en place et qu’une équipe informatique gère de très grandes bases de données."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # Architecture sans partage ou à disque partagé {#shared-nothing-vs-shared-disk-architecture}

@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？", "answer": "**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。"}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # HA 集群与容错系统对比 {#ha-cluster-vs-fault-tolerant-system}

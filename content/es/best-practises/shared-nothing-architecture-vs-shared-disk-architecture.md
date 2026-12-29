@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "¿Puede SafeKit sustituir a un clúster de conmutación por error de disco compartido como Windows Server Failover Clustering o Pacemaker?", "answer": "**Sí, para una aplicación que se ejecuta en dos servidores y cuyos datos pueden replicarse.** Windows Server Failover Clustering, Pacemaker y Veritas InfoScale suelen basarse en una cabina de discos compartida (SAN), o en un producto de replicación de discos independiente, para los datos de la aplicación. SafeKit replica en tiempo real los directorios de la aplicación entre los discos locales de dos servidores estándar e integra en un único producto la conmutación por error, la dirección IP virtual y la supervisión de la aplicación, sin SAN ni disco de quórum. Un clúster de disco compartido sigue siendo pertinente cuando ya existe una SAN y un equipo de TI gestiona bases de datos muy grandes."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # Sin recursos compartidos vs. disco compartido {#shared-nothing-vs-shared-disk-architecture}

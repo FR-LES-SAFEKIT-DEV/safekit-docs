@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "소프트웨어 HA 클러스터가 Stratus ftServer 또는 VMware vSphere Fault Tolerance를 대체할 수 있나요?", "answer": "**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다."}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}

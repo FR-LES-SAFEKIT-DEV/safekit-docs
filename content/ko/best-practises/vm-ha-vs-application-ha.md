@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit이 VM HA에서 vSphere HA, Hyper-V 클러스터 또는 StarWind Virtual SAN을 대체할 수 있습니까?", "answer": "**Hyper-V와 KVM에서는 두 대의 서버로 공유 스토리지 없이 대체할 수 있습니다**. SafeKit의 Hyper-V 및 KVM 모듈은 두 서버의 로컬 디스크 간에 가상 머신 파일을 동기식으로 복제하고, 장애 발생 후 다른 서버에서 가상 머신을 다시 시작합니다. 복제, 장애 조치, 스플릿 브레인 처리는 하나의 제품에 통합되어 있습니다. SafeKit의 VM HA는 VMware vSphere와 호환되지 않습니다. SAN, vSAN 또는 Storage Spaces Direct를 사용하는 하이퍼바이저 클러스터가 이미 있는 경우에는 그 기본 제공 HA가 여전히 자연스러운 선택입니다."}]
+schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
 ---
 
 # VM HA vs. 애플리케이션 HA {#vm-ha-vs-application-ha}

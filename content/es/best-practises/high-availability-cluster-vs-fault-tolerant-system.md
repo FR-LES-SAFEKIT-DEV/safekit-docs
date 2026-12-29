@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "¿Puede un clúster HA por software sustituir a Stratus ftServer o a VMware vSphere Fault Tolerance?", "answer": "**Depende de su riesgo principal.** Un servidor tolerante a fallos como Stratus ftServer, al igual que VMware vSphere Fault Tolerance para una máquina virtual, está diseñado para enmascarar los fallos de hardware o de host sin reiniciar la aplicación (RTO = 0). Un clúster HA por software como SafeKit reinicia la aplicación en un segundo servidor estándar en aproximadamente un minuto, sin pérdida de datos gracias a la replicación síncrona. También cubre los fallos de software y permite actualizar los servidores uno tras otro."}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # Clúster HA vs. sistema tolerante a fallos {#ha-cluster-vs-fault-tolerant-system}

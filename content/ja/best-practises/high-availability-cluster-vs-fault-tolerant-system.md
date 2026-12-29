@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # HA クラスターとフォールトトレラントシステムの比較 {#ha-cluster-vs-fault-tolerant-system}

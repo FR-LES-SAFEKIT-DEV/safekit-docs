@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit は VM HA において vSphere HA、Hyper-V クラスター、StarWind Virtual SAN の代わりになりますか？", "answer": "**Hyper-V と KVM では、2 台のサーバーで共有ストレージなしに代わりになります**。SafeKit の Hyper-V モジュールと KVM モジュールは、2 台のサーバーのローカルディスク間で仮想マシンのファイルを同期レプリケートし、障害発生後にもう一方のサーバーで仮想マシンを再起動します。レプリケーション、フェイルオーバー、スプリットブレインの処理は同じ製品に統合されています。SafeKit の VM HA は VMware vSphere には対応していません。SAN、vSAN、または Storage Spaces Direct を使用するハイパーバイザークラスターがすでにある場合は、その組み込みの HA が引き続き自然な選択肢です。"}]
+schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
 ---
 
 # VM HA とアプリケーション HA の比較 {#vm-ha-vs-application-ha}

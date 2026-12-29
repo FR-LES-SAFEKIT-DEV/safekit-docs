@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "在虚拟机 HA 方面，SafeKit 能否取代 vSphere HA、Hyper-V 集群或 StarWind Virtual SAN？", "answer": "**在 Hyper-V 和 KVM 上可以，只需两台服务器，无需共享存储**。SafeKit 的 Hyper-V 和 KVM 模块在两台服务器的本地磁盘之间同步复制虚拟机文件，并在故障后于另一台服务器上重新启动虚拟机。复制、故障转移和脑裂处理集成在同一产品中。SafeKit 的虚拟机 HA 不兼容 VMware vSphere。如果已经部署了使用 SAN、vSAN 或 Storage Spaces Direct 的虚拟化管理程序集群，其内置 HA 仍然是自然的选择。"}]
+schemaMentions: ["Broadcom", "Microsoft", "DataCore", "Proxmox Server Solutions"]
 ---
 
 # 虚拟机级 HA 与应用级 HA 对比 {#vm-ha-vs-application-ha}

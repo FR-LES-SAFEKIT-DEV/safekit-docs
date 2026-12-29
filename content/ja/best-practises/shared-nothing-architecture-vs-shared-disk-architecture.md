@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "SafeKit は Windows Server Failover Clustering や Pacemaker などの共有ディスク型フェイルオーバークラスターの代わりになりますか？", "answer": "**はい、2 台のサーバーで動作し、データをレプリケートできるアプリケーションであれば代わりになります**。Windows Server Failover Clustering、Pacemaker、Veritas InfoScale は通常、アプリケーションデータのために共有ディスクアレイ (SAN) または別のディスクレプリケーション製品を使用します。SafeKit は、2 台の標準サーバーのローカルディスク間でアプリケーションのディレクトリをリアルタイムにレプリケートし、フェイルオーバー、仮想 IP アドレス、アプリケーション監視を 1 つの製品に統合しています。SAN もクォーラムディスクも必要ありません。すでに SAN があり、IT チームが非常に大規模なデータベースを管理している場合は、共有ディスククラスターが引き続き適しています。"}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}

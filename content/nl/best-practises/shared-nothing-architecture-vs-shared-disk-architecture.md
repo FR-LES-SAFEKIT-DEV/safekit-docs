@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Kan SafeKit een failovercluster met gedeelde schijf zoals Windows Server Failover Clustering of Pacemaker vervangen?", "answer": "**Ja, voor een applicatie die op twee servers draait en waarvan de gegevens kunnen worden gerepliceerd.** Windows Server Failover Clustering, Pacemaker en Veritas InfoScale steunen voor de applicatiegegevens doorgaans op een gedeelde schijfarray (SAN) of op een apart product voor schijfreplicatie. SafeKit repliceert de mappen van de applicatie in realtime tussen de lokale schijven van twee standaardservers en combineert failover, een virtueel IP-adres en bewaking van de applicatie in één product, zonder SAN en zonder quorumschijf. Een cluster met gedeelde schijf blijft relevant wanneer er al een SAN aanwezig is en een IT-team zeer grote databases beheert."}]
+schemaMentions: ["Microsoft", "Red Hat", "SUSE", "Arctera", "NEC", "Dell", "LINBIT", "SIOS Technology", "Broadcom"]
 ---
 
 # Shared-nothing- versus shared-disk-architectuur {#shared-nothing-vs-shared-disk-architecture}

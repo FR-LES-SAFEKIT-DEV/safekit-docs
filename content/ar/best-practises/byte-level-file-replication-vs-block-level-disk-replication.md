@@ -19,6 +19,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يُعد SafeKit بديلاً عن DRBD أو Storage Replica أو SIOS DataKeeper؟", "answer": "**نعم، بالنسبة إلى النسخ المتماثل المتزامن بين خادمين.** تنسخ DRBD و Storage Replica و SIOS DataKeeper وحدة تخزين كاملة على مستوى الكتلة. ويتولى التحويل التلقائي (failover) مدير عنقود منفصل: Windows Server Failover Clustering لـ SIOS DataKeeper Cluster Edition ولـ Storage Replica ضمن عنقود، وعادةً Pacemaker لـ DRBD. أما SafeKit فيدمج في منتج واحد النسخ على مستوى الملفات لمجلدات التطبيق، والتحويل التلقائي، وعنوان IP الافتراضي، ومراقبة التطبيق، ولا يحوّل التطبيق إلا إلى خادم بياناته متزامنة. ويظل النسخ على مستوى الكتلة مناسباً عندما يجب نسخ وحدة تخزين كاملة بغض النظر عن محتواها، أو عندما تضم البيانات ملايين الملفات."}, {"question": "كيف تتم معالجة انقسام الدماغ (split brain) مع النسخ على مستوى الكتلة ومع SafeKit؟", "answer": "**مع النسخ على مستوى الكتلة، يتولى مدير العنقود معالجة انقسام الدماغ.** يُهيّأ عنقود Windows Server Failover Clustering المكوّن من عقدتين عادةً مع شاهد (قرص أو مشاركة ملفات أو سحابة) للحفاظ على النصاب (quorum)، وتعتمد عناقيد Pacemaker على العزل (fencing) أو على جهاز نصاب. أما SafeKit فيعالج انقسام الدماغ بنفسه، دون جهاز ثالث أو قرص نصاب أو خط نبض (heartbeat) خاص: بعد عزل الشبكة، يعمل التطبيق على خادم واحد فقط وتبقى البيانات متسقة."}]
+schemaMentions: ["LINBIT", "Microsoft", "SIOS Technology"]
 ---
 
 # نسخ الملفات مقابل نسخ الأقراص لـ HA {#file-replication-vs-disk-replication-for-ha}

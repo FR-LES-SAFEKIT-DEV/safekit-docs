@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "هل يمكن لمجموعة HA برمجية أن تحل محل Stratus ftServer أو VMware vSphere Fault Tolerance؟", "answer": "**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر."}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}

@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaFaq: [{"question": "Un cluster HA software può sostituire Stratus ftServer o VMware vSphere Fault Tolerance?", "answer": "**Dipende dal rischio principale.** Un server fault-tolerant come Stratus ftServer, così come VMware vSphere Fault Tolerance per una macchina virtuale, è progettato per mascherare i guasti hardware o dell’host senza riavviare l’applicazione (RTO = 0). Un cluster HA software come SafeKit riavvia l’applicazione su un secondo server standard in circa un minuto, senza perdita di dati grazie alla replica sincrona. Copre anche i guasti software e consente di aggiornare i server uno alla volta."}]
+schemaMentions: ["Stratus Technologies", "Broadcom"]
 ---
 
 # Cluster HA vs. sistema fault-tolerant {#ha-cluster-vs-fault-tolerant-system}
