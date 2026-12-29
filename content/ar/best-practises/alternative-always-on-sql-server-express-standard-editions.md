@@ -1,11 +1,11 @@
 ---
 title: "بديل Always On لـ SQL Server Standard"
 canonical: "https://safekit.eviden.com/ar/best-practises/alternative-always-on-sql-server-express-standard-editions/"
-description: "بديل لـ SQL Server Always On لإصداري Express و Standard: يضيف SafeKit النسخ المتزامن وتجاوز الفشل، دون SAN أو Active Directory."
+description: "بديل SQL Server Always On لإصداري Express و Standard: مقارنة SafeKit مع مجموعات التوفر الأساسية و FCI، دون مجموعة تجاوز الفشل."
 category: "best-practises"
 lang: "ar"
-topics: "بديل لـ Always On SQL Server لإصدارات Express و Standard, كيف تعمل مجموعة mirror من SafeKit لـ Microsoft SQL Server؟, دليل الفيديو: تهيئة مجموعة mirror (HA) SafeKit SQL Server"
-hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-mirror-cluster, videoguide-safekit-mirror-cluster"
+topics: "بديل لـ Always On SQL Server لإصدارات Express و Standard, مقارنة SafeKit مع SQL Server Always On, كيف تعمل مجموعة mirror من SafeKit لـ Microsoft SQL Server؟, دليل الفيديو: تهيئة مجموعة mirror (HA) SafeKit SQL Server, الأسئلة الشائعة: SafeKit أم SQL Server Always On"
+hashpart: "alternative-to-always-on-sql-server-for-express-and-standard-editions, safekit-vs-sql-server-always-on, safekit-mirror-cluster, videoguide-safekit-mirror-cluster, faq-safekit-or-sql-server-always-on"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.3 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.jpg"
 display_image: "/images/en/safekit-alternative-always-on-sql-server-express-standard.webp"
@@ -17,6 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "متى يكون SQL Server Always On خيارًا أفضل من SafeKit؟", "answer": "**عندما تحتاج إلى نسخ متماثلة ثانوية قابلة للقراءة، أو إلى أكثر من نسختين من قواعد البيانات، أو إلى أسرع تحويل لقاعدة البيانات.** تدعم مجموعات التوفر Always On في إصدار Enterprise النسخ المتماثلة الثانوية القابلة للقراءة وعدة نسخ متماثلة ثانوية، ولا يغيّر التحويل سوى دور قاعدة بيانات ثانوية متزامنة مسبقًا، بينما يعيد SafeKit تشغيل SQL Server على الخادم الثانوي. ويُعد SafeKit أنسب لإصداري Express و Standard، أو عندما يجب حماية المثيل بأكمله ومجلدات التطبيق الأخرى، أو عندما تريد تجنب مجموعة تجاوز الفشل في Windows والاعتماد على مجال وشاهد النصاب."}]
+schemaMentions: [{"name": "SQL Server Always On availability groups", "maker": "Microsoft"}, {"name": "SQL Server Always On failover cluster instances", "maker": "Microsoft"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}]
 ---
 
 # بديل Always On لـ SQL Server Standard {#always-on-alternative-for-sql-server-standard}
@@ -49,17 +51,21 @@ SafeKit هو منتج عام. يمكنك تكرار أكثر من بيانات �
 
 [دليل تثبيت SafeKit لإصدارات Microsoft SQL Server Express و Standard](</ar/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/>)
 
+### النسخ المتماثل لمثيل SQL Server بأكمله {#replication-of-the-whole-sql-server-instance}
+
+تنسخ مجموعات التوفر Always On قواعد بيانات المستخدمين. أما الكائنات على مستوى الخادم المخزنة في قاعدتي بيانات النظام master و msdb، مثل تسجيلات الدخول والأذونات ومهام SQL Server Agent، فيجب الحفاظ على اتساقها يدويًا على كل نسخة متماثلة، باستثناء مجموعات التوفر المحتواة (contained availability groups) التي قُدمت في SQL Server 2022. ويستطيع SafeKit نسخ مجلدات مثيل SQL Server بأكمله، بما في ذلك قواعد بيانات النظام، فتبقى تسجيلات الدخول والمهام متاحة بعد التحويل.
+
 ### بدون مجموعة تجاوز الفشل Microsoft {#without-microsoft-failover-cluster}
 
-على عكس SQL Server Always On، لا يحتاج SafeKit إلى مجموعة تجاوز الفشل Microsoft. SafeKit هو حل شامل. فهو يوفر عنوان IP ظاهريًا، ونسخًا متماثلًا متزامنًا للمجلدات في الوقت الفعلي، وتجاوز الفشل التلقائي والعودة إليه. يزيل SafeKit الحاجة إلى الأقراص المشتركة وإصدارات المؤسسات من قاعدة البيانات.
+على عكس Always On SQL Server، لا يحتاج SafeKit إلى مجموعة تجاوز الفشل من Microsoft. SafeKit حل متكامل. فهو يوفر عنوان IP افتراضيًا، ونسخًا متماثلًا متزامنًا في الوقت الفعلي للمجلدات، والتحويل التلقائي (failover) والعودة التلقائية (failback). ولا يحتاج SafeKit إلى أي قرص مشترك، على عكس مثيل مجموعة تجاوز الفشل في SQL Server (FCI)، ويحمي المثيل بأكمله مع إصدار Express أو Standard. ومع إصدار Standard، يقتصر Always On على مجموعات التوفر الأساسية: نسختان متماثلتان، وقاعدة بيانات واحدة لكل مجموعة، ولا وصول للقراءة على النسخة المتماثلة الثانوية.
 
 ### بدون وحدة تحكم بالنطاق أو Active Directory {#without-domain-controller-and-active-directory}
 
-على عكس Always On SQL Server، لا يحتاج SafeKit إلى وحدة تحكم بالمجال أو Active Directory. هذا الحل فعال من حيث التكلفة وسهل النشر. ولا يتطلب أي مهارات خاصة.
+لا يحتاج SafeKit إلى وحدة تحكم بالمجال ولا إلى Active Directory. تعمل مجموعات التوفر Always On عادةً على مجموعة Windows Server Failover Clustering منضمة إلى مجال. ومنذ Windows Server 2016، يمكن لمجموعة مجموعة العمل (workgroup cluster) استضافة مجموعة توفر مستقلة عن المجال، لكنها تتطلب شهادات لنقاط النهاية، ولاحقة DNS مشتركة على جميع العقد، ومصادقة SQL Server للتطبيقات، لأن المستمع لا يدعم Kerberos. ويسهل نشر SafeKit ولا يتطلب أي مهارات خاصة.
 
-### لا توجد عقدة ثالثة للنصاب {#without-3-nodes-for-quorum}
+### لا حاجة إلى شاهد النصاب {#without-3-nodes-for-quorum}
 
-على عكس SQL Server Always On، الذي يحتاج إلى 3 عُقد لتحقيق النصاب القانوني، يحتاج SafeKit إلى عقدتين فقط. في حالة عزل الشبكة، يستخدم SafeKit أداة مدقق split-brain التي ترسل إشارات إلى جهاز توجيه يعمل كشاهد. كما يسهل تكوين نبضات heartbeat متعددة.
+تحتاج مجموعة Windows Server Failover Clustering التي يستخدمها Always On إلى شاهد نصاب إضافةً إلى العقدتين: قرص أو مشاركة ملفات أو شاهد سحابي. وفي مجموعة مجموعة العمل، لا يتوفر سوى الشاهد القرصي والشاهد السحابي. ولا يحتاج SafeKit إلا إلى العقدتين. وفي حالة عزل الشبكة، يستخدم SafeKit أداة فحص انقسام الدماغ (split-brain checker) التي ترسل ping إلى موجّه يعمل كشاهد. كما يسهل تكوين نبضات قلب (heartbeats) متعددة.
 
 ### حلول أخرى للتكرار والتوافر العالي {#other-redundancy-and-high-availability-solutions}
 
@@ -69,10 +75,22 @@ SafeKit هو منتج عام. يمكنك تكرار أكثر من بيانات �
 
 يحل SafeKit ثلاثة أنواع من المشاكل:
 
-  * **أعطال الأجهزة** (20% من المشاكل)، وحتى العطل الكامل لغرفة الكمبيوتر.
-  * **إخفاقات البرامج** (40% من المشكلات)، مع إعادة التشغيل التلقائي للعمليات الحيوية.
-  * **الأخطاء البشرية** (40% من المشاكل)، والتي تم تقليلها بفضل سهولة استخدامه ووحدة التحكم الخاصة به عبر الويب.
+  * **أعطال الأجهزة**، وحتى العطل الكامل لغرفة الحواسيب.
+  * **أعطال البرامج**، مع إعادة التشغيل التلقائي للعمليات الحيوية.
+  * **الأخطاء البشرية**، التي تقل بفضل سهولة استخدامه ووحدة التحكم عبر الويب.
 
+## مقارنة SafeKit مع SQL Server Always On {#safekit-vs-sql-server-always-on}
+
+يقارن الجدول أدناه SafeKit مع ميزتي Always On في SQL Server: مجموعات التوفر ومثيلات مجموعة تجاوز الفشل.
+
+| المعيار | SafeKit | مجموعات التوفر الأساسية Always On (Standard) | مجموعات التوفر Always On (Enterprise) | مثيل مجموعة تجاوز الفشل Always On (FCI) |
+|---|---|---|---|---|
+| إصدارات SQL Server | Express و Standard و Enterprise | Standard | Enterprise | Standard (عقدتان) و Enterprise |
+| البيانات المحمية | المثيل بأكمله ومجلدات التطبيق الأخرى | قاعدة بيانات مستخدم واحدة لكل مجموعة | مجموعات من قواعد بيانات المستخدمين | المثيل بأكمله |
+| التخزين | أقراص محلية، نسخ متماثل متزامن للملفات | أقراص محلية، نسخ متماثل لقاعدة البيانات | أقراص محلية، نسخ متماثل لقاعدة البيانات | تخزين مشترك (SAN أو Storage Spaces Direct أو مشاركة ملفات SMB) |
+| البنية التحتية للعنقود | SafeKit فقط | Windows Server Failover Clustering (أو Pacemaker على Linux) | Windows Server Failover Clustering (أو Pacemaker على Linux) | Windows Server Failover Clustering (أو Pacemaker على Linux) |
+| نسخة ثانوية قابلة للقراءة | لا | لا | نعم | لا |
+| التحويل | يُعاد تشغيل SQL Server على الخادم الثانوي | تصبح قاعدة البيانات الثانوية المتزامنة أساسية | تصبح قاعدة البيانات الثانوية المتزامنة أساسية | يُعاد تشغيل SQL Server على العقدة الأخرى |
 
 
 {{%  insert-safekit-mirror-ar app="Microsoft SQL Server"  %}}
@@ -82,6 +100,14 @@ SafeKit هو منتج عام. يمكنك تكرار أكثر من بيانات �
 
 
 {{%  insert-safekit-mirror-video-ar  %}}
+
+## الأسئلة الشائعة: SafeKit أم SQL Server Always On {#faq-safekit-or-sql-server-always-on}
+
+### متى يكون SQL Server Always On خيارًا أفضل من SafeKit؟ {#when-is-sql-server-always-on-a-better-choice-than-safekit}
+
+**عندما تحتاج إلى نسخ متماثلة ثانوية قابلة للقراءة، أو إلى أكثر من نسختين من قواعد البيانات، أو إلى أسرع تحويل لقاعدة البيانات.** تدعم مجموعات التوفر Always On في إصدار Enterprise النسخ المتماثلة الثانوية القابلة للقراءة وعدة نسخ متماثلة ثانوية، ولا يغيّر التحويل سوى دور قاعدة بيانات ثانوية متزامنة مسبقًا، بينما يعيد SafeKit تشغيل SQL Server على الخادم الثانوي. ويُعد SafeKit أنسب لإصداري Express و Standard، أو عندما يجب حماية المثيل بأكمله ومجلدات التطبيق الأخرى، أو عندما تريد تجنب مجموعة تجاوز الفشل في Windows والاعتماد على مجال وشاهد النصاب.
+
+Microsoft و SQL Server و Windows Server علامات تجارية لشركة Microsoft Corporation.
 
 {{%  insert-safekit-hub-ar  %}}
 
