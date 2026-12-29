@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "Durée"
   language: "Langue"
@@ -141,7 +142,9 @@ Bien que les deux soient essentiels pour la protection des données, **la haute 
 
 ### La haute disponibilité peut-elle remplacer une stratégie de sauvegarde ? {#ha-vs-backup-ransomware}
 
-Non, la haute disponibilité et les sauvegardes sont complémentaires, pas interchangeables. Alors que **SafeKit** assure **la continuité d’activité** en maintenant les applications en fonctionnement en cas de panne matérielle, il ne protège pas contre les erreurs logiques, les suppressions accidentelles ou les attaques de rançongiciels. Par exemple, comme la réplication en temps réel reflète chaque modification instantanément, une attaque de rançongiciel sur le nœud principal sera immédiatement dupliquée sur le nœud secondaire. Pour récupérer de telles cybermenaces ou suppressions accidentelles, vous avez besoin d’une **solution de sauvegarde** dédiée avec une politique de rétention robuste. Cela vous permet de « rembobiner » votre environnement à un état sain antérieur à la corruption.
+Non, la haute disponibilité et les sauvegardes sont complémentaires, pas interchangeables. Alors que **SafeKit** assure **la continuité d’activité** en maintenant les applications en fonctionnement en cas de panne matérielle, il ne protège pas contre les erreurs logiques, les suppressions accidentelles ou les attaques de rançongiciels. Par exemple, comme la réplication en temps réel reflète chaque modification instantanément, une attaque de rançongiciel sur le nœud principal sera immédiatement dupliquée sur le nœud secondaire. Pour récupérer de telles cybermenaces ou suppressions accidentelles, vous avez besoin d’une **solution de sauvegarde** dédiée avec une politique de rétention robuste. Cela vous permet de « rembobiner » votre environnement à un état sain antérieur à la corruption. Les solutions de sauvegarde avec politique de rétention, comme Veeam Backup & Replication, Commvault Cloud et Zerto, sont comparées à SafeKit dans [Réplication synchrone ou asynchrone](</fr/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>).
+
+Veeam est une marque de Veeam Software. Commvault et Commvault Cloud sont des marques de Commvault Systems, Inc. Zerto est une marque de Hewlett Packard Enterprise.
 
 ### Optimisation RTO et RPO : la synergie entre la haute disponibilité et la sauvegarde {#ha-backup-rpo-rto}
 

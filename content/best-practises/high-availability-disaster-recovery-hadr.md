@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   part_of: ""
 videos:
@@ -136,7 +137,9 @@ Although both are critical for data protection, **High Availability (HA)** and *
 
 ### Is High Availability a substitute for a Backup strategy? {#ha-vs-backup-ransomware}
 
-No, High Availability and backups are complementary, not interchangeable. While **SafeKit** ensures **business continuity** by keeping applications running during a hardware crash, it does not guard against logical errors, accidental deletions, or ransomware attacks. For example, because real-time replication mirrors every change instantly, a ransomware attack on the primary node will be immediately duplicated on the secondary node. To recover from such cyber threats or accidental deletions, you need a dedicated **backup solution** with a robust retention policy. This allows you to "rewind" your environment to a healthy state from before the corruption occurred.
+No, High Availability and backups are complementary, not interchangeable. While **SafeKit** ensures **business continuity** by keeping applications running during a hardware crash, it does not guard against logical errors, accidental deletions, or ransomware attacks. For example, because real-time replication mirrors every change instantly, a ransomware attack on the primary node will be immediately duplicated on the secondary node. To recover from such cyber threats or accidental deletions, you need a dedicated **backup solution** with a robust retention policy. This allows you to "rewind" your environment to a healthy state from before the corruption occurred. Backup solutions with retention policies, such as Veeam Backup & Replication, Commvault Cloud and Zerto, are compared with SafeKit in [Synchronous vs. asynchronous replication](</best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>).
+
+Veeam is a trademark of Veeam Software. Commvault and Commvault Cloud are trademarks of Commvault Systems, Inc. Zerto is a trademark of Hewlett Packard Enterprise.
 
 ### Optimizing RTO and RPO: The Synergy Between HA and Backup {#ha-backup-rpo-rto}
 

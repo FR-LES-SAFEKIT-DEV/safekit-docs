@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "Duur"
   language: "Taal"
@@ -141,7 +142,9 @@ Hoewel beide cruciaal zijn voor gegevensbescherming, **richten hoge beschikbaarh
 
 ### Is hoge beschikbaarheid een vervanging voor een back-upstrategie? {#ha-vs-backup-ransomware}
 
-Nee, hoge beschikbaarheid en back-ups zijn complementair, niet uitwisselbaar. Hoewel **SafeKit** **de bedrijfscontinuïteit** waarborgt door applicaties operationeel te houden tijdens een hardwarecrash, beschermt het niet tegen logische fouten, onbedoelde verwijderingen of ransomware-aanvallen. Omdat realtime replicatie elke wijziging onmiddellijk spiegelt, wordt een ransomware-aanval op de primaire node bijvoorbeeld direct gedupliceerd op de secundaire node. Om te herstellen van dergelijke cyberdreigingen of onbedoelde verwijderingen, heeft u een speciale **back-upoplossing** nodig met een robuust retentiebeleid. Hierdoor kunt u uw omgeving "terugspoelen" naar een gezonde staat van vóór de corruptie.
+Nee, hoge beschikbaarheid en back-ups zijn complementair, niet uitwisselbaar. Hoewel **SafeKit** **de bedrijfscontinuïteit** waarborgt door applicaties operationeel te houden tijdens een hardwarecrash, beschermt het niet tegen logische fouten, onbedoelde verwijderingen of ransomware-aanvallen. Omdat realtime replicatie elke wijziging onmiddellijk spiegelt, wordt een ransomware-aanval op de primaire node bijvoorbeeld direct gedupliceerd op de secundaire node. Om te herstellen van dergelijke cyberdreigingen of onbedoelde verwijderingen, heeft u een speciale **back-upoplossing** nodig met een robuust retentiebeleid. Hierdoor kunt u uw omgeving "terugspoelen" naar een gezonde staat van vóór de corruptie. Back-upoplossingen met bewaarbeleid, zoals Veeam Backup & Replication, Commvault Cloud en Zerto, worden met SafeKit vergeleken in [Synchrone versus asynchrone replicatie](</nl/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>).
+
+Veeam is een handelsmerk van Veeam Software. Commvault en Commvault Cloud zijn handelsmerken van Commvault Systems, Inc. Zerto is een handelsmerk van Hewlett Packard Enterprise.
 
 ### RTO en RPO optimaliseren: de synergie tussen HA en back-up {#ha-backup-rpo-rto}
 

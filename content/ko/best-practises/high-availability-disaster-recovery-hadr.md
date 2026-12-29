@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "재생 시간"
   language: "언어"
@@ -141,7 +142,9 @@ SafeKit과 같은 SANless 솔루션은 공유 디스크 없이 두 노드 간에
 
 ### 고가용성이 백업 전략을 대체할 수 있나요? {#ha-vs-backup-ransomware}
 
-아닙니다. 고가용성과 백업은 상호 보완적인 관계이며, 서로 대체할 수 없습니다. **SafeKit**은 하드웨어 충돌 시에도 애플리케이션을 계속 실행하여 **비즈니스 연속성**을 보장하지만, 논리적 오류, 실수로 인한 삭제 또는 랜섬웨어 공격으로부터는 보호하지 못합니다. 예를 들어, 실시간 복제는 모든 변경 사항을 즉시 미러링하므로, 주 노드에 대한 랜섬웨어 공격은 보조 노드에도 즉시 복제됩니다. 이러한 사이버 위협이나 실수로 인한 삭제로부터 복구하려면 강력한 보존 정책을 갖춘 전용 **백업 솔루션이** 필요합니다. 이를 통해 손상이 발생하기 전의 정상적인 상태로 환경을 "되돌릴" 수 있습니다.
+아닙니다. 고가용성과 백업은 상호 보완적인 관계이며, 서로 대체할 수 없습니다. **SafeKit**은 하드웨어 충돌 시에도 애플리케이션을 계속 실행하여 **비즈니스 연속성**을 보장하지만, 논리적 오류, 실수로 인한 삭제 또는 랜섬웨어 공격으로부터는 보호하지 못합니다. 예를 들어, 실시간 복제는 모든 변경 사항을 즉시 미러링하므로, 주 노드에 대한 랜섬웨어 공격은 보조 노드에도 즉시 복제됩니다. 이러한 사이버 위협이나 실수로 인한 삭제로부터 복구하려면 강력한 보존 정책을 갖춘 전용 **백업 솔루션이** 필요합니다. 이를 통해 손상이 발생하기 전의 정상적인 상태로 환경을 "되돌릴" 수 있습니다. Veeam Backup & Replication, Commvault Cloud, Zerto 등 보존 정책을 갖춘 백업 솔루션과 SafeKit의 비교는 [동기식 vs. 비동기식 복제](</ko/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>)를 참조하십시오.
+
+Veeam은 Veeam Software의 상표입니다. Commvault 및 Commvault Cloud는 Commvault Systems, Inc.의 상표입니다. Zerto는 Hewlett Packard Enterprise의 상표입니다.
 
 ### RTO 및 RPO 최적화: HA와 백업의 시너지 효과 {#ha-backup-rpo-rto}
 

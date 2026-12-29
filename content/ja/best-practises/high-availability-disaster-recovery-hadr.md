@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "再生時間"
   language: "言語"
@@ -141,7 +142,9 @@ SafeKit のような SAN 不要のソリューションは、共有ディスク�
 
 ### 高可用性はバックアップ戦略の代わりになるか？ {#ha-vs-backup-ransomware}
 
-いいえ、高可用性とバックアップは補完的なものであり、置き換えられるものではありません。**SafeKit** は、ハードウェアのクラッシュ時にもアプリケーションを稼働させ続けることで**事業継続性を**確保しますが、論理エラー、偶発的な削除、またはランサムウェア攻撃からは保護しません。たとえば、リアルタイムレプリケーションはすべての変更を即座にミラーリングするため、プライマリノードに対するランサムウェア攻撃はセカンダリノードに即座に複製されます。このようなサイバー脅威や偶発的な削除から復旧するには、堅牢な保持ポリシーを備えた専用の**バックアップソリューションが**必要です。これにより、破損が発生する前の正常な状態に環境を「巻き戻す」ことができます。
+いいえ、高可用性とバックアップは補完的なものであり、置き換えられるものではありません。**SafeKit** は、ハードウェアのクラッシュ時にもアプリケーションを稼働させ続けることで**事業継続性を**確保しますが、論理エラー、偶発的な削除、またはランサムウェア攻撃からは保護しません。たとえば、リアルタイムレプリケーションはすべての変更を即座にミラーリングするため、プライマリノードに対するランサムウェア攻撃はセカンダリノードに即座に複製されます。このようなサイバー脅威や偶発的な削除から復旧するには、堅牢な保持ポリシーを備えた専用の**バックアップソリューションが**必要です。これにより、破損が発生する前の正常な状態に環境を「巻き戻す」ことができます。Veeam Backup & Replication、Commvault Cloud、Zerto など、保持ポリシーを備えたバックアップソリューションと SafeKit の比較については、[同期レプリケーションと非同期レプリケーションの比較](</ja/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>)を参照してください。
+
+Veeam は Veeam Software の商標です。Commvault および Commvault Cloud は Commvault Systems, Inc. の商標です。Zerto は Hewlett Packard Enterprise の商標です。
 
 ### RTO と RPO 最適化：HA とバックアップの相乗効果 {#ha-backup-rpo-rto}
 

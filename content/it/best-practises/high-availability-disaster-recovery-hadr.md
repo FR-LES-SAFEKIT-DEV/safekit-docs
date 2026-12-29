@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "Durata"
   language: "Lingua"
@@ -141,7 +142,9 @@ Sebbene entrambi siano fondamentali per la protezione dei dati, **l’alta dispo
 
 ### L’alta disponibilità è un sostituto di una strategia di backup? {#ha-vs-backup-ransomware}
 
-No, l’alta disponibilità e i backup sono complementari, non interscambiabili. Sebbene **SafeKit** garantisca **la continuità aziendale** mantenendo le applicazioni in esecuzione durante un guasto hardware, non protegge da errori logici, eliminazioni accidentali o attacchi ransomware. Ad esempio, poiché la replica in tempo reale rispecchia ogni modifica istantaneamente, un attacco ransomware sul nodo primario verrà immediatamente duplicato sul nodo secondario. Per recuperare da tali minacce informatiche o eliminazioni accidentali, è necessaria una **soluzione di backup** dedicata con una solida politica di conservazione. Ciò consente di "riavvolgere" l’ambiente a uno stato integro precedente al verificarsi della corruzione.
+No, l’alta disponibilità e i backup sono complementari, non interscambiabili. Sebbene **SafeKit** garantisca **la continuità aziendale** mantenendo le applicazioni in esecuzione durante un guasto hardware, non protegge da errori logici, eliminazioni accidentali o attacchi ransomware. Ad esempio, poiché la replica in tempo reale rispecchia ogni modifica istantaneamente, un attacco ransomware sul nodo primario verrà immediatamente duplicato sul nodo secondario. Per recuperare da tali minacce informatiche o eliminazioni accidentali, è necessaria una **soluzione di backup** dedicata con una solida politica di conservazione. Ciò consente di "riavvolgere" l’ambiente a uno stato integro precedente al verificarsi della corruzione. Le soluzioni di backup con criteri di conservazione, come Veeam Backup & Replication, Commvault Cloud e Zerto, sono confrontate con SafeKit in [Replica sincrona vs. replica asincrona](</it/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>).
+
+Veeam è un marchio di Veeam Software. Commvault e Commvault Cloud sono marchi di Commvault Systems, Inc. Zerto è un marchio di Hewlett Packard Enterprise.
 
 ### Ottimizzazione RTO e RPO: la sinergia tra HA e backup {#ha-backup-rpo-rto}
 

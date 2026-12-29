@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "Duração"
   language: "Idioma"
@@ -141,7 +142,9 @@ Embora ambas sejam cruciais para a proteção de dados, **a Alta Disponibilidade
 
 ### A Alta Disponibilidade é um substituto para uma estratégia de Cópia de Segurança? {#ha-vs-backup-ransomware}
 
-Não, a Alta Disponibilidade e as cópias de segurança são complementares, não intercambiáveis. Embora **SafeKit** garanta **a continuidade do negócio** ao manter as aplicações em funcionamento durante uma falha de hardware, não protege contra erros lógicos, exclusões acidentais ou ataques de ransomware. Por exemplo, como a replicação em tempo real espelha todas as alterações instantaneamente, um ataque de ransomware no nó primário será imediatamente duplicado no nó secundário. Para recuperar de tais ameaças cibernéticas ou exclusões acidentais, é necessária uma **solução de cópia de segurança** dedicada com uma política de retenção robusta. Isto permite "retroceder" o seu ambiente a um estado íntegro anterior à ocorrência da corrupção.
+Não, a Alta Disponibilidade e as cópias de segurança são complementares, não intercambiáveis. Embora **SafeKit** garanta **a continuidade do negócio** ao manter as aplicações em funcionamento durante uma falha de hardware, não protege contra erros lógicos, exclusões acidentais ou ataques de ransomware. Por exemplo, como a replicação em tempo real espelha todas as alterações instantaneamente, um ataque de ransomware no nó primário será imediatamente duplicado no nó secundário. Para recuperar de tais ameaças cibernéticas ou exclusões acidentais, é necessária uma **solução de cópia de segurança** dedicada com uma política de retenção robusta. Isto permite "retroceder" o seu ambiente a um estado íntegro anterior à ocorrência da corrupção. As soluções de cópia de segurança com políticas de retenção, como o Veeam Backup & Replication, o Commvault Cloud e o Zerto, são comparadas com o SafeKit em [Replicação síncrona vs. assíncrona](</pt-pt/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>).
+
+Veeam é uma marca comercial da Veeam Software. Commvault e Commvault Cloud são marcas comerciais da Commvault Systems, Inc. Zerto é uma marca comercial da Hewlett Packard Enterprise.
 
 ### Otimização RTO e RPO: A sinergia entre a alta disponibilidade e a cópia de segurança {#ha-backup-rpo-rto}
 

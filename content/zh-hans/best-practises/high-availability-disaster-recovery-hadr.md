@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 trainingui:
   duration: "时长"
   language: "语言"
@@ -141,7 +142,9 @@ SafeKit 提供灵活的、基于软件的**高可用性和灾难恢复 (HADR)架
 
 ### 高可用性可以替代备份策略吗？ {#ha-vs-backup-ransomware}
 
-不，高可用性和备份是互补的，而不是可互换的。虽然 **SafeKit** 通过在硬件崩溃期间保持应用程序运行来确保**业务连续性**，但它不能防止逻辑错误、意外删除或勒索软件攻击。例如，由于实时复制会立即镜像每个更改，因此对主节点的勒索软件攻击将立即复制到辅助节点。要从此类网络威胁或意外删除中恢复，您需要一个具有强大保留策略的专用**备份解决方案**。这使您可以将环境“倒回”到损坏发生之前的健康状态。
+不，高可用性和备份是互补的，而不是可互换的。虽然 **SafeKit** 通过在硬件崩溃期间保持应用程序运行来确保**业务连续性**，但它不能防止逻辑错误、意外删除或勒索软件攻击。例如，由于实时复制会立即镜像每个更改，因此对主节点的勒索软件攻击将立即复制到辅助节点。要从此类网络威胁或意外删除中恢复，您需要一个具有强大保留策略的专用**备份解决方案**。这使您可以将环境“倒回”到损坏发生之前的健康状态。有关 Veeam Backup & Replication、Commvault Cloud 和 Zerto 等具有保留策略的备份解决方案与 SafeKit 的比较，请参阅[同步复制与异步复制对比](</zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/#which-backup-solutions-complement-safekit>)。
+
+Veeam 是 Veeam Software 的商标。Commvault 和 Commvault Cloud 是 Commvault Systems, Inc. 的商标。Zerto 是 Hewlett Packard Enterprise 的商标。
 
 ### 优化 RTO 和 RPO：HA 与备份之间的协同作用 {#ha-backup-rpo-rto}
 
