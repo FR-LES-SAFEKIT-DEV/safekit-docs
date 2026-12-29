@@ -1,7 +1,7 @@
 ---
 title: "同步复制与异步复制对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "同步复制与异步复制对比：为何同步复制在 SafeKit 集群中实现零数据丢失（RPO 0），以及何时更适合异步复制。"
+description: "同步复制与异步复制：SafeKit 实现零数据丢失的 HA，Veeam、Commvault、Zerto 等备份工具负责数据保留。"
 category: "best-practises"
 lang: "zh-hans"
 topics: "在同步或异步复制的情况下，应用程序故障转移时会丢失数据吗？, 目录, 异步复制的工作原理是什么？, 同步复制的工作原理是什么？, 半同步复制的工作原理是什么？, 最终结论：为高可用性选择合适的复制方案, 比较表：同步、异步和半同步, 视频指南：配置同步实时复制和高可用性, 常见问题：高可用性集群中的复制策略"
@@ -17,7 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit 每次修改文件时都会通过网络发送完整文件吗？", "answer": "**不**。SafeKit 采用**字节级复制**。它会拦截文件内部的特定 I/O 修改，并且只复制已更改的字节，从而最大程度地减少网络流量。"}, {"question": "每次应用程序写入文件时，都会触发复制吗？", "answer": "**不**。仅当应用程序请求**将 I/O 提交**到本地磁盘时，才会发生复制。SafeKit 确保在完成写入之前，辅助服务器已确认这些数据。"}, {"question": "同步复制会降低我的应用程序速度吗？", "answer": "延迟与**网络往返时间 (RTT)** 相关。在 LAN 中，影响可以忽略不计（类似于 NAS/SAN 存储）。在高延迟广域网上，通常首选异步模式以避免性能瓶颈，并且需要备份解决方案（非 SafeKit）。"}, {"question": "我必须何时选择同步复制与异步复制？", "answer": "选择**同步**以实现高可用性（自动故障转移，零数据丢失）。选择**异步**以进行备份/灾难恢复，其中距离会阻止实时同步，并且不需要自动故障转移。"}, {"question": "SafeKit 是否支持异步复制？", "answer": "**不**。SafeKit 是一种高可用性解决方案，可在**自动故障转移**期间实现零数据丢失。如果只需要纯异步功能，请寻找备份解决方案。"}, {"question": "高可用性是否消除了对备份解决方案的需求？", "answer": "**不，高可用性并不能取代全面的备份解决方案**。\r\n\r\nSafeKit 等实时复制解决方案可确保业务连续性。但是，它们的作用与备份不同。实时复制旨在防止硬件故障和服务器停机，但它无法防止勒索软件同时加密两个节点等网络威胁。只有具有保留策略的备份解决方案才能解决此问题。"}, {"question": "如何结合使用同步复制和异步复制？", "answer": "您可以使用 **3 节点混合架构**：一个具有同步复制的 2 节点本地集群用于高可用性，以及通过具有异步复制的备份解决方案进行灾难恢复的第三个远程副本。\r\n\r\n**如需了解更多信息，请参阅：**[SafeKit 高可用性和灾难恢复 (HADR)](</zh-hans/best-practises/high-availability-disaster-recovery-hadr/>)"}]
+schemaFaq: [{"question": "SafeKit 每次修改文件时都会通过网络发送完整文件吗？", "answer": "**不**。SafeKit 采用**字节级复制**。它会拦截文件内部的特定 I/O 修改，并且只复制已更改的字节，从而最大程度地减少网络流量。"}, {"question": "每次应用程序写入文件时，都会触发复制吗？", "answer": "**不**。仅当应用程序请求**将 I/O 提交**到本地磁盘时，才会发生复制。SafeKit 确保在完成写入之前，辅助服务器已确认这些数据。"}, {"question": "同步复制会降低我的应用程序速度吗？", "answer": "延迟与**网络往返时间 (RTT)** 相关。在 LAN 中，影响可以忽略不计（类似于 NAS/SAN 存储）。在高延迟广域网上，通常首选异步模式以避免性能瓶颈，并且需要备份解决方案（非 SafeKit）。"}, {"question": "我必须何时选择同步复制与异步复制？", "answer": "选择**同步**以实现高可用性（自动故障转移，零数据丢失）。选择**异步**以进行备份/灾难恢复，其中距离会阻止实时同步，并且不需要自动故障转移。"}, {"question": "SafeKit 是否支持异步复制？", "answer": "**不**。SafeKit 是一种高可用性解决方案，可在**自动故障转移**期间实现零数据丢失。如果只需要纯异步功能，请寻找备份解决方案。"}, {"question": "高可用性是否消除了对备份解决方案的需求？", "answer": "**不，高可用性并不能取代全面的备份解决方案**。\r\n\r\nSafeKit 等实时复制解决方案可确保业务连续性。但是，它们的作用与备份不同。实时复制旨在防止硬件故障和服务器停机，但它无法防止勒索软件同时加密两个节点等网络威胁。只有具有保留策略的备份解决方案才能解决此问题。"}, {"question": "如何结合使用同步复制和异步复制？", "answer": "您可以使用 **3 节点混合架构**：一个具有同步复制的 2 节点本地集群用于高可用性，以及通过具有异步复制的备份解决方案进行灾难恢复的第三个远程副本。\r\n\r\n**如需了解更多信息，请参阅：**[SafeKit 高可用性和灾难恢复 (HADR)](</zh-hans/best-practises/high-availability-disaster-recovery-hadr/>)"}, {"question": "哪些备份解决方案可以补充 SafeKit？", "answer": "**按照保留策略保留还原点的备份和复制产品**，例如 Veeam Backup & Replication、Commvault Cloud 和 Zerto。Veeam Backup & Replication 为备份和异步虚拟机副本保留可配置数量的还原点。Commvault Cloud 根据天数和备份周期应用保留规则。Zerto 以异步方式持续复制虚拟机，日志历史最长可达 30 天。这些产品可以将数据恢复到删除、损坏或勒索软件攻击之前的某个时间点，但自上一个还原点以来写入的数据会丢失。SafeKit 提供无数据丢失的同步复制和自动故障转移。这两种方法相辅相成，因为它们防范的是不同的风险：SafeKit 在服务器故障后保持应用程序运行且不丢失数据，但也会把删除操作或勒索软件加密立即复制到第二台服务器；而备份解决方案不会自动故障转移，会丢失最新的数据，但可以恢复事件发生前的干净副本，这些副本通常保存在远程站点。"}]
+schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
 # 同步复制与异步复制对比 {#synchronous-vs-asynchronous-replication}
@@ -45,7 +46,7 @@ schemaFaq: [{"question": "SafeKit 每次修改文件时都会通过网络发送�
   * **半同步复制**是一种替代解决方案，其中已提交的数据会到达辅助服务器，但不必写入其磁盘。
 
 
-重要的是要明白，这些解决方案是**互补**的。SafeKit 的同步复制功能可保护您的环境免受硬件或软件故障的影响，并保持 24/7 全天候正常运行。备份解决方案可保护您的历史数据免受逻辑错误和勒索软件等网络威胁。
+重要的是要明白，这些解决方案是**互补**的。SafeKit 的同步复制功能可保护您的环境免受硬件或软件故障的影响，并保持 24/7 全天候正常运行。备份解决方案可保护您的历史数据免受逻辑错误和勒索软件等网络威胁。例如 Veeam Backup & Replication、Commvault Cloud 和 Zerto，它们使用异步复制或计划备份以及保留策略，在数天或数周内保留还原点。
 
 为了帮助您选择最适合您需求的架构，本文将解释技术机制及其对应用程序故障转移的影响。
 
@@ -148,6 +149,14 @@ RPO（潜在数据丢失） | 零 | 零 | 非零（数据丢失：取决于上�
 **不，高可用性并不能取代全面的备份解决方案**。
 
 SafeKit 等实时复制解决方案可确保业务连续性。但是，它们的作用与备份不同。实时复制旨在防止硬件故障和服务器停机，但它无法防止勒索软件同时加密两个节点等网络威胁。只有具有保留策略的备份解决方案才能解决此问题。
+
+#### 哪些备份解决方案可以补充 SafeKit？ {#which-backup-solutions-complement-safekit}
+
+**按照保留策略保留还原点的备份和复制产品**，例如 Veeam Backup & Replication、Commvault Cloud 和 Zerto。Veeam Backup & Replication 为备份和异步虚拟机副本保留可配置数量的还原点。Commvault Cloud 根据天数和备份周期应用保留规则。Zerto 以异步方式持续复制虚拟机，日志历史最长可达 30 天。这些产品可以将数据恢复到删除、损坏或勒索软件攻击之前的某个时间点，但自上一个还原点以来写入的数据会丢失。SafeKit 提供无数据丢失的同步复制和自动故障转移。这两种方法相辅相成，因为它们防范的是不同的风险：SafeKit 在服务器故障后保持应用程序运行且不丢失数据，但也会把删除操作或勒索软件加密立即复制到第二台服务器；而备份解决方案不会自动故障转移，会丢失最新的数据，但可以恢复事件发生前的干净副本，这些副本通常保存在远程站点。
+
+**如需了解更多信息，请参阅：**[SafeKit 高可用性和灾难恢复 (HADR)](</zh-hans/best-practises/high-availability-disaster-recovery-hadr/>)
+
+Veeam 是 Veeam Software 的商标。Commvault 和 Commvault Cloud 是 Commvault Systems, Inc. 的商标。Zerto 是 Hewlett Packard Enterprise 的商标。
 
 #### 如何结合使用同步复制和异步复制？ {#combining-synchronous-asynchronous-replication}
 
