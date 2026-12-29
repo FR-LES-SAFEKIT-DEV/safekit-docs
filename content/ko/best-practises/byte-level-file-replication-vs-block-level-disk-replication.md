@@ -18,7 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제하며, 일반적으로 Pacemaker나 Windows Server Failover Clustering 같은 클러스터 관리자와 함께 사용됩니다. SafeKit은 애플리케이션 디렉터리만 파일 수준에서 복제하며, 자체 장애 조치, 가상 IP 주소, 애플리케이션 모니터링 기능을 갖추고 있습니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}]
+schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제합니다. 자동 장애 조치는 별도의 클러스터 관리자가 담당합니다. SIOS DataKeeper Cluster Edition과 클러스터 구성의 Storage Replica는 Windows Server Failover Clustering을, DRBD는 일반적으로 Pacemaker를 사용합니다. SafeKit은 애플리케이션 디렉터리의 파일 수준 복제, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}]
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
@@ -68,7 +68,7 @@ schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeepe
 
 복제된 데이터는 애플리케이션에서 수정된 정보로만 제한되지 않습니다. 디스크를 관리하는 메타데이터와 같은 추가 데이터도 복제됩니다. 예를 들어, 여유 블록 목록과 파일 시스템의 내부 정보 등이 있습니다.
 
-애플리케이션 데이터 구성에 큰 영향을 미칩니다. 모든 데이터는 복제된 디스크에 저장해야 합니다. 이를 위해서는 최소한 애플리케이션을 재구성해야 합니다. 각 서버는 자체 시스템 디스크를 유지해야 하므로 복제할 데이터 중 일부가 시스템 디스크에 있는 경우에는 불가능합니다.
+애플리케이션 데이터 구성에 큰 영향을 미칩니다. 모든 데이터는 복제된 디스크에 저장해야 합니다. 이를 위해서는 최소한 애플리케이션을 재구성해야 합니다. 각 서버는 자체 시스템 디스크를 유지해야 하므로 복제할 데이터 중 일부가 시스템 디스크에 있는 경우에는 일반적으로 불가능합니다.
 
 장애 조치 후 복제된 디스크의 파일 시스템을 복구해야 합니다. 이 복구 절차는 복구 시간(RTO)을 증가시킵니다.
 
@@ -79,12 +79,12 @@ schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeepe
 기준 | **바이트 수준 파일 복제를 갖춘 클러스터** | **블록 수준 디스크 복제를 사용하는 클러스터**  
 ---|---|---  
 제품 |  • [Windows 및 Linux용 SafeKit](/ko/)  |  • [DRBD](https://linbit.com/drbd/)와 같은 디스크 복제 제품   
-애플리케이션 데이터 구성 |  • SafeKit은 애플리케이션 데이터 구성에 영향을 주지 않습니다. <br> • [실시간으로 복제할 디렉터리만 정의합니다](/ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/). <br> • 시스템 디스크 내의 디렉터리도 복제할 수 있습니다.  |  • 애플리케이션 데이터 구성에 미치는 영향. <br> • 애플리케이션은 데이터를 복제된 디스크에 저장하기 위해 특별한 구성이 필요합니다. <br> • 시스템 디스크의 데이터는 복제할 수 없습니다.   
+애플리케이션 데이터 구성 |  • SafeKit은 애플리케이션 데이터 구성에 영향을 주지 않습니다. <br> • [실시간으로 복제할 디렉터리만 정의합니다](/ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/). <br> • 시스템 디스크 내의 디렉터리도 복제할 수 있습니다.  |  • 애플리케이션 데이터 구성에 미치는 영향. <br> • 애플리케이션은 데이터를 복제된 디스크에 저장하기 위해 특별한 구성이 필요합니다. <br> • 시스템 디스크의 데이터는 일반적으로 복제할 수 없습니다.   
 데이터 복제 |  • 동기식 바이트 수준 파일 복제. <br> • 애플리케이션에서 생성된 파일 수정 작업이 복제됩니다. <br> • 메타데이터는 복제되지 않습니다. 전체 파일이 아닌 파일 내에서 수정된 데이터만 복제됩니다. <br> • [장애 발생 시 데이터 손실을 방지하기 위한 동기식 복제](/ko/best-practises/synchronous-replication-vs-asynchronous-replication/).  |  • 복제된 디스크에서 수정된 모든 데이터가 복제됩니다. <br> • 애플리케이션 데이터와 메타데이터가 모두 복제됩니다. <br> • 예를 들어, 파일의 마지막 액세스 시간이 복제됩니다. 이 시간은 파일을 읽을 때마다 변경됩니다.   
 배포의 복잡성 |  • 간단: 소프트웨어를 2개의 서버에 설치합니다.  |  • 복잡성: OS 및 복제된 디스크를 구성하려면 특정 IT 기술이 필요합니다.   
 장애 조치 |  • 애플리케이션은 보조 서버에서 간단히 다시 시작됩니다.  |  • 파일 시스템이 복제된 디스크에 다시 마운트됩니다. <br> • 복구 절차는 파일 시스템을 검사하고 복구합니다. <br> • 그런 다음 애플리케이션이 다시 시작됩니다.   
 페일백 |  • 자동 페일백 <br> • 기본 서버의 애플리케이션을 중단하지 않고 보조 서버의 데이터를 재동기화합니다. <br> • 데이터가 재동기화될 때까지 장애 조치가 불가능합니다.  |  • 제품별로 기능이 다릅니다.   
-쿼럼 및 스플릿 브레인 |  • 네트워크 격리(스플릿 브레인) 후 애플리케이션은 단일 서버에서 실행됩니다. <br> • 스플릿 브레인 현상 발생 후에도 데이터는 일관성을 유지합니다. <br> • 스플릿 브레인은 세 번째 머신, 쿼럼 디스크 또는 특수 하트비트 라인 없이 관리됩니다. <br> • [하트비트, 장애 조치 및 쿼럼에 대한 추가 정보](/ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/)  |  • 스플릿 브레인을 관리하려면 특수 쿼럼 디스크 또는 세 번째 쿼럼 서버가 필요합니다.   
+쿼럼 및 스플릿 브레인 |  • 네트워크 격리(스플릿 브레인) 후 애플리케이션은 단일 서버에서 실행됩니다. <br> • 스플릿 브레인 현상 발생 후에도 데이터는 일관성을 유지합니다. <br> • 스플릿 브레인은 세 번째 머신, 쿼럼 디스크 또는 특수 하트비트 라인 없이 관리됩니다. <br> • [하트비트, 장애 조치 및 쿼럼에 대한 추가 정보](/ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/)  |  • 스플릿 브레인을 관리하려면 일반적으로 특수 쿼럼 디스크 또는 세 번째 쿼럼 서버가 필요합니다.   
 적합한 대상 |  • [애플리케이션에 간단한 고가용성 옵션을 추가하려는 소프트웨어 공급업체](/ko/use-cases/application-clustering-software/)  |  • IT 팀에 클러스터링 전문가가 있는 기업.   
   
 
@@ -92,7 +92,11 @@ schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeepe
 
 ### SafeKit은 DRBD, Storage Replica 또는 SIOS DataKeeper의 대안이 될 수 있습니까? {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
 
-**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제하며, 일반적으로 Pacemaker나 Windows Server Failover Clustering 같은 클러스터 관리자와 함께 사용됩니다. SafeKit은 애플리케이션 디렉터리만 파일 수준에서 복제하며, 자체 장애 조치, 가상 IP 주소, 애플리케이션 모니터링 기능을 갖추고 있습니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다.
+**예, 두 서버 간 동기식 복제라면 대안이 될 수 있습니다**. DRBD, Storage Replica, SIOS DataKeeper는 볼륨 전체를 블록 수준에서 복제합니다. 자동 장애 조치는 별도의 클러스터 관리자가 담당합니다. SIOS DataKeeper Cluster Edition과 클러스터 구성의 Storage Replica는 Windows Server Failover Clustering을, DRBD는 일반적으로 Pacemaker를 사용합니다. SafeKit은 애플리케이션 디렉터리의 파일 수준 복제, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 하나의 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다.
+
+### 블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까? {#how-is-split-brain-handled-with-block-replication-and-safekit}
+
+**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다.
 
 DRBD 및 LINBIT는 LINBIT의 상표입니다. Microsoft 및 Windows Server는 Microsoft Corporation의 상표입니다. SIOS DataKeeper는 SIOS Technology Corp.의 상표입니다.
 
