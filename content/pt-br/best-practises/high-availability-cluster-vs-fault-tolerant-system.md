@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-br/best-practises/high-availability-cl
 description: "Cluster HA vs sistema tolerante a falhas: compare custos, recuperação e proteção contra falhas de software, e veja como o SafeKit funciona em servidores padrão."
 category: "best-practises"
 lang: "pt-br"
-topics: "Qual a diferença entre alta disponibilidade e tolerância a falhas?, Prós e contras da alta disponibilidade e da tolerância a falhas"
-hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
+topics: "Qual a diferença entre alta disponibilidade e tolerância a falhas?, Prós e contras da alta disponibilidade e da tolerância a falhas, Perguntas frequentes: cluster HA ou servidor tolerante a falhas"
+hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance, faq-ha-cluster-vs-fault-tolerant-server"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Um cluster HA por software pode substituir um servidor tolerante a falhas como o Stratus ftServer?", "answer": "**Depende do seu principal risco.** Um servidor tolerante a falhas como o Stratus ftServer foi projetado para mascarar falhas de componentes de hardware sem reiniciar a aplicação (RTO = 0). Um cluster HA por software como o SafeKit reinicia a aplicação em um segundo servidor padrão em cerca de um minuto, sem perda de dados graças à replicação síncrona. Ele também cobre falhas de software e permite atualizar os servidores um de cada vez."}]
 ---
 
 # Cluster HA vs. sistema tolerante a falhas {#ha-cluster-vs-fault-tolerant-system}
@@ -42,6 +43,8 @@ Cluster HA vs sistema tolerante a falhas: compare custos, recuperação e prote�
 Este artigo explora os prós e os contras de um cluster de alta disponibilidade em comparação com um sistema tolerante a falhas, analisando as restrições de hardware, as falhas de software, RTO e RPO.
 
 As tabelas comparativas a seguir explicam em detalhes a diferença entre um sistema tolerante a falhas e o software de alta disponibilidade SafeKit.
+
+Entre os sistemas tolerantes a falhas estão os servidores tolerantes a falhas como o Stratus ftServer, cujos componentes de hardware redundantes funcionam em sincronia (lockstep) dentro de um único sistema. SafeKit é um cluster de alta disponibilidade por software que funciona em dois servidores padrão.
 
 ### O que é alta disponibilidade? {#what-is-high-availability}
 
@@ -74,6 +77,14 @@ Flexibilidade | Pode ser executado em qualquer tipo de servidor com sistemas ope
 Adequado para | [Fornecedores de software que desejam adicionar uma opção simples de alta disponibilidade à sua aplicação](</pt-br/use-cases/application-clustering-software/>) | Ambiente onde a falha de hardware é a principal preocupação  
   
 **Em resumo**, a alta disponibilidade de software com SafeKit oferece uma solução econômica e flexível que funciona em hardware padrão e suporta atualizações contínuas, com tempo de inatividade quase zero (RTO ~1 minuto) e perda de dados zero. Os sistemas tolerantes a falhas oferecem failover instantâneo (RTO = 0), mas exigem hardware dedicado e carecem de flexibilidade para atualizações de software independentes.
+
+## Perguntas frequentes: cluster HA ou servidor tolerante a falhas {#faq-ha-cluster-vs-fault-tolerant-server}
+
+### Um cluster HA por software pode substituir um servidor tolerante a falhas como o Stratus ftServer? {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
+
+**Depende do seu principal risco.** Um servidor tolerante a falhas como o Stratus ftServer foi projetado para mascarar falhas de componentes de hardware sem reiniciar a aplicação (RTO = 0). Um cluster HA por software como o SafeKit reinicia a aplicação em um segundo servidor padrão em cerca de um minuto, sem perda de dados graças à replicação síncrona. Ele também cobre falhas de software e permite atualizar os servidores um de cada vez.
+
+Stratus e ftServer são marcas comerciais de seus respectivos proprietários.
 
 
 {{%  insert-safekit-hub-pt-br  %}}

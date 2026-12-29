@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/best-practises/high-availability-clust
 description: "مجموعة HA مقابل نظام متحمل للأعطال: قارن التكاليف والاستعادة والحماية من أعطال البرمجيات، واكتشف كيف يعمل SafeKit على خوادم قياسية."
 category: "best-practises"
 lang: "ar"
-topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء"
-hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
+topics: "ما الفرق بين التوافر العالي وتحمل الأخطاء؟, إيجابيات وسلبيات التوافر العالي وتحمل الأخطاء, الأسئلة الشائعة: مجموعة HA أم خادم متسامح مع الأخطاء"
+hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance, faq-ha-cluster-vs-fault-tolerant-server"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 44 expressions"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "هل يمكن لمجموعة HA برمجية أن تحل محل خادم متسامح مع الأخطاء مثل Stratus ftServer؟", "answer": "**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer لإخفاء أعطال مكونات الأجهزة دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر."}]
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}
@@ -42,6 +43,8 @@ schemaType: "TechArticle"
 تستكشف هذه المقالة إيجابيات وسلبيات مجموعة التوافر العالي مقابل نظام التسامح مع الأخطاء من خلال النظر في قيود الأجهزة، وإخفاقات البرامج، RTO، ونقطة RPO.
 
 توضح الجداول المقارنة التالية بالتفصيل الفرق بين نظام متسامح مع الأخطاء وبرنامج SafeKit عالي التوافر.
+
+من أمثلة الأنظمة المتسامحة مع الأخطاء الخوادم المتسامحة مع الأخطاء مثل Stratus ftServer، التي تشغّل مكونات أجهزة زائدة بشكل متزامن (lockstep) داخل نظام واحد. SafeKit هو مجموعة توافر عالٍ برمجية تعمل على خادمين قياسيين.
 
 ### ما هي درجة التوافر العالية؟ {#what-is-high-availability}
 
@@ -74,6 +77,14 @@ RTO/RPO | مع SafeKit، يبلغ وقت الاسترداد حوالي دقيق�
 مناسب لـ | [مطوري البرمجيات الذين يرغبون في إضافة خيار بسيط لضمان التوافر العالي لتطبيقاتهم](</ar/use-cases/application-clustering-software/>) | بيئة يكون فيها فشل الأجهزة هو الشاغل الرئيسي  
   
 **باختصار**، توفر خاصية التوافر العالي للبرمجيات مع SafeKit حلاً فعالاً من حيث التكلفة ومرنًا يعمل على أجهزة قياسية ويدعم الترقيات المتواصلة، مع وقت تعطل شبه معدوم (RTO ~ دقيقة واحدة) وعدم فقدان البيانات. توفر الأنظمة المتسامحة مع الأخطاء تحويلًا فوريًا (RTO = 0) ولكنها تتطلب أجهزة مخصصة وتفتقر إلى المرونة لتحديثات البرامج المستقلة.
+
+## الأسئلة الشائعة: مجموعة HA أم خادم متسامح مع الأخطاء {#faq-ha-cluster-vs-fault-tolerant-server}
+
+### هل يمكن لمجموعة HA برمجية أن تحل محل خادم متسامح مع الأخطاء مثل Stratus ftServer؟ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
+
+**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer لإخفاء أعطال مكونات الأجهزة دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر.
+
+Stratus و ftServer علامتان تجاريتان لمالكيهما.
 
 
 {{%  insert-safekit-hub-ar  %}}

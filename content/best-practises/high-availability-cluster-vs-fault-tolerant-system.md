@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/best-practises/high-availability-cluster-
 description: "HA cluster vs fault-tolerant system: compare costs, recovery and protection against software failures, and see how SafeKit works on standard servers."
 category: "best-practises"
 lang: "en"
-topics: "What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance"
-hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance"
+topics: "What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance, FAQ: HA cluster vs. fault-tolerant server"
+hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance, faq-ha-cluster-vs-fault-tolerant-server"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
 display_image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.webp"
 image_alt: "High availability cluster with failover between two servers versus a fault tolerant system running in lockstep"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaFaq: [{"question": "Can a software HA cluster replace a fault-tolerant server such as Stratus ftServer?", "answer": "**It depends on your main risk.** A fault-tolerant server such as Stratus ftServer is designed to mask hardware component failures without restarting the application (RTO = 0). A software HA cluster such as SafeKit restarts the application on a second standard server in about one minute, with no data loss thanks to synchronous replication. It also covers software failures and lets you upgrade the servers one at a time."}]
 ---
 
 # HA cluster vs. fault-tolerant system {#ha-cluster-vs-fault-tolerant-system}
@@ -41,6 +42,8 @@ HA cluster vs fault-tolerant system: compare costs, recovery and protection agai
 This article explores the pros and cons of a high availability cluster versus a fault tolerant system by looking at hardware constraints, software failures, RTO and RPO.
 
 The following comparative tables explain in detail the difference between a fault tolerant system and the SafeKit high availability software.
+
+Examples of fault-tolerant systems include fault-tolerant servers such as Stratus ftServer, which run redundant hardware components in lockstep within a single system. SafeKit is a software high availability cluster that runs on two standard servers.
 
 ### What is high availability? {#what-is-high-availability}
 
@@ -73,6 +76,14 @@ Flexibility | Can run on any type of server with standard Windows and Linux OS |
 Suited for | [Software editors which want to add a simple high availability option to their application](</use-cases/application-clustering-software/>) | Environment where hardware failure is the main concern  
   
 **In summary** , software high availability with SafeKit provides a cost-effective, flexible solution that runs on standard hardware and supports rolling upgrades, with near-zero downtime (RTO ~1 minute) and zero data loss. Fault-tolerant systems offer instant failover (RTO = 0) but require dedicated hardware and lack flexibility for independent software updates.
+
+## FAQ: HA cluster vs. fault-tolerant server {#faq-ha-cluster-vs-fault-tolerant-server}
+
+### Can a software HA cluster replace a fault-tolerant server such as Stratus ftServer? {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
+
+**It depends on your main risk.** A fault-tolerant server such as Stratus ftServer is designed to mask hardware component failures without restarting the application (RTO = 0). A software HA cluster such as SafeKit restarts the application on a second standard server in about one minute, with no data loss thanks to synchronous replication. It also covers software failures and lets you upgrade the servers one at a time.
+
+Stratus and ftServer are trademarks of their respective owners.
 
 
 {{%  insert-safekit-hub-en  %}}
