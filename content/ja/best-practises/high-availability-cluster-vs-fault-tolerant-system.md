@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/best-practises/high-availability-clust
 description: "HA クラスターとフォールトトレラントシステムの比較：コスト、復旧、ソフトウェア障害への保護を比べ、標準サーバーで動作する SafeKit の仕組みを紹介します。"
 category: "best-practises"
 lang: "ja"
-topics: "高可用性とフォールトトレランスの違いは何ですか？, 高可用性とフォールトトレランスの長所と短所, FAQ：HA クラスターとフォールトトレラントサーバー"
+topics: "高可用性とフォールトトレランスの違いは何ですか？, 高可用性とフォールトトレランスの長所と短所, FAQ：HA クラスターとフォールトトレラントシステム"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance, faq-ha-cluster-vs-fault-tolerant-server"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 52 expressions"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
@@ -17,7 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer などのフォールトトレラントサーバーの代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーは、アプリケーションを再起動せずにハードウェアコンポーネントの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
+schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
 ---
 
 # HA クラスターとフォールトトレラントシステムの比較 {#ha-cluster-vs-fault-tolerant-system}
@@ -44,7 +44,7 @@ HA クラスターとフォールトトレラントシステムの比較：コ�
 
 以下の比較表では、フォールトトレラントシステムと SafeKit 高可用性ソフトウェアの違いについて詳しく説明します。
 
-フォールトトレラントシステムの例として、Stratus ftServer などのフォールトトレラントサーバーがあります。これらのサーバーは、冗長化されたハードウェアコンポーネントを 1 つのシステム内でロックステップ動作させます。SafeKit は、2 台の標準サーバー上で動作するソフトウェア高可用性クラスターです。
+フォールトトレラントシステムの例として、Stratus ftServer などのフォールトトレラントサーバーがあります。これらのサーバーは、冗長化されたハードウェアコンポーネントを 1 つのシステム内でロックステップ動作させます。VMware vSphere Fault Tolerance は同じ原理を仮想マシンに適用し、別のホスト上で実行されるセカンダリ VM をプライマリ VM と継続的に同期させます。SafeKit は、2 台の標準サーバー上で動作するソフトウェア高可用性クラスターです。
 
 ### 高可用性とは？ {#what-is-high-availability}
 
@@ -78,13 +78,13 @@ RTO/RPO | SafeKit を使用すると、復旧時間は約 1 分です。これ�
   
 **要約すると**、SafeKit によるソフトウェアの高可用性は、標準ハードウェア上で動作し、ローリングアップグレードをサポートする費用対効果の高い柔軟なソリューションであり、ダウンタイムはほぼゼロ（RTO 約 1 分）、データ損失もゼロです。フォールトトレラントシステムはインスタントフェイルオーバー（RTO = 0）を提供しますが、専用のハードウェアが必要であり、独立したソフトウェアアップデートに対する柔軟性に欠けます。
 
-## FAQ：HA クラスターとフォールトトレラントサーバー {#faq-ha-cluster-vs-fault-tolerant-server}
+## FAQ：HA クラスターとフォールトトレラントシステム {#faq-ha-cluster-vs-fault-tolerant-server}
 
-### ソフトウェア HA クラスターは、Stratus ftServer などのフォールトトレラントサーバーの代わりになりますか？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
+### ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーは、アプリケーションを再起動せずにハードウェアコンポーネントの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。
+**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。
 
-Stratus および ftServer は、それぞれの所有者の商標です。
+Stratus および ftServer は、それぞれの所有者の商標です。VMware および vSphere は Broadcom Inc. の商標です。
 
 
 {{%  insert-safekit-hub-ja  %}}

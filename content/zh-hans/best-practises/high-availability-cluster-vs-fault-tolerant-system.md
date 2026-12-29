@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/best-practises/high-availability-
 description: "HA 集群与容错系统对比：成本、恢复能力及软件故障防护，了解 SafeKit 如何在标准服务器上运行。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "高可用性和容错性之间有什么区别？, 高可用性和容错性的优缺点, 常见问题：HA 集群与容错服务器"
+topics: "高可用性和容错性之间有什么区别？, 高可用性和容错性的优缺点, 常见问题：HA 集群与容错系统"
 hashpart: "what-is-the-difference-between-high-availability-and-fault-tolerance, pros-and-cons-of-high-availability-and-fault-tolerance, faq-ha-cluster-vs-fault-tolerant-server"
 translation: "translate_md 2026-11-17.3 | glossaire 2026-11-19.25 | Translation LLM | 54 expressions"
 image: "/images/en/safekit-high-availability-cluster-vs-fault-tolerant-system.jpg"
@@ -17,7 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "软件 HA 集群能否取代 Stratus ftServer 等容错服务器？", "answer": "**取决于您的主要风险**。Stratus ftServer 等容错服务器旨在屏蔽硬件组件故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。"}]
+schemaFaq: [{"question": "软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？", "answer": "**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。"}]
 ---
 
 # HA 集群与容错系统对比 {#ha-cluster-vs-fault-tolerant-system}
@@ -44,7 +44,7 @@ HA 集群与容错系统对比：成本、恢复能力及软件故障防护，�
 
 以下比较表详细解释了容错系统和 SafeKit 高可用性软件之间的区别。
 
-容错系统的例子包括 Stratus ftServer 等容错服务器，其冗余硬件组件在单一系统内以锁步（lockstep）方式运行。SafeKit 是一款在两台标准服务器上运行的软件高可用性集群。
+容错系统的例子包括 Stratus ftServer 等容错服务器，其冗余硬件组件在单一系统内以锁步（lockstep）方式运行。VMware vSphere Fault Tolerance 将同样的原理应用于虚拟机：辅助虚拟机在另一台主机上运行，并与主虚拟机持续保持同步。SafeKit 是一款在两台标准服务器上运行的软件高可用性集群。
 
 ### 什么是高可用性？ {#what-is-high-availability}
 
@@ -78,13 +78,13 @@ RTO/RPO | 使用 SafeKit，恢复时间约为 1 分钟：这是检测故障和�
   
 **总之**，SafeKit 软件高可用性提供了一种经济高效的灵活解决方案，可在标准硬件上运行并支持滚动升级，实现近乎零停机时间（RTO 约 1 分钟）和零数据丢失。容错系统提供即时故障转移（RTO = 0），但需要专用硬件，并且在独立软件更新方面缺乏灵活性。
 
-## 常见问题：HA 集群与容错服务器 {#faq-ha-cluster-vs-fault-tolerant-server}
+## 常见问题：HA 集群与容错系统 {#faq-ha-cluster-vs-fault-tolerant-server}
 
-### 软件 HA 集群能否取代 Stratus ftServer 等容错服务器？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
+### 软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**取决于您的主要风险**。Stratus ftServer 等容错服务器旨在屏蔽硬件组件故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。
+**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。
 
-Stratus 和 ftServer 是其各自所有者的商标。
+Stratus 和 ftServer 是其各自所有者的商标。VMware 和 vSphere 是 Broadcom Inc. 的商标。
 
 
 {{%  insert-safekit-hub-zh-hans  %}}
