@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/fr/use-cases/video-management-software-vm
 description: "Redondance VMS avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour Milestone, Genetec, Bosch et autres systèmes de gestion vidéo."
 category: "use-cases"
 lang: "fr"
-topics: "Qu’est-ce qu’un logiciel de gestion vidéo (VMS) ?, Pourquoi le logiciel VMS est-il essentiel ?, Principaux fournisseurs VMS, SafeKit propose deux solutions pour la redondance et la haute disponibilité d’un logiciel VMS, SafeKit une solution reconnue sur le marché de la sécurité"
+topics: "Qu’est-ce qu’un logiciel de gestion vidéo (VMS) ?, Pourquoi le logiciel VMS est-il essentiel ?, Principaux fournisseurs VMS, SafeKit propose deux solutions pour la redondance et la haute disponibilité d’un logiciel VMS, SafeKit : une solution reconnue dans le secteur de la sécurité"
 hashpart: "what-is-video-management-software-vms, why-a-vms-software-is-critical, key-players-list-in-vms, safekit-security-solutions, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-17.2 | glossaire 2026-11-17.13 | Translation LLM | 58 expressions"
 image: "/images/en/safekit-vms.jpg"
