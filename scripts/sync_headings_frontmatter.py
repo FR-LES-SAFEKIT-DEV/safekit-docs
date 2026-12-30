@@ -1,13 +1,16 @@
-"""Synchronize Markdown H1/H2 headings with title/topics front matter.
+"""Synchronize Markdown H2 headings with the topics and hashpart front matter.
 
 Usage (from the repository root):
-    python scripts/sync_headings_frontmatter.py                  # apply
-    python scripts/sync_headings_frontmatter.py --dry-run        # simulate
+    python scripts/sync_headings_frontmatter.py                  # dry run (default)
+    python scripts/sync_headings_frontmatter.py --diff           # dry run, show old/new lines
+    python scripts/sync_headings_frontmatter.py --write          # apply
+    python scripts/sync_headings_frontmatter.py --write content/fr/solutions   # files or folders
 
-The first H1 becomes title. H2 headings from Markdown expanded by
-expand_all_shortcodes.py become comma-separated topics and matching hashpart
+H2 headings from Markdown expanded by expand_all_shortcodes.py become
+topics (always separated by ", ", in every language) and matching hashpart
 anchor IDs immediately below topics. The expander's shortcode exclusions apply.
-Commas in H2 titles are replaced by spaces. Pages without an H1 keep their title.
+Commas in H2 titles are replaced by spaces. No other field is read or written:
+title is never touched. Nothing is written unless --write is given.
 """
 import argparse
 import html
@@ -21,7 +24,7 @@ from expand_all_shortcodes import expand_file
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 SHORTCODES = ROOT / "layouts" / "shortcodes"
-FRONT_MATTER_FIELD = re.compile(r"^(title|topics|haspart|hashpart)\s*:")
+FRONT_MATTER_FIELD = re.compile(r"^(topics|haspart|hashpart)\s*:")
 HEADING = re.compile(r"^[ \t]{0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 FENCE = re.compile(r"^[ \t]{0,3}(`{3,}|~{3,})")
 EXPLICIT_ID = re.compile(r"\s*\{#([^\s}]+)[^}]*\}\s*$")
@@ -43,7 +46,11 @@ def clean_heading(value):
     return html.unescape(value).strip()
 
 
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
+
+
 def clean_topic(value):
+    value = EMOJI.sub("", value)
     return re.sub(r"\s+", " ", value.replace(",", " ")).strip()
 
 
@@ -58,7 +65,7 @@ def auto_hashpart(value):
 
 
 def extract_headings(lines):
-    headings = {1: [], 2: []}
+    headings = {2: []}
     fence_char = None
     fence_size = 0
 
@@ -79,12 +86,9 @@ def extract_headings(lines):
             raw_heading = match.group(2)
             text = clean_heading(raw_heading)
             if text:
-                if len(match.group(1)) == 1:
-                    headings[1].append(text)
-                else:
-                    explicit_id = EXPLICIT_ID.search(raw_heading)
-                    hashpart = explicit_id.group(1) if explicit_id else auto_hashpart(text)
-                    headings[2].append((text, hashpart))
+                explicit_id = EXPLICIT_ID.search(raw_heading)
+                hashpart = explicit_id.group(1) if explicit_id else auto_hashpart(text)
+                headings[2].append((text, hashpart))
 
     return headings
 
@@ -100,16 +104,15 @@ def update_file(path, write, expanded_path):
         return line.rstrip("\r\n")
 
     if not lines or line_text(lines[0]).strip() != "---":
-        return "no front matter", False, False
+        return "no front matter", False, []
 
     end = next(
         (i for i in range(1, len(lines)) if line_text(lines[i]).strip() == "---"),
         None,
     )
     if end is None:
-        return "unclosed front matter", False, False
+        return "unclosed front matter", False, []
 
-    source_headings = extract_headings([line_text(line) for line in lines[end + 1 :]])
     expand_file(path, expanded_path, SHORTCODES)
     expanded_lines = expanded_path.read_text(encoding="utf-8").splitlines()
     expanded_end = next(
@@ -126,7 +129,6 @@ def update_file(path, write, expanded_path):
         raise ValueError(f"{path}: unresolved template expression in heading")
     if any(not anchor or "," in anchor for _, anchor in headings):
         raise ValueError(f"{path}: empty or invalid H2 anchor")
-    title = source_headings[1][0] if source_headings[1] else None
     topics = ", ".join(clean_topic(topic) for topic, _ in headings)
     hashparts = ", ".join(hashpart for _, hashpart in headings)
 
@@ -140,13 +142,12 @@ def update_file(path, write, expanded_path):
                 fields[field] = i
 
     replacements = {}
-    if title is not None:
-        replacements["title"] = f"title: {yaml_string(title)}"
     if headings:
         replacements["topics"] = f"topics: {yaml_string(topics)}"
         replacements["hashpart"] = f"hashpart: {yaml_string(hashparts)}"
 
     changed = False
+    diffs = []
     updated = list(lines)
     insertions = []
     for field, value in replacements.items():
@@ -156,14 +157,16 @@ def update_file(path, write, expanded_path):
                 "\n" if updated[index].endswith("\n") else ""
             )
             if line_text(updated[index]) != value:
+                diffs.append((line_text(updated[index]), value))
                 updated[index] = value + ending
                 changed = True
         else:
+            diffs.append((None, value))
             insertions.append(value)
             changed = True
 
     if insertions:
-        insert_at = fields.get("topics", fields.get("title", end - 1)) + 1
+        insert_at = fields.get("topics", end - 1) + 1
         updated[insert_at:insert_at] = [value + newline for value in insertions]
 
     updated_end = next(
@@ -187,6 +190,7 @@ def update_file(path, write, expanded_path):
             if hashpart_index < topics_index:
                 topics_index -= 1
             updated.insert(topics_index + 1, hashpart_line)
+            diffs.append(("hashpart: (moved under topics)", line_text(hashpart_line)))
             changed = True
 
     if changed and write:
@@ -195,38 +199,67 @@ def update_file(path, write, expanded_path):
             output = "\ufeff" + output
         path.write_bytes(output.encode("utf-8"))
 
-    return ("updated" if changed else "unchanged"), not source_headings[1], not headings
+    return ("updated" if changed else "unchanged"), not headings, diffs
+
+
+def collect_files(targets):
+    if not targets:
+        return sorted(CONTENT.rglob("*.md"))
+    files = set()
+    for target in targets:
+        path = Path(target)
+        if not path.is_absolute():
+            path = Path.cwd() / path
+        path = path.resolve()
+        if path.is_dir():
+            files.update(path.rglob("*.md"))
+        elif path.is_file():
+            files.add(path)
+        else:
+            raise SystemExit(f"Not found: {target}")
+    return sorted(files)
+
+
+def display_path(path):
+    try:
+        return path.relative_to(ROOT)
+    except ValueError:
+        return path
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("paths", nargs="*", help="Markdown files or folders (default: content/)")
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--dry-run", action="store_true", help="show changes without writing")
-    mode.add_argument("--write", action="store_true", help="apply changes (default)")
+    mode.add_argument("--dry-run", action="store_true", help="show changes without writing (default)")
+    mode.add_argument("--write", action="store_true", help="apply changes")
+    parser.add_argument("--diff", action="store_true", help="show old and new lines of each modified file")
     args = parser.parse_args()
-    write = not args.dry_run
+    write = args.write
 
     stats = {}
-    missing_h1 = []
     missing_h2 = []
     errors = []
 
     with tempfile.TemporaryDirectory(prefix="safekit-headings-") as temp_dir:
         expanded_path = Path(temp_dir) / "expanded.md"
-        for path in sorted(CONTENT.rglob("*.md")):
-            status, no_h1, no_h2 = update_file(path, write, expanded_path)
+        for path in collect_files(args.paths):
+            status, no_h2, diffs = update_file(path, write, expanded_path)
             stats[status] = stats.get(status, 0) + 1
-            if no_h1:
-                missing_h1.append(path.relative_to(ROOT))
             if no_h2:
-                missing_h2.append(path.relative_to(ROOT))
+                missing_h2.append(display_path(path))
             if status in {"no front matter", "unclosed front matter"}:
-                errors.append((path.relative_to(ROOT), status))
+                errors.append((display_path(path), status))
+            if args.diff and diffs:
+                print(f"## {display_path(path)}")
+                for old, new in diffs:
+                    if old is not None:
+                        print(f"- {old[:160]}")
+                    print(f"+ {new[:160]}")
 
     print(("APPLIED" if write else "DRY RUN") + f": {sum(stats.values())} files")
     for status, count in sorted(stats.items()):
         print(f"  {status}: {count}")
-    print(f"  pages without H1 (title kept): {len(missing_h1)}")
     print(f"  pages without H2 (topics kept): {len(missing_h2)}")
     for path, error in errors:
         print(f"  {error}: {path}")
