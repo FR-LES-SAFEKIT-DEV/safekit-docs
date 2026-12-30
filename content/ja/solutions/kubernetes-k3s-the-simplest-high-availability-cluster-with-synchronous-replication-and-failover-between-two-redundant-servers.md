@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ SafeKit による 2 ノードの Kubernetes K3s 高可用性：同期レプリ�
 
 ## シンプルな K3s 高可用性：MetalLB と Longhorn ではなく SafeKit を選ぶ理由 {#safekit-k3s-ha-introduction}
 
-K3s の標準的なオープンソーススタック（MetalLB + Longhorn）は、大規模なデータセンターではうまく機能します。しかし、2 ノードのオンプレミス拠点には複雑すぎます。**SafeKit** は、個別のネットワークツールとストレージツールを、1 つの高可用性エンジンで置き換えます。
+K3s の高可用性で一般的に使われるオープンソースのアドオン（仮想 IP 用の MetalLB または kube-vip、レプリケートされたストレージ用の Longhorn）は、大規模なデータセンターではうまく機能しますが、2 ノードのオンプレミス拠点には複雑です。**SafeKit** は、これらの個別のネットワークツールとストレージツールを 1 つの高可用性エンジンに置き換えます。
 
 ### 2 ノード K3s の高可用性（HA）に SafeKit を使う理由 {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ SafeKit クラスターには、スプリットブレインチェッカーが含
 機能 | SafeKit（k3s.safe） | MetalLB + Longhorn（標準の Kubernetes）  
 ---|---|---  
 アーキテクチャ | オールインワン：ネットワーク、レプリケーション、フェイルオーバーを 1 つのパッケージで提供します。 | 自分で構築するスタック：複数の個別パッケージ（CNI、CSI、ロードバランサー）が必要です。  
-ハードウェア | 本当の 2 ノード HA：3 台目の監視ノードなしで完全な冗長性を実現します。 | 最低 3 ノード：etcd クォーラムとストレージの安全性のため、通常は奇数のノードが必要です。  
+ハードウェア | 本当の 2 ノード HA：3 台目の監視ノードなしで完全な冗長性を実現します。 | 組み込み etcd の場合はサーバーノード 3 台、または外部データストア（それ自体が高可用性である必要あり）を使用するサーバーノード 2 台。Longhorn はデフォルトで 3 つのレプリカを保持します。  
 ネットワーク（VIP） | ネイティブ：仮想 IP はオペレーティングシステムが管理し、K3s に対して透過的です。 | 複雑：MetalLB を L2 または BGP の構成でインストールする必要があります。speaker Pod が各ノードの CPU と RAM を消費します。  
 ストレージ | バイトレベルの同期レプリケーション：既存のフォルダーを標準のシステムディスク上でリアルタイムにレプリケートします。CPU とネットワークの負荷は低く抑えられます。 | ブロックレベル：ストレージ Pod を使用する分散ブロックストレージ（Longhorn）で、より多くのリソースを消費します。  
-フェイルオーバー | 独立型：SafeKit はコンテナランタイムの外部で動作します。オペレーティングシステムとハードウェアを直接監視するため、Kubernetes のコントロールプレーンやコンテナエンジンがハングしてもフェイルオーバーが機能します。 | 循環依存：フェイルオーバーは、保護すべき _Pod_ そのものの中で動作します。オペレーティングシステムや K3s がハングすると、MetalLB と Longhorn の Pod も停止し、多くの場合は手動での対応が必要です。  
+フェイルオーバー | 独立型：SafeKit はコンテナランタイムの外部で動作します。オペレーティングシステムとハードウェアを直接監視するため、Kubernetes のコントロールプレーンやコンテナエンジンがハングしてもフェイルオーバーが機能します。 | Kubernetes のノード検出に依存：障害が発生したノードは約 1 分後に NotReady になり、Longhorn ボリュームを使用する Pod は約 5～7 分後に別のノードで再起動します。そのためには Longhorn の「Pod Deletion Policy When Node is Down」設定、または手動での強制削除が必要です。  
 管理 | シンプル：1 つの Web コンソールで管理でき、Kubernetes の専門家は不要です。 | 専門的：YAML、Helm、Kubernetes コントローラーに関する十分な知識が必要です。  
   
-**まとめると**、標準のスタック（MetalLB + Longhorn）は Kubernetes の専門家にとってはモジュール性に優れていますが、**循環依存**を生み出します。ストレージとネットワークのツール自体が、対処すべきノード障害の影響を受けてしまうのです。**SafeKit** は独立したレイヤーとして動作するため、この問題を回避できます。ハードウェアに依存しない、より堅牢な 2 ノード HA ソリューションであり、Kubernetes やオペレーティングシステムがハングしても動作を続けます。復旧は自動で、データの整合性は保たれます。大量のリソースも、3 ノードのクォーラムも、複雑な構成も必要ありません。
+**まとめ**：標準スタック（MetalLB + Longhorn）はモジュール型で Kubernetes の専門家に適していますが、ネットワークとストレージのフェイルオーバーは Kubernetes のノード検出に依存します。**SafeKit** は Kubernetes の外部にある独立したレイヤーとして動作し、独自のハートビートで障害ノードを検出して、仮想 IP、MariaDB、NFS ストレージをもう一方のノードに移します。復旧は自動で、データの一貫性も保たれます。3 ノードのクォーラムも複雑な構成も必要ありません。
+
+Kubernetes は The Linux Foundation の登録商標です。
 
 ## ビデオガイド：SafeKit mirror HA クラスターの構成 {#videoguide-safekit-mirror-cluster}
 

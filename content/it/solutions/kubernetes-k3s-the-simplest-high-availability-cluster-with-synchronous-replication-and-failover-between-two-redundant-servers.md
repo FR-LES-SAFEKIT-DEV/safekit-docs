@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ Alta disponibilità per Kubernetes K3s su due nodi con SafeKit: replica sincrona
 
 ## Alta disponibilità K3s semplice: perché scegliere SafeKit invece di MetalLB e Longhorn? {#safekit-k3s-ha-introduction}
 
-Lo stack open source standard per K3s (MetalLB + Longhorn) funziona bene nei grandi data center, ma è troppo complesso per i siti on-premises a 2 nodi. **SafeKit** sostituisce gli strumenti separati di rete e di storage con un unico motore di alta disponibilità.
+I componenti aggiuntivi open source abituali per l’alta disponibilità di K3s (MetalLB o kube-vip per l’IP virtuale, Longhorn per lo storage replicato) funzionano bene nei grandi data center, ma sono complessi per i siti on-premises a 2 nodi. **SafeKit** sostituisce questi strumenti separati di rete e di storage con un unico motore di alta disponibilità.
 
 ### Perché usare SafeKit per l’alta disponibilità (HA) di K3s a 2 nodi? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ La console permette anche di **spostare il ruolo primario con un clic** per una 
 Caratteristica | SafeKit (k3s.safe) | MetalLB + Longhorn (Kubernetes standard)  
 ---|---|---  
 Architettura | Tutto in uno: rete, replica e failover in un unico pacchetto. | Stack da costruire da soli: diversi pacchetti separati (CNI, CSI, bilanciatore di carico).  
-Hardware | Vera HA a 2 nodi: ridondanza completa senza un terzo nodo witness. | Almeno 3 nodi: di solito un numero dispari per il quorum etcd e la sicurezza dello storage.  
+Hardware | Vera HA a 2 nodi: ridondanza completa senza un terzo nodo witness. | 3 nodi server con etcd integrato, oppure 2 nodi server con un datastore esterno che deve essere a sua volta ad alta disponibilità. Longhorn mantiene 3 repliche per impostazione predefinita.  
 Rete (VIP) | Nativa: l’IP virtuale è gestito dal sistema operativo, in modo trasparente per K3s. | Complessa: MetalLB va installato con una configurazione L2 o BGP, con pod speaker che usano CPU e RAM su ogni nodo.  
 Storage | Replica sincrona a livello di byte: replica in tempo reale delle cartelle esistenti, su dischi di sistema standard, con basso overhead di CPU e di rete. | Livello di blocco: storage a blocchi distribuito (Longhorn) con pod di storage, che usano più risorse.  
-Failover | Indipendente: SafeKit funziona fuori dal runtime dei container. Monitora direttamente il sistema operativo e l’hardware, quindi il failover funziona anche se il control plane di Kubernetes o il motore dei container si blocca. | Dipendenza circolare: il failover gira _dentro_ i pod che deve proteggere. Se il sistema operativo o K3s si blocca, anche i pod MetalLB e Longhorn si bloccano, e spesso serve un intervento manuale.  
+Failover | Indipendente: SafeKit funziona fuori dal runtime dei container. Monitora direttamente il sistema operativo e l’hardware, quindi il failover funziona anche se il control plane di Kubernetes o il motore dei container si blocca. | Dipende dal rilevamento dei nodi da parte di Kubernetes: un nodo guasto diventa NotReady dopo circa 1 minuto e i pod con un volume Longhorn si riavviano su un altro nodo dopo circa 5-7 minuti, con l’impostazione Longhorn "Pod Deletion Policy When Node is Down" o con un’eliminazione forzata manuale.  
 Amministrazione | Semplice: un’unica console web, nessun esperto Kubernetes necessario. | Specialistica: richiede una buona conoscenza di YAML, Helm e dei controller Kubernetes.  
   
-**In sintesi**, uno stack standard (MetalLB + Longhorn) è modulare per gli esperti di Kubernetes, ma crea una **dipendenza circolare**: gli strumenti di storage e di rete sono esposti agli stessi guasti dei nodi che devono gestire. **SafeKit** evita questo problema perché funziona come un livello indipendente. È una soluzione HA a 2 nodi più robusta, indipendente dall’hardware, che continua a funzionare anche se Kubernetes o il sistema operativo si bloccano. Il ripristino è automatico e i dati restano coerenti, senza un uso pesante di risorse, senza quorum a 3 nodi e senza configurazioni complesse.
+**In sintesi**, uno stack standard (MetalLB + Longhorn) è modulare e adatto agli esperti di Kubernetes, ma il failover di rete e storage dipende dal rilevamento dei nodi da parte di Kubernetes. **SafeKit** funziona come un livello indipendente, al di fuori di Kubernetes: rileva un nodo guasto con i propri heartbeat e sposta l’IP virtuale, MariaDB e lo storage NFS sull’altro nodo. Il ripristino è automatico e i dati restano coerenti, senza quorum a 3 nodi e senza configurazioni complesse.
+
+Kubernetes è un marchio registrato di The Linux Foundation.
 
 ## Guida video: configurare un cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}
 

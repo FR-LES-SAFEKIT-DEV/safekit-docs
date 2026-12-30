@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 ## 简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？ {#safekit-k3s-ha-introduction}
 
-K3s 的标准开源堆栈（MetalLB + Longhorn）在大型数据中心中运行良好，但对于双节点的本地站点而言过于复杂。**SafeKit** 以单一高可用性引擎取代了各自独立的网络和存储工具。
+K3s 高可用性常用的开源附加组件（用于虚拟 IP 的 MetalLB 或 kube-vip，用于复制存储的 Longhorn）在大型数据中心中运行良好，但对于双节点的本地站点而言比较复杂。**SafeKit** 以单一高可用性引擎取代了这些各自独立的网络和存储工具。
 
 ### 为什么使用 SafeKit 实现双节点 K3s 高可用性（HA）？ {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额
 功能 | SafeKit（k3s.safe） | MetalLB + Longhorn（标准 Kubernetes）  
 ---|---|---  
 架构 | 一体化：网络、复制和故障转移集成在单一软件包中。 | 需自行搭建的堆栈：多个独立的软件包（CNI、CSI、负载均衡器）。  
-硬件 | 真正的双节点 HA：无需第三个见证节点即可实现完整冗余。 | 至少 3 个节点：通常需要奇数个节点，以满足 etcd 仲裁和存储安全的要求。  
+硬件 | 真正的双节点 HA：无需第三个见证节点即可实现完整冗余。 | 使用嵌入式 etcd 时需要 3 个服务器节点，或者使用 2 个服务器节点加一个本身必须高可用的外部数据存储。Longhorn 默认保留 3 个副本。  
 网络（VIP） | 原生：虚拟 IP 由操作系统管理，对 K3s 透明。 | 复杂：必须安装 MetalLB 并进行 L2 或 BGP 配置，每个节点上的 speaker Pod 都会占用 CPU 和 RAM。  
 存储 | 同步字节级复制：在标准系统盘上实时复制现有文件夹，CPU 和网络开销低。 | 块级：带有存储 Pod 的分布式块存储（Longhorn），占用更多资源。  
-故障转移 | 独立：SafeKit 在容器运行时之外运行。它直接监控操作系统和硬件，因此即使 Kubernetes 控制平面或容器引擎挂起，故障转移仍然有效。 | 循环依赖：故障转移就在其需要保护的 _Pod_ 内部运行。如果操作系统或 K3s 挂起，MetalLB 和 Longhorn 的 Pod 也会冻结，通常需要手动处理。  
+故障转移 | 独立：SafeKit 在容器运行时之外运行。它直接监控操作系统和硬件，因此即使 Kubernetes 控制平面或容器引擎挂起，故障转移仍然有效。 | 依赖 Kubernetes 的节点检测：故障节点大约 1 分钟后变为 NotReady，使用 Longhorn 卷的 Pod 大约 5 到 7 分钟后在另一个节点上重启，前提是启用 Longhorn 的“Pod Deletion Policy When Node is Down”设置或进行手动强制删除。  
 管理 | 简单：单一 Web 控制台，无需 Kubernetes 专家。 | 专业：需要熟练掌握 YAML、Helm 和 Kubernetes 控制器。  
   
-**总之**，标准堆栈（MetalLB + Longhorn）对 Kubernetes 专家而言是模块化的，但它会造成**循环依赖**：存储和网络工具会受到它们本应处理的同一节点故障的影响。**SafeKit** 作为独立层运行，从而避免了这一问题。它是一种更稳健的双节点 HA 解决方案，不依赖于硬件，即使 Kubernetes 或操作系统挂起也能继续工作。恢复是自动的，数据保持一致，无需大量资源，无需 3 节点仲裁，也无需复杂配置。
+**总之**，标准堆栈（MetalLB + Longhorn）采用模块化设计，适合 Kubernetes 专家，但网络和存储的故障转移依赖 Kubernetes 的节点检测。**SafeKit** 作为 Kubernetes 之外的独立层运行：它通过自己的心跳检测故障节点，并将虚拟 IP、MariaDB 和 NFS 存储切换到另一个节点。恢复是自动的，数据保持一致，无需 3 节点仲裁，也无需复杂配置。
+
+Kubernetes 是 The Linux Foundation 的注册商标。
 
 ## 视频指南：配置 SafeKit mirror HA 集群 {#videoguide-safekit-mirror-cluster}
 

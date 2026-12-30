@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ Hoge beschikbaarheid voor Kubernetes K3s op twee nodes met SafeKit: synchrone re
 
 ## Eenvoudige hoge beschikbaarheid voor K3s: waarom SafeKit kiezen in plaats van MetalLB en Longhorn? {#safekit-k3s-ha-introduction}
 
-De standaard open-source stack voor K3s (MetalLB + Longhorn) werkt goed in grote datacenters, maar is te complex voor on-premises locaties met 2 nodes. **SafeKit** vervangt de afzonderlijke netwerk- en opslagtools door één engine voor hoge beschikbaarheid.
+De gebruikelijke open-source-uitbreidingen voor hoge beschikbaarheid van K3s (MetalLB of kube-vip voor het virtuele IP-adres, Longhorn voor gerepliceerde opslag) werken goed in grote datacenters, maar zijn complex voor on-premises locaties met 2 nodes. **SafeKit** vervangt deze afzonderlijke netwerk- en opslagtools door één engine voor hoge beschikbaarheid.
 
 ### Waarom SafeKit gebruiken voor hoge beschikbaarheid (HA) van K3s met 2 nodes? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ Met de console kunt u ook **de primaire rol met één klik verplaatsen** voor ge
 Functie | SafeKit (k3s.safe) | MetalLB + Longhorn (standaard Kubernetes)  
 ---|---|---  
 Architectuur | Alles-in-één: netwerk, replicatie en failover in één pakket. | Zelf te bouwen stack: meerdere afzonderlijke pakketten (CNI, CSI, load balancer).  
-Hardware | Echte HA met 2 nodes: volledige redundantie zonder derde witness-node. | Minstens 3 nodes: meestal een oneven aantal voor het etcd-quorum en de veiligheid van de opslag.  
+Hardware | Echte HA met 2 nodes: volledige redundantie zonder derde witness-node. | 3 servernodes met ingebouwde etcd, of 2 servernodes met een externe datastore die zelf hoog beschikbaar moet zijn. Longhorn bewaart standaard 3 replica's.  
 Netwerk (VIP) | Native: het virtuele IP wordt beheerd door het besturingssysteem, transparant voor K3s. | Complex: MetalLB moet worden geïnstalleerd met een L2- of BGP-configuratie, met speaker-pods die CPU en RAM gebruiken op elke node.  
 Opslag | Synchrone replicatie op byteniveau: realtime replicatie van bestaande mappen, op standaard systeemschijven, met weinig CPU- en netwerkoverhead. | Blokniveau: gedistribueerde blokopslag (Longhorn) met opslagpods, die meer resources gebruiken.  
-Failover | Onafhankelijk: SafeKit draait buiten de container-runtime. Het bewaakt het besturingssysteem en de hardware rechtstreeks, dus de failover werkt zelfs als het Kubernetes-control plane of de container-engine vastloopt. | Circulaire afhankelijkheid: de failover draait _binnen_ de pods die hij moet beschermen. Als het besturingssysteem of K3s vastloopt, bevriezen ook de MetalLB- en Longhorn-pods, en is vaak handmatige actie nodig.  
+Failover | Onafhankelijk: SafeKit draait buiten de container-runtime. Het bewaakt het besturingssysteem en de hardware rechtstreeks, dus de failover werkt zelfs als het Kubernetes-control plane of de container-engine vastloopt. | Afhankelijk van de nodedetectie door Kubernetes: een defecte node is na ongeveer 1 minuut NotReady, en pods met een Longhorn-volume starten na ongeveer 5 tot 7 minuten op een andere node opnieuw, met de Longhorn-instelling "Pod Deletion Policy When Node is Down" of een handmatige geforceerde verwijdering.  
 Beheer | Eenvoudig: één webconsole, geen Kubernetes-expert nodig. | Gespecialiseerd: vereist goede kennis van YAML, Helm en Kubernetes-controllers.  
   
-**Samengevat** is een standaardstack (MetalLB + Longhorn) modulair voor Kubernetes-experts, maar hij creëert een **circulaire afhankelijkheid**: de opslag- en netwerktools zijn kwetsbaar voor dezelfde node-storingen die ze moeten afhandelen. **SafeKit** vermijdt dit probleem omdat het als een onafhankelijke laag draait. Het is een robuustere HA-oplossing met 2 nodes, onafhankelijk van de hardware, die blijft werken zelfs als Kubernetes of het besturingssysteem vastloopt. Het herstel is automatisch en de gegevens blijven consistent, zonder zwaar resourcegebruik, zonder quorum met 3 nodes en zonder complexe configuratie.
+**Samengevat** is een standaardstack (MetalLB + Longhorn) modulair en geschikt voor Kubernetes-experts, maar de failover van netwerk en opslag hangt af van de nodedetectie door Kubernetes. **SafeKit** werkt als een onafhankelijke laag buiten Kubernetes: het detecteert een defecte node met eigen heartbeats en verplaatst het virtuele IP-adres, MariaDB en de NFS-opslag naar de andere node. Het herstel is automatisch en de gegevens blijven consistent, zonder quorum met 3 nodes en zonder complexe configuratie.
+
+Kubernetes is een geregistreerd handelsmerk van The Linux Foundation.
 
 ## Videogids: een SafeKit mirror HA-cluster configureren {#videoguide-safekit-mirror-cluster}
 

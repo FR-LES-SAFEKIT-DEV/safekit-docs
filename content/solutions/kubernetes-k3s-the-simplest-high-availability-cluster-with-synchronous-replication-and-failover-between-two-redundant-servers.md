@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 ---
 
 # Kubernetes K3s high availability with just two nodes {#kubernetes-k3s-high-availability-with-just-two-nodes}
@@ -39,7 +40,7 @@ Kubernetes K3s high availability on two nodes with SafeKit: synchronous replicat
 
 ## Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn? {#safekit-k3s-ha-introduction}
 
-The standard open-source stack for K3s (MetalLB + Longhorn) works well in large data centers, but it is too complex for 2-node on-premises sites. **SafeKit** replaces the separate network and storage tools with a single high availability engine.
+The usual open-source add-ons for K3s high availability (MetalLB or kube-vip for the virtual IP, Longhorn for replicated storage) work well in large data centers, but they are complex for 2-node on-premises sites. **SafeKit** replaces these separate network and storage tools with a single high availability engine.
 
 ### Why use SafeKit for 2-node K3s high availability (HA)? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -166,13 +167,15 @@ The console also lets you **move the primary role in one click** for planned mai
 Feature | SafeKit (k3s.safe) | MetalLB + Longhorn (standard Kubernetes)  
 ---|---|---  
 Architecture | All-in-one: network, replication and failover in a single package. | Stack to build yourself: several separate packages (CNI, CSI, load balancer).  
-Hardware | Real 2-node HA: full redundancy without a third witness node. | At least 3 nodes: usually an odd number for the etcd quorum and storage safety.  
+Hardware | Real 2-node HA: full redundancy without a third witness node. | 3 server nodes with embedded etcd, or 2 server nodes with an external datastore that must itself be highly available. Longhorn keeps 3 replicas by default.  
 Network (VIP) | Native: the virtual IP is managed by the operating system, transparently for K3s. | Complex: MetalLB must be installed with an L2 or BGP configuration, with speaker pods that use CPU and RAM on each node.  
 Storage | Synchronous byte-level replication: real-time replication of existing folders, on standard system disks, with low CPU and network overhead. | Block level: distributed block storage (Longhorn) with storage pods, which use more resources.  
-Failover | Independent: SafeKit runs outside the container runtime. It monitors the operating system and hardware directly, so failover works even if the Kubernetes control plane or the container engine hangs. | Circular dependency: failover runs _inside_ the pods it must protect. If the operating system or K3s hangs, the MetalLB and Longhorn pods also freeze, and manual action is often needed.  
+Failover | Independent: SafeKit runs outside the container runtime. It monitors the operating system and hardware directly, so failover works even if the Kubernetes control plane or the container engine hangs. | Depends on Kubernetes node detection: a failed node is NotReady after about 1 minute, and pods with a Longhorn volume restart on another node after about 5 to 7 minutes, with the Longhorn "Pod Deletion Policy When Node is Down" setting or a manual force delete.  
 Administration | Simple: a single web console, no Kubernetes expert needed. | Specialized: requires good knowledge of YAML, Helm and Kubernetes controllers.  
   
-**In summary**, a standard stack (MetalLB + Longhorn) is modular for Kubernetes experts, but it creates a **circular dependency**: the storage and network tools are exposed to the same node failures that they must handle. **SafeKit** avoids this problem because it runs as an independent layer. It is a more robust 2-node HA solution, independent of the hardware, that keeps working even if Kubernetes or the operating system hangs. Recovery is automatic and data stays consistent, without heavy resource use, without a 3-node quorum and without complex configuration.
+**In summary**, a standard stack (MetalLB + Longhorn) is modular and suits Kubernetes experts, but network and storage failover depend on Kubernetes node detection. **SafeKit** runs as an independent layer outside Kubernetes: it detects a failed node with its own heartbeats and moves the virtual IP, MariaDB and the NFS storage to the other node. Recovery is automatic and data stays consistent, without a 3-node quorum and without complex configuration.
+
+Kubernetes is a registered trademark of The Linux Foundation.
 
 ## Video guide: configuring a SafeKit mirror HA cluster {#videoguide-safekit-mirror-cluster}
 

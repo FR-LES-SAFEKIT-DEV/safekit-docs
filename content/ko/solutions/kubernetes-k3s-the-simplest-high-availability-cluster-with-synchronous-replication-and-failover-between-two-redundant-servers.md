@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ SafeKit을 사용한 2노드 Kubernetes K3s 고가용성: 외부 스토리지나
 
 ## 간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유 {#safekit-k3s-ha-introduction}
 
-K3s의 표준 오픈 소스 스택(MetalLB + Longhorn)은 대규모 데이터 센터에서는 잘 작동하지만, 2노드 온프레미스 사이트에는 너무 복잡합니다. **SafeKit**은 별도의 네트워크 도구와 스토리지 도구를 하나의 고가용성 엔진으로 대체합니다.
+K3s 고가용성에 흔히 사용되는 오픈 소스 애드온(가상 IP용 MetalLB 또는 kube-vip, 복제 스토리지용 Longhorn)은 대규모 데이터 센터에서는 잘 작동하지만 2노드 온프레미스 사이트에는 복잡합니다. **SafeKit**은 이러한 별도의 네트워크 및 스토리지 도구를 하나의 고가용성 엔진으로 대체합니다.
 
 ### 2노드 K3s 고가용성(HA)에 SafeKit을 사용하는 이유 {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ SafeKit 클러스터에는 스플릿 브레인 체커가 포함되어 있어, �
 기능 | SafeKit(k3s.safe) | MetalLB + Longhorn(표준 Kubernetes)  
 ---|---|---  
 아키텍처 | 올인원: 네트워크, 복제, 페일오버를 하나의 패키지로 제공합니다. | 직접 구축하는 스택: 여러 개의 개별 패키지(CNI, CSI, 로드 밸런서)가 필요합니다.  
-하드웨어 | 진정한 2노드 HA: 세 번째 감시 노드 없이 완전한 이중화를 제공합니다. | 최소 3개 노드: etcd 쿼럼과 스토리지 안전성을 위해 일반적으로 홀수 개의 노드가 필요합니다.  
+하드웨어 | 진정한 2노드 HA: 세 번째 감시 노드 없이 완전한 이중화를 제공합니다. | 내장 etcd를 사용하는 서버 노드 3개, 또는 자체적으로 고가용성이어야 하는 외부 데이터 저장소를 사용하는 서버 노드 2개. Longhorn은 기본적으로 복제본 3개를 유지합니다.  
 네트워크(VIP) | 네이티브: 가상 IP는 운영 체제가 관리하며 K3s에 투명합니다. | 복잡함: MetalLB를 L2 또는 BGP 구성으로 설치해야 하며, speaker Pod가 각 노드의 CPU와 RAM을 사용합니다.  
 스토리지 | 바이트 수준 동기식 복제: 표준 시스템 디스크에서 기존 폴더를 실시간으로 복제하며, CPU 및 네트워크 오버헤드가 낮습니다. | 블록 수준: 스토리지 Pod를 사용하는 분산 블록 스토리지(Longhorn)로, 더 많은 리소스를 사용합니다.  
-페일오버 | 독립적: SafeKit은 컨테이너 런타임 외부에서 실행됩니다. 운영 체제와 하드웨어를 직접 모니터링하므로 Kubernetes 컨트롤 플레인이나 컨테이너 엔진이 멈춰도 페일오버가 작동합니다. | 순환 의존성: 페일오버가 보호해야 할 바로 그 _Pod_ 내부에서 실행됩니다. 운영 체제나 K3s가 멈추면 MetalLB 및 Longhorn Pod도 멈추며, 수동 조치가 필요한 경우가 많습니다.  
+페일오버 | 독립적: SafeKit은 컨테이너 런타임 외부에서 실행됩니다. 운영 체제와 하드웨어를 직접 모니터링하므로 Kubernetes 컨트롤 플레인이나 컨테이너 엔진이 멈춰도 페일오버가 작동합니다. | Kubernetes의 노드 감지에 의존: 장애가 발생한 노드는 약 1분 후 NotReady가 되며, Longhorn 볼륨을 사용하는 Pod는 Longhorn의 "Pod Deletion Policy When Node is Down" 설정이나 수동 강제 삭제를 통해 약 5~7분 후 다른 노드에서 다시 시작됩니다.  
 관리 | 간단함: 하나의 웹 콘솔로 관리하며 Kubernetes 전문가가 필요하지 않습니다. | 전문적: YAML, Helm, Kubernetes 컨트롤러에 대한 깊은 지식이 필요합니다.  
   
-**요약하면**, 표준 스택(MetalLB + Longhorn)은 Kubernetes 전문가에게는 모듈식이라는 장점이 있지만 **순환 의존성**을 만듭니다. 스토리지 및 네트워크 도구가 자신이 처리해야 할 노드 장애에 똑같이 노출되기 때문입니다. **SafeKit**은 독립적인 계층으로 실행되므로 이 문제를 피할 수 있습니다. 하드웨어에 종속되지 않는 더 견고한 2노드 HA 솔루션으로, Kubernetes나 운영 체제가 멈춰도 계속 작동합니다. 복구는 자동으로 이루어지고 데이터 일관성이 유지되며, 많은 리소스나 3노드 쿼럼, 복잡한 구성이 필요하지 않습니다.
+**요약하면**, 표준 스택(MetalLB + Longhorn)은 모듈식이며 Kubernetes 전문가에게 적합하지만, 네트워크와 스토리지의 페일오버는 Kubernetes의 노드 감지에 의존합니다. **SafeKit**은 Kubernetes 외부의 독립적인 계층으로 실행되며, 자체 하트비트로 장애 노드를 감지하고 가상 IP, MariaDB 및 NFS 스토리지를 다른 노드로 옮깁니다. 복구는 자동으로 이루어지고 데이터는 일관성을 유지하며, 3노드 쿼럼이나 복잡한 구성이 필요하지 않습니다.
+
+Kubernetes는 The Linux Foundation의 등록 상표입니다.
 
 ## 비디오 가이드: SafeKit mirror HA 클러스터 구성 {#videoguide-safekit-mirror-cluster}
 

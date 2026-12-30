@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
+schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -40,7 +41,7 @@ Haute disponibilité Kubernetes K3s sur deux nœuds avec SafeKit : réplication 
 
 ## Haute disponibilité K3s simple : pourquoi choisir SafeKit plutôt que MetalLB et Longhorn ? {#safekit-k3s-ha-introduction}
 
-La pile open source standard pour K3s (MetalLB + Longhorn) fonctionne bien dans les grands datacenters, mais elle est trop complexe pour des sites locaux à 2 nœuds. **SafeKit** remplace les outils réseau et stockage distincts par un seul moteur de haute disponibilité.
+Les compléments open source habituels pour la haute disponibilité de K3s (MetalLB ou kube-vip pour l’IP virtuelle, Longhorn pour le stockage répliqué) fonctionnent bien dans les grands datacenters, mais ils sont complexes pour des sites locaux à 2 nœuds. **SafeKit** remplace ces outils réseau et stockage distincts par un seul moteur de haute disponibilité.
 
 ### Pourquoi utiliser SafeKit pour la haute disponibilité (HA) de K3s à 2 nœuds ? {#why-use-safekit-for-2-node-k3s-high-availability-ha}
 
@@ -167,13 +168,15 @@ La console permet aussi de **basculer le rôle primaire en un clic** pour une ma
 Fonction | SafeKit (k3s.safe) | MetalLB + Longhorn (Kubernetes standard)  
 ---|---|---  
 Architecture | Tout-en-un : réseau, réplication et basculement dans un seul package. | Pile à construire soi-même : plusieurs packages distincts (CNI, CSI, répartiteur de charge).  
-Matériel | Vraie HA à 2 nœuds : redondance complète sans troisième nœud témoin. | Au moins 3 nœuds : en général un nombre impair pour le quorum etcd et la sécurité du stockage.  
+Matériel | Vraie HA à 2 nœuds : redondance complète sans troisième nœud témoin. | 3 nœuds serveurs avec etcd intégré, ou 2 nœuds serveurs avec une base de données externe qui doit elle-même être hautement disponible. Longhorn conserve 3 réplicas par défaut.  
 Réseau (VIP) | Natif : l’IP virtuelle est gérée par le système d’exploitation, de façon transparente pour K3s. | Complexe : MetalLB doit être installé avec une configuration L2 ou BGP, avec des pods speaker qui consomment du CPU et de la RAM sur chaque nœud.  
 Stockage | Réplication synchrone au niveau octet : réplication en temps réel des répertoires existants, sur des disques système standard, avec une faible charge CPU et réseau. | Niveau bloc : stockage bloc distribué (Longhorn) avec des pods de stockage, qui consomment plus de ressources.  
-Basculement | Indépendant : SafeKit s’exécute en dehors du runtime de conteneurs. Il surveille directement le système d’exploitation et le matériel, donc le basculement fonctionne même si le plan de contrôle Kubernetes ou le moteur de conteneurs est bloqué. | Dépendance circulaire : le basculement s’exécute _dans_ les pods qu’il doit protéger. Si le système d’exploitation ou K3s se bloque, les pods MetalLB et Longhorn se figent aussi, et une action manuelle est souvent nécessaire.  
+Basculement | Indépendant : SafeKit s’exécute en dehors du runtime de conteneurs. Il surveille directement le système d’exploitation et le matériel, donc le basculement fonctionne même si le plan de contrôle Kubernetes ou le moteur de conteneurs est bloqué. | Dépend de la détection des nœuds par Kubernetes : un nœud en panne passe NotReady après environ 1 minute, et les pods qui utilisent un volume Longhorn redémarrent sur un autre nœud après environ 5 à 7 minutes, avec le paramètre Longhorn « Pod Deletion Policy When Node is Down » ou une suppression forcée manuelle.  
 Administration | Simple : une seule console web, sans expert Kubernetes. | Spécialisée : exige une bonne connaissance de YAML, de Helm et des contrôleurs Kubernetes.  
   
-**En résumé**, une pile standard (MetalLB + Longhorn) est modulaire pour les experts Kubernetes, mais elle crée une **dépendance circulaire** : les outils de stockage et de réseau sont exposés aux mêmes pannes de nœud que celles qu’ils doivent gérer. **SafeKit** évite ce problème, car il fonctionne comme une couche indépendante. C’est une solution HA à 2 nœuds plus robuste, indépendante du matériel, qui continue de fonctionner même si Kubernetes ou le système d’exploitation se bloque. La reprise est automatique et les données restent cohérentes, sans forte consommation de ressources, sans quorum à 3 nœuds et sans configuration complexe.
+**En résumé**, une pile standard (MetalLB + Longhorn) est modulaire et convient aux experts Kubernetes, mais le basculement du réseau et du stockage dépend de la détection des nœuds par Kubernetes. **SafeKit** fonctionne comme une couche indépendante, en dehors de Kubernetes : il détecte un nœud en panne avec ses propres heartbeats et bascule l’IP virtuelle, MariaDB et le stockage NFS sur l’autre nœud. La reprise est automatique et les données restent cohérentes, sans quorum à 3 nœuds et sans configuration complexe.
+
+Kubernetes est une marque déposée de The Linux Foundation.
 
 ## Guide vidéo : configurer un cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}
 
