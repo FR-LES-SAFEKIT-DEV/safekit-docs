@@ -48,7 +48,7 @@ MariaDB 提供原生高可用性选项。在某些情况下，它们是正确的
 ---|---|---|---  
 MariaDB replication + MaxScale | 是，需要 MariaDB MaxScale | 2 台服务器 + MaxScale | 仅数据库  
 MariaDB Galera Cluster | 是 | 3 台服务器 | 仅数据库；多主  
-SafeKit | 是 | 2 台服务器 | 整个应用程序：数据库、配置和日志；所有版本  
+SafeKit | 是 | 2 台服务器 | 对整个应用程序进行故障转移：数据库、其他应用程序服务及其数据文件夹；所有版本  
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

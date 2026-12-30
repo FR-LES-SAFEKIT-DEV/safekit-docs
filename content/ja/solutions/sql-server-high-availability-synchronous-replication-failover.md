@@ -48,7 +48,7 @@ SQL Server にはネイティブの高可用性オプションがあります。
 ---|---|---|---  
 SQL Server Always On availability groups | あり | サーバー 2 台 + クォーラム監視 | Enterprise Edition（Standard Edition では基本的な可用性グループ：グループごとに 1 データベース）  
 SQL Server Always On failover cluster instances | あり | サーバー 2 台 + クォーラム監視 | 共有ストレージ  
-SafeKit | あり | サーバー 2 台 | アプリケーション全体：データベース、構成、ログ。全エディション対応  
+SafeKit | あり | サーバー 2 台 | アプリケーション全体をフェイルオーバー：データベース、その他のアプリケーションサービスとそのデータフォルダー。全エディション対応  
 
 詳細：[SQL Server Express および Standard 向けの Always On の代替となる SafeKit](</ja/best-practises/alternative-always-on-sql-server-express-standard-editions/>)。
 

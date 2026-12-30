@@ -44,7 +44,7 @@ Linux offre opzioni native di alta disponibilità. Sono la scelta giusta in alcu
 Soluzione | Failover automatico | Infrastruttura minima | Note  
 ---|---|---|---  
 Pacemaker + Corosync + DRBD | Sì | 2 server (dispositivo di quorum consigliato) | Diversi strumenti da configurare; fencing obbligatorio  
-SafeKit | Sì | 2 server | Intera applicazione: database, configurazione e log; tutte le edizioni  
+SafeKit | Sì | 2 server | Esegue il failover dell’intera applicazione: i servizi applicativi e le relative cartelle di dati; tutte le edizioni  
 
 DRBD è un marchio registrato di LINBIT.
 

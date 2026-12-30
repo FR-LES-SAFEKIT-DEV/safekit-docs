@@ -49,7 +49,7 @@ Solución | Conmutación automática | Infraestructura mínima | Observaciones
 Oracle Data Guard | Sí, con un observador (Fast-Start Failover) | 2 servidores + observador | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | Sí | 2 servidores + almacenamiento compartido | Almacenamiento compartido; opción de Enterprise Edition  
 Oracle Standard Edition High Availability | Sí | 2 servidores + almacenamiento compartido | Almacenamiento compartido (Oracle ASM); Standard Edition 2  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: la base de datos, otros servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 Oracle y MySQL son marcas registradas de Oracle y/o sus filiales.
 

@@ -48,7 +48,7 @@ schemaApplications: ["MariaDB"]
 ---|---|---|---  
 MariaDB replication + MaxScale | نعم، مع MariaDB MaxScale | خادمان + MaxScale | قاعدة البيانات فقط  
 MariaDB Galera Cluster | نعم | 3 خوادم | قاعدة البيانات فقط؛ متعدد الأساسي  
-SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+SafeKit | نعم | خادمان | ينقل التطبيق بالكامل عند الفشل: قاعدة البيانات وخدمات التطبيق الأخرى ومجلدات بياناتها؛ جميع الإصدارات  
 
 {{%  insert-safekit-hub-ar  %}}
 

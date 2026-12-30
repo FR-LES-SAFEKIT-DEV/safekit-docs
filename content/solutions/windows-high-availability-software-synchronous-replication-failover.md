@@ -43,7 +43,7 @@ Windows has native high availability options. They are the right choice in some 
 Solution | Automatic failover | Minimum infrastructure | Notes  
 ---|---|---|---  
 Windows Server Failover Clustering | Yes | 2 servers + quorum witness | Shared storage or replicated storage; Active Directory or workgroup  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the application services and their data folders; all editions  
 
 Microsoft and Windows Server are trademarks of the Microsoft group of companies.
 

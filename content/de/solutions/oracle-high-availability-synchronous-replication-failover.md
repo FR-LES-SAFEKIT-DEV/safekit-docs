@@ -49,7 +49,7 @@ Lösung | Automatisches Failover | Minimale Infrastruktur | Hinweise
 Oracle Data Guard | Ja, mit einem Observer (Fast-Start Failover) | 2 Server + Observer | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | Ja | 2 Server + gemeinsamer Speicher | Gemeinsamer Speicher; Option der Enterprise Edition  
 Oracle Standard Edition High Availability | Ja | 2 Server + gemeinsamer Speicher | Gemeinsamer Speicher (Oracle ASM); Standard Edition 2  
-SafeKit | Ja | 2 Server | Gesamte Anwendung: Datenbank, Konfiguration und Logs; alle Editionen  
+SafeKit | Ja | 2 Server | Schaltet die gesamte Anwendung um: die Datenbank, weitere Anwendungsdienste und ihre Datenverzeichnisse; alle Editionen  
 
 Oracle und MySQL sind eingetragene Marken von Oracle und/oder seinen verbundenen Unternehmen.
 

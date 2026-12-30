@@ -47,7 +47,7 @@ Firebird biedt native opties voor hoge beschikbaarheid. Ze zijn in sommige geval
 Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen  
 ---|---|---|---  
 Firebird replication | Nee: handmatig of met een externe tool | 2 servers | Alleen de database; synchroon of asynchroon (Firebird 4 en later)  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 {{%  insert-safekit-hub-nl  %}}
 

@@ -44,7 +44,7 @@ Windows에는 기본 고가용성 옵션이 있습니다. 읽기 가능한 복�
 솔루션 | 자동 페일오버 | 최소 인프라 | 참고  
 ---|---|---|---  
 Windows Server Failover Clustering | 예 | 서버 2대 + 쿼럼 감시 | 공유 또는 복제 스토리지. Active Directory 또는 작업 그룹  
-SafeKit | 예 | 서버 2대 | 전체 애플리케이션: 데이터베이스, 구성 및 로그. 모든 에디션  
+SafeKit | 예 | 서버 2대 | 전체 애플리케이션 페일오버: 애플리케이션 서비스 및 해당 데이터 폴더. 모든 에디션  
 
 Microsoft 및 Windows Server는 Microsoft 그룹의 상표입니다.
 

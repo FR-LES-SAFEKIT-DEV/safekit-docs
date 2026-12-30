@@ -48,7 +48,7 @@ Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen
 ---|---|---|---  
 MariaDB replication + MaxScale | Ja, met MariaDB MaxScale | 2 servers + MaxScale | Alleen de database  
 MariaDB Galera Cluster | Ja | 3 servers | Alleen de database; multi-primary  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 {{%  insert-safekit-hub-nl  %}}
 

@@ -47,7 +47,7 @@ Firebird dispose d’options natives de haute disponibilité. Elles sont le bon 
 Solution | Basculement automatique | Infrastructure minimale | Remarques  
 ---|---|---|---  
 Firebird replication | Non : manuel ou avec un outil externe | 2 serveurs | Base de données uniquement ; synchrone ou asynchrone (Firebird 4 et versions ultérieures)  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 {{%  insert-safekit-hub-fr  %}}
 

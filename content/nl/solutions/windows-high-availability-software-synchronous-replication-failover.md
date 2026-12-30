@@ -44,7 +44,7 @@ Windows biedt native opties voor hoge beschikbaarheid. Ze zijn in sommige gevall
 Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen  
 ---|---|---|---  
 Windows Server Failover Clustering | Ja | 2 servers + quorumwitness | Gedeelde of gerepliceerde opslag; Active Directory of werkgroep  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de applicatieservices en hun gegevensmappen; alle edities  
 
 Microsoft en Windows Server zijn handelsmerken van de Microsoft-groep.
 

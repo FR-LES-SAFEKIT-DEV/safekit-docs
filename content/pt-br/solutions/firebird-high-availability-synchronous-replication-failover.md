@@ -47,7 +47,7 @@ O Firebird oferece opções nativas de alta disponibilidade. Elas são a escolha
 Solução | Failover automático | Infraestrutura mínima | Observações  
 ---|---|---|---  
 Firebird replication | Não: manual ou com uma ferramenta externa | 2 servidores | Somente o banco de dados; síncrona ou assíncrona (Firebird 4 e posteriores)  
-SafeKit | Sim | 2 servidores | Toda a aplicação: banco de dados, configuração e logs; todas as edições  
+SafeKit | Sim | 2 servidores | Faz o failover de toda a aplicação: o banco de dados, outros serviços da aplicação e suas pastas de dados; todas as edições  
 
 {{%  insert-safekit-hub-pt-br  %}}
 

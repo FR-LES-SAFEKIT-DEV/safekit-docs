@@ -44,7 +44,7 @@ schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Micros
 الحل | تجاوز الفشل التلقائي | الحد الأدنى من البنية التحتية | ملاحظات  
 ---|---|---|---  
 Windows Server Failover Clustering | نعم | خادمان + شاهد النصاب | تخزين مشترك أو منسوخ؛ Active Directory أو مجموعة عمل  
-SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+SafeKit | نعم | خادمان | ينقل التطبيق بالكامل عند الفشل: خدمات التطبيق ومجلدات بياناتها؛ جميع الإصدارات  
 
 Microsoft وWindows Server علامتان تجاريتان لمجموعة شركات Microsoft.
 

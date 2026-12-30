@@ -49,7 +49,7 @@ schemaApplications: ["Oracle"]
 Oracle Data Guard | نعم، مع مراقب (Fast-Start Failover) | خادمان + مراقب | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | نعم | خادمان + تخزين مشترك | تخزين مشترك؛ خيار في Enterprise Edition  
 Oracle Standard Edition High Availability | نعم | خادمان + تخزين مشترك | تخزين مشترك (Oracle ASM)؛ Standard Edition 2  
-SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+SafeKit | نعم | خادمان | ينقل التطبيق بالكامل عند الفشل: قاعدة البيانات وخدمات التطبيق الأخرى ومجلدات بياناتها؛ جميع الإصدارات  
 
 Oracle وMySQL علامتان تجاريتان مسجلتان لشركة Oracle و/أو الشركات التابعة لها.
 

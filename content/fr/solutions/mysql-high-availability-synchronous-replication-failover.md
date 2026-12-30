@@ -48,7 +48,7 @@ Solution | Basculement automatique | Infrastructure minimale | Remarques
 ---|---|---|---  
 MySQL replication | Non : manuel ou avec un outil externe | 2 serveurs | Base de données uniquement  
 MySQL InnoDB Cluster | Oui | 3 serveurs | Base de données uniquement  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 Oracle et MySQL sont des marques déposées d’Oracle et/ou de ses filiales.
 

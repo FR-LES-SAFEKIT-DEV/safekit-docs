@@ -49,7 +49,7 @@ Oracle にはネイティブの高可用性オプションがあります。読�
 Oracle Data Guard | あり（オブザーバー使用、Fast-Start Failover） | サーバー 2 台 + オブザーバー | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | あり | サーバー 2 台 + 共有ストレージ | 共有ストレージ。Enterprise Edition のオプション  
 Oracle Standard Edition High Availability | あり | サーバー 2 台 + 共有ストレージ | 共有ストレージ（Oracle ASM）。Standard Edition 2  
-SafeKit | あり | サーバー 2 台 | アプリケーション全体：データベース、構成、ログ。全エディション対応  
+SafeKit | あり | サーバー 2 台 | アプリケーション全体をフェイルオーバー：データベース、その他のアプリケーションサービスとそのデータフォルダー。全エディション対応  
 
 Oracle および MySQL は Oracle またはその関連会社の登録商標です。
 

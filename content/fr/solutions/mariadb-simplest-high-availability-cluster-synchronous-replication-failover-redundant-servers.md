@@ -48,7 +48,7 @@ Solution | Basculement automatique | Infrastructure minimale | Remarques
 ---|---|---|---  
 MariaDB replication + MaxScale | Oui, avec MariaDB MaxScale | 2 serveurs + MaxScale | Base de données uniquement  
 MariaDB Galera Cluster | Oui | 3 serveurs | Base de données uniquement ; multi-primaire  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 {{%  insert-safekit-hub-fr  %}}
 

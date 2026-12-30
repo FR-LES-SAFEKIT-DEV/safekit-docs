@@ -49,7 +49,7 @@ Solution | Basculement automatique | Infrastructure minimale | Remarques
 Oracle Data Guard | Oui, avec un observateur (Fast-Start Failover) | 2 serveurs + observateur | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | Oui | 2 serveurs + stockage partagé | Stockage partagé ; option d’Enterprise Edition  
 Oracle Standard Edition High Availability | Oui | 2 serveurs + stockage partagé | Stockage partagé (Oracle ASM) ; Standard Edition 2  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 Oracle et MySQL sont des marques déposées d’Oracle et/ou de ses filiales.
 

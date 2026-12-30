@@ -48,7 +48,7 @@ SQL Server 提供原生高可用性选项。在某些情况下，它们是正确
 ---|---|---|---  
 SQL Server Always On availability groups | 是 | 2 台服务器 + 仲裁见证 | Enterprise Edition（Standard Edition 中为基本可用性组：每组一个数据库）  
 SQL Server Always On failover cluster instances | 是 | 2 台服务器 + 仲裁见证 | 共享存储  
-SafeKit | 是 | 2 台服务器 | 整个应用程序：数据库、配置和日志；所有版本  
+SafeKit | 是 | 2 台服务器 | 对整个应用程序进行故障转移：数据库、其他应用程序服务及其数据文件夹；所有版本  
 
 了解更多：[SafeKit，适用于 SQL Server Express 和 Standard 的 Always On 替代方案](</zh-hans/best-practises/alternative-always-on-sql-server-express-standard-editions/>)。
 

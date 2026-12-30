@@ -43,7 +43,7 @@ Linux has native high availability options. They are the right choice in some ca
 Solution | Automatic failover | Minimum infrastructure | Notes  
 ---|---|---|---  
 Pacemaker + Corosync + DRBD | Yes | 2 servers (quorum device recommended) | Several tools to configure; fencing required  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the application services and their data folders; all editions  
 
 DRBD is a registered trademark of LINBIT.
 

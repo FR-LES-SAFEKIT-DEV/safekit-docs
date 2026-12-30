@@ -44,7 +44,7 @@ Linux biedt native opties voor hoge beschikbaarheid. Ze zijn in sommige gevallen
 Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen  
 ---|---|---|---  
 Pacemaker + Corosync + DRBD | Ja | 2 servers (quorumapparaat aanbevolen) | Meerdere tools te configureren; fencing vereist  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de applicatieservices en hun gegevensmappen; alle edities  
 
 DRBD is een geregistreerd handelsmerk van LINBIT.
 

@@ -48,7 +48,7 @@ PostgreSQL 提供原生高可用性选项。在某些情况下，它们是正确
 ---|---|---|---  
 PostgreSQL streaming replication | 否：手动或借助外部工具 | 2 台服务器 | 仅数据库  
 Patroni | 是 | 2 台数据库服务器 + 3 节点 etcd 集群 | 仅数据库；多个组件（Patroni、etcd、代理）  
-SafeKit | 是 | 2 台服务器 | 整个应用程序：数据库、配置和日志；所有版本  
+SafeKit | 是 | 2 台服务器 | 对整个应用程序进行故障转移：数据库、其他应用程序服务及其数据文件夹；所有版本  
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

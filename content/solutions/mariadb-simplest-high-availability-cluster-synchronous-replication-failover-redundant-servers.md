@@ -46,7 +46,7 @@ Solution | Automatic failover | Minimum infrastructure | Notes
 ---|---|---|---  
 MariaDB replication + MaxScale | Yes, with MariaDB MaxScale | 2 servers + MaxScale | Database only  
 MariaDB Galera Cluster | Yes | 3 servers | Database only; multi-primary  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the database, other application services and their data folders; all editions  
 
 {{%  insert-safekit-hub-en  %}}
 

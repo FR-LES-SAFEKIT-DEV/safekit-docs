@@ -44,7 +44,7 @@ Windows ofrece opciones nativas de alta disponibilidad. Son la opción adecuada 
 Solución | Conmutación automática | Infraestructura mínima | Observaciones  
 ---|---|---|---  
 Windows Server Failover Clustering | Sí | 2 servidores + testigo de quórum | Almacenamiento compartido o replicado; Active Directory o grupo de trabajo  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: los servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 Microsoft y Windows Server son marcas del grupo de empresas Microsoft.
 

@@ -48,7 +48,7 @@ Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen
 ---|---|---|---  
 PostgreSQL streaming replication | Nee: handmatig of met een externe tool | 2 servers | Alleen de database  
 Patroni | Ja | 2 databaseservers + etcd-cluster met 3 nodes | Alleen de database; meerdere componenten (Patroni, etcd, proxy)  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 {{%  insert-safekit-hub-nl  %}}
 

@@ -48,7 +48,7 @@ MariaDB에는 기본 고가용성 옵션이 있습니다. 읽기 가능한 복�
 ---|---|---|---  
 MariaDB replication + MaxScale | 예, MariaDB MaxScale 사용 | 서버 2대 + MaxScale | 데이터베이스만  
 MariaDB Galera Cluster | 예 | 서버 3대 | 데이터베이스만. 다중 기본  
-SafeKit | 예 | 서버 2대 | 전체 애플리케이션: 데이터베이스, 구성 및 로그. 모든 에디션  
+SafeKit | 예 | 서버 2대 | 전체 애플리케이션 페일오버: 데이터베이스, 기타 애플리케이션 서비스 및 해당 데이터 폴더. 모든 에디션  
 
 {{%  insert-safekit-hub-ko  %}}
 

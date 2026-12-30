@@ -48,7 +48,7 @@ Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen
 ---|---|---|---  
 SQL Server Always On availability groups | Ja | 2 servers + quorumwitness | Enterprise Edition (basisbeschikbaarheidsgroepen in Standard Edition: één database per groep)  
 SQL Server Always On failover cluster instances | Ja | 2 servers + quorumwitness | Gedeelde opslag  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 Meer informatie: [SafeKit, een alternatief voor Always On voor SQL Server Express en Standard](</nl/best-practises/alternative-always-on-sql-server-express-standard-editions/>).
 

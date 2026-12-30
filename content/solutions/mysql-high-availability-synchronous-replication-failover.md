@@ -46,7 +46,7 @@ Solution | Automatic failover | Minimum infrastructure | Notes
 ---|---|---|---  
 MySQL replication | No: manual or with an external tool | 2 servers | Database only  
 MySQL InnoDB Cluster | Yes | 3 servers | Database only  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the database, other application services and their data folders; all editions  
 
 Oracle and MySQL are registered trademarks of Oracle and/or its affiliates.
 

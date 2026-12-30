@@ -45,7 +45,7 @@ Firebird has native high availability options. They are the right choice in some
 Solution | Automatic failover | Minimum infrastructure | Notes  
 ---|---|---|---  
 Firebird replication | No: manual or with an external tool | 2 servers | Database only; synchronous or asynchronous (Firebird 4 and later)  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the database, other application services and their data folders; all editions  
 
 {{%  insert-safekit-hub-en  %}}
 

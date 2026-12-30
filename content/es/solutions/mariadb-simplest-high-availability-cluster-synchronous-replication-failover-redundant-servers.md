@@ -48,7 +48,7 @@ Solución | Conmutación automática | Infraestructura mínima | Observaciones
 ---|---|---|---  
 MariaDB replication + MaxScale | Sí, con MariaDB MaxScale | 2 servidores + MaxScale | Solo la base de datos  
 MariaDB Galera Cluster | Sí | 3 servidores | Solo la base de datos; multiprimario  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: la base de datos, otros servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 {{%  insert-safekit-hub-es  %}}
 

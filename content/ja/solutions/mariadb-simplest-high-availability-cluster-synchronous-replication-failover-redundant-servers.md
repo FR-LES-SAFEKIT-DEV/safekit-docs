@@ -48,7 +48,7 @@ MariaDB にはネイティブの高可用性オプションがあります。読
 ---|---|---|---  
 MariaDB replication + MaxScale | あり（MariaDB MaxScale 使用） | サーバー 2 台 + MaxScale | データベースのみ  
 MariaDB Galera Cluster | あり | サーバー 3 台 | データベースのみ。マルチプライマリ  
-SafeKit | あり | サーバー 2 台 | アプリケーション全体：データベース、構成、ログ。全エディション対応  
+SafeKit | あり | サーバー 2 台 | アプリケーション全体をフェイルオーバー：データベース、その他のアプリケーションサービスとそのデータフォルダー。全エディション対応  
 
 {{%  insert-safekit-hub-ja  %}}
 

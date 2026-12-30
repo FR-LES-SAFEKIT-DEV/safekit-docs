@@ -46,7 +46,7 @@ Solution | Automatic failover | Minimum infrastructure | Notes
 ---|---|---|---  
 SQL Server Always On availability groups | Yes | 2 servers + quorum witness | Enterprise Edition (Basic availability groups in Standard Edition: one database per group)  
 SQL Server Always On failover cluster instances | Yes | 2 servers + quorum witness | Shared storage  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the database, other application services and their data folders; all editions  
 
 Learn more: [SafeKit, an alternative to Always On for SQL Server Express and Standard](</best-practises/alternative-always-on-sql-server-express-standard-editions/>).
 

@@ -44,7 +44,7 @@ Linux dispose d’options natives de haute disponibilité. Elles sont le bon cho
 Solution | Basculement automatique | Infrastructure minimale | Remarques  
 ---|---|---|---  
 Pacemaker + Corosync + DRBD | Oui | 2 serveurs (périphérique de quorum recommandé) | Plusieurs outils à configurer ; fencing obligatoire  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : les services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 DRBD est une marque déposée de LINBIT.
 

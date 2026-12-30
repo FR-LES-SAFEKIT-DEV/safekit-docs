@@ -48,7 +48,7 @@ Solution | Basculement automatique | Infrastructure minimale | Remarques
 ---|---|---|---  
 PostgreSQL streaming replication | Non : manuel ou avec un outil externe | 2 serveurs | Base de données uniquement  
 Patroni | Oui | 2 serveurs de base de données + cluster etcd à 3 nœuds | Base de données uniquement ; plusieurs composants (Patroni, etcd, proxy)  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 {{%  insert-safekit-hub-fr  %}}
 

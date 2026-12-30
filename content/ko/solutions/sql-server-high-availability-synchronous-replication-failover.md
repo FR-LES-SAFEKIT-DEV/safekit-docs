@@ -48,7 +48,7 @@ SQL Server에는 기본 고가용성 옵션이 있습니다. 읽기 가능한 �
 ---|---|---|---  
 SQL Server Always On availability groups | 예 | 서버 2대 + 쿼럼 감시 | Enterprise Edition(Standard Edition의 기본 가용성 그룹: 그룹당 데이터베이스 1개)  
 SQL Server Always On failover cluster instances | 예 | 서버 2대 + 쿼럼 감시 | 공유 스토리지  
-SafeKit | 예 | 서버 2대 | 전체 애플리케이션: 데이터베이스, 구성 및 로그. 모든 에디션  
+SafeKit | 예 | 서버 2대 | 전체 애플리케이션 페일오버: 데이터베이스, 기타 애플리케이션 서비스 및 해당 데이터 폴더. 모든 에디션  
 
 자세히 알아보기: [SQL Server Express 및 Standard용 Always On의 대안인 SafeKit](</ko/best-practises/alternative-always-on-sql-server-express-standard-editions/>).
 

@@ -48,7 +48,7 @@ Solución | Conmutación automática | Infraestructura mínima | Observaciones
 ---|---|---|---  
 MySQL replication | No: manual o con una herramienta externa | 2 servidores | Solo la base de datos  
 MySQL InnoDB Cluster | Sí | 3 servidores | Solo la base de datos  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: la base de datos, otros servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 Oracle y MySQL son marcas registradas de Oracle y/o sus filiales.
 

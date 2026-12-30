@@ -48,7 +48,7 @@ Solução | Failover automático | Infraestrutura mínima | Observações
 ---|---|---|---  
 MySQL replication | Não: manual ou com uma ferramenta externa | 2 servidores | Apenas a base de dados  
 MySQL InnoDB Cluster | Sim | 3 servidores | Apenas a base de dados  
-SafeKit | Sim | 2 servidores | Toda a aplicação: base de dados, configuração e logs; todas as edições  
+SafeKit | Sim | 2 servidores | Faz o failover de toda a aplicação: a base de dados, outros serviços da aplicação e as respetivas pastas de dados; todas as edições  
 
 Oracle e MySQL são marcas registadas da Oracle e/ou das suas afiliadas.
 

@@ -49,7 +49,7 @@ Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen
 Oracle Data Guard | Ja, met een observer (Fast-Start Failover) | 2 servers + observer | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | Ja | 2 servers + gedeelde opslag | Gedeelde opslag; optie van Enterprise Edition  
 Oracle Standard Edition High Availability | Ja | 2 servers + gedeelde opslag | Gedeelde opslag (Oracle ASM); Standard Edition 2  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 Oracle en MySQL zijn geregistreerde handelsmerken van Oracle en/of haar dochterondernemingen.
 

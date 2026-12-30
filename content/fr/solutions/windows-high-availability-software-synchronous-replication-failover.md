@@ -44,7 +44,7 @@ Windows dispose d’options natives de haute disponibilité. Elles sont le bon c
 Solution | Basculement automatique | Infrastructure minimale | Remarques  
 ---|---|---|---  
 Windows Server Failover Clustering | Oui | 2 serveurs + témoin de quorum | Stockage partagé ou répliqué ; Active Directory ou groupe de travail  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : les services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 Microsoft et Windows Server sont des marques du groupe Microsoft.
 

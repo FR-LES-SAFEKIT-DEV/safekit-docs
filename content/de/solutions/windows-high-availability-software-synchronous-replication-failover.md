@@ -44,7 +44,7 @@ Windows bietet native Optionen für Hochverfügbarkeit. Sie sind in manchen Fäl
 Lösung | Automatisches Failover | Minimale Infrastruktur | Hinweise  
 ---|---|---|---  
 Windows Server Failover Clustering | Ja | 2 Server + Quorumzeuge | Gemeinsamer oder replizierter Speicher; Active Directory oder Arbeitsgruppe  
-SafeKit | Ja | 2 Server | Gesamte Anwendung: Datenbank, Konfiguration und Logs; alle Editionen  
+SafeKit | Ja | 2 Server | Schaltet die gesamte Anwendung um: die Anwendungsdienste und ihre Datenverzeichnisse; alle Editionen  
 
 Microsoft und Windows Server sind Marken der Microsoft-Unternehmensgruppe.
 

@@ -49,7 +49,7 @@ Oracle 提供原生高可用性选项。在某些情况下，它们是正确的�
 Oracle Data Guard | 是，需要观察器（Fast-Start Failover） | 2 台服务器 + 观察器 | Enterprise Edition  
 Oracle Real Application Clusters (RAC) | 是 | 2 台服务器 + 共享存储 | 共享存储；Enterprise Edition 选件  
 Oracle Standard Edition High Availability | 是 | 2 台服务器 + 共享存储 | 共享存储（Oracle ASM）；Standard Edition 2  
-SafeKit | 是 | 2 台服务器 | 整个应用程序：数据库、配置和日志；所有版本  
+SafeKit | 是 | 2 台服务器 | 对整个应用程序进行故障转移：数据库、其他应用程序服务及其数据文件夹；所有版本  
 
 Oracle 和 MySQL 是 Oracle 和/或其关联公司的注册商标。
 

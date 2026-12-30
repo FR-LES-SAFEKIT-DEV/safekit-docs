@@ -46,7 +46,7 @@ Solution | Automatic failover | Minimum infrastructure | Notes
 ---|---|---|---  
 PostgreSQL streaming replication | No: manual or with an external tool | 2 servers | Database only  
 Patroni | Yes | 2 database servers + 3-node etcd cluster | Database only; several components (Patroni, etcd, proxy)  
-SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
+SafeKit | Yes | 2 servers | Fails over the whole application: the database, other application services and their data folders; all editions  
 
 {{%  insert-safekit-hub-en  %}}
 

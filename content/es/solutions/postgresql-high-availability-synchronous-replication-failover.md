@@ -48,7 +48,7 @@ Solución | Conmutación automática | Infraestructura mínima | Observaciones
 ---|---|---|---  
 PostgreSQL streaming replication | No: manual o con una herramienta externa | 2 servidores | Solo la base de datos  
 Patroni | Sí | 2 servidores de base de datos + clúster etcd de 3 nodos | Solo la base de datos; varios componentes (Patroni, etcd, proxy)  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: la base de datos, otros servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 {{%  insert-safekit-hub-es  %}}
 

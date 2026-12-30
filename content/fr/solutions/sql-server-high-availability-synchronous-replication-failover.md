@@ -48,7 +48,7 @@ Solution | Basculement automatique | Infrastructure minimale | Remarques
 ---|---|---|---  
 SQL Server Always On availability groups | Oui | 2 serveurs + témoin de quorum | Enterprise Edition (groupes de disponibilité de base en Standard Edition : une base par groupe)  
 SQL Server Always On failover cluster instances | Oui | 2 serveurs + témoin de quorum | Stockage partagé  
-SafeKit | Oui | 2 serveurs | Toute l’application : base de données, configuration et logs ; toutes les éditions  
+SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données, les autres services applicatifs et leurs répertoires de données ; toutes les éditions  
 
 En savoir plus : [SafeKit, une alternative à Always On pour SQL Server Express et Standard](</fr/best-practises/alternative-always-on-sql-server-express-standard-editions/>).
 

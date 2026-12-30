@@ -47,7 +47,7 @@ Firebird ofrece opciones nativas de alta disponibilidad. Son la opción adecuada
 Solución | Conmutación automática | Infraestructura mínima | Observaciones  
 ---|---|---|---  
 Firebird replication | No: manual o con una herramienta externa | 2 servidores | Solo la base de datos; síncrona o asíncrona (Firebird 4 y posteriores)  
-SafeKit | Sí | 2 servidores | Toda la aplicación: base de datos, configuración y logs; todas las ediciones  
+SafeKit | Sí | 2 servidores | Conmuta toda la aplicación: la base de datos, otros servicios de la aplicación y sus carpetas de datos; todas las ediciones  
 
 {{%  insert-safekit-hub-es  %}}
 

@@ -44,7 +44,7 @@ Windows offre opzioni native di alta disponibilità. Sono la scelta giusta in al
 Soluzione | Failover automatico | Infrastruttura minima | Note  
 ---|---|---|---  
 Windows Server Failover Clustering | Sì | 2 server + witness di quorum | Storage condiviso o replicato; Active Directory o gruppo di lavoro  
-SafeKit | Sì | 2 server | Intera applicazione: database, configurazione e log; tutte le edizioni  
+SafeKit | Sì | 2 server | Esegue il failover dell’intera applicazione: i servizi applicativi e le relative cartelle di dati; tutte le edizioni  
 
 Microsoft e Windows Server sono marchi del gruppo di società Microsoft.
 

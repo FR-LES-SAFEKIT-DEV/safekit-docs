@@ -48,7 +48,7 @@ Solução | Failover automático | Infraestrutura mínima | Observações
 ---|---|---|---  
 PostgreSQL streaming replication | Não: manual ou com uma ferramenta externa | 2 servidores | Somente o banco de dados  
 Patroni | Sim | 2 servidores de banco de dados + cluster etcd de 3 nós | Somente o banco de dados; vários componentes (Patroni, etcd, proxy)  
-SafeKit | Sim | 2 servidores | Toda a aplicação: banco de dados, configuração e logs; todas as edições  
+SafeKit | Sim | 2 servidores | Faz o failover de toda a aplicação: o banco de dados, outros serviços da aplicação e suas pastas de dados; todas as edições  
 
 {{%  insert-safekit-hub-pt-br  %}}
 

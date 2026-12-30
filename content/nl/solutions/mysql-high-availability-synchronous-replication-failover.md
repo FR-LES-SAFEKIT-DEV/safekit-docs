@@ -48,7 +48,7 @@ Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen
 ---|---|---|---  
 MySQL replication | Nee: handmatig of met een externe tool | 2 servers | Alleen de database  
 MySQL InnoDB Cluster | Ja | 3 servers | Alleen de database  
-SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere applicatieservices en hun gegevensmappen; alle edities  
 
 Oracle en MySQL zijn geregistreerde handelsmerken van Oracle en/of haar dochterondernemingen.
 

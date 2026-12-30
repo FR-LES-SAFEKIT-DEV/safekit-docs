@@ -48,7 +48,7 @@ schemaApplications: ["Microsoft SQL Server"]
 ---|---|---|---  
 SQL Server Always On availability groups | نعم | خادمان + شاهد النصاب | Enterprise Edition (مجموعات توافر أساسية في Standard Edition: قاعدة بيانات واحدة لكل مجموعة)  
 SQL Server Always On failover cluster instances | نعم | خادمان + شاهد النصاب | تخزين مشترك  
-SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+SafeKit | نعم | خادمان | ينقل التطبيق بالكامل عند الفشل: قاعدة البيانات وخدمات التطبيق الأخرى ومجلدات بياناتها؛ جميع الإصدارات  
 
 لمعرفة المزيد: [SafeKit، بديل لـ Always On لإصداري SQL Server Express وStandard](</ar/best-practises/alternative-always-on-sql-server-express-standard-editions/>).
 
