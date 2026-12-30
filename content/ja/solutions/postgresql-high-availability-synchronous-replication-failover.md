@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/solutions/postgresql-high-availability
 description: "SafeKit による PostgreSQL の高可用性：Windows または Linux で同期レプリケーションと自動フェイルオーバーの 2 ノードクラスター。SAN 不要。"
 category: "solutions"
 lang: "ja"
-topics: "SafeKit 高可用性：主なメリット, PostgreSQL 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで PostgreSQL 向けの高可用性クラスターをどのように実装しますか？"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit 高可用性：主なメリット, PostgreSQL 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで PostgreSQL 向けの高可用性クラスターをどのように実装しますか？, PostgreSQL のネイティブ高可用性と SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-postgresql-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "PostgreSQL", "maker": "PostgreSQL Global Development Group"}, {"name": "Patroni", "maker": "Zalando"}]
 schemaApplications: ["PostgreSQL"]
 ---
 
@@ -38,6 +39,16 @@ SafeKit は、同期レプリケーションと自動フェイルオーバーを
 </div>
 
 {{%  insert-safekit-solution-mirror-2-ja app="PostgreSQL" guide="/ja/quick-install/safekit-quick-installation-guide-with-postgresql/" img="/images/ja/safekit-postgresql-1024.svg"  %}}
+
+## PostgreSQL のネイティブ高可用性と SafeKit {#native-postgresql-high-availability-vs-safekit}
+
+PostgreSQL にはネイティブの高可用性オプションがあります。読み取り可能なレプリカ、3 台以上のノード、非常に短いデータベースのフェイルオーバーが必要な場合など、状況によってはそれが適切な選択です。データベースまたはアプリケーションをそのファイルとともに保護する 2 ノードの単一ソリューションを、エディションを問わず、共有ストレージなしで使いたい場合は、**SafeKit** の方がシンプルです。
+
+ソリューション | 自動フェイルオーバー | 最小構成 | 備考  
+---|---|---|---  
+PostgreSQL streaming replication | なし：手動または外部ツールが必要 | サーバー 2 台 | データベースのみ  
+Patroni | あり | データベースサーバー 2 台 + 3 ノードの etcd クラスター | データベースのみ。複数のコンポーネント（Patroni、etcd、プロキシ）  
+SafeKit | あり | サーバー 2 台 | アプリケーション全体：データベース、構成、ログ。全エディション対応  
 
 {{%  insert-safekit-hub-ja  %}}
 

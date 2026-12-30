@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/it/solutions/firebird-high-availability-s
 description: "Alta disponibilità Firebird con SafeKit: cluster a due nodi con replica sincrona e failover automatico su Windows o Linux, senza SAN."
 category: "solutions"
 lang: "it"
-topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per Firebird?, Limitazioni SafeKit High Availability, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Firebird senza SAN?"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per Firebird?, Limitazioni SafeKit High Availability, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per Firebird senza SAN?, Alta disponibilità nativa di Firebird e SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-firebird-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Firebird", "maker": "Firebird Project"}]
 schemaApplications: ["Firebird"]
 ---
 
@@ -38,6 +39,15 @@ Se un server si guasta, SafeKit trasferisce l’indirizzo IP virtuale e riavvia 
 </div>
 
 {{%  insert-safekit-solution-mirror-2-it app="Firebird" guide="/it/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/it/safekit-firebird-1024.svg"  %}}
+
+## Alta disponibilità nativa di Firebird e SafeKit {#native-firebird-high-availability-vs-safekit}
+
+Firebird offre opzioni native di alta disponibilità. Sono la scelta giusta in alcuni casi, ad esempio per avere repliche leggibili, più di due nodi o un failover molto rapido del database. **SafeKit** è più semplice quando si vuole un’unica soluzione a 2 nodi che protegga il database o l’applicazione insieme ai suoi file, con qualsiasi edizione e senza storage condiviso.
+
+Soluzione | Failover automatico | Infrastruttura minima | Note  
+---|---|---|---  
+Firebird replication | No: manuale o con uno strumento esterno | 2 server | Solo il database; sincrona o asincrona (Firebird 4 e successivi)  
+SafeKit | Sì | 2 server | Intera applicazione: database, configurazione e log; tutte le edizioni  
 
 {{%  insert-safekit-hub-it  %}}
 

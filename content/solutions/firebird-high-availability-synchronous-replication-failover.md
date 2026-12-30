@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/solutions/firebird-high-availability-sync
 description: "Firebird high availability with SafeKit: two-node cluster with synchronous replication and automatic failover on Windows or Linux, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Firebird?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Firebird without a SAN?"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Firebird?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Firebird without a SAN?, Native high availability for Firebird vs. SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-firebird-high-availability-vs-safekit"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
 image_alt: "Database high availability with SafeKit: two database servers with synchronous replication and automatic failover, applications connected below"
@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Firebird", "maker": "Firebird Project"}]
 schemaApplications: ["Firebird"]
 ---
 
@@ -36,6 +37,15 @@ If a server fails, SafeKit transfers the virtual IP address and restarts Firebir
 </div>
 
 {{%  insert-safekit-solution-mirror-2-en app="Firebird" guide="/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/en/safekit-firebird-1024.svg"  %}}
+
+## Native high availability for Firebird vs. SafeKit {#native-firebird-high-availability-vs-safekit}
+
+Firebird has native high availability options. They are the right choice in some cases, for example to get readable replicas, more than two nodes or a very short database failover. **SafeKit** is a simpler fit when you want a single 2-node solution that protects the database or the application together with its files, with any edition and no shared storage.
+
+Solution | Automatic failover | Minimum infrastructure | Notes  
+---|---|---|---  
+Firebird replication | No: manual or with an external tool | 2 servers | Database only; synchronous or asynchronous (Firebird 4 and later)  
+SafeKit | Yes | 2 servers | Whole application: database, configuration and logs; all editions  
 
 {{%  insert-safekit-hub-en  %}}
 

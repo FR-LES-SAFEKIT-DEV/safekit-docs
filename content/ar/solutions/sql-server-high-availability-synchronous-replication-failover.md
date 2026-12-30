@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/sql-server-high-availability
 description: "التوفر العالي لـ SQL Server مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي، لجميع الإصدارات، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Microsoft SQL Server؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Microsoft SQL Server بدون SAN؟"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Microsoft SQL Server؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Microsoft SQL Server بدون SAN؟, التوافر العالي الأصلي لـ SQL Server وSafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-sqlserver-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "SQL Server Always On availability groups", "maker": "Microsoft"}, {"name": "SQL Server Always On failover cluster instances", "maker": "Microsoft"}]
 schemaApplications: ["Microsoft SQL Server"]
 ---
 
@@ -38,6 +39,20 @@ schemaApplications: ["Microsoft SQL Server"]
 </div>
 
 {{%  insert-safekit-solution-mirror-2-ar app="Microsoft SQL Server" guide="/ar/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/" img="/images/ar/safekit-sql-server-6-1024.svg"  %}}
+
+## التوافر العالي الأصلي لـ SQL Server وSafeKit {#native-sqlserver-high-availability-vs-safekit}
+
+يوفر SQL Server خيارات أصلية للتوافر العالي. وهي الخيار الصحيح في بعض الحالات، مثل الحاجة إلى نسخ متماثلة قابلة للقراءة أو أكثر من عقدتين أو تجاوز فشل سريع جدًا لقاعدة البيانات. أما **SafeKit** فهو أبسط عندما تريد حلًا واحدًا بعقدتين يحمي قاعدة البيانات أو التطبيق مع ملفاته، مع أي إصدار ودون تخزين مشترك.
+
+الحل | تجاوز الفشل التلقائي | الحد الأدنى من البنية التحتية | ملاحظات  
+---|---|---|---  
+SQL Server Always On availability groups | نعم | خادمان + شاهد النصاب | Enterprise Edition (مجموعات توافر أساسية في Standard Edition: قاعدة بيانات واحدة لكل مجموعة)  
+SQL Server Always On failover cluster instances | نعم | خادمان + شاهد النصاب | تخزين مشترك  
+SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+
+لمعرفة المزيد: [SafeKit، بديل لـ Always On لإصداري SQL Server Express وStandard](</ar/best-practises/alternative-always-on-sql-server-express-standard-editions/>).
+
+Microsoft وSQL Server علامتان تجاريتان لمجموعة شركات Microsoft.
 
 {{%  insert-safekit-hub-ar  %}}
 

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/windows-high-availability-so
 description: "التوفر العالي على Windows مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي لتطبيقك، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Windows؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Windows بدون SAN؟"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Windows؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Windows بدون SAN؟, التوافر العالي الأصلي لـ Windows وSafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-windows-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-windows.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-windows.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}]
 ---
 
 # التوافر العالي لـ Windows دون فقدان البيانات {#windows-high-availability-with-zero-data-loss}
@@ -35,6 +36,17 @@ schemaType: "TechArticle"
 
 
 {{%  insert-safekit-solution-mirror-2-ar app="Windows" guide="/ar/quick-install/safekit-quick-installation-guide-for-a-new-windows-application-with-real-time-replication-and-failover/" img="/images/ar/safekit-windows-app-1024.svg"  %}}
+
+## التوافر العالي الأصلي لـ Windows وSafeKit {#native-windows-high-availability-vs-safekit}
+
+يوفر Windows خيارات أصلية للتوافر العالي. وهي الخيار الصحيح في بعض الحالات، مثل الحاجة إلى نسخ متماثلة قابلة للقراءة أو أكثر من عقدتين أو تجاوز فشل سريع جدًا لقاعدة البيانات. أما **SafeKit** فهو أبسط عندما تريد حلًا واحدًا بعقدتين يحمي قاعدة البيانات أو التطبيق مع ملفاته، مع أي إصدار ودون تخزين مشترك.
+
+الحل | تجاوز الفشل التلقائي | الحد الأدنى من البنية التحتية | ملاحظات  
+---|---|---|---  
+Windows Server Failover Clustering | نعم | خادمان + شاهد النصاب | تخزين مشترك أو منسوخ؛ Active Directory أو مجموعة عمل  
+SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
+
+Microsoft وWindows Server علامتان تجاريتان لمجموعة شركات Microsoft.
 
 {{%  insert-safekit-hub-ar  %}}
 

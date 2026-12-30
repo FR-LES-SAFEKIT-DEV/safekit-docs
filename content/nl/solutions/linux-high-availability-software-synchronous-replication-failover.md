@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/nl/solutions/linux-high-availability-soft
 description: "Hoge beschikbaarheid voor Linux met SafeKit: cluster met twee nodes, synchrone replicatie en automatische failover van uw applicatie, zonder SAN."
 category: "solutions"
 lang: "nl"
-topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor Linux?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Linux zonder SAN?"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor Linux?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Linux zonder SAN?, Native hoge beschikbaarheid voor Linux en SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-linux-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-linux.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 ---
 
 # Linux: hoge beschikbaarheid zonder dataverlies {#linux-high-availability-with-zero-data-loss}
@@ -35,6 +36,17 @@ Hoge beschikbaarheid voor Linux met SafeKit: cluster met twee nodes, synchrone r
 
 
 {{%  insert-safekit-solution-mirror-2-nl app="Linux" guide="/nl/quick-install/safekit-quick-installation-guide-for-a-new-linux-application-with-real-time-replication-and-failover/" img="/images/nl/safekit-linux-app-1024.svg"  %}}
+
+## Native hoge beschikbaarheid voor Linux en SafeKit {#native-linux-high-availability-vs-safekit}
+
+Linux biedt native opties voor hoge beschikbaarheid. Ze zijn in sommige gevallen de juiste keuze, bijvoorbeeld voor leesbare replica's, meer dan twee nodes of een zeer korte databasefailover. **SafeKit** is eenvoudiger als u één oplossing met 2 nodes wilt die de database of de applicatie samen met haar bestanden beschermt, met elke editie en zonder gedeelde opslag.
+
+Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen  
+---|---|---|---  
+Pacemaker + Corosync + DRBD | Ja | 2 servers (quorumapparaat aanbevolen) | Meerdere tools te configureren; fencing vereist  
+SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
+
+DRBD is een geregistreerd handelsmerk van LINBIT.
 
 {{%  insert-safekit-hub-nl  %}}
 

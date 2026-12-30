@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/firebird-high-availabil
 description: "使用 SafeKit 实现 Firebird 高可用性：双节点集群，同步复制和自动故障转移，支持 Windows 或 Linux，无需 SAN。"
 category: "solutions"
 lang: "zh-hans"
-topics: "SafeKit 高可用性：主要优势, 适用于 Firebird 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Firebird 实现高可用性集群？"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit 高可用性：主要优势, 适用于 Firebird 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与其他集群解决方案, 视频指南：配置 SafeKit mirror 集群, SafeKit 如何在没有 SAN 的情况下为 Firebird 实现高可用性集群？, Firebird 原生高可用性与 SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-firebird-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Firebird", "maker": "Firebird Project"}]
 schemaApplications: ["Firebird"]
 ---
 
@@ -38,6 +39,15 @@ SafeKit 使用两台服务器组成的 Mirror 集群，通过同步复制和自�
 </div>
 
 {{%  insert-safekit-solution-mirror-2-zh-hans app="Firebird" guide="/zh-hans/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/zh-hans/safekit-firebird-1024.svg"  %}}
+
+## Firebird 原生高可用性与 SafeKit {#native-firebird-high-availability-vs-safekit}
+
+Firebird 提供原生高可用性选项。在某些情况下，它们是正确的选择，例如需要可读副本、两个以上节点或极短的数据库故障转移时间。如果您希望使用单一的双节点解决方案，同时保护数据库或应用程序及其文件，适用于任何版本且无需共享存储，**SafeKit** 更为简单。
+
+解决方案 | 自动故障转移 | 最低基础架构 | 说明  
+---|---|---|---  
+Firebird replication | 否：手动或借助外部工具 | 2 台服务器 | 仅数据库；同步或异步（Firebird 4 及更高版本）  
+SafeKit | 是 | 2 台服务器 | 整个应用程序：数据库、配置和日志；所有版本  
 
 {{%  insert-safekit-hub-zh-hans  %}}
 

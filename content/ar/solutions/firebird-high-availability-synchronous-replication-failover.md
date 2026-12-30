@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/firebird-high-availability-s
 description: "التوفر العالي لـ Firebird مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي على Windows أو Linux، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Firebird؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Firebird بدون SAN؟"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Firebird؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Firebird بدون SAN؟, التوافر العالي الأصلي لـ Firebird وSafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-firebird-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Firebird", "maker": "Firebird Project"}]
 schemaApplications: ["Firebird"]
 ---
 
@@ -38,6 +39,15 @@ schemaApplications: ["Firebird"]
 </div>
 
 {{%  insert-safekit-solution-mirror-2-ar app="Firebird" guide="/ar/quick-install/safekit-quick-installation-guide-with-firebird/" img="/images/ar/safekit-firebird-1024.svg"  %}}
+
+## التوافر العالي الأصلي لـ Firebird وSafeKit {#native-firebird-high-availability-vs-safekit}
+
+يوفر Firebird خيارات أصلية للتوافر العالي. وهي الخيار الصحيح في بعض الحالات، مثل الحاجة إلى نسخ متماثلة قابلة للقراءة أو أكثر من عقدتين أو تجاوز فشل سريع جدًا لقاعدة البيانات. أما **SafeKit** فهو أبسط عندما تريد حلًا واحدًا بعقدتين يحمي قاعدة البيانات أو التطبيق مع ملفاته، مع أي إصدار ودون تخزين مشترك.
+
+الحل | تجاوز الفشل التلقائي | الحد الأدنى من البنية التحتية | ملاحظات  
+---|---|---|---  
+Firebird replication | لا: يدوي أو بأداة خارجية | خادمان | قاعدة البيانات فقط؛ متزامن أو غير متزامن (Firebird 4 والإصدارات الأحدث)  
+SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
 
 {{%  insert-safekit-hub-ar  %}}
 

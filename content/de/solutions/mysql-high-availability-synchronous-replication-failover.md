@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/de/solutions/mysql-high-availability-sync
 description: "Hochverfügbarkeit für MySQL mit SafeKit: Cluster mit zwei Knoten, synchroner Replikation und automatischem Failover unter Windows oder Linux, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für MySQL?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für MySQL ohne SAN?"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für MySQL?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für MySQL ohne SAN?, Native Hochverfügbarkeit für MySQL und SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-mysql-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "MySQL InnoDB Cluster", "maker": "Oracle"}]
 schemaApplications: ["MySQL"]
 ---
 
@@ -38,6 +39,18 @@ Fällt ein Server aus, überträgt SafeKit die virtuelle IP-Adresse und startet 
 </div>
 
 {{%  insert-safekit-solution-mirror-2-de app="MySQL" guide="/de/quick-install/safekit-quick-installation-guide-with-mysql/" img="/images/de/safekit-mysql-1024.svg"  %}}
+
+## Native Hochverfügbarkeit für MySQL und SafeKit {#native-mysql-high-availability-vs-safekit}
+
+MySQL bietet native Optionen für Hochverfügbarkeit. Sie sind in manchen Fällen die richtige Wahl, zum Beispiel für lesbare Replikate, mehr als zwei Knoten oder ein sehr kurzes Datenbank-Failover. **SafeKit** ist einfacher, wenn Sie eine einzige 2-Knoten-Lösung möchten, die die Datenbank oder die Anwendung zusammen mit ihren Dateien schützt, mit jeder Edition und ohne gemeinsamen Speicher.
+
+Lösung | Automatisches Failover | Minimale Infrastruktur | Hinweise  
+---|---|---|---  
+MySQL replication | Nein: manuell oder mit einem externen Tool | 2 Server | Nur die Datenbank  
+MySQL InnoDB Cluster | Ja | 3 Server | Nur die Datenbank  
+SafeKit | Ja | 2 Server | Gesamte Anwendung: Datenbank, Konfiguration und Logs; alle Editionen  
+
+Oracle und MySQL sind eingetragene Marken von Oracle und/oder seinen verbundenen Unternehmen.
 
 {{%  insert-safekit-hub-de  %}}
 

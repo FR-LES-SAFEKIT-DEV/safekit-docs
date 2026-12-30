@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/mariadb-simplest-high-availa
 description: "التوفر العالي لـ MariaDB مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي على Windows أو Linux، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ MariaDB؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ MariaDB بدون SAN؟"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ MariaDB؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ MariaDB بدون SAN؟, التوافر العالي الأصلي لـ MariaDB وSafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-mariadb-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "MariaDB Galera Cluster", "maker": "MariaDB"}, {"name": "MariaDB MaxScale", "maker": "MariaDB"}]
 schemaApplications: ["MariaDB"]
 ---
 
@@ -38,6 +39,16 @@ schemaApplications: ["MariaDB"]
 </div>
 
 {{%  insert-safekit-solution-mirror-2-ar app="MariaDB" guide="/ar/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/ar/safekit-mariadb-1024.svg"  %}}
+
+## التوافر العالي الأصلي لـ MariaDB وSafeKit {#native-mariadb-high-availability-vs-safekit}
+
+يوفر MariaDB خيارات أصلية للتوافر العالي. وهي الخيار الصحيح في بعض الحالات، مثل الحاجة إلى نسخ متماثلة قابلة للقراءة أو أكثر من عقدتين أو تجاوز فشل سريع جدًا لقاعدة البيانات. أما **SafeKit** فهو أبسط عندما تريد حلًا واحدًا بعقدتين يحمي قاعدة البيانات أو التطبيق مع ملفاته، مع أي إصدار ودون تخزين مشترك.
+
+الحل | تجاوز الفشل التلقائي | الحد الأدنى من البنية التحتية | ملاحظات  
+---|---|---|---  
+MariaDB replication + MaxScale | نعم، مع MariaDB MaxScale | خادمان + MaxScale | قاعدة البيانات فقط  
+MariaDB Galera Cluster | نعم | 3 خوادم | قاعدة البيانات فقط؛ متعدد الأساسي  
+SafeKit | نعم | خادمان | التطبيق بالكامل: قاعدة البيانات والتكوين والسجلات؛ جميع الإصدارات  
 
 {{%  insert-safekit-hub-ar  %}}
 

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/nl/solutions/mariadb-simplest-high-availa
 description: "Hoge beschikbaarheid voor MariaDB met SafeKit: cluster met twee nodes, synchrone replicatie en automatische failover op Windows of Linux, zonder SAN."
 category: "solutions"
 lang: "nl"
-topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor MariaDB?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor MariaDB zonder SAN?"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
+topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor MariaDB?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor MariaDB zonder SAN?, Native hoge beschikbaarheid voor MariaDB en SafeKit"
+hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-mariadb-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "MariaDB Galera Cluster", "maker": "MariaDB"}, {"name": "MariaDB MaxScale", "maker": "MariaDB"}]
 schemaApplications: ["MariaDB"]
 ---
 
@@ -38,6 +39,16 @@ Als een server uitvalt, verplaatst SafeKit het virtuele IP-adres en start MariaD
 </div>
 
 {{%  insert-safekit-solution-mirror-2-nl app="MariaDB" guide="/nl/quick-install/safekit-quick-installation-guide-with-mariadb/" img="/images/nl/safekit-mariadb-1024.svg"  %}}
+
+## Native hoge beschikbaarheid voor MariaDB en SafeKit {#native-mariadb-high-availability-vs-safekit}
+
+MariaDB biedt native opties voor hoge beschikbaarheid. Ze zijn in sommige gevallen de juiste keuze, bijvoorbeeld voor leesbare replica's, meer dan twee nodes of een zeer korte databasefailover. **SafeKit** is eenvoudiger als u één oplossing met 2 nodes wilt die de database of de applicatie samen met haar bestanden beschermt, met elke editie en zonder gedeelde opslag.
+
+Oplossing | Automatische failover | Minimale infrastructuur | Opmerkingen  
+---|---|---|---  
+MariaDB replication + MaxScale | Ja, met MariaDB MaxScale | 2 servers + MaxScale | Alleen de database  
+MariaDB Galera Cluster | Ja | 3 servers | Alleen de database; multi-primary  
+SafeKit | Ja | 2 servers | Hele applicatie: database, configuratie en logs; alle edities  
 
 {{%  insert-safekit-hub-nl  %}}
 
