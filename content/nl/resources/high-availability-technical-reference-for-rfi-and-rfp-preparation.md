@@ -227,16 +227,16 @@ Documentatie | Gebruikershandleiding, releaseopmerkingen, kennisbank en snelle i
 
 Criterium | SafeKit | Microsoft Failover Cluster (WSFC) | VMware HA | Open source [1]  
 ---|---|---|---|---  
-Gedeelde opslag (SAN/vSAN) vereist | Nee | Ja | Ja | Nee  
+Gedeelde opslag (SAN/vSAN) vereist | Nee | Ja voor de meeste workloads (of Storage Spaces Direct, Datacenter-editie) | Ja | Nee  
 Windows-ondersteuning | Ja | Ja | Ja | Nee  
 Linux ondersteuning | Ja | Nee | Ja | Ja  
 Implementatie op externe locaties | Uitstekend | Complex | Complex | Complex  
 OEM | Ja | Nee | Nee | Nee  
-Kosten | Perpetuele licentie per node | Windows Server en SAN | vSphere Enterprise en SAN | Geavanceerde integratiediensten  
-Complexiteit van de installatie | Laag: één product om te installeren en te configureren | Hoog: Active Directory-, SAN en witness-configuratie | Hoog: vCenter- en gedeelde opslagconfiguratie | Hoog: verschillende afzonderlijke producten om te configureren  
-Administratie | Eén product dat wordt beheerd via een webconsole | Hoog: vereist Active Directory- en SAN expertise | Hoog: afhankelijk van vCenter | Hoog: verschillende afzonderlijke producten om te onderhouden  
+Kosten | Perpetuele licentie per node | Windows Server en SAN | vSphere-abonnement (per core) en gedeelde opslag | Geavanceerde integratiediensten  
+Complexiteit van de installatie | Laag: één product om te installeren en te configureren | Hoog: domein- of werkgroepinstallatie, configuratie van gedeelde opslag en witness | Hoog: vCenter- en gedeelde opslagconfiguratie | Hoog: verschillende afzonderlijke producten om te configureren  
+Administratie | Eén product dat wordt beheerd via een webconsole | Hoog: vereist expertise in clustering en opslag | Hoog: afhankelijk van vCenter | Hoog: verschillende afzonderlijke producten om te onderhouden  
   
-**[1]** Op Linux zijn zes afzonderlijke open-sourceprojecten nodig om dezelfde reeks functies te bieden: Corosync, Pacemaker, DRBD, Keepalived, STONITH en HAProxy. SafeKit biedt deze functies in één product voor zowel Windows als Linux.
+**[1]** Op Linux zijn zes afzonderlijke open-sourceprojecten nodig om dezelfde reeks functies te bieden: Corosync, Pacemaker, DRBD, Keepalived, fence agents (STONITH) en HAProxy. SafeKit biedt deze functies in één product voor zowel Windows als Linux.
 
 ## Handige links {#quick-reference-links}
 

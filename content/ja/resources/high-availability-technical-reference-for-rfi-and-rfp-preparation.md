@@ -227,16 +227,16 @@ SCADA および産業用制御 | 工場、変電所、浄水場 | Windows また
 
 基準 | SafeKit | Microsoft フェールオーバークラスター（WSFC） | VMware HA | オープンソース [1]  
 ---|---|---|---|---  
-共有ストレージ（SAN/vSAN）が必要です | いいえ | はい | はい | いいえ  
+共有ストレージ（SAN/vSAN）が必要です | いいえ | ほとんどのワークロードではい（または Storage Spaces Direct、Datacenter エディション） | はい | いいえ  
 Windows サポート | はい | はい | はい | いいえ  
 Linux サポート | はい | いいえ | はい | はい  
 リモートサイトへの展開 | 素晴らしい | 複雑 | 複雑 | 複雑  
 OEM | はい | いいえ | いいえ | いいえ  
-費用 | ノードごとの永久ライセンス | Windows Server と SAN | vSphere Enterprise と SAN | 高度な統合サービス  
-セットアップの複雑さ | 低：インストールおよび設定する製品は 1 つ | 高：Active Directory、SAN、およびウィットネスの構成 | 高：vCenter および共有ストレージの構成 | 高：設定する製品が複数ある  
-管理 | ウェブコンソールで管理される 1 つの製品 | 高：Active Directory と SAN に関する専門知識が必要 | 高：vCenter に依存します | 高：維持管理すべき個別の製品が複数ある  
+費用 | ノードごとの永久ライセンス | Windows Server と SAN | vSphere サブスクリプション（コア単位）と共有ストレージ | 高度な統合サービス  
+セットアップの複雑さ | 低：インストールおよび設定する製品は 1 つ | 高：ドメインまたはワークグループ、共有ストレージ、およびウィットネスの構成 | 高：vCenter および共有ストレージの構成 | 高：設定する製品が複数ある  
+管理 | ウェブコンソールで管理される 1 つの製品 | 高：クラスタリングとストレージに関する専門知識が必要 | 高：vCenter に依存します | 高：維持管理すべき個別の製品が複数ある  
   
-**[1]** Linux では、同じ機能セットを提供するために、Corosync、Pacemaker、DRBD、Keepalived、STONITH、HAProxy の 6 つの個別のオープンソースプロジェクトが必要です。SafeKit は、Windows と Linux 両方でこれらの機能を 1 つの製品で提供します。
+**[1]** Linux では、同じ機能セットを提供するために、Corosync、Pacemaker、DRBD、Keepalived、フェンスエージェント（STONITH）、HAProxy の 6 つの個別のオープンソースプロジェクトが必要です。SafeKit は、Windows と Linux 両方でこれらの機能を 1 つの製品で提供します。
 
 ## 便利なリンク {#quick-reference-links}
 

@@ -227,16 +227,16 @@ AI 助理支持 | 请在 safekit.eviden.com 上使用[SafeKit AI 聊天](</zh-ha
 
 标准 | SafeKit | Microsoft 故障转移群集 (WSFC) | VMware HA | 开源[1]  
 ---|---|---|---|---  
-需要共享存储（SAN/vSAN） | 否 | 是的 | 是的 | 否  
+需要共享存储（SAN/vSAN） | 否 | 大多数工作负载为是（或 Storage Spaces Direct，Datacenter 版） | 是的 | 否  
 Windows 支持 | 是的 | 是的 | 是的 | 否  
 Linux 支持 | 是的 | 否 | 是的 | 是的  
 在远程站点部署 | 太棒了 | 复杂 | 复杂 | 复杂  
 OEM | 是的 | 否 | 否 | 否  
-费用 | 每个节点永久许可证 | Windows Server 和 SAN | vSphere Enterprise 和 SAN | 高级集成服务  
-设置复杂性 | 低：安装和配置一个产品 | 高：活动目录、SAN 和见证配置 | 高：vCenter 和共享存储配置 | 高：需要配置多个独立产品  
-管理 | 通过 Web 控制台管理的一款产品 | 高：需要 Active Directory 和 SAN 专业知识 | 高：取决于 vCenter | 高：需要维护多个独立产品  
+费用 | 每个节点永久许可证 | Windows Server 和 SAN | vSphere 订阅（按核心计费）和共享存储 | 高级集成服务  
+设置复杂性 | 低：安装和配置一个产品 | 高：域或工作组、共享存储和见证配置 | 高：vCenter 和共享存储配置 | 高：需要配置多个独立产品  
+管理 | 通过 Web 控制台管理的一款产品 | 高：需要集群和存储专业知识 | 高：取决于 vCenter | 高：需要维护多个独立产品  
   
-**[1]** 在 Linux 上，需要六个独立的开源项目才能提供相同的功能集：Corosync、Pacemaker、DRBD、Keepalived、STONITH HAProxy。SafeKit 在一个产品中为 Windows 和 Linux 提供这些功能。
+**[1]** 在 Linux 上，需要六个独立的开源项目才能提供相同的功能集：Corosync、Pacemaker、DRBD、Keepalived、fence agents（STONITH）和 HAProxy。SafeKit 在一个产品中为 Windows 和 Linux 提供这些功能。
 
 ## 实用链接 {#quick-reference-links}
 

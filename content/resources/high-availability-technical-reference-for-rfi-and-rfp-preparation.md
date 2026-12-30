@@ -226,16 +226,16 @@ Documentation | User guide, release notes, knowledge base, and quick installatio
 
 Criterion | SafeKit | Microsoft Failover Cluster (WSFC) | VMware HA | Open Source [1]  
 ---|---|---|---|---  
-Shared storage (SAN/vSAN) required | No | Yes | Yes | No  
+Shared storage (SAN/vSAN) required | No | Yes for most workloads (or Storage Spaces Direct, Datacenter edition) | Yes | No  
 Windows support | Yes | Yes | Yes | No  
 Linux support | Yes | No | Yes | Yes  
 Deployment at remote sites | Excellent | Complex | Complex | Complex  
 OEM | Yes | No | No | No  
-Cost | Perpetual license per node | Windows Server and SAN | vSphere Enterprise and SAN | Advanced integration services  
-Setup complexity | Low: one product to install and configure | High: Active Directory, SAN, and witness configuration | High: vCenter and shared storage configuration | High: several separate products to configure  
-Administration | One product managed through a web console | High: requires Active Directory and SAN expertise | High: depends on vCenter | High: several separate products to maintain  
+Cost | Perpetual license per node | Windows Server and SAN | vSphere subscription (per core) and shared storage | Advanced integration services  
+Setup complexity | Low: one product to install and configure | High: domain or workgroup setup, shared storage and witness configuration | High: vCenter and shared storage configuration | High: several separate products to configure  
+Administration | One product managed through a web console | High: requires clustering and storage expertise | High: depends on vCenter | High: several separate products to maintain  
   
-**[1]** On Linux, six separate open-source projects are needed to provide the same set of features: Corosync, Pacemaker, DRBD, Keepalived, STONITH, and HAProxy. SafeKit provides these features in one product for both Windows and Linux.
+**[1]** On Linux, six separate open-source projects are needed to provide the same set of features: Corosync, Pacemaker, DRBD, Keepalived, fence agents (STONITH), and HAProxy. SafeKit provides these features in one product for both Windows and Linux.
 
 ## Useful links {#quick-reference-links}
 

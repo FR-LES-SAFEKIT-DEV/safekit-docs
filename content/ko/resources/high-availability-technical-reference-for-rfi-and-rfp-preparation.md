@@ -227,16 +227,16 @@ SCADA 및 산업 제어 | 공장, 변전소, 정수장 | Windows 또는 Linux에
 
 기준 | SafeKit | Microsoft 장애 조치 클러스터(WSFC) | VMware HA | 오픈 소스 [1]  
 ---|---|---|---|---  
-공유 스토리지(SAN/vSAN) 필요 | 아니요 | 네 | 네 | 아니요  
+공유 스토리지(SAN/vSAN) 필요 | 아니요 | 대부분의 워크로드에서 네(또는 Storage Spaces Direct, Datacenter 에디션) | 네 | 아니요  
 Windows 지원 | 네 | 네 | 네 | 아니요  
 Linux 지원 | 네 | 아니요 | 네 | 네  
 원격 사이트 배포 | 훌륭합니다 | 복합 | 복합 | 복합  
 OEM | 네 | 아니요 | 아니요 | 아니요  
-비용 | 노드당 영구 라이선스 | Windows Server 및 SAN | vSphere Enterprise 및 SAN | 고급 통합 서비스  
-설정 복잡성 | 낮음: 설치 및 구성할 제품 1개 | 높음: Active Directory, SAN 및 증인 구성 | 높음: vCenter 및 공유 스토리지 구성 | 높음: 구성할 여러 개의 개별 제품  
-관리 | 웹 콘솔을 통해 관리되는 단일 제품 | 상급: Active Directory 및 SAN 전문 지식 필요 | 높음: vCenter에 따라 달라짐 | 높음: 유지 관리해야 할 여러 개의 개별 제품  
+비용 | 노드당 영구 라이선스 | Windows Server 및 SAN | vSphere 구독(코어당) 및 공유 스토리지 | 고급 통합 서비스  
+설정 복잡성 | 낮음: 설치 및 구성할 제품 1개 | 높음: 도메인 또는 작업 그룹, 공유 스토리지 및 증인 구성 | 높음: vCenter 및 공유 스토리지 구성 | 높음: 구성할 여러 개의 개별 제품  
+관리 | 웹 콘솔을 통해 관리되는 단일 제품 | 높음: 클러스터링 및 스토리지 전문 지식 필요 | 높음: vCenter에 따라 달라짐 | 높음: 유지 관리해야 할 여러 개의 개별 제품  
   
-**[1]** Linux 에서는 동일한 기능 세트를 제공하기 위해 Corosync, Pacemaker, DRBD, Keepalived, STONITH, HAProxy의 6가지 개별 오픈 소스 프로젝트가 필요합니다. SafeKit은 Windows와 Linux 모두에서 이러한 기능을 하나의 제품으로 제공합니다.
+**[1]** Linux 에서는 동일한 기능 세트를 제공하기 위해 Corosync, Pacemaker, DRBD, Keepalived, 펜스 에이전트(STONITH), HAProxy의 6가지 개별 오픈 소스 프로젝트가 필요합니다. SafeKit은 Windows와 Linux 모두에서 이러한 기능을 하나의 제품으로 제공합니다.
 
 ## 유용한 링크 {#quick-reference-links}
 

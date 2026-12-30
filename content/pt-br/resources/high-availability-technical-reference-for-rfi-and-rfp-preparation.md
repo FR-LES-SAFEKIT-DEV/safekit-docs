@@ -227,16 +227,16 @@ Documentação | Guia do usuário, notas de versão, base de conhecimento e guia
 
 Critério | SafeKit | Cluster de Failover Microsoft (WSFC) | VMware HA | Código Aberto [1]  
 ---|---|---|---|---  
-É necessário ter armazenamento compartilhado (SAN/vSAN) | Não | Sim | Sim | Não  
+É necessário ter armazenamento compartilhado (SAN/vSAN) | Não | Sim para a maioria das cargas de trabalho (ou Storage Spaces Direct, edição Datacenter) | Sim | Não  
 Suporte Windows | Sim | Sim | Sim | Não  
 Suporte Linux | Sim | Não | Sim | Sim  
 Implantação em locais remotos | Excelente | Complexo | Complexo | Complexo  
 OEM | Sim | Não | Não | Não  
-Custo | Licença perpétua por nó | Windows Server e SAN | vSphere Enterprise e SAN | Serviços de integração avançados  
-Complexidade da configuração | Baixo: um produto para instalar e configurar | Alto: Active Directory, SAN e configuração de testemunha | Alto: configuração do vCenter e do armazenamento compartilhado | Alto: vários produtos separados para configurar  
-Administração | Um produto gerenciado por meio de um console da web | Alto: requer experiência em Active Directory e SAN | Alto: depende do vCenter | Alto: vários produtos separados para manter  
+Custo | Licença perpétua por nó | Windows Server e SAN | Assinatura do vSphere (por núcleo) e armazenamento compartilhado | Serviços de integração avançados  
+Complexidade da configuração | Baixo: um produto para instalar e configurar | Alto: configuração do domínio ou do grupo de trabalho, do armazenamento compartilhado e da testemunha | Alto: configuração do vCenter e do armazenamento compartilhado | Alto: vários produtos separados para configurar  
+Administração | Um produto gerenciado por meio de um console da web | Alto: requer experiência em clusters e armazenamento | Alto: depende do vCenter | Alto: vários produtos separados para manter  
   
-**[1]** No Linux, são necessários seis projetos de código aberto separados para fornecer o mesmo conjunto de recursos: Corosync, Pacemaker, DRBD, Keepalived, STONITH e HAProxy. SafeKit fornece esses recursos em um único produto para Windows e Linux.
+**[1]** No Linux, são necessários seis projetos de código aberto separados para fornecer o mesmo conjunto de recursos: Corosync, Pacemaker, DRBD, Keepalived, os agentes de fencing (STONITH) e HAProxy. SafeKit fornece esses recursos em um único produto para Windows e Linux.
 
 ## Links úteis {#quick-reference-links}
 
