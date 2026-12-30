@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/solutions/docker-container-high-availabil
 description: "Docker high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, SafeKit High Availability Limitations, Active-active Docker cluster with several containers, Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary, FAQ: How does SafeKit implement high availability for Docker?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, SafeKit High Availability Limitations, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary, FAQ: How does SafeKit implement high availability for Docker?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 ---
 
 # Docker high availability with zero data loss {#docker-high-availability-with-zero-data-loss}
@@ -34,9 +34,17 @@ Docker high availability with SafeKit: synchronous replication of container data
 
 </div>
 
-![SafeKit High Availability Cluster Architecture for Docker providing Virtual IP, Automatic Failover, Automatic Failback, and Real-time replication](/images/en/safekit-docker-5-1024.svg "w:512")
+![SafeKit Docker active-active cluster: container 1 is primary on server 1 and container 2 on server 2, each replicated in real time to the other server](/images/en/safekit-docker-active-active-720-720.svg "w:512")
 
 **High availability for Docker containers with the SafeKit SANless architecture.**
+
+You can run several containers in the same 2-node cluster. Deploy the **mirror.safe** module several times under different names, one module for each container or group of containers. Each module has its own virtual IP address, its own replicated directories and its own restart scripts.
+
+Each module replicates the data of its container in real time and fails over independently. Container 1 can run on server 1 while container 2 runs on server 2: both servers are active and share the load. This is an **active-active cluster**. If a server fails, the other server runs all the containers.
+
+With the SafeKit web console, you can move each module from one server to the other to balance the load. Size each server so that it can run all the containers alone after a failover. A cluster can run up to 32 mirror modules.
+
+This is a simple alternative to **Kubernetes** for sites with two servers. It has clear limits: the load sharing is static (you decide which server runs each container), the cluster has only 2 nodes, and there is no automatic scheduling or scaling of containers. In return, it is much simpler to deploy and to operate: there is no control plane, no etcd quorum with 3 nodes, and no Ingress or distributed storage layer to manage. If you need Kubernetes on two servers, see [Kubernetes K3s high availability with just two nodes](</solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>).
 
 ## How the SANless SafeKit Mirror Cluster Works with Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -62,17 +70,7 @@ SafeKit uses real-time synchronous replication and an **automatically switched v
 {{%  insert-safekit-usage-en  %}}
  
 
-## Active-active Docker cluster with several containers {#safekit-docker-active-active}
-
-![SafeKit Docker active-active cluster: container 1 is primary on server 1 and container 2 on server 2, each replicated in real time to the other server](/images/en/safekit-docker-active-active-720-720.svg "w:512")
-
-You can run several containers in the same 2-node cluster. Deploy the **mirror.safe** module several times under different names, one module for each container or group of containers. Each module has its own virtual IP address, its own replicated directories and its own restart scripts.
-
-Each module replicates the data of its container in real time and fails over independently. Container 1 can run on server 1 while container 2 runs on server 2: both servers are active and share the load. This is an **active-active cluster**. If a server fails, the other server runs all the containers.
-
-With the SafeKit web console, you can move each module from one server to the other to balance the load. Size each server so that it can run all the containers alone after a failover. A cluster can run up to 32 mirror modules.
-
-This is a simple alternative to **Kubernetes** for sites with two servers. It has clear limits: the load sharing is static (you decide which server runs each container), the cluster has only 2 nodes, and there is no automatic scheduling or scaling of containers. In return, it is much simpler to deploy and to operate: there is no control plane, no etcd quorum with 3 nodes, and no Ingress or distributed storage layer to manage.
+## Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 Criterion | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -81,7 +79,7 @@ Replication of persistent data | Built in: synchronous replication | Separate st
 Load sharing | Static: you choose the server of each container | Automatic scheduling and scaling | Automatic scheduling of replicated services | Automatic scheduling  
 Deployment and operation | Simple: one product and a web console | Complex: control plane, networking and storage to manage | Simpler than Kubernetes | Simpler than Kubernetes  
 
-Kubernetes is a registered trademark of The Linux Foundation. Docker and Docker Swarm are trademarks of Docker, Inc. HashiCorp and Nomad are trademarks of HashiCorp, Inc.
+Kubernetes is a registered trademark of The Linux Foundation. Docker and Docker Swarm are trademarks of Docker, Inc. HashiCorp and Nomad are trademarks of HashiCorp, Inc. DRBD is a registered trademark of LINBIT.
 
 ## Comparison: SafeKit SANless Cluster vs. Traditional Docker HA {#safekit-docker-comparison}
 

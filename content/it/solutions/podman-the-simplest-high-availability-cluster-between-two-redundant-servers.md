@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/it/solutions/podman-the-simplest-high-ava
 description: "Alta disponibilità Podman con SafeKit: replica sincrona dei dati dei container e failover automatico tra due server Linux, senza SAN."
 category: "solutions"
 lang: "it"
-topics: "Come funziona il cluster mirror SafeKit senza SAN con Podman, Come funziona il cluster mirror SafeKit per Podman?, Limiti dell’alta disponibilità SafeKit, Cluster Podman active-active con più container, Confronto: cluster SafeKit senza SAN e HA Podman tradizionale, Confronto: SafeKit e HA Linux open source (Pacemaker/Corosync/DRBD), Riepilogo dell’alta disponibilità Podman, FAQ: come implementa SafeKit l’alta disponibilità per Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "Come funziona il cluster mirror SafeKit senza SAN con Podman, Come funziona il cluster mirror SafeKit per Podman?, Limiti dell’alta disponibilità SafeKit, Confronto: SafeKit e gli orchestratori di container (Kubernetes/Docker Swarm/Nomad), Confronto: cluster SafeKit senza SAN e HA Podman tradizionale, Confronto: SafeKit e HA Linux open source (Pacemaker/Corosync/DRBD), Riepilogo dell’alta disponibilità Podman, FAQ: come implementa SafeKit l’alta disponibilità per Podman?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilità dei container con SafeKit: container replicati in tempo reale tra due server con failover automatico"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ Alta disponibilità Podman con SafeKit: replica sincrona dei dati dei container 
 
 </div>
 
-![Architettura del cluster di alta disponibilità SafeKit per Podman: IP virtuale, failover automatico, failback automatico e replica in tempo reale](/images/it/safekit-podman-5-1024.svg "w:512")
+![Cluster Podman active-active SafeKit: il container 1 è primario sul server 1 e il container 2 sul server 2, ciascuno replicato in tempo reale sull’altro server](/images/it/safekit-podman-active-active-720-720.svg "w:512")
 
 **Alta disponibilità per i container Podman con l’architettura senza SAN di SafeKit.**
+
+Puoi eseguire più container nello stesso cluster a 2 nodi. Distribuisci il modulo **mirror.safe** più volte con nomi diversi, un modulo per ogni container o gruppo di container. Ogni modulo ha il proprio indirizzo IP virtuale, le proprie directory replicate e i propri script di riavvio.
+
+Ogni modulo replica i dati del proprio container in tempo reale ed esegue il failover in modo indipendente. Il container 1 può essere eseguito sul server 1 mentre il container 2 è eseguito sul server 2: entrambi i server sono attivi e si dividono il carico. Si tratta di un **cluster active-active**. Se un server si guasta, l’altro server esegue tutti i container.
+
+Con la console web di SafeKit puoi spostare ogni modulo da un server all’altro per bilanciare il carico. Dimensiona ogni server in modo che possa eseguire da solo tutti i container dopo un failover. Un cluster può eseguire fino a 32 moduli mirror.
+
+È un’alternativa semplice a **Kubernetes** per i siti con due server. Ha limiti chiari: la ripartizione del carico è statica (decidi tu quale server esegue ogni container), il cluster ha solo 2 nodi e non c’è pianificazione né scalabilità automatica dei container. In cambio, è molto più semplice da distribuire e da gestire: nessun control plane, nessun quorum etcd a 3 nodi e nessun Ingress o livello di storage distribuito da gestire. Se ti serve Kubernetes su due server, consulta [alta disponibilità di Kubernetes K3s con soli due nodi](</it/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>).
 
 ## Come funziona il cluster mirror SafeKit senza SAN con Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -63,17 +71,7 @@ SafeKit utilizza la replica sincrona in tempo reale e un **indirizzo IP virtuale
 {{%  insert-safekit-usage-it  %}}
  
 
-## Cluster Podman active-active con più container {#safekit-podman-active-active}
-
-![Cluster Podman active-active SafeKit: il container 1 è primario sul server 1 e il container 2 sul server 2, ciascuno replicato in tempo reale sull’altro server](/images/it/safekit-podman-active-active-720-720.svg "w:512")
-
-Puoi eseguire più container nello stesso cluster a 2 nodi. Distribuisci il modulo **mirror.safe** più volte con nomi diversi, un modulo per ogni container o gruppo di container. Ogni modulo ha il proprio indirizzo IP virtuale, le proprie directory replicate e i propri script di riavvio.
-
-Ogni modulo replica i dati del proprio container in tempo reale ed esegue il failover in modo indipendente. Il container 1 può essere eseguito sul server 1 mentre il container 2 è eseguito sul server 2: entrambi i server sono attivi e si dividono il carico. Si tratta di un **cluster active-active**. Se un server si guasta, l’altro server esegue tutti i container.
-
-Con la console web di SafeKit puoi spostare ogni modulo da un server all’altro per bilanciare il carico. Dimensiona ogni server in modo che possa eseguire da solo tutti i container dopo un failover. Un cluster può eseguire fino a 32 moduli mirror.
-
-È un’alternativa semplice a **Kubernetes** per i siti con due server. Ha limiti chiari: la ripartizione del carico è statica (decidi tu quale server esegue ogni container), il cluster ha solo 2 nodi e non c’è pianificazione né scalabilità automatica dei container. In cambio, è molto più semplice da distribuire e da gestire: nessun control plane, nessun quorum etcd a 3 nodi e nessun Ingress o livello di storage distribuito da gestire.
+## Confronto: SafeKit e gli orchestratori di container (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 Criterio | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ Replica dei dati persistenti | Integrata: replica sincrona | Livello di storage 
 Ripartizione del carico | Statica: scegli tu il server di ogni container | Pianificazione e scalabilità automatiche | Pianificazione automatica dei servizi replicati | Pianificazione automatica  
 Distribuzione e gestione | Semplice: un solo prodotto e una console web | Complessa: control plane, rete e storage da gestire | Più semplice di Kubernetes | Più semplice di Kubernetes  
 
-Kubernetes è un marchio registrato di The Linux Foundation. Docker e Docker Swarm sono marchi di Docker, Inc. HashiCorp e Nomad sono marchi di HashiCorp, Inc.
+Kubernetes è un marchio registrato di The Linux Foundation. Docker e Docker Swarm sono marchi di Docker, Inc. HashiCorp e Nomad sono marchi di HashiCorp, Inc. DRBD è un marchio registrato di LINBIT.
 
 ## Confronto: cluster SafeKit senza SAN e HA Podman tradizionale {#safekit-podman-comparison}
 

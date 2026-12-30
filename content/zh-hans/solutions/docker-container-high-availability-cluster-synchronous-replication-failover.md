@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/docker-container-high-a
 description: "使用 SafeKit 实现 Docker 高可用性：在两台 Linux 服务器之间同步复制容器数据并自动故障转移，无需 SAN。"
 category: "solutions"
 lang: "zh-hans"
-topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 Docker 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 包含多个容器的双活 Docker 集群, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 Docker 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 比较：SafeKit 与容器编排器（Kubernetes/Docker Swarm/Nomad）, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 容器高可用性：容器在两台服务器之间实时复制，并自动进行故障转移"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 </div>
 
-![适用于 Docker 的 SafeKit 高可用性集群架构：虚拟 IP、自动故障转移、自动回切和实时复制](/images/zh-hans/safekit-docker-5-1024.svg "w:512")
+![SafeKit Docker 双活集群：容器 1 在服务器 1 上为主节点，容器 2 在服务器 2 上为主节点，各自实时复制到另一台服务器](/images/zh-hans/safekit-docker-active-active-720-720.svg "w:512")
 
 **采用 SafeKit 无 SAN 架构的 Docker 容器高可用性。**
+
+您可以在同一个双节点集群中运行多个容器。以不同名称多次部署 **mirror.safe** 模块，每个容器或容器组对应一个模块。每个模块都有自己的虚拟 IP 地址、复制目录和重启脚本。
+
+每个模块实时复制其容器的数据，并独立进行故障转移。容器 1 可以在服务器 1 上运行，同时容器 2 在服务器 2 上运行：两台服务器都处于活动状态并分担负载。这就是**双活集群**。如果一台服务器发生故障，另一台服务器将运行所有容器。
+
+使用 SafeKit Web 控制台，您可以将每个模块从一台服务器移动到另一台服务器，以平衡负载。请确保每台服务器在故障转移后都能单独运行所有容器。一个集群最多可以运行 32 个 mirror 模块。
+
+对于只有两台服务器的站点，这是 **Kubernetes** 的一种简单替代方案。它有明确的限制：负载分担是静态的（由您决定每个容器在哪台服务器上运行），集群只有 2 个节点，并且没有容器的自动调度或自动扩缩容。作为回报，它的部署和运维要简单得多：无需管理控制平面、3 节点 etcd 仲裁、Ingress 或分布式存储层。如果您需要在两台服务器上运行 Kubernetes，请参阅[仅需两个节点的 Kubernetes K3s 高可用性](</zh-hans/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>)。
 
 ## 无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作 {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -63,17 +71,7 @@ SafeKit 使用实时同步复制和**自动切换的虚拟 IP 地址**。其结�
 {{%  insert-safekit-usage-zh-hans  %}}
  
 
-## 包含多个容器的双活 Docker 集群 {#safekit-docker-active-active}
-
-![SafeKit Docker 双活集群：容器 1 在服务器 1 上为主节点，容器 2 在服务器 2 上为主节点，各自实时复制到另一台服务器](/images/zh-hans/safekit-docker-active-active-720-720.svg "w:512")
-
-您可以在同一个双节点集群中运行多个容器。以不同名称多次部署 **mirror.safe** 模块，每个容器或容器组对应一个模块。每个模块都有自己的虚拟 IP 地址、复制目录和重启脚本。
-
-每个模块实时复制其容器的数据，并独立进行故障转移。容器 1 可以在服务器 1 上运行，同时容器 2 在服务器 2 上运行：两台服务器都处于活动状态并分担负载。这就是**双活集群**。如果一台服务器发生故障，另一台服务器将运行所有容器。
-
-使用 SafeKit Web 控制台，您可以将每个模块从一台服务器移动到另一台服务器，以平衡负载。请确保每台服务器在故障转移后都能单独运行所有容器。一个集群最多可以运行 32 个 mirror 模块。
-
-对于只有两台服务器的站点，这是 **Kubernetes** 的一种简单替代方案。它有明确的限制：负载分担是静态的（由您决定每个容器在哪台服务器上运行），集群只有 2 个节点，并且没有容器的自动调度或自动扩缩容。作为回报，它的部署和运维要简单得多：无需管理控制平面、3 节点 etcd 仲裁、Ingress 或分布式存储层。
+## 比较：SafeKit 与容器编排器（Kubernetes/Docker Swarm/Nomad） {#safekit-vs-container-orchestrators}
 
 标准 | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ SafeKit 使用实时同步复制和**自动切换的虚拟 IP 地址**。其结�
 负载分担 | 静态：由您选择每个容器的服务器 | 自动调度和扩缩容 | 自动调度复制服务 | 自动调度  
 部署和运维 | 简单：一个产品和一个 Web 控制台 | 复杂：需要管理控制平面、网络和存储 | 比 Kubernetes 更简单 | 比 Kubernetes 更简单  
 
-Kubernetes 是 The Linux Foundation 的注册商标。Docker 和 Docker Swarm 是 Docker, Inc. 的商标。HashiCorp 和 Nomad 是 HashiCorp, Inc. 的商标。
+Kubernetes 是 The Linux Foundation 的注册商标。Docker 和 Docker Swarm 是 Docker, Inc. 的商标。HashiCorp 和 Nomad 是 HashiCorp, Inc. 的商标。DRBD 是 LINBIT 的注册商标。
 
 ## 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA {#safekit-docker-comparison}
 

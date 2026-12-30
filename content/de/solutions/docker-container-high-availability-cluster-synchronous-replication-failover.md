@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/de/solutions/docker-container-high-availa
 description: "Docker-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten und automatisches Failover zwischen zwei Linux-Servern, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Grenzen der SafeKit-Hochverfügbarkeit, Aktiv-aktiv-Docker-Cluster mit mehreren Containern, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit und Container-Orchestratoren (Kubernetes/Docker Swarm/Nomad), Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container-Hochverfügbarkeit mit SafeKit: Container werden zwischen zwei Servern in Echtzeit repliziert und automatisch übernommen"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ Docker-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten 
 
 </div>
 
-![Architektur des SafeKit-Hochverfügbarkeitsclusters für Docker: virtuelle IP, automatisches Failover, automatischer Failback und Echtzeitreplikation](/images/de/safekit-docker-5-1024.svg "w:512")
+![SafeKit-Docker-Aktiv-aktiv-Cluster: Container 1 ist auf Server 1 primär und Container 2 auf Server 2, jeweils in Echtzeit auf den anderen Server repliziert](/images/de/safekit-docker-active-active-720-720.svg "w:512")
 
 **Hochverfügbarkeit für Docker-Container mit der SafeKit-Architektur ohne SAN.**
+
+Sie können mehrere Container im selben 2-Knoten-Cluster betreiben. Stellen Sie das Modul **mirror.safe** mehrmals unter verschiedenen Namen bereit, ein Modul pro Container oder Containergruppe. Jedes Modul hat eine eigene virtuelle IP-Adresse, eigene replizierte Verzeichnisse und eigene Neustartskripte.
+
+Jedes Modul repliziert die Daten seines Containers in Echtzeit und führt das Failover unabhängig aus. Container 1 kann auf Server 1 laufen, während Container 2 auf Server 2 läuft: Beide Server sind aktiv und teilen sich die Last. Das ist ein **Aktiv-aktiv-Cluster**. Fällt ein Server aus, führt der andere Server alle Container aus.
+
+Mit der SafeKit-Webkonsole können Sie jedes Modul von einem Server auf den anderen verschieben, um die Last zu verteilen. Dimensionieren Sie jeden Server so, dass er nach einem Failover alle Container allein ausführen kann. Ein Cluster kann bis zu 32 Mirror-Module ausführen.
+
+Dies ist eine einfache Alternative zu **Kubernetes** für Standorte mit zwei Servern. Sie hat klare Grenzen: Die Lastverteilung ist statisch (Sie legen fest, welcher Server welchen Container ausführt), der Cluster hat nur 2 Knoten, und es gibt keine automatische Planung oder Skalierung der Container. Dafür ist sie viel einfacher bereitzustellen und zu betreiben: keine Control Plane, kein etcd-Quorum mit 3 Knoten und weder Ingress noch eine verteilte Speicherschicht, die verwaltet werden müssen. Wenn Sie Kubernetes auf zwei Servern benötigen, lesen Sie [Kubernetes-K3s-Hochverfügbarkeit mit nur zwei Knoten](</de/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>).
 
 ## So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker {#how-the-sanless-safekit-mirror-cluster-works-with-docker}
 
@@ -63,17 +71,7 @@ SafeKit nutzt synchrone Echtzeitreplikation und eine **automatisch umgeschaltete
 {{%  insert-safekit-usage-de  %}}
  
 
-## Aktiv-aktiv-Docker-Cluster mit mehreren Containern {#safekit-docker-active-active}
-
-![SafeKit-Docker-Aktiv-aktiv-Cluster: Container 1 ist auf Server 1 primär und Container 2 auf Server 2, jeweils in Echtzeit auf den anderen Server repliziert](/images/de/safekit-docker-active-active-720-720.svg "w:512")
-
-Sie können mehrere Container im selben 2-Knoten-Cluster betreiben. Stellen Sie das Modul **mirror.safe** mehrmals unter verschiedenen Namen bereit, ein Modul pro Container oder Containergruppe. Jedes Modul hat eine eigene virtuelle IP-Adresse, eigene replizierte Verzeichnisse und eigene Neustartskripte.
-
-Jedes Modul repliziert die Daten seines Containers in Echtzeit und führt das Failover unabhängig aus. Container 1 kann auf Server 1 laufen, während Container 2 auf Server 2 läuft: Beide Server sind aktiv und teilen sich die Last. Das ist ein **Aktiv-aktiv-Cluster**. Fällt ein Server aus, führt der andere Server alle Container aus.
-
-Mit der SafeKit-Webkonsole können Sie jedes Modul von einem Server auf den anderen verschieben, um die Last zu verteilen. Dimensionieren Sie jeden Server so, dass er nach einem Failover alle Container allein ausführen kann. Ein Cluster kann bis zu 32 Mirror-Module ausführen.
-
-Dies ist eine einfache Alternative zu **Kubernetes** für Standorte mit zwei Servern. Sie hat klare Grenzen: Die Lastverteilung ist statisch (Sie legen fest, welcher Server welchen Container ausführt), der Cluster hat nur 2 Knoten, und es gibt keine automatische Planung oder Skalierung der Container. Dafür ist sie viel einfacher bereitzustellen und zu betreiben: keine Control Plane, kein etcd-Quorum mit 3 Knoten und weder Ingress noch eine verteilte Speicherschicht, die verwaltet werden müssen.
+## Vergleich: SafeKit und Container-Orchestratoren (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 Kriterium | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ Replikation persistenter Daten | Integriert: synchrone Replikation | Separate Sp
 Lastverteilung | Statisch: Sie wählen den Server jedes Containers | Automatische Planung und Skalierung | Automatische Planung replizierter Dienste | Automatische Planung  
 Bereitstellung und Betrieb | Einfach: ein Produkt und eine Webkonsole | Komplex: Control Plane, Netzwerk und Speicher zu verwalten | Einfacher als Kubernetes | Einfacher als Kubernetes  
 
-Kubernetes ist eine eingetragene Marke der Linux Foundation. Docker und Docker Swarm sind Marken von Docker, Inc. HashiCorp und Nomad sind Marken von HashiCorp, Inc.
+Kubernetes ist eine eingetragene Marke der Linux Foundation. Docker und Docker Swarm sind Marken von Docker, Inc. HashiCorp und Nomad sind Marken von HashiCorp, Inc. DRBD ist eine eingetragene Marke von LINBIT.
 
 ## Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA {#safekit-docker-comparison}
 

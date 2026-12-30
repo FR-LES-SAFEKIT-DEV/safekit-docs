@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ko/solutions/podman-the-simplest-high-ava
 description: "SafeKit을 사용한 Podman 고가용성: 컨테이너 데이터의 동기식 복제와 두 Linux 서버 간 자동 페일오버를 SAN 없이 제공합니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식, Podman용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 여러 컨테이너를 사용하는 액티브/액티브 Podman 클러스터, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Podman 고가용성 요약, FAQ: SafeKit은 Podman의 고가용성을 어떻게 구현합니까?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식, Podman용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Podman 고가용성 요약, FAQ: SafeKit은 Podman의 고가용성을 어떻게 구현합니까?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ SafeKit을 사용한 Podman 고가용성: 컨테이너 데이터의 동기식 �
 
 </div>
 
-![Podman용 SafeKit 고가용성 클러스터 아키텍처: 가상 IP, 자동 페일오버, 자동 페일백, 실시간 복제](/images/ko/safekit-podman-5-1024.svg "w:512")
+![SafeKit Podman 액티브/액티브 클러스터: 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 기본으로 실행되며 각각 다른 서버로 실시간 복제됩니다](/images/ko/safekit-podman-active-active-720-720.svg "w:512")
 
 **SafeKit의 SAN 불필요 아키텍처를 사용한 Podman 컨테이너의 고가용성.**
+
+동일한 2노드 클러스터에서 여러 컨테이너를 실행할 수 있습니다. **mirror.safe** 모듈을 서로 다른 이름으로 여러 번 배포하여 컨테이너 또는 컨테이너 그룹마다 모듈 하나를 사용합니다. 각 모듈에는 자체 가상 IP 주소, 복제 디렉터리 및 재시작 스크립트가 있습니다.
+
+각 모듈은 해당 컨테이너의 데이터를 실시간으로 복제하고 독립적으로 페일오버합니다. 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 실행할 수 있습니다. 두 서버가 모두 활성 상태이며 부하를 분담합니다. 이것이 **액티브/액티브 클러스터**입니다. 한 서버에 장애가 발생하면 다른 서버가 모든 컨테이너를 실행합니다.
+
+SafeKit 웹 콘솔에서 부하를 분산하기 위해 각 모듈을 한 서버에서 다른 서버로 이동할 수 있습니다. 페일오버 후 한 서버가 모든 컨테이너를 단독으로 실행할 수 있도록 각 서버의 용량을 산정하십시오. 하나의 클러스터에서 최대 32개의 mirror 모듈을 실행할 수 있습니다.
+
+이는 서버가 2대인 사이트를 위한 **Kubernetes**의 간단한 대안입니다. 명확한 제한이 있습니다. 부하 분산은 정적이며(각 컨테이너를 실행할 서버를 사용자가 결정), 클러스터는 2노드뿐이고, 컨테이너의 자동 스케줄링이나 자동 확장은 없습니다. 그 대신 배포와 운영이 훨씬 간단합니다. 컨트롤 플레인, 3노드 etcd 쿼럼, Ingress 또는 분산 스토리지 계층을 관리할 필요가 없습니다. 서버 2대에서 Kubernetes가 필요한 경우 [단 2개 노드로 구현하는 Kubernetes K3s 고가용성](</ko/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>)을 참조하십시오.
 
 ## SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식 {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -63,17 +71,7 @@ SafeKit은 실시간 동기식 복제와 **자동으로 전환되는 가상 IP �
 {{%  insert-safekit-usage-ko  %}}
  
 
-## 여러 컨테이너를 사용하는 액티브/액티브 Podman 클러스터 {#safekit-podman-active-active}
-
-![SafeKit Podman 액티브/액티브 클러스터: 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 기본으로 실행되며 각각 다른 서버로 실시간 복제됩니다](/images/ko/safekit-podman-active-active-720-720.svg "w:512")
-
-동일한 2노드 클러스터에서 여러 컨테이너를 실행할 수 있습니다. **mirror.safe** 모듈을 서로 다른 이름으로 여러 번 배포하여 컨테이너 또는 컨테이너 그룹마다 모듈 하나를 사용합니다. 각 모듈에는 자체 가상 IP 주소, 복제 디렉터리 및 재시작 스크립트가 있습니다.
-
-각 모듈은 해당 컨테이너의 데이터를 실시간으로 복제하고 독립적으로 페일오버합니다. 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 실행할 수 있습니다. 두 서버가 모두 활성 상태이며 부하를 분담합니다. 이것이 **액티브/액티브 클러스터**입니다. 한 서버에 장애가 발생하면 다른 서버가 모든 컨테이너를 실행합니다.
-
-SafeKit 웹 콘솔에서 부하를 분산하기 위해 각 모듈을 한 서버에서 다른 서버로 이동할 수 있습니다. 페일오버 후 한 서버가 모든 컨테이너를 단독으로 실행할 수 있도록 각 서버의 용량을 산정하십시오. 하나의 클러스터에서 최대 32개의 mirror 모듈을 실행할 수 있습니다.
-
-이는 서버가 2대인 사이트를 위한 **Kubernetes**의 간단한 대안입니다. 명확한 제한이 있습니다. 부하 분산은 정적이며(각 컨테이너를 실행할 서버를 사용자가 결정), 클러스터는 2노드뿐이고, 컨테이너의 자동 스케줄링이나 자동 확장은 없습니다. 그 대신 배포와 운영이 훨씬 간단합니다. 컨트롤 플레인, 3노드 etcd 쿼럼, Ingress 또는 분산 스토리지 계층을 관리할 필요가 없습니다.
+## 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 기준 | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ HA를 위한 최소 노드 수 | 2 | 컨트롤 플레인 노드 3개(etcd 쿼럼
 부하 분산 | 정적: 각 컨테이너의 서버를 사용자가 선택 | 자동 스케줄링 및 확장 | 복제된 서비스의 자동 스케줄링 | 자동 스케줄링  
 배포 및 운영 | 간단함: 단일 제품과 웹 콘솔 | 복잡함: 컨트롤 플레인, 네트워크, 스토리지 관리 필요 | Kubernetes보다 간단함 | Kubernetes보다 간단함  
 
-Kubernetes는 The Linux Foundation의 등록 상표입니다. Docker 및 Docker Swarm은 Docker, Inc.의 상표입니다. HashiCorp 및 Nomad는 HashiCorp, Inc.의 상표입니다.
+Kubernetes는 The Linux Foundation의 등록 상표입니다. Docker 및 Docker Swarm은 Docker, Inc.의 상표입니다. HashiCorp 및 Nomad는 HashiCorp, Inc.의 상표입니다. DRBD는 LINBIT의 등록 상표입니다.
 
 ## 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA {#safekit-podman-comparison}
 

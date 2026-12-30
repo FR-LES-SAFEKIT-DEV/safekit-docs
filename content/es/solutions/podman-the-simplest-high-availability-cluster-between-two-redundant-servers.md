@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/es/solutions/podman-the-simplest-high-ava
 description: "Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN."
 category: "solutions"
 lang: "es"
-topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, ¿Cómo funciona el clúster mirror de SafeKit para Podman?, Limitaciones de la alta disponibilidad de SafeKit, Clúster Podman activo-activo con varios contenedores, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, ¿Cómo funciona el clúster mirror de SafeKit para Podman?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad), Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilidad de contenedores con SafeKit: contenedores replicados en tiempo real entre dos servidores con conmutación automática"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos d
 
 </div>
 
-![Arquitectura del clúster de alta disponibilidad SafeKit para Podman: IP virtual, conmutación automática, failback automático y replicación en tiempo real](/images/es/safekit-podman-5-1024.svg "w:512")
+![Clúster Podman activo-activo de SafeKit: el contenedor 1 es primario en el servidor 1 y el contenedor 2 en el servidor 2, cada uno replicado en tiempo real en el otro servidor](/images/es/safekit-podman-active-active-720-720.svg "w:512")
 
 **Alta disponibilidad para contenedores Podman con la arquitectura sin SAN de SafeKit.**
+
+Puede ejecutar varios contenedores en el mismo clúster de 2 nodos. Despliegue el módulo **mirror.safe** varias veces con nombres diferentes, un módulo por cada contenedor o grupo de contenedores. Cada módulo tiene su propia dirección IP virtual, sus propios directorios replicados y sus propios scripts de reinicio.
+
+Cada módulo replica los datos de su contenedor en tiempo real y realiza el failover de forma independiente. El contenedor 1 puede ejecutarse en el servidor 1 mientras el contenedor 2 se ejecuta en el servidor 2: ambos servidores están activos y se reparten la carga. Es un **clúster activo-activo**. Si un servidor falla, el otro servidor ejecuta todos los contenedores.
+
+Con la consola web de SafeKit, puede mover cada módulo de un servidor a otro para equilibrar la carga. Dimensione cada servidor para que pueda ejecutar solo todos los contenedores después de un failover. Un clúster puede ejecutar hasta 32 módulos mirror.
+
+Es una alternativa sencilla a **Kubernetes** para sitios con dos servidores. Tiene límites claros: el reparto de carga es estático (usted decide qué servidor ejecuta cada contenedor), el clúster solo tiene 2 nodos y no hay planificación ni escalado automático de contenedores. A cambio, es mucho más sencilla de desplegar y de operar: no hay plano de control, ni quórum etcd de 3 nodos, ni Ingress o capa de almacenamiento distribuido que gestionar. Si necesita Kubernetes en dos servidores, consulte [alta disponibilidad de Kubernetes K3s con solo dos nodos](</es/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>).
 
 ## Cómo funciona el clúster mirror de SafeKit sin SAN con Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -63,17 +71,7 @@ SafeKit utiliza replicación síncrona en tiempo real y una **dirección IP virt
 {{%  insert-safekit-usage-es  %}}
  
 
-## Clúster Podman activo-activo con varios contenedores {#safekit-podman-active-active}
-
-![Clúster Podman activo-activo de SafeKit: el contenedor 1 es primario en el servidor 1 y el contenedor 2 en el servidor 2, cada uno replicado en tiempo real en el otro servidor](/images/es/safekit-podman-active-active-720-720.svg "w:512")
-
-Puede ejecutar varios contenedores en el mismo clúster de 2 nodos. Despliegue el módulo **mirror.safe** varias veces con nombres diferentes, un módulo por cada contenedor o grupo de contenedores. Cada módulo tiene su propia dirección IP virtual, sus propios directorios replicados y sus propios scripts de reinicio.
-
-Cada módulo replica los datos de su contenedor en tiempo real y realiza el failover de forma independiente. El contenedor 1 puede ejecutarse en el servidor 1 mientras el contenedor 2 se ejecuta en el servidor 2: ambos servidores están activos y se reparten la carga. Es un **clúster activo-activo**. Si un servidor falla, el otro servidor ejecuta todos los contenedores.
-
-Con la consola web de SafeKit, puede mover cada módulo de un servidor a otro para equilibrar la carga. Dimensione cada servidor para que pueda ejecutar solo todos los contenedores después de un failover. Un clúster puede ejecutar hasta 32 módulos mirror.
-
-Es una alternativa sencilla a **Kubernetes** para sitios con dos servidores. Tiene límites claros: el reparto de carga es estático (usted decide qué servidor ejecuta cada contenedor), el clúster solo tiene 2 nodos y no hay planificación ni escalado automático de contenedores. A cambio, es mucho más sencilla de desplegar y de operar: no hay plano de control, ni quórum etcd de 3 nodos, ni Ingress o capa de almacenamiento distribuido que gestionar.
+## Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 Criterio | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ Replicación de datos persistentes | Integrada: replicación síncrona | Capa de
 Reparto de carga | Estático: usted elige el servidor de cada contenedor | Planificación y escalado automáticos | Planificación automática de servicios replicados | Planificación automática  
 Despliegue y operación | Sencillo: un solo producto y una consola web | Complejo: plano de control, red y almacenamiento que gestionar | Más sencillo que Kubernetes | Más sencillo que Kubernetes  
 
-Kubernetes es una marca registrada de The Linux Foundation. Docker y Docker Swarm son marcas de Docker, Inc. HashiCorp y Nomad son marcas de HashiCorp, Inc.
+Kubernetes es una marca registrada de The Linux Foundation. Docker y Docker Swarm son marcas de Docker, Inc. HashiCorp y Nomad son marcas de HashiCorp, Inc. DRBD es una marca registrada de LINBIT.
 
 ## Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman {#safekit-podman-comparison}
 

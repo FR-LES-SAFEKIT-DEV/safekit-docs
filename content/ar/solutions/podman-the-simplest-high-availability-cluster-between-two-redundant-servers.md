@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/podman-the-simplest-high-ava
 description: "التوافر العالي لـ Podman مع SafeKit: نسخ متزامن لبيانات الحاويات وتجاوز فشل تلقائي بين خادمَي Linux، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman, كيف تعمل مجموعة mirror من SafeKit لـ Podman؟, حدود التوافر العالي في SafeKit, مجموعة Podman نشط-نشط مع عدة حاويات, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Podman, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman, كيف تعمل مجموعة mirror من SafeKit لـ Podman؟, حدود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل منسقي الحاويات (Kubernetes/Docker Swarm/Nomad), مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Podman, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "التوافر العالي للحاويات مع SafeKit: نسخ الحاويات في الوقت الحقيقي بين خادمين مع التبديل التلقائي"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
-schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Corosync", "maker": "ClusterLabs"}, {"name": "DRBD", "maker": "LINBIT"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -35,9 +35,17 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 </div>
 
-![بنية مجموعة التوافر العالي SafeKit لـ Podman: IP افتراضي، تجاوز فشل تلقائي، استرجاع تلقائي ونسخ في الوقت الفعلي](/images/ar/safekit-podman-5-1024.svg "w:512")
+![مجموعة SafeKit Podman نشط-نشط: الحاوية 1 أساسية على الخادم 1 والحاوية 2 على الخادم 2، وتُنسخ كل منهما في الوقت الفعلي إلى الخادم الآخر](/images/ar/safekit-podman-active-active-720-720.svg "w:512")
 
 **التوافر العالي لحاويات Podman مع بنية SafeKit دون SAN.**
+
+يمكنك تشغيل عدة حاويات في المجموعة نفسها المكوّنة من عقدتين. انشر الوحدة **mirror.safe** عدة مرات بأسماء مختلفة، وحدة لكل حاوية أو مجموعة حاويات. لكل وحدة عنوان IP افتراضي خاص بها ومجلدات منسوخة خاصة بها ونصوص إعادة تشغيل خاصة بها.
+
+تنسخ كل وحدة بيانات حاويتها في الوقت الفعلي وتنفّذ تجاوز الفشل (failover) بشكل مستقل. يمكن تشغيل الحاوية 1 على الخادم 1 بينما تعمل الحاوية 2 على الخادم 2: الخادمان نشطان ويتقاسمان الحمل. هذه **مجموعة نشط-نشط**. إذا تعطل أحد الخادمين، يشغّل الخادم الآخر جميع الحاويات.
+
+باستخدام وحدة تحكم الويب في SafeKit، يمكنك نقل كل وحدة من خادم إلى آخر لموازنة الحمل. حدّد سعة كل خادم بحيث يستطيع تشغيل جميع الحاويات بمفرده بعد تجاوز الفشل. يمكن للمجموعة تشغيل ما يصل إلى 32 وحدة mirror.
+
+هذا بديل بسيط لـ **Kubernetes** للمواقع التي تضم خادمين. وله حدود واضحة: توزيع الحمل ثابت (أنت من يحدد الخادم الذي يشغّل كل حاوية)، والمجموعة تضم عقدتين فقط، ولا توجد جدولة أو توسعة تلقائية للحاويات. في المقابل، يكون نشره وتشغيله أبسط بكثير: لا توجد طبقة تحكم (control plane)، ولا نصاب etcd من 3 عقد، ولا Ingress أو طبقة تخزين موزعة يجب إدارتها. إذا كنت تحتاج إلى Kubernetes على خادمين، فراجع [التوافر العالي لـ Kubernetes K3s بعقدتين فقط](</ar/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/>).
 
 ## كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman {#how-the-sanless-safekit-mirror-cluster-works-with-podman}
 
@@ -63,17 +71,7 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 {{%  insert-safekit-usage-ar  %}}
  
 
-## مجموعة Podman نشط-نشط مع عدة حاويات {#safekit-podman-active-active}
-
-![مجموعة SafeKit Podman نشط-نشط: الحاوية 1 أساسية على الخادم 1 والحاوية 2 على الخادم 2، وتُنسخ كل منهما في الوقت الفعلي إلى الخادم الآخر](/images/ar/safekit-podman-active-active-720-720.svg "w:512")
-
-يمكنك تشغيل عدة حاويات في المجموعة نفسها المكوّنة من عقدتين. انشر الوحدة **mirror.safe** عدة مرات بأسماء مختلفة، وحدة لكل حاوية أو مجموعة حاويات. لكل وحدة عنوان IP افتراضي خاص بها ومجلدات منسوخة خاصة بها ونصوص إعادة تشغيل خاصة بها.
-
-تنسخ كل وحدة بيانات حاويتها في الوقت الفعلي وتنفّذ تجاوز الفشل (failover) بشكل مستقل. يمكن تشغيل الحاوية 1 على الخادم 1 بينما تعمل الحاوية 2 على الخادم 2: الخادمان نشطان ويتقاسمان الحمل. هذه **مجموعة نشط-نشط**. إذا تعطل أحد الخادمين، يشغّل الخادم الآخر جميع الحاويات.
-
-باستخدام وحدة تحكم الويب في SafeKit، يمكنك نقل كل وحدة من خادم إلى آخر لموازنة الحمل. حدّد سعة كل خادم بحيث يستطيع تشغيل جميع الحاويات بمفرده بعد تجاوز الفشل. يمكن للمجموعة تشغيل ما يصل إلى 32 وحدة mirror.
-
-هذا بديل بسيط لـ **Kubernetes** للمواقع التي تضم خادمين. وله حدود واضحة: توزيع الحمل ثابت (أنت من يحدد الخادم الذي يشغّل كل حاوية)، والمجموعة تضم عقدتين فقط، ولا توجد جدولة أو توسعة تلقائية للحاويات. في المقابل، يكون نشره وتشغيله أبسط بكثير: لا توجد طبقة تحكم (control plane)، ولا نصاب etcd من 3 عقد، ولا Ingress أو طبقة تخزين موزعة يجب إدارتها.
+## مقارنة: SafeKit مقابل منسقي الحاويات (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
 المعيار | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
 ---|---|---|---|---  
@@ -82,7 +80,7 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 توزيع الحمل | ثابت: أنت من يختار خادم كل حاوية | جدولة وتوسعة تلقائيتان | جدولة تلقائية للخدمات المنسوخة | جدولة تلقائية  
 النشر والتشغيل | بسيط: منتج واحد ووحدة تحكم ويب | معقد: طبقة تحكم وشبكة وتخزين يجب إدارتها | أبسط من Kubernetes | أبسط من Kubernetes  
 
-Kubernetes علامة تجارية مسجلة لـ The Linux Foundation. Docker وDocker Swarm علامتان تجاريتان لـ Docker, Inc. وHashiCorp وNomad علامتان تجاريتان لـ HashiCorp, Inc.
+Kubernetes علامة تجارية مسجلة لـ The Linux Foundation. Docker وDocker Swarm علامتان تجاريتان لـ Docker, Inc. وHashiCorp وNomad علامتان تجاريتان لـ HashiCorp, Inc. DRBD علامة تجارية مسجلة لـ LINBIT.
 
 ## مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman {#safekit-podman-comparison}
 
