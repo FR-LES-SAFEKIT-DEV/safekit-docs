@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/docker-container-high-availa
 description: "التوافر العالي لـ Docker مع SafeKit: نسخ متزامن لبيانات الحاويات وتجاوز فشل تلقائي بين خادمَي Linux، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker, كيف تعمل مجموعة mirror من SafeKit لـ Docker؟, حدود التوافر العالي في SafeKit, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Docker, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Docker؟"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Docker, كيف تعمل مجموعة mirror من SafeKit لـ Docker؟, حدود التوافر العالي في SafeKit, مجموعة Docker نشط-نشط مع عدة حاويات, مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Docker, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Docker؟"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "التوافر العالي للحاويات مع SafeKit: نسخ الحاويات في الوقت الحقيقي بين خادمين مع التبديل التلقائي"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 {{%  insert-safekit-usage-ar  %}}
  
 
+## مجموعة Docker نشط-نشط مع عدة حاويات {#safekit-docker-active-active}
+
+![مجموعة SafeKit Docker نشط-نشط: الحاوية 1 أساسية على الخادم 1 والحاوية 2 على الخادم 2، وتُنسخ كل منهما في الوقت الفعلي إلى الخادم الآخر](/images/ar/safekit-docker-active-active-720-720.svg "w:512")
+
+يمكنك تشغيل عدة حاويات في المجموعة نفسها المكوّنة من عقدتين. انشر الوحدة **mirror.safe** عدة مرات بأسماء مختلفة، وحدة لكل حاوية أو مجموعة حاويات. لكل وحدة عنوان IP افتراضي خاص بها ومجلدات منسوخة خاصة بها ونصوص إعادة تشغيل خاصة بها.
+
+تنسخ كل وحدة بيانات حاويتها في الوقت الفعلي وتنفّذ تجاوز الفشل (failover) بشكل مستقل. يمكن تشغيل الحاوية 1 على الخادم 1 بينما تعمل الحاوية 2 على الخادم 2: الخادمان نشطان ويتقاسمان الحمل. هذه **مجموعة نشط-نشط**. إذا تعطل أحد الخادمين، يشغّل الخادم الآخر جميع الحاويات.
+
+باستخدام وحدة تحكم الويب في SafeKit، يمكنك نقل كل وحدة من خادم إلى آخر لموازنة الحمل. حدّد سعة كل خادم بحيث يستطيع تشغيل جميع الحاويات بمفرده بعد تجاوز الفشل. يمكن للمجموعة تشغيل ما يصل إلى 32 وحدة mirror.
+
+هذا بديل بسيط لـ **Kubernetes** للمواقع التي تضم خادمين. وله حدود واضحة: توزيع الحمل ثابت (أنت من يحدد الخادم الذي يشغّل كل حاوية)، والمجموعة تضم عقدتين فقط، ولا توجد جدولة أو توسعة تلقائية للحاويات. في المقابل، يكون نشره وتشغيله أبسط بكثير: لا توجد طبقة تحكم (control plane)، ولا نصاب etcd من 3 عقد، ولا Ingress أو طبقة تخزين موزعة يجب إدارتها.
+
+المعيار | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+الحد الأدنى لعدد العقد لتحقيق HA | 2 | 3 عقد لطبقة التحكم (نصاب etcd) | 3 مديرين (نصاب Raft) | 3 خوادم (نصاب Raft)  
+نسخ البيانات الدائمة | مدمج: نسخ متماثل متزامن | طبقة تخزين منفصلة: SAN/NAS أو تخزين موزع (CSI) | تخزين خارجي (مكونات إضافية للأحجام أو CSI) | تخزين خارجي (مكونات CSI الإضافية)  
+توزيع الحمل | ثابت: أنت من يختار خادم كل حاوية | جدولة وتوسعة تلقائيتان | جدولة تلقائية للخدمات المنسوخة | جدولة تلقائية  
+النشر والتشغيل | بسيط: منتج واحد ووحدة تحكم ويب | معقد: طبقة تحكم وشبكة وتخزين يجب إدارتها | أبسط من Kubernetes | أبسط من Kubernetes  
+
+Kubernetes علامة تجارية مسجلة لـ The Linux Foundation. Docker وDocker Swarm علامتان تجاريتان لـ Docker, Inc. وHashiCorp وNomad علامتان تجاريتان لـ HashiCorp, Inc.
+
 ## مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Docker {#safekit-docker-comparison}
 
 الميزة | HA التقليدي (Kubernetes / تخزين مشترك) | SafeKit (mirror دون SAN)  
@@ -80,7 +102,7 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 البنية | معيارية: 3 أدوات منفصلة أو أكثر ووحدات نواة يجب إدارتها. | الكل في واحد: برنامج واحد للنسخ وتجاوز الفشل.  
 مستوى النسخ | مستوى الكتل (DRBD): ينسخ القسم أو وحدة تخزين القرص بالكامل. | مستوى البايت (SafeKit): ينسخ البيانات المعدلة فقط داخل الملفات.  
 الإعداد | معقد: تلزم خبرة في سطر الأوامر لبرمجة قيود الترتيب (IP الافتراضي، التحميل)، ونصوص الاستعادة، وقواعد النصاب (quorum) والعزل (fencing). | بسيط: وحدة تحكم ويب ووحدات تطبيقات جاهزة للاستخدام.  
-العزل (STONITH) | إلزامي لمنع تلف البيانات: يتطلب STONITH (Shoot The Other Node In The Head) عتادًا خاصًا (IPMI/iDRAC) لإيقاف تشغيل الخادم المعطل أو إعادة تشغيله. | قائم على البرمجيات: [حل مشكلة split-brain دون عتاد إضافي.](</ar/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+العزل (STONITH) | إلزامي لمنع تلف البيانات: يوقف STONITH (Shoot The Other Node In The Head) تشغيل الخادم المعطل أو يعيد تشغيله عبر جهاز عزل، مثل لوحة إدارة الخادم (IPMI/iDRAC/iLO) أو مؤقت مراقبة (watchdog) مع SBD أو واجهة API سحابية. | قائم على البرمجيات: [حل مشكلة split-brain دون عتاد إضافي.](</ar/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 الاسترجاع (failback) | يدوي وتقني: خطر تباعد البيانات أو حدوث split-brain أثناء إعادة المزامنة. | تلقائي وشفاف: إعادة مزامنة في الخلفية واسترجاع آمن.  
 الصيانة | تلزم مهارات متخصصة لتحديث كل مكوّن واستكشاف أخطائه وإصلاحها. | سهل الصيانة من قِبل مسؤولي الأنظمة عبر وحدة تحكم الويب.  
   
@@ -115,6 +137,10 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 ### هل يمكن لـ SafeKit توفير التوافر العالي لتطبيقات أخرى؟ {#can-safekit-provide-high-availability-for-applications-beyond-docker}
 
 نعم. **SafeKit** برنامج عام للتوافر العالي لـ **Windows وLinux**. يوفر **النسخ في الوقت الفعلي وتجاوز الفشل التلقائي** لأي مجلد أو خدمة أو قاعدة بيانات. ويدعم تقنيات عديدة: **الأجهزة الافتراضية Hyper-V وKVM**، و**Docker**، و**K3s**، و**التطبيقات السحابية**. يحمي SafeKit أحمال العمل الحرجة في أي بيئة تقنية معلومات، دون عتاد خاص.
+
+### هل يمكنني تشغيل عدة حاويات Docker في مجموعة نشط-نشط؟ {#can-i-run-several-docker-containers-in-an-active-active-cluster}
+
+نعم. انشر وحدة **mirror.safe** لكل حاوية باسم مختلف. تنسخ كل وحدة حاويتها وتعيد تشغيلها بشكل مستقل، مع عنوان IP افتراضي خاص بها. تعمل بعض الحاويات على الخادم 1 وبعضها الآخر على الخادم 2، لذا يكون الخادمان نشطين. باستخدام وحدة تحكم SafeKit، يمكنك نقل كل حاوية من خادم إلى آخر لموازنة الحمل.
 
 
 {{%  insert-safekit-hub-ar  %}}

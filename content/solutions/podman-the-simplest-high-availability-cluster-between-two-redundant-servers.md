@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/solutions/podman-the-simplest-high-availa
 description: "Podman high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN."
 category: "solutions"
 lang: "en"
-topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, SafeKit High Availability Limitations, Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, SafeKit High Availability Limitations, Active-active Podman cluster with several containers, Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 ---
 
 # Podman high availability with zero data loss {#podman-high-availability-with-zero-data-loss}
@@ -61,6 +62,27 @@ SafeKit uses real-time synchronous replication and an **automatically switched v
 {{%  insert-safekit-usage-en  %}}
  
 
+## Active-active Podman cluster with several containers {#safekit-podman-active-active}
+
+![SafeKit Podman active-active cluster: container 1 is primary on server 1 and container 2 on server 2, each replicated in real time to the other server](/images/en/safekit-podman-active-active-720-720.svg "w:512")
+
+You can run several containers in the same 2-node cluster. Deploy the **mirror.safe** module several times under different names, one module for each container or group of containers. Each module has its own virtual IP address, its own replicated directories and its own restart scripts.
+
+Each module replicates the data of its container in real time and fails over independently. Container 1 can run on server 1 while container 2 runs on server 2: both servers are active and share the load. This is an **active-active cluster**. If a server fails, the other server runs all the containers.
+
+With the SafeKit web console, you can move each module from one server to the other to balance the load. Size each server so that it can run all the containers alone after a failover. A cluster can run up to 32 mirror modules.
+
+This is a simple alternative to **Kubernetes** for sites with two servers. It has clear limits: the load sharing is static (you decide which server runs each container), the cluster has only 2 nodes, and there is no automatic scheduling or scaling of containers. In return, it is much simpler to deploy and to operate: there is no control plane, no etcd quorum with 3 nodes, and no Ingress or distributed storage layer to manage.
+
+Criterion | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+Minimum nodes for HA | 2 | 3 control-plane nodes (etcd quorum) | 3 managers (Raft quorum) | 3 servers (Raft quorum)  
+Replication of persistent data | Built in: synchronous replication | Separate storage layer: SAN/NAS or distributed storage (CSI) | External storage (volume plugins or CSI) | External storage (CSI plugins)  
+Load sharing | Static: you choose the server of each container | Automatic scheduling and scaling | Automatic scheduling of replicated services | Automatic scheduling  
+Deployment and operation | Simple: one product and a web console | Complex: control plane, networking and storage to manage | Simpler than Kubernetes | Simpler than Kubernetes  
+
+Kubernetes is a registered trademark of The Linux Foundation. Docker and Docker Swarm are trademarks of Docker, Inc. HashiCorp and Nomad are trademarks of HashiCorp, Inc.
+
 ## Comparison: SafeKit SANless Cluster vs. Traditional Podman HA {#safekit-podman-comparison}
 
 Feature | Traditional HA (Kubernetes / shared storage) | SafeKit (SANless mirror)  
@@ -79,7 +101,7 @@ Feature | Linux HA stack (Pacemaker + Corosync + DRBD) | SafeKit (SANless mirror
 Architecture | Modular: 3 or more separate tools and kernel modules to manage. | All-in-one: a single software for replication and failover.  
 Replication level | Block-level (DRBD): replicates the whole partition or disk volume. | Byte-level (SafeKit): replicates only the modified data inside the files.  
 Configuration | Complex: command-line expertise is required to program ordering constraints (virtual IP, mounts), recovery scripts and quorum/fencing rules. | Simple: web console and ready-to-use application modules.  
-Fencing (STONITH) | Required to prevent data corruption: STONITH (Shoot The Other Node In The Head) needs special hardware (IPMI/iDRAC) to power off or reboot the failed server. | Software-based: [split-brain resolution without extra hardware.](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Fencing (STONITH) | Required to prevent data corruption: STONITH (Shoot The Other Node In The Head) powers off or reboots the failed server through a fence device, such as the server management board (IPMI/iDRAC/iLO), a watchdog with SBD or a cloud API. | Software-based: [split-brain resolution without extra hardware.](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manual and technical: risk of data divergence or split-brain during resynchronization. | Automatic and transparent: background resynchronization and safe failback.  
 Maintenance | Specialized skills are required to update and troubleshoot each component. | Easy to maintain by system administrators with the web console.  
   
@@ -114,6 +136,10 @@ Most SANless solutions, such as DRBD, use **block-level replication**. **SafeKit
 ### Can SafeKit provide high availability for other applications? {#can-safekit-provide-high-availability-for-applications-beyond-podman}
 
 Yes. **SafeKit** is generic high availability software for **Windows and Linux**. It provides **real-time replication and automatic failover** for any directory, service or database. It supports many technologies: **Hyper-V and KVM virtual machines**, **Podman**, **K3s** and **cloud applications**. SafeKit protects critical workloads in any IT environment, with no special hardware.
+
+### Can I run several Podman containers in an active-active cluster? {#can-i-run-several-podman-containers-in-an-active-active-cluster}
+
+Yes. Deploy one **mirror.safe** module for each container, under a different name. Each module replicates and restarts its container independently, with its own virtual IP address. Some containers run on server 1 and others on server 2, so both servers are active. With the SafeKit console, you can move each container from one server to the other to balance the load.
 
 
 {{%  insert-safekit-hub-en  %}}

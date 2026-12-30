@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/es/solutions/docker-container-high-availa
 description: "Alta disponibilidad de Docker con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN."
 category: "solutions"
 lang: "es"
-topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Docker, ¿Cómo funciona el clúster mirror de SafeKit para Docker?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Docker, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Docker?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Docker, ¿Cómo funciona el clúster mirror de SafeKit para Docker?, Limitaciones de la alta disponibilidad de SafeKit, Clúster Docker activo-activo con varios contenedores, Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Docker, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Docker?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilidad de contenedores con SafeKit: contenedores replicados en tiempo real entre dos servidores con conmutación automática"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit utiliza replicación síncrona en tiempo real y una **dirección IP virt
 {{%  insert-safekit-usage-es  %}}
  
 
+## Clúster Docker activo-activo con varios contenedores {#safekit-docker-active-active}
+
+![Clúster Docker activo-activo de SafeKit: el contenedor 1 es primario en el servidor 1 y el contenedor 2 en el servidor 2, cada uno replicado en tiempo real en el otro servidor](/images/es/safekit-docker-active-active-720-720.svg "w:512")
+
+Puede ejecutar varios contenedores en el mismo clúster de 2 nodos. Despliegue el módulo **mirror.safe** varias veces con nombres diferentes, un módulo por cada contenedor o grupo de contenedores. Cada módulo tiene su propia dirección IP virtual, sus propios directorios replicados y sus propios scripts de reinicio.
+
+Cada módulo replica los datos de su contenedor en tiempo real y realiza el failover de forma independiente. El contenedor 1 puede ejecutarse en el servidor 1 mientras el contenedor 2 se ejecuta en el servidor 2: ambos servidores están activos y se reparten la carga. Es un **clúster activo-activo**. Si un servidor falla, el otro servidor ejecuta todos los contenedores.
+
+Con la consola web de SafeKit, puede mover cada módulo de un servidor a otro para equilibrar la carga. Dimensione cada servidor para que pueda ejecutar solo todos los contenedores después de un failover. Un clúster puede ejecutar hasta 32 módulos mirror.
+
+Es una alternativa sencilla a **Kubernetes** para sitios con dos servidores. Tiene límites claros: el reparto de carga es estático (usted decide qué servidor ejecuta cada contenedor), el clúster solo tiene 2 nodos y no hay planificación ni escalado automático de contenedores. A cambio, es mucho más sencilla de desplegar y de operar: no hay plano de control, ni quórum etcd de 3 nodos, ni Ingress o capa de almacenamiento distribuido que gestionar.
+
+Criterio | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+Número mínimo de nodos para HA | 2 | 3 nodos de plano de control (quórum etcd) | 3 managers (quórum Raft) | 3 servidores (quórum Raft)  
+Replicación de datos persistentes | Integrada: replicación síncrona | Capa de almacenamiento separada: SAN/NAS o almacenamiento distribuido (CSI) | Almacenamiento externo (plugins de volumen o CSI) | Almacenamiento externo (plugins CSI)  
+Reparto de carga | Estático: usted elige el servidor de cada contenedor | Planificación y escalado automáticos | Planificación automática de servicios replicados | Planificación automática  
+Despliegue y operación | Sencillo: un solo producto y una consola web | Complejo: plano de control, red y almacenamiento que gestionar | Más sencillo que Kubernetes | Más sencillo que Kubernetes  
+
+Kubernetes es una marca registrada de The Linux Foundation. Docker y Docker Swarm son marcas de Docker, Inc. HashiCorp y Nomad son marcas de HashiCorp, Inc.
+
 ## Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Docker {#safekit-docker-comparison}
 
 Característica | HA tradicional (Kubernetes / almacenamiento compartido) | SafeKit (mirror sin SAN)  
@@ -80,7 +102,7 @@ Característica | Pila HA de Linux (Pacemaker + Corosync + DRBD) | SafeKit (mirr
 Arquitectura | Modular: 3 o más herramientas y módulos del kernel distintos que gestionar. | Todo en uno: un solo software para la replicación y la conmutación.  
 Nivel de replicación | Nivel de bloque (DRBD): replica toda la partición o el volumen de disco. | Nivel de byte (SafeKit): replica solo los datos modificados dentro de los archivos.  
 Configuración | Compleja: se necesita experiencia en línea de comandos para programar restricciones de orden (IP virtual, montajes), scripts de recuperación y reglas de quórum/fencing. | Sencilla: consola web y módulos de aplicación listos para usar.  
-Fencing (STONITH) | Obligatorio para evitar la corrupción de datos: STONITH (Shoot The Other Node In The Head) necesita hardware especial (IPMI/iDRAC) para apagar o reiniciar el servidor averiado. | Por software: [resolución del split brain sin hardware adicional.](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Fencing (STONITH) | Obligatorio para evitar la corrupción de datos: STONITH (Shoot The Other Node In The Head) apaga o reinicia el servidor averiado mediante un dispositivo de fencing, como la tarjeta de gestión del servidor (IPMI/iDRAC/iLO), un watchdog con SBD o una API de la nube. | Por software: [resolución del split brain sin hardware adicional.](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manual y técnico: riesgo de divergencia de datos o de split brain durante la resincronización. | Automático y transparente: resincronización en segundo plano y failback seguro.  
 Mantenimiento | Se necesitan conocimientos especializados para actualizar y diagnosticar cada componente. | Fácil de mantener por los administradores de sistemas con la consola web.  
   
@@ -115,6 +137,10 @@ La mayoría de las soluciones sin SAN, como DRBD, utilizan la **replicación a n
 ### ¿Puede SafeKit ofrecer alta disponibilidad para otras aplicaciones? {#can-safekit-provide-high-availability-for-applications-beyond-docker}
 
 Sí. **SafeKit** es un software de alta disponibilidad genérico para **Windows y Linux**. Ofrece **replicación en tiempo real y conmutación automática** para cualquier directorio, servicio o base de datos. Admite muchas tecnologías: **máquinas virtuales Hyper-V y KVM**, **Docker**, **K3s** y **aplicaciones en la nube**. SafeKit protege las cargas de trabajo críticas en cualquier entorno de TI, sin hardware especial.
+
+### ¿Puedo ejecutar varios contenedores Docker en un clúster activo-activo? {#can-i-run-several-docker-containers-in-an-active-active-cluster}
+
+Sí. Despliegue un módulo **mirror.safe** por cada contenedor, con un nombre diferente. Cada módulo replica y reinicia su contenedor de forma independiente, con su propia dirección IP virtual. Algunos contenedores se ejecutan en el servidor 1 y otros en el servidor 2, por lo que ambos servidores están activos. Con la consola de SafeKit, puede mover cada contenedor de un servidor a otro para equilibrar la carga.
 
 
 {{%  insert-safekit-hub-es  %}}

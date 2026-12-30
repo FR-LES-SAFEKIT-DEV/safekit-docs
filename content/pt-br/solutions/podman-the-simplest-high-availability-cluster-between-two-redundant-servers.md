@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/pt-br/solutions/podman-the-simplest-high-
 description: "Alta disponibilidade do Podman com o SafeKit: replicação síncrona dos dados dos contêineres e failover automático entre dois servidores Linux, sem SAN."
 category: "solutions"
 lang: "pt-br"
-topics: "Como o cluster mirror SafeKit sem SAN funciona com o Podman, Como funciona o cluster mirror SafeKit para Podman?, Limitações da alta disponibilidade SafeKit, Comparação: cluster SafeKit sem SAN e HA tradicional do Podman, Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD), Resumo da alta disponibilidade do Podman, Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "Como o cluster mirror SafeKit sem SAN funciona com o Podman, Como funciona o cluster mirror SafeKit para Podman?, Limitações da alta disponibilidade SafeKit, Cluster Podman ativo-ativo com vários contêineres, Comparação: cluster SafeKit sem SAN e HA tradicional do Podman, Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD), Resumo da alta disponibilidade do Podman, Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Podman?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilidade de contêineres com SafeKit: contêineres replicados em tempo real entre dois servidores com failover automático"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ O SafeKit usa replicação síncrona em tempo real e um **endereço IP virtual c
 {{%  insert-safekit-usage-pt-br  %}}
  
 
+## Cluster Podman ativo-ativo com vários contêineres {#safekit-podman-active-active}
+
+![Cluster Podman ativo-ativo do SafeKit: o contêiner 1 é primário no servidor 1 e o contêiner 2 no servidor 2, cada um replicado em tempo real no outro servidor](/images/pt-br/safekit-podman-active-active-720-720.svg "w:512")
+
+Você pode executar vários contêineres no mesmo cluster de 2 nós. Implante o módulo **mirror.safe** várias vezes com nomes diferentes, um módulo para cada contêiner ou grupo de contêineres. Cada módulo tem seu próprio endereço IP virtual, seus próprios diretórios replicados e seus próprios scripts de reinicialização.
+
+Cada módulo replica os dados do seu contêiner em tempo real e faz o failover de forma independente. O contêiner 1 pode ser executado no servidor 1 enquanto o contêiner 2 é executado no servidor 2: os dois servidores estão ativos e dividem a carga. É um **cluster ativo-ativo**. Se um servidor falhar, o outro servidor executa todos os contêineres.
+
+Com o console web do SafeKit, você pode mover cada módulo de um servidor para o outro para equilibrar a carga. Dimensione cada servidor para que ele possa executar sozinho todos os contêineres após um failover. Um cluster pode executar até 32 módulos mirror.
+
+É uma alternativa simples ao **Kubernetes** para locais com dois servidores. Ela tem limites claros: a divisão de carga é estática (você decide qual servidor executa cada contêiner), o cluster tem apenas 2 nós e não há agendamento nem escalonamento automático de contêineres. Em troca, é muito mais simples de implantar e operar: não há plano de controle, nem quórum etcd de 3 nós, nem Ingress ou camada de armazenamento distribuído para gerenciar.
+
+Critério | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+Número mínimo de nós para HA | 2 | 3 nós de plano de controle (quórum etcd) | 3 managers (quórum Raft) | 3 servidores (quórum Raft)  
+Replicação de dados persistentes | Integrada: replicação síncrona | Camada de armazenamento separada: SAN/NAS ou armazenamento distribuído (CSI) | Armazenamento externo (plugins de volume ou CSI) | Armazenamento externo (plugins CSI)  
+Divisão de carga | Estática: você escolhe o servidor de cada contêiner | Agendamento e escalonamento automáticos | Agendamento automático de serviços replicados | Agendamento automático  
+Implantação e operação | Simples: um único produto e um console web | Complexa: plano de controle, rede e armazenamento para gerenciar | Mais simples que o Kubernetes | Mais simples que o Kubernetes  
+
+Kubernetes é uma marca registrada da The Linux Foundation. Docker e Docker Swarm são marcas da Docker, Inc. HashiCorp e Nomad são marcas da HashiCorp, Inc.
+
 ## Comparação: cluster SafeKit sem SAN e HA tradicional do Podman {#safekit-podman-comparison}
 
 Recurso | HA tradicional (Kubernetes / armazenamento compartilhado) | SafeKit (mirror sem SAN)  
@@ -80,7 +102,7 @@ Recurso | Pilha de HA do Linux (Pacemaker + Corosync + DRBD) | SafeKit (mirror s
 Arquitetura | Modular: 3 ou mais ferramentas e módulos do kernel distintos para gerenciar. | Tudo em um: um único software para replicação e failover.  
 Nível de replicação | Nível de bloco (DRBD): replica a partição ou o volume de disco inteiro. | Nível de byte (SafeKit): replica apenas os dados modificados dentro dos arquivos.  
 Configuração | Complexa: é preciso dominar a linha de comando para programar restrições de ordem (IP virtual, montagens), scripts de recuperação e regras de quórum/fencing. | Simples: console web e módulos de aplicativos prontos para uso.  
-Fencing (STONITH) | Obrigatório para evitar a corrupção de dados: o STONITH (Shoot The Other Node In The Head) exige hardware especial (IPMI/iDRAC) para desligar ou reiniciar o servidor com falha. | Por software: [resolução de split brain sem hardware adicional.](</pt-br/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Fencing (STONITH) | Obrigatório para evitar a corrupção de dados: o STONITH (Shoot The Other Node In The Head) desliga ou reinicia o servidor com falha por meio de um dispositivo de fencing, como a placa de gerenciamento do servidor (IPMI/iDRAC/iLO), um watchdog com SBD ou uma API de nuvem. | Por software: [resolução de split brain sem hardware adicional.](</pt-br/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manual e técnico: risco de divergência de dados ou de split brain durante a ressincronização. | Automático e transparente: ressincronização em segundo plano e failback seguro.  
 Manutenção | São necessários conhecimentos especializados para atualizar e diagnosticar cada componente. | Fácil de manter pelos administradores de sistemas com o console web.  
   
@@ -115,6 +137,10 @@ A maioria das soluções sem SAN, como o DRBD, usa a **replicação em nível de
 ### O SafeKit pode oferecer alta disponibilidade para outros aplicativos? {#can-safekit-provide-high-availability-for-applications-beyond-podman}
 
 Sim. O **SafeKit** é um software de alta disponibilidade genérico para **Windows e Linux**. Ele oferece **replicação em tempo real e failover automático** para qualquer diretório, serviço ou banco de dados. Ele oferece suporte a muitas tecnologias: **máquinas virtuais Hyper-V e KVM**, **Podman**, **K3s** e **aplicativos em nuvem**. O SafeKit protege cargas de trabalho críticas em qualquer ambiente de TI, sem hardware especial.
+
+### Posso executar vários contêineres Podman em um cluster ativo-ativo? {#can-i-run-several-podman-containers-in-an-active-active-cluster}
+
+Sim. Implante um módulo **mirror.safe** para cada contêiner, com um nome diferente. Cada módulo replica e reinicia seu contêiner de forma independente, com seu próprio endereço IP virtual. Alguns contêineres são executados no servidor 1 e outros no servidor 2, portanto os dois servidores estão ativos. Com o console do SafeKit, você pode mover cada contêiner de um servidor para o outro para equilibrar a carga.
 
 
 {{%  insert-safekit-hub-pt-br  %}}

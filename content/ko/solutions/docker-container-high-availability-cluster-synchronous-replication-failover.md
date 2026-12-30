@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ko/solutions/docker-container-high-availa
 description: "SafeKit을 사용한 Docker 고가용성: 컨테이너 데이터의 동기식 복제와 두 Linux 서버 간 자동 페일오버를 SAN 없이 제공합니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 여러 컨테이너를 사용하는 액티브/액티브 Docker 클러스터, 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit은 실시간 동기식 복제와 **자동으로 전환되는 가상 IP �
 {{%  insert-safekit-usage-ko  %}}
  
 
+## 여러 컨테이너를 사용하는 액티브/액티브 Docker 클러스터 {#safekit-docker-active-active}
+
+![SafeKit Docker 액티브/액티브 클러스터: 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 기본으로 실행되며 각각 다른 서버로 실시간 복제됩니다](/images/ko/safekit-docker-active-active-720-720.svg "w:512")
+
+동일한 2노드 클러스터에서 여러 컨테이너를 실행할 수 있습니다. **mirror.safe** 모듈을 서로 다른 이름으로 여러 번 배포하여 컨테이너 또는 컨테이너 그룹마다 모듈 하나를 사용합니다. 각 모듈에는 자체 가상 IP 주소, 복제 디렉터리 및 재시작 스크립트가 있습니다.
+
+각 모듈은 해당 컨테이너의 데이터를 실시간으로 복제하고 독립적으로 페일오버합니다. 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 실행할 수 있습니다. 두 서버가 모두 활성 상태이며 부하를 분담합니다. 이것이 **액티브/액티브 클러스터**입니다. 한 서버에 장애가 발생하면 다른 서버가 모든 컨테이너를 실행합니다.
+
+SafeKit 웹 콘솔에서 부하를 분산하기 위해 각 모듈을 한 서버에서 다른 서버로 이동할 수 있습니다. 페일오버 후 한 서버가 모든 컨테이너를 단독으로 실행할 수 있도록 각 서버의 용량을 산정하십시오. 하나의 클러스터에서 최대 32개의 mirror 모듈을 실행할 수 있습니다.
+
+이는 서버가 2대인 사이트를 위한 **Kubernetes**의 간단한 대안입니다. 명확한 제한이 있습니다. 부하 분산은 정적이며(각 컨테이너를 실행할 서버를 사용자가 결정), 클러스터는 2노드뿐이고, 컨테이너의 자동 스케줄링이나 자동 확장은 없습니다. 그 대신 배포와 운영이 훨씬 간단합니다. 컨트롤 플레인, 3노드 etcd 쿼럼, Ingress 또는 분산 스토리지 계층을 관리할 필요가 없습니다.
+
+기준 | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+HA를 위한 최소 노드 수 | 2 | 컨트롤 플레인 노드 3개(etcd 쿼럼) | 매니저 3개(Raft 쿼럼) | 서버 3대(Raft 쿼럼)  
+영구 데이터 복제 | 내장: 동기 복제 | 별도 스토리지 계층: SAN/NAS 또는 분산 스토리지(CSI) | 외부 스토리지(볼륨 플러그인 또는 CSI) | 외부 스토리지(CSI 플러그인)  
+부하 분산 | 정적: 각 컨테이너의 서버를 사용자가 선택 | 자동 스케줄링 및 확장 | 복제된 서비스의 자동 스케줄링 | 자동 스케줄링  
+배포 및 운영 | 간단함: 단일 제품과 웹 콘솔 | 복잡함: 컨트롤 플레인, 네트워크, 스토리지 관리 필요 | Kubernetes보다 간단함 | Kubernetes보다 간단함  
+
+Kubernetes는 The Linux Foundation의 등록 상표입니다. Docker 및 Docker Swarm은 Docker, Inc.의 상표입니다. HashiCorp 및 Nomad는 HashiCorp, Inc.의 상표입니다.
+
 ## 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA {#safekit-docker-comparison}
 
 기능 | 기존 HA(Kubernetes / 공유 스토리지) | SafeKit(SAN 불필요 mirror)  
@@ -80,7 +102,7 @@ SafeKit은 실시간 동기식 복제와 **자동으로 전환되는 가상 IP �
 아키텍처 | 모듈형: 3개 이상의 개별 도구와 커널 모듈을 관리해야 합니다. | 올인원: 복제와 페일오버를 위한 하나의 소프트웨어입니다.  
 복제 수준 | 블록 수준(DRBD): 전체 파티션 또는 디스크 볼륨을 복제합니다. | 바이트 수준(SafeKit): 파일 내부의 변경된 데이터만 복제합니다.  
 구성 | 복잡함: 순서 제약 조건(가상 IP, 마운트), 복구 스크립트, 쿼럼/펜싱 규칙을 프로그래밍하려면 명령줄 전문 지식이 필요합니다. | 간단함: 웹 콘솔과 바로 사용할 수 있는 애플리케이션 모듈.  
-펜싱(STONITH) | 데이터 손상을 방지하기 위해 필수: STONITH(Shoot The Other Node In The Head)는 장애가 발생한 서버의 전원을 끄거나 재부팅하기 위한 특수 하드웨어(IPMI/iDRAC)가 필요합니다. | 소프트웨어 기반: [추가 하드웨어 없이 스플릿 브레인을 해결합니다.](</ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+펜싱(STONITH) | 데이터 손상을 방지하기 위해 필수: STONITH(Shoot The Other Node In The Head)는 펜스 장치를 통해 장애가 발생한 서버의 전원을 끄거나 재부팅합니다. 예를 들어 서버 관리 보드(IPMI/iDRAC/iLO), SBD를 사용하는 워치독 또는 클라우드 API가 있습니다. | 소프트웨어 기반: [추가 하드웨어 없이 스플릿 브레인을 해결합니다.](</ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 페일백 | 수동이며 기술적임: 재동기화 중 데이터 불일치 또는 스플릿 브레인의 위험이 있습니다. | 자동이며 투명함: 백그라운드 재동기화와 안전한 페일백.  
 유지 관리 | 각 구성 요소를 업데이트하고 문제를 해결하려면 전문 기술이 필요합니다. | 시스템 관리자가 웹 콘솔로 쉽게 유지 관리할 수 있습니다.  
   
@@ -115,6 +137,10 @@ DRBD와 같은 대부분의 SAN 불필요 솔루션은 **블록 수준 복제**�
 ### SafeKit은 다른 애플리케이션에도 고가용성을 제공할 수 있습니까? {#can-safekit-provide-high-availability-for-applications-beyond-docker}
 
 예. **SafeKit**은 **Windows 및 Linux**용 범용 고가용성 소프트웨어입니다. 모든 디렉터리, 서비스 또는 데이터베이스에 **실시간 복제 및 자동 페일오버**를 제공합니다. **Hyper-V 및 KVM 가상 머신**, **Docker**, **K3s**, **클라우드 애플리케이션** 등 다양한 기술을 지원합니다. SafeKit은 특수 하드웨어 없이 모든 IT 환경에서 중요한 워크로드를 보호합니다.
+
+### 액티브/액티브 클러스터에서 여러 Docker 컨테이너를 실행할 수 있습니까? {#can-i-run-several-docker-containers-in-an-active-active-cluster}
+
+예. 컨테이너마다 서로 다른 이름으로 **mirror.safe** 모듈을 하나씩 배포합니다. 각 모듈은 자체 가상 IP 주소를 사용하여 해당 컨테이너를 독립적으로 복제하고 재시작합니다. 일부 컨테이너는 서버 1에서, 나머지는 서버 2에서 실행되므로 두 서버가 모두 활성 상태입니다. SafeKit 콘솔에서 부하를 분산하기 위해 각 컨테이너를 한 서버에서 다른 서버로 이동할 수 있습니다.
 
 
 {{%  insert-safekit-hub-ko  %}}

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/de/solutions/docker-container-high-availa
 description: "Docker-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Containerdaten und automatisches Failover zwischen zwei Linux-Servern, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Grenzen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Grenzen der SafeKit-Hochverfügbarkeit, Aktiv-aktiv-Docker-Cluster mit mehreren Containern, Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container-Hochverfügbarkeit mit SafeKit: Container werden zwischen zwei Servern in Echtzeit repliziert und automatisch übernommen"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit nutzt synchrone Echtzeitreplikation und eine **automatisch umgeschaltete
 {{%  insert-safekit-usage-de  %}}
  
 
+## Aktiv-aktiv-Docker-Cluster mit mehreren Containern {#safekit-docker-active-active}
+
+![SafeKit-Docker-Aktiv-aktiv-Cluster: Container 1 ist auf Server 1 primär und Container 2 auf Server 2, jeweils in Echtzeit auf den anderen Server repliziert](/images/de/safekit-docker-active-active-720-720.svg "w:512")
+
+Sie können mehrere Container im selben 2-Knoten-Cluster betreiben. Stellen Sie das Modul **mirror.safe** mehrmals unter verschiedenen Namen bereit, ein Modul pro Container oder Containergruppe. Jedes Modul hat eine eigene virtuelle IP-Adresse, eigene replizierte Verzeichnisse und eigene Neustartskripte.
+
+Jedes Modul repliziert die Daten seines Containers in Echtzeit und führt das Failover unabhängig aus. Container 1 kann auf Server 1 laufen, während Container 2 auf Server 2 läuft: Beide Server sind aktiv und teilen sich die Last. Das ist ein **Aktiv-aktiv-Cluster**. Fällt ein Server aus, führt der andere Server alle Container aus.
+
+Mit der SafeKit-Webkonsole können Sie jedes Modul von einem Server auf den anderen verschieben, um die Last zu verteilen. Dimensionieren Sie jeden Server so, dass er nach einem Failover alle Container allein ausführen kann. Ein Cluster kann bis zu 32 Mirror-Module ausführen.
+
+Dies ist eine einfache Alternative zu **Kubernetes** für Standorte mit zwei Servern. Sie hat klare Grenzen: Die Lastverteilung ist statisch (Sie legen fest, welcher Server welchen Container ausführt), der Cluster hat nur 2 Knoten, und es gibt keine automatische Planung oder Skalierung der Container. Dafür ist sie viel einfacher bereitzustellen und zu betreiben: keine Control Plane, kein etcd-Quorum mit 3 Knoten und weder Ingress noch eine verteilte Speicherschicht, die verwaltet werden müssen.
+
+Kriterium | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+Mindestanzahl Knoten für HA | 2 | 3 Control-Plane-Knoten (etcd-Quorum) | 3 Manager (Raft-Quorum) | 3 Server (Raft-Quorum)  
+Replikation persistenter Daten | Integriert: synchrone Replikation | Separate Speicherschicht: SAN/NAS oder verteilter Speicher (CSI) | Externer Speicher (Volume-Plugins oder CSI) | Externer Speicher (CSI-Plugins)  
+Lastverteilung | Statisch: Sie wählen den Server jedes Containers | Automatische Planung und Skalierung | Automatische Planung replizierter Dienste | Automatische Planung  
+Bereitstellung und Betrieb | Einfach: ein Produkt und eine Webkonsole | Komplex: Control Plane, Netzwerk und Speicher zu verwalten | Einfacher als Kubernetes | Einfacher als Kubernetes  
+
+Kubernetes ist eine eingetragene Marke der Linux Foundation. Docker und Docker Swarm sind Marken von Docker, Inc. HashiCorp und Nomad sind Marken von HashiCorp, Inc.
+
 ## Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA {#safekit-docker-comparison}
 
 Merkmal | Herkömmliche HA (Kubernetes / gemeinsamer Speicher) | SafeKit (Mirror ohne SAN)  
@@ -80,7 +102,7 @@ Merkmal | Linux-HA-Stack (Pacemaker + Corosync + DRBD) | SafeKit (Mirror ohne SA
 Architektur | Modular: 3 oder mehr separate Tools und Kernelmodule zu verwalten. | All-in-One: eine einzige Software für Replikation und Failover.  
 Replikationsebene | Blockebene (DRBD): repliziert die gesamte Partition bzw. das gesamte Volume. | Byte-Ebene (SafeKit): repliziert nur die geänderten Daten in den Dateien.  
 Konfiguration | Komplex: Kommandozeilen-Know-how ist nötig, um Reihenfolgeregeln (virtuelle IP, Mounts), Wiederherstellungsskripte und Quorum-/Fencing-Regeln zu programmieren. | Einfach: Webkonsole und sofort einsetzbare Anwendungsmodule.  
-Fencing (STONITH) | Erforderlich, um Datenbeschädigung zu verhindern: STONITH (Shoot The Other Node In The Head) benötigt spezielle Hardware (IPMI/iDRAC), um den ausgefallenen Server abzuschalten oder neu zu starten. | Softwarebasiert: [Split-Brain-Auflösung ohne zusätzliche Hardware.](</de/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+Fencing (STONITH) | Erforderlich, um Datenbeschädigung zu verhindern: STONITH (Shoot The Other Node In The Head) schaltet den ausgefallenen Server über ein Fencing-Gerät ab oder startet ihn neu, zum Beispiel über den Management-Controller des Servers (IPMI/iDRAC/iLO), einen Watchdog mit SBD oder eine Cloud-API. | Softwarebasiert: [Split-Brain-Auflösung ohne zusätzliche Hardware.](</de/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manuell und technisch: Risiko von Datenabweichungen oder Split-Brain bei der Resynchronisation. | Automatisch und transparent: Resynchronisation im Hintergrund und sicherer Failback.  
 Wartung | Spezialkenntnisse sind nötig, um jede Komponente zu aktualisieren und Fehler zu beheben. | Einfach zu warten durch Systemadministratoren mit der Webkonsole.  
   
@@ -115,6 +137,10 @@ Die meisten Lösungen ohne SAN, wie DRBD, nutzen **Replikation auf Blockebene**.
 ### Kann SafeKit Hochverfügbarkeit für andere Anwendungen bieten? {#can-safekit-provide-high-availability-for-applications-beyond-docker}
 
 Ja. **SafeKit** ist eine generische Hochverfügbarkeitssoftware für **Windows und Linux**. Sie bietet **Echtzeitreplikation und automatisches Failover** für jedes Verzeichnis, jeden Dienst und jede Datenbank. Sie unterstützt viele Technologien: **virtuelle Maschinen mit Hyper-V und KVM**, **Docker**, **K3s** und **Cloud-Anwendungen**. SafeKit schützt kritische Workloads in jeder IT-Umgebung, ohne spezielle Hardware.
+
+### Kann ich mehrere Docker-Container in einem Aktiv-aktiv-Cluster betreiben? {#can-i-run-several-docker-containers-in-an-active-active-cluster}
+
+Ja. Stellen Sie für jeden Container ein **mirror.safe**-Modul unter einem anderen Namen bereit. Jedes Modul repliziert und startet seinen Container unabhängig neu, mit einer eigenen virtuellen IP-Adresse. Einige Container laufen auf Server 1, andere auf Server 2, sodass beide Server aktiv sind. Mit der SafeKit-Konsole können Sie jeden Container von einem Server auf den anderen verschieben, um die Last zu verteilen.
 
 
 {{%  insert-safekit-hub-de  %}}

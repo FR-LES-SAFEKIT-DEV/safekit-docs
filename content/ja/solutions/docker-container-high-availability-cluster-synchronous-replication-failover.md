@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/solutions/docker-container-high-availa
 description: "SafeKit による Docker の高可用性：コンテナデータの同期レプリケーションと、2 台の Linux サーバー間の自動フェイルオーバー。SAN は不要です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携、Docker 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SAN 不要の SafeKit クラスターと従来の Docker HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Docker 高可用性のまとめ、FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携、Docker 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、複数のコンテナによるアクティブ/アクティブ Docker クラスター、比較：SAN 不要の SafeKit クラスターと従来の Docker HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Docker 高可用性のまとめ、FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-docker-active-active, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Docker"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit は、リアルタイムの同期レプリケーションと**自動的�
 {{%  insert-safekit-usage-ja  %}}
  
 
+## 複数のコンテナによるアクティブ/アクティブ Docker クラスター {#safekit-docker-active-active}
+
+![SafeKit Docker アクティブ/アクティブ クラスター：コンテナ 1 はサーバー 1 でプライマリ、コンテナ 2 はサーバー 2 でプライマリとなり、それぞれもう一方のサーバーにリアルタイムでレプリケートされます](/images/ja/safekit-docker-active-active-720-720.svg "w:512")
+
+同じ 2 ノードクラスターで複数のコンテナを実行できます。**mirror.safe** モジュールを異なる名前で複数回デプロイし、コンテナまたはコンテナグループごとに 1 つのモジュールを使用します。各モジュールは、独自の仮想 IP アドレス、レプリケートされるディレクトリ、再起動スクリプトを持ちます。
+
+各モジュールは、そのコンテナのデータをリアルタイムでレプリケートし、独立してフェイルオーバーします。コンテナ 1 をサーバー 1 で、コンテナ 2 をサーバー 2 で実行できます。両方のサーバーがアクティブで、負荷を分担します。これが**アクティブ/アクティブ クラスター**です。一方のサーバーに障害が発生すると、もう一方のサーバーがすべてのコンテナを実行します。
+
+SafeKit Web コンソールでは、負荷を分散するために各モジュールを一方のサーバーからもう一方のサーバーへ移動できます。フェイルオーバー後に 1 台ですべてのコンテナを実行できるよう、各サーバーのサイズを決めてください。1 つのクラスターで最大 32 個の mirror モジュールを実行できます。
+
+これは、サーバーが 2 台のサイト向けの **Kubernetes** のシンプルな代替手段です。明確な制限があります。負荷分散は静的（各コンテナを実行するサーバーはユーザーが決定）で、クラスターは 2 ノードのみであり、コンテナの自動スケジューリングや自動スケーリングはありません。その代わり、デプロイと運用ははるかにシンプルです。コントロールプレーン、3 ノードの etcd クォーラム、Ingress や分散ストレージ層を管理する必要はありません。
+
+項目 | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+HA に必要な最小ノード数 | 2 | コントロールプレーン 3 ノード（etcd クォーラム） | マネージャー 3 台（Raft クォーラム） | サーバー 3 台（Raft クォーラム）  
+永続データのレプリケーション | 内蔵：同期レプリケーション | 別のストレージ層：SAN/NAS または分散ストレージ（CSI） | 外部ストレージ（ボリュームプラグインまたは CSI） | 外部ストレージ（CSI プラグイン）  
+負荷分散 | 静的：各コンテナのサーバーをユーザーが選択 | 自動スケジューリングと自動スケーリング | レプリケートされたサービスの自動スケジューリング | 自動スケジューリング  
+デプロイと運用 | シンプル：1 つの製品と Web コンソール | 複雑：コントロールプレーン、ネットワーク、ストレージの管理が必要 | Kubernetes よりシンプル | Kubernetes よりシンプル  
+
+Kubernetes は The Linux Foundation の登録商標です。Docker および Docker Swarm は Docker, Inc. の商標です。HashiCorp および Nomad は HashiCorp, Inc. の商標です。
+
 ## 比較：SAN 不要の SafeKit クラスターと従来の Docker HA {#safekit-docker-comparison}
 
 機能 | 従来の HA（Kubernetes / 共有ストレージ） | SafeKit（SAN 不要の mirror）  
@@ -80,7 +102,7 @@ SafeKit は、リアルタイムの同期レプリケーションと**自動的�
 アーキテクチャ | モジュール型：3 つ以上の個別ツールとカーネルモジュールを管理する必要があります。 | オールインワン：レプリケーションとフェイルオーバーを 1 つのソフトウェアで実現します。  
 レプリケーションのレベル | ブロックレベル（DRBD）：パーティションまたはディスクボリューム全体をレプリケートします。 | バイトレベル（SafeKit）：ファイル内の変更されたデータのみをレプリケートします。  
 設定 | 複雑：順序制約（仮想 IP、マウント）、復旧スクリプト、クォーラム/フェンシングのルールをプログラムするには、コマンドラインの専門知識が必要です。 | シンプル：Web コンソールとすぐに使えるアプリケーションモジュール。  
-フェンシング（STONITH） | データ破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）では、障害が発生したサーバーの電源を切る、または再起動するための専用ハードウェア（IPMI/iDRAC）が必要です。 | ソフトウェアベース：[追加ハードウェアなしでスプリットブレインを解決します。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+フェンシング（STONITH） | データ破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）は、フェンスデバイスを使用して障害が発生したサーバーの電源を切るか再起動します。たとえば、サーバーの管理ボード（IPMI/iDRAC/iLO）、SBD 付きのウォッチドッグ、クラウド API などです。 | ソフトウェアベース：[追加ハードウェアなしでスプリットブレインを解決します。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 フェイルバック | 手動で技術的：再同期中にデータの不一致やスプリットブレインが発生するリスクがあります。 | 自動かつ透過的：バックグラウンドでの再同期と安全なフェイルバック。  
 保守 | 各コンポーネントの更新とトラブルシューティングには専門スキルが必要です。 | システム管理者が Web コンソールで簡単に保守できます。  
   
@@ -115,6 +137,10 @@ DRBD など、SAN 不要のソリューションの多くは**ブロックレベ
 ### SafeKit はほかのアプリケーションにも高可用性を提供できますか？ {#can-safekit-provide-high-availability-for-applications-beyond-docker}
 
 はい。**SafeKit** は **Windows と Linux** に対応した汎用の高可用性ソフトウェアです。あらゆるディレクトリ、サービス、データベースに**リアルタイムレプリケーションと自動フェイルオーバー**を提供します。**Hyper-V と KVM の仮想マシン**、**Docker**、**K3s**、**クラウドアプリケーション**など、多くのテクノロジーをサポートします。SafeKit は、専用ハードウェアなしで、あらゆる IT 環境の重要なワークロードを保護します。
+
+### アクティブ/アクティブ クラスターで複数の Docker コンテナを実行できますか？ {#can-i-run-several-docker-containers-in-an-active-active-cluster}
+
+はい。コンテナごとに異なる名前で **mirror.safe** モジュールを 1 つずつデプロイします。各モジュールは、独自の仮想 IP アドレスを使用して、そのコンテナを独立してレプリケートおよび再起動します。一部のコンテナはサーバー 1 で、その他はサーバー 2 で実行されるため、両方のサーバーがアクティブになります。SafeKit コンソールでは、負荷を分散するために各コンテナを一方のサーバーからもう一方のサーバーへ移動できます。
 
 
 {{%  insert-safekit-hub-ja  %}}

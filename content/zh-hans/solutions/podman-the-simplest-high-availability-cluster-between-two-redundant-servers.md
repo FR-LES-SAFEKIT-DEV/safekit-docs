@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/podman-the-simplest-hig
 description: "使用 SafeKit 实现 Podman 高可用性：在两台 Linux 服务器之间同步复制容器数据并自动故障转移，无需 SAN。"
 category: "solutions"
 lang: "zh-hans"
-topics: "无需 SAN 的 SafeKit mirror 集群如何与 Podman 配合工作, 适用于 Podman 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 比较：无需 SAN 的 SafeKit 集群与传统 Podman HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性总结, 常见问题：SafeKit 如何实现 Podman 的高可用性？"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "无需 SAN 的 SafeKit mirror 集群如何与 Podman 配合工作, 适用于 Podman 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 包含多个容器的双活 Podman 集群, 比较：无需 SAN 的 SafeKit 集群与传统 Podman HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性总结, 常见问题：SafeKit 如何实现 Podman 的高可用性？"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-podman-active-active, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 容器高可用性：容器在两台服务器之间实时复制，并自动进行故障转移"
@@ -17,6 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["Podman"]
+schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name": "Docker Swarm", "maker": "Docker, Inc."}, {"name": "HashiCorp Nomad", "maker": "HashiCorp"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -62,6 +63,27 @@ SafeKit 使用实时同步复制和**自动切换的虚拟 IP 地址**。其结�
 {{%  insert-safekit-usage-zh-hans  %}}
  
 
+## 包含多个容器的双活 Podman 集群 {#safekit-podman-active-active}
+
+![SafeKit Podman 双活集群：容器 1 在服务器 1 上为主节点，容器 2 在服务器 2 上为主节点，各自实时复制到另一台服务器](/images/zh-hans/safekit-podman-active-active-720-720.svg "w:512")
+
+您可以在同一个双节点集群中运行多个容器。以不同名称多次部署 **mirror.safe** 模块，每个容器或容器组对应一个模块。每个模块都有自己的虚拟 IP 地址、复制目录和重启脚本。
+
+每个模块实时复制其容器的数据，并独立进行故障转移。容器 1 可以在服务器 1 上运行，同时容器 2 在服务器 2 上运行：两台服务器都处于活动状态并分担负载。这就是**双活集群**。如果一台服务器发生故障，另一台服务器将运行所有容器。
+
+使用 SafeKit Web 控制台，您可以将每个模块从一台服务器移动到另一台服务器，以平衡负载。请确保每台服务器在故障转移后都能单独运行所有容器。一个集群最多可以运行 32 个 mirror 模块。
+
+对于只有两台服务器的站点，这是 **Kubernetes** 的一种简单替代方案。它有明确的限制：负载分担是静态的（由您决定每个容器在哪台服务器上运行），集群只有 2 个节点，并且没有容器的自动调度或自动扩缩容。作为回报，它的部署和运维要简单得多：无需管理控制平面、3 节点 etcd 仲裁、Ingress 或分布式存储层。
+
+标准 | SafeKit | Kubernetes | Docker Swarm | HashiCorp Nomad  
+---|---|---|---|---  
+实现 HA 的最少节点数 | 2 | 3 个控制平面节点（etcd 仲裁） | 3 个管理节点（Raft 仲裁） | 3 台服务器（Raft 仲裁）  
+持久数据复制 | 内置：同步复制 | 独立存储层：SAN/NAS 或分布式存储（CSI） | 外部存储（卷插件或 CSI） | 外部存储（CSI 插件）  
+负载分担 | 静态：由您选择每个容器的服务器 | 自动调度和扩缩容 | 自动调度复制服务 | 自动调度  
+部署和运维 | 简单：一个产品和一个 Web 控制台 | 复杂：需要管理控制平面、网络和存储 | 比 Kubernetes 更简单 | 比 Kubernetes 更简单  
+
+Kubernetes 是 The Linux Foundation 的注册商标。Docker 和 Docker Swarm 是 Docker, Inc. 的商标。HashiCorp 和 Nomad 是 HashiCorp, Inc. 的商标。
+
 ## 比较：无需 SAN 的 SafeKit 集群与传统 Podman HA {#safekit-podman-comparison}
 
 功能 | 传统 HA（Kubernetes / 共享存储） | SafeKit（无 SAN 的 mirror）  
@@ -80,7 +102,7 @@ SafeKit 使用实时同步复制和**自动切换的虚拟 IP 地址**。其结�
 架构 | 模块化：需要管理 3 个或更多独立工具和内核模块。 | 一体化：单一软件实现复制和故障转移。  
 复制级别 | 块级（DRBD）：复制整个分区或磁盘卷。 | 字节级（SafeKit）：仅复制文件中已修改的数据。  
 配置 | 复杂：需要命令行专业知识来编写顺序约束（虚拟 IP、挂载）、恢复脚本以及仲裁/隔离规则。 | 简单：Web 控制台和即用型应用程序模块。  
-隔离（STONITH） | 为防止数据损坏而必需：STONITH（Shoot The Other Node In The Head）需要专用硬件（IPMI/iDRAC）来关闭或重启故障服务器。 | 基于软件：[无需额外硬件即可解决脑裂。](</zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
+隔离（STONITH） | 为防止数据损坏而必需：STONITH（Shoot The Other Node In The Head）通过隔离设备关闭或重启故障服务器，例如服务器管理板（IPMI/iDRAC/iLO）、配合 SBD 的看门狗或云 API。 | 基于软件：[无需额外硬件即可解决脑裂。](</zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 回切 | 手动且技术性强：重新同步期间存在数据不一致或脑裂的风险。 | 自动且透明：后台重新同步和安全回切。  
 维护 | 更新每个组件和排除故障需要专业技能。 | 系统管理员可通过 Web 控制台轻松维护。  
   
@@ -115,6 +137,10 @@ SafeKit 使用**自动切换的虚拟 IP（VIP）地址**。客户端连接到�
 ### SafeKit 能否为其他应用程序提供高可用性？ {#can-safekit-provide-high-availability-for-applications-beyond-podman}
 
 可以。**SafeKit** 是适用于 **Windows 和 Linux** 的通用高可用性软件。它可为任何目录、服务或数据库提供**实时复制和自动故障转移**。它支持多种技术：**Hyper-V 和 KVM 虚拟机**、**Podman**、**K3s** 以及**云应用程序**。SafeKit 无需专用硬件，即可在任何 IT 环境中保护关键工作负载。
+
+### 我可以在双活集群中运行多个 Podman 容器吗？ {#can-i-run-several-podman-containers-in-an-active-active-cluster}
+
+可以。为每个容器以不同名称部署一个 **mirror.safe** 模块。每个模块使用自己的虚拟 IP 地址，独立复制并重启其容器。部分容器在服务器 1 上运行，其他容器在服务器 2 上运行，因此两台服务器都处于活动状态。使用 SafeKit 控制台，您可以将每个容器从一台服务器移动到另一台服务器，以平衡负载。
 
 
 {{%  insert-safekit-hub-zh-hans  %}}
