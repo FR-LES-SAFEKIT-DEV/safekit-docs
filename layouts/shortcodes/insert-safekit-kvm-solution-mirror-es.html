@@ -16,7 +16,7 @@
   * **Cualquier hardware:** puede utilizar servidores de cualquier marca, con cualquier tipo de almacenamiento interno. También puede reutilizar sus servidores existentes.
   * **Operación sencilla:** no necesita un experto en clustering. Los módulos listos para usar y una sola consola web reducen el tiempo de implementación y de supervisión diaria.
   * **Licencia perpetua:** paga una sola vez. No hay suscripción obligatoria ni subidas de precio anuales imprevistas.
-  * **Solo dos servidores:** la mayoría de los clústeres necesitan un tercer servidor testigo para evitar el split-brain. SafeKit solo necesita dos servidores. Ahorra en hardware, energía y espacio en rack.
+  * **Solo dos servidores:** la mayoría de los clústeres necesitan un testigo de quórum (un tercer servidor, un disco, un recurso compartido de archivos o un testigo en la nube) para evitar el split-brain. SafeKit solo necesita dos servidores. Ahorra en hardware, energía y espacio en rack.
 
 SafeKit es una capa de software ligera. Ofrece alta disponibilidad de nivel empresarial por una fracción del coste de las suites de virtualización tradicionales.
 
@@ -97,7 +97,7 @@ Si replica varias VM, la consola muestra un widget PRIM/SECOND para cada VM. Cad
 | Característica | SafeKit | Solución empresarial (p. ej., VMware) | KVM open source estándar |
 |---|---|---|---|
 | Arquitectura | Sin recursos compartidos (sin SAN) | Almacenamiento compartido (SAN o vSAN) | Compleja (Ceph o DRBD) |
-| Alta disponibilidad | Espejo síncrono en 2 servidores | 3 servidores como mínimo (testigo vSAN) | Manual, o quórum con 3 servidores |
+| Alta disponibilidad | Espejo síncrono en 2 servidores | 2 servidores más un host testigo vSAN | Manual, o quórum con un tercer servidor o un dispositivo de quórum externo |
 | Replicación | A nivel de byte, en los archivos | A nivel de bloque, en los discos (vSAN) | Variable (archivo o bloque) |
 | Failover | Automático | Automático (vSphere HA) | Scripts complejos |
 | TCO | Bajo (licencia perpetua) | Alto (suscripciones anuales) | OPEX alto (mantenimiento) |
@@ -141,7 +141,7 @@ SafeKit admite ambos modelos:
 La mayoría de los clústeres KVM necesitan un sistema de archivos distribuido (como Ceph) o una SAN para el failover de las VM. SafeKit utiliza una **arquitectura sin recursos compartidos** y es sencillo de gestionar:
 
   * **Replicación en tiempo real integrada:** SafeKit replica las VM de forma síncrona. No necesita gestionar una capa de almacenamiento separada.
-  * **Solo dos servidores:** otros clústeres suelen necesitar un tercer servidor testigo para el quórum. SafeKit solo necesita dos servidores.  
+  * **Solo dos servidores:** otros clústeres suelen necesitar un testigo de quórum (un tercer servidor, un disco, un recurso compartido de archivos o un testigo en la nube). SafeKit solo necesita dos servidores.  
 [Más información sobre el mecanismo de heartbeat y quórum de SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Una sola consola:** la consola web de SafeKit gestiona el failover de las VM, la replicación y el balanceo de carga. No necesita un experto en clustering.
   * **Checkers:** SafeKit detecta cuándo falla una VM. Entonces reinicia la VM localmente o la conmuta al otro servidor. Puede añadir checkers personalizados para su entorno.
@@ -150,7 +150,7 @@ La mayoría de los clústeres KVM necesitan un sistema de archivos distribuido (
 
 SafeKit necesita una infraestructura mínima, sin reducir la fiabilidad. Frente a VMware o a soluciones de código abierto complejas, ahorra en:
 
-  * **Servidores:** otras soluciones suelen necesitar tres servidores para el quórum. SafeKit solo necesita **dos servidores**.
+  * **Servidores:** otras soluciones suelen necesitar un tercer servidor u otro testigo de quórum. SafeKit solo necesita **dos servidores**.
   * **Almacenamiento:** SafeKit utiliza discos locales. No necesita una SAN, un vSAN ni una red de almacenamiento dedicada.
   * **Suscripciones:** SafeKit tiene una **licencia perpetua**. El software es suyo. No hay suscripción obligatoria ni subidas de precio anuales inesperadas.
   * **Costes operativos (OPEX):** no necesita formación específica ni consultores externos para el mantenimiento.

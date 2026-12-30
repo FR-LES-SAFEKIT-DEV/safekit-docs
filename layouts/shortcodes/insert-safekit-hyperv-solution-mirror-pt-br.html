@@ -16,7 +16,7 @@
   * **Qualquer hardware:** você pode usar servidores de qualquer marca, com qualquer tipo de armazenamento interno. Você também pode reutilizar seus servidores existentes.
   * **Operação simples:** você não precisa de um especialista em clustering. Módulos prontos para uso e um único console web reduzem o tempo de implantação e de monitoramento diário.
   * **Licença perpétua:** você paga uma única vez. Não há assinatura obrigatória nem aumento de preço anual inesperado.
-  * **Apenas dois servidores:** a maioria dos clusters precisa de um terceiro servidor testemunha para evitar o split-brain. O SafeKit precisa de apenas dois servidores. Você economiza em hardware, energia e espaço em rack.
+  * **Apenas dois servidores:** a maioria dos clusters precisa de uma testemunha de quórum (um terceiro servidor, um disco, um compartilhamento de arquivos ou uma testemunha de nuvem) para evitar o split-brain. O SafeKit precisa de apenas dois servidores. Você economiza em hardware, energia e espaço em rack.
 
 O SafeKit é uma camada de software leve. Ele oferece alta disponibilidade de nível empresarial por uma fração do custo das suítes de virtualização tradicionais.
 
@@ -140,7 +140,7 @@ O SafeKit oferece suporte aos dois modelos:
 A maioria dos clusters Hyper-V precisa de uma SAN ou de uma vSAN para o failover das VMs. O SafeKit usa uma **arquitetura sem compartilhamento** e é simples de gerenciar:
 
   * **Replicação em tempo real integrada:** o SafeKit replica as VMs de forma síncrona. Você não precisa gerenciar uma camada de armazenamento separada.
-  * **Apenas dois servidores:** outros clusters geralmente precisam de um terceiro servidor testemunha para o quórum. O SafeKit precisa de apenas dois servidores.  
+  * **Apenas dois servidores:** outros clusters geralmente precisam de uma testemunha de quórum (um terceiro servidor, um disco, um compartilhamento de arquivos ou uma testemunha de nuvem). O SafeKit precisa de apenas dois servidores.  
 [Saiba mais sobre o mecanismo de heartbeat e quórum do SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Um único console:** o console web do SafeKit gerencia o failover das VMs, a replicação e o balanceamento de carga. Você não precisa de um especialista em clustering.
   * **Checkers:** o SafeKit detecta quando uma VM trava. Ele então reinicia a VM localmente ou faz o failover para o outro servidor. Você pode adicionar checkers personalizados para o seu ambiente.
@@ -149,7 +149,7 @@ A maioria dos clusters Hyper-V precisa de uma SAN ou de uma vSAN para o failover
 
 O SafeKit precisa de uma infraestrutura mínima, sem reduzir a confiabilidade. Em relação ao VMware ou a soluções open source complexas, você economiza em:
 
-  * **Servidores:** outras soluções geralmente precisam de três servidores para o quórum. O SafeKit precisa de apenas **dois servidores**.
+  * **Servidores:** outras soluções geralmente precisam de um terceiro servidor ou de outra testemunha de quórum. O SafeKit precisa de apenas **dois servidores**.
   * **Armazenamento:** o SafeKit usa discos locais. Você não precisa de SAN, de vSAN nem de uma rede de armazenamento dedicada.
   * **Assinaturas:** o SafeKit tem uma **licença perpétua**. O software é seu. Não há assinatura obrigatória nem aumentos de preço anuais inesperados.
   * **Custos operacionais (OPEX):** você não precisa de treinamento específico nem de consultores externos para a manutenção.

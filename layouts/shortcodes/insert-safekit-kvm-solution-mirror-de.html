@@ -16,7 +16,7 @@
   * **Beliebige Hardware:** Sie können Server jeder Marke mit jeder Art von internem Speicher verwenden. Sie können auch Ihre vorhandenen Server weiter nutzen.
   * **Einfacher Betrieb:** Sie benötigen keinen Clustering-Experten. Gebrauchsfertige Module und eine einzige Webkonsole verkürzen die Zeit für Bereitstellung und tägliche Überwachung.
   * **Unbefristete Lizenz:** Sie zahlen einmal. Es gibt kein Pflichtabonnement und keine unerwartete jährliche Preiserhöhung.
-  * **Nur zwei Server:** Die meisten Cluster benötigen einen dritten Witness-Server, um Split-Brain zu vermeiden. SafeKit benötigt nur zwei Server. Sie sparen Hardware, Strom und Platz im Rack.
+  * **Nur zwei Server:** Die meisten Cluster benötigen einen Quorumzeugen (einen dritten Server, einen Datenträger, eine Dateifreigabe oder einen Cloudzeugen), um Split-Brain zu vermeiden. SafeKit benötigt nur zwei Server. Sie sparen Hardware, Strom und Platz im Rack.
 
 SafeKit ist eine schlanke Softwareschicht. Es bietet Hochverfügbarkeit auf Unternehmensniveau zu einem Bruchteil der Kosten herkömmlicher Virtualisierungssuiten.
 
@@ -97,7 +97,7 @@ Wenn Sie mehrere VMs replizieren, zeigt die Konsole für jede VM ein PRIM/SECOND
 | Merkmal | SafeKit | Enterprise-Lösung (z. B. VMware) | Standard-Open-Source-KVM |
 |---|---|---|---|
 | Architektur | Shared-Nothing (kein SAN) | Gemeinsamer Speicher (SAN oder vSAN) | Komplex (Ceph oder DRBD) |
-| Hochverfügbarkeit | Synchroner Spiegel auf 2 Servern | Mindestens 3 Server (vSAN-Witness) | Manuell oder Quorum mit 3 Servern |
+| Hochverfügbarkeit | Synchroner Spiegel auf 2 Servern | 2 Server plus ein vSAN-Witness-Host | Manuell oder Quorum mit einem dritten Server oder einem externen Quorumgerät |
 | Replikation | Auf Byte-Ebene, für Dateien | Auf Block-Ebene, für Festplatten (vSAN) | Unterschiedlich (Datei oder Block) |
 | Failover | Automatisch | Automatisch (vSphere HA) | Komplexe Skripte |
 | TCO | Niedrig (unbefristete Lizenz) | Hoch (jährliche Abonnements) | Hohe OPEX (Wartung) |
@@ -141,7 +141,7 @@ SafeKit unterstützt beide Modelle:
 Die meisten KVM-Cluster benötigen ein verteiltes Dateisystem (wie Ceph) oder ein SAN für das Failover der VMs. SafeKit nutzt eine **Shared-Nothing-Architektur** und ist einfach zu verwalten:
 
   * **Integrierte Echtzeit-Replikation:** SafeKit repliziert die VMs synchron. Sie müssen keine separate Speicherschicht verwalten.
-  * **Nur zwei Server:** Andere Cluster benötigen oft einen dritten Witness-Server für das Quorum. SafeKit benötigt nur zwei Server.  
+  * **Nur zwei Server:** Andere Cluster benötigen oft einen Quorumzeugen (einen dritten Server, einen Datenträger, eine Dateifreigabe oder einen Cloudzeugen). SafeKit benötigt nur zwei Server.  
 [Mehr über den Heartbeat- und Quorum-Mechanismus von SafeKit erfahren](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Eine Konsole:** Die SafeKit-Webkonsole verwaltet das Failover der VMs, die Replikation und den Lastausgleich. Sie benötigen keinen Clustering-Experten.
   * **Checker:** SafeKit erkennt, wenn eine VM abstürzt. Es startet die VM dann lokal neu oder führt ein Failover auf den anderen Server aus. Sie können eigene Checker für Ihre Umgebung hinzufügen.
@@ -150,7 +150,7 @@ Die meisten KVM-Cluster benötigen ein verteiltes Dateisystem (wie Ceph) oder ei
 
 SafeKit benötigt eine minimale Infrastruktur, ohne die Zuverlässigkeit zu verringern. Im Vergleich zu VMware oder komplexen Open-Source-Lösungen sparen Sie bei:
 
-  * **Servern:** Andere Lösungen benötigen oft drei Server für das Quorum. SafeKit benötigt nur **zwei Server**.
+  * **Servern:** Andere Lösungen benötigen oft einen dritten Server oder einen anderen Quorumzeugen. SafeKit benötigt nur **zwei Server**.
   * **Speicher:** SafeKit nutzt lokale Festplatten. Sie benötigen kein SAN, kein vSAN und kein eigenes Speichernetzwerk.
   * **Abonnements:** SafeKit hat eine **unbefristete Lizenz**. Die Software gehört Ihnen. Es gibt kein Pflichtabonnement und keine unerwarteten jährlichen Preiserhöhungen.
   * **Betriebskosten (OPEX):** Sie benötigen weder spezielle Schulungen noch externe Berater für die Wartung.

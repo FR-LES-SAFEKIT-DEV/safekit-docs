@@ -16,7 +16,7 @@
   * **Any hardware:** you can use servers of any brand, with any type of internal storage. You can also reuse your existing servers.
   * **Simple operations:** you do not need a clustering expert. Ready-to-use modules and one web console reduce the time for deployment and daily monitoring.
   * **Perpetual license:** you pay once. There is no mandatory subscription and no unexpected annual price increase.
-  * **Only two servers:** most clusters need a third witness server to avoid split-brain. SafeKit needs only two servers. You save on hardware, power and rack space.
+  * **Only two servers:** most clusters need a quorum witness (a third server, a disk, a file share or a cloud witness) to avoid split-brain. SafeKit needs only two servers. You save on hardware, power and rack space.
 
 SafeKit is a light software layer. It provides enterprise-level high availability for a fraction of the cost of traditional virtualization suites.
 
@@ -140,7 +140,7 @@ SafeKit supports both models:
 Most Hyper-V clusters need a SAN or a vSAN for VM failover. SafeKit uses a **shared-nothing architecture** and is simple to manage:
 
   * **Built-in real-time replication:** SafeKit replicates the VMs synchronously. You do not need to manage a separate storage layer.
-  * **Only two servers:** other clusters often need a third witness server for the quorum. SafeKit needs only two servers.  
+  * **Only two servers:** other clusters often need a quorum witness (a third server, a disk, a file share or a cloud witness). SafeKit needs only two servers.  
 [Learn more about the SafeKit heartbeat and quorum mechanism](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **One console:** the SafeKit web console manages VM failover, replication and load balancing. You do not need a clustering expert.
   * **Checkers:** SafeKit detects when a VM crashes. It then restarts the VM locally or fails it over to the other server. You can add custom checkers for your environment.
@@ -149,7 +149,7 @@ Most Hyper-V clusters need a SAN or a vSAN for VM failover. SafeKit uses a **sha
 
 SafeKit needs a minimum infrastructure, without reducing reliability. Compared to VMware or complex open-source solutions, you save on:
 
-  * **Servers:** other solutions often need three servers for the quorum. SafeKit needs only **two servers**.
+  * **Servers:** other solutions often need a third server or another quorum witness. SafeKit needs only **two servers**.
   * **Storage:** SafeKit uses local disks. You do not need a SAN, a vSAN or a dedicated storage network.
   * **Subscriptions:** SafeKit has a **perpetual license**. You own the software. There is no mandatory subscription and no unexpected annual price increase.
   * **Operating costs (OPEX):** you do not need specific training or external consultants for maintenance.

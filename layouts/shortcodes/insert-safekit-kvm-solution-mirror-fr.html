@@ -16,7 +16,7 @@
   * **Tout matériel :** vous pouvez utiliser des serveurs de toute marque, avec tout type de stockage interne. Vous pouvez aussi réutiliser vos serveurs existants.
   * **Exploitation simple :** vous n’avez pas besoin d’un expert en clustering. Des modules prêts à l’emploi et une seule console web réduisent le temps de déploiement et de surveillance quotidienne.
   * **Licence perpétuelle :** vous payez une seule fois. Il n’y a ni abonnement obligatoire ni hausse de prix annuelle imprévue.
-  * **Seulement deux serveurs :** la plupart des clusters ont besoin d’un troisième serveur témoin pour éviter le split-brain. SafeKit n’a besoin que de deux serveurs. Vous économisez sur le matériel, l’électricité et l’espace en baie.
+  * **Seulement deux serveurs :** la plupart des clusters ont besoin d’un témoin de quorum (un troisième serveur, un disque, un partage de fichiers ou un témoin cloud) pour éviter le split-brain. SafeKit n’a besoin que de deux serveurs. Vous économisez sur le matériel, l’électricité et l’espace en baie.
 
 SafeKit est une couche logicielle légère. Il offre une haute disponibilité de niveau entreprise pour une fraction du coût des suites de virtualisation traditionnelles.
 
@@ -97,7 +97,7 @@ Si vous répliquez plusieurs VM, la console affiche un widget PRIM/SECOND pour c
 | Fonctionnalité | SafeKit | Solution d’entreprise (ex. VMware) | KVM open source standard |
 |---|---|---|---|
 | Architecture | Sans partage (pas de SAN) | Stockage partagé (SAN ou vSAN) | Complexe (Ceph ou DRBD) |
-| Haute disponibilité | Miroir synchrone sur 2 serveurs | 3 serveurs minimum (témoin vSAN) | Manuelle, ou quorum avec 3 serveurs |
+| Haute disponibilité | Miroir synchrone sur 2 serveurs | 2 serveurs plus un hôte témoin vSAN | Manuelle, ou quorum avec un troisième serveur ou un périphérique de quorum externe |
 | Réplication | Au niveau octet, sur les fichiers | Au niveau bloc, sur les disques (vSAN) | Variable (fichier ou bloc) |
 | Failover | Automatique | Automatique (vSphere HA) | Scripts complexes |
 | TCO | Faible (licence perpétuelle) | Élevé (abonnements annuels) | OPEX élevé (maintenance) |
@@ -141,7 +141,7 @@ SafeKit prend en charge les deux modèles :
 La plupart des clusters KVM ont besoin d’un système de fichiers distribué (comme Ceph) ou d’un SAN pour le failover des VM. SafeKit utilise une **architecture sans partage** et est simple à gérer :
 
   * **Réplication en temps réel intégrée :** SafeKit réplique les VM de façon synchrone. Vous n’avez pas à gérer une couche de stockage séparée.
-  * **Seulement deux serveurs :** les autres clusters ont souvent besoin d’un troisième serveur témoin pour le quorum. SafeKit n’a besoin que de deux serveurs.  
+  * **Seulement deux serveurs :** les autres clusters ont souvent besoin d’un témoin de quorum (un troisième serveur, un disque, un partage de fichiers ou un témoin cloud). SafeKit n’a besoin que de deux serveurs.  
 [En savoir plus sur le mécanisme de heartbeat et de quorum de SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Une seule console :** la console web SafeKit gère le failover des VM, la réplication et l’équilibrage de charge. Vous n’avez pas besoin d’un expert en clustering.
   * **Checkers :** SafeKit détecte le plantage d’une VM. Il redémarre alors la VM localement ou la bascule sur l’autre serveur. Vous pouvez ajouter des checkers personnalisés pour votre environnement.
@@ -150,7 +150,7 @@ La plupart des clusters KVM ont besoin d’un système de fichiers distribué (c
 
 SafeKit nécessite une infrastructure minimale, sans réduire la fiabilité. Par rapport à VMware ou à des solutions open source complexes, vous économisez sur :
 
-  * **Les serveurs :** les autres solutions ont souvent besoin de trois serveurs pour le quorum. SafeKit n’a besoin que de **deux serveurs**.
+  * **Les serveurs :** les autres solutions ont souvent besoin d’un troisième serveur ou d’un autre témoin de quorum. SafeKit n’a besoin que de **deux serveurs**.
   * **Le stockage :** SafeKit utilise des disques locaux. Vous n’avez besoin ni de SAN, ni de vSAN, ni de réseau de stockage dédié.
   * **Les abonnements :** SafeKit dispose d’une **licence perpétuelle**. Vous êtes propriétaire du logiciel. Il n’y a ni abonnement obligatoire ni hausse de prix annuelle imprévue.
   * **Les coûts d’exploitation (OPEX) :** vous n’avez besoin ni de formation spécifique ni de consultants externes pour la maintenance.

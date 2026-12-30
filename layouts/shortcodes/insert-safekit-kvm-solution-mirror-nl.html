@@ -16,7 +16,7 @@
   * **Elke hardware:** u kunt servers van elk merk gebruiken, met elk type interne opslag. U kunt ook uw bestaande servers hergebruiken.
   * **Eenvoudig beheer:** u hebt geen clusteringexpert nodig. Kant-en-klare modules en één webconsole verkorten de tijd voor implementatie en dagelijkse bewaking.
   * **Eeuwigdurende licentie:** u betaalt één keer. Er is geen verplicht abonnement en geen onverwachte jaarlijkse prijsverhoging.
-  * **Slechts twee servers:** de meeste clusters hebben een derde witness-server nodig om split-brain te voorkomen. SafeKit heeft slechts twee servers nodig. U bespaart op hardware, stroom en rackruimte.
+  * **Slechts twee servers:** de meeste clusters hebben een quorumwitness nodig (een derde server, een schijf, een bestandsshare of een cloudwitness) om split-brain te voorkomen. SafeKit heeft slechts twee servers nodig. U bespaart op hardware, stroom en rackruimte.
 
 SafeKit is een lichte softwarelaag. Het biedt hoge beschikbaarheid op ondernemingsniveau voor een fractie van de kosten van traditionele virtualisatiesuites.
 
@@ -97,7 +97,7 @@ Als u meerdere VM's repliceert, toont de console voor elke VM een PRIM/SECOND-wi
 | Kenmerk | SafeKit | Enterprise-oplossing (bijv. VMware) | Standaard open-source KVM |
 |---|---|---|---|
 | Architectuur | Shared-nothing (geen SAN) | Gedeelde opslag (SAN of vSAN) | Complex (Ceph of DRBD) |
-| Hoge beschikbaarheid | Synchrone spiegel op 2 servers | Minimaal 3 servers (vSAN-witness) | Handmatig, of quorum met 3 servers |
+| Hoge beschikbaarheid | Synchrone spiegel op 2 servers | 2 servers plus een vSAN-witnesshost | Handmatig, of quorum met een derde server of een extern quorumapparaat |
 | Replicatie | Op byteniveau, op bestanden | Op blokniveau, op schijven (vSAN) | Wisselend (bestand of blok) |
 | Failover | Automatisch | Automatisch (vSphere HA) | Complexe scripts |
 | TCO | Laag (eeuwigdurende licentie) | Hoog (jaarlijkse abonnementen) | Hoge OPEX (onderhoud) |
@@ -141,7 +141,7 @@ SafeKit ondersteunt beide modellen:
 De meeste KVM-clusters hebben een gedistribueerd bestandssysteem (zoals Ceph) of een SAN nodig voor de failover van VM's. SafeKit gebruikt een **shared-nothing-architectuur** en is eenvoudig te beheren:
 
   * **Ingebouwde realtime replicatie:** SafeKit repliceert de VM's synchroon. U hoeft geen aparte opslaglaag te beheren.
-  * **Slechts twee servers:** andere clusters hebben vaak een derde witness-server nodig voor het quorum. SafeKit heeft slechts twee servers nodig.  
+  * **Slechts twee servers:** andere clusters hebben vaak een quorumwitness nodig (een derde server, een schijf, een bestandsshare of een cloudwitness). SafeKit heeft slechts twee servers nodig.  
 [Meer informatie over het heartbeat- en quorummechanisme van SafeKit](/best-practises/heartbeat-failover-quorum-windows-linux-cluster/).
   * **Eén console:** de SafeKit-webconsole beheert de failover van VM's, de replicatie en de load balancing. U hebt geen clusteringexpert nodig.
   * **Checkers:** SafeKit detecteert wanneer een VM crasht. Het herstart de VM dan lokaal of voert een failover uit naar de andere server. U kunt eigen checkers toevoegen voor uw omgeving.
@@ -150,7 +150,7 @@ De meeste KVM-clusters hebben een gedistribueerd bestandssysteem (zoals Ceph) of
 
 SafeKit heeft een minimale infrastructuur nodig, zonder de betrouwbaarheid te verminderen. Ten opzichte van VMware of complexe opensourceoplossingen bespaart u op:
 
-  * **Servers:** andere oplossingen hebben vaak drie servers nodig voor het quorum. SafeKit heeft slechts **twee servers** nodig.
+  * **Servers:** andere oplossingen hebben vaak een derde server of een andere quorumwitness nodig. SafeKit heeft slechts **twee servers** nodig.
   * **Opslag:** SafeKit gebruikt lokale schijven. U hebt geen SAN, vSAN of apart opslagnetwerk nodig.
   * **Abonnementen:** SafeKit heeft een **eeuwigdurende licentie**. De software is van u. Er is geen verplicht abonnement en geen onverwachte jaarlijkse prijsverhoging.
   * **Operationele kosten (OPEX):** u hebt geen specifieke training of externe consultants nodig voor het onderhoud.
