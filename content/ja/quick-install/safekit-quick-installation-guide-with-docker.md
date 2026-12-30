@@ -36,9 +36,9 @@ schemaType: "TechArticle"
 
 ![SafeKit のインストール：Docker の高可用性（mirror.safe）](/images/ja/safekit-docker-5-1024-install.svg "w:512")
 
-![SafeKit Docker アクティブ/アクティブ クラスター：コンテナ 1 はサーバー 1 でプライマリ、コンテナ 2 はサーバー 2 でプライマリとなり、それぞれもう一方のサーバーにリアルタイムでレプリケートされます](/images/ja/safekit-docker-active-active-720-720.svg "w:512")
-
 アクティブ/アクティブ クラスターで複数のコンテナを実行するには、**mirror.safe** モジュールを異なる名前で複数回デプロイし、コンテナごとに 1 つのモジュールを使用します。このインストールガイドをモジュールごとに 1 回ずつ適用し、コンテナ名、レプリケートするディレクトリ、および独自の仮想 IP アドレスを設定します。その後、各モジュールのプライマリサーバーを選択して、2 台のサーバー間で負荷を分散できます。
+
+![SafeKit Docker アクティブ/アクティブ クラスター：コンテナ 1 はサーバー 1 でプライマリ、コンテナ 2 はサーバー 2 でプライマリとなり、それぞれもう一方のサーバーにリアルタイムでレプリケートされます](/images/ja/safekit-docker-active-active-720-720.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-ja app="Docker" mod="mirror"  %}}

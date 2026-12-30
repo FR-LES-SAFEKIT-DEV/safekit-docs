@@ -36,9 +36,9 @@ Guia passo a passo: instale o módulo SafeKit mirror.safe para Podman no Linux, 
 
 ![Instalar SafeKit para alta disponibilidade de Podman (mirror.safe)](/images/pt-br/safekit-podman-5-1024-install.svg "w:512")
 
-![Cluster Podman ativo-ativo do SafeKit: o contêiner 1 é primário no servidor 1 e o contêiner 2 no servidor 2, cada um replicado em tempo real no outro servidor](/images/pt-br/safekit-podman-active-active-720-720.svg "w:512")
-
 Para executar vários contêineres em um cluster ativo-ativo, implante o módulo **mirror.safe** várias vezes com nomes diferentes, um módulo para cada contêiner. Aplique este guia de instalação uma vez para cada módulo, com o nome do contêiner, seus diretórios replicados e seu próprio endereço IP virtual. Depois, você pode escolher o servidor primário de cada módulo para dividir a carga entre os dois servidores.
+
+![Cluster Podman ativo-ativo do SafeKit: o contêiner 1 é primário no servidor 1 e o contêiner 2 no servidor 2, cada um replicado em tempo real no outro servidor](/images/pt-br/safekit-podman-active-active-720-720.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-br app="Podman" mod="mirror"  %}}

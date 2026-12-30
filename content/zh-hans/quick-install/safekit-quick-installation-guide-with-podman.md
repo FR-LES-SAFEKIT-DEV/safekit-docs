@@ -36,9 +36,9 @@ schemaType: "TechArticle"
 
 ![安装 SafeKit：Podman 高可用（mirror.safe）](/images/zh-hans/safekit-podman-5-1024-install.svg "w:512")
 
-![SafeKit Podman 双活集群：容器 1 在服务器 1 上为主节点，容器 2 在服务器 2 上为主节点，各自实时复制到另一台服务器](/images/zh-hans/safekit-podman-active-active-720-720.svg "w:512")
-
 要在双活集群中运行多个容器，请以不同名称多次部署 **mirror.safe** 模块，每个容器对应一个模块。对每个模块分别应用一次本安装指南，设置容器名称、复制目录和独立的虚拟 IP 地址。然后，您可以为每个模块选择主服务器，从而在两台服务器之间分担负载。
+
+![SafeKit Podman 双活集群：容器 1 在服务器 1 上为主节点，容器 2 在服务器 2 上为主节点，各自实时复制到另一台服务器](/images/zh-hans/safekit-podman-active-active-720-720.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Podman" mod="mirror"  %}}

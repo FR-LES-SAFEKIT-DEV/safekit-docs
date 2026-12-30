@@ -36,9 +36,9 @@ Schritt für Schritt: Installieren Sie das SafeKit-Modul mirror.safe für Docker
 
 ![SafeKit installieren: Hochverfügbarkeit für Docker (mirror.safe)](/images/de/safekit-docker-5-1024-install.svg "w:512")
 
-![SafeKit-Docker-Aktiv-aktiv-Cluster: Container 1 ist auf Server 1 primär und Container 2 auf Server 2, jeweils in Echtzeit auf den anderen Server repliziert](/images/de/safekit-docker-active-active-720-720.svg "w:512")
-
 Um mehrere Container in einem Aktiv-aktiv-Cluster auszuführen, stellen Sie das Modul **mirror.safe** mehrmals unter verschiedenen Namen bereit, ein Modul pro Container. Wenden Sie diese Installationsanleitung für jedes Modul einmal an, mit dem Containernamen, seinen replizierten Verzeichnissen und seiner eigenen virtuellen IP-Adresse. Anschließend können Sie den primären Server jedes Moduls wählen, um die Last auf beide Server zu verteilen.
+
+![SafeKit-Docker-Aktiv-aktiv-Cluster: Container 1 ist auf Server 1 primär und Container 2 auf Server 2, jeweils in Echtzeit auf den anderen Server repliziert](/images/de/safekit-docker-active-active-720-720.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-de app="Docker" mod="mirror"  %}}

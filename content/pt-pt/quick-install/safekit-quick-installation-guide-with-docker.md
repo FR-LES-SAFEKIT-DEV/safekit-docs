@@ -36,9 +36,9 @@ Guia passo a passo: instale o módulo SafeKit mirror.safe para Docker em Linux, 
 
 ![Instalar SafeKit: alta disponibilidade de Docker (mirror.safe)](/images/pt-pt/safekit-docker-5-1024-install.svg "w:512")
 
-![Cluster Docker ativo-ativo do SafeKit: o contentor 1 é primário no servidor 1 e o contentor 2 no servidor 2, cada um replicado em tempo real no outro servidor](/images/pt-pt/safekit-docker-active-active-720-720.svg "w:512")
-
 Para executar vários contentores num cluster ativo-ativo, implemente o módulo **mirror.safe** várias vezes com nomes diferentes, um módulo para cada contentor. Aplique este guia de instalação uma vez para cada módulo, com o nome do contentor, os seus diretórios replicados e o seu próprio endereço IP virtual. Depois, pode escolher o servidor primário de cada módulo para repartir a carga entre os dois servidores.
+
+![Cluster Docker ativo-ativo do SafeKit: o contentor 1 é primário no servidor 1 e o contentor 2 no servidor 2, cada um replicado em tempo real no outro servidor](/images/pt-pt/safekit-docker-active-active-720-720.svg "w:512")
 
 
 {{%  insert-safekit-mirror-guide-pt-pt app="Docker" mod="mirror"  %}}
