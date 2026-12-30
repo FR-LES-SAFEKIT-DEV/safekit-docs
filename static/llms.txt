@@ -10,26 +10,26 @@
 ## Home
 
 - [SafeKit: High Availability Software for Windows and Linux, Without a SAN](https://safekit.eviden.com/)
-  Topics: What SafeKit Does, Choose Your Protection Level, Ready-Made Modules For Your Applications, Customer Use Cases, Simple, Predictable Pricing, Know The Limits Before You Start, SafeKit High Availability Navigation Hub
+  Topics: What SafeKit does, Choose your protection level, Ready-made modules for your applications, Customer use cases, Simple and predictable pricing, Limitations to consider
 
 ## Product
 
 - [SafeKit: All-in-One SANless High Availability & Application Clustering Software](https://safekit.eviden.com/product/)
-  Topics: What is SafeKit?, SafeKit High Availability Navigation Hub, Why Choose SafeKit for Simple and Cost-Effective High Availability?, SafeKit Use Cases, Why an All-in-One SANless High Availability Product is Essential?, Choosing Your High Availability Strategy: VM HA vs. Application HA, SafeKit High Availability Limitations, SafeKit Technical Failover Tutorials & Demos, How the SafeKit mirror cluster works with Windows/Linux?, How the SafeKit cluster in farm mode works with Windows/Linux?, Comparison of SafeKit with Traditional High Availability (HA) Clusters, Architectural Differentiators: SafeKit Software-Defined vs. Hardware HA Clusters, Key Differentiators of the SafeKit Mirror Cluster, Key Differentiators of the SafeKit Farm Cluster, VM High Availability: SafeKit's SAN-Less vs. Hyper-V/VMware HA, SafeKit HA Free Trial & Technical Documentation, SafeKit Application Module Library: Ready-to-Use HA Solutions
+  Topics: What is SafeKit?, Why an All-in-One SANless High Availability Product is Essential?, Choosing Your High Availability Strategy: VM HA vs. Application HA, SafeKit Video Library, Comparison of SafeKit with Traditional High Availability (HA) Clusters, SafeKit HA Software Packages - Version 8.2
 
 ## Use Cases
 
 - [SafeKit customer use cases](https://safekit.eviden.com/use-cases/)
-  Topics: SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC, SafeKit for OCC, SafeKit for Edge, SafeKit for OEM
+  Topics: One day with SafeKit, SafeKit for VMS, SafeKit for EACS, SafeKit for SCADA, SafeKit for BMS, SafeKit for ATC
 
 - [OEM High Availability: Embedding SafeKit Clustering into Your Software](https://safekit.eviden.com/use-cases/application-clustering-software/)
-  Topics: The OEM high availability use case
+  Topics: The OEM high availability use case, SafeKit video: OEM high availability integration (4:22)
 
 - [Best and Worst High Availability Use Cases: A SafeKit Implementation Guide](https://safekit.eviden.com/use-cases/best-worst-use-cases-high-availability/)
-  Topics: Best use cases of SafeKit high availability, Worst use cases of SafeKit high availability, SafeKit High Availability Limitations
+  Topics: Best use cases
 
 - [High Availability and Redundancy for Building Management Systems (BMS)](https://safekit.eviden.com/use-cases/building-management-system-software-bms-redundancy/)
-  Topics: What is a building management system (BMS)?, Why a BMS software is critical?, Key players list in BMS, SafeKit brings two solutions for redundancy and high availability of a BMS software, SafeKit, a recognized solution on the security market
+  Topics: What is a building management system (BMS)?, Why is BMS software critical?, Key BMS vendors, SafeKit brings two solutions for redundancy and high availability of a BMS software
 
 - [Business Continuity and Disaster Recovery Software for 2-Node Clusters with SafeKit](https://safekit.eviden.com/use-cases/business-continuity-and-disaster-recovery-software/)
   Topics: Business continuity and disaster recovery software
@@ -38,19 +38,19 @@
   Topics: Business continuity in a distributed enterprise
 
 - [Edge High Availability Without a Data Center: SafeKit for OT & Distributed Sites](https://safekit.eviden.com/use-cases/edge-high-availability-without-a-data-center-safekit-for-ot-distributed-sites/)
-  Topics: The Edge HA Challenge, What Makes SafeKit the Natural Fit for Edge, Edge & Distributed Deployment Suitability, Why Edge OT Environments Are Different, Ideal Edge Use Cases, Edge vs. Data Center HA: Key Differences, Technical Minimum Requirements
+  Topics: The high availability challenge at the edge, Why SafeKit is the natural fit for edge computing, Edge and distributed deployment suitability, Why edge OT environments are different, Ideal use cases at the edge, Edge vs. data center high availability: key differences
 
 - [High Availability and Redundancy for Electronic Access Control Software (EACS)](https://safekit.eviden.com/use-cases/electronic-access-control-software-eacs-redundancy/)
-  Topics: What is an electronic access control system (EACS)?, Why an EACS software is critical?, Key players list in EACS, SafeKit brings two solutions for redundancy and high availability of a EACS software, SafeKit, a recognized solution on the security market
+  Topics: What is an electronic access control system (EACS)?, Why is EACS software critical?, Main EACS vendors, SafeKit brings two solutions for redundancy and high availability of a EACS software
 
 - [High Availability Software: Windows and Linux Clustering with SafeKit](https://safekit.eviden.com/use-cases/high-availability-software-ha-cluster-windows-linux/)
-  Topics: 30 seconds elevator pitch for SafeKit
+  Topics: 30 seconds elevator pitch for SafeKit, How SafeKit keeps critical applications available
 
 - [High Availability for Air Traffic Control Systems](https://safekit.eviden.com/use-cases/high-availability-air-traffic-control-system/)
-  Topics: Air Traffic Control Systems, Why is ATC critical?, SafeKit high availability for ATC, Real-world implementation at ADB Safegate
+  Topics: Air Traffic Control Systems, Why is air traffic control critical?, How SafeKit protects air traffic control, Real-world implementation at ADB SafeGate
 
 - [High Availability for Public Transport Centralized Control Room](https://safekit.eviden.com/use-cases/high-availability-public-transport-centralized-control-room/)
-  Topics: Paris Metro Centralized Control Room, Why is OCC critical?, SafeKit high availability for OCC, Real-world implementation at RATP
+  Topics: Public Transport Control Rooms, Why is the control room critical?, SafeKit high availability for public transport, Real-world implementation at RATP
 
 - [One Day with SafeKit | Critical Systems, Always Available](https://safekit.eviden.com/use-cases/one-day-with-safekit/)
   Topics: One day with SafeKit
@@ -59,10 +59,10 @@
   Topics: SafeKit brings two solutions for redundancy and high availability of a physical security software
 
 - [High Availability and Redundancy for SCADA and Industrial Control Systems (ICS)](https://safekit.eviden.com/use-cases/scada-software-redundancy-high-availability/)
-  Topics: What is a SCADA system?, Why a SCADA software is critical?, Key players list in SCADA software, SafeKit brings two solutions for redundancy and high availability of a SCADA software, SafeKit, a recognized solution on the SCADA market
+  Topics: What is a SCADA system?, Why is SCADA software critical?, Main SCADA software vendors, SafeKit brings two solutions for redundancy and high availability of a SCADA software, SafeKit a recognized solution on the SCADA market
 
 - [High Availability and Redundancy for Video Management Software (VMS)](https://safekit.eviden.com/use-cases/video-management-software-vms-redundancy/)
-  Topics: What is video management software (VMS)?, Why a VMS software is critical?, Key players list in VMS, SafeKit brings two solutions for redundancy and high availability of a VMS software, SafeKit, a recognized solution on the security market
+  Topics: What is video management software (VMS)?, Why is VMS software critical?, Main VMS vendors, SafeKit brings two solutions for redundancy and high availability of a VMS software
 
 ## Solutions
 
@@ -73,88 +73,145 @@ Topics common to most solutions below: Overview of the solution, How the SafeKit
 ### New Applications - Mirror clusters (synchronous replication)
 
 - [The Simplest Linux High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/linux-high-availability-software-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Linux?, How does SafeKit implement a high availability cluster for Linux without a SAN?, Native high availability for Linux vs. SafeKit
+  Compared with: Pacemaker, Corosync, DRBD
 - [The Simplest Windows High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/windows-high-availability-software-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Windows?, How does SafeKit implement a high availability cluster for Windows without a SAN?, Native high availability for Windows vs. SafeKit
+  Compared with: Windows Server Failover Clustering
 
 ### New Applications - Farm clusters (network load balancing)
 
 - [SafeKit: All-in-One Linux Load Balancing & High Availability Software](https://safekit.eviden.com/solutions/linux-load-balancing-failover/)
+  Topics: How does the SafeKit farm cluster work for Linux?, How does SafeKit implement network load balancing for Linux?
 - [SafeKit: All-in-One Windows Load Balancing & High Availability Software](https://safekit.eviden.com/solutions/windows-load-balancing-failover/)
+  Topics: How does the SafeKit farm cluster work for Windows?, How does SafeKit implement network load balancing for Windows?
 
 ### Physical Security / VMS clusters at the VM level
 Also: a recognized solution on the physical security market
 
 - [SafeKit High Availability for Bosch AMS: SANless Redundancy and Failover](https://safekit.eviden.com/solutions/bosch-ams-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
+  Topics: How does SafeKit implement a high availability cluster for Bosch AMS without a SAN?
 - [SafeKit High Availability for Bosch BIS: 2-Node Cluster Without Shared Disk](https://safekit.eviden.com/solutions/bosch-bis-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
+  Topics: How does SafeKit implement a high availability cluster for Bosch BIS without a SAN?
 - [SafeKit High Availability for Bosch BVMS: SANless Video Management Redundancy](https://safekit.eviden.com/solutions/bosch-bvms-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
+  Topics: How does SafeKit implement a high availability cluster for Bosch BVMS without a SAN?
 - [SafeKit High Availability for Hanwha Vision: SANless Building Management Redundancy](https://safekit.eviden.com/solutions/hanwha-vision-cluster-without-shared-storage-on-a-san/)
+  Topics: How does SafeKit implement a high availability cluster for Hanwha Vision without a SAN?
 - [SafeKit High Availability for Hanwha Wisenet: SANless BMS Redundancy](https://safekit.eviden.com/solutions/hanwha-wisenet-wave-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
+  Topics: How does SafeKit implement a high availability cluster for Hanwha Wisenet without a SAN?
 
 ### Physical Security / VMS clusters at the application level
 Also: a recognized solution on the physical security market
 
 - [The Simplest Milestone XProtect High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Milestone XProtect?, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?
 - [The Simplest Nedap High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/nedap-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Nedap?, How does SafeKit implement a high availability cluster for Nedap without a SAN?
 - [The Simplest Genetec SQL High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/genetec-sql-server-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  Topics: How does the SafeKit mirror cluster work for Genetec SQL?, How does SafeKit implement a high availability cluster for Genetec SQL without a SAN?
 - [Siemens Siveillance VMS High Availability: 2-Node Shared-Nothing Cluster with SafeKit](https://safekit.eviden.com/solutions/siemens-siveillance-vms-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  Topics: SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), How does the SafeKit mirror cluster work for Milestone XProtect?, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?
 
 ### Database clusters
 
 - [The Simplest Firebird High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/firebird-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Firebird?, How does SafeKit implement a high availability cluster for Firebird without a SAN?, Native high availability for Firebird vs. SafeKit
+  Compared with: Firebird
 - [The Simplest MariaDB High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/)
+  Topics: How does the SafeKit mirror cluster work for MariaDB?, How does SafeKit implement a high availability cluster for MariaDB without a SAN?, Native high availability for MariaDB vs. SafeKit
+  Compared with: MariaDB Galera Cluster, MariaDB MaxScale
 - [The Simplest MySQL High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/mysql-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for MySQL?, How does SafeKit implement a high availability cluster for MySQL without a SAN?, Native high availability for MySQL vs. SafeKit
+  Compared with: MySQL InnoDB Cluster
 - [The Simplest Oracle High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/oracle-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Oracle?, How does SafeKit implement a high availability cluster for Oracle without a SAN?, Native high availability for Oracle vs. SafeKit
+  Compared with: Oracle Data Guard, Oracle Real Application Clusters, Oracle Standard Edition High Availability
 - [The Simplest PostgreSQL High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/postgresql-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for PostgreSQL?, How does SafeKit implement a high availability cluster for PostgreSQL without a SAN?, Native high availability for PostgreSQL vs. SafeKit
+  Compared with: PostgreSQL, Patroni
 - [The Simplest Microsoft SQL Server High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/sql-server-high-availability-synchronous-replication-failover/)
+  Topics: How does the SafeKit mirror cluster work for Microsoft SQL Server?, How does SafeKit implement a high availability cluster for Microsoft SQL Server without a SAN?, Native high availability for SQL Server vs. SafeKit
+  Compared with: SQL Server Always On availability groups, SQL Server Always On failover cluster instances
 
 ### Web Server clusters
 
 - [SafeKit: All-in-One Apache Load Balancing & High Availability Software](https://safekit.eviden.com/solutions/apache-load-balancing-failover-2/)
+  Topics: How does the SafeKit farm cluster work for Apache?, How does SafeKit implement network load balancing for Apache?
 - [SafeKit: All-in-One IIS Load Balancing & High Availability Software](https://safekit.eviden.com/solutions/iis-load-balancing-failover/)
+  Topics: How does the SafeKit farm cluster work for IIS?, How does SafeKit implement network load balancing for IIS?
 - [SafeKit: All-in-One NGINX Load Balancing & High Availability Software](https://safekit.eviden.com/solutions/nginx-the-simplest-load-balancing-cluster-with-failover/)
+  Topics: How does the SafeKit farm cluster work for NGINX?, How does SafeKit implement network load balancing for NGINX?
 
 ### Siemens Product clusters
 Also: a recognized solution on the physical security market
 
 - [Siemens Desigo CC High Availability: SANless 2-Node Redundancy](https://safekit.eviden.com/solutions/siemens-desigo-cc-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens Desigo CC without a SAN?
 - [High Availability for Siemens SIMATIC PCS 7: 2-Node SANless Cluster](https://safekit.eviden.com/solutions/siemens-simatic-pcs-7-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens SIMATIC PCS7 without a SAN?, SafeKit a recognized solution on the SCADA market
 - [Siemens SIMATIC WinCC SCADA High Availability: 2-Node SANless Cluster](https://safekit.eviden.com/solutions/siemens-simatic-wincc-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens SIMATIC WinCC without a SAN?, SafeKit a recognized solution on the SCADA market
 - [High Availability and Redundancy for Siemens SiPass Access Control: 2-Node SANless Cluster](https://safekit.eviden.com/solutions/siemens-sipass-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens SiPass without a SAN?
 - [High Availability for Siemens SIPORT Access Control: SANless Redundancy & Failover](https://safekit.eviden.com/solutions/siemens-siport-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens SIPORT without a SAN?
 - [High Availability and Redundancy for Siemens Siveillance Suite: Active-Active SANless Clustering](https://safekit.eviden.com/solutions/siemens-siveillance-redundancy-high-availability-cluster-active-active/)
+  Topics: How does SafeKit implement a high availability cluster for Siemens Siveillance without a SAN?
 
 ### Virtual Machine clusters
 
 - [Simple Hyper-V High Availability Without Shared Storage (SAN)](https://safekit.eviden.com/solutions/hyper-v-replication-automatic-failover-load-balancing/)
+  Topics: How does SafeKit implement a high availability cluster for without a SAN?
 - [Simple Linux KVM High Availability without Shared Storage](https://safekit.eviden.com/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  Topics: SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM cluster work?, Comparison: SafeKit vs. traditional clustering, Video guide: configuring a SafeKit KVM cluster, How does SafeKit implement a high availability cluster for without a SAN?
 
 ### Container clusters
 Also: comparison vs. open-source Linux HA (Pacemaker/Corosync/DRBD)
 
 - [SafeKit: Docker High Availability & Real-Time Data Replication Software](https://safekit.eviden.com/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  Topics: How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary
+  Compared with: Kubernetes, Docker Swarm, HashiCorp Nomad, Pacemaker, Corosync, DRBD
 - [SafeKit: Podman High Availability & Real-Time Data Replication Software](https://safekit.eviden.com/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  Topics: How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary
+  Compared with: Kubernetes, Docker Swarm, HashiCorp Nomad, Pacemaker, Corosync, DRBD
 
 ### Kubernetes cluster
 
 - [Kubernetes K3s High Availability: 2-Node Synchronous Replication & Failover](https://safekit.eviden.com/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  Topics: Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn)
+  Compared with: K3s, MetalLB, Longhorn
 
 ### Mirror clusters in Cloud (synchronous replication)
 
 - [Amazon AWS High Availability: SafeKit Synchronous Replication & Failover](https://safekit.eviden.com/solutions/aws-high-availability-cluster-synchronous-replication-failover/)
+  Topics: Shared-nothing high availability for AWS: no shared disk and no data loss, How does the SafeKit mirror cluster work for AWS?
+  Compared with: AWS Elastic Disaster Recovery, Amazon EBS, Amazon FSx for NetApp ONTAP
 - [Google GCP High Availability: SafeKit Synchronous Replication & Failover](https://safekit.eviden.com/solutions/gcp-high-availability-cluster-synchronous-replication-failover/)
+  Topics: Shared-nothing high availability for GCP: no shared disk and no data loss, How does the SafeKit mirror cluster work for GCP?
+  Compared with: Regional Persistent Disk, Hyperdisk Balanced High Availability, Google Cloud Backup and DR
 - [Microsoft Azure High Availability: SafeKit Synchronous Replication & Failover](https://safekit.eviden.com/solutions/azure-high-availability-cluster-synchronous-replication-failover/)
+  Topics: Shared-nothing high availability for Azure: no shared disk and no data loss, How does the SafeKit mirror cluster work for Azure?
+  Compared with: Azure Site Recovery, Azure managed disks, Azure shared disks
 - [Cloud-Agnostic High Availability: SafeKit Synchronous Replication & Failover](https://safekit.eviden.com/solutions/cloud-high-availability-cluster-synchronous-replication-failover/)
+  Topics: Shared-nothing high availability for the cloud: no shared disk and no data loss, How does the SafeKit mirror cluster work for the cloud?, Native HA and DR options by cloud provider
+  Compared with: Azure Site Recovery, Azure managed disks, AWS Elastic Disaster Recovery, Amazon EBS, Amazon FSx for NetApp ONTAP, Regional Persistent Disk, Google Cloud Backup and DR, Filestore
 
 ### Farm clusters in Cloud (network load balancing)
 Also: enhances the native cloud load balancer with application-level monitoring and self-healing
 
 - [SafeKit: Amazon AWS Load Balancing & Application High Availability Farm Cluster](https://safekit.eviden.com/solutions/aws-load-balancing-cluster-failover/)
+  Compared with: Elastic Load Balancing, Amazon EC2 Auto Scaling
 - [SafeKit: Google GCP Load Balancing & Application High Availability Farm Cluster](https://safekit.eviden.com/solutions/gcp-load-balancing-cluster-failover/)
+  Compared with: Cloud Load Balancing, Compute Engine managed instance groups
 - [SafeKit: Microsoft Azure Load Balancing & Application High Availability Farm Cluster](https://safekit.eviden.com/solutions/azure-load-balancing-cluster-failover/)
+  Compared with: Azure Load Balancer, Azure Virtual Machine Scale Sets
 - [SafeKit: Cloud Load Balancing & Application High Availability Farm Cluster](https://safekit.eviden.com/solutions/cloud-load-balancing-cluster-failover/)
+  Compared with: Elastic Load Balancing, Amazon EC2 Auto Scaling, Azure Load Balancer, Azure Virtual Machine Scale Sets, Cloud Load Balancing, Compute Engine managed instance groups
 
 ### Other
 
 - [Cluster in cloud computing: a generic solution for Amazon AWS, Microsoft Azure, Google GCP and other clouds](https://safekit.eviden.com/solutions/cluster-in-cloud-computing-generic-solution-amazon-aws-microsoft-azure-google-gcp-other-clouds/)
+  Topics: Discover SafeKit in Microsoft Azure, Discover SafeKit in Google GCP, Discover SafeKit in Amazon AWS, Other cloud solutions with Eviden SafeKit
 
 ## Quick Installation Guides
 
@@ -170,84 +227,94 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Topics: What are the different high availability architectures and the different software clusters with SafeKit?, How to build high availability clusters with SafeKit?
 
 - [Active-Active Clustering Software with Real-Time Replication & Mutual Failover](https://safekit.eviden.com/architectures/active-active-cluster-real-time-replication/)
-  Topics: How the active active cluster with real-time replication works?
+  Topics: How Does an Active-Active Cluster with Real-Time Replication Work?
 
 - [Clustering Software for Farms and Mirrors: High Availability & Load Balancing](https://safekit.eviden.com/architectures/clustering-software-load-balancing-mirroring/)
   Topics: High availability and scalability of critical web and database applications with the SafeKit clustering software
 
 - [SafeKit: Real-Time Byte-Level File Replication & Mirror Cluster Software](https://safekit.eviden.com/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
-  Topics: How the SANless SafeKit Mirror Cluster Works with Windows or Linux, How the SafeKit software simply implements a SANless Windows or Linux high availability cluster?, How the SafeKit mirror cluster works with Windows or Linux?, SafeKit High Availability Limitations, Comparison: SafeKit for Windows or Linux vs. Other Clustering Solutions, Video Guide: Configuring a SafeKit HA mirror cluster
+  Topics: How does the SafeKit mirror cluster work for your critical applications?, How does SafeKit implement a high availability cluster for your critical applications without a SAN?
 
 - [N-1 Redundancy Clustering: High Availability for Multiple Applications with One Backup](https://safekit.eviden.com/architectures/n-1-redundancy/)
   Topics: High availability with data replication and application failover from N servers to 1
 
 - [SafeKit: All-in-One Windows or Linux Network Load Balancing & High Availability Software](https://safekit.eviden.com/architectures/network-load-balancing-cluster/)
-  Topics: The SafeKit Farm Cluster: Software-Only NLB and Automatic Failover for Windows/Linux, How the SafeKit software simply implements a Windows/Linux Network Load Balancing (NLB) cluster?, How the SafeKit cluster in farm mode works with Windows/Linux?, Comparison: SafeKit Farm Cluster for Windows/Linux vs. Other NLB Clustering Solutions, Video Guide: Configuring a SafeKit Farm NLB Cluster
+  Topics: How does the SafeKit farm cluster work for your critical applications?, How does SafeKit implement network load balancing for your critical applications?
 
 - [SafeKit Smart Console: Your High Availability Cluster in Your Pocket](https://safekit.eviden.com/architectures/safekit-smart-console-your-high-availability-cluster-in-your-pocket/)
-  Topics: Smart Console: Intuitive, Mobile, and Error-Free High Availability, How does a SafeKit mirror cluster work with the web console?, How does a SafeKit farm cluster work with the web console?, How to monitor multiple modules and multiple clusters via the web console?, How to monitor alerts in the console and manage email notifications?
+  Topics: Smart Console: intuitive and error-free high availability on desktop and mobile, How does a SafeKit mirror cluster work with the web console?, How does a SafeKit farm cluster work with the web console?, How to monitor multiple modules and multiple clusters via the web console?, How to monitor alerts in the console and manage email notifications?
 
 ## Best Practices
 
 - [High Availability Best Practices](https://safekit.eviden.com/best-practises/)
-  Topics: SafeKit Clustering Best Practices: HA Architecture, Replication & Redundancy
+  Topics: SafeKit Clustering Best Practices: HA Architecture Replication & Redundancy, Architecture & Design Patterns, High Availability & Disaster Recovery, Replication Strategies, Clustering & Failover, Storage & Infrastructure
 
 - [Alternative to SQL Server Always On: HA for Express and Standard Editions](https://safekit.eviden.com/best-practises/alternative-always-on-sql-server-express-standard-editions/)
-  Topics: Alternative to Always On SQL Server for express and standard editions, How the SafeKit mirror cluster works with Microsoft SQL Server?, Video Guide: Configuring a SafeKit HA mirror cluster for SQL Server
+  Topics: Alternative to Always On SQL Server for Express and Standard editions, SafeKit compared with SQL Server Always On, How does the SafeKit mirror cluster work for Microsoft SQL Server?, Video Guide: Configuring a SafeKit HA mirror cluster for SQL Server
+  Compared with: SQL Server Always On availability groups, SQL Server Always On failover cluster instances, Windows Server Failover Clustering
 
 - [Byte-Level File Replication vs. Block-Level Disk Replication for HA](https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/)
   Topics: Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication
+  Compared with: DRBD, Windows Server Storage Replica, SIOS DataKeeper, SIOS LifeKeeper, Windows Server Failover Clustering, Pacemaker, OpenText Availability, Arcserve Replication and High Availability, Neverfail Continuous
 
 - [Software Clustering vs. Hardware Clustering for High Availability](https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/)
-  Topics: Difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons
+  Topics: What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons
+  Compared with: Dell PowerStore, Dell PowerMax, NetApp ONTAP, Pure Storage FlashArray, F5 BIG-IP, NetScaler ADC, Progress Kemp LoadMaster, Windows Server Failover Clustering, VMware vSphere HA
 
 - [Data Replication Techniques for High Availability: A Complete Comparison](https://safekit.eviden.com/best-practises/data-replication-techniques/)
-  Topics: Data replication techniques at database level, disk level or file level?, Comparative tables between data replication techniques
+  Topics: Data replication techniques at database level disk level or file level?, Comparative tables between data replication techniques
+  Compared with: SQL Server Always On availability groups, Oracle Data Guard, PostgreSQL, MySQL InnoDB Cluster, Patroni, DRBD
 
 - [Heartbeat, Failover and Quorum in Windows and Linux Clusters](https://safekit.eviden.com/best-practises/heartbeat-failover-quorum-windows-linux-cluster/)
-  Topics: What are the different scenarios in case of network isolation in a cluster?, How heartbeats and failover work in a Windows or Linux cluster?, Split brain problem and quorum when servers are in two remote computer rooms, Simple cluster quorum with the SafeKit split brain checker
+  Topics: What are the different scenarios in case of network isolation in a cluster?, How do heartbeats and failover work in a Windows or Linux cluster?, Split brain and quorum with servers in two remote computer rooms, Simple cluster quorum with the SafeKit split brain checker
 
 - [High Availability Architectures & Software Clustering Best Practices](https://safekit.eviden.com/best-practises/high-availability-architectures-and-best-practices/)
   Topics: What are the high availability architectures and the best practices?, Comparative tables on high availability architectures and best practices
 
 - [HA Cluster vs. Fault Tolerant System: Choosing the Right Redundancy Strategy](https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/)
   Topics: What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance
+  Compared with: Stratus ftServer, VMware vSphere Fault Tolerance
 
 - [Combining SafeKit High Availability with Disaster Recovery Backups](https://safekit.eviden.com/best-practises/high-availability-disaster-recovery-hadr/)
   Topics: Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR, Synchronous HADR: Zero Data Loss over Fast Networks (LAN/VLAN), Asynchronous HADR: Disaster Recovery over Slow Networks (WAN), How to Combine HADR and Backup for Total System Resilience, Comparison of HADR Architectures: Fast vs. Slow Networks, Video Guide: How to Implement HADR with SafeKit
+  Compared with: Veeam Backup & Replication, Commvault Cloud, Zerto
 
 - [How a Virtual IP Address (VIP) Works in High Availability Clustering?](https://safekit.eviden.com/best-practises/how-a-virtual-ip-address-works/)
-  Topics: What is a virtual IP address in a high availability cluster?, Virtual IP Implementation in SafeKit, How a Virtual IP Address (VIP) Works in a Same-Subnet Failover (Mirror Cluster), How a Virtual IP (VIP) Works Across Different Subnets (Mirror Cluster), How a Load Balanced Virtual IP Works in a Same-Subnet Farm (Farm Cluster), How a Load Balanced Virtual IP Works Across Different Subnets (Farm Cluster), Virtual IP vs. DNS Redirection: Why DNS Failover Often Fails, Comparison: Virtual IP Implementation, Latency, and Application Transparency, Configuring a Virtual IP Address for Network Loadbalancing and High Availability, Frequently Asked Questions on Virtual IP (VIP)
+  Topics: What is a virtual IP address in a high availability cluster?, Virtual IP implementation in SafeKit, How a virtual IP works in the same subnet (mirror cluster), How a virtual IP works across different subnets with a load balancer (mirror cluster), How a virtual IP works across different subnets with cloud provider CLIs (mirror cluster), How a virtual IP works across different subnets with BGP (mirror cluster)
 
 - [Testing the virtual IP address of a SafeKit mirror cluster - SafeKit](https://safekit.eviden.com/best-practises/test-primary-backup-vip-mirror/)
-  Topics: Testing the VIP of a SafeKit mirror cluster
+  Topics: 1. Key principles, 2. Prerequisite: Virtual IP (VIP) configuration, 3. Test 1 – Virtual IP (VIP) held by the primary server, 4. Test 2 – Manual failover (stop of the primary), 5. Test 3 – Checking MAC rerouting with arp -a, 6. Test 4 – End-to-end check with Wireshark (Windows) or tcpdump (Linux)
 
 - [Testing the load balancing virtual IP address in a SafeKit farm cluster - SafeKit](https://safekit.eviden.com/best-practises/test-load-balancing-vip-farm/)
-  Topics: Testing the load balancing VIP of a SafeKit farm cluster
+  Topics: 1. Key principles, 2. Prerequisite: the SafeKit mosaic, 3. Test 1 – Distribution of connections, 4. Test 2 – Change of dispatching server, 5. Test 3 – Checking GARP rerouting with arp -a, 6. Test 4 – End-to-end check with Wireshark (Windows) or tcpdump (Linux)
 
 - [How to Implement Redundant Servers with Simple HA Software](https://safekit.eviden.com/best-practises/how-to-implement-redundant-servers-with-a-simple-software-windows-linux/)
   Topics: How to implement active/passive redundant servers with real-time replication and failover?, How to implement active/active redundant servers with network load balancing and failover?
 
 - [Microsoft NLB load balancing and the SafeKit alternative](https://safekit.eviden.com/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/)
-  Topics: Microsoft NLB multicast mode, Microsoft NLB multicast with IGMP, Microsoft NLB unicast mode, Alternative with SafeKit, How does the SafeKit farm cluster work for Windows?
+  Topics: Microsoft NLB multicast mode, Microsoft NLB multicast with IGMP, Microsoft NLB unicast mode, Alternative with SafeKit, Load balancing solutions compared, How does the SafeKit farm cluster work for Windows?
+  Compared with: Microsoft Network Load Balancing, Microsoft Software Load Balancer, HAProxy, NGINX, F5 BIG-IP, NetScaler ADC, Progress Kemp LoadMaster, Azure Load Balancer, AWS Network Load Balancer
 
 - [Handling Power Outages and Network Isolation in a HA Cluster](https://safekit.eviden.com/best-practises/power-outage-and-network-isolation-in-a-cluster/)
   Topics: What are the different scenarios in case of network isolation in a cluster?, What are the different scenarios in case of power outage in a cluster?
 
 - [SAN vs. NAS Shared Storage for Failover Clustering: A Detailed Comparison](https://safekit.eviden.com/best-practises/san-vs-nas-shared-storage-for-a-failover-cluster/)
-  Topics: What is the simplest solution between a SAN vs a NAS shared storage for a failover cluster?
+  Topics: SAN or NAS shared storage: which is simpler for a failover cluster?
 
 - [Shared Nothing vs. Shared Disk Architecture: Choosing the Best HA Cluster](https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/)
-  Topics: Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons, Video comparing a shared disk architecture and a shared nothing architecture when considering disaster recovery
+  Topics: Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons
+  Compared with: Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, SIOS DataKeeper Cluster Edition, Pacemaker, Red Hat Enterprise Linux High Availability, SUSE Linux Enterprise High Availability, DRBD, Veritas InfoScale, NEC EXPRESSCLUSTER X, VMware vSphere HA, Dell PowerEdge
 
 - [Synchronous vs. Asynchronous Replication: How SafeKit Ensures Zero Data Loss?](https://safekit.eviden.com/best-practises/synchronous-replication-vs-asynchronous-replication/)
-  Topics: Data Loss or Not on Application Failover with Synchronous or Asynchronous Replication?, How Asynchronous Replication Works?, How Synchronous Replication Works?, How Semi-Synchronous Replication Works?, Final Verdict: Choosing the Right Replication for High Availability, Comparison Table: Synchronous vs. Asynchronous vs. Semi-Synchronous, Video Guide: Configuring Synchronous Real-Time Replication and High Availability, FAQ: Replication Strategies in High Availability Clusters
+  Topics: Is Data Lost on Application Failover with Synchronous or Asynchronous Replication?, How Does Asynchronous Replication Work?, How Does Synchronous Replication Work?, How Does Semi-Synchronous Replication Work?, Final Verdict: Choosing the Right Replication for High Availability, Comparison Table: Synchronous vs. Asynchronous vs. Semi-Synchronous
+  Compared with: Veeam Backup & Replication, Commvault Cloud, Zerto
 
 - [VM HA vs. Application HA: Choose Your Redundancy Level with SafeKit](https://safekit.eviden.com/best-practises/vm-ha-vs-application-ha/)
-  Topics: VM-Level vs Application-Level High Availability: Choosing the Right SafeKit Approach
+  Topics: Choosing Your High Availability Strategy: VM HA vs. Application HA, Comparison of VM HA solutions
+  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
 
 - [What are RPO and RTO? Definitions, Examples, and HA Strategies](https://safekit.eviden.com/best-practises/what-is-rpo-and-rto-with-examples/)
-  Topics: Quick Summary: RPO vs. RTO, How do I calculate RPO and RTO for a High Availability and Business Continuity solution?, How do I determine RPO and RTO for a Backup and Disaster Recovery solution?, How does a SafeKit Mirror Cluster achieve zero RPO and low RTO?, What are the RTO benchmarks for a SafeKit Farm Cluster with Load Balancing?, Comparison tables: RTO vs RPO, High Availability in Action: Real-Time Demos of Zero RPO and Near-Zero RTO, FAQ: Optimizing RPO and RTO for Business Continuity
+  Topics: Quick Summary: RPO vs. RTO, How do I calculate RPO and RTO for a High Availability and Business Continuity solution?, How do I determine RPO and RTO for a Backup and Disaster Recovery solution?, How does a SafeKit Mirror Cluster achieve zero RPO and low RTO?, What are the RTO benchmarks for a SafeKit Farm Cluster with Load Balancing?, Comparison tables: RTO vs RPO
 
 - [Upgrading an Application Protected by SafeKit in an HA Cluster](https://safekit.eviden.com/best-practises/how-to-upgrade-an-application-protected-by-safekit/)
   Topics: Upgrading a High Availability Application Protected by SafeKit, VM-Level High Availability, Application-Level High Availability, Choosing the Right Upgrade Strategy, Conclusion
@@ -263,6 +330,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 ## Forms for Quote & Contact
 
 - [SafeKit Pricing](https://safekit.eviden.com/safekit-pricing/)
+  Topics: Request a quote, Licensing model and pricing, Standard support and maintenance
 - [Contact Us Form](https://safekit.eviden.com/contact-us-for-safekit/)
 
 ## Resources
