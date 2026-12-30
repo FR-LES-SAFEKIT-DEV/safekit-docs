@@ -1,7 +1,7 @@
 ---
 title: "データ損失ゼロの Docker 高可用性"
 canonical: "https://safekit.eviden.com/ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "SafeKit による Docker の高可用性：コンテナデータの同期レプリケーションと、2 台の Linux サーバー間の自動フェイルオーバー。SAN は不要です。"
+description: "SafeKit による Docker の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。"
 category: "solutions"
 lang: "ja"
 topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携、Docker 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）、比較：SAN 不要の SafeKit クラスターと従来の Docker HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Docker 高可用性のまとめ、FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
@@ -27,7 +27,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 <div class="hero-copy">
 
-SafeKit による Docker の高可用性：コンテナデータの同期レプリケーションと、2 台の Linux サーバー間の自動フェイルオーバー。SAN は不要です。
+SafeKit による Docker の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。
 
 </div>
 

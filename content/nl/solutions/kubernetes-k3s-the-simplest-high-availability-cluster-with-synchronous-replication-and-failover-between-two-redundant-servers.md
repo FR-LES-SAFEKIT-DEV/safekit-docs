@@ -176,6 +176,8 @@ Beheer | Eenvoudig: één webconsole, geen Kubernetes-expert nodig. | Gespeciali
   
 **Samengevat** is een standaardstack (MetalLB + Longhorn) modulair en geschikt voor Kubernetes-experts, maar de failover van netwerk en opslag hangt af van de nodedetectie door Kubernetes. **SafeKit** werkt als een onafhankelijke laag buiten Kubernetes: het detecteert een defecte node met eigen heartbeats en verplaatst het virtuele IP-adres, MariaDB en de NFS-opslag naar de andere node. Het herstel is automatisch en de gegevens blijven consistent, zonder quorum met 3 nodes en zonder complexe configuratie.
 
+SafeKit heeft ook beperkingen: het cluster heeft maar 2 nodes, en de persistente volumes worden via NFS door de primaire node aangeboden, dus de pods op de secundaire node benaderen ze via het netwerk.
+
 Kubernetes is een geregistreerd handelsmerk van The Linux Foundation.
 
 ## Videogids: een SafeKit mirror HA-cluster configureren {#videoguide-safekit-mirror-cluster}

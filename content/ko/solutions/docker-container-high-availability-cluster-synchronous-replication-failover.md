@@ -1,7 +1,7 @@
 ---
 title: "데이터 손실 없는 Docker 고가용성"
 canonical: "https://safekit.eviden.com/ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "SafeKit을 사용한 Docker 고가용성: 컨테이너 데이터의 동기식 복제와 두 Linux 서버 간 자동 페일오버를 SAN 없이 제공합니다."
+description: "SafeKit을 이용한 Docker 고가용성: 동기 복제, 페일오버, 서버 2대에서의 액티브/액티브를 제공하는 Kubernetes의 간단한 대안입니다."
 category: "solutions"
 lang: "ko"
 topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
@@ -27,7 +27,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 <div class="hero-copy">
 
-SafeKit을 사용한 Docker 고가용성: 컨테이너 데이터의 동기식 복제와 두 Linux 서버 간 자동 페일오버를 SAN 없이 제공합니다.
+SafeKit을 이용한 Docker 고가용성: 동기 복제, 페일오버, 서버 2대에서의 액티브/액티브를 제공하는 Kubernetes의 간단한 대안입니다.
 
 </div>
 

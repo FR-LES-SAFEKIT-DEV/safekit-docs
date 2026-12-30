@@ -1,7 +1,7 @@
 ---
 title: "Haute disponibilité Docker sans perte de données"
 canonical: "https://safekit.eviden.com/fr/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "Haute disponibilité Docker avec SafeKit : réplication synchrone des données des conteneurs et basculement automatique entre deux serveurs Linux, sans SAN."
+description: "Haute disponibilité Docker avec SafeKit : une alternative simple à Kubernetes, avec réplication synchrone, failover et actif-actif sur 2 serveurs."
 category: "solutions"
 lang: "fr"
 topics: "Comment le cluster mirror SafeKit sans SAN fonctionne avec Docker, Comment fonctionne le cluster mirror SafeKit pour Docker ?, Limites de la haute disponibilité SafeKit, Comparaison : SafeKit et les orchestrateurs de conteneurs (Kubernetes/Docker Swarm/Nomad), Comparaison : cluster SafeKit sans SAN et HA Docker traditionnelle, Comparaison : SafeKit et la HA Linux open source (Pacemaker/Corosync/DRBD), Résumé de la haute disponibilité Docker, FAQ : comment SafeKit met-il en œuvre la haute disponibilité pour Docker ?"
@@ -27,7 +27,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 <div class="hero-copy">
 
-Haute disponibilité Docker avec SafeKit : réplication synchrone des données des conteneurs et basculement automatique entre deux serveurs Linux, sans SAN.
+Haute disponibilité Docker avec SafeKit : une alternative simple à Kubernetes, avec réplication synchrone, failover et actif-actif sur 2 serveurs.
 
 </div>
 

@@ -176,6 +176,8 @@ Administration | Simple : une seule console web, sans expert Kubernetes. | Spéc
   
 **En résumé**, une pile standard (MetalLB + Longhorn) est modulaire et convient aux experts Kubernetes, mais le basculement du réseau et du stockage dépend de la détection des nœuds par Kubernetes. **SafeKit** fonctionne comme une couche indépendante, en dehors de Kubernetes : il détecte un nœud en panne avec ses propres heartbeats et bascule l’IP virtuelle, MariaDB et le stockage NFS sur l’autre nœud. La reprise est automatique et les données restent cohérentes, sans quorum à 3 nœuds et sans configuration complexe.
 
+SafeKit a aussi des limites : le cluster n’a que 2 nœuds, et les volumes persistants sont servis en NFS par le nœud principal, donc les pods du nœud secondaire y accèdent par le réseau.
+
 Kubernetes est une marque déposée de The Linux Foundation.
 
 ## Guide vidéo : configurer un cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}

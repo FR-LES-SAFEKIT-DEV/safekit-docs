@@ -1,7 +1,7 @@
 ---
 title: "Alta disponibilidad de Podman sin pérdida de datos"
 canonical: "https://safekit.eviden.com/es/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
-description: "Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN."
+description: "Alta disponibilidad de Podman con SafeKit: una alternativa sencilla a Kubernetes, con replicación síncrona, failover y activo-activo en 2 servidores."
 category: "solutions"
 lang: "es"
 topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, ¿Cómo funciona el clúster mirror de SafeKit para Podman?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad), Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?"
@@ -27,7 +27,7 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 <div class="hero-copy">
 
-Alta disponibilidad de Podman con SafeKit: replicación síncrona de los datos de los contenedores y conmutación automática entre dos servidores Linux, sin SAN.
+Alta disponibilidad de Podman con SafeKit: una alternativa sencilla a Kubernetes, con replicación síncrona, failover y activo-activo en 2 servidores.
 
 </div>
 

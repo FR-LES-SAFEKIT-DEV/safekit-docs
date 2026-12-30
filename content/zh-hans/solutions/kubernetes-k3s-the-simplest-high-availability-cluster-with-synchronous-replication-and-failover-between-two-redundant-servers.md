@@ -176,6 +176,8 @@ SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额
   
 **总之**，标准堆栈（MetalLB + Longhorn）采用模块化设计，适合 Kubernetes 专家，但网络和存储的故障转移依赖 Kubernetes 的节点检测。**SafeKit** 作为 Kubernetes 之外的独立层运行：它通过自己的心跳检测故障节点，并将虚拟 IP、MariaDB 和 NFS 存储切换到另一个节点。恢复是自动的，数据保持一致，无需 3 节点仲裁，也无需复杂配置。
 
+SafeKit 也有限制：集群只有 2 个节点，并且持久卷由主节点通过 NFS 提供，因此辅助节点上的 Pod 需要通过网络访问它们。
+
 Kubernetes 是 The Linux Foundation 的注册商标。
 
 ## 视频指南：配置 SafeKit mirror HA 集群 {#videoguide-safekit-mirror-cluster}

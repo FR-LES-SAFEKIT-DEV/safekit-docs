@@ -176,6 +176,8 @@ Verwaltung | Einfach: eine einzige Webkonsole, kein Kubernetes-Experte nötig. |
   
 **Zusammengefasst** ist ein Standard-Stack (MetalLB + Longhorn) modular und für Kubernetes-Experten geeignet, aber das Failover von Netzwerk und Speicher hängt von der Knotenerkennung durch Kubernetes ab. **SafeKit** läuft als unabhängige Schicht außerhalb von Kubernetes: Es erkennt einen ausgefallenen Knoten mit eigenen Heartbeats und verschiebt die virtuelle IP, MariaDB und den NFS-Speicher auf den anderen Knoten. Die Wiederherstellung erfolgt automatisch und die Daten bleiben konsistent, ohne 3-Knoten-Quorum und ohne komplexe Konfiguration.
 
+SafeKit hat auch Grenzen: Der Cluster hat nur 2 Knoten, und die persistenten Volumes werden vom primären Knoten über NFS bereitgestellt, sodass die Pods auf dem sekundären Knoten über das Netzwerk darauf zugreifen.
+
 Kubernetes ist eine eingetragene Marke der Linux Foundation.
 
 ## Videoanleitung: Konfiguration eines SafeKit-Mirror-HA-Clusters {#videoguide-safekit-mirror-cluster}

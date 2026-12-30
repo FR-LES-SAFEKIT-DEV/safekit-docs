@@ -176,6 +176,8 @@ SafeKit 클러스터에는 스플릿 브레인 체커가 포함되어 있어, �
   
 **요약하면**, 표준 스택(MetalLB + Longhorn)은 모듈식이며 Kubernetes 전문가에게 적합하지만, 네트워크와 스토리지의 페일오버는 Kubernetes의 노드 감지에 의존합니다. **SafeKit**은 Kubernetes 외부의 독립적인 계층으로 실행되며, 자체 하트비트로 장애 노드를 감지하고 가상 IP, MariaDB 및 NFS 스토리지를 다른 노드로 옮깁니다. 복구는 자동으로 이루어지고 데이터는 일관성을 유지하며, 3노드 쿼럼이나 복잡한 구성이 필요하지 않습니다.
 
+SafeKit에도 제한이 있습니다. 클러스터는 2노드뿐이며, 영구 볼륨은 기본 노드가 NFS로 제공하므로 보조 노드의 Pod는 네트워크를 통해 액세스합니다.
+
 Kubernetes는 The Linux Foundation의 등록 상표입니다.
 
 ## 비디오 가이드: SafeKit mirror HA 클러스터 구성 {#videoguide-safekit-mirror-cluster}

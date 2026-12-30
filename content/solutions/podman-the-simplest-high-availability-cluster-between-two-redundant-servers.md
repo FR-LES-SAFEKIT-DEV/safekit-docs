@@ -1,7 +1,7 @@
 ---
 title: "Podman high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
-description: "Podman high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN."
+description: "Podman high availability with SafeKit: a simple Kubernetes alternative, with synchronous replication and active-active on 2 servers."
 category: "solutions"
 lang: "en"
 topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, SafeKit High Availability Limitations, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
@@ -26,7 +26,7 @@ schemaMentions: [{"name": "Kubernetes", "maker": "The Linux Foundation"}, {"name
 
 <div class="hero-copy">
 
-Podman high availability with SafeKit: synchronous replication of container data and automatic failover between two Linux servers, with no SAN.
+Podman high availability with SafeKit: a simple Kubernetes alternative, with synchronous replication and active-active on 2 servers.
 
 </div>
 

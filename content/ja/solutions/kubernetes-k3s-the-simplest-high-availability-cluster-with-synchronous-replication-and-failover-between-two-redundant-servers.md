@@ -176,6 +176,8 @@ SafeKit クラスターには、スプリットブレインチェッカーが含
   
 **まとめ**：標準スタック（MetalLB + Longhorn）はモジュール型で Kubernetes の専門家に適していますが、ネットワークとストレージのフェイルオーバーは Kubernetes のノード検出に依存します。**SafeKit** は Kubernetes の外部にある独立したレイヤーとして動作し、独自のハートビートで障害ノードを検出して、仮想 IP、MariaDB、NFS ストレージをもう一方のノードに移します。復旧は自動で、データの一貫性も保たれます。3 ノードのクォーラムも複雑な構成も必要ありません。
 
+SafeKit にも制限があります。クラスターは 2 ノードのみで、永続ボリュームはプライマリノードから NFS で提供されるため、セカンダリノード上の Pod はネットワーク経由でアクセスします。
+
 Kubernetes は The Linux Foundation の登録商標です。
 
 ## ビデオガイド：SafeKit mirror HA クラスターの構成 {#videoguide-safekit-mirror-cluster}

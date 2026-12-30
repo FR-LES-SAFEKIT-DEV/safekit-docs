@@ -176,6 +176,8 @@ Administração | Simples: um único console web, sem necessidade de especialist
   
 **Em resumo**, uma pilha padrão (MetalLB + Longhorn) é modular e adequada para especialistas em Kubernetes, mas o failover da rede e do armazenamento depende da detecção de nós pelo Kubernetes. O **SafeKit** funciona como uma camada independente, fora do Kubernetes: ele detecta um nó com falha com seus próprios heartbeats e move o IP virtual, o MariaDB e o armazenamento NFS para o outro nó. A recuperação é automática e os dados permanecem consistentes, sem quórum de 3 nós e sem configuração complexa.
 
+O SafeKit também tem limites: o cluster tem apenas 2 nós, e os volumes persistentes são servidos via NFS pelo nó primário, portanto os pods do nó secundário os acessam pela rede.
+
 Kubernetes é uma marca registrada da The Linux Foundation.
 
 ## Guia em vídeo: configuração de um cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}

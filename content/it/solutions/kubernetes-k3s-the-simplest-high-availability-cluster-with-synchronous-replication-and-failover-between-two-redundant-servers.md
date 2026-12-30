@@ -176,6 +176,8 @@ Amministrazione | Semplice: un’unica console web, nessun esperto Kubernetes ne
   
 **In sintesi**, uno stack standard (MetalLB + Longhorn) è modulare e adatto agli esperti di Kubernetes, ma il failover di rete e storage dipende dal rilevamento dei nodi da parte di Kubernetes. **SafeKit** funziona come un livello indipendente, al di fuori di Kubernetes: rileva un nodo guasto con i propri heartbeat e sposta l’IP virtuale, MariaDB e lo storage NFS sull’altro nodo. Il ripristino è automatico e i dati restano coerenti, senza quorum a 3 nodi e senza configurazioni complesse.
 
+Anche SafeKit ha dei limiti: il cluster ha solo 2 nodi e i volumi persistenti sono serviti via NFS dal nodo primario, quindi i pod del nodo secondario vi accedono attraverso la rete.
+
 Kubernetes è un marchio registrato di The Linux Foundation.
 
 ## Guida video: configurare un cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}
