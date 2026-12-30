@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/kubernetes-k3s-the-simplest-
 description: "التوافر العالي لـ Kubernetes K3s على عقدتين مع SafeKit: نسخ متزامن وتجاوز فشل تلقائي، دون تخزين خارجي ودون نصاب etcd."
 category: "solutions"
 lang: "ar"
-topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
+topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

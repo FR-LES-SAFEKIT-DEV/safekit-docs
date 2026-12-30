@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：SafeKit の milestone.safe モジュールを導入し、Milestone XProtect Management Server のリアルタイムレプリケーションとフェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Milestone XProtect の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Milestone XProtect ソリューションの概要, Windows への SafeKit/Milestone XProtect ソリューションのインストール (milestone.safe), SafeKit/Milestone XProtect ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Milestone XProtect の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Milestone XProtect ソリューションの概要, Windows への SafeKit/Milestone XProtect ソリューションのインストール (milestone.safe), SafeKit/Milestone XProtect ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--milestone-xprotect-solution, installation-of-the-safekit--milestone-xprotect-solution-on-windows-milestonesafe, step-by-step-configuration-of-the-safekit--milestone-xprotect-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

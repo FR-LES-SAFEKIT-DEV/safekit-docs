@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit farm.safe على Windows لموازنة أحمال الشبكة وتجاوز الفشل لتطبيقك على عنوان IP افتراضي."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع Windows عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Windows, تثبيت حل SafeKit/Windows (farm.safe), تهيئة حل SafeKit/Windows خطوة بخطوة, عرض حل SafeKit farm"
+topics: "دليل التثبيت السريع Windows عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/Windows, تثبيت حل SafeKit/Windows (farm.safe), تهيئة حل SafeKit/Windows خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/architectures/file-replication-byte-le
 description: "مجموعة mirror SafeKit Mirror: نسخ متماثل للملفات بشكل متزامن على مستوى البايت، وتحويل تلقائي في حالة الفشل بين خادمين يعملان بنظامي التشغيل Windows أو Linux، بدون SAN."
 category: "architectures"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ التطبيقات الحرجة؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ التطبيقات الحرجة بدون SAN؟"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ التطبيقات الحرجة؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ التطبيقات الحرجة بدون SAN؟"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-21.4 | glossaire 2026-11-21.14 | Translation LLM | 44 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

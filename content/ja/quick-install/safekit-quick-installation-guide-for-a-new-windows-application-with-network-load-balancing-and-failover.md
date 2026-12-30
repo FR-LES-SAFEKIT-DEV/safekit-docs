@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：Windows に SafeKit の farm.safe モジュールを導入し、仮想 IP でアプリケーションのネットワーク負荷分散とフェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Windows の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Windows ソリューションの概要, SafeKit/Windows ソリューション (farm.safe) のインストール, SafeKit/Windows ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
+topics: "Windows の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Windows ソリューションの概要, SafeKit/Windows ソリューション (farm.safe) のインストール, SafeKit/Windows ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--windows-solution, installation-of-the-safekit--windows-solution-farmsafe, step-by-step-configuration-of-the-safekit--windows-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/quick-install/safekit-quick-installati
 description: "Stapsgewijze handleiding: installeer de SafeKit-module mirror.safe in Azure voor realtime replicatie en failover tussen twee virtuele Windows- of Linux-machines."
 category: "quick-install"
 lang: "nl"
-topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Azure, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Azure mirror, Installatie van de SafeKit/Azure mirror op Windows en Linux (mirror.safe), Stapsgewijze configuratie van de SafeKit/Azure mirror, Demonstratie van de SafeKit mirror"
+topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Azure, Beperkingen van de hoge beschikbaarheid van SafeKit, Overzicht van de SafeKit/Azure mirror, Installatie van de SafeKit/Azure mirror op Windows en Linux (mirror.safe), Stapsgewijze configuratie van de SafeKit/Azure mirror, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-mirror-solution, installation-of-the-safekit--azure-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--azure-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"

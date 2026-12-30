@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "ステップバイステップガイド：AWS に SafeKit farm.safe モジュールをインストールし、AWS ロードバランサーのアプリケーションの正常性をチェックします。"
 category: "quick-install"
 lang: "ja"
-topics: "AWS の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/AWS ソリューションの概要, Windows および Linux への SafeKit/AWS ソリューションのインストール (farm.safe), SafeKit/AWS ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
+topics: "AWS の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/AWS ソリューションの概要, Windows および Linux への SafeKit/AWS ソリューションのインストール (farm.safe), SafeKit/AWS ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--aws-solution, installation-of-the-safekit--aws-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--aws-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

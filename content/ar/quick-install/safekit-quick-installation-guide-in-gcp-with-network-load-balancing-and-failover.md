@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit farm.safe في Google Cloud، حيث تتحقق من سلامة التطبيق لموازن تحميل GCP."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع GCP عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/GCP, تثبيت حل SafeKit/GCP على نظامي Windows و Linux (farm.safe), تهيئة حل SafeKit/GCP خطوة بخطوة, عرض حل SafeKit farm"
+topics: "دليل التثبيت السريع GCP عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/GCP, تثبيت حل SafeKit/GCP على نظامي Windows و Linux (farm.safe), تهيئة حل SafeKit/GCP خطوة بخطوة, عرض حل SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit mirror.safe لـ Podman على Linux، مع نسخ بيانات الحاويات في الوقت الفعلي وتجاوز الأعطال."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع Podman عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Podman, تثبيت حل SafeKit/Podman على Linux (mirror.safe), إعداد حل SafeKit/Podman خطوة بخطوة, عرض حل mirror من SafeKit"
+topics: "دليل التثبيت السريع Podman عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/Podman, تثبيت حل SafeKit/Podman على Linux (mirror.safe), إعداد حل SafeKit/Podman خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--podman-solution, installation-of-the-safekit--podman-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--podman-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

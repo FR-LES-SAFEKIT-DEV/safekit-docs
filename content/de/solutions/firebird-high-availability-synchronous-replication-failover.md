@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/firebird-high-availability-s
 description: "Hochverfügbarkeit für Firebird mit SafeKit: Cluster mit zwei Knoten, synchroner Replikation und automatischem Failover unter Windows oder Linux, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Firebird?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Firebird ohne SAN?, Native Hochverfügbarkeit für Firebird und SafeKit"
+topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Firebird?, Einschränkungen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Firebird ohne SAN?, Native Hochverfügbarkeit für Firebird und SafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-firebird-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

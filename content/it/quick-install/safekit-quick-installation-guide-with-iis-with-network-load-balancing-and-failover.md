@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/quick-install/safekit-quick-installati
 description: "Guida passo passo: installa il modulo SafeKit iis_farm.safe su Windows per il bilanciamento del carico di rete e il failover dei server web IIS su un IP virtuale."
 category: "quick-install"
 lang: "it"
-topics: "Guida rapida all’installazione ad alta disponibilità per IIS, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/IIS, Installazione della soluzione SafeKit/IIS su Windows (iisfarm.safe), Configurazione passo-passo della soluzione SafeKit/IIS, Dimostrazione della soluzione farm SafeKit"
+topics: "Guida rapida all’installazione ad alta disponibilità per IIS, Limiti dell’alta disponibilità di SafeKit, Panoramica della soluzione SafeKit/IIS, Installazione della soluzione SafeKit/IIS su Windows (iisfarm.safe), Configurazione passo-passo della soluzione SafeKit/IIS, Dimostrazione della soluzione farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"

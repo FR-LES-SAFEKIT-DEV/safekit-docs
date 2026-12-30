@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/sql-server-high-availability
 description: "Hochverfügbarkeit für SQL Server mit SafeKit: Cluster mit zwei Knoten, synchroner Replikation und automatischem Failover, für alle Editionen, ohne SAN."
 category: "solutions"
 lang: "de"
-topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Microsoft SQL Server?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Microsoft SQL Server ohne SAN?, Native Hochverfügbarkeit für SQL Server und SafeKit"
+topics: "SafeKit-Hochverfügbarkeit: die wichtigsten Vorteile, Wie funktioniert der SafeKit-Mirror-Cluster für Microsoft SQL Server?, Einschränkungen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit vs. andere Clustering-Lösungen, Videoanleitung: einen SafeKit-Mirror-Cluster konfigurieren, Wie implementiert SafeKit einen Hochverfügbarkeitscluster für Microsoft SQL Server ohne SAN?, Native Hochverfügbarkeit für SQL Server und SafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-sqlserver-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 34 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

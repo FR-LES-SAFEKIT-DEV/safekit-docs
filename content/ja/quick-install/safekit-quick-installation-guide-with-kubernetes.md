@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "ステップバイステップガイド：Linux 上の 2 ノード Kubernetes K3s クラスターに、レプリケーションとフェイルオーバー機能を備えた SafeKit k3s.safe モジュールをインストールします。"
 category: "quick-install"
 lang: "ja"
-topics: "Kubernetes の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Kubernetes ソリューションの概要, Linux (k3s.safe) への SafeKit/Kubernetes ソリューションのインストールと設定, クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Kubernetes の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Kubernetes ソリューションの概要, Linux (k3s.safe) への SafeKit/Kubernetes ソリューションのインストールと設定, クラスターでネットワークが分離された場合、どのようなシナリオが考えられますか？, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

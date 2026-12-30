@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：SafeKit の nedap.safe モジュールを導入し、Windows 上の Nedap AEOS 入退室管理のリアルタイムレプリケーションと自動フェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Nedap の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Nedap ソリューションの概要, Windows への SafeKit/Nedap ソリューションのインストール (nedap.safe), SafeKit/Nedap ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Nedap の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Nedap ソリューションの概要, Windows への SafeKit/Nedap ソリューションのインストール (nedap.safe), SafeKit/Nedap ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"

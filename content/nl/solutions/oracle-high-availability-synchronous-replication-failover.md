@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/solutions/oracle-high-availability-syn
 description: "Hoge beschikbaarheid voor Oracle met SafeKit: cluster met twee nodes, synchrone replicatie en automatische failover op Windows of Linux, zonder SAN."
 category: "solutions"
 lang: "nl"
-topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor Oracle?, Beperkingen SafeKit High Availability, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Oracle zonder SAN?, Native hoge beschikbaarheid voor Oracle en SafeKit"
+topics: "SafeKit hoge beschikbaarheid: de belangrijkste voordelen, Hoe werkt het SafeKit mirror-cluster voor Oracle?, Beperkingen van de hoge beschikbaarheid van SafeKit, Vergelijking: SafeKit versus andere clusteringoplossingen, Videohandleiding: een SafeKit mirror-cluster configureren, Hoe implementeert SafeKit een cluster met hoge beschikbaarheid voor Oracle zonder SAN?, Native hoge beschikbaarheid voor Oracle en SafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-oracle-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

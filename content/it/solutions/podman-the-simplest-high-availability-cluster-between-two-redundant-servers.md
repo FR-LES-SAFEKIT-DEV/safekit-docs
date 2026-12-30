@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/solutions/podman-the-simplest-high-ava
 description: "Alta disponibilità di Podman con SafeKit: un’alternativa semplice a Kubernetes, con replica sincrona, failover e active-active su 2 server."
 category: "solutions"
 lang: "it"
-topics: "Come funziona il cluster mirror SafeKit senza SAN con Podman, Come funziona il cluster mirror SafeKit per Podman?, Limitazioni SafeKit High Availability, Confronto: SafeKit e gli orchestratori di container (Kubernetes/Docker Swarm/Nomad), Confronto: cluster SafeKit senza SAN e HA Podman tradizionale, Confronto: SafeKit e HA Linux open source (Pacemaker/Corosync/DRBD), Riepilogo dell’alta disponibilità Podman, FAQ: come implementa SafeKit l’alta disponibilità per Podman?"
+topics: "Come funziona il cluster mirror SafeKit senza SAN con Podman, Come funziona il cluster mirror SafeKit per Podman?, Limiti dell’alta disponibilità di SafeKit, Confronto: SafeKit e gli orchestratori di container (Kubernetes/Docker Swarm/Nomad), Confronto: cluster SafeKit senza SAN e HA Podman tradizionale, Confronto: SafeKit e HA Linux open source (Pacemaker/Corosync/DRBD), Riepilogo dell’alta disponibilità Podman, FAQ: come implementa SafeKit l’alta disponibilità per Podman?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

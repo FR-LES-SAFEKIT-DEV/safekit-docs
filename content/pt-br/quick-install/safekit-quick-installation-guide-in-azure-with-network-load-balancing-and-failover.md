@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-br/quick-install/safekit-quick-install
 description: "Guia passo a passo: instale o módulo farm.safe SafeKit no Azure, onde ele verifica a integridade do aplicativo para o balanceador de carga Azure."
 category: "quick-install"
 lang: "pt-br"
-topics: "Guia de Instalação Rápida de Alta Disponibilidade para Azure, Limitações SafeKit de Alta Disponibilidade, Visão geral da solução SafeKit/Azure, Instalação da solução SafeKit/Azure no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit/Azure, Demonstração da solução farm SafeKit"
+topics: "Guia de Instalação Rápida de Alta Disponibilidade para Azure, Limitações da alta disponibilidade do SafeKit, Visão geral da solução SafeKit/Azure, Instalação da solução SafeKit/Azure no Windows e Linux (farm.safe), Configuração passo a passo da solução SafeKit/Azure, Demonstração da solução farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--azure-solution, installation-of-the-safekit--azure-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--azure-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

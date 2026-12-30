@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/solutions/kubernetes-k3s-the-simplest-
 description: "Kubernetes-K3s-Hochverfügbarkeit auf zwei Knoten mit SafeKit: synchrone Replikation und automatisches Failover, ohne externen Speicher und ohne etcd-Quorum."
 category: "solutions"
 lang: "de"
-topics: "Einfache K3s-Hochverfügbarkeit: Warum SafeKit statt MetalLB und Longhorn?, Wie funktioniert der SafeKit-Mirror-Cluster mit Kubernetes K3s?, Einschränkungen SafeKit Hochverfügbarkeit, Vergleich: SafeKit vs. Standard-K3s-Stack (MetalLB und Longhorn), Videoanleitung: Konfiguration eines SafeKit-Mirror-HA-Clusters, FAQ: Wie implementiert SafeKit einen Kubernetes-K3s-Hochverfügbarkeitscluster?"
+topics: "Einfache K3s-Hochverfügbarkeit: Warum SafeKit statt MetalLB und Longhorn?, Wie funktioniert der SafeKit-Mirror-Cluster mit Kubernetes K3s?, Einschränkungen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit vs. Standard-K3s-Stack (MetalLB und Longhorn), Videoanleitung: Konfiguration eines SafeKit-Mirror-HA-Clusters, FAQ: Wie implementiert SafeKit einen Kubernetes-K3s-Hochverfügbarkeitscluster?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

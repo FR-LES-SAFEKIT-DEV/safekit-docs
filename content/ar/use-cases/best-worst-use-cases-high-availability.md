@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/use-cases/best-worst-use-cases-high-av
 description: "أفضل حالات الاستخدام وأسوأها لبرنامج SafeKit: متى يكون تجميع البرامج على نظامي التشغيل Windows و Linux مناسبًا، ومتى يكون التخزين المشترك أفضل."
 category: "use-cases"
 lang: "ar"
-topics: "أفضل حالات الاستخدام, قيود التوافر العالي SafeKit"
+topics: "أفضل حالات الاستخدام, قيود التوافر العالي في SafeKit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

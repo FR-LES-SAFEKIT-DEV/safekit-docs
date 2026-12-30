@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：Windows に SafeKit の iis_farm.safe モジュールを導入し、仮想 IP で IIS Web サーバーのネットワーク負荷分散とフェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "IIS の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/IIS ソリューションの概要, Windows への SafeKit/IIS ソリューションのインストール (iisfarm.safe), SafeKit/IIS ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
+topics: "IIS の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/IIS ソリューションの概要, Windows への SafeKit/IIS ソリューションのインストール (iisfarm.safe), SafeKit/IIS ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--iis-solution, installation-of-the-safekit--iis-solution-on-windows-iis_farmsafe, step-by-step-configuration-of-the-safekit--iis-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-web.jpg"

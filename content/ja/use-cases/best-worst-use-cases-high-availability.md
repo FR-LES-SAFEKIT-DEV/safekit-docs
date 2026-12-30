@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/use-cases/best-worst-use-cases-high-av
 description: "SafeKit の最適なユースケースとそうでないユースケース：Windows および Linux でのソフトウェアクラスタリングが適している場合と、共有ストレージの方が優れている場合。"
 category: "use-cases"
 lang: "ja"
-topics: "最適なユースケース, SafeKit High Availability の制限事項"
+topics: "最適なユースケース, SafeKit 高可用性の制限事項"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 49 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

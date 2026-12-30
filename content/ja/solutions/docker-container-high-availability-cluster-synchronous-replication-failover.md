@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/docker-container-high-availa
 description: "SafeKit による Docker の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携, Docker 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Docker HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性のまとめ, FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
+topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携, Docker 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Docker HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性のまとめ, FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

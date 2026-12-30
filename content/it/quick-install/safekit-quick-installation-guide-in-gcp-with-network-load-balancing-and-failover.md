@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/quick-install/safekit-quick-installati
 description: "Guida passo-passo: installa il modulo SafeKit farm.safe in Google Cloud, dove controlla lo stato di salute dell’applicazione per il bilanciatore del carico GCP."
 category: "quick-install"
 lang: "it"
-topics: "Guida rapida all’installazione ad alta disponibilità per GCP, Limitazioni SafeKit High Availability, Panoramica della soluzione SafeKit/GCP, Installazione della soluzione SafeKit/GCP su Windows e Linux (farm.safe), Configurazione passo-passo della soluzione SafeKit/GCP, Dimostrazione della soluzione farm SafeKit"
+topics: "Guida rapida all’installazione ad alta disponibilità per GCP, Limiti dell’alta disponibilità di SafeKit, Panoramica della soluzione SafeKit/GCP, Installazione della soluzione SafeKit/GCP su Windows e Linux (farm.safe), Configurazione passo-passo della soluzione SafeKit/GCP, Dimostrazione della soluzione farm SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 31 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

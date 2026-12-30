@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/quick-install/safekit-quick-installati
 description: "Stapsgewijze handleiding: installeer de SafeKit hyperv.safe module voor hoge beschikbaarheid op VM-niveau, met Hyper-V VM-replicatie en failover."
 category: "quick-install"
 lang: "nl"
-topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Hyper-V, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Hyper-V oplossing, Installatie van de SafeKit/Hyper-V oplossing op Windows (hyperv.safe), Stapsgewijze configuratie van de SafeKit/Hyper-V oplossing, Demonstratie van de SafeKit/Hyper-V oplossing"
+topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Hyper-V, Beperkingen van de hoge beschikbaarheid van SafeKit, Overzicht van de SafeKit/Hyper-V oplossing, Installatie van de SafeKit/Hyper-V oplossing op Windows (hyperv.safe), Stapsgewijze configuratie van de SafeKit/Hyper-V oplossing, Demonstratie van de SafeKit/Hyper-V oplossing"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

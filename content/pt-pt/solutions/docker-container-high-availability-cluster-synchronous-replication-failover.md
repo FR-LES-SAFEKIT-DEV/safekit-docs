@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-pt/solutions/docker-container-high-ava
 description: "Alta disponibilidade do Docker com o SafeKit: uma alternativa simples ao Kubernetes, com replicação síncrona, failover e ativo-ativo em 2 servidores."
 category: "solutions"
 lang: "pt-pt"
-topics: "Como funciona o cluster mirror SafeKit sem SAN com o Docker, Como funciona o cluster mirror SafeKit para Docker?, Limitações de Alta Disponibilidade SafeKit, Comparação: SafeKit e os orquestradores de contentores (Kubernetes/Docker Swarm/Nomad), Comparação: cluster SafeKit sem SAN e HA tradicional do Docker, Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD), Resumo da alta disponibilidade do Docker, Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Docker?"
+topics: "Como funciona o cluster mirror SafeKit sem SAN com o Docker, Como funciona o cluster mirror SafeKit para Docker?, Limitações da alta disponibilidade do SafeKit, Comparação: SafeKit e os orquestradores de contentores (Kubernetes/Docker Swarm/Nomad), Comparação: cluster SafeKit sem SAN e HA tradicional do Docker, Comparação: SafeKit e HA de Linux de código aberto (Pacemaker/Corosync/DRBD), Resumo da alta disponibilidade do Docker, Perguntas frequentes: como o SafeKit implementa a alta disponibilidade para Docker?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "ステップバイステップガイド：Google Cloud に SafeKit farm.safe モジュールをインストールし、GCP ロードバランサーのアプリケーションの正常性をチェックします。"
 category: "quick-install"
 lang: "ja"
-topics: "GCP の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/GCP ソリューションの概要, Windows および Linux への SafeKit/GCP ソリューションのインストール (farm.safe), SafeKit/GCP ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
+topics: "GCP の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/GCP ソリューションの概要, Windows および Linux への SafeKit/GCP ソリューションのインストール (farm.safe), SafeKit/GCP ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--gcp-solution, installation-of-the-safekit--gcp-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--gcp-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

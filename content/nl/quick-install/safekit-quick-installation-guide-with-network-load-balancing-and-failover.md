@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/quick-install/safekit-quick-installati
 description: "Stapsgewijze handleiding: installeer de SafeKit-module apache_farm.safe op Windows of Linux voor netwerkloadbalancing en failover van Apache-webservers."
 category: "quick-install"
 lang: "nl"
-topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Apache, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Apache-oplossing, Installatie van de SafeKit/Apache-oplossing op Windows en Linux (apachefarm.safe), Stapsgewijze configuratie van de SafeKit/Apache-oplossing, Demonstratie van de SafeKit farm"
+topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Apache, Beperkingen van de hoge beschikbaarheid van SafeKit, Overzicht van de SafeKit/Apache-oplossing, Installatie van de SafeKit/Apache-oplossing op Windows en Linux (apachefarm.safe), Stapsgewijze configuratie van de SafeKit/Apache-oplossing, Demonstratie van de SafeKit farm"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

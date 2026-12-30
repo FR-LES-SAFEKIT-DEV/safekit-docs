@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：Linux に SafeKit の mirror.safe モジュールを導入し、2 台のサーバーでアプリケーションのリアルタイムレプリケーションと自動フェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Linux の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Linux ソリューションの概要, SafeKit/Linux ソリューションのインストール (mirror.safe), SafeKit/Linux ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Linux の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Linux ソリューションの概要, SafeKit/Linux ソリューションのインストール (mirror.safe), SafeKit/Linux ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--linux-solution, installation-of-the-safekit--linux-solution-mirrorsafe, step-by-step-configuration-of-the-safekit--linux-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"

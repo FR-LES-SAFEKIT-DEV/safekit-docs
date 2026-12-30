@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/it/architectures/file-replication-byte-le
 description: "Cluster mirror SafeKit: replica di file sincrona a livello di byte e failover automatico tra due server Windows o Linux, senza SAN."
 category: "architectures"
 lang: "it"
-topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per applicazioni critiche?, Limitazioni SafeKit High Availability, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per applicazioni critiche senza SAN?"
+topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per applicazioni critiche?, Limiti dell’alta disponibilità di SafeKit, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per applicazioni critiche senza SAN?"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-21.4 | glossaire 2026-11-21.14 | Translation LLM | 41 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

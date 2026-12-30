@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/quick-install/safekit-quick-installati
 description: "Stapsgewijze handleiding: installeer de SafeKit-module firebird.safe voor realtime replicatie en automatische failover van Firebird op Windows of Linux."
 category: "quick-install"
 lang: "nl"
-topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Firebird, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/Firebird-oplossing, Installatie van de SafeKit/Firebird-oplossing op Windows en Linux (firebird.safe), Stapsgewijze configuratie van de SafeKit/Firebird-oplossing, Demonstratie van de SafeKit mirror"
+topics: "Snelinstallatiegids voor hoge beschikbaarheid voor Firebird, Beperkingen van de hoge beschikbaarheid van SafeKit, Overzicht van de SafeKit/Firebird-oplossing, Installatie van de SafeKit/Firebird-oplossing op Windows en Linux (firebird.safe), Stapsgewijze configuratie van de SafeKit/Firebird-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--firebird-solution, installation-of-the-safekit--firebird-solution-on-windows-and-linux-firebirdsafe, step-by-step-configuration-of-the-safekit--firebird-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

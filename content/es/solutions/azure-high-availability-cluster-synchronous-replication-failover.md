@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/azure-high-availability-clus
 description: "Alta disponibilidad en Microsoft Azure con SafeKit: replicación síncrona y conmutación por error automática entre dos VM Windows o Linux, sin disco compartido."
 category: "solutions"
 lang: "es"
-topics: "Alta disponibilidad sin compartir para Azure: sin disco compartido y sin pérdida de datos, ¿Cómo funciona el clúster mirror de SafeKit para Azure?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente a las soluciones HA/DR nativas de la nube, Guía en vídeo: configurar un clúster HA mirror de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad sin compartir para Azure?"
+topics: "Alta disponibilidad sin compartir para Azure: sin disco compartido y sin pérdida de datos, ¿Cómo funciona el clúster mirror de SafeKit para Azure?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit frente a las soluciones HA/DR nativas de la nube, Guía en vídeo: configurar un clúster HA mirror de SafeKit, Preguntas frecuentes: ¿cómo implementa SafeKit un clúster de alta disponibilidad sin compartir para Azure?"
 hashpart: "cloud-ha-limitation, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-cloud.jpg"

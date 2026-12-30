@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/de/quick-install/safekit-quick-installati
 description: "Schritt-für-Schritt-Anleitung: Installieren Sie das SafeKit farm.safe-Modul in einer beliebigen Cloud, wo es den Anwendungszustand für den Cloud Load Balancer überprüft."
 category: "quick-install"
 lang: "de"
-topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Cloud, Einschränkungen SafeKit Hochverfügbarkeit, Überblick über die SafeKit /Cloud-Lösung, Installation der SafeKit /Cloud-Lösung unter Windows und Linux (farm.safe), Schritt-für-Schritt-Konfiguration der SafeKit /Cloud-Lösung, Demonstration der SafeKit farm Lösung"
+topics: "Schnellinstallationsanleitung für Hochverfügbarkeit für Cloud, Einschränkungen der SafeKit-Hochverfügbarkeit, Überblick über die SafeKit /Cloud-Lösung, Installation der SafeKit /Cloud-Lösung unter Windows und Linux (farm.safe), Schritt-für-Schritt-Konfiguration der SafeKit /Cloud-Lösung, Demonstration der SafeKit farm Lösung"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-solution, installation-of-the-safekit--cloud-solution-on-windows-and-linux-farmsafe, step-by-step-configuration-of-the-safekit--cloud-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 40 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/solutions/siemens-sipass-redundancy-hi
 description: "Alta disponibilidad para el control de acceso Siemens SiPass: SafeKit replica su máquina virtual Hyper-V entre dos servidores, con conmutación por error."
 category: "solutions"
 lang: "es"
-topics: "SafeKit: clúster Hyper-V de 2 nodos sin SAN, ¿Cómo funciona el clúster Hyper-V de SafeKit?, Limitaciones de alta disponibilidad SafeKit, Comparación: SafeKit frente al clustering nativo de Hyper-V, Guía en vídeo: configurar un clúster Hyper-V de SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Siemens SiPass sin SAN?, SafeKit una solución reconocida en el mercado de la seguridad"
+topics: "SafeKit: clúster Hyper-V de 2 nodos sin SAN, ¿Cómo funciona el clúster Hyper-V de SafeKit?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit frente al clustering nativo de Hyper-V, Guía en vídeo: configurar un clúster Hyper-V de SafeKit, ¿Cómo implementa SafeKit un clúster de alta disponibilidad para Siemens SiPass sin SAN?, SafeKit una solución reconocida en el mercado de la seguridad"
 hashpart: "safekit-hyperv-tco, safekit-hyperv-ha-how-it-works, safekit-ha-limitations, safekit-hyperv-ha-comparison, videoguide-safekit-hyperv-cluster, safekit-hyperv-ha-cluster, safekit-a-recognized-solution-on-the-security-market"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

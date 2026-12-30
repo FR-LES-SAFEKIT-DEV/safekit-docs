@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：SafeKit の firebird.safe モジュールを導入し、Windows または Linux 上の Firebird のリアルタイムレプリケーションと自動フェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Firebird の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Firebird ソリューションの概要, Windows および Linux への SafeKit/Firebird ソリューションのインストール (firebird.safe), SafeKit/Firebird ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Firebird の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Firebird ソリューションの概要, Windows および Linux への SafeKit/Firebird ソリューションのインストール (firebird.safe), SafeKit/Firebird ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--firebird-solution, installation-of-the-safekit--firebird-solution-on-windows-and-linux-firebirdsafe, step-by-step-configuration-of-the-safekit--firebird-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

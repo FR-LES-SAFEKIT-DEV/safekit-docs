@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "ステップバイステップガイド：Linux 上の Docker に SafeKit mirror.safe モジュールをインストールし、リアルタイムのコンテナデータレプリケーションとフェイルオーバーを実現します。"
 category: "quick-install"
 lang: "ja"
-topics: "Docker の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Docker ソリューションの概要, Linux への SafeKit/Docker ソリューションのインストール (mirror.safe), SafeKit/Docker ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
+topics: "Docker の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Docker ソリューションの概要, Linux への SafeKit/Docker ソリューションのインストール (mirror.safe), SafeKit/Docker ソリューションのステップバイステップ設定, SafeKit mirror ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--docker-solution, installation-of-the-safekit--docker-solution-on-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--docker-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

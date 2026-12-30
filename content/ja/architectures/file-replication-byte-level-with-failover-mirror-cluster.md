@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/architectures/file-replication-byte-le
 description: "SafeKit mirror クラスター：2 台の Windows または Linux サーバー間で、SAN 不要のバイトレベル同期ファイルレプリケーションと自動フェイルオーバーを実現します。"
 category: "architectures"
 lang: "ja"
-topics: "SafeKit 高可用性：主なメリット, 重要なアプリケーション 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで 重要なアプリケーション 向けの高可用性クラスターをどのように実装しますか？"
+topics: "SafeKit 高可用性：主なメリット, 重要なアプリケーション 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで 重要なアプリケーション 向けの高可用性クラスターをどのように実装しますか？"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-21.4 | glossaire 2026-11-21.14 | Translation LLM | 52 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/oracle-high-availability-syn
 description: "SafeKit による Oracle の高可用性：Windows または Linux で同期レプリケーションと自動フェイルオーバーを備えた 2 ノードクラスター。SAN 不要。"
 category: "solutions"
 lang: "ja"
-topics: "SafeKit 高可用性：主なメリット, Oracle 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで Oracle 向けの高可用性クラスターをどのように実装しますか？, Oracle のネイティブ高可用性と SafeKit"
+topics: "SafeKit 高可用性：主なメリット, Oracle 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit とほかのクラスタリングソリューション, ビデオガイド：SafeKit mirror クラスターの構成, SafeKit は SAN なしで Oracle 向けの高可用性クラスターをどのように実装しますか？, Oracle のネイティブ高可用性と SafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-oracle-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 37 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

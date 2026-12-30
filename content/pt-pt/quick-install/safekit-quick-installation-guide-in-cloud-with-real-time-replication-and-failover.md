@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/pt-pt/quick-install/safekit-quick-install
 description: "Guia passo a passo: instale o módulo SafeKit mirror.safe em qualquer nuvem para replicação em tempo real e failover entre duas máquinas virtuais."
 category: "quick-install"
 lang: "pt-pt"
-topics: "Guia de Instalação Rápida de Alta Disponibilidade para Cloud, Limitações de Alta Disponibilidade SafeKit, Visão geral da solução mirror SafeKit / Cloud, Instalação da solução mirror SafeKit / Cloud no Windows e Linux (mirror.safe), Configuração passo a passo da solução mirror SafeKit / Cloud, Demonstração da solução mirror SafeKit"
+topics: "Guia de Instalação Rápida de Alta Disponibilidade para Cloud, Limitações da alta disponibilidade do SafeKit, Visão geral da solução mirror SafeKit / Cloud, Instalação da solução mirror SafeKit / Cloud no Windows e Linux (mirror.safe), Configuração passo a passo da solução mirror SafeKit / Cloud, Demonstração da solução mirror SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--cloud-mirror-solution, installation-of-the-safekit--cloud-mirror-solution-on-windows-and-linux-mirrorsafe, step-by-step-configuration-of-the-safekit--cloud-mirror-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 30 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

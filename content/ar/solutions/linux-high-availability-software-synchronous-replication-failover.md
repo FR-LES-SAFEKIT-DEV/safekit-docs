@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/linux-high-availability-soft
 description: "التوفر العالي على Linux مع SafeKit: مجموعة من عقدتين مع نسخ متزامن وتجاوز فشل تلقائي لتطبيقك، دون SAN."
 category: "solutions"
 lang: "ar"
-topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Linux؟, قيود التوافر العالي SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Linux بدون SAN؟, التوافر العالي الأصلي لـ Linux وSafeKit"
+topics: "التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Linux؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Linux بدون SAN؟, التوافر العالي الأصلي لـ Linux وSafeKit"
 hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-linux-high-availability-vs-safekit"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-linux.jpg"

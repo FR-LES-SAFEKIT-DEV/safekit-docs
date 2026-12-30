@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "手順ガイド：Windows または Linux に SafeKit の apache_farm.safe モジュールを導入し、Apache サーバーの負荷分散とフェイルオーバーを実現。"
 category: "quick-install"
 lang: "ja"
-topics: "Apache の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Apache ソリューションの概要, Windows および Linux への SafeKit/Apache ソリューションのインストール (apachefarm.safe), SafeKit/Apache ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
+topics: "Apache の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Apache ソリューションの概要, Windows および Linux への SafeKit/Apache ソリューションのインストール (apachefarm.safe), SafeKit/Apache ソリューションのステップバイステップ設定, SafeKit farm ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--apache-solution, installation-of-the-safekit--apache-solution-on-windows-and-linux-apache_farmsafe, step-by-step-configuration-of-the-safekit--apache-solution, demonstration-of-the-safekit-farm-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

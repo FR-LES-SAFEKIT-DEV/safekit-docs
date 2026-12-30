@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit hyperv.safe لضمان التوافر العالي على مستوى الأجهزة الافتراضية، مع ميزة النسخ المتماثل للأجهزة الافتراضية Hyper-V وتجاوز الأعطال."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع Hyper-V عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Hyper-V, تثبيت حل SafeKit/Hyper-V على Windows (hyperv.safe), إعداد حل SafeKit/Hyper-V خطوة بخطوة, عرض توضيحي لحل SafeKit/Hyper-V"
+topics: "دليل التثبيت السريع Hyper-V عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/Hyper-V, تثبيت حل SafeKit/Hyper-V على Windows (hyperv.safe), إعداد حل SafeKit/Hyper-V خطوة بخطوة, عرض توضيحي لحل SafeKit/Hyper-V"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

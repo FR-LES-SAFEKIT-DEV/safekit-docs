@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit nedap.safe للنسخ في الوقت الفعلي وتجاوز الفشل التلقائي لنظام التحكم في الوصول Nedap AEOS على Windows."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع Nedap عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Nedap, تثبيت حل SafeKit/Nedap على Windows (nedap.safe), تكوين حل SafeKit/Nedap خطوة بخطوة, عرض حل mirror من SafeKit"
+topics: "دليل التثبيت السريع Nedap عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/Nedap, تثبيت حل SafeKit/Nedap على Windows (nedap.safe), تكوين حل SafeKit/Nedap خطوة بخطوة, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--nedap-solution, installation-of-the-safekit--nedap-solution-on-windows-nedapsafe, step-by-step-configuration-of-the-safekit--nedap-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"

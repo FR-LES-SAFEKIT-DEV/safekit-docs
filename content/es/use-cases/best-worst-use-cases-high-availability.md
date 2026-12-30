@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/use-cases/best-worst-use-cases-high-av
 description: "Los mejores y peores casos de uso de SafeKit: dónde encaja el clustering de software en Windows y Linux, y cuándo es mejor el almacenamiento compartido."
 category: "use-cases"
 lang: "es"
-topics: "Mejores casos de uso, Limitaciones de alta disponibilidad SafeKit"
+topics: "Mejores casos de uso, Limitaciones de la alta disponibilidad de SafeKit"
 hashpart: "best-use-cases, safekit-ha-limitations"
 translation: "translate_md 2026-11-16.4 | glossaire 2026-11-16.7 | Translation LLM | 48 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

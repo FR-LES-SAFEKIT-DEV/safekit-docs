@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/quick-install/safekit-quick-installati
 description: "Stapsgewijze handleiding: installeer de SafeKit-module mysql.safe voor realtime replicatie en automatische failover van MySQL op Windows of Linux."
 category: "quick-install"
 lang: "nl"
-topics: "Snelinstallatiegids voor hoge beschikbaarheid voor MySQL, Beperkingen SafeKit High Availability, Overzicht van de SafeKit/MySQL-oplossing, Installatie van de SafeKit/MySQL-oplossing op Windows en Linux (mysql.safe), Stapsgewijze configuratie van de SafeKit/MySQL Server-oplossing, Demonstratie van de SafeKit mirror"
+topics: "Snelinstallatiegids voor hoge beschikbaarheid voor MySQL, Beperkingen van de hoge beschikbaarheid van SafeKit, Overzicht van de SafeKit/MySQL-oplossing, Installatie van de SafeKit/MySQL-oplossing op Windows en Linux (mysql.safe), Stapsgewijze configuratie van de SafeKit/MySQL Server-oplossing, Demonstratie van de SafeKit mirror"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--mysql-solution, installation-of-the-safekit--mysql-solution-on-windows-and-linux-mysqlsafe, step-by-step-configuration-of-the-safekit--mysql-server-solution, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 39 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"

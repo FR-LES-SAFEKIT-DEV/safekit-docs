@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/quick-install/safekit-quick-installati
 description: "دليل خطوة بخطوة: تثبيت وحدة SafeKit k3s.safe لمجموعة Kubernetes K3s ثنائية العقدة على Linux، مع النسخ المتماثل وتجاوز الأعطال."
 category: "quick-install"
 lang: "ar"
-topics: "دليل التثبيت السريع Kubernetes عالي التوفر, قيود التوافر العالي SafeKit, نظرة عامة على حل SafeKit/Kubernetes, تثبيت وتهيئة حل SafeKit/Kubernetes على Linux (k3s.safe), ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, عرض حل mirror من SafeKit"
+topics: "دليل التثبيت السريع Kubernetes عالي التوفر, قيود التوافر العالي في SafeKit, نظرة عامة على حل SafeKit/Kubernetes, تثبيت وتهيئة حل SafeKit/Kubernetes على Linux (k3s.safe), ما هي السيناريوهات المختلفة في حالة عزل الشبكة في مجموعة؟, عرض حل mirror من SafeKit"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--kubernetes-solution, installation-and-configuration-of-the-safekit--kubernetes-solution-on-linux-k3ssafe, isolation, demonstration-of-the-safekit-mirror-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 33 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"

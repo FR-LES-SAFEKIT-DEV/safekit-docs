@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/quick-install/safekit-quick-installati
 description: "ステップバイステップガイド：Hyper-V VM レプリケーションとフェイルオーバーによる、VM レベルの高可用性のための SafeKit hyperv.safe モジュールのインストール。"
 category: "quick-install"
 lang: "ja"
-topics: "Hyper-V の高可用性クイックインストールガイド, SafeKit High Availability の制限事項, SafeKit/Hyper-V ソリューションの概要, Windows への SafeKit/Hyper-V ソリューションのインストール (hyperv.safe), SafeKit/Hyper-V ソリューションのステップバイステップ設定, SafeKit/Hyper-V ソリューションのデモンストレーション"
+topics: "Hyper-V の高可用性クイックインストールガイド, SafeKit 高可用性の制限事項, SafeKit/Hyper-V ソリューションの概要, Windows への SafeKit/Hyper-V ソリューションのインストール (hyperv.safe), SafeKit/Hyper-V ソリューションのステップバイステップ設定, SafeKit/Hyper-V ソリューションのデモンストレーション"
 hashpart: "quick-guide, safekit-ha-limitations, overview-of-the-safekit--hyper-v-solution, installation-of-the-safekit--hyper-v-solution-on-windows-hypervsafe, step-by-step-configuration-of-the-safekit--hyper-v-solution, demonstration-of-the-safekit--hyper-v-solution"
 translation: "translate_md 2026-11-08.15 | glossaire 2026-11-09.11 | Translation LLM | 43 expressions"
 translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
