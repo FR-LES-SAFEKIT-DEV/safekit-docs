@@ -101,8 +101,8 @@ If you replicate several VMs, the console shows one PRIM/SECOND widget for each 
 | Architecture | Shared-nothing (no SAN) | Shared storage (SAN or S2D) | Shared-nothing |
 | Failover | Automatic | Automatic | Manual (not a high availability solution) |
 | Replication type | Synchronous (RPO = 0) | Synchronous (through the SAN) | Asynchronous (data loss) |
-| Quorum | Not needed (built-in split-brain checker) | Third server or cloud witness | Not needed |
-| Active Directory | Not needed | Required | Not needed |
+| Quorum | Not needed (built-in split-brain checker) | Witness: disk, file share, cloud or third server | Not needed |
+| Active Directory | Not needed | Usually required (workgroup clusters supported for Hyper-V since Windows Server 2025) | Not needed |
 | Deployment | Simple (less than 30 minutes) | Complex (AD, storage, quorum) | Medium |
 
 **In summary:** SafeKit needs no SAN, no Active Directory and no specific quorum configuration. It is a simple high availability solution that works on any hardware. The TCO is lower, and SafeKit keeps the application available, with zero data loss and automatic recovery.

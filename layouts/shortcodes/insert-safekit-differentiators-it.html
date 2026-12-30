@@ -15,7 +15,7 @@ Soluzioni | Complessità | Commenti
 ---|---|---  
 Cluster di failover (Microsoft) | Alto | Archiviazione specifica (archiviazione condivisa, SAN)  
 Virtualizzazione (VMware HA) | Alto | Archiviazione specifica (archiviazione condivisa, SAN, vSAN)  
-SQL Always-On (Microsoft) | Alto | Solo SQL è ridondante e richiede SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Alto | Solo SQL Server è ridondante. L’edizione Standard è limitata ai gruppi di disponibilità di base (2 repliche, 1 database per gruppo); tutte le funzionalità richiedono la Enterprise Edition  
 SafeKit | Basso | Il più semplice, generico e solo software. Non adatto per la replica di grandi quantità di dati.  
 
 **In sintesi**, SafeKit raggiunge un’elevata disponibilità a bassa complessità attraverso un semplice meccanismo di mirroring basato su software che elimina la necessità di costosi hardware dedicati come una SAN (Storage Area Network). Ciò lo rende una soluzione altamente accessibile per implementare rapidamente la ridondanza delle applicazioni senza complessi cambiamenti infrastrutturali. 

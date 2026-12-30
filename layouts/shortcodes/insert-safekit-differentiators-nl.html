@@ -15,7 +15,7 @@ Oplossingen | Complexiteit | Opmerkingen
 ---|---|---  
 Failovercluster (Microsoft) | Hoog | Specifieke opslag (gedeelde opslag, SAN)  
 Virtualisatie (VMware HA) | Hoog | Specifieke opslag (gedeelde opslag, SAN, vSAN)  
-SQL Always-On (Microsoft) | Hoog | Alleen SQL is overbodig en vereist SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Hoog | Alleen SQL Server is redundant. De Standard-editie is beperkt tot basisbeschikbaarheidsgroepen (2 replica's, 1 database per groep); alle functies vereisen Enterprise Edition  
 SafeKit | Laag | Eenvoudigst, generiek en alleen software. Ongeschikt voor grootschalige gegevensreplicatie.  
 
 **Kortom**, SafeKit bereikt zijn hoge beschikbaarheid met lage complexiteit via een eenvoudig, softwaregebaseerd spiegelingsmechanisme dat de noodzaak van dure, speciale hardware zoals een SAN (Storage Area Network) elimineert. Dit maakt het een zeer toegankelijke oplossing voor het snel implementeren van applicatieredundantie zonder complexe infrastructuurwijzigingen. 

@@ -15,7 +15,7 @@ Solutions | Complexité | Commentaires
 ---|---|---  
 Cluster de basculement (Microsoft) | Élevée | Stockage spécifique (stockage partagé, SAN)  
 Virtualisation (VMware HA) | Élevée | Stockage spécifique (stockage partagé, SAN, vSAN)  
-SQL Always-On (Microsoft) | Élevée | Seul SQL est redondant, nécessite SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Élevée | Seul SQL Server est redondant. L’édition Standard est limitée aux groupes de disponibilité de base (2 réplicas, 1 base de données par groupe) ; toutes les fonctions nécessitent l’Enterprise Edition  
 SafeKit | Faible | Le plus simple, générique et uniquement logiciel. Ne convient pas à la réplication de données volumineuses.  
 
 **En résumé**, SafeKit assure une haute disponibilité à faible complexité grâce à un mécanisme de mise en miroir simple, basé sur un logiciel, qui élimine le besoin de matériel coûteux et dédié comme un SAN (Storage Area Network). Cela en fait une solution très accessible pour mettre en œuvre rapidement la redondance des applications sans modifications complexes de l’infrastructure. 

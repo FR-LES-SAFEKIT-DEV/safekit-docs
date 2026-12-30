@@ -11,15 +11,15 @@
 
 特色 | SafeKit 优势 | 替代方案的局限性  
 ---|---|---  
-[三合一产品](/zh-hans/best-practises/clustering-software-vs-hardware-clustering/) | 在 Windows 和 Linux 上节省外部共享/复制存储、负载均衡器以及操作系统和数据库的企业版成本。包括所有集群功能：同步实时文件复制、故障监控、自动重启、虚拟 IP 故障转移。 | 传统方法需要使用单独的产品来实现存储复制、负载均衡和集群，这增加了成本和复杂性。  
-[配置非常简单](/zh-hans/solutions/) | 通过应用程序模块进行配置。可以轻松添加新服务和复制目录。所有这些都通过集中式 Web 控制台进行管理。无需域控制器或 Active Directory。 | Microsoft 集群和类似解决方案需要复杂的 Active Directory 配置和域控制器。  
+[三合一产品](/zh-hans/best-practises/clustering-software-vs-hardware-clustering/) | 在 Windows 和 Linux 上节省外部共享/复制存储、负载均衡设备的成本，并且在许多情况下还能节省数据库企业版的成本。包含所有集群功能：同步实时文件复制、故障监控、自动重启、虚拟 IP 故障转移。 | 传统方法需要使用单独的产品来实现存储复制、负载均衡和集群，这增加了成本和复杂性。  
+[配置非常简单](/zh-hans/solutions/) | 通过应用程序模块进行配置。可以轻松添加新服务和复制目录。所有这些都通过集中式 Web 控制台进行管理。无需域控制器或 Active Directory。 | Microsoft 故障转移群集通常依赖 Active Directory。工作组群集可以为某些工作负载消除这一依赖，但需要配置证书和 DNS。  
 [同步复制](/zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/) | 实时复制是同步的，故障时不会丢失数据（RPO = 0）。 | 异步复制可能会丢失在发生故障时尚未复制的最新事务。  
 [全自动故障恢复](/zh-hans/architectures/file-replication-byte-level-with-failover-mirror-cluster/#step3) | 服务器故障后，当服务器重新启动时，复制故障转移将完全自动进行。故障服务器重新集成到集群中，而不会停止在剩余服务器上运行的应用程序。 | 许多复制解决方案（尤其是数据库级）需要手动重新同步，例如在数据库文件丢失时。在故障恢复期间，应用程序甚至可能停止。  
 [复制任何类型的数据](/zh-hans/architectures/file-replication-byte-level-with-failover-mirror-cluster/#step1) | 复制功能适用于数据库和任何需要复制的文件。 | 数据库级别的复制（SQL Server Always On、Oracle Data Guard、PostgreSQL 流复制）仅保护数据库，而不保护配置文件、日志或其他应用程序数据。  
 [文件复制与磁盘复制](/zh-hans/best-practises/byte-level-file-replication-vs-block-level-disk-replication/) | 复制基于文件目录，这些目录可以位于任何位置，甚至在系统磁盘上。 | 磁盘复制需要专用的磁盘分区和特殊的应用程序配置才能将数据存储在那里。  
 [文件复制与共享磁盘](/zh-hans/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/) | 服务器可以部署在两个没有共享基础设施的远程站点。 | 共享磁盘解决方案需要物理邻近性，并且不能跨越远程站点。  
 [远程站点和虚拟 IP](/zh-hans/best-practises/how-a-virtual-ip-address-works/) | 所有集群功能都适用于远程站点中的 2 台服务器。扩展 LAN 支持第 2 层 VIP 重路由。对于不同的 IP 网络，VIP 通过带有 SafeKit 健康检查的负载均衡器进行管理。 | 许多集群解决方案不支持远程站点故障转移，或者需要复杂的 DNS 重定向，且恢复时间不可预测。  
-[仲裁和裂脑](/zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/) | 仅需两台服务器即可运行。一个简单的拆分脑检查器连接到路由器，用于处理站点之间的网络隔离。 | 大多数集群解决方案都需要第三台服务器来进行仲裁管理。  
+[仲裁和裂脑](/zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/) | 仅需两台服务器即可运行。一个简单的拆分脑检查器连接到路由器，用于处理站点之间的网络隔离。 | 大多数集群解决方案都需要仲裁见证：第三台服务器、磁盘、文件共享或云见证。  
 [双活集群](/zh-hans/architectures/active-active-cluster-real-time-replication/) | 辅助服务器并非专用服务器。集群可以运行双活并带有 2 个不同的 mirror 模块。 | [容错系统将辅助](/zh-hans/best-practises/high-availability-cluster-vs-fault-tolerant-system/)系统用于在指令级别同步执行相同的应用程序。  
 [统一 HA 解决方案](/zh-hans/architectures/clustering-software-load-balancing-mirroring/) | SafeKit 同时实现了 mirror 集群（复制 + 故障转移）和[farm 集群（负载均衡 + 故障转移）](/zh-hans/architectures/network-load-balancing-cluster/)。使用一个解决方案，即可在 Windows 和 Linux 上实现 N 层架构高可用性。 | 典型的架构混合了不同的技术，用于负载均衡、复制和故障转移，从而增加了操作复杂性。  
 [RTO/RPO](/zh-hans/best-practises/what-is-rpo-and-rto-with-examples/) | 发生故障时，应用程序可在约 1 分钟或更短时间内快速重启。数据零丢失（同步复制）。 | [完整的虚拟机复制](/zh-hans/best-practises/vm-ha-vs-application-ha/)（VMware HA、Hyper-V 集群）需要在新的虚拟机管理程序上重新启动整个操作系统，从而导致恢复时间延长。  

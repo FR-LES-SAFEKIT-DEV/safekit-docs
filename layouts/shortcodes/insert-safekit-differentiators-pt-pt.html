@@ -15,7 +15,7 @@ Soluções | Complexidade | Comentários
 ---|---|---  
 Cluster de Failover (Microsoft) | Elevado | Armazenamento Específico (armazenamento partilhado, SAN)  
 Virtualização (VMware HA) | Elevado | Armazenamento Específico (armazenamento partilhado, SAN, vSAN)  
-SQL Always-On (Microsoft) | Elevado | Apenas o SQL é redundante, requer a SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Elevado | Apenas o SQL Server é redundante. A edição Standard está limitada aos grupos de disponibilidade básicos (2 réplicas, 1 base de dados por grupo); todas as funcionalidades exigem a Enterprise Edition  
 SafeKit | Baixo | Mais simples, genérico e apenas de software. Inadequado para replicação de grandes volumes de dados.  
 
 **Em resumo**, SafeKit atinge a sua Alta Disponibilidade de baixa complexidade através de um mecanismo de espelhamento simples, baseado em software, que elimina a necessidade de hardware dedicado e dispendioso, como uma SAN (Storage Area Network). Isto torna-o uma solução altamente acessível para implementar rapidamente a redundância de aplicações sem alterações complexas na infraestrutura. 

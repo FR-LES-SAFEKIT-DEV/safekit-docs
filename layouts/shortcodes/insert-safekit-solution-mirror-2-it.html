@@ -34,7 +34,7 @@
 | Dati replicati | Intera applicazione (database, configurazione, log) | Dati sul disco condiviso | Solo il database |
 | Tipo di replica | Sincrona (RPO = 0) | Sincrona (tramite la SAN) | Dipende dall’edizione (spesso asincrona) |
 | Failover e failback | Automatici | Automatici | Spesso manuali o complessi |
-| Dipendenza da AD/LDAP | Nessuna | Active Directory richiesto su Windows | Nessuna |
+| Dipendenza da AD/LDAP | Nessuna | In genere Active Directory su Windows (cluster di gruppo di lavoro possibili per alcuni carichi di lavoro) | Nessuna |
 | Implementazione | Semplice (meno di 30 minuti) | Complessa (AD, storage, quorum) | Media (solo replica, nessun failover) |
 
 **In sintesi:** SafeKit non richiede SAN, Active Directory o una configurazione di quorum specifica. È una soluzione di alta disponibilità semplice che funziona su qualsiasi hardware. Il TCO è più basso e SafeKit garantisce l’alta disponibilità dell’applicazione, senza perdita di dati e con ripristino automatico.

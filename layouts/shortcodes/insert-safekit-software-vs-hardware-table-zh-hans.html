@@ -17,7 +17,7 @@
 [高可用性与容错性](/zh-hans/best-practises/high-availability-cluster-vs-fault-tolerant-system/) |  • SafeKit 不需要专用服务器。每台[服务器都可以是另一台服务器的故障转移服务器](/zh-hans/architectures/active-active-cluster-real-time-replication/)。<br> • 软件故障后，应用程序在另一个操作系统环境中重新启动。<br> • 应用程序和操作系统可以平滑升级，一次升级一台服务器（N 版和 N+1 版可以共存）。  |  • 专用辅助服务器运行相同的应用程序，并在指令级别进行同步。<br> • 两台服务器同时发生软件异常。<br> • 无法进行平滑升级。<br> • 需要特定的容错硬件或虚拟机管理程序。   
 [同步复制与异步复制](/zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/) |  • SafeKit 实施实时同步复制，在发生故障时不会丢失数据。<br> • 同步复制是实现高可用性的先决条件。  |  • 使用异步复制时，如果发生故障，数据会丢失。<br> • 异步复制适用于备份解决方案，不适用于高可用性。   
 [字节级文件复制与块级磁盘复制](/zh-hans/best-practises/byte-level-file-replication-vs-block-level-disk-replication/) |  • SafeKit 实施实时字节级文件复制。配置简单：您可以定义要复制的应用程序目录，甚至可以在系统磁盘上。  |  • 块级磁盘复制配置复杂，且要求应用程序数据存储在专用磁盘上。   
-[心跳、故障转移和仲裁以避免出现两个主节点](/zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/) |  • 为避免出现两个主节点，SafeKit 提供了一个简单的脑裂检测器，该检测器配置在路由器上。  |  • 为避免出现两个主节点，其他集群需要复杂的配置：第三台机器、特殊的仲裁磁盘或特殊的互连。   
+[心跳、故障转移和仲裁以避免出现两个主节点](/zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/) |  • 为避免出现两个主节点，SafeKit 提供了一个简单的脑裂检测器，该检测器配置在路由器上。  |  • 为避免出现两个主节点，其他集群通常需要仲裁见证（第三台机器、磁盘、文件共享或云）或专用互连。   
 [虚拟 IP 地址：主/备、网络负载均衡、故障转移](/zh-hans/best-practises/how-a-virtual-ip-address-works/) |  • 在 SafeKit 集群中，虚拟 IP 地址无需专用代理服务器，也无需特殊的网络配置。  |  • 在其他集群中，虚拟 IP 地址需要特殊的网络配置。<br> • 注意：SafeKit 还为负载均衡器提供健康检查。   
 
 **总而言之**，软件集群（如 SafeKit）和硬件集群（传统共享磁盘或 SAN）之间的架构选择对部署复杂性、运营成本和恢复效率有重大影响。这次比较的关键收获是转向无共享、应用级 HA，它优先考虑快速应用恢复（低 RTO）和部署灵活性（甚至跨远程站点）。结果通常是比高度复杂、依赖硬件的集群配置更简单、更具弹性的解决方案。为了以简化的管理实现最大的业务连续性，评估基于软件的方法至关重要。

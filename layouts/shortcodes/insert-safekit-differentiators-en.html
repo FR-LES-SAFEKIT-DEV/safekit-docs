@@ -14,7 +14,7 @@ Solutions | Complexity | Comments
 ---|---|---  
 Failover Cluster (Microsoft) | High | Specific Storage (shared storage, SAN)  
 Virtualization (VMware HA) | High | Specific Storage (shared storage, SAN, vSAN)  
-SQL Always-On (Microsoft) | High | Only SQL is redundant, requires SQL Enterprise Edition  
+SQL Always-On (Microsoft) | High | Only SQL Server is redundant. Standard edition is limited to basic availability groups (2 replicas, 1 database per group); full features require Enterprise Edition  
 SafeKit | Low | Simplest, generic and software-only. Unsuitable for large data replication.  
 
 **In summary** , SafeKit achieves its low-complexity High Availability through a simple, software-based mirroring mechanism that eliminates the need for expensive, dedicated hardware like a SAN (Storage Area Network). This makes it a highly accessible solution for quickly implementing application redundancy without complex infrastructure changes. 

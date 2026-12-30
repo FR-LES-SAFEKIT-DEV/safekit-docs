@@ -15,7 +15,7 @@ Lösungen | Komplexität | Kommentare
 ---|---|---  
 Failovercluster (Microsoft) | Hoch | Spezifischer Speicher (gemeinsamer Speicher, SAN)  
 Virtualisierung (VMware HA) | Hoch | Spezifischer Speicher (gemeinsamer Speicher, SAN, vSAN)  
-SQL Always-On (Microsoft) | Hoch | Nur SQL ist redundant und erfordert die SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Hoch | Nur SQL Server ist redundant. Die Standard Edition ist auf Basis-Verfügbarkeitsgruppen beschränkt (2 Replikate, 1 Datenbank pro Gruppe); der volle Funktionsumfang erfordert die Enterprise Edition  
 SafeKit | Niedrig | Am einfachsten, generisch und nur softwarebasiert. Für die Replikation großer Datenmengen ungeeignet.  
 
 **Zusammenfassend lässt sich sagen**, dass SafeKit seine geringe Komplexität und hohe Verfügbarkeit durch einen einfachen, softwarebasierten Spiegelungsmechanismus erreicht, der die Notwendigkeit teurer, dedizierter Hardware wie eines SAN (Storage Area Network) überflüssig macht. Dies macht es zu einer sehr zugänglichen Lösung für die schnelle Implementierung von Anwendungsredundanz ohne komplexe Infrastrukturänderungen. 

@@ -101,8 +101,8 @@ Als u meerdere VM's repliceert, toont de console voor elke VM een PRIM/SECOND-wi
 | Architectuur | Shared-nothing (geen SAN) | Gedeelde opslag (SAN of S2D) | Shared-nothing |
 | Failover | Automatisch | Automatisch | Handmatig (geen oplossing voor hoge beschikbaarheid) |
 | Type replicatie | Synchroon (RPO = 0) | Synchroon (via het SAN) | Asynchroon (gegevensverlies) |
-| Quorum | Niet nodig (ingebouwde split-brain-checker) | Derde server of cloud-witness | Niet nodig |
-| Active Directory | Niet nodig | Vereist | Niet nodig |
+| Quorum | Niet nodig (ingebouwde split-brain-checker) | Witness: schijf, bestandsshare, cloud of derde server | Niet nodig |
+| Active Directory | Niet nodig | Doorgaans vereist (werkgroepclusters ondersteund voor Hyper-V sinds Windows Server 2025) | Niet nodig |
 | Implementatie | Eenvoudig (minder dan 30 minuten) | Complex (AD, opslag, quorum) | Gemiddeld |
 
 **Samengevat:** SafeKit heeft geen SAN, geen Active Directory en geen specifieke quorumconfiguratie nodig. Het is een eenvoudige oplossing voor hoge beschikbaarheid die op elke hardware werkt. De TCO is lager, en SafeKit houdt de applicatie beschikbaar, zonder gegevensverlies en met automatisch herstel.

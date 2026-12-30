@@ -15,7 +15,7 @@ Soluciones | Complejidad | Comentarios
 ---|---|---  
 Clúster de conmutación por error (Microsoft) | Alto | Almacenamiento específico (almacenamiento compartido, SAN)  
 Virtualización (VMware HA) | Alto | Almacenamiento específico (almacenamiento compartido, SAN, vSAN)  
-SQL Always-On (Microsoft) | Alto | Solo SQL es redundante, requiere SQL Enterprise Edition  
+SQL Always-On (Microsoft) | Alto | Solo SQL Server es redundante. La edición Standard se limita a los grupos de disponibilidad básicos (2 réplicas, 1 base de datos por grupo); todas las funciones requieren Enterprise Edition  
 SafeKit | Bajo | El más simple, genérico y solo de software. No es adecuado para la replicación de grandes volúmenes de datos.  
 
 **En resumen**, SafeKit logra su alta disponibilidad de baja complejidad a través de un mecanismo de duplicación simple basado en software que elimina la necesidad de hardware dedicado y costoso, como una SAN (red de área de almacenamiento). Esto lo convierte en una solución altamente accesible para implementar rápidamente la redundancia de aplicaciones sin cambios complejos en la infraestructura. 

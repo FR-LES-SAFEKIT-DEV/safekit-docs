@@ -7,7 +7,7 @@
 
 ## SafeKit 与传统高可用性 (HA) 集群的比较 {#safekit-ha-comparison}
 
-此比较突出了 SafeKit 与传统高可用性 (HA) 集群解决方案（如 SafeKit 转移集群、虚拟化 HA 和 SQL Always-On）之间的根本区别。旨在作为一种低复杂度的纯软件解决方案，用于通用应用程序冗余，这与传统 HA 机制的典型高复杂性和特定存储要求（共享存储、SAN）形成对比。 
+此比较突出了 SafeKit 与传统高可用性 (HA) 集群解决方案（如故障转移集群、虚拟化 HA 和 SQL Always-On）之间的根本区别。SafeKit 旨在作为一种低复杂度的纯软件解决方案，用于通用应用程序冗余，这与传统 HA 机制的典型高复杂性和特定存储要求（共享存储、SAN）形成对比。 
 
 **SafeKit 与传统高可用性 (HA) 集群的比较**
 
@@ -15,7 +15,7 @@
 ---|---|---  
 故障转移群集（Microsoft） | 高 | 特定存储（共享存储、SAN）  
 虚拟化（VMware HA） | 高 | 特定存储（共享存储、SAN、vSAN）  
-SQL Always-On（Microsoft） | 高 | 仅 SQL 是冗余的，需要 SQL 企业版  
+SQL Always-On（Microsoft） | 高 | 仅 SQL Server 是冗余的。Standard 版仅限于基本可用性组（2 个副本，每组 1 个数据库）；完整功能需要 Enterprise Edition  
 SafeKit | 低 | 最简单、通用且仅限软件。不适用于大型数据复制。  
 
 **总而言之**，SafeKit 通过一种简单的、基于软件的镜像机制实现了低复杂度的容错，从而无需昂贵的专用硬件，如 SAN（存储区域网络）。这使其成为一种高度可访问的解决方案，可在无需复杂基础设施更改的情况下快速实现应用程序冗余。 

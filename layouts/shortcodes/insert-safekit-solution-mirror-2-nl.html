@@ -34,7 +34,7 @@
 | Gerepliceerde gegevens | Volledige applicatie (database, configuratie, logs) | Gegevens op de gedeelde schijf | Alleen de database |
 | Type replicatie | Synchroon (RPO = 0) | Synchroon (via de SAN) | Afhankelijk van de editie (vaak asynchroon) |
 | Failover en failback | Automatisch | Automatisch | Vaak handmatig of complex |
-| AD/LDAP-afhankelijkheid | Geen | Active Directory vereist op Windows | Geen |
+| AD/LDAP-afhankelijkheid | Geen | Doorgaans Active Directory op Windows (werkgroepclusters mogelijk voor sommige workloads) | Geen |
 | Implementatie | Eenvoudig (minder dan 30 minuten) | Complex (AD, opslag, quorum) | Gemiddeld (alleen replicatie, geen failover) |
 
 **Samengevat:** SafeKit heeft geen SAN, geen Active Directory en geen specifieke quorumconfiguratie nodig. Het is een eenvoudige oplossing voor hoge beschikbaarheid die op elke hardware werkt. De TCO is lager, en SafeKit houdt de applicatie beschikbaar, zonder gegevensverlies en met automatisch herstel.
