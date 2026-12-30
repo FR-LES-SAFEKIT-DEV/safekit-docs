@@ -36,6 +36,10 @@ schemaType: "TechArticle"
 
 ![SafeKit 설치: Podman 고가용성 (mirror.safe)](/images/ko/safekit-podman-5-1024-install.svg "w:512")
 
+![SafeKit Podman 액티브/액티브 클러스터: 컨테이너 1은 서버 1에서, 컨테이너 2는 서버 2에서 기본으로 실행되며 각각 다른 서버로 실시간 복제됩니다](/images/ko/safekit-podman-active-active-720-720.svg "w:512")
+
+액티브/액티브 클러스터에서 여러 컨테이너를 실행하려면 **mirror.safe** 모듈을 서로 다른 이름으로 여러 번 배포하여 컨테이너마다 모듈 하나를 사용합니다. 이 설치 가이드를 모듈마다 한 번씩 적용하고 컨테이너 이름, 복제 디렉터리 및 자체 가상 IP 주소를 설정합니다. 그런 다음 각 모듈의 기본 서버를 선택하여 두 서버 간에 부하를 분산할 수 있습니다.
+
 
 {{%  insert-safekit-mirror-guide-ko app="Podman" mod="mirror"  %}}
  

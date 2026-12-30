@@ -36,6 +36,10 @@ Stapsgewijze handleiding: installeer de SafeKit-module mirror.safe voor Podman o
 
 ![Podman: SafeKit installeren voor hoge beschikbaarheid (mirror.safe)](/images/nl/safekit-podman-5-1024-install.svg "w:512")
 
+![SafeKit Podman actief-actief-cluster: container 1 is primair op server 1 en container 2 op server 2, elk in realtime gerepliceerd naar de andere server](/images/nl/safekit-podman-active-active-720-720.svg "w:512")
+
+Om meerdere containers in een actief-actief-cluster uit te voeren, implementeert u de module **mirror.safe** meerdere keren onder verschillende namen, één module per container. Pas deze installatiehandleiding één keer toe voor elke module, met de naam van de container, de gerepliceerde mappen en een eigen virtueel IP-adres. Daarna kunt u voor elke module de primaire server kiezen om de belasting over de twee servers te verdelen.
+
 
 {{%  insert-safekit-mirror-guide-nl app="Podman" mod="mirror"  %}}
  

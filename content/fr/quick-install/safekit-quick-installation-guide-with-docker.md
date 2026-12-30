@@ -36,6 +36,10 @@ Guide pas à pas : installez le module SafeKit mirror.safe pour Docker sous Linu
 
 ![Installer SafeKit pour la haute disponibilité Docker (mirror.safe)](/images/fr/safekit-docker-5-1024-install.svg "w:512")
 
+![Cluster Docker actif-actif SafeKit : le conteneur 1 est principal sur le serveur 1 et le conteneur 2 sur le serveur 2, chacun répliqué en temps réel sur l’autre serveur](/images/fr/safekit-docker-active-active-720-720.svg "w:512")
+
+Pour exécuter plusieurs conteneurs dans un cluster actif-actif, déployez le module **mirror.safe** plusieurs fois sous des noms différents, un module par conteneur. Appliquez ce guide d’installation une fois pour chaque module, avec le nom du conteneur, ses répertoires répliqués et sa propre adresse IP virtuelle. Vous pouvez ensuite choisir le serveur principal de chaque module pour répartir la charge entre les deux serveurs.
+
 
 {{%  insert-safekit-mirror-guide-fr app="Docker" mod="mirror"  %}}
  
