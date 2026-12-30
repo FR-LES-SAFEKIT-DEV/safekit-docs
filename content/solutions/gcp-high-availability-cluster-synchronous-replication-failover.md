@@ -16,6 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Regional Persistent Disk", "maker": "Google"}, {"name": "Hyperdisk Balanced High Availability", "maker": "Google"}, {"name": "Google Cloud Backup and DR", "maker": "Google"}]
 ---
 
 # Google Cloud high availability with zero data loss {#google-cloud-high-availability-with-zero-data-loss}

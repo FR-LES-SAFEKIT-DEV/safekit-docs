@@ -9,7 +9,7 @@
 
 ## Shared-nothing high availability for {{ $app }}: no shared disk and no data loss {#cloud-ha-limitation}
 
-Cloud providers offer native redundancy, but there is a gap between data replication and real high availability. Today, cloud users must choose between two imperfect options: native **asynchronous replication**, with manual failover and a risk of data loss, or a **cloud shared disk**, with no automatic failover.
+Cloud providers offer native redundancy, but there is a gap between data replication and real high availability. Native options cover only part of the need: **asynchronous replication** for disaster recovery has a risk of data loss and a manual failover; **zone-redundant disks** replicate synchronously between Availability Zones, but the failover is manual or scripted and does not monitor the application; **cloud shared disks** need a separate cluster product to fail over the application.
 
 ### SafeKit: a simple, all-in-one alternative to complex cloud clusters {#safekit-cloud-mirror}
 
@@ -33,15 +33,18 @@ SafeKit is a lightweight software layer for **high availability**. It provides e
 
 ## Comparison: SafeKit vs. native cloud HA/DR solutions {#safekit-mirror-ha-comparison}
 
-Feature | SafeKit | Native cloud shared disk | Native cloud VM replication for disaster recovery (DR)  
----|---|---|---  
-Architecture | Shared-nothing: local disks for maximum speed and minimum cost. | Shared storage: depends on cloud-managed disks. | Block-level: replicates whole VM disks to a passive region.  
-Data integrity (RPO) | Zero (RPO=0): synchronous file-level replication. | Zero: synchronous writes to a shared disk. | Not zero: asynchronous replication, with a data lag.  
-Failover and failback | Fully automatic: integrated monitoring and restart. | Requires a third-party failover tool that supports cloud shared disks. | Manual: a disaster recovery plan must be activated.  
-Application setup | No reconfiguration: protects the application where it is installed. | Reconfiguration: application data must be moved to a shared disk. | None: captures the whole OS and application as is.  
-Replication scope | Complete: application data folders (database, configuration, logs). | Partial: only the data stored on the shared volume. | Total: the whole virtual machine.  
-VM location | Native Multi-AZ: synchronous replication between Availability Zones in a region. | Depends on the provider: requires shared storage replicated between Availability Zones. | Regional: mainly designed for replication between distant regions.  
-Deployment time | Short: less than 30 minutes (on premises or in the cloud). | Long: days or weeks to configure the cluster. | Medium: DR vaults and policies must be set up.  
+Feature | SafeKit | Native cloud shared disk | Native zone-redundant disk | Native cloud VM replication for disaster recovery (DR)  
+---|---|---|---|---  
+Architecture | Shared-nothing: local disks for maximum speed and minimum cost. | Shared storage: depends on cloud-managed disks. | Block level: synchronous replication of a managed disk between zones (Azure ZRS disks, Amazon EBS multi-AZ volumes, Google Cloud regional disks). | Block-level: replicates whole VM disks to a passive region.  
+Data integrity (RPO) | Zero (RPO=0): synchronous file-level replication. | Zero: synchronous writes to a shared disk. | Zero: synchronous writes in two or three zones. | Not zero: asynchronous replication, with a data lag.  
+Failover and failback | Fully automatic: integrated monitoring and restart. | Requires a third-party failover tool that supports cloud shared disks. | Manual or scripted: force detach and attach of the disk, or a failover API call, with no application monitoring. | Manual: a disaster recovery plan must be activated.  
+Application setup | No reconfiguration: protects the application where it is installed. | Reconfiguration: application data must be moved to a shared disk. | Limited: the application data must be on the replicated disk (the boot disk can also be replicated). | None: captures the whole OS and application as is.  
+Replication scope | Complete: application data folders (database, configuration, logs). | Partial: only the data stored on the shared volume. | Partial: only the replicated disks. | Total: the whole virtual machine.  
+VM location | Native Multi-AZ: synchronous replication between Availability Zones in a region. | Depends on the provider: requires shared storage replicated between Availability Zones. | Zonal: zones of a single region. | Regional: mainly designed for replication between distant regions.  
+Deployment time | Short: less than 30 minutes (on premises or in the cloud). | Long: cluster, quorum witness and shared disk to configure. | Medium: disk type, failover scripts and virtual IP to set up. | Medium: DR vaults and policies must be set up.  
+
+
+Microsoft and Azure are trademarks of the Microsoft group of companies. Amazon Web Services, AWS and Amazon EBS are trademarks of Amazon.com, Inc. or its affiliates. Google Cloud is a trademark of Google LLC.
 
 ### Does high availability replace native cloud VM replication for disaster recovery (DR)? {#ha-vs-backup-ransomware}
 

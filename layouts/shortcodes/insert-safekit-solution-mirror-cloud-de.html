@@ -9,7 +9,7 @@
 
 ## Shared-Nothing-Hochverfügbarkeit für {{ $app }}: ohne gemeinsamen Datenträger und ohne Datenverlust {#cloud-ha-limitation}
 
-Cloud-Anbieter bieten native Redundanz, doch zwischen Datenreplikation und echter Hochverfügbarkeit besteht eine Lücke. Heute müssen Cloud-Benutzer zwischen zwei unvollkommenen Optionen wählen: der nativen **asynchronen Replikation** mit manuellem Failover und dem Risiko von Datenverlust oder einem **gemeinsamen Cloud-Datenträger** ohne automatisches Failover.
+Cloud-Anbieter bieten native Redundanz, doch zwischen Datenreplikation und echter Hochverfügbarkeit besteht eine Lücke. Die nativen Optionen decken nur einen Teil des Bedarfs ab: Die **asynchrone Replikation** für die Notfallwiederherstellung birgt ein Risiko von Datenverlust und erfordert ein manuelles Failover; **zonenredundante Datenträger** replizieren synchron zwischen Availability Zones, aber das Failover ist manuell oder skriptgesteuert und überwacht die Anwendung nicht; **gemeinsame Cloud-Datenträger** benötigen ein separates Cluster-Produkt, um die Anwendung zu übernehmen.
 
 ### SafeKit: eine einfache All-in-One-Alternative zu komplexen Cloud-Clustern {#safekit-cloud-mirror}
 
@@ -33,15 +33,18 @@ SafeKit ist eine schlanke Softwareschicht für **Hochverfügbarkeit**. Es bietet
 
 ## Vergleich: SafeKit und native Cloud-HA/DR-Lösungen {#safekit-mirror-ha-comparison}
 
-Funktion | SafeKit | Nativer gemeinsamer Cloud-Datenträger | Native Cloud-VM-Replikation für die Notfallwiederherstellung (DR)  
----|---|---|---  
-Architektur | Shared-Nothing: lokale Datenträger für maximale Geschwindigkeit und minimale Kosten. | Gemeinsamer Speicher: abhängig von Cloud-verwalteten Datenträgern. | Blockebene: repliziert ganze VM-Datenträger in eine passive Region.  
-Datenintegrität (RPO) | Null (RPO=0): synchrone Replikation auf Dateiebene. | Null: synchrone Schreibvorgänge auf einen gemeinsamen Datenträger. | Nicht null: asynchrone Replikation mit Datenverzögerung.  
-Failover und Failback | Vollautomatisch: integrierte Überwachung und Neustart. | Erfordert ein Failover-Tool eines Drittanbieters, das gemeinsame Cloud-Datenträger unterstützt. | Manuell: Ein Notfallwiederherstellungsplan muss aktiviert werden.  
-Einrichtung der Anwendung | Keine Neukonfiguration: schützt die Anwendung dort, wo sie installiert ist. | Neukonfiguration: Die Anwendungsdaten müssen auf einen gemeinsamen Datenträger verschoben werden. | Keine: erfasst das gesamte Betriebssystem und die Anwendung unverändert.  
-Replikationsumfang | Vollständig: Datenverzeichnisse der Anwendung (Datenbank, Konfiguration, Logs). | Teilweise: nur die Daten auf dem gemeinsamen Volume. | Gesamt: die ganze virtuelle Maschine.  
-VM-Standort | Natives Multi-AZ: synchrone Replikation zwischen Availability Zones einer Region. | Abhängig vom Anbieter: erfordert gemeinsamen Speicher, der zwischen Availability Zones repliziert wird. | Regional: vor allem für die Replikation zwischen weit entfernten Regionen ausgelegt.  
-Bereitstellungszeit | Kurz: weniger als 30 Minuten (lokal oder in der Cloud). | Lang: Tage oder Wochen für die Konfiguration des Clusters. | Mittel: DR-Tresore und -Richtlinien müssen eingerichtet werden.  
+Funktion | SafeKit | Nativer gemeinsamer Cloud-Datenträger | Nativer zonenredundanter Datenträger | Native Cloud-VM-Replikation für die Notfallwiederherstellung (DR)  
+---|---|---|---|---  
+Architektur | Shared-Nothing: lokale Datenträger für maximale Geschwindigkeit und minimale Kosten. | Gemeinsamer Speicher: abhängig von Cloud-verwalteten Datenträgern. | Blockebene: synchrone Replikation eines verwalteten Datenträgers zwischen Zonen (Azure-ZRS-Datenträger, Amazon-EBS-Multi-AZ-Volumes, regionale Google-Cloud-Datenträger). | Blockebene: repliziert ganze VM-Datenträger in eine passive Region.  
+Datenintegrität (RPO) | Null (RPO=0): synchrone Replikation auf Dateiebene. | Null: synchrone Schreibvorgänge auf einen gemeinsamen Datenträger. | Null: synchrone Schreibvorgänge in zwei oder drei Zonen. | Nicht null: asynchrone Replikation mit Datenverzögerung.  
+Failover und Failback | Vollautomatisch: integrierte Überwachung und Neustart. | Erfordert ein Failover-Tool eines Drittanbieters, das gemeinsame Cloud-Datenträger unterstützt. | Manuell oder per Skript: erzwungenes Trennen und Anfügen des Datenträgers oder ein Failover-API-Aufruf, ohne Überwachung der Anwendung. | Manuell: Ein Notfallwiederherstellungsplan muss aktiviert werden.  
+Einrichtung der Anwendung | Keine Neukonfiguration: schützt die Anwendung dort, wo sie installiert ist. | Neukonfiguration: Die Anwendungsdaten müssen auf einen gemeinsamen Datenträger verschoben werden. | Eingeschränkt: Die Anwendungsdaten müssen auf dem replizierten Datenträger liegen (der Boot-Datenträger kann ebenfalls repliziert werden). | Keine: erfasst das gesamte Betriebssystem und die Anwendung unverändert.  
+Replikationsumfang | Vollständig: Datenverzeichnisse der Anwendung (Datenbank, Konfiguration, Logs). | Teilweise: nur die Daten auf dem gemeinsamen Volume. | Teilweise: nur die replizierten Datenträger. | Gesamt: die ganze virtuelle Maschine.  
+VM-Standort | Natives Multi-AZ: synchrone Replikation zwischen Availability Zones einer Region. | Abhängig vom Anbieter: erfordert gemeinsamen Speicher, der zwischen Availability Zones repliziert wird. | Zonal: Zonen einer einzigen Region. | Regional: vor allem für die Replikation zwischen weit entfernten Regionen ausgelegt.  
+Bereitstellungszeit | Kurz: weniger als 30 Minuten (lokal oder in der Cloud). | Lang: Cluster, Quorumzeuge und gemeinsamer Datenträger müssen konfiguriert werden. | Mittel: Datenträgertyp, Failover-Skripte und virtuelle IP müssen eingerichtet werden. | Mittel: DR-Tresore und -Richtlinien müssen eingerichtet werden.  
+
+
+Microsoft und Azure sind Marken der Microsoft-Unternehmensgruppe. Amazon Web Services, AWS und Amazon EBS sind Marken von Amazon.com, Inc. oder seinen Tochtergesellschaften. Google Cloud ist eine Marke von Google LLC.
 
 ### Ersetzt Hochverfügbarkeit die native Cloud-VM-Replikation für die Notfallwiederherstellung (DR)? {#ha-vs-backup-ransomware}
 

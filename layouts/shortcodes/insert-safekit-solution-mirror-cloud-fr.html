@@ -9,7 +9,7 @@
 
 ## Haute disponibilité sans partage pour {{ $app }} : sans disque partagé et sans perte de données {#cloud-ha-limitation}
 
-Les fournisseurs cloud offrent une redondance native, mais il y a un écart entre la réplication des données et une vraie haute disponibilité. Aujourd’hui, les utilisateurs du cloud doivent choisir entre deux options imparfaites : la **réplication asynchrone** native, avec un failover manuel et un risque de perte de données, ou un **disque partagé cloud**, sans failover automatique.
+Les fournisseurs cloud offrent une redondance native, mais il y a un écart entre la réplication des données et une vraie haute disponibilité. Les options natives ne couvrent qu’une partie du besoin : la **réplication asynchrone** pour la reprise après sinistre présente un risque de perte de données et un failover manuel ; les **disques redondants entre zones** répliquent de façon synchrone entre zones de disponibilité, mais le failover est manuel ou scripté et ne surveille pas l’application ; les **disques partagés cloud** nécessitent un produit de cluster séparé pour basculer l’application.
 
 ### SafeKit : une alternative simple et tout-en-un aux clusters cloud complexes {#safekit-cloud-mirror}
 
@@ -33,15 +33,18 @@ SafeKit est une couche logicielle légère de **haute disponibilité**. Il appor
 
 ## Comparaison : SafeKit et les solutions HA/DR natives du cloud {#safekit-mirror-ha-comparison}
 
-Fonctionnalité | SafeKit | Disque partagé cloud natif | Réplication native des VM cloud pour la reprise après sinistre (DR)  
----|---|---|---  
-Architecture | Sans partage : disques locaux pour une vitesse maximale et un coût minimal. | Stockage partagé : dépend des disques gérés par le cloud. | Niveau bloc : réplique les disques entiers des VM vers une région passive.  
-Intégrité des données (RPO) | Zéro (RPO=0) : réplication synchrone au niveau fichier. | Zéro : écritures synchrones sur un disque partagé. | Non nul : réplication asynchrone, avec un décalage des données.  
-Failover et failback | Entièrement automatiques : surveillance et redémarrage intégrés. | Nécessite un outil de failover tiers compatible avec les disques partagés cloud. | Manuels : un plan de reprise après sinistre doit être activé.  
-Configuration de l’application | Aucune reconfiguration : protège l’application là où elle est installée. | Reconfiguration : les données de l’application doivent être déplacées vers un disque partagé. | Aucune : capture tout l’OS et l’application tels quels.  
-Périmètre de réplication | Complet : répertoires de données de l’application (base de données, configuration, logs). | Partiel : uniquement les données stockées sur le volume partagé. | Total : toute la machine virtuelle.  
-Emplacement des VM | Multi-AZ natif : réplication synchrone entre les zones de disponibilité d’une région. | Dépend du fournisseur : nécessite un stockage partagé répliqué entre zones de disponibilité. | Régional : conçu surtout pour la réplication entre régions éloignées.  
-Temps de déploiement | Court : moins de 30 minutes (sur site ou dans le cloud). | Long : des jours ou des semaines pour configurer le cluster. | Moyen : les coffres et les stratégies DR doivent être mis en place.  
+Fonctionnalité | SafeKit | Disque partagé cloud natif | Disque natif redondant entre zones | Réplication native des VM cloud pour la reprise après sinistre (DR)  
+---|---|---|---|---  
+Architecture | Sans partage : disques locaux pour une vitesse maximale et un coût minimal. | Stockage partagé : dépend des disques gérés par le cloud. | Niveau bloc : réplication synchrone d’un disque géré entre zones (disques ZRS Azure, volumes Amazon EBS multi-AZ, disques régionaux Google Cloud). | Niveau bloc : réplique les disques entiers des VM vers une région passive.  
+Intégrité des données (RPO) | Zéro (RPO=0) : réplication synchrone au niveau fichier. | Zéro : écritures synchrones sur un disque partagé. | Zéro : écritures synchrones dans deux ou trois zones. | Non nul : réplication asynchrone, avec un décalage des données.  
+Failover et failback | Entièrement automatiques : surveillance et redémarrage intégrés. | Nécessite un outil de failover tiers compatible avec les disques partagés cloud. | Manuel ou scripté : détachement et rattachement forcés du disque, ou appel d’API de failover, sans surveillance de l’application. | Manuels : un plan de reprise après sinistre doit être activé.  
+Configuration de l’application | Aucune reconfiguration : protège l’application là où elle est installée. | Reconfiguration : les données de l’application doivent être déplacées vers un disque partagé. | Limitée : les données de l’application doivent être sur le disque répliqué (le disque de démarrage peut aussi être répliqué). | Aucune : capture tout l’OS et l’application tels quels.  
+Périmètre de réplication | Complet : répertoires de données de l’application (base de données, configuration, logs). | Partiel : uniquement les données stockées sur le volume partagé. | Partiel : uniquement les disques répliqués. | Total : toute la machine virtuelle.  
+Emplacement des VM | Multi-AZ natif : réplication synchrone entre les zones de disponibilité d’une région. | Dépend du fournisseur : nécessite un stockage partagé répliqué entre zones de disponibilité. | Zonal : zones d’une même région. | Régional : conçu surtout pour la réplication entre régions éloignées.  
+Temps de déploiement | Court : moins de 30 minutes (sur site ou dans le cloud). | Long : cluster, témoin de quorum et disque partagé à configurer. | Moyen : type de disque, scripts de failover et IP virtuelle à mettre en place. | Moyen : les coffres et les stratégies DR doivent être mis en place.  
+
+
+Microsoft et Azure sont des marques du groupe Microsoft. Amazon Web Services, AWS et Amazon EBS sont des marques d’Amazon.com, Inc. ou de ses filiales. Google Cloud est une marque de Google LLC.
 
 ### La haute disponibilité remplace-t-elle la réplication native des VM cloud pour la reprise après sinistre (DR) ? {#ha-vs-backup-ransomware}
 

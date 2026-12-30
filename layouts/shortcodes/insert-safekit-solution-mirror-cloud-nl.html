@@ -9,7 +9,7 @@
 
 ## Shared-nothing hoge beschikbaarheid voor {{ $app }}: geen gedeelde schijf en geen gegevensverlies {#cloud-ha-limitation}
 
-Cloudproviders bieden native redundantie, maar er zit een kloof tussen gegevensreplicatie en echte hoge beschikbaarheid. Cloudgebruikers moeten vandaag kiezen tussen twee onvolmaakte opties: native **asynchrone replicatie**, met handmatige failover en een risico op gegevensverlies, of een **gedeelde cloudschijf**, zonder automatische failover.
+Cloudproviders bieden native redundantie, maar er is een kloof tussen gegevensreplicatie en echte hoge beschikbaarheid. De native opties dekken maar een deel van de behoefte: **asynchrone replicatie** voor noodherstel heeft een risico op gegevensverlies en een handmatige failover; **zoneredundante schijven** repliceren synchroon tussen beschikbaarheidszones, maar de failover is handmatig of via scripts en bewaakt de applicatie niet; **gedeelde cloudschijven** hebben een apart clusterproduct nodig om de applicatie over te nemen.
 
 ### SafeKit: een eenvoudig alles-in-één-alternatief voor complexe cloudclusters {#safekit-cloud-mirror}
 
@@ -33,15 +33,18 @@ SafeKit is een lichte softwarelaag voor **hoge beschikbaarheid**. Het biedt redu
 
 ## Vergelijking: SafeKit versus native HA/DR-oplossingen in de cloud {#safekit-mirror-ha-comparison}
 
-Functie | SafeKit | Native gedeelde cloudschijf | Native replicatie van cloud-VM's voor disaster recovery (DR)  
----|---|---|---  
-Architectuur | Shared-nothing: lokale schijven voor maximale snelheid en minimale kosten. | Gedeelde opslag: afhankelijk van door de cloud beheerde schijven. | Op blokniveau: repliceert volledige VM-schijven naar een passieve regio.  
-Gegevensintegriteit (RPO) | Nul (RPO=0): synchrone replicatie op bestandsniveau. | Nul: synchrone schrijfbewerkingen naar een gedeelde schijf. | Niet nul: asynchrone replicatie, met een vertraging van de gegevens.  
-Failover en failback | Volledig automatisch: geïntegreerde bewaking en herstart. | Vereist een failovertool van derden die gedeelde cloudschijven ondersteunt. | Handmatig: een disaster-recoveryplan moet worden geactiveerd.  
-Applicatie-instelling | Geen herconfiguratie: beschermt de applicatie waar ze geïnstalleerd is. | Herconfiguratie: de applicatiegegevens moeten naar een gedeelde schijf worden verplaatst. | Geen: legt het volledige besturingssysteem en de applicatie vast zoals ze zijn.  
-Replicatiebereik | Volledig: datamappen van de applicatie (database, configuratie, logs). | Gedeeltelijk: alleen de gegevens op het gedeelde volume. | Totaal: de volledige virtuele machine.  
-Locatie van de VM's | Native Multi-AZ: synchrone replicatie tussen Availability Zones binnen een regio. | Afhankelijk van de provider: vereist gedeelde opslag die tussen Availability Zones wordt gerepliceerd. | Regionaal: vooral ontworpen voor replicatie tussen verre regio's.  
-Implementatietijd | Kort: minder dan 30 minuten (on-premises of in de cloud). | Lang: dagen of weken om het cluster te configureren. | Gemiddeld: DR-vaults en -beleid moeten worden ingesteld.  
+Functie | SafeKit | Native gedeelde cloudschijf | Native zoneredundante schijf | Native replicatie van cloud-VM's voor disaster recovery (DR)  
+---|---|---|---|---  
+Architectuur | Shared-nothing: lokale schijven voor maximale snelheid en minimale kosten. | Gedeelde opslag: afhankelijk van door de cloud beheerde schijven. | Blokniveau: synchrone replicatie van een beheerde schijf tussen zones (Azure ZRS-schijven, Amazon EBS multi-AZ-volumes, regionale Google Cloud-schijven). | Op blokniveau: repliceert volledige VM-schijven naar een passieve regio.  
+Gegevensintegriteit (RPO) | Nul (RPO=0): synchrone replicatie op bestandsniveau. | Nul: synchrone schrijfbewerkingen naar een gedeelde schijf. | Nul: synchrone schrijfbewerkingen in twee of drie zones. | Niet nul: asynchrone replicatie, met een vertraging van de gegevens.  
+Failover en failback | Volledig automatisch: geïntegreerde bewaking en herstart. | Vereist een failovertool van derden die gedeelde cloudschijven ondersteunt. | Handmatig of via scripts: geforceerd loskoppelen en koppelen van de schijf, of een failover-API-aanroep, zonder bewaking van de applicatie. | Handmatig: een disaster-recoveryplan moet worden geactiveerd.  
+Applicatie-instelling | Geen herconfiguratie: beschermt de applicatie waar ze geïnstalleerd is. | Herconfiguratie: de applicatiegegevens moeten naar een gedeelde schijf worden verplaatst. | Beperkt: de applicatiegegevens moeten op de gerepliceerde schijf staan (de opstartschijf kan ook worden gerepliceerd). | Geen: legt het volledige besturingssysteem en de applicatie vast zoals ze zijn.  
+Replicatiebereik | Volledig: datamappen van de applicatie (database, configuratie, logs). | Gedeeltelijk: alleen de gegevens op het gedeelde volume. | Gedeeltelijk: alleen de gerepliceerde schijven. | Totaal: de volledige virtuele machine.  
+Locatie van de VM's | Native Multi-AZ: synchrone replicatie tussen Availability Zones binnen een regio. | Afhankelijk van de provider: vereist gedeelde opslag die tussen Availability Zones wordt gerepliceerd. | Zonaal: zones van één regio. | Regionaal: vooral ontworpen voor replicatie tussen verre regio's.  
+Implementatietijd | Kort: minder dan 30 minuten (on-premises of in de cloud). | Lang: cluster, quorumwitness en gedeelde schijf te configureren. | Gemiddeld: schijftype, failoverscripts en virtueel IP-adres in te stellen. | Gemiddeld: DR-vaults en -beleid moeten worden ingesteld.  
+
+
+Microsoft en Azure zijn handelsmerken van de Microsoft-groep. Amazon Web Services, AWS en Amazon EBS zijn handelsmerken van Amazon.com, Inc. of haar dochterondernemingen. Google Cloud is een handelsmerk van Google LLC.
 
 ### Vervangt hoge beschikbaarheid de native replicatie van cloud-VM's voor disaster recovery (DR)? {#ha-vs-backup-ransomware}
 

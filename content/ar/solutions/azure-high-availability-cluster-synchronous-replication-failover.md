@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Azure Site Recovery", "maker": "Microsoft"}, {"name": "Azure managed disks", "maker": "Microsoft"}, {"name": "Azure shared disks", "maker": "Microsoft"}]
 ---
 
 # التوافر العالي لـ Azure دون فقدان البيانات {#azure-high-availability-with-zero-data-loss}
