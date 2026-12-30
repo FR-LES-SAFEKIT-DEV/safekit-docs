@@ -25,14 +25,16 @@ Een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-clust
 
 | Kenmerk | SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster (software) | Hardware-loadbalancers |
 |---|---|---|
-| Architectuur | Software in de Windows- en Linux-kernel | Speciale propriëtaire appliances |
-| Beheer | Systeembeheerders, met een eenvoudige webconsole | Netwerkengineers, met specifieke kennis en certificeringen |
-| Bewaking | Applicatiecheckers die processen of webservices bewaken | Alleen ping of poortcontrole |
+| Architectuur | Software in de Windows- en Linux-kernel | Speciale appliances (fysiek of virtueel) |
+| Beheer | Systeembeheerders, met een eenvoudige webconsole | Netwerkteam, met leveranciersspecifieke kennis |
+| Bewaking | Applicatiecheckers op elke server (processen, services, eigen scripts) | Ping-, poort-, HTTP- of scriptcontroles, geconfigureerd op de load balancer |
 | Zelfherstel | Automatische lokale herstart van uitgevallen services | Geen herstart: het verkeer wordt niet meer naar de uitgevallen server gestuurd |
-| Infrastructuur | Fysieke servers, virtuele machines (VMware, Hyper-V) of cloud | Specifieke bekabeling en rackruimte |
+| Infrastructuur | Fysieke servers, virtuele machines (VMware, Hyper-V) of cloud | Een paar appliances (fysiek of virtueel) vóór de servers |
 | Kosten (TCO) | Laag: gebruikt bestaande servers, geen hardware om te onderhouden | Hoog: aankoop, licenties, onderhoud en stroom |
 
 **Samengevat:** het SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster vervangt de hardware voor taakverdeling door software. Taakverdeling en automatische herstart draaien rechtstreeks op de applicatieservers. U bespaart de kosten en de complexiteit van externe hardware.
+
+Software-load-balancers zijn een andere optie: zie [de alternatieven voor Microsoft NLB](/nl/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/).
 
 ## Videogids: een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-cluster configureren {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit vervangt dure hardware door software. De voordelen zijn:
 
 ### Hoe verschilt de bewaking van SafeKit van standaard NLB-statuscontroles? {#application-monitoring-vs-nlb-health-checks}
 
-Standaard loadbalancers gebruiken eenvoudige **pings** en poortcontroles. Ze controleren alleen of de server draait. SafeKit bevat **applicatiecheckers**: ze controleren de processen van de applicatie.
+Load balancers controleren of een server antwoordt: een ping, een poort of een HTTP-verzoek, en sommige kunnen scriptcontroles uitvoeren. Ze sturen geen verkeer meer naar een defecte server, maar herstellen hem niet.
 
-SafeKit kan dus een uitgevallen applicatie op een draaiende server detecteren. Daarna **herstart SafeKit de service automatisch** of stuurt het het verkeer naar een andere server. Standaard NLB-oplossingen kunnen dit niet.
+SafeKit bevat **applicatiecheckers** op elke server. Het detecteert een defect proces op een draaiende server, **herstart de service eerst lokaal** en schakelt alleen over naar een andere server als de herstart mislukt.
 
 ### Kan ik een <span class="notranslate farm-term" translate="no">Farm</span>-cluster opzetten zonder clusteringkennis? {#farm-cluster-without-clustering-skills}
 

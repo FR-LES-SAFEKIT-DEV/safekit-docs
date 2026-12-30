@@ -25,14 +25,16 @@ SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스
 
 | 기능 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터(소프트웨어) | 하드웨어 로드 밸런서 |
 |---|---|---|
-| 아키텍처 | Windows 및 Linux 커널의 소프트웨어 | 전용 독점 어플라이언스 |
-| 관리 | 시스템 관리자, 간단한 웹 콘솔 사용 | 네트워크 엔지니어, 전문 기술 및 인증 필요 |
-| 모니터링 | 프로세스나 웹 서비스를 모니터링하는 애플리케이션 체커 | ping 또는 포트 검사만 |
+| 아키텍처 | Windows 및 Linux 커널의 소프트웨어 | 전용 어플라이언스(물리 또는 가상) |
+| 관리 | 시스템 관리자, 간단한 웹 콘솔 사용 | 네트워크 팀(공급업체별 기술 필요) |
+| 모니터링 | 각 서버의 애플리케이션 체커(프로세스, 서비스, 사용자 지정 스크립트) | 로드 밸런서에서 구성하는 ping, 포트, HTTP 또는 스크립트 기반 검사 |
 | 자가 복구 | 장애가 발생한 서비스를 로컬에서 자동 재시작 | 재시작 없음: 장애 서버로 트래픽을 보내지 않을 뿐임 |
-| 인프라 | 물리 서버, 가상 머신(VMware, Hyper-V) 또는 클라우드 | 전용 케이블링 및 랙 공간 필요 |
+| 인프라 | 물리 서버, 가상 머신(VMware, Hyper-V) 또는 클라우드 | 서버 앞단의 어플라이언스 한 쌍(물리 또는 가상) |
 | 비용(TCO) | 낮음: 기존 서버 사용, 유지 관리할 하드웨어 없음 | 높음: 구매, 라이선스, 유지 관리 및 전력 |
 
 **요약:** SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터는 부하 분산 하드웨어를 소프트웨어로 대체합니다. 부하 분산과 자동 재시작이 애플리케이션 서버에서 직접 실행됩니다. 외부 하드웨어의 비용과 복잡성을 줄일 수 있습니다.
+
+소프트웨어 로드 밸런서도 하나의 선택지입니다. [Microsoft NLB 대안](/ko/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/)을 참조하십시오.
 
 ## 비디오 가이드: SafeKit <span class="notranslate farm-term" translate="no">farm</span> 클러스터 구성 {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit은 고가의 하드웨어를 소프트웨어로 대체합니다. 장점�
 
 ### SafeKit 모니터링은 표준 NLB 상태 검사와 어떻게 다릅니까? {#application-monitoring-vs-nlb-health-checks}
 
-표준 로드 밸런서는 단순한 **ping**과 포트 검사를 사용합니다. 서버가 실행 중인지만 확인합니다. SafeKit에는 **애플리케이션 체커**가 포함되어 있으며, 애플리케이션 프로세스를 확인합니다.
+로드 밸런서는 ping, 포트 또는 HTTP 요청으로 서버가 응답하는지 확인하며, 일부는 스크립트 기반 검사를 실행할 수 있습니다. 장애가 발생한 서버로 트래픽을 보내지 않지만 서버를 복구하지는 않습니다.
 
-따라서 SafeKit은 실행 중인 서버에서 장애가 발생한 애플리케이션을 감지할 수 있습니다. 그런 다음 **서비스를 자동으로 다시 시작**하거나 트래픽을 다른 서버로 보냅니다. 표준 NLB 솔루션은 이렇게 할 수 없습니다.
+SafeKit은 각 서버에 **애플리케이션 체커**를 포함합니다. 실행 중인 서버에서 장애가 발생한 프로세스를 감지하면 먼저 **서비스를 로컬에서 재시작**하고, 재시작에 실패한 경우에만 다른 서버로 페일오버합니다.
 
 ### 클러스터링 기술 없이 <span class="notranslate farm-term" translate="no">farm</span> 클러스터를 구성할 수 있습니까? {#farm-cluster-without-clustering-skills}
 

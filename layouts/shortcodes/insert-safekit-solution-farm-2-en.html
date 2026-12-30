@@ -25,14 +25,16 @@ A SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster
 
 | Feature | SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster (software) | Hardware load balancers |
 |---|---|---|
-| Architecture | Software in the Windows and Linux kernel | Dedicated proprietary appliances |
-| Management | System administrators, with a simple web console | Network engineers, with specific skills and certifications |
-| Health monitoring | Application checkers that monitor processes or web services | Ping or port check only |
+| Architecture | Software in the Windows and Linux kernel | Dedicated appliances (physical or virtual) |
+| Management | System administrators, with a simple web console | Network team, with vendor-specific skills |
+| Health monitoring | Application checkers on each server (processes, services, custom scripts) | Ping, port, HTTP or scripted checks, configured on the load balancer |
 | Self-healing | Automatic local restart of failed services | No restart: traffic is no longer sent to the failed server |
-| Infrastructure | Physical servers, virtual machines (VMware, Hyper-V) or cloud | Specific cabling and rack space |
+| Infrastructure | Physical servers, virtual machines (VMware, Hyper-V) or cloud | A pair of appliances (physical or virtual) in front of the servers |
 | Cost (TCO) | Low: uses existing servers, no hardware to maintain | High: purchase, licenses, maintenance and power |
 
 **In summary:** the SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster replaces load balancing hardware with software. Load balancing and automatic restart run directly on the application servers. You save the cost and complexity of external hardware.
+
+Software load balancers are another option: see [the alternatives to Microsoft NLB](/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/).
 
 ## Video guide: configuring a SafeKit <span class="notranslate farm-term" translate="no">farm</span> cluster {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit replaces expensive hardware with software. The benefits are:
 
 ### How does SafeKit monitoring differ from standard NLB health checks? {#application-monitoring-vs-nlb-health-checks}
 
-Standard load balancers use simple **pings** and port checks. They only check that the server is running. SafeKit includes **application checkers**: they check the processes of the application.
+Load balancers check that a server answers: a ping, a port or an HTTP request, and some can run scripted checks. They stop sending traffic to a failed server, but they do not repair it.
 
-SafeKit can therefore detect a failed application on a running server. It then **restarts the service automatically** or sends the traffic to another server. Standard NLB solutions cannot do this.
+SafeKit includes **application checkers** on each server. It detects a failed process on a running server, first **restarts the service locally**, and fails over to another server only if the restart fails.
 
 ### Can I set up a <span class="notranslate farm-term" translate="no">farm</span> cluster without clustering skills? {#farm-cluster-without-clustering-skills}
 

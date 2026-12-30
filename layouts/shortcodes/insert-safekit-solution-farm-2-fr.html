@@ -25,14 +25,16 @@ Un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKi
 
 | Fonctionnalité | Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (logiciel) | Boîtiers d’équilibrage de charge |
 |---|---|---|
-| Architecture | Logiciel dans le noyau Windows et Linux | Boîtiers propriétaires dédiés |
-| Gestion | Administrateurs système, avec une console web simple | Ingénieurs réseau, avec des compétences et certifications spécifiques |
-| Surveillance | Checkers applicatifs qui surveillent les processus ou les services web | Ping ou test de port uniquement |
+| Architecture | Logiciel dans le noyau Windows et Linux | Boîtiers dédiés (physiques ou virtuels) |
+| Gestion | Administrateurs système, avec une console web simple | Équipe réseau, avec des compétences propres à chaque fournisseur |
+| Surveillance | Checkers applicatifs sur chaque serveur (processus, services, scripts personnalisés) | Tests ping, de port, HTTP ou scriptés, configurés sur l’équilibreur de charge |
 | Auto-réparation | Redémarrage local automatique des services en panne | Pas de redémarrage : le trafic n’est plus envoyé au serveur en panne |
-| Infrastructure | Serveurs physiques, machines virtuelles (VMware, Hyper-V) ou cloud | Câblage spécifique et espace en baie |
+| Infrastructure | Serveurs physiques, machines virtuelles (VMware, Hyper-V) ou cloud | Une paire de boîtiers (physiques ou virtuels) devant les serveurs |
 | Coût (TCO) | Faible : utilise les serveurs existants, pas de matériel à maintenir | Élevé : achat, licences, maintenance et électricité |
 
 **En résumé :** le cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit remplace le matériel d’équilibrage de charge par du logiciel. L’équilibrage de charge et le redémarrage automatique s’exécutent directement sur les serveurs d’application. Vous économisez le coût et la complexité d’un matériel externe.
+
+Les équilibreurs de charge logiciels sont une autre option : consultez [les alternatives à Microsoft NLB](/fr/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/).
 
 ## Guide vidéo : configurer un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit remplace un matériel coûteux par du logiciel. Les avantages sont :
 
 ### En quoi la surveillance SafeKit diffère-t-elle des contrôles de santé NLB standard ? {#application-monitoring-vs-nlb-health-checks}
 
-Les équilibreurs de charge standard utilisent de simples **pings** et des tests de port. Ils vérifient seulement que le serveur fonctionne. SafeKit inclut des **checkers applicatifs** : ils contrôlent les processus de l’application.
+Les équilibreurs de charge vérifient qu’un serveur répond : un ping, un port ou une requête HTTP, et certains peuvent exécuter des tests scriptés. Ils n’envoient plus de trafic vers un serveur en panne, mais ils ne le réparent pas.
 
-SafeKit peut donc détecter une application en panne sur un serveur qui fonctionne. Il **redémarre alors automatiquement le service** ou envoie le trafic vers un autre serveur. Les solutions NLB standard ne le permettent pas.
+SafeKit intègre des **checkers applicatifs** sur chaque serveur. Il détecte un processus en panne sur un serveur qui fonctionne, **redémarre d’abord le service localement**, et ne bascule vers un autre serveur que si ce redémarrage échoue.
 
 ### Puis-je mettre en place un cluster <span class="notranslate farm-term" translate="no">farm</span> sans compétences en clustering ? {#farm-cluster-without-clustering-skills}
 

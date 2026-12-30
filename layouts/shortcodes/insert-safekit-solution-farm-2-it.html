@@ -25,14 +25,16 @@ Un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKi
 
 | Caratteristica | Cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit (software) | Load balancer hardware |
 |---|---|---|
-| Architettura | Software nel kernel di Windows e Linux | Appliance proprietarie dedicate |
-| Gestione | Amministratori di sistema, con una semplice console web | Ingegneri di rete, con competenze e certificazioni specifiche |
-| Monitoraggio | Checker applicativi che monitorano processi o servizi web | Solo ping o controllo delle porte |
+| Architettura | Software nel kernel di Windows e Linux | Appliance dedicate (fisiche o virtuali) |
+| Gestione | Amministratori di sistema, con una semplice console web | Team di rete, con competenze specifiche del fornitore |
+| Monitoraggio | Checker applicativi su ogni server (processi, servizi, script personalizzati) | Controlli ping, di porta, HTTP o tramite script, configurati sul load balancer |
 | Auto-ripristino | Riavvio locale automatico dei servizi guasti | Nessun riavvio: il traffico non viene più inviato al server guasto |
-| Infrastruttura | Server fisici, macchine virtuali (VMware, Hyper-V) o cloud | Cablaggio specifico e spazio nel rack |
+| Infrastruttura | Server fisici, macchine virtuali (VMware, Hyper-V) o cloud | Una coppia di appliance (fisiche o virtuali) davanti ai server |
 | Costo (TCO) | Basso: usa i server esistenti, nessun hardware da mantenere | Alto: acquisto, licenze, manutenzione ed elettricità |
 
 **In sintesi:** il cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit sostituisce l’hardware di bilanciamento del carico con il software. Il bilanciamento del carico e il riavvio automatico funzionano direttamente sui server applicativi. Si risparmiano il costo e la complessità di un hardware esterno.
+
+I load balancer software sono un’altra opzione: consulta [le alternative a Microsoft NLB](/it/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/).
 
 ## Video guida: configurare un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit sostituisce un hardware costoso con il software. I vantaggi sono:
 
 ### In che cosa il monitoraggio SafeKit differisce dai controlli di integrità NLB standard? {#application-monitoring-vs-nlb-health-checks}
 
-I load balancer standard usano semplici **ping** e controlli delle porte. Verificano solo che il server sia in funzione. SafeKit include **checker applicativi**: controllano i processi dell’applicazione.
+I load balancer verificano che un server risponda: un ping, una porta o una richiesta HTTP, e alcuni possono eseguire controlli tramite script. Smettono di inviare traffico a un server guasto, ma non lo riparano.
 
-SafeKit può quindi rilevare un’applicazione guasta su un server in funzione. Quindi **riavvia automaticamente il servizio** o invia il traffico a un altro server. Le soluzioni NLB standard non possono farlo.
+SafeKit include **checker applicativi** su ogni server. Rileva un processo guasto su un server in funzione, **riavvia prima il servizio localmente** ed esegue il failover su un altro server solo se il riavvio non riesce.
 
 ### È possibile configurare un cluster <span class="notranslate farm-term" translate="no">farm</span> senza competenze di clustering? {#farm-cluster-without-clustering-skills}
 

@@ -25,14 +25,16 @@ SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群为
 
 | 功能 | SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群（软件） | 硬件负载均衡器 |
 |---|---|---|
-| 架构 | Windows 和 Linux 内核中的软件 | 专用的专有设备 |
-| 管理 | 系统管理员，使用简单的 Web 控制台 | 网络工程师，需要专门技能和认证 |
-| 监控 | 监控进程或 Web 服务的应用检查器 | 仅 ping 或端口检查 |
+| 架构 | Windows 和 Linux 内核中的软件 | 专用设备（物理或虚拟） |
+| 管理 | 系统管理员，使用简单的 Web 控制台 | 网络团队，需要特定厂商的技能 |
+| 监控 | 每台服务器上的应用程序检查器（进程、服务、自定义脚本） | 在负载均衡器上配置的 ping、端口、HTTP 或脚本检查 |
 | 自我修复 | 在本地自动重启故障服务 | 不重启：只是不再向故障服务器发送流量 |
-| 基础设施 | 物理服务器、虚拟机（VMware、Hyper-V）或云 | 需要专用布线和机架空间 |
+| 基础设施 | 物理服务器、虚拟机（VMware、Hyper-V）或云 | 位于服务器前端的一对设备（物理或虚拟） |
 | 成本（TCO） | 低：使用现有服务器，无需维护硬件 | 高：采购、许可证、维护和电力 |
 
 **总结：** SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群用软件取代负载均衡硬件。负载均衡和自动重启直接在应用服务器上运行。您可以节省外部硬件的成本并降低复杂性。
+
+软件负载均衡器是另一种选择：请参阅 [Microsoft NLB 的替代方案](/zh-hans/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/)。
 
 ## 视频指南：配置 SafeKit <span class="notranslate farm-term" translate="no">farm</span> 集群 {#videoguide-safekit-farm-cluster}
 
@@ -68,9 +70,9 @@ SafeKit 用软件取代昂贵的硬件。优势如下：
 
 ### SafeKit 的监控与标准 NLB 健康检查有何不同？ {#application-monitoring-vs-nlb-health-checks}
 
-标准负载均衡器使用简单的 **ping** 和端口检查，只检查服务器是否在运行。SafeKit 包含**应用检查器**：它们检查应用进程。
+负载均衡器会检查服务器是否响应：ping、端口或 HTTP 请求，部分产品还可以运行脚本检查。它们会停止向故障服务器发送流量，但不会修复服务器。
 
-因此，SafeKit 能够检测到运行中的服务器上已故障的应用，然后**自动重启服务**或将流量发送到另一台服务器。标准 NLB 解决方案无法做到这一点。
+SafeKit 在每台服务器上内置了**应用程序检查器**。它能检测正在运行的服务器上发生故障的进程，首先**在本地重启服务**，只有在重启失败时才故障转移到另一台服务器。
 
 ### 没有集群技能，能否搭建 <span class="notranslate farm-term" translate="no">farm</span> 集群？ {#farm-cluster-without-clustering-skills}
 
