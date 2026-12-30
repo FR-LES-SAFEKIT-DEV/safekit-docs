@@ -47,7 +47,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 以下の比較表では、SafeKit によって実装されるバイトレベルのファイルレプリケーションについて詳しく説明します。SafeKit は高可用性ソフトウェア製品です。
 
-ブロックレベルのディスクレプリケーション製品の例としては、Linux の DRBD、Windows の Microsoft Storage Replica と SIOS DataKeeper があります。
+ブロックレベルのディスクレプリケーション製品の例としては、Linux の DRBD、Windows の Microsoft Storage Replica と SIOS DataKeeper、Windows と Linux の NEC EXPRESSCLUSTER (ミラーディスク) と Veritas InfoScale Volume Replicator があります。
 
 フェイルオーバー機能を備えたバイトレベルのファイルレプリケーション製品の例としては、SafeKit、OpenText Availability（旧 Carbonite Availability）、Arcserve Replication and High Availability（RHA）、Neverfail Continuous があります。
 

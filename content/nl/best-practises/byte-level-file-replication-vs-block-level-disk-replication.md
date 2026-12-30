@@ -47,7 +47,7 @@ Dit artikel vergelijkt de voor- en nadelen van bestandsreplicatie op byteniveau 
 
 De onderstaande vergelijkingstabel legt de bestandsreplicatie op byteniveau, geïmplementeerd door SafeKit, in detail uit. SafeKit is een softwareproduct voor hoge beschikbaarheid.
 
-Voorbeelden van producten voor schijfreplicatie op blokniveau zijn DRBD op Linux, en Microsoft Storage Replica en SIOS DataKeeper op Windows.
+Voorbeelden van producten voor schijfreplicatie op blokniveau zijn DRBD op Linux, Microsoft Storage Replica en SIOS DataKeeper op Windows, en NEC EXPRESSCLUSTER (mirrorschijven) en Veritas InfoScale Volume Replicator op Windows en Linux.
 
 Voorbeelden van producten voor bestandsreplicatie op byteniveau met failover zijn SafeKit, OpenText Availability (voorheen Carbonite Availability), Arcserve Replication and High Availability (RHA) en Neverfail Continuous.
 

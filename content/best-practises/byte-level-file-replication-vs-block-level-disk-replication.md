@@ -45,7 +45,7 @@ This article compares the pros and cons of byte-level file replication and block
 
 The comparison table below explains in detail the byte-level file replication implemented by SafeKit. SafeKit is a high availability software product.
 
-Examples of block-level disk replication products include DRBD on Linux, and Microsoft Storage Replica and SIOS DataKeeper on Windows.
+Examples of block-level disk replication products include DRBD on Linux, Microsoft Storage Replica and SIOS DataKeeper on Windows, and NEC EXPRESSCLUSTER (mirror disks) and Veritas InfoScale Volume Replicator on both Windows and Linux.
 
 Examples of byte-level file replication products with failover include SafeKit, OpenText Availability (formerly Carbonite Availability), Arcserve Replication and High Availability (RHA) and Neverfail Continuous.
 

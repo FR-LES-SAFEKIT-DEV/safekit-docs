@@ -47,7 +47,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 يوضح جدول المقارنة أدناه بالتفصيل عملية تكرار الملفات على مستوى البايت التي تنفذها SafeKit. SafeKit هو منتج برمجي عالي التوافر.
 
-من أمثلة منتجات نسخ الأقراص المتماثل على مستوى الكتلة DRBD على Linux، و Microsoft Storage Replica و SIOS DataKeeper على Windows.
+من أمثلة منتجات نسخ الأقراص المتماثل على مستوى الكتلة DRBD على Linux، و Microsoft Storage Replica و SIOS DataKeeper على Windows، و NEC EXPRESSCLUSTER (الأقراص المتطابقة) و Veritas InfoScale Volume Replicator على Windows و Linux.
 
 ومن أمثلة منتجات نسخ الملفات المتماثل على مستوى البايت مع التحويل التلقائي SafeKit و OpenText Availability (المعروف سابقًا باسم Carbonite Availability) و Arcserve Replication and High Availability (RHA) و Neverfail Continuous.
 

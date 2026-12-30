@@ -46,7 +46,7 @@ Este artigo compara os prós e os contras da replicação de arquivos em nível 
 
 A tabela comparativa abaixo explica em detalhes a replicação de arquivos em nível de byte implementada pelo SafeKit. SafeKit é um produto de software de alta disponibilidade.
 
-Entre os produtos de replicação de disco em nível de bloco estão o DRBD no Linux, e o Microsoft Storage Replica e o SIOS DataKeeper no Windows.
+Entre os produtos de replicação de disco em nível de bloco estão o DRBD no Linux, o Microsoft Storage Replica e o SIOS DataKeeper no Windows, e o NEC EXPRESSCLUSTER (discos espelhados) e o Veritas InfoScale Volume Replicator no Windows e no Linux.
 
 Entre os produtos de replicação de arquivos em nível de byte com failover estão o SafeKit, o OpenText Availability (antigo Carbonite Availability), o Arcserve Replication and High Availability (RHA) e o Neverfail Continuous.
 

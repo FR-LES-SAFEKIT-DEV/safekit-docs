@@ -46,7 +46,7 @@ Dieser Artikel vergleicht die Vor- und Nachteile der Dateireplikation auf Byte-E
 
 Die folgende Vergleichstabelle erläutert detailliert die von SafeKit implementierte Dateireplikation auf Byte-Ebene. SafeKit ist ein Softwareprodukt für Hochverfügbarkeit.
 
-Beispiele für Produkte zur Festplattenreplikation auf Blockebene sind DRBD unter Linux sowie Microsoft Storage Replica und SIOS DataKeeper unter Windows.
+Beispiele für Produkte zur Festplattenreplikation auf Blockebene sind DRBD unter Linux, Microsoft Storage Replica und SIOS DataKeeper unter Windows sowie NEC EXPRESSCLUSTER (Spiegeldisks) und Veritas InfoScale Volume Replicator unter Windows und Linux.
 
 Beispiele für Produkte zur Dateireplikation auf Byte-Ebene mit Failover sind SafeKit, OpenText Availability (ehemals Carbonite Availability), Arcserve Replication and High Availability (RHA) und Neverfail Continuous.
 

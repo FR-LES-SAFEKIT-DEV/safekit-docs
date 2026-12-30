@@ -47,7 +47,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 下表解释了 SafeKit 实现的字节级文件复制。SafeKit 是一款高可用性软件产品。
 
-块级磁盘复制产品的例子包括 Linux 上的 DRBD，以及 Windows 上的 Microsoft Storage Replica 和 SIOS DataKeeper。
+块级磁盘复制产品的例子包括 Linux 上的 DRBD，Windows 上的 Microsoft Storage Replica 和 SIOS DataKeeper，以及 Windows 和 Linux 上的 NEC EXPRESSCLUSTER（镜像磁盘）和 Veritas InfoScale Volume Replicator。
 
 具有故障转移功能的字节级文件复制产品包括 SafeKit、OpenText Availability（原 Carbonite Availability）、Arcserve Replication and High Availability（RHA）和 Neverfail Continuous。
 

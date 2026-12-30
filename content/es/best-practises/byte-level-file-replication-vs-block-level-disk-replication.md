@@ -46,7 +46,7 @@ Este artículo compara las ventajas y desventajas de la replicación de archivos
 
 La siguiente tabla comparativa explica en detalle la replicación de archivos a nivel de byte implementada por SafeKit. SafeKit es un producto de software de alta disponibilidad.
 
-Entre los productos de replicación de discos a nivel de bloque se encuentran DRBD en Linux, y Microsoft Storage Replica y SIOS DataKeeper en Windows.
+Entre los productos de replicación de discos a nivel de bloque se encuentran DRBD en Linux, Microsoft Storage Replica y SIOS DataKeeper en Windows, y NEC EXPRESSCLUSTER (discos espejo) y Veritas InfoScale Volume Replicator en Windows y Linux.
 
 Entre los productos de replicación de archivos a nivel de byte con conmutación por error se encuentran SafeKit, OpenText Availability (antes Carbonite Availability), Arcserve Replication and High Availability (RHA) y Neverfail Continuous.
 

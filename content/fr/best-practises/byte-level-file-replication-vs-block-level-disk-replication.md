@@ -46,7 +46,7 @@ Cet article compare les avantages et les inconvénients de la réplication de fi
 
 Le tableau comparatif ci-dessous explique en détail la réplication de fichiers au niveau de l’octet mise en œuvre par SafeKit. SafeKit est un logiciel de haute disponibilité.
 
-Parmi les produits de réplication de disque au niveau du bloc figurent DRBD sous Linux, ainsi que Microsoft Storage Replica et SIOS DataKeeper sous Windows.
+Parmi les produits de réplication de disque au niveau du bloc figurent DRBD sous Linux, Microsoft Storage Replica et SIOS DataKeeper sous Windows, ainsi que NEC EXPRESSCLUSTER (disques miroirs) et Veritas InfoScale Volume Replicator sous Windows et Linux.
 
 Parmi les produits de réplication de fichiers au niveau de l’octet avec basculement figurent SafeKit, OpenText Availability (anciennement Carbonite Availability), Arcserve Replication and High Availability (RHA) et Neverfail Continuous.
 

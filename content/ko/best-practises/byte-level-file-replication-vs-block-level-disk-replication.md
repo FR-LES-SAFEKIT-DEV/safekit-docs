@@ -47,7 +47,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 아래 비교표는 SafeKit에서 구현한 바이트 수준 파일 복제에 대해 자세히 설명합니다. SafeKit은 고가용성 소프트웨어 제품입니다.
 
-블록 수준 디스크 복제 제품의 예로는 Linux의 DRBD, Windows의 Microsoft Storage Replica 및 SIOS DataKeeper가 있습니다.
+블록 수준 디스크 복제 제품의 예로는 Linux의 DRBD, Windows의 Microsoft Storage Replica 및 SIOS DataKeeper, Windows와 Linux의 NEC EXPRESSCLUSTER(미러 디스크) 및 Veritas InfoScale Volume Replicator가 있습니다.
 
 장애 조치 기능을 갖춘 바이트 수준 파일 복제 제품의 예로는 SafeKit, OpenText Availability(구 Carbonite Availability), Arcserve Replication and High Availability(RHA), Neverfail Continuous가 있습니다.
 
