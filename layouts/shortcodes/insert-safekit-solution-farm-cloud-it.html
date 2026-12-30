@@ -13,7 +13,7 @@ Un cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKi
 
 ### Quali sono i vantaggi di un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit per {{ $app }}? {#safekit-farm-cloud-advantages}
 
-  * **Integrazione con il load balancer:** SafeKit fornisce al load balancer cloud controlli di integrità precisi. Il traffico viene instradato in base allo stato reale dell’applicazione, non solo in base ai ping dei server.
+  * **Integrazione con il load balancer:** SafeKit fornisce il controllo di integrità del load balancer cloud. Il traffico viene instradato in base allo stato segnalato dai checker applicativi di SafeKit, senza dover sviluppare una pagina di controllo di integrità.
   * **Monitoraggio approfondito e auto-riparazione:** SafeKit rileva gli stati "zombie", in cui l’istanza cloud è in esecuzione ma l’applicazione è andata in crash. SafeKit riavvia prima il servizio localmente, poi segnala al load balancer cloud di eseguire il failover.
   * **Cluster <span class="notranslate farm-term" translate="no">farm</span> e mirror ibridi:** è possibile combinare un cluster <span class="notranslate farm-term" translate="no">farm</span> (scalabilità del front-end con il load balancer cloud) con un cluster mirror (replica sincrona dei dati di back-end). Questo risolve il problema dello storage persistente nel cloud.
   * **Alternativa a Kubernetes:** SafeKit fornisce alta disponibilità per applicazioni legacy e containerizzate non progettate per Kubernetes, senza il costo e la complessità dell’orchestrazione Kubernetes.
@@ -130,9 +130,9 @@ SafeKit fornisce **bilanciamento del carico di rete e failover automatico**: le 
 
 ### In che cosa il monitoraggio delle applicazioni di SafeKit è diverso dai controlli di integrità NLB standard? {#application-monitoring-vs-nlb-health-checks}
 
-Le apparecchiature NLB standard usano semplici **ping** e controlli delle porte. SafeKit ha **checker integrati a livello di applicazione**. Un load balancer tradizionale verifica solo che un server sia "vivo". SafeKit monitora lo stato reale dell’applicazione.
+I load balancer cloud possono verificare una porta o un URL HTTP, e i gruppi di istanze cloud possono sostituire un’istanza non integra. Ma l’applicazione deve esporre un controllo di integrità che rifletta il suo stato reale, e sostituire un’istanza è più lento che riavviare un servizio e fa perdere lo stato locale.
 
-SafeKit rileva gli stati "zombie", in cui il server è in esecuzione ma il software è andato in crash. Attiva quindi un **riavvio automatico del servizio** o reindirizza il traffico, cosa che le soluzioni NLB standard non possono fare.
+SafeKit aggiunge **checker integrati a livello applicativo** in ogni nodo. Rileva gli stati "zombie", in cui il server è in funzione ma il software si è bloccato, e attiva prima un **riavvio locale automatico** del servizio. Smette di rispondere al controllo di integrità del load balancer solo se il riavvio non riesce: il load balancer invia allora il traffico agli altri nodi.
 
 ### Come offre SafeKit la stessa implementazione e un IP virtuale nel cloud? {#uniform-deployment-cloud-virtual-ip}
 

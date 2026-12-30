@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Elastic Load Balancing", "maker": "Amazon Web Services"}, {"name": "Amazon EC2 Auto Scaling", "maker": "Amazon Web Services"}, {"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "Azure Virtual Machine Scale Sets", "maker": "Microsoft"}, {"name": "Cloud Load Balancing", "maker": "Google"}, {"name": "Compute Engine managed instance groups", "maker": "Google"}]
 ---
 
 # 云负载均衡与自动故障转移 {#cloud-load-balancing-with-automatic-failover}

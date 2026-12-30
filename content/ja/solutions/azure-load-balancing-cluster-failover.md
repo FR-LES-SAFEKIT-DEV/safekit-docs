@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "Azure Virtual Machine Scale Sets", "maker": "Microsoft"}]
 ---
 
 # Azure の負荷分散と自動フェイルオーバー {#azure-load-balancing-with-automatic-failover}

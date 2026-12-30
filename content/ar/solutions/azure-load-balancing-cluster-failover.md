@@ -18,6 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Azure Load Balancer", "maker": "Microsoft"}, {"name": "Azure Virtual Machine Scale Sets", "maker": "Microsoft"}]
 ---
 
 # موازنة الحمل لـ Azure مع تجاوز الفشل التلقائي {#azure-load-balancing-with-automatic-failover}

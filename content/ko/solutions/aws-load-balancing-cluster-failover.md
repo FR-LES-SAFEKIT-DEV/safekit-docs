@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Elastic Load Balancing", "maker": "Amazon Web Services"}, {"name": "Amazon EC2 Auto Scaling", "maker": "Amazon Web Services"}]
 ---
 
 # AWS 부하 분산 및 자동 장애 조치 {#aws-load-balancing-with-automatic-failover}

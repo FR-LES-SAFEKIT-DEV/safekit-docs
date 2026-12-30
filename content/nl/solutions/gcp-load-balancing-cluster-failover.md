@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Cloud Load Balancing", "maker": "Google"}, {"name": "Compute Engine managed instance groups", "maker": "Google"}]
 ---
 
 # Google Cloud: load balancing met automatische failover {#google-cloud-load-balancing-with-automatic-failover}

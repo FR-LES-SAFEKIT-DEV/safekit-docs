@@ -13,7 +13,7 @@ Um cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKi
 
 ### Quais são as vantagens de um cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit para {{ $app }}? {#safekit-farm-cloud-advantages}
 
-  * **Integração com o balanceador de carga:** o SafeKit fornece verificações de integridade precisas ao balanceador de carga na nuvem. O tráfego é direcionado de acordo com o estado real do aplicativo, e não apenas com pings dos servidores.
+  * **Integração com o balanceador de carga:** O SafeKit fornece a verificação de integridade do balanceador de carga da nuvem. O tráfego é roteado de acordo com o estado informado pelos checkers de aplicação do SafeKit, sem nenhuma página de verificação de integridade para desenvolver.
   * **Monitoramento avançado e autorrecuperação:** o SafeKit detecta estados "zumbi", em que a instância na nuvem está em execução, mas o aplicativo falhou. O SafeKit primeiro reinicia o serviço localmente e depois informa o balanceador de carga na nuvem para fazer o failover.
   * **Clusters <span class="notranslate farm-term" translate="no">farm</span> e mirror híbridos:** você pode combinar um cluster <span class="notranslate farm-term" translate="no">farm</span> (escalabilidade do front-end com o balanceador de carga na nuvem) com um cluster mirror (replicação síncrona dos dados de back-end). Isso resolve o problema do armazenamento persistente na nuvem.
   * **Alternativa ao Kubernetes:** o SafeKit oferece alta disponibilidade para aplicativos legados e em contêineres que não foram projetados para Kubernetes, sem o custo e a complexidade da orquestração Kubernetes.
@@ -130,9 +130,9 @@ O SafeKit oferece **balanceamento de carga de rede e failover automático**: seu
 
 ### Em que o monitoramento de aplicativos do SafeKit difere das verificações de integridade NLB padrão? {#application-monitoring-vs-nlb-health-checks}
 
-Os equipamentos NLB padrão usam **pings** simples e verificações de portas. O SafeKit tem **checkers integrados no nível de aplicativo**. Um balanceador de carga tradicional só verifica se um servidor está "vivo". O SafeKit monitora a integridade real do aplicativo.
+Os balanceadores de carga da nuvem podem testar uma porta ou uma URL HTTP, e os grupos de instâncias da nuvem podem substituir uma instância com falha. Mas a aplicação precisa expor uma verificação de integridade que reflita seu estado real, e substituir uma instância é mais lento do que reiniciar um serviço e faz perder o estado local.
 
-O SafeKit detecta estados "zumbi", em que o servidor está em execução, mas o software falhou. Ele então aciona uma **reinicialização automática do serviço** ou redireciona o tráfego, algo que as soluções NLB padrão não conseguem fazer.
+O SafeKit adiciona **checkers integrados no nível da aplicação** em cada nó. Ele detecta estados "zumbis", em que o servidor está funcionando, mas o software travou, e primeiro aciona uma **reinicialização local automática** do serviço. Ele só deixa de responder à verificação de integridade do balanceador de carga se a reinicialização falhar: o balanceador então envia o tráfego para os outros nós.
 
 ### Como o SafeKit oferece a mesma implantação e um IP virtual na nuvem? {#uniform-deployment-cloud-virtual-ip}
 

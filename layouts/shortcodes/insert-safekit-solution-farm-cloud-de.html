@@ -13,7 +13,7 @@ Ein SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Clust
 
 ### Welche Vorteile bietet ein SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-Cluster für {{ $app }}? {#safekit-farm-cloud-advantages}
 
-  * **Integration mit dem Load Balancer:** SafeKit liefert dem Cloud-Load-Balancer präzise Health Checks. Der Datenverkehr wird nach dem tatsächlichen Zustand der Anwendung geleitet, nicht nur nach Server-Pings.
+  * **Integration mit dem Load Balancer:** SafeKit stellt die Integritätsprüfung für den Cloud-Load-Balancer bereit. Der Datenverkehr wird nach dem Zustand geleitet, den die SafeKit-Anwendungschecker melden, ohne dass eine Seite für die Integritätsprüfung entwickelt werden muss.
   * **Tiefgehende Überwachung und Selbstheilung:** SafeKit erkennt "Zombie"-Zustände, in denen die Cloud-Instanz läuft, die Anwendung aber abgestürzt ist. SafeKit startet den Dienst zuerst lokal neu und weist dann den Cloud-Load-Balancer an, ein Failover auszuführen.
   * **Hybride <span class="notranslate farm-term" translate="no">Farm</span>- und Mirror-Cluster:** Sie können einen <span class="notranslate farm-term" translate="no">Farm</span>-Cluster (Frontend-Skalierung mit dem Cloud-Load-Balancer) mit einem Mirror-Cluster (synchrone Replikation der Backend-Daten) kombinieren. So lösen Sie das Problem des persistenten Speichers in der Cloud.
   * **Alternative zu Kubernetes:** SafeKit bietet Hochverfügbarkeit für bestehende und containerisierte Anwendungen, die nicht für Kubernetes entwickelt wurden, ohne die Kosten und die Komplexität der Kubernetes-Orchestrierung.
@@ -130,9 +130,9 @@ SafeKit bietet **Netzwerklastverteilung und automatisches Failover**: Ihre kriti
 
 ### Wie unterscheidet sich die Anwendungsüberwachung von SafeKit von Standard-NLB-Health-Checks? {#application-monitoring-vs-nlb-health-checks}
 
-Standard-NLB-Geräte nutzen einfache **Pings** und Portprüfungen. SafeKit hat **integrierte Checker auf Anwendungsebene**. Ein klassischer Load Balancer prüft nur, ob ein Server "lebt". SafeKit überwacht den tatsächlichen Zustand der Anwendung.
+Cloud-Load-Balancer können einen Port oder eine HTTP-URL prüfen, und Cloud-Instanzgruppen können eine fehlerhafte Instanz ersetzen. Die Anwendung muss jedoch eine Integritätsprüfung bereitstellen, die ihren tatsächlichen Zustand widerspiegelt, und das Ersetzen einer Instanz dauert länger als der Neustart eines Dienstes und verliert den lokalen Zustand.
 
-SafeKit erkennt "Zombie"-Zustände, in denen der Server läuft, die Software aber abgestürzt ist. Es löst dann einen **automatischen Neustart des Dienstes** aus oder leitet den Datenverkehr um, was Standard-NLB-Lösungen nicht können.
+SafeKit ergänzt **integrierte Checker auf Anwendungsebene** in jedem Knoten. Es erkennt "Zombie"-Zustände, in denen der Server läuft, die Software aber abgestürzt ist, und löst zuerst einen **automatischen lokalen Neustart** des Dienstes aus. Erst wenn der Neustart fehlschlägt, beantwortet es die Integritätsprüfung des Load Balancers nicht mehr: Der Load Balancer leitet den Datenverkehr dann an die anderen Knoten.
 
 ### Wie bietet SafeKit die gleiche Bereitstellung und eine virtuelle IP in der Cloud? {#uniform-deployment-cloud-virtual-ip}
 

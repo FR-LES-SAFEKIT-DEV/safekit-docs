@@ -17,6 +17,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
+schemaMentions: [{"name": "Elastic Load Balancing", "maker": "Amazon Web Services"}, {"name": "Amazon EC2 Auto Scaling", "maker": "Amazon Web Services"}]
 ---
 
 # AWS: load balancing met automatische failover {#aws-load-balancing-with-automatic-failover}

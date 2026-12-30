@@ -13,7 +13,7 @@ Un cluster <span class="notranslate farm-term" translate="no">Farm</span> SafeKi
 
 ### Quels sont les avantages d’un cluster <span class="notranslate farm-term" translate="no">farm</span> SafeKit pour {{ $app }} ? {#safekit-farm-cloud-advantages}
 
-  * **Intégration au load balancer :** SafeKit fournit des contrôles de santé précis au load balancer cloud. Le trafic est routé selon l’état réel de l’application, et pas seulement selon des pings vers les serveurs.
+  * **Intégration au load balancer :** SafeKit fournit le contrôle de santé du load balancer cloud. Le trafic est routé selon l’état remonté par les checkers applicatifs SafeKit, sans page de contrôle de santé à développer.
   * **Surveillance approfondie et auto-réparation :** SafeKit détecte les états "zombies", où l’instance cloud fonctionne mais l’application a planté. SafeKit redémarre d’abord le service localement, puis demande au load balancer cloud de basculer.
   * **Clusters <span class="notranslate farm-term" translate="no">farm</span> et mirror hybrides :** vous pouvez associer un cluster <span class="notranslate farm-term" translate="no">farm</span> (montée en charge du front-end avec le load balancer cloud) à un cluster mirror (réplication synchrone des données du back-end). Cela résout le problème du stockage persistant dans le cloud.
   * **Alternative à Kubernetes :** SafeKit assure la haute disponibilité des applications existantes et conteneurisées qui ne sont pas conçues pour Kubernetes, sans le coût ni la complexité de l’orchestration Kubernetes.
@@ -130,9 +130,9 @@ SafeKit assure l’**équilibrage de charge réseau et le failover automatique**
 
 ### En quoi la surveillance applicative SafeKit diffère-t-elle des contrôles de santé NLB standard ? {#application-monitoring-vs-nlb-health-checks}
 
-Les équipements NLB standard utilisent de simples **pings** et des contrôles de ports. SafeKit dispose de **checkers intégrés au niveau de l’application**. Un load balancer traditionnel vérifie seulement qu’un serveur est "vivant". SafeKit surveille la santé réelle de l’application.
+Les load balancers cloud peuvent interroger un port ou une URL HTTP, et les groupes d’instances cloud peuvent remplacer une instance défaillante. Mais l’application doit exposer un contrôle de santé qui reflète son état réel, et remplacer une instance est plus lent que redémarrer un service et fait perdre l’état local.
 
-SafeKit détecte les états "zombies", où le serveur fonctionne mais le logiciel a planté. Il déclenche alors un **redémarrage automatique du service** ou redirige le trafic, ce que les solutions NLB standard ne savent pas faire.
+SafeKit ajoute des **checkers intégrés au niveau de l’application** dans chaque nœud. Il détecte les états "zombies", où le serveur fonctionne mais le logiciel a planté, et déclenche d’abord un **redémarrage local automatique** du service. Il ne cesse de répondre au contrôle de santé du load balancer que si le redémarrage échoue : le load balancer envoie alors le trafic vers les autres nœuds.
 
 ### Comment SafeKit offre-t-il le même déploiement et une IP virtuelle dans le cloud ? {#uniform-deployment-cloud-virtual-ip}
 

@@ -13,7 +13,7 @@ Een SafeKit-<span class="notranslate farm-term" translate="no">Farm</span>-clust
 
 ### Wat zijn de voordelen van een SafeKit-<span class="notranslate farm-term" translate="no">farm</span>-cluster voor {{ $app }}? {#safekit-farm-cloud-advantages}
 
-  * **Integratie met de load balancer:** SafeKit levert nauwkeurige statuscontroles aan de cloud-load balancer. Het verkeer wordt gerouteerd op basis van de werkelijke status van de applicatie, niet alleen op basis van serverpings.
+  * **Integratie met de load balancer:** SafeKit levert de statuscontrole voor de cloud-load-balancer. Het verkeer wordt gerouteerd op basis van de status die de SafeKit-applicatiecheckers melden, zonder dat u een pagina voor statuscontrole hoeft te ontwikkelen.
   * **Diepgaande bewaking en zelfherstel:** SafeKit detecteert "zombie"-toestanden, waarin de cloudinstantie draait maar de applicatie is gecrasht. SafeKit herstart de service eerst lokaal en vraagt daarna de cloud-load balancer om een failover uit te voeren.
   * **Hybride <span class="notranslate farm-term" translate="no">farm</span>- en mirror-clusters:** u kunt een <span class="notranslate farm-term" translate="no">farm</span>-cluster (schaling van de front-end met de cloud-load balancer) combineren met een mirror-cluster (synchrone replicatie van de back-endgegevens). Dit lost het probleem van persistente opslag in de cloud op.
   * **Alternatief voor Kubernetes:** SafeKit biedt hoge beschikbaarheid voor legacy- en gecontaineriseerde applicaties die niet voor Kubernetes ontworpen zijn, zonder de kosten en complexiteit van Kubernetes-orkestratie.
@@ -130,9 +130,9 @@ SafeKit biedt **netwerktaakverdeling en automatische failover**: uw kritieke app
 
 ### Hoe verschilt de applicatiebewaking van SafeKit van standaard NLB-statuscontroles? {#application-monitoring-vs-nlb-health-checks}
 
-Standaard NLB-apparatuur gebruikt eenvoudige **pings** en poortcontroles. SafeKit heeft **ingebouwde checkers op applicatieniveau**. Een traditionele load balancer controleert alleen of een server "leeft". SafeKit bewaakt de werkelijke status van de applicatie.
+Cloud-load-balancers kunnen een poort of een HTTP-URL controleren, en cloud-instantiegroepen kunnen een defecte instantie vervangen. Maar de applicatie moet een statuscontrole aanbieden die haar werkelijke status weergeeft, en een instantie vervangen duurt langer dan een service herstarten en de lokale status gaat verloren.
 
-SafeKit detecteert "zombie"-toestanden, waarin de server draait maar de software is gecrasht. Het activeert dan een **automatische herstart van de service** of leidt het verkeer om, wat standaard NLB-oplossingen niet kunnen.
+SafeKit voegt **ingebouwde checkers op applicatieniveau** toe in elke node. Het detecteert "zombie"-toestanden, waarin de server draait maar de software is gecrasht, en start eerst een **automatische lokale herstart** van de service. Pas als de herstart mislukt, stopt het met antwoorden op de statuscontrole van de load balancer: de load balancer stuurt het verkeer dan naar de andere nodes.
 
 ### Hoe biedt SafeKit dezelfde implementatie en een virtueel IP in de cloud? {#uniform-deployment-cloud-virtual-ip}
 
