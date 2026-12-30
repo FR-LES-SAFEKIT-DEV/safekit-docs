@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ko/solutions/kubernetes-k3s-the-simplest-
 description: "SafeKit을 사용한 2노드 Kubernetes K3s 고가용성: 외부 스토리지나 etcd 쿼럼 없이 동기식 복제와 자동 페일오버를 제공합니다."
 category: "solutions"
 lang: "ko"
-topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
+topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

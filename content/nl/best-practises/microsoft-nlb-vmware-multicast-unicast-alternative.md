@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/nl/best-practises/microsoft-nlb-vmware-mu
 description: "Microsoft NLB is afgeschaft: SafeKit vergeleken met SLB, HAProxy, NGINX, Keepalived en hardwareloadbalancers, zonder switchinstellingen."
 category: "best-practises"
 lang: "nl"
-topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Loadbalancingoplossingen vergeleken, Hoe werkt het SafeKit-farmcluster voor Windows?, FAQ: alternatieven voor Microsoft NLB"
+topics: "Microsoft NLB-multicastmodus, Microsoft NLB-multicast met IGMP, Microsoft NLB-unicastmodus, Alternatief met SafeKit, Loadbalancingoplossingen vergeleken, Hoe werkt het SafeKit-Farm-cluster voor Windows?, FAQ: alternatieven voor Microsoft NLB"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"

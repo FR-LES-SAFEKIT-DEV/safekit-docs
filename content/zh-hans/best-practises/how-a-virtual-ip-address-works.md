@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/best-practises/how-a-virtual-ip-a
 description: "虚拟 IP 地址在故障转移期间如何移动：在 SafeKit 帮助下，解释了单个子网中的免费 ARP，或跨子网的负载均衡器、云路由或 BGP。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "高可用性集群中的虚拟 IP 地址是什么？、SafeKit 中的虚拟 IP 实现、虚拟 IP 在同一子网中如何工作（mirror 集群）、虚拟 IP 如何通过负载均衡器（mirror 集群）在不同子网之间工作、虚拟 IP 如何通过云提供商 CLI 在不同子网之间工作（mirror 集群）、BGP 如何在不同子网之间实现虚拟 IP（mirror 集群）、DNS 重定向如何在不同子网（mirror 集群）之间工作、同一子网中的虚拟 IP 负载均衡器如何在 farm 集群中工作、负载均衡虚拟 IP 如何在不同子网（farm 集群）之间工作、比较：虚拟 IP 实现的延迟和应用程序透明度、虚拟 IP 常见问题"
+topics: "高可用性集群中的虚拟 IP 地址是什么？, SafeKit 中的虚拟 IP 实现, 虚拟 IP 在同一子网中如何工作（mirror 集群）, 虚拟 IP 如何通过负载均衡器（mirror 集群）在不同子网之间工作, 虚拟 IP 如何通过云提供商 CLI 在不同子网之间工作（mirror 集群）, BGP 如何在不同子网之间实现虚拟 IP（mirror 集群）, DNS 重定向如何在不同子网（mirror 集群）之间工作, 同一子网中的虚拟 IP 负载均衡器如何在 farm 集群中工作, 负载均衡虚拟 IP 如何在不同子网（farm 集群）之间工作, 比较：虚拟 IP 的实现、延迟和应用程序透明度, 虚拟 IP 常见问题"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 image: "/images/en/safekit-how-a-virtual-ip-address-works.jpg"
 display_image: "/images/en/safekit-how-a-virtual-ip-address-works.webp"

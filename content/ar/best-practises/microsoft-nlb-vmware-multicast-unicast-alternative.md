@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/best-practises/microsoft-nlb-vmware-mu
 description: "أصبح Microsoft NLB مهملًا: مقارنة SafeKit مع SLB و HAProxy و NGINX و Keepalived وموازنات التحميل المادية، دون إعدادات للمحولات."
 category: "best-practises"
 lang: "ar"
-topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, مقارنة حلول موازنة التحميل, كيف يعمل عنقود farm من SafeKit لنظام Windows؟, الأسئلة الشائعة: بدائل Microsoft NLB"
+topics: "وضع البث المتعدد في Microsoft NLB, البث المتعدد مع IGMP في Microsoft NLB, وضع البث الأحادي في Microsoft NLB, البديل باستخدام SafeKit, مقارنة حلول موازنة التحميل, كيف تعمل مجموعة farm من SafeKit لـ Windows؟, الأسئلة الشائعة: بدائل Microsoft NLB"
 hashpart: "microsoft-nlb-multicast-mode, microsoft-nlb-igmp-multicast-mode, microsoft-nlb-unicast-mode, alternative-with-safekit, load-balancing-solutions-compared, safekit-farm-cluster, faq-microsoft-nlb-alternatives"
 image: "/images/en/safekit-microsoft-nlb-alternative.jpg"
 display_image: "/images/en/safekit-microsoft-nlb-alternative.webp"

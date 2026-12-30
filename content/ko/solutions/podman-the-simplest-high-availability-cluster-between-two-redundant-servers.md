@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ko/solutions/podman-the-simplest-high-ava
 description: "SafeKit을 이용한 Podman 고가용성: 동기 복제, 페일오버, 서버 2대에서의 액티브/액티브를 제공하는 Kubernetes의 간단한 대안입니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식, Podman용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Podman 고가용성 요약, FAQ: SafeKit은 Podman의 고가용성을 어떻게 구현합니까?"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Podman의 작동 방식, Podman용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Podman HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Podman 고가용성 요약, FAQ: SafeKit은 Podman의 고가용성을 어떻게 구현합니까?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

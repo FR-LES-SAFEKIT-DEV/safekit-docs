@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/use-cases/application-clustering-softw
 description: "OEM 高可用性：SafeKit レプリケーションとフェイルオーバーをソフトウェアに組み込み、お客様に Windows または Linux クラスターを提供します。"
 category: "use-cases"
 lang: "ja"
-topics: "OEM 高可用性ユースケース、SafeKit ビデオ：OEM 高可用性統合"
+topics: "OEM 高可用性ユースケース, SafeKit ビデオ：OEM 高可用性統合 (4:22)"
 hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"

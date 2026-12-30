@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/use-cases/application-clustering-softw
 description: "التوافر العالي OEM: قم بتضمين ميزة النسخ المتماثل وتجاوز الأعطال SafeKit في برنامجك وقدم لعملائك مجموعة حوسبة Windows أو Linux."
 category: "use-cases"
 lang: "ar"
-topics: "حالة استخدام التوافر العالي OEM، فيديو SafeKit: تكامل OEM عالي التوافر"
+topics: "حالة استخدام التوافر العالي OEM, فيديو SafeKit: تكامل التوافر العالي OEM (4:22)"
 hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"

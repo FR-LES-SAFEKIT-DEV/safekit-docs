@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/solutions/podman-the-simplest-high-ava
 description: "SafeKit による Podman の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携、Podman 向け SafeKit mirror クラスターはどのように動作しますか？、SafeKit 高可用性の制限事項、比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）、比較：SAN 不要の SafeKit クラスターと従来の Podman HA、比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）、Podman 高可用性のまとめ、FAQ：SafeKit は Podman の高可用性をどのように実装しますか？"
+topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携, Podman 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit High Availability の制限事項, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Podman HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性のまとめ, FAQ：SafeKit は Podman の高可用性をどのように実装しますか？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

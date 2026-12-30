@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ko/use-cases/application-clustering-softw
 description: "OEM 고가용성: SafeKit 복제 및 장애 조치 기능을 소프트웨어에 내장하여 고객에게 Windows 또는 Linux 클러스터를 제공하세요."
 category: "use-cases"
 lang: "ko"
-topics: "OEM 고가용성 사용 사례, SafeKit 동영상: OEM 고가용성 통합"
+topics: "OEM 고가용성 사용 사례, SafeKit 동영상: OEM 고가용성 통합 (4:22)"
 hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"

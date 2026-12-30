@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/use-cases/application-clustering-
 description: "OEM 高可用性：将 SafeKit 复制和故障转移功能嵌入到您的软件中，为您的客户提供 Windows 或 Linux 集群。"
 category: "use-cases"
 lang: "zh-hans"
-topics: "OEM 高可用性用例、SafeKit 视频：OEM 高可用性集成"
+topics: "OEM 高可用性用例, SafeKit 视频：OEM 高可用性集成 (4:22)"
 hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"

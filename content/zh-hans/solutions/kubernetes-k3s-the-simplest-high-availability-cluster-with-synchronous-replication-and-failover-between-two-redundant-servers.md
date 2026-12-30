@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/kubernetes-k3s-the-simp
 description: "使用 SafeKit 在两个节点上实现 Kubernetes K3s 高可用性：同步复制和自动故障转移，无需外部存储，也无需 etcd 仲裁。"
 category: "solutions"
 lang: "zh-hans"
-topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, SafeKit 高可用性的限制, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？"
+topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, SafeKit 高可用性限制, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？"
 hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

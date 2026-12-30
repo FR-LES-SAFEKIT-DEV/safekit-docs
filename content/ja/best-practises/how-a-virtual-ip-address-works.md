@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ja/best-practises/how-a-virtual-ip-addres
 description: "フェイルオーバー中に仮想 IP アドレスが移動する方法：1 つのサブネットでの Gratuitous ARP、またはサブネットを横断するロードバランサー、クラウドルート、BGP について、SafeKit を用いて解説します。"
 category: "best-practises"
 lang: "ja"
-topics: "高可用性クラスターにおける仮想 IP アドレスとは何ですか？、SafeKit における仮想 IP の実装、同じサブネット内で仮想 IP がどのように機能するか（mirror クラスター）、ロードバランサー（mirror クラスター）を使用した仮想 IP の異なるサブネット間での動作方法、クラウドプロバイダーの CLI を使用した異なるサブネット間での仮想 IP の動作方法（mirror クラスター）、BGP を使用した異なるサブネット間での仮想 IP の動作 (mirror クラスター)、異なるサブネット間での DNS リダイレクトの仕組み（mirror クラスター）、同じサブネット上の farm クラスターで仮想 IP ロードバランシングがどのように機能するか、ロードバランシングされた仮想 IP が異なるサブネット間でどのように機能するか（farm クラスター）、比較：仮想 IP の実装レイテンシとアプリケーションの透過性、仮想 IP に関するよくある質問"
+topics: "高可用性クラスターにおける仮想 IP アドレスとは何ですか？, SafeKit における仮想 IP の実装, 同じサブネット内で仮想 IP がどのように機能するか（mirror クラスター）, ロードバランサー（mirror クラスター）を使用した仮想 IP の異なるサブネット間での動作方法, クラウドプロバイダーの CLI を使用した異なるサブネット間での仮想 IP の動作方法（mirror クラスター）, BGP を使用した異なるサブネット間での仮想 IP の動作 (mirror クラスター), 異なるサブネット間での DNS リダイレクトの仕組み（mirror クラスター）, 同じサブネット上の farm クラスターで仮想 IP ロードバランシングがどのように機能するか, ロードバランシングされた仮想 IP が異なるサブネット間でどのように機能するか（farm クラスター）, 比較：仮想 IP の実装、レイテンシー、およびアプリケーションの透過性, 仮想 IP に関するよくある質問"
 hashpart: "virtual-ip-definition, safekit-virtual-ip-implementation, virtual-ip-same-subnet-failover, virtual-ip-different-subnets-failover, virtual-ip-cloud-cli-failover, virtual-ip-bgp-failover, virtual-ip-vs-dns-redirection-failover, virtual-ip-load-balancing-same-subnet, virtual-ip-load-balancing-different-subnets, virtual-ip-methods-comparison, virtual-ip-faq"
 image: "/images/en/safekit-how-a-virtual-ip-address-works.jpg"
 display_image: "/images/en/safekit-how-a-virtual-ip-address-works.webp"

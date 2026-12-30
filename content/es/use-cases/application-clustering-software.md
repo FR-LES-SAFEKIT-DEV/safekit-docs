@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/es/use-cases/application-clustering-softw
 description: "Alta disponibilidad OEM: integre la replicación y la conmutación por error SafeKit en su software y ofrezca a sus clientes un clúster Windows o Linux."
 category: "use-cases"
 lang: "es"
-topics: "El caso de uso de alta disponibilidad OEM, Vídeo SafeKit: Integración de alta disponibilidad OEM"
+topics: "El caso de uso de alta disponibilidad OEM, Vídeo SafeKit: Integración de alta disponibilidad OEM) (4:22)"
 hashpart: "the-oem-high-availability-use-case, safekit-video-oem-high-availability-integration"
 image: "/images/en/safekit-oem.jpg"
 display_image: "/images/en/safekit-oem.webp"

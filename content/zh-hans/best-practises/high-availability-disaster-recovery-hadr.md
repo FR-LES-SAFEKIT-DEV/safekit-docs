@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/best-practises/high-availability-
 description: "将 SafeKit 高可用性（同步复制，RPO 0）与异步备份相结合，以实现 Windows 和 Linux 上的异地灾难恢复。"
 category: "best-practises"
 lang: "zh-hans"
-topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制、目录、同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失、异步 HADR：通过慢速网络（广域网）进行灾难恢复、如何结合 HADR 和备份实现全面的系统弹性、HADR 架构比较：快速网络与慢速网络、视频指南：如何使用 SafeKit 实现 HADR"
+topics: "用于高可用性的同步 SafeKit 复制与用于灾难恢复的异步备份复制, 目录, 同步 HADR：通过高速网络（LAN /虚拟局域网）实现零数据丢失, 异步 HADR：通过慢速网络（广域网）进行灾难恢复, 如何结合 HADR 和备份实现全面的系统弹性, HADR 架构比较：快速网络与慢速网络, 视频指南：如何使用 SafeKit 实现 HADR"
 hashpart: "synchronous-safekit-replication-for-ha-vs-asynchronous-backup-replication-for-dr, table-of-contents, synchronous-hadr-fast-network, asynchronous-hadr-slow-network, hadr-resilience-strategy, hadr-architectures-comparison, videoguide-hadr-safekit"
 image: "/images/en/safekit-high-availability-disaster-recovery-hadr.jpg"
 display_image: "/images/en/safekit-high-availability-disaster-recovery-hadr.webp"

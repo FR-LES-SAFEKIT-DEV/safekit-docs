@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/zh-hans/solutions/docker-container-high-a
 description: "使用 SafeKit 实现 Docker 高可用性：Kubernetes 的简单替代方案，在 2 台服务器上提供同步复制、故障转移和双活。"
 category: "solutions"
 lang: "zh-hans"
-topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 Docker 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性的限制, 比较：SafeKit 与容器编排器（Kubernetes/Docker Swarm/Nomad）, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
+topics: "无需 SAN 的 SafeKit mirror 集群如何与 Docker 配合工作, 适用于 Docker 的 SafeKit mirror 集群如何工作？, SafeKit 高可用性限制, 比较：SafeKit 与容器编排器（Kubernetes/Docker Swarm/Nomad）, 比较：无需 SAN 的 SafeKit 集群与传统 Docker HA, 比较：SafeKit 与开源 Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性总结, 常见问题：SafeKit 如何实现 Docker 的高可用性？"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"

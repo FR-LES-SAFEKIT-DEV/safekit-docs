@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ko/solutions/docker-container-high-availa
 description: "SafeKit을 이용한 Docker 고가용성: 동기 복제, 페일오버, 서버 2대에서의 액티브/액티브를 제공하는 Kubernetes의 간단한 대안입니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성의 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
 hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
