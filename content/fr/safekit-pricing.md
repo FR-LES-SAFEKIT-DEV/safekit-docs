@@ -29,7 +29,7 @@ schemaType: "WebPage"
   * Spécifiez l’application pour la haute disponibilité au niveau de l’application ou l’hyperviseur pour la haute disponibilité au niveau de la machine virtuelle.
 
 
-**Remarque :** Pour la haute disponibilité au niveau de la machine virtuelle, `hyperv.safe` et `kvm.safe` ne nécessitent que deux licences SafeKit pour les deux hôtes hyperviseurs, quel que soit le nombre de machines virtuelles répliquées et redémarrées.
+**Remarque :** Pour la haute disponibilité au niveau de la machine virtuelle ou du conteneur, `hyperv.safe` et `kvm.safe` (machines virtuelles) ainsi que les modules Docker et Podman (conteneurs) ne nécessitent que deux licences SafeKit pour les deux hôtes, quel que soit le nombre de machines virtuelles ou de conteneurs répliqués et redémarrés. C’est aussi le cas en mode actif/actif, avec des machines virtuelles ou des conteneurs qui tournent sur les deux hôtes, chaque hôte secourant l’autre.
 
 {{< contact-marketo-form formId="8680" preferredLanguage="French" interestedIn="High Availability" enquiryType="Price Quote" destination="/fr/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="France" businessPhone="0123456789" visibleFields="" >}}
 

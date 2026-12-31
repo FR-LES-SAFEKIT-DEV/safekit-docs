@@ -27,7 +27,7 @@ schemaType: "WebPage"
   * Specify the application for application-level HA or the hypervisor for VM-level HA.
 
 
-**Note:** For VM-level HA, `hyperv.safe` and `kvm.safe` require only two SafeKit licenses for the two hypervisor hosts, regardless of the number of virtual machines replicated and restarted.
+**Note:** For VM-level and container-level HA, `hyperv.safe` and `kvm.safe` (virtual machines) and the Docker and Podman modules (containers) require only two SafeKit licenses for the two hosts, regardless of the number of virtual machines or containers replicated and restarted. This also applies in active/active mode, with virtual machines or containers running on both hosts and each host backing up the other.
 
 {{< contact-marketo-form formId="8680" preferredLanguage="English US" interestedIn="High Availability" enquiryType="Price Quote" destination="/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="" businessPhone="0123456789" visibleFields="" >}}
 

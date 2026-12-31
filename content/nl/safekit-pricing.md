@@ -29,7 +29,7 @@ schemaType: "WebPage"
   * Geef de toepassing op voor HA op applicatieniveau of de hypervisor voor HA op VM-niveau.
 
 
-**Opmerking:** voor HA op VM-niveau vereisen `hyperv.safe` en `kvm.safe` slechts twee SafeKit-licenties voor de twee hypervisor-hosts, ongeacht het aantal gerepliceerde en opnieuw gestarte virtuele machines.
+**Opmerking:** voor HA op VM- of containerniveau vereisen `hyperv.safe` en `kvm.safe` (virtuele machines) en de Docker- en Podman-modules (containers) slechts twee SafeKit-licenties voor de twee hosts, ongeacht het aantal gerepliceerde en opnieuw gestarte virtuele machines of containers. Dit geldt ook in actief/actief-modus, waarbij virtuele machines of containers op beide hosts draaien en elke host als back-up voor de andere dient.
 
 {{< contact-marketo-form formId="8680" preferredLanguage="Dutch" interestedIn="High Availability" enquiryType="Price Quote" destination="/nl/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Netherlands" businessPhone="0123456789" visibleFields="" >}}
 

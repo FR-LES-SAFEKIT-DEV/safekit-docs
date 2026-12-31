@@ -29,7 +29,7 @@ schemaType: "WebPage"
   * 指定应用程序级 HA 的应用程序，或虚拟机级 HA 的虚拟机管理程序。
 
 
-**注意：** 对于 VM 级 HA，`hyperv.safe` 和 `kvm.safe` 仅需要两个 SafeKit 许可证用于两个虚拟机管理程序主机，而与复制和重新启动的虚拟机数量无关。
+**注意：** 对于 VM 级或容器级 HA，`hyperv.safe` 和 `kvm.safe`（虚拟机）以及 Docker 和 Podman 模块（容器）仅需要两个 SafeKit 许可证用于两台主机，而与复制和重新启动的虚拟机或容器数量无关。在双活（主动/主动）模式下同样如此，即虚拟机或容器同时在两台主机上运行，两台主机互为备份。
 
 {{< contact-marketo-form formId="8680" preferredLanguage="ZH-HANS" interestedIn="High Availability" enquiryType="Price Quote" destination="/zh-hans/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="China" businessPhone="0123456789" visibleFields="" >}}
 

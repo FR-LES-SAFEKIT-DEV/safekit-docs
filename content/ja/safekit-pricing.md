@@ -29,7 +29,7 @@ schemaType: "WebPage"
   * アプリケーションレベルの HA の場合はアプリケーションを、VM レベルの HA の場合はハイパーバイザーを指定します。
 
 
-**注：** VM レベルの HA の場合、`hyperv.safe` および `kvm.safe` は、複製および再起動される仮想マシンの数に関係なく、2 つのハイパーバイザーホストに対して 2 つの SafeKit ライセンスのみを必要とします。
+**注：** VM レベルまたはコンテナーレベルの HA の場合、`hyperv.safe` および `kvm.safe`（仮想マシン）と Docker および Podman モジュール（コンテナー）は、複製および再起動される仮想マシンやコンテナーの数に関係なく、2 つのホストに対して 2 つの SafeKit ライセンスのみを必要とします。仮想マシンやコンテナーが両方のホストで稼働し、各ホストが互いのバックアップとなるアクティブ/アクティブ構成でも同様です。
 
 {{< contact-marketo-form formId="8680" preferredLanguage="Japanese" interestedIn="High Availability" enquiryType="Price Quote" destination="/ja/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Japan" businessPhone="0123456789" visibleFields="" >}}
 

@@ -29,7 +29,7 @@ schemaType: "WebPage"
   * Especifique a aplicação para a alta disponibilidade ao nível da aplicação ou o hipervisor para a alta disponibilidade ao nível da máquina virtual.
 
 
-**Nota:** Para HA ao nível da VM, `hyperv.safe` e `kvm.safe` requerem apenas duas licenças SafeKit para os dois anfitriões do hipervisor, independentemente do número de máquinas virtuais replicadas e reiniciadas.
+**Nota:** Para HA ao nível da VM ou do contentor, `hyperv.safe` e `kvm.safe` (máquinas virtuais) e os módulos Docker e Podman (contentores) requerem apenas duas licenças SafeKit para os dois anfitriões, independentemente do número de máquinas virtuais ou contentores replicados e reiniciados. O mesmo se aplica no modo ativo/ativo, com máquinas virtuais ou contentores em execução nos dois anfitriões e cada anfitrião a assegurar a redundância do outro.
 
 {{< contact-marketo-form formId="8680" preferredLanguage="PT-PT" interestedIn="High Availability" enquiryType="Price Quote" destination="/pt-pt/confirmation-safekit/" programMemberField01="Contact EN (REQUIRES AN ANSWER)" Country="Portugal" businessPhone="0123456789" visibleFields="" >}}
 
