@@ -1,16 +1,26 @@
-"""Synchronize Markdown H2 headings with the topics and hashpart front matter.
+"""Synchronize Markdown H2 headings with the topics and hashpart front matter,
+and the H1 of English pages with the link titles of static/llms.txt.
 
 Usage (from the repository root):
     python scripts/sync_headings_frontmatter.py                  # dry run (default)
     python scripts/sync_headings_frontmatter.py --diff           # dry run, show old/new lines
     python scripts/sync_headings_frontmatter.py --write          # apply
     python scripts/sync_headings_frontmatter.py --write content/fr/solutions   # files or folders
+    python scripts/sync_headings_frontmatter.py --diff --llms-only    # llms.txt only, dry run
+    python scripts/sync_headings_frontmatter.py --write --no-llms     # front matter only
 
 H2 headings from Markdown expanded by expand_all_shortcodes.py become
 topics (always separated by ", ", in every language) and matching hashpart
 anchor IDs immediately below topics. The expander's shortcode exclusions apply.
 Commas in H2 titles are replaced by spaces. No other field is read or written:
 title is never touched. Nothing is written unless --write is given.
+
+static/llms.txt: the text of each link "- [text](https://safekit.eviden.com/<page>/)"
+becomes the first H1 of the matching English page (matched by its canonical URL,
+else by its path under content/). Only the text between [ and ] changes: URLs,
+text after the link, "Topics:" and "Compared with:" lines are never modified.
+Links to PDFs, GitHub or pages without an English H1 are left unchanged. When
+files or folders are given, only the links of those English pages are updated.
 """
 import argparse
 import html
@@ -29,6 +39,11 @@ HEADING = re.compile(r"^[ \t]{0,3}(#{1,6})(?:[ \t]+|$)(.*?)\s*$")
 FENCE = re.compile(r"^[ \t]{0,3}(`{3,}|~{3,})")
 EXPLICIT_ID = re.compile(r"\s*\{#([^\s}]+)[^}]*\}\s*$")
 UNEXPANDED_SHORTCODE = re.compile(r"\{\{[%<]\s*[\w-]+")
+LLMS = ROOT / "static" / "llms.txt"
+SITE = "https://safekit.eviden.com"
+LLMS_LINK = re.compile(r"^(- \[)(.*?)(\]\(" + re.escape(SITE) + r")(/[^)\s]*)(\).*)$")
+CANONICAL = re.compile(r"^canonical\s*:\s*[\"']?(.*?)[\"']?\s*$")
+TRANSLATIONS = ("ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans")
 
 
 def yaml_string(value):
@@ -202,6 +217,123 @@ def update_file(path, write, expanded_path):
     return ("updated" if changed else "unchanged"), not headings, diffs
 
 
+def first_h1(lines):
+    fence_char = None
+    fence_size = 0
+    for line in lines:
+        fence = FENCE.match(line)
+        if fence:
+            marker = fence.group(1)
+            if fence_char is None:
+                fence_char, fence_size = marker[0], len(marker)
+            elif marker[0] == fence_char and len(marker) >= fence_size:
+                fence_char, fence_size = None, 0
+            continue
+        if fence_char is not None:
+            continue
+        match = HEADING.match(line)
+        if match and len(match.group(1)) == 1:
+            raw_heading = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", match.group(2))  # drop images and their alt text
+            raw_heading = re.sub(r"<img\b[^>]*>", "", raw_heading, flags=re.IGNORECASE)
+            text = re.sub(r"\s+", " ", clean_heading(raw_heading)).strip()
+            if text:
+                return text
+    return None
+
+
+def normalize_url_path(value):
+    value = value.strip()
+    if value.startswith(SITE):
+        value = value[len(SITE):]
+    value = value.split("#")[0].split("?")[0]
+    if not value.startswith("/"):
+        value = "/" + value
+    return value if value.endswith("/") else value + "/"
+
+
+def english_page_h1(path):
+    """Return (url path, first H1) of an English content page, or None."""
+    try:
+        rel = path.relative_to(CONTENT)
+    except ValueError:
+        return None
+    if rel.parts and rel.parts[0] in TRANSLATIONS:
+        return None
+    lines = path.read_bytes().decode("utf-8").lstrip("\ufeff").splitlines()
+    if not lines or lines[0].strip() != "---":
+        return None
+    end = next((i for i in range(1, len(lines)) if lines[i].strip() == "---"), None)
+    if end is None:
+        return None
+    url = None
+    for line in lines[1:end]:
+        match = CANONICAL.match(line)
+        if match and match.group(1):
+            url = normalize_url_path(match.group(1))
+            break
+    if url is None:
+        parts = list(rel.with_suffix("").parts)
+        if parts and parts[-1] in {"_index", "index"}:
+            parts = parts[:-1]
+        url = "/" + "/".join(parts) + ("/" if parts else "")
+    h1 = first_h1(lines[end + 1 :])
+    return (url, h1) if h1 else None
+
+
+def sync_llms(files, write, show_diff):
+    if not LLMS.exists():
+        print("llms.txt: static/llms.txt not found (skipped)")
+        return
+    titles = {}
+    for path in files:
+        found = english_page_h1(path)
+        if found:
+            titles.setdefault(found[0], found[1])
+
+    raw = LLMS.read_bytes().decode("utf-8")
+    has_bom = raw.startswith("\ufeff")
+    text = raw[1:] if has_bom else raw
+    lines = text.splitlines(keepends=True)
+    stats = {"updated": 0, "unchanged": 0, "no matching page": 0}
+    skipped = []
+    for i, line in enumerate(lines):
+        body = line.rstrip("\r\n")
+        match = LLMS_LINK.match(body)
+        if not match:
+            continue
+        url = normalize_url_path(match.group(4))
+        h1 = titles.get(url)
+        if h1 is None:
+            stats["no matching page"] += 1
+            if show_diff:
+                print(f"## static/llms.txt:{i + 1} {url} (no English page with an H1, kept)")
+            continue
+        if "[" in h1 or "]" in h1:
+            skipped.append(f"H1 contains [ or ], link kept: {url}")
+            continue
+        if match.group(2) == h1:
+            stats["unchanged"] += 1
+            continue
+        lines[i] = match.group(1) + h1 + match.group(3) + match.group(4) + match.group(5) + line[len(body):]
+        stats["updated"] += 1
+        if show_diff:
+            print(f"## static/llms.txt:{i + 1} {url}")
+            print(f"- {match.group(2)[:160]}")
+            print(f"+ {h1[:160]}")
+
+    if stats["updated"] and write:
+        output = "".join(lines)
+        if has_bom:
+            output = "\ufeff" + output
+        LLMS.write_bytes(output.encode("utf-8"))
+
+    print(("llms.txt APPLIED" if write else "llms.txt DRY RUN") + ":")
+    for status, count in stats.items():
+        print(f"  {status}: {count}")
+    for message in skipped:
+        print(f"  {message}")
+
+
 def collect_files(targets):
     if not targets:
         return sorted(CONTENT.rglob("*.md"))
@@ -234,6 +366,10 @@ def main():
     mode.add_argument("--dry-run", action="store_true", help="show changes without writing (default)")
     mode.add_argument("--write", action="store_true", help="apply changes")
     parser.add_argument("--diff", action="store_true", help="show old and new lines of each modified file")
+    llms = parser.add_mutually_exclusive_group()
+    llms.add_argument("--no-llms", action="store_true", help="do not update static/llms.txt")
+    llms.add_argument("--llms-only", action="store_true",
+                      help="only update static/llms.txt, leave the front matter untouched")
     args = parser.parse_args()
     write = args.write
 
@@ -241,9 +377,10 @@ def main():
     missing_h2 = []
     errors = []
 
+    files = collect_files(args.paths)
     with tempfile.TemporaryDirectory(prefix="safekit-headings-") as temp_dir:
         expanded_path = Path(temp_dir) / "expanded.md"
-        for path in collect_files(args.paths):
+        for path in ([] if args.llms_only else files):
             status, no_h2, diffs = update_file(path, write, expanded_path)
             stats[status] = stats.get(status, 0) + 1
             if no_h2:
@@ -257,12 +394,15 @@ def main():
                         print(f"- {old[:160]}")
                     print(f"+ {new[:160]}")
 
-    print(("APPLIED" if write else "DRY RUN") + f": {sum(stats.values())} files")
-    for status, count in sorted(stats.items()):
-        print(f"  {status}: {count}")
-    print(f"  pages without H2 (topics kept): {len(missing_h2)}")
-    for path, error in errors:
-        print(f"  {error}: {path}")
+    if not args.llms_only:
+        print(("APPLIED" if write else "DRY RUN") + f": {sum(stats.values())} files")
+        for status, count in sorted(stats.items()):
+            print(f"  {status}: {count}")
+        print(f"  pages without H2 (topics kept): {len(missing_h2)}")
+        for path, error in errors:
+            print(f"  {error}: {path}")
+    if not args.no_llms:
+        sync_llms(files, write, args.diff)
     if errors:
         raise SystemExit(1)
 
