@@ -140,6 +140,7 @@ def main():
         llms = (PUB / "llms.txt").read_text(encoding="utf-8")
         (stage / "llms.txt").write_text(rewrite(llms, "llms.txt"), encoding="utf-8", newline="\n")
         shutil.copy2(PUB / "sitemap-md-en.xml", stage)
+        shutil.copy2(ROOT / "scripts" / "README-COPILOT.md", stage)
 
         print("Rewritten links:", dict(stats))
         print(f"Site links left absolute (no local target): {sum(unresolved.values())}")
