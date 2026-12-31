@@ -19,6 +19,36 @@
             const homePath = localizedHomePaths.find((home) =>
                 path === home.replace(/\/$/, "") || path.startsWith(home)
             );
+            // Old WordPress files (/wp-content/) moved or removed: send visitors to the closest current page.
+            const moved = {
+                "/wp-content/uploads/documents/fl-high-availability-ja.pdf": "/ja/product/",
+                "/wp-content/uploads/documents/haute-disponibilite-erp-armee-francaise-dga.pdf": "/fr/use-cases/",
+                "/wp-content/uploads/documents/haute-disponibilite-replication-machines-virtuelles-gazechim.pdf": "/fr/use-cases/",
+                "/wp-content/uploads/documents/high-availability-defense-french-army-erp-with-dga.pdf": "/use-cases/",
+                "/wp-content/uploads/documents/high-availability-in-atc-with-copperchase.pdf": "/use-cases/high-availability-air-traffic-control-system/",
+                "/wp-content/uploads/documents/high-availability-in-bank-with-wellington-it.pdf": "/use-cases/",
+                "/wp-content/uploads/documents/high-availability-in-call-center-with-systel.pdf": "/use-cases/",
+                "/wp-content/uploads/documents/high-availability-transport-paris-metro-1.pdf": "/use-cases/high-availability-public-transport-centralized-control-room/",
+                "/wp-content/uploads/documents/safekit-case-study-harmonic-en.pdf": "/use-cases/",
+                "/wp-content/uploads/documents/safekit-case-study-milestone-en.pdf": "/use-cases/video-management-software-vms-redundancy/",
+                "/wp-content/uploads/documents/safekit-case-study-milestone-fr.pdf": "/fr/use-cases/video-management-software-vms-redundancy/",
+                "/wp-content/uploads/downloads_safekit/version-75/75softwarereleasebulletin.html": "/resources/safekit-release-notes-8-2/",
+                "/wp-content/uploads/downloads_safekit/version-75/safekit75releasenotes.pdf": "/resources/safekit-release-notes-8-2/",
+                "/wp-content/uploads/downloads_safekit/version-75/safekit75userguideen.pdf": "/resources/safekit-user-guide-82/",
+                "/wp-content/uploads/downloads_safekit/version-75/safekituserguidehtml/documentation/safekituserguideen.htm": "/downloads/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm",
+                "/wp-content/uploads/downloads_safekit/version-75/safekituserguidehtml/userguide.html.en.htm": "/downloads/version-82/safekituserguidehtml-github/userguide/safekituserguideen.htm",
+                "/wp-content/uploads/downloads_safekit/version-75/safekituserguidehtml/userguide.html.fr.htm": "/downloads/version-82/safekituserguidehtml-github/userguide/safekituserguidefr.htm",
+                "/wp-content/uploads/downloads_safekit/version-82/82softwarereleasebulletin.pdf": "/resources/safekit-release-notes-8-2/",
+                "/wp-content/uploads/downloads_safekit/version-82/knowledge-base.pdf": "/resources/safekit-support/",
+                "/wp-content/uploads/downloads_safekit/version-82/safekit82releasenotes.pdf": "/resources/safekit-release-notes-8-2/",
+                "/wp-content/uploads/downloads_safekit/version-82/safekituserguideen.pdf": "/resources/safekit-user-guide-82/",
+                "/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml/documentation/indexsafekituserguidefr.htm": "/downloads/version-82/safekituserguidehtml-github/userguide/indexsafekituserguidefr.htm",
+                "/wp-content/uploads/downloads_safekit/version-82/safekituserguidehtml/documentation/safekituserguidefr.htm": "/downloads/version-82/safekituserguidehtml-github/userguide/safekituserguidefr.htm"
+            };
+            let key = path.toLowerCase();
+            try { key = decodeURIComponent(path).toLowerCase(); } catch (e) {}
+            const target = moved[key] || (key.startsWith("/wp-content/") ? "/resources/" : null);
+            if (target) { window.location.replace(target); return; }
             if (link) {
                 if (homePath) link.href = homePath;
                 window.location.replace(link.href);
