@@ -1,7 +1,7 @@
 ---
 title: "HA용 파일 복제 vs. 디스크 복제"
 canonical: "https://safekit.eviden.com/ko/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "파일 복제 vs. 블록 복제: SafeKit과 DRBD, Storage Replica, SIOS DataKeeper, OpenText(Carbonite), Arcserve RHA, Neverfail 비교."
+description: "파일 복제 vs. 블록 복제: SafeKit과 DRBD, Storage Replica, SIOS DataKeeper, OpenText(Double-Take), Arcserve RHA, Neverfail 비교."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성 클러스터에서 바이트 수준 파일 복제와 블록 수준 디스크 복제 비교, 바이트 수준 파일 복제와 블록 수준 디스크 복제의 장단점, FAQ: 파일 복제 vs. 블록 복제"
@@ -18,8 +18,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica, SIOS DataKeeper, NEC EXPRESSCLUSTER, Veritas InfoScale, OpenText, Arcserve 또는 Neverfail의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간의 동기식 복제와 자동 페일오버에 대해서는 대안이 될 수 있습니다.** DRBD, Storage Replica, SIOS DataKeeper는 별도의 클러스터 관리자(Pacemaker, Windows Server Failover Clustering 또는 SIOS LifeKeeper)에 의존하고, NEC EXPRESSCLUSTER X와 Veritas InfoScale은 자체 클러스터 관리자를 갖추고 있으며, OpenText Availability, Arcserve RHA, Neverfail Continuous는 파일을 복제하고 페일오버 시 서버 ID를 인수합니다. SafeKit은 각 서버에 같은 크기의 전용 볼륨 없이 시스템 디스크에서도 애플리케이션 디렉터리를 파일 수준에서 복제하고, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 같은 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. NEC EXPRESSCLUSTER X는 ping 또는 HTTP 대상이나 Witness 서버를 사용해 네트워크 파티션을 해결합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}, {"question": "SafeKit은 OpenText Availability(Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까?", "answer": "**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. SafeKit도 Hyper-V 및 KVM 모듈(hyperv.safe, kvm.safe)로 머신의 전체 ID를 유지합니다. 가상 머신 전체가 운영 체제, 호스트 이름, IP 주소, Windows 레지스트리와 함께 동기식으로 복제되고 다른 서버에서 다시 시작됩니다. 각 가상 머신은 자체 모듈에서 실행되므로 두 서버가 모두 활성 상태일 수 있습니다. 복제할 가상 머신과 각 가상 머신을 실행할 서버를 선택할 수 있어 액티브/패시브 대기 서버보다 유연합니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다."}]
-schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "SIOS LifeKeeper", "maker": "SIOS Technology"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "Veritas InfoScale Volume Replicator", "maker": "Arctera"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
+schemaFaq: [{"question": "SafeKit은 DRBD, Storage Replica, SIOS DataKeeper, NEC EXPRESSCLUSTER, Veritas InfoScale, OpenText (Double-Take), Arcserve 또는 Neverfail의 대안이 될 수 있습니까?", "answer": "**예, 두 서버 간의 동기식 복제와 자동 페일오버에 대해서는 대안이 될 수 있습니다.** DRBD, Storage Replica, SIOS DataKeeper는 별도의 클러스터 관리자(Pacemaker, Windows Server Failover Clustering 또는 SIOS LifeKeeper)에 의존하고, NEC EXPRESSCLUSTER X와 Veritas InfoScale은 자체 클러스터 관리자를 갖추고 있으며, OpenText Availability, Arcserve RHA, Neverfail Continuous는 파일을 복제하고 페일오버 시 서버 ID를 인수합니다. SafeKit은 각 서버에 같은 크기의 전용 볼륨 없이 시스템 디스크에서도 애플리케이션 디렉터리를 파일 수준에서 복제하고, 장애 조치, 가상 IP 주소, 애플리케이션 모니터링을 같은 제품에 통합하며, 데이터가 동기화된 서버로만 장애 조치를 수행합니다. 내용과 관계없이 볼륨 전체를 복제해야 하거나 데이터가 수백만 개의 파일로 구성된 경우에는 블록 수준 복제가 여전히 적합합니다."}, {"question": "블록 복제와 SafeKit에서는 스플릿 브레인을 어떻게 처리합니까?", "answer": "**블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. NEC EXPRESSCLUSTER X는 ping 또는 HTTP 대상이나 Witness 서버를 사용해 네트워크 파티션을 해결합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다."}, {"question": "SafeKit은 OpenText Availability(Double-Take, Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까?", "answer": "**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Double-Take, Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. SafeKit도 Hyper-V 및 KVM 모듈(hyperv.safe, kvm.safe)로 머신의 전체 ID를 유지합니다. 가상 머신 전체가 운영 체제, 호스트 이름, IP 주소, Windows 레지스트리와 함께 동기식으로 복제되고 다른 서버에서 다시 시작됩니다. 각 가상 머신은 자체 모듈에서 실행되므로 두 서버가 모두 활성 상태일 수 있습니다. 복제할 가상 머신과 각 가상 머신을 실행할 서버를 선택할 수 있어 액티브/패시브 대기 서버보다 유연합니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다."}]
+schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "SIOS LifeKeeper", "maker": "SIOS Technology"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "Veritas InfoScale Volume Replicator", "maker": "Arctera"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Double-Take Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
 # HA용 파일 복제 vs. 디스크 복제 {#file-replication-vs-disk-replication-for-ha}
@@ -49,7 +49,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 블록 수준 디스크 복제 제품의 예로는 Linux의 DRBD, Windows의 Microsoft Storage Replica 및 SIOS DataKeeper, Windows와 Linux의 NEC EXPRESSCLUSTER(미러 디스크) 및 Veritas InfoScale Volume Replicator가 있습니다.
 
-장애 조치 기능을 갖춘 바이트 수준 파일 복제 제품의 예로는 SafeKit, OpenText Availability(구 Carbonite Availability), Arcserve Replication and High Availability(RHA), Neverfail Continuous가 있습니다.
+장애 조치 기능을 갖춘 바이트 수준 파일 복제 제품의 예로는 SafeKit, OpenText Availability(구 Double-Take, Carbonite Availability), Arcserve Replication and High Availability(RHA), Neverfail Continuous가 있습니다.
 
 ### 바이트 수준 파일 복제란 무엇인가요? {#what-is-byte-level-file-replication}
 
@@ -93,7 +93,7 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 ## FAQ: 파일 복제 vs. 블록 복제 {#faq-file-replication-vs-block-replication}
 
-### SafeKit은 DRBD, Storage Replica, SIOS DataKeeper, NEC EXPRESSCLUSTER, Veritas InfoScale, OpenText, Arcserve 또는 Neverfail의 대안이 될 수 있습니까? {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
+### SafeKit은 DRBD, Storage Replica, SIOS DataKeeper, NEC EXPRESSCLUSTER, Veritas InfoScale, OpenText (Double-Take), Arcserve 또는 Neverfail의 대안이 될 수 있습니까? {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
 
 **예, 두 서버 간의 동기식 복제와 자동 페일오버에 대해서는 대안이 될 수 있습니다.** 이 제품들은 복제 대상과 페일오버를 수행하는 방식이 다릅니다.
 
@@ -104,7 +104,7 @@ Microsoft Storage Replica | 블록(볼륨), 동기식 또는 비동기식 | 스�
 SIOS DataKeeper | 블록(볼륨), 동기식 또는 비동기식 | Windows Server Failover Clustering(Cluster Edition) 또는 SIOS LifeKeeper  
 NEC EXPRESSCLUSTER X | 블록(미러 디스크), 동기식 또는 비동기식 | 내장 클러스터 관리자: 미러 디스크, 애플리케이션, 유동 IP 주소가 함께 페일오버  
 Veritas InfoScale Volume Replicator | 블록(볼륨), 동기식 또는 비동기식 | InfoScale Availability(Cluster Server)  
-OpenText Availability (Carbonite) | 파일(바이트 수준), 비동기식 | 내장, 자동 또는 수동: 대상 서버가 원본 서버의 ID를 인수(IP 주소 또는 DNS 업데이트)  
+OpenText Availability (Double-Take, Carbonite) | 파일(바이트 수준), 비동기식 | 내장, 자동 또는 수동: 대상 서버가 원본 서버의 ID를 인수(IP 주소 또는 DNS 업데이트)  
 Arcserve RHA | 파일(바이트 수준), 비동기식 | 내장, 자동 또는 수동: IP 주소 이동, DNS 리디렉션 또는 컴퓨터 이름 전환  
 Neverfail Continuous | 파일 및 레지스트리 변경 사항 | 내장: 복제된 대기 서버가 서버 ID 전체를 인수(액티브/패시브)  
 **SafeKit** | **파일(파일 내 변경된 바이트), 동기식** | **내장: 가상 IP를 사용한 애플리케이션 재시작, 애플리케이션 체커, 세 번째 머신 없는 스플릿 브레인 처리, hyperv.safe 및 kvm.safe로 가상 머신 전체를 액티브/액티브로 보호**  
@@ -115,11 +115,11 @@ SafeKit은 각 서버에 같은 크기의 전용 볼륨 없이 시스템 디스�
 
 **블록 수준 복제에서는 클러스터 관리자가 스플릿 브레인을 처리합니다**. 2노드 Windows Server Failover Clustering 클러스터는 쿼럼을 유지하기 위해 일반적으로 감시(디스크, 파일 공유 또는 클라우드)를 구성하며, Pacemaker 클러스터는 펜싱 또는 쿼럼 장치에 의존합니다. NEC EXPRESSCLUSTER X는 ping 또는 HTTP 대상이나 Witness 서버를 사용해 네트워크 파티션을 해결합니다. SafeKit은 세 번째 머신, 쿼럼 디스크, 전용 하트비트 회선 없이 스플릿 브레인을 자체적으로 처리합니다. 네트워크 격리 후에도 애플리케이션은 한 서버에서만 실행되며 데이터는 일관성을 유지합니다.
 
-### SafeKit은 OpenText Availability(Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까? {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
+### SafeKit은 OpenText Availability(Double-Take, Carbonite), Arcserve RHA 또는 Neverfail과 비교하여 어떻습니까? {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
 
-**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. SafeKit도 Hyper-V 및 KVM 모듈(hyperv.safe, kvm.safe)로 머신의 전체 ID를 유지합니다. 가상 머신 전체가 운영 체제, 호스트 이름, IP 주소, Windows 레지스트리와 함께 동기식으로 복제되고 다른 서버에서 다시 시작됩니다. 각 가상 머신은 자체 모듈에서 실행되므로 두 서버가 모두 활성 상태일 수 있습니다. 복제할 가상 머신과 각 가상 머신을 실행할 서버를 선택할 수 있어 액티브/패시브 대기 서버보다 유연합니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다.
+**이들 제품도 파일 변경 사항을 바이트 수준에서 복제하고 자동으로 장애 조치하지만, 장단점이 다릅니다**. OpenText Availability(구 Double-Take, Carbonite Availability)와 Arcserve RHA는 Windows와 Linux에서 비동기식으로 복제하므로, 아직 복제 서버로 전송되지 않은 최신 쓰기 작업은 장애 조치 시 손실될 수 있습니다. Neverfail Continuous는 파일 및 레지스트리 변경 사항을 복제하고 서버 ID를 복제하여 두 서버에서 같은 이름과 IP 주소를 사용합니다. SafeKit도 Hyper-V 및 KVM 모듈(hyperv.safe, kvm.safe)로 머신의 전체 ID를 유지합니다. 가상 머신 전체가 운영 체제, 호스트 이름, IP 주소, Windows 레지스트리와 함께 동기식으로 복제되고 다른 서버에서 다시 시작됩니다. 각 가상 머신은 자체 모듈에서 실행되므로 두 서버가 모두 활성 상태일 수 있습니다. 복제할 가상 머신과 각 가상 머신을 실행할 서버를 선택할 수 있어 액티브/패시브 대기 서버보다 유연합니다. SafeKit은 Windows와 Linux에서 애플리케이션 디렉터리를 동기식으로 복제하므로 장애 조치 시 커밋된 데이터가 손실되지 않으며, 같은 제품으로 네트워크 부하 분산을 갖춘 팜 클러스터와 두 개의 애플리케이션 모듈을 사용하는 액티브/액티브 미러 클러스터도 제공합니다. 지연 시간 때문에 동기식 복제를 사용할 수 없는 장거리 재해 복구에는 비동기식 복제 제품이 여전히 적합합니다.
 
-DRBD 및 LINBIT는 LINBIT의 상표입니다. Microsoft 및 Windows Server는 Microsoft Corporation의 상표입니다. SIOS DataKeeper 및 SIOS LifeKeeper는 SIOS Technology Corp.의 상표입니다. OpenText 및 Carbonite는 Open Text Corporation 또는 그 계열사의 상표입니다. Arcserve는 Arcserve, LLC의 상표입니다. Neverfail은 Neverfail LLC의 상표입니다.
+DRBD 및 LINBIT는 LINBIT의 상표입니다. Microsoft 및 Windows Server는 Microsoft Corporation의 상표입니다. SIOS DataKeeper 및 SIOS LifeKeeper는 SIOS Technology Corp.의 상표입니다. OpenText, Carbonite 및 Double-Take는 Open Text Corporation 또는 그 계열사의 상표입니다. Arcserve는 Arcserve, LLC의 상표입니다. Neverfail은 Neverfail LLC의 상표입니다.
 
 
 {{%  insert-safekit-hub-ko  %}}

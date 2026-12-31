@@ -257,7 +257,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 
 - [Byte-Level File Replication vs. Block-Level Disk Replication for HA](https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/)
   Topics: Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication
-  Compared with: DRBD, Windows Server Storage Replica, SIOS DataKeeper, SIOS LifeKeeper, NEC EXPRESSCLUSTER X, Veritas InfoScale Volume Replicator, Windows Server Failover Clustering, Pacemaker, OpenText Availability, Arcserve Replication and High Availability, Neverfail Continuous
+  Compared with: DRBD, Windows Server Storage Replica, SIOS DataKeeper, SIOS LifeKeeper, NEC EXPRESSCLUSTER X, Veritas InfoScale Volume Replicator, Windows Server Failover Clustering, Pacemaker, OpenText Availability, Double-Take Availability, Arcserve Replication and High Availability, Neverfail Continuous
 
 - [Software Clustering vs. Hardware Clustering for High Availability](https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/)
   Topics: What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons
