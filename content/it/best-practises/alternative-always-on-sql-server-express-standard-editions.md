@@ -65,7 +65,7 @@ SafeKit non richiede un controller di dominio né Active Directory. I gruppi di 
 
 ### Nessun witness di quorum {#without-3-nodes-for-quorum}
 
-Il cluster Windows Server Failover Clustering utilizzato da Always On richiede un witness di quorum oltre ai due nodi: un disco, una condivisione file o un cloud witness. In un cluster di gruppo di lavoro sono disponibili solo i witness disco e cloud. SafeKit richiede solo i 2 nodi. In caso di isolamento di rete, SafeKit utilizza uno split-brain checker che invia un ping a un router che funge da testimone. È inoltre facile configurare più heartbeat.
+Il cluster Windows Server Failover Clustering utilizzato da Always On richiede un witness di quorum oltre ai due nodi: un disco, una condivisione file o un cloud witness. In un cluster di gruppo di lavoro, un witness di condivisione file richiede Windows Server 2019 o versioni successive e un account locale sulla condivisione. SafeKit richiede solo i 2 nodi. In caso di isolamento di rete, SafeKit utilizza uno split-brain checker che invia un ping a un router che funge da testimone. È inoltre facile configurare più heartbeat.
 
 ### Altre soluzioni di ridondanza e alta disponibilità {#other-redundancy-and-high-availability-solutions}
 

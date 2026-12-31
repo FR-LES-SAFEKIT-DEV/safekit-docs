@@ -65,7 +65,7 @@ O SafeKit não precisa de um controlador de domínio nem do Active Directory. Os
 
 ### Sem testemunha de quórum {#without-3-nodes-for-quorum}
 
-O cluster Windows Server Failover Clustering usado pelo Always On precisa de uma testemunha de quórum além dos dois nós: um disco, um compartilhamento de arquivos ou uma testemunha de nuvem. Em um cluster de grupo de trabalho, somente as testemunhas de disco e de nuvem estão disponíveis. O SafeKit precisa apenas dos 2 nós. Em caso de isolamento de rede, o SafeKit usa um split-brain checker que faz ping em um roteador que atua como testemunha. Também é fácil configurar vários heartbeats.
+O cluster Windows Server Failover Clustering usado pelo Always On precisa de uma testemunha de quórum além dos dois nós: um disco, um compartilhamento de arquivos ou uma testemunha de nuvem. Em um cluster de grupo de trabalho, uma testemunha de compartilhamento de arquivos exige o Windows Server 2019 ou posterior e uma conta local no compartilhamento. O SafeKit precisa apenas dos 2 nós. Em caso de isolamento de rede, o SafeKit usa um split-brain checker que faz ping em um roteador que atua como testemunha. Também é fácil configurar vários heartbeats.
 
 ### Outras soluções de redundância e alta disponibilidade {#other-redundancy-and-high-availability-solutions}
 

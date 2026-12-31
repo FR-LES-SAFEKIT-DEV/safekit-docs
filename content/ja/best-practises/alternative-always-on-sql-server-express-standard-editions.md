@@ -65,7 +65,7 @@ SafeKit はドメインコントローラーも Active Directory も必要とし
 
 ### クォーラム監視は不要 {#without-3-nodes-for-quorum}
 
-Always On が使用する Windows Server Failover Clustering クラスターでは、2 つのノードに加えてクォーラム監視が必要です。ディスク、ファイル共有、またはクラウド監視です。ワークグループクラスターでは、ディスク監視とクラウド監視のみ使用できます。SafeKit に必要なのは 2 つのノードだけです。ネットワークが分離された場合、SafeKit はスプリットブレインチェッカーを使用し、監視役のルーターに ping を送信します。複数のハートビートも簡単に構成できます。
+Always On が使用する Windows Server Failover Clustering クラスターでは、2 つのノードに加えてクォーラム監視が必要です。ディスク、ファイル共有、またはクラウド監視です。ワークグループクラスターでファイル共有監視を使用するには、Windows Server 2019 以降と、共有上のローカルアカウントが必要です。SafeKit に必要なのは 2 つのノードだけです。ネットワークが分離された場合、SafeKit はスプリットブレインチェッカーを使用し、監視役のルーターに ping を送信します。複数のハートビートも簡単に構成できます。
 
 ### その他の冗長化および高可用性ソリューション {#other-redundancy-and-high-availability-solutions}
 

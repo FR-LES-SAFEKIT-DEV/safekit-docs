@@ -65,7 +65,7 @@ SafeKit은 도메인 컨트롤러나 Active Directory가 필요하지 않습니�
 
 ### 쿼럼 감시가 필요 없음 {#without-3-nodes-for-quorum}
 
-Always On이 사용하는 Windows Server Failover Clustering 클러스터에는 두 노드 외에 쿼럼 감시가 필요합니다. 디스크, 파일 공유 또는 클라우드 감시입니다. 작업 그룹 클러스터에서는 디스크 감시와 클라우드 감시만 사용할 수 있습니다. SafeKit에는 2개의 노드만 있으면 됩니다. 네트워크가 격리되면 SafeKit은 감시 역할을 하는 라우터에 ping을 보내는 스플릿 브레인 검사기를 사용합니다. 여러 하트비트도 쉽게 구성할 수 있습니다.
+Always On이 사용하는 Windows Server Failover Clustering 클러스터에는 두 노드 외에 쿼럼 감시가 필요합니다. 디스크, 파일 공유 또는 클라우드 감시입니다. 작업 그룹 클러스터에서 파일 공유 감시를 사용하려면 Windows Server 2019 이상과 공유의 로컬 계정이 필요합니다. SafeKit에는 2개의 노드만 있으면 됩니다. 네트워크가 격리되면 SafeKit은 감시 역할을 하는 라우터에 ping을 보내는 스플릿 브레인 검사기를 사용합니다. 여러 하트비트도 쉽게 구성할 수 있습니다.
 
 ### 기타 이중화 및 고가용성 솔루션 {#other-redundancy-and-high-availability-solutions}
 

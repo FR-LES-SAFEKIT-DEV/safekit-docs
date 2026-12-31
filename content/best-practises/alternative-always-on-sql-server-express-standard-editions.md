@@ -64,7 +64,7 @@ SafeKit does not need a domain controller or Active Directory. Always On availab
 
 ### No quorum witness {#without-3-nodes-for-quorum}
 
-The Windows Server Failover Clustering cluster used by Always On needs a quorum witness in addition to the two nodes: a disk, a file share or a cloud witness. In a workgroup cluster, only disk and cloud witnesses are available. SafeKit needs only the 2 nodes. In case of network isolation, SafeKit uses a split-brain checker that pings a router acting as a witness. Multiple heartbeats are also easy to configure.
+The Windows Server Failover Clustering cluster used by Always On needs a quorum witness in addition to the two nodes: a disk, a file share or a cloud witness. In a workgroup cluster, a file share witness requires Windows Server 2019 or later and a local account on the share. SafeKit needs only the 2 nodes. In case of network isolation, SafeKit uses a split-brain checker that pings a router acting as a witness. Multiple heartbeats are also easy to configure.
 
 ### Other redundancy and high availability solutions {#other-redundancy-and-high-availability-solutions}
 

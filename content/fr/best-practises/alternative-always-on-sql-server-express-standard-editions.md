@@ -65,7 +65,7 @@ SafeKit n’a besoin ni d’un contrôleur de domaine ni d’Active Directory. L
 
 ### Pas de témoin de quorum {#without-3-nodes-for-quorum}
 
-Le cluster Windows Server Failover Clustering utilisé par Always On a besoin d’un témoin de quorum en plus des deux nœuds : un disque, un partage de fichiers ou un témoin cloud. Dans un cluster de groupe de travail, seuls les témoins disque et cloud sont disponibles. SafeKit n’a besoin que des 2 nœuds. En cas d’isolement réseau, SafeKit utilise un split-brain checker qui envoie un ping à un routeur jouant le rôle de témoin. Plusieurs heartbeats sont également faciles à configurer.
+Le cluster Windows Server Failover Clustering utilisé par Always On a besoin d’un témoin de quorum en plus des deux nœuds : un disque, un partage de fichiers ou un témoin cloud. Dans un cluster de groupe de travail, un témoin de partage de fichiers nécessite Windows Server 2019 ou ultérieur et un compte local sur le partage. SafeKit n’a besoin que des 2 nœuds. En cas d’isolement réseau, SafeKit utilise un split-brain checker qui envoie un ping à un routeur jouant le rôle de témoin. Plusieurs heartbeats sont également faciles à configurer.
 
 ### Autres solutions de redondance et de haute disponibilité {#other-redundancy-and-high-availability-solutions}
 

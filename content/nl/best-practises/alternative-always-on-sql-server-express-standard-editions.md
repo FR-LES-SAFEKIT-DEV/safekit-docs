@@ -65,7 +65,7 @@ SafeKit heeft geen domeincontroller of Active Directory nodig. Always On-beschik
 
 ### Geen quorumwitness {#without-3-nodes-for-quorum}
 
-Het Windows Server Failover Clustering-cluster dat Always On gebruikt, heeft naast de twee knooppunten een quorumwitness nodig: een schijf, een bestandsshare of een cloudwitness. In een werkgroepcluster zijn alleen schijf- en cloudwitnesses beschikbaar. SafeKit heeft alleen de 2 knooppunten nodig. Bij netwerkisolatie gebruikt SafeKit een split-brain checker die een router pingt die als getuige fungeert. Meerdere heartbeats zijn ook eenvoudig te configureren.
+Het Windows Server Failover Clustering-cluster dat Always On gebruikt, heeft naast de twee knooppunten een quorumwitness nodig: een schijf, een bestandsshare of een cloudwitness. In een werkgroepcluster vereist een bestandssharewitness Windows Server 2019 of hoger en een lokaal account op de share. SafeKit heeft alleen de 2 knooppunten nodig. Bij netwerkisolatie gebruikt SafeKit een split-brain checker die een router pingt die als getuige fungeert. Meerdere heartbeats zijn ook eenvoudig te configureren.
 
 ### Andere oplossingen voor redundantie en hoge beschikbaarheid {#other-redundancy-and-high-availability-solutions}
 

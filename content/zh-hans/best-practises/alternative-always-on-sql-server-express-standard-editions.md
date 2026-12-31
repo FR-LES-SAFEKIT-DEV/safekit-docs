@@ -65,7 +65,7 @@ SafeKit 不需要域控制器或 Active Directory。Always On 可用性组通常
 
 ### 无需仲裁见证 {#without-3-nodes-for-quorum}
 
-Always On 使用的 Windows Server Failover Clustering 群集除了两个节点之外，还需要一个仲裁见证：磁盘、文件共享或云见证。在工作组群集中，只能使用磁盘见证和云见证。SafeKit 只需要 2 个节点。发生网络隔离时，SafeKit 使用裂脑检查器 ping 一台充当见证的路由器。多个心跳也很容易配置。
+Always On 使用的 Windows Server Failover Clustering 群集除了两个节点之外，还需要一个仲裁见证：磁盘、文件共享或云见证。在工作组群集中，文件共享见证需要 Windows Server 2019 或更高版本，并在共享上使用本地帐户。SafeKit 只需要 2 个节点。发生网络隔离时，SafeKit 使用裂脑检查器 ping 一台充当见证的路由器。多个心跳也很容易配置。
 
 ### 其他冗余和高可用性解决方案 {#other-redundancy-and-high-availability-solutions}
 

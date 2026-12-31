@@ -65,7 +65,7 @@ SafeKit benötigt weder einen Domänencontroller noch Active Directory. Always O
 
 ### Kein Quorumzeuge {#without-3-nodes-for-quorum}
 
-Der von Always On verwendete Windows Server Failover Clustering-Cluster benötigt zusätzlich zu den beiden Knoten einen Quorumzeugen: einen Datenträger, eine Dateifreigabe oder einen Cloudzeugen. In einem Arbeitsgruppencluster stehen nur Datenträger- und Cloudzeugen zur Verfügung. SafeKit benötigt nur die 2 Knoten. Bei einer Netzwerkisolierung verwendet SafeKit einen Split-Brain-Checker, der einen Router als Zeugen anpingt. Mehrere Heartbeats lassen sich ebenfalls einfach konfigurieren.
+Der von Always On verwendete Windows Server Failover Clustering-Cluster benötigt zusätzlich zu den beiden Knoten einen Quorumzeugen: einen Datenträger, eine Dateifreigabe oder einen Cloudzeugen. In einem Arbeitsgruppencluster erfordert ein Dateifreigabezeuge Windows Server 2019 oder höher und ein lokales Konto auf der Freigabe. SafeKit benötigt nur die 2 Knoten. Bei einer Netzwerkisolierung verwendet SafeKit einen Split-Brain-Checker, der einen Router als Zeugen anpingt. Mehrere Heartbeats lassen sich ebenfalls einfach konfigurieren.
 
 ### Weitere Redundanz- und Hochverfügbarkeitslösungen {#other-redundancy-and-high-availability-solutions}
 
