@@ -36,7 +36,7 @@ Obtenha ajuda para o SafeKit por meio de um assistente de IA ou do servidor MCP 
 ## 🤖 Use o SafeKit com um assistente de IA {#ai-support}
 
   1. Abra um assistente de IA, como Claude, ChatGPT ou GitHub Copilot.
-  2. Cole o conteúdo de [llms.txt](</llms.txt>) no chat.
+  2. Cole o conteúdo de [llms.txt](</llms.txt>) no chat. Se copiar e colar não funcionar bem, salve o arquivo no seu PC e depois envie-o para o chatbot.
   3. Para verificar se o assistente consegue usar a base de conhecimento do SafeKit, pergunte: `What is the default value of maxloop in SafeKit?`
   4. A resposta deve ser `3`.
   5. Você também pode perguntar sobre:

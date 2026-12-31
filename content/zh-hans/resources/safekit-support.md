@@ -36,7 +36,7 @@ translation_fm: "translate_md 2026-12-28.4 | glossary 2026-12-28.1 | 2026-12-28"
 ## 🤖 使用 AI 助手操作 SafeKit {#ai-support}
 
   1. 打开 Claude、ChatGPT、GitHub Copilot 等 AI 助手。
-  2. 将 [llms.txt](</llms.txt>) 的内容粘贴到聊天中。
+  2. 将 [llms.txt](</llms.txt>) 的内容粘贴到聊天中。如果复制粘贴效果不佳，请将文件保存到电脑，然后上传到聊天机器人。
   3. 要确认助手可以使用 SafeKit 知识库，请提问：`What is the default value of maxloop in SafeKit?`
   4. 答案应为 `3`。
   5. 你还可以询问：

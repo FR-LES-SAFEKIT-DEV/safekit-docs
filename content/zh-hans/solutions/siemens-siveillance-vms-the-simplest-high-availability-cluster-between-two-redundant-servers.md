@@ -28,6 +28,8 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 使用 SafeKit 实现 Siemens Siveillance VMS 高可用性：SiveillanceVMS.safe 模块在两台服务器上提供实时复制和故障转移。
 
+Siemens Siveillance VMS 是 Milestone XProtect 的 OEM 版本：SafeKit 解决方案和 Milestone 安装指南同样适用。
+
 请参阅以下解决方案和配置详情。
 
 </div>
@@ -38,7 +40,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 ## SafeKit 快速安装指南，适用于 Siemens Siveillance VMS 和 SQL（SiveillanceVMS.safe mirror 模块） {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**下载 SiveillanceVMS.safe 模块，然后转到 💡 [Milestone 安装，](</zh-hans/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)在说明中将 milestone.safe 替换为 SiveillanceVMS.safe**。
+**下载 SiveillanceVMS.safe 模块，然后转到 [Milestone 安装，](</zh-hans/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)在说明中将 milestone.safe 替换为 SiveillanceVMS.safe**。
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 模块 ></a> 
 

@@ -36,7 +36,7 @@ AIアシスタントまたはSafeKit MCPサーバーからSafeKitのサポート
 ## 🤖 AIアシスタントでSafeKitを使用する {#ai-support}
 
   1. Claude、ChatGPT、GitHub CopilotなどのAIアシスタントを開きます。
-  2. [llms.txt](</llms.txt>)の内容をチャットに貼り付けます。
+  2. [llms.txt](</llms.txt>)の内容をチャットに貼り付けます。コピー＆ペーストがうまくいかない場合は、ファイルを PC に保存してからチャットボットにアップロードしてください。
   3. AIアシスタントがSafeKitのナレッジベースを利用できるか確認するため、`What is the default value of maxloop in SafeKit?`と質問します。
   4. 回答は`3`です。
   5. 次のような質問もできます。

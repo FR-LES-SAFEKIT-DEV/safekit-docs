@@ -95,9 +95,9 @@ Also: a recognized solution on the physical security market
   Topics: How does SafeKit implement a high availability cluster for Bosch BIS without a SAN?
 - [SafeKit High Availability for Bosch BVMS: SANless Video Management Redundancy](https://safekit.eviden.com/solutions/bosch-bvms-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
   Topics: How does SafeKit implement a high availability cluster for Bosch BVMS without a SAN?
-- [SafeKit High Availability for Hanwha Vision: SANless Building Management Redundancy](https://safekit.eviden.com/solutions/hanwha-vision-cluster-without-shared-storage-on-a-san/)
+- [SafeKit High Availability for Hanwha Vision: SANless Video Management Redundancy](https://safekit.eviden.com/solutions/hanwha-vision-cluster-without-shared-storage-on-a-san/)
   Topics: How does SafeKit implement a high availability cluster for Hanwha Vision without a SAN?
-- [SafeKit High Availability for Hanwha Wisenet: SANless BMS Redundancy](https://safekit.eviden.com/solutions/hanwha-wisenet-wave-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
+- [SafeKit High Availability for Hanwha Wisenet: SANless VMS Redundancy](https://safekit.eviden.com/solutions/hanwha-wisenet-wave-the-simplest-high-availability-cluster-between-two-redundant-servers-without-shared-disk/)
   Topics: How does SafeKit implement a high availability cluster for Hanwha Wisenet without a SAN?
 
 ### Physical Security / VMS clusters at the application level

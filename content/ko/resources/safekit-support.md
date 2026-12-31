@@ -36,7 +36,7 @@ AI 어시스턴트 또는 SafeKit MCP 서버를 통해 SafeKit 도움을 받는 
 ## 🤖 AI 어시스턴트로 SafeKit 사용하기 {#ai-support}
 
   1. Claude, ChatGPT, GitHub Copilot 등의 AI 어시스턴트를 엽니다.
-  2. [llms.txt](</llms.txt>)의 내용을 채팅에 붙여넣습니다.
+  2. [llms.txt](</llms.txt>)의 내용을 채팅에 붙여넣습니다. 복사하여 붙여넣기가 제대로 되지 않으면 파일을 PC에 저장한 다음 챗봇에 업로드하세요.
   3. 어시스턴트가 SafeKit 지식 베이스를 사용할 수 있는지 확인하려면 `What is the default value of maxloop in SafeKit?`라고 질문합니다.
   4. 답은 `3`입니다.
   5. 다음과 같은 내용도 질문할 수 있습니다.

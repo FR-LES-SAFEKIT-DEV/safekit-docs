@@ -28,6 +28,8 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 Alta disponibilità Siemens Siveillance VMS con SafeKit: il modulo SiveillanceVMS.safe offre replica in tempo reale e failover su due server.
 
+Siemens Siveillance VMS è una versione OEM di Milestone XProtect: la soluzione SafeKit e la guida di installazione di Milestone si applicano anche a questo prodotto.
+
 Esplora la soluzione e i dettagli di configurazione qui sotto.
 
 </div>
@@ -38,7 +40,7 @@ Esplora la soluzione e i dettagli di configurazione qui sotto.
 
 ## Guida rapida all’installazione SafeKit con Siemens Siveillance VMS e SQL (modulo mirror SiveillanceVMS.safe) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**Scarica il modulo SiveillanceVMS.safe e vai all’installazione 💡 [Milestone](</it/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) sostituendo milestone.safe con SiveillanceVMS.safe nelle istruzioni.**
+**Scarica il modulo SiveillanceVMS.safe e vai all’installazione [Milestone](</it/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) sostituendo milestone.safe con SiveillanceVMS.safe nelle istruzioni.**
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Modulo Siemens Siveillance VMS ></a> 
 

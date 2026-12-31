@@ -28,6 +28,8 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 التوفر العالي لـ Siemens Siveillance VMS مع SafeKit: توفر وحدة SiveillanceVMS.safe النسخ في الوقت الفعلي وتجاوز الفشل على خادمين.
 
+يُعد Siemens Siveillance VMS نسخة OEM من Milestone XProtect: لذا ينطبق عليه حل SafeKit ودليل تثبيت Milestone.
+
 استكشف الحل وتفاصيل الإعداد أدناه.
 
 </div>
@@ -38,7 +40,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 
 ## دليل التثبيت السريع SafeKit مع Siemens Siveillance VMS SQL (وحدة SiveillanceVMS.safe mirror) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**قم بتنزيل وحدة SiveillanceVMS.safe وانتقل إلى تثبيت 💡 [Milestone](</ar/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) مع استبدال milestone.safe بـ SiveillanceVMS.safe في التعليمات.**
+**قم بتنزيل وحدة SiveillanceVMS.safe وانتقل إلى تثبيت [Milestone](</ar/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) مع استبدال milestone.safe بـ SiveillanceVMS.safe في التعليمات.**
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">وحدة Siemens Siveillance VMS ></a> 
 
