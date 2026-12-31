@@ -60,6 +60,18 @@ SafeKit N-1 冗長クラスターを構成するには、N+1 台のサーバー�
 
 
 
+### N-1 冗長化が仮想マシンとコンテナーに特に適しているのはなぜですか？ {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+N-1 冗長化は、Hyper-V や KVM の仮想マシン、または Docker や Podman のコンテナーで動作するアプリケーションに特に適しています。フェイルオーバー後は、異なるプライマリーサーバーのアプリケーションが同じバックアップサーバーで動作します。 各アプリケーションは独自の仮想マシンまたはコンテナー内で分離されているため、互いに干渉しません。ポート、ファイル、ライブラリ、バージョン、システム設定の競合は発生しません。
+
+これらの環境向けの SafeKit ソリューション：
+
+  * [Hyper-V の高可用性](</ja/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM の高可用性](</ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker の高可用性](</ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman の高可用性](</ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-ja  %}}
 
 {{%  insert-safekit-4-buttons-ja  %}}

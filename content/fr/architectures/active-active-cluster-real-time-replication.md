@@ -57,9 +57,21 @@ Remarques :
   * Chaque module mirror possède sa propre adresse IP virtuelle, ses propres répertoires de fichiers répliqués et ses propres scripts de récupération.
 
 
+### Pourquoi un cluster actif-actif convient-il particulièrement aux machines virtuelles et aux conteneurs ? {#why-active-active-suits-virtual-machines-and-containers}
+
+Un cluster actif-actif est particulièrement adapté aux applications qui tournent dans des machines virtuelles Hyper-V ou KVM, ou dans des conteneurs Docker ou Podman. Après un basculement, toutes les applications tournent sur le même serveur. Isolée dans sa propre machine virtuelle ou son propre conteneur, chaque application ne peut pas gêner les autres : aucun conflit de ports, de fichiers, de bibliothèques, de versions ou de paramètres système.
+
+Solutions SafeKit pour ces environnements :
+
+  * [Haute disponibilité Hyper-V](</fr/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Haute disponibilité KVM](</fr/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Haute disponibilité Docker](</fr/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Haute disponibilité Podman](</fr/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Exemple de cluster actif-actif {#example-of-an-active-active-cluster}
 
-La solution 💡 [Hyper-V](</fr/solutions/hyper-v-replication-automatic-failover-load-balancing/>) ou 💡 [KVM](</fr/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) est un exemple de cluster actif-actif. Cette solution fournit la réplication, le basculement automatique et l’équilibrage de charge des machines virtuelles. Dans ce cluster, N modules mirror répliquent N machines virtuelles entre deux serveurs physiques.
+La solution [Hyper-V](</fr/solutions/hyper-v-replication-automatic-failover-load-balancing/>) ou [KVM](</fr/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) est un exemple de cluster actif-actif. Cette solution fournit la réplication, le basculement automatique et l’équilibrage de charge des machines virtuelles. Dans ce cluster, N modules mirror répliquent N machines virtuelles entre deux serveurs physiques.
 
 Dans cette configuration, chaque module mirror réplique une machine virtuelle complète et la redémarre en cas de défaillance.
 

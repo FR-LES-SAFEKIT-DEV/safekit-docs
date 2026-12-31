@@ -57,9 +57,21 @@ SafeKit でアクティブ/アクティブクラスターを構成するには�
   * 各 mirror モジュールは、独自の仮想 IP アドレス、独自のレプリケートされたファイルディレクトリ、および独自のリカバリスクリプトを備えています。
 
 
+### アクティブ/アクティブクラスターが仮想マシンとコンテナーに特に適しているのはなぜですか？ {#why-active-active-suits-virtual-machines-and-containers}
+
+アクティブ/アクティブクラスターは、Hyper-V や KVM の仮想マシン、または Docker や Podman のコンテナーで動作するアプリケーションに特に適しています。フェイルオーバー後は、すべてのアプリケーションが同じサーバーで動作します。 各アプリケーションは独自の仮想マシンまたはコンテナー内で分離されているため、互いに干渉しません。ポート、ファイル、ライブラリ、バージョン、システム設定の競合は発生しません。
+
+これらの環境向けの SafeKit ソリューション：
+
+  * [Hyper-V の高可用性](</ja/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM の高可用性](</ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker の高可用性](</ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman の高可用性](</ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### アクティブ/アクティブクラスターの例 {#example-of-an-active-active-cluster}
 
-💡 [Hyper-V](</ja/solutions/hyper-v-replication-automatic-failover-load-balancing/>)または 💡 [KVM](</ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)ソリューションは、アクティブ/アクティブクラスターの例です。このソリューションは、仮想マシンのレプリケーション、自動フェイルオーバー、および負荷分散を提供します。このクラスターでは、N 個の mirror モジュールが 2 つの物理サーバー間で N 個の仮想マシンをレプリケートします。
+[Hyper-V](</ja/solutions/hyper-v-replication-automatic-failover-load-balancing/>)または [KVM](</ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)ソリューションは、アクティブ/アクティブクラスターの例です。このソリューションは、仮想マシンのレプリケーション、自動フェイルオーバー、および負荷分散を提供します。このクラスターでは、N 個の mirror モジュールが 2 つの物理サーバー間で N 個の仮想マシンをレプリケートします。
 
 この構成では、各 mirror モジュールが完全な仮想マシンを複製し、障害が発生した場合はそれを再起動します。
 

@@ -60,6 +60,18 @@ SafeKit 提供了一个简单的 N-1 冗余集群：N 个应用程序运行在 N
 
 
 
+### 为什么 N-1 冗余特别适合虚拟机和容器？ {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+N-1 冗余特别适合运行在 Hyper-V 或 KVM 虚拟机中，或运行在 Docker 或 Podman 容器中的应用程序。故障转移后，来自不同主服务器的应用程序在同一台备份服务器上运行。 由于每个应用程序都隔离在自己的虚拟机或容器中，它们不会相互干扰：不会出现端口、文件、库、版本或系统设置方面的冲突。
+
+适用于这些环境的 SafeKit 解决方案：
+
+  * [Hyper-V 高可用性](</zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM 高可用性](</zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker 高可用性](</zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman 高可用性](</zh-hans/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-zh-hans  %}}
 
 {{%  insert-safekit-4-buttons-zh-hans  %}}

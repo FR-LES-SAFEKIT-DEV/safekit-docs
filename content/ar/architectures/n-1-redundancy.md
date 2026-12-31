@@ -60,6 +60,18 @@ schemaType: "TechArticle"
 
 
 
+### لماذا يُعد التكرار N-1 مناسبًا بشكل خاص للأجهزة الظاهرية والحاويات؟ {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+يُعد التكرار N-1 مناسبًا بشكل خاص للتطبيقات التي تعمل في أجهزة ظاهرية Hyper-V أو KVM، أو في حاويات Docker أو Podman. بعد تجاوز الفشل، تعمل تطبيقات من خوادم أساسية مختلفة على الخادم الاحتياطي نفسه. ولأن كل تطبيق معزول في جهازه الظاهري أو حاويته الخاصة، فلا يمكن أن يتداخل مع التطبيقات الأخرى: لا تعارض في المنافذ أو الملفات أو المكتبات أو الإصدارات أو إعدادات النظام.
+
+حلول SafeKit لهذه البيئات:
+
+  * [التوافر العالي لـ Hyper-V](</ar/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [التوافر العالي لـ KVM](</ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [التوافر العالي لـ Docker](</ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [التوافر العالي لـ Podman](</ar/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-ar  %}}
 
 {{%  insert-safekit-4-buttons-ar  %}}

@@ -57,9 +57,21 @@ Note:
   * Ogni modulo mirror ha il proprio indirizzo IP virtuale, le proprie directory di file replicate e i propri script di ripristino.
 
 
+### Perché un cluster attivo-attivo è particolarmente adatto a macchine virtuali e container? {#why-active-active-suits-virtual-machines-and-containers}
+
+Un cluster attivo-attivo è particolarmente adatto alle applicazioni eseguite in macchine virtuali Hyper-V o KVM, o in container Docker o Podman. Dopo un failover, tutte le applicazioni vengono eseguite sullo stesso server. Isolata nella propria macchina virtuale o nel proprio container, ogni applicazione non può interferire con le altre: nessun conflitto di porte, file, librerie, versioni o impostazioni di sistema.
+
+Soluzioni SafeKit per questi ambienti:
+
+  * [Alta disponibilità Hyper-V](</it/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilità KVM](</it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilità Docker](</it/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Alta disponibilità Podman](</it/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Esempio di cluster attivo-attivo {#example-of-an-active-active-cluster}
 
-La soluzione 💡 [Hyper-V](</it/solutions/hyper-v-replication-automatic-failover-load-balancing/>) o 💡 [KVM](</it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) è un esempio di cluster attivo-attivo. Questa soluzione fornisce la replica, il failover automatico e il bilanciamento del carico delle macchine virtuali. In questo cluster, N moduli mirror replicano N macchine virtuali tra due server fisici.
+La soluzione [Hyper-V](</it/solutions/hyper-v-replication-automatic-failover-load-balancing/>) o [KVM](</it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) è un esempio di cluster attivo-attivo. Questa soluzione fornisce la replica, il failover automatico e il bilanciamento del carico delle macchine virtuali. In questo cluster, N moduli mirror replicano N macchine virtuali tra due server fisici.
 
 In questa configurazione, ogni modulo mirror replica una macchina virtuale completa e la riavvia in caso di errore.
 

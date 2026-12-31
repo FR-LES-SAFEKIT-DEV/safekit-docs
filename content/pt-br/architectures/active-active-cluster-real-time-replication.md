@@ -57,9 +57,21 @@ Observações:
   * Cada módulo mirror tem seu próprio endereço IP virtual, seus próprios diretórios de arquivos replicados e seus próprios scripts de recuperação.
 
 
+### Por que um cluster ativo-ativo é especialmente adequado para máquinas virtuais e contêineres? {#why-active-active-suits-virtual-machines-and-containers}
+
+Um cluster ativo-ativo é especialmente adequado para aplicações executadas em máquinas virtuais Hyper-V ou KVM, ou em contêineres Docker ou Podman. Após um failover, todas as aplicações são executadas no mesmo servidor. Isolada em sua própria máquina virtual ou em seu próprio contêiner, cada aplicação não pode interferir nas outras: nenhum conflito de portas, arquivos, bibliotecas, versões ou configurações do sistema.
+
+Soluções SafeKit para esses ambientes:
+
+  * [Alta disponibilidade do Hyper-V](</pt-br/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilidade do KVM](</pt-br/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilidade do Docker](</pt-br/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Alta disponibilidade do Podman](</pt-br/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Exemplo de um cluster ativo-ativo {#example-of-an-active-active-cluster}
 
-A solução 💡 [Hyper-V](</pt-br/solutions/hyper-v-replication-automatic-failover-load-balancing/>) ou 💡 [KVM](</pt-br/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) é um exemplo de um cluster ativo-ativo. Essa solução fornece replicação, failover automático e balanceamento de carga de máquinas virtuais. Neste cluster, N módulos mirror replicam N máquinas virtuais entre dois servidores físicos.
+A solução [Hyper-V](</pt-br/solutions/hyper-v-replication-automatic-failover-load-balancing/>) ou [KVM](</pt-br/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) é um exemplo de um cluster ativo-ativo. Essa solução fornece replicação, failover automático e balanceamento de carga de máquinas virtuais. Neste cluster, N módulos mirror replicam N máquinas virtuais entre dois servidores físicos.
 
 Nesta configuração, cada módulo mirror replica uma máquina virtual completa e a reinicia caso ocorra uma falha.
 

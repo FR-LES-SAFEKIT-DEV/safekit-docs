@@ -60,6 +60,18 @@ Note:
 
 
 
+### Perché la ridondanza N-1 è particolarmente adatta a macchine virtuali e container? {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+La ridondanza N-1 è particolarmente adatta alle applicazioni eseguite in macchine virtuali Hyper-V o KVM, o in container Docker o Podman. Dopo un failover, applicazioni provenienti da server primari diversi vengono eseguite sullo stesso server di backup. Isolata nella propria macchina virtuale o nel proprio container, ogni applicazione non può interferire con le altre: nessun conflitto di porte, file, librerie, versioni o impostazioni di sistema.
+
+Soluzioni SafeKit per questi ambienti:
+
+  * [Alta disponibilità Hyper-V](</it/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilità KVM](</it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilità Docker](</it/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Alta disponibilità Podman](</it/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-it  %}}
 
 {{%  insert-safekit-4-buttons-it  %}}

@@ -59,6 +59,18 @@ Notes:
 
 
 
+### Why Is N-1 Redundancy Well Suited to Virtual Machines and Containers? {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+N-1 redundancy is particularly well suited to applications running in Hyper-V or KVM virtual machines, or in Docker or Podman containers. After a failover, applications from different primary servers run on the same backup server. Isolated in its own virtual machine or container, each application cannot interfere with the others: no conflict of ports, files, libraries, versions or system settings.
+
+SafeKit solutions for these environments:
+
+  * [Hyper-V high availability](</solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM high availability](</solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker high availability](</solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman high availability](</solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-en  %}}
 
 {{%  insert-safekit-4-buttons-en  %}}

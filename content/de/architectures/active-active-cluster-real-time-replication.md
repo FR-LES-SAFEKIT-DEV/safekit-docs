@@ -57,9 +57,21 @@ Anmerkungen:
   * Jedes Mirror-Modul verfügt über eine eigene virtuelle IP-Adresse, eigene replizierte Dateiverzeichnisse und eigene Wiederherstellungsskripte.
 
 
+### Warum eignet sich ein Aktiv-Aktiv-Cluster besonders für virtuelle Maschinen und Container? {#why-active-active-suits-virtual-machines-and-containers}
+
+Ein Aktiv-Aktiv-Cluster eignet sich besonders für Anwendungen, die in virtuellen Hyper-V- oder KVM-Maschinen oder in Docker- oder Podman-Containern laufen. Nach einem Failover laufen alle Anwendungen auf demselben Server. Da jede Anwendung in ihrer eigenen virtuellen Maschine oder ihrem eigenen Container isoliert ist, können sich die Anwendungen nicht gegenseitig stören: keine Konflikte bei Ports, Dateien, Bibliotheken, Versionen oder Systemeinstellungen.
+
+SafeKit-Lösungen für diese Umgebungen:
+
+  * [Hyper-V-Hochverfügbarkeit](</de/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM-Hochverfügbarkeit](</de/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker-Hochverfügbarkeit](</de/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman-Hochverfügbarkeit](</de/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Beispiel für einen Aktiv-Aktiv-Cluster {#example-of-an-active-active-cluster}
 
-Die 💡 [Hyper-V](</de/solutions/hyper-v-replication-automatic-failover-load-balancing/>) oder 💡 [KVM](</de/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)-Lösung ist ein Beispiel für einen Aktiv-Aktiv-Cluster. Diese Lösung bietet Replikation, automatisches Failover und Lastausgleich von virtuellen Maschinen. In diesem Cluster replizieren N Mirror-Module N virtuelle Maschinen zwischen zwei physischen Servern.
+Die [Hyper-V](</de/solutions/hyper-v-replication-automatic-failover-load-balancing/>) oder [KVM](</de/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)-Lösung ist ein Beispiel für einen Aktiv-Aktiv-Cluster. Diese Lösung bietet Replikation, automatisches Failover und Lastausgleich von virtuellen Maschinen. In diesem Cluster replizieren N Mirror-Module N virtuelle Maschinen zwischen zwei physischen Servern.
 
 In dieser Konfiguration repliziert jedes Mirror-Modul eine vollständige virtuelle Maschine und startet sie bei einem Fehler neu.
 

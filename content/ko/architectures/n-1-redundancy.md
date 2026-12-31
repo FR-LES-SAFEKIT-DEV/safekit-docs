@@ -60,6 +60,18 @@ SafeKit N-1 이중화 클러스터를 구성하려면 N개의 mirror 모듈을 N
 
 
 
+### N-1 이중화가 가상 머신과 컨테이너에 특히 적합한 이유는 무엇입니까? {#why-n-1-redundancy-suits-virtual-machines-and-containers}
+
+N-1 이중화는 Hyper-V 또는 KVM 가상 머신, 또는 Docker 또는 Podman 컨테이너에서 실행되는 애플리케이션에 특히 적합합니다. 장애 조치 후에는 서로 다른 기본 서버의 애플리케이션이 같은 백업 서버에서 실행됩니다. 각 애플리케이션은 자체 가상 머신 또는 컨테이너에 격리되어 있으므로 서로 간섭하지 않습니다. 포트, 파일, 라이브러리, 버전 또는 시스템 설정의 충돌이 없습니다.
+
+이러한 환경을 위한 SafeKit 솔루션:
+
+  * [Hyper-V 고가용성](</ko/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM 고가용성](</ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker 고가용성](</ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman 고가용성](</ko/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 {{%  insert-safekit-hub-ko  %}}
 
 {{%  insert-safekit-4-buttons-ko  %}}

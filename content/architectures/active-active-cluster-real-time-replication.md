@@ -55,9 +55,21 @@ Notes:
   * Each mirror module has its own virtual IP address, its own replicated file directories, and its own recovery scripts.
 
 
+### Why Is an Active-Active Cluster Well Suited to Virtual Machines and Containers? {#why-active-active-suits-virtual-machines-and-containers}
+
+An active-active cluster is particularly well suited to applications running in Hyper-V or KVM virtual machines, or in Docker or Podman containers. After a failover, all applications run on the same server. Isolated in its own virtual machine or container, each application cannot interfere with the others: no conflict of ports, files, libraries, versions or system settings.
+
+SafeKit solutions for these environments:
+
+  * [Hyper-V high availability](</solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM high availability](</solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker high availability](</solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman high availability](</solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Example of an Active-Active Cluster {#example-of-an-active-active-cluster}
 
-The 💡 [Hyper-V](</solutions/hyper-v-replication-automatic-failover-load-balancing/>) or 💡 [KVM](</solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) solution is an example of an active-active cluster. This solution provides replication, automatic failover, and load balancing of virtual machines. In this cluster, N mirror modules replicate N virtual machines between two physical servers.
+The [Hyper-V](</solutions/hyper-v-replication-automatic-failover-load-balancing/>) or [KVM](</solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) solution is an example of an active-active cluster. This solution provides replication, automatic failover, and load balancing of virtual machines. In this cluster, N mirror modules replicate N virtual machines between two physical servers.
 
 In this configuration, each mirror module replicates a full virtual machine and restarts it if a failure occurs.
 

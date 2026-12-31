@@ -57,9 +57,21 @@ Notas:
   * Cada módulo mirror tiene su propia dirección IP virtual, sus propios directorios de archivos replicados y sus propios scripts de recuperación.
 
 
+### ¿Por qué un clúster activo-activo es especialmente adecuado para máquinas virtuales y contenedores? {#why-active-active-suits-virtual-machines-and-containers}
+
+Un clúster activo-activo es especialmente adecuado para aplicaciones que se ejecutan en máquinas virtuales Hyper-V o KVM, o en contenedores Docker o Podman. Tras una conmutación por error, todas las aplicaciones se ejecutan en el mismo servidor. Aislada en su propia máquina virtual o en su propio contenedor, cada aplicación no puede interferir con las demás: sin conflictos de puertos, archivos, bibliotecas, versiones ni parámetros del sistema.
+
+Soluciones SafeKit para estos entornos:
+
+  * [Alta disponibilidad de Hyper-V](</es/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilidad de KVM](</es/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Alta disponibilidad de Docker](</es/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Alta disponibilidad de Podman](</es/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Ejemplo de un clúster activo-activo {#example-of-an-active-active-cluster}
 
-La solución 💡 [Hyper-V](</es/solutions/hyper-v-replication-automatic-failover-load-balancing/>) o 💡 [KVM](</es/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) es un ejemplo de clúster activo-activo. Esta solución proporciona replicación, conmutación por error automática y equilibrio de carga de máquinas virtuales. En este clúster, N módulos mirror replican N máquinas virtuales entre dos servidores físicos.
+La solución [Hyper-V](</es/solutions/hyper-v-replication-automatic-failover-load-balancing/>) o [KVM](</es/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) es un ejemplo de clúster activo-activo. Esta solución proporciona replicación, conmutación por error automática y equilibrio de carga de máquinas virtuales. En este clúster, N módulos mirror replican N máquinas virtuales entre dos servidores físicos.
 
 En esta configuración, cada módulo mirror replica una máquina virtual completa y la reinicia si se produce un error.
 

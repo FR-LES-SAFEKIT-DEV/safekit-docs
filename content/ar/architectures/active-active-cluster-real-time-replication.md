@@ -57,9 +57,21 @@ schemaType: "TechArticle"
   * لكل وحدة mirror عنوان IP ظاهري خاص بها، ودلائل ملفات مكررة خاصة بها، ونصوص استرداد خاصة بها.
 
 
+### لماذا تُعد المجموعة النشطة-النشطة مناسبة بشكل خاص للأجهزة الظاهرية والحاويات؟ {#why-active-active-suits-virtual-machines-and-containers}
+
+تُعد المجموعة النشطة-النشطة مناسبة بشكل خاص للتطبيقات التي تعمل في أجهزة ظاهرية Hyper-V أو KVM، أو في حاويات Docker أو Podman. بعد تجاوز الفشل، تعمل جميع التطبيقات على الخادم نفسه. ولأن كل تطبيق معزول في جهازه الظاهري أو حاويته الخاصة، فلا يمكن أن يتداخل مع التطبيقات الأخرى: لا تعارض في المنافذ أو الملفات أو المكتبات أو الإصدارات أو إعدادات النظام.
+
+حلول SafeKit لهذه البيئات:
+
+  * [التوافر العالي لـ Hyper-V](</ar/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [التوافر العالي لـ KVM](</ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [التوافر العالي لـ Docker](</ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [التوافر العالي لـ Podman](</ar/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### مثال على مجموعة نشطة-نشطة {#example-of-an-active-active-cluster}
 
-يُعد حل 💡 [Hyper-V](</ar/solutions/hyper-v-replication-automatic-failover-load-balancing/>) أو 💡 [KVM](</ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) مثالًا على مجموعة نشطة-نشطة. يوفر هذا الحل النسخ المتماثل، وتجاوز الفشل التلقائي، وموازنة تحميل الأجهزة الافتراضية. في هذه المجموعة، تقوم N من وحدات mirror بنسخ N أجهزة افتراضية بين خادمين ماديين.
+يُعد حل [Hyper-V](</ar/solutions/hyper-v-replication-automatic-failover-load-balancing/>) أو [KVM](</ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) مثالًا على مجموعة نشطة-نشطة. يوفر هذا الحل النسخ المتماثل، وتجاوز الفشل التلقائي، وموازنة تحميل الأجهزة الافتراضية. في هذه المجموعة، تقوم N من وحدات mirror بنسخ N أجهزة افتراضية بين خادمين ماديين.
 
 في هذا التكوين، تقوم كل وحدة mirror بنسخ جهاز افتراضي كامل وإعادة تشغيله في حالة حدوث عطل.
 

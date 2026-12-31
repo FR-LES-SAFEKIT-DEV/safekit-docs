@@ -57,9 +57,21 @@ schemaType: "TechArticle"
   * 每个 mirror 模块都有自己的虚拟 IP 地址、自己的复制文件目录和自己的恢复脚本。
 
 
+### 为什么双活集群特别适合虚拟机和容器？ {#why-active-active-suits-virtual-machines-and-containers}
+
+双活集群特别适合运行在 Hyper-V 或 KVM 虚拟机中，或运行在 Docker 或 Podman 容器中的应用程序。故障转移后，所有应用程序都在同一台服务器上运行。 由于每个应用程序都隔离在自己的虚拟机或容器中，它们不会相互干扰：不会出现端口、文件、库、版本或系统设置方面的冲突。
+
+适用于这些环境的 SafeKit 解决方案：
+
+  * [Hyper-V 高可用性](</zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM 高可用性](</zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker 高可用性](</zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman 高可用性](</zh-hans/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### 双活集群示例 {#example-of-an-active-active-cluster}
 
-💡 [Hyper-V](</zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/>)或 💡 [KVM](</zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)解决方案是双活集群的一个示例。此解决方案提供虚拟机的复制、自动故障转移和负载均衡。在此集群中，N 个 mirror 模块在两个物理服务器之间复制 N 个虚拟机。
+[Hyper-V](</zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/>)或 [KVM](</zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)解决方案是双活集群的一个示例。此解决方案提供虚拟机的复制、自动故障转移和负载均衡。在此集群中，N 个 mirror 模块在两个物理服务器之间复制 N 个虚拟机。
 
 在此配置中，每个 mirror 模块都会复制一台完整的虚拟机，并在发生故障时重新启动它。
 

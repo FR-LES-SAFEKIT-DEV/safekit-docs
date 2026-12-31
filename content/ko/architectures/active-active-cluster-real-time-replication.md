@@ -57,9 +57,21 @@ SafeKit으로 액티브-액티브 클러스터를 구성하려면 실시간 복�
   * 각 mirror 모듈은 고유한 가상 IP 주소, 고유한 복제 파일 디렉터리 및 고유한 복구 스크립트를 갖습니다.
 
 
+### 액티브-액티브 클러스터가 가상 머신과 컨테이너에 특히 적합한 이유는 무엇입니까? {#why-active-active-suits-virtual-machines-and-containers}
+
+액티브-액티브 클러스터는 Hyper-V 또는 KVM 가상 머신, 또는 Docker 또는 Podman 컨테이너에서 실행되는 애플리케이션에 특히 적합합니다. 장애 조치 후에는 모든 애플리케이션이 같은 서버에서 실행됩니다. 각 애플리케이션은 자체 가상 머신 또는 컨테이너에 격리되어 있으므로 서로 간섭하지 않습니다. 포트, 파일, 라이브러리, 버전 또는 시스템 설정의 충돌이 없습니다.
+
+이러한 환경을 위한 SafeKit 솔루션:
+
+  * [Hyper-V 고가용성](</ko/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [KVM 고가용성](</ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Docker 고가용성](</ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Podman 고가용성](</ko/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### 액티브-액티브 클러스터의 예시 {#example-of-an-active-active-cluster}
 
-💡 [Hyper-V](</ko/solutions/hyper-v-replication-automatic-failover-load-balancing/>) 또는 💡 [KVM](</ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) 솔루션은 액티브-액티브 클러스터의 예시입니다. 이 솔루션은 가상 머신의 복제, 자동 장애 조치 및 부하 분산을 제공합니다. 이 클러스터에서 N개의 mirror 모듈은 두 개의 물리적 서버 간에 N개의 가상 머신을 복제합니다.
+[Hyper-V](</ko/solutions/hyper-v-replication-automatic-failover-load-balancing/>) 또는 [KVM](</ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>) 솔루션은 액티브-액티브 클러스터의 예시입니다. 이 솔루션은 가상 머신의 복제, 자동 장애 조치 및 부하 분산을 제공합니다. 이 클러스터에서 N개의 mirror 모듈은 두 개의 물리적 서버 간에 N개의 가상 머신을 복제합니다.
 
 이 구성에서 각 mirror 모듈은 전체 가상 머신을 복제하고 장애가 발생하면 이를 다시 시작합니다.
 

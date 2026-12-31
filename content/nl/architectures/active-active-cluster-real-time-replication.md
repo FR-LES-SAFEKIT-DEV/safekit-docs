@@ -57,9 +57,21 @@ Opmerkingen:
   * Elke mirror-module heeft een eigen virtueel IP-adres, eigen gerepliceerde bestandsmappen en eigen herstelscripts.
 
 
+### Waarom is een actief-actief cluster bijzonder geschikt voor virtuele machines en containers? {#why-active-active-suits-virtual-machines-and-containers}
+
+Een actief-actief cluster is bijzonder geschikt voor applicaties die draaien in Hyper-V- of KVM-virtuele machines, of in Docker- of Podman-containers. Na een failover draaien alle applicaties op dezelfde server. Omdat elke applicatie geïsoleerd is in haar eigen virtuele machine of container, kunnen de applicaties elkaar niet hinderen: geen conflicten in poorten, bestanden, bibliotheken, versies of systeeminstellingen.
+
+SafeKit-oplossingen voor deze omgevingen:
+
+  * [Hoge beschikbaarheid voor Hyper-V](</nl/solutions/hyper-v-replication-automatic-failover-load-balancing/>)
+  * [Hoge beschikbaarheid voor KVM](</nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)
+  * [Hoge beschikbaarheid voor Docker](</nl/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/>)
+  * [Hoge beschikbaarheid voor Podman](</nl/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/>)
+
+
 ### Voorbeeld van een actief-actief cluster {#example-of-an-active-active-cluster}
 
-De 💡 [Hyper-V](</nl/solutions/hyper-v-replication-automatic-failover-load-balancing/>) of 💡 [KVM](</nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)-oplossing is een voorbeeld van een actief-actief cluster. Deze oplossing biedt replicatie, automatische failover en load balancing van virtuele machines. In dit cluster repliceren N mirror-modules N virtuele machines tussen twee fysieke servers.
+De [Hyper-V](</nl/solutions/hyper-v-replication-automatic-failover-load-balancing/>) of [KVM](</nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/>)-oplossing is een voorbeeld van een actief-actief cluster. Deze oplossing biedt replicatie, automatische failover en load balancing van virtuele machines. In dit cluster repliceren N mirror-modules N virtuele machines tussen twee fysieke servers.
 
 In deze configuratie repliceert elke mirror-module een volledige virtuele machine en start deze opnieuw op als er een storing optreedt.
 
