@@ -17,8 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
-schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
+schemaFaq: [{"question": "ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？", "answer": "**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。Stratus ztC Edge と everRun では、仮想マシンごとに、もう一方のノードで再起動する高可用性モードと、中断のないフォールトトレラントモードを選択できます。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。"}]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
 # HA クラスターとフォールトトレラントシステムの比較 {#ha-cluster-vs-fault-tolerant-system}
@@ -45,7 +45,7 @@ HA クラスターとフォールトトレラントシステムの比較：コ�
 
 以下の比較表では、フォールトトレラントシステムと SafeKit 高可用性ソフトウェアの違いについて詳しく説明します。
 
-フォールトトレラントシステムの例として、Stratus ftServer などのフォールトトレラントサーバーがあります。これらのサーバーは、冗長化されたハードウェアコンポーネントを 1 つのシステム内でロックステップ動作させます。VMware vSphere Fault Tolerance は同じ原理を仮想マシンに適用し、別のホスト上で実行されるセカンダリ VM をプライマリ VM と継続的に同期させます。SafeKit は、2 台の標準サーバー上で動作するソフトウェア高可用性クラスターです。
+フォールトトレラントシステムの例として、Stratus ftServer などのフォールトトレラントサーバーがあります。エッジや産業サイト向けの 2 ノードプラットフォームである Stratus ztC Edge と、標準 x86 サーバー向けのソフトウェア版である Stratus everRun は、仮想マシンを高可用性モード (VM がもう一方のノードで再起動) またはフォールトトレラントモード (VM が中断なくもう一方のノードで継続) で保護します。これらのサーバーは、冗長化されたハードウェアコンポーネントを 1 つのシステム内でロックステップ動作させます。VMware vSphere Fault Tolerance は同じ原理を仮想マシンに適用し、別のホスト上で実行されるセカンダリ VM をプライマリ VM と継続的に同期させます。SafeKit は、2 台の標準サーバー上で動作するソフトウェア高可用性クラスターです。
 
 ### 高可用性とは？ {#what-is-high-availability}
 
@@ -83,9 +83,9 @@ RTO/RPO | SafeKit を使用すると、復旧時間は約 1 分です。これ�
 
 ### ソフトウェア HA クラスターは、Stratus ftServer や VMware vSphere Fault Tolerance の代わりになりますか？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。
+**主なリスクによって異なります**。Stratus ftServer などのフォールトトレラントサーバーや、仮想マシン向けの VMware vSphere Fault Tolerance は、アプリケーションを再起動せずにハードウェアやホストの障害を隠すように設計されています（RTO = 0）。Stratus ztC Edge と everRun では、仮想マシンごとに、もう一方のノードで再起動する高可用性モードと、中断のないフォールトトレラントモードを選択できます。SafeKit などのソフトウェア HA クラスターは、約 1 分で 2 台目の標準サーバー上でアプリケーションを再起動し、同期レプリケーションによりデータ損失はありません。ソフトウェア障害にも対応し、サーバーを 1 台ずつ更新できます。
 
-Stratus および ftServer は、それぞれの所有者の商標です。VMware および vSphere は Broadcom Inc. の商標です。
+Stratus、ftServer、ztC Edge および everRun は、それぞれの所有者の商標です。VMware および vSphere は Broadcom Inc. の商標です。
 
 
 {{%  insert-safekit-hub-ja  %}}

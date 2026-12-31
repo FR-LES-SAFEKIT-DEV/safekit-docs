@@ -17,8 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "هل يمكن لمجموعة HA برمجية أن تحل محل Stratus ftServer أو VMware vSphere Fault Tolerance؟", "answer": "**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر."}]
-schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
+schemaFaq: [{"question": "هل يمكن لمجموعة HA برمجية أن تحل محل Stratus ftServer أو VMware vSphere Fault Tolerance؟", "answer": "**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). ويتيح Stratus ztC Edge و everRun الاختيار لكل جهاز افتراضي بين وضع التوافر العالي مع إعادة التشغيل على العقدة الأخرى، ووضع تحمل الأعطال دون انقطاع. تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر."}]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
 # مجموعة HA مقابل نظام متسامح مع الأعطال {#ha-cluster-vs-fault-tolerant-system}
@@ -45,7 +45,7 @@ schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "
 
 توضح الجداول المقارنة التالية بالتفصيل الفرق بين نظام متسامح مع الأخطاء وبرنامج SafeKit عالي التوافر.
 
-من أمثلة الأنظمة المتسامحة مع الأخطاء الخوادم المتسامحة مع الأخطاء مثل Stratus ftServer، التي تشغّل مكونات أجهزة زائدة بشكل متزامن (lockstep) داخل نظام واحد. ويطبّق VMware vSphere Fault Tolerance المبدأ نفسه على جهاز افتراضي: إذ يعمل جهاز افتراضي ثانوي على مضيف آخر ويظل متزامنًا باستمرار مع الجهاز الافتراضي الأساسي. SafeKit هو مجموعة توافر عالٍ برمجية تعمل على خادمين قياسيين.
+من أمثلة الأنظمة المتسامحة مع الأخطاء الخوادم المتسامحة مع الأخطاء مثل Stratus ftServer، التي تشغّل مكونات أجهزة زائدة بشكل متزامن (lockstep) داخل نظام واحد. ويحمي Stratus ztC Edge، وهو منصة بعقدتين للمواقع الطرفية والصناعية، و Stratus everRun، وهو نسخته البرمجية للخوادم القياسية x86، الأجهزةَ الافتراضية إما في وضع التوافر العالي حيث يُعاد تشغيل الجهاز الافتراضي على العقدة الأخرى، أو في وضع تحمل الأعطال حيث يواصل الجهاز الافتراضي عمله على العقدة الأخرى دون انقطاع. ويطبّق VMware vSphere Fault Tolerance المبدأ نفسه على جهاز افتراضي: إذ يعمل جهاز افتراضي ثانوي على مضيف آخر ويظل متزامنًا باستمرار مع الجهاز الافتراضي الأساسي. SafeKit هو مجموعة توافر عالٍ برمجية تعمل على خادمين قياسيين.
 
 ### ما هي درجة التوافر العالية؟ {#what-is-high-availability}
 
@@ -83,9 +83,9 @@ RTO/RPO | مع SafeKit، يبلغ وقت الاسترداد حوالي دقيق�
 
 ### هل يمكن لمجموعة HA برمجية أن تحل محل Stratus ftServer أو VMware vSphere Fault Tolerance؟ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر.
+**يعتمد ذلك على الخطر الرئيسي لديك.** صُمم الخادم المتسامح مع الأخطاء مثل Stratus ftServer، وكذلك VMware vSphere Fault Tolerance للأجهزة الافتراضية، لإخفاء أعطال الأجهزة أو المضيف دون إعادة تشغيل التطبيق (RTO = 0). ويتيح Stratus ztC Edge و everRun الاختيار لكل جهاز افتراضي بين وضع التوافر العالي مع إعادة التشغيل على العقدة الأخرى، ووضع تحمل الأعطال دون انقطاع. تعيد مجموعة HA برمجية مثل SafeKit تشغيل التطبيق على خادم قياسي ثانٍ في دقيقة واحدة تقريبًا، دون فقدان للبيانات بفضل النسخ المتماثل المتزامن. كما أنها تغطي أعطال البرامج وتتيح تحديث الخوادم واحدًا تلو الآخر.
 
-Stratus و ftServer علامتان تجاريتان لمالكيهما. VMware و vSphere علامتان تجاريتان لشركة Broadcom Inc.
+Stratus، ftServer، ztC Edge و everRun علامتان تجاريتان لمالكيهما. VMware و vSphere علامتان تجاريتان لشركة Broadcom Inc.
 
 
 {{%  insert-safekit-hub-ar  %}}

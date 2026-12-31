@@ -17,8 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？", "answer": "**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。"}]
-schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
+schemaFaq: [{"question": "软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？", "answer": "**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。Stratus ztC Edge 和 everRun 允许为每个虚拟机选择高可用性模式（在另一节点上重新启动）或容错模式（不中断）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。"}]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
 # HA 集群与容错系统对比 {#ha-cluster-vs-fault-tolerant-system}
@@ -45,7 +45,7 @@ HA 集群与容错系统对比：成本、恢复能力及软件故障防护，�
 
 以下比较表详细解释了容错系统和 SafeKit 高可用性软件之间的区别。
 
-容错系统的例子包括 Stratus ftServer 等容错服务器，其冗余硬件组件在单一系统内以锁步（lockstep）方式运行。VMware vSphere Fault Tolerance 将同样的原理应用于虚拟机：辅助虚拟机在另一台主机上运行，并与主虚拟机持续保持同步。SafeKit 是一款在两台标准服务器上运行的软件高可用性集群。
+容错系统的例子包括 Stratus ftServer 等容错服务器，其冗余硬件组件在单一系统内以锁步（lockstep）方式运行。面向边缘和工业现场的双节点平台 Stratus ztC Edge，以及适用于标准 x86 服务器的软件版本 Stratus everRun，可以在高可用性模式（虚拟机在另一节点上重新启动）或容错模式（虚拟机在另一节点上不中断地继续运行）下保护虚拟机。VMware vSphere Fault Tolerance 将同样的原理应用于虚拟机：辅助虚拟机在另一台主机上运行，并与主虚拟机持续保持同步。SafeKit 是一款在两台标准服务器上运行的软件高可用性集群。
 
 ### 什么是高可用性？ {#what-is-high-availability}
 
@@ -83,9 +83,9 @@ RTO/RPO | 使用 SafeKit，恢复时间约为 1 分钟：这是检测故障和�
 
 ### 软件 HA 集群能否取代 Stratus ftServer 或 VMware vSphere Fault Tolerance？ {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。
+**取决于您的主要风险**。Stratus ftServer 等容错服务器以及面向虚拟机的 VMware vSphere Fault Tolerance 旨在屏蔽硬件或主机故障，而无需重新启动应用程序（RTO = 0）。Stratus ztC Edge 和 everRun 允许为每个虚拟机选择高可用性模式（在另一节点上重新启动）或容错模式（不中断）。SafeKit 等软件 HA 集群可在大约 1 分钟内在第二台标准服务器上重新启动应用程序，并且由于采用同步复制，不会丢失数据。它还能应对软件故障，并允许逐台升级服务器。
 
-Stratus 和 ftServer 是其各自所有者的商标。VMware 和 vSphere 是 Broadcom Inc. 的商标。
+Stratus、ftServer、ztC Edge 和 everRun 是其各自所有者的商标。VMware 和 vSphere 是 Broadcom Inc. 的商标。
 
 
 {{%  insert-safekit-hub-zh-hans  %}}

@@ -40,7 +40,7 @@ Siemens Siveillance VMS는 Milestone XProtect의 OEM 버전입니다. SafeKit �
 
 ## Siemens Siveillance VMS 및 SQL을 사용한 SafeKit 빠른 설치 가이드(SiveillanceVMS.safe mirror 모듈) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**SiveillanceVMS.safe 모듈을 다운로드하고 [Milestone 설치](</ko/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) 지침에서 milestone.safe SiveillanceVMS.safe로 대체하여 진행하십시오.**
+**SiveillanceVMS.safe 모듈을 다운로드한 다음 [Milestone 설치](</ko/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) 절차를 따르되, 지침의 milestone.safe를 SiveillanceVMS.safe로 바꾸십시오.**
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 모듈 ></a> 
 

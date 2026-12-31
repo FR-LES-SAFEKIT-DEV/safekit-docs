@@ -40,7 +40,7 @@ Siemens Siveillance VMS 是 Milestone XProtect 的 OEM 版本：SafeKit 解决�
 
 ## SafeKit 快速安装指南，适用于 Siemens Siveillance VMS 和 SQL（SiveillanceVMS.safe mirror 模块） {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**下载 SiveillanceVMS.safe 模块，然后转到 [Milestone 安装，](</zh-hans/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)在说明中将 milestone.safe 替换为 SiveillanceVMS.safe**。
+**下载 SiveillanceVMS.safe 模块，然后按照 [Milestone 安装](</zh-hans/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>)进行操作，并在说明中将 milestone.safe 替换为 SiveillanceVMS.safe**。
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS 模块 ></a> 
 

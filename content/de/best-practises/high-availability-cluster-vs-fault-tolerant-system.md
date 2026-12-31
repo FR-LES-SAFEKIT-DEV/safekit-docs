@@ -17,8 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "Kann ein Software-HA-Cluster Stratus ftServer oder VMware vSphere Fault Tolerance ersetzen?", "answer": "**Das hängt von Ihrem Hauptrisiko ab.** Ein fehlertoleranter Server wie Stratus ftServer ist, ebenso wie VMware vSphere Fault Tolerance für eine virtuelle Maschine, darauf ausgelegt, Hardware- oder Hostausfälle ohne Neustart der Anwendung zu überbrücken (RTO = 0). Ein Software-HA-Cluster wie SafeKit startet die Anwendung in etwa einer Minute auf einem zweiten Standardserver neu, dank synchroner Replikation ohne Datenverlust. Er deckt auch Softwarefehler ab und ermöglicht es, die Server nacheinander zu aktualisieren."}]
-schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
+schemaFaq: [{"question": "Kann ein Software-HA-Cluster Stratus ftServer oder VMware vSphere Fault Tolerance ersetzen?", "answer": "**Das hängt von Ihrem Hauptrisiko ab.** Ein fehlertoleranter Server wie Stratus ftServer ist, ebenso wie VMware vSphere Fault Tolerance für eine virtuelle Maschine, darauf ausgelegt, Hardware- oder Hostausfälle ohne Neustart der Anwendung zu überbrücken (RTO = 0). Bei Stratus ztC Edge und everRun wählen Sie für jede virtuelle Maschine zwischen einem Hochverfügbarkeitsmodus mit Neustart auf dem anderen Knoten und einem fehlertoleranten Modus ohne Unterbrechung. Ein Software-HA-Cluster wie SafeKit startet die Anwendung in etwa einer Minute auf einem zweiten Standardserver neu, dank synchroner Replikation ohne Datenverlust. Er deckt auch Softwarefehler ab und ermöglicht es, die Server nacheinander zu aktualisieren."}]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
 # HA-Cluster vs. fehlertolerantes System {#ha-cluster-vs-fault-tolerant-system}
@@ -45,7 +45,7 @@ Dieser Artikel untersucht die Vor- und Nachteile eines Hochverfügbarkeitscluste
 
 Die folgenden Vergleichstabellen erläutern detailliert den Unterschied zwischen einem fehlertoleranten System und der Hochverfügbarkeitssoftware SafeKit.
 
-Zu den fehlertoleranten Systemen gehören fehlertolerante Server wie Stratus ftServer, deren redundante Hardwarekomponenten im Gleichtakt (Lockstep) in einem einzigen System arbeiten. VMware vSphere Fault Tolerance wendet dasselbe Prinzip auf eine virtuelle Maschine an: Eine sekundäre VM läuft auf einem anderen Host und wird fortlaufend mit der primären VM synchronisiert. SafeKit ist ein Software-Hochverfügbarkeitscluster, der auf zwei Standardservern läuft.
+Zu den fehlertoleranten Systemen gehören fehlertolerante Server wie Stratus ftServer, deren redundante Hardwarekomponenten im Gleichtakt (Lockstep) in einem einzigen System arbeiten. Stratus ztC Edge, eine Zwei-Knoten-Plattform für Edge- und Industriestandorte, und Stratus everRun, das Software-Pendant für Standard-x86-Server, schützen virtuelle Maschinen entweder im Hochverfügbarkeitsmodus, in dem die VM auf dem anderen Knoten neu startet, oder im fehlertoleranten Modus, in dem die VM ohne Unterbrechung auf dem anderen Knoten weiterläuft. VMware vSphere Fault Tolerance wendet dasselbe Prinzip auf eine virtuelle Maschine an: Eine sekundäre VM läuft auf einem anderen Host und wird fortlaufend mit der primären VM synchronisiert. SafeKit ist ein Software-Hochverfügbarkeitscluster, der auf zwei Standardservern läuft.
 
 ### Was ist Hochverfügbarkeit? {#what-is-high-availability}
 
@@ -83,9 +83,9 @@ Geeignet für | [Softwarehersteller, die ihrer Anwendung eine einfache Hochverf�
 
 ### Kann ein Software-HA-Cluster Stratus ftServer oder VMware vSphere Fault Tolerance ersetzen? {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**Das hängt von Ihrem Hauptrisiko ab.** Ein fehlertoleranter Server wie Stratus ftServer ist, ebenso wie VMware vSphere Fault Tolerance für eine virtuelle Maschine, darauf ausgelegt, Hardware- oder Hostausfälle ohne Neustart der Anwendung zu überbrücken (RTO = 0). Ein Software-HA-Cluster wie SafeKit startet die Anwendung in etwa einer Minute auf einem zweiten Standardserver neu, dank synchroner Replikation ohne Datenverlust. Er deckt auch Softwarefehler ab und ermöglicht es, die Server nacheinander zu aktualisieren.
+**Das hängt von Ihrem Hauptrisiko ab.** Ein fehlertoleranter Server wie Stratus ftServer ist, ebenso wie VMware vSphere Fault Tolerance für eine virtuelle Maschine, darauf ausgelegt, Hardware- oder Hostausfälle ohne Neustart der Anwendung zu überbrücken (RTO = 0). Bei Stratus ztC Edge und everRun wählen Sie für jede virtuelle Maschine zwischen einem Hochverfügbarkeitsmodus mit Neustart auf dem anderen Knoten und einem fehlertoleranten Modus ohne Unterbrechung. Ein Software-HA-Cluster wie SafeKit startet die Anwendung in etwa einer Minute auf einem zweiten Standardserver neu, dank synchroner Replikation ohne Datenverlust. Er deckt auch Softwarefehler ab und ermöglicht es, die Server nacheinander zu aktualisieren.
 
-Stratus und ftServer sind Marken ihrer jeweiligen Inhaber. VMware und vSphere sind Marken von Broadcom Inc.
+Stratus, ftServer, ztC Edge und everRun sind Marken ihrer jeweiligen Inhaber. VMware und vSphere sind Marken von Broadcom Inc.
 
 
 {{%  insert-safekit-hub-de  %}}

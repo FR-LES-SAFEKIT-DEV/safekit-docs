@@ -17,8 +17,8 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "소프트웨어 HA 클러스터가 Stratus ftServer 또는 VMware vSphere Fault Tolerance를 대체할 수 있나요?", "answer": "**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다."}]
-schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}]
+schemaFaq: [{"question": "소프트웨어 HA 클러스터가 Stratus ftServer 또는 VMware vSphere Fault Tolerance를 대체할 수 있나요?", "answer": "**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). Stratus ztC Edge와 everRun에서는 가상 머신마다 다른 노드에서 재시작하는 고가용성 모드와 중단 없는 내결함성 모드 중에서 선택할 수 있습니다. SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다."}]
+schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
 # HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}
@@ -45,7 +45,7 @@ HA 클러스터와 내결함성 시스템 비교: 비용, 복구, 소프트웨�
 
 다음 비교표는 내결함성 시스템과 SafeKit 고가용성 소프트웨어의 차이점을 자세히 설명합니다.
 
-내결함성 시스템의 예로는 Stratus ftServer와 같은 내결함성 서버가 있으며, 이 서버는 중복된 하드웨어 구성 요소를 단일 시스템 내에서 록스텝(lockstep) 방식으로 실행합니다. VMware vSphere Fault Tolerance는 같은 원리를 가상 머신에 적용하여, 다른 호스트에서 실행되는 보조 VM을 기본 VM과 지속적으로 동기화합니다. SafeKit은 두 대의 표준 서버에서 실행되는 소프트웨어 고가용성 클러스터입니다.
+내결함성 시스템의 예로는 Stratus ftServer와 같은 내결함성 서버가 있으며, 이 서버는 중복된 하드웨어 구성 요소를 단일 시스템 내에서 록스텝(lockstep) 방식으로 실행합니다. 엣지 및 산업 현장용 2노드 플랫폼인 Stratus ztC Edge와 표준 x86 서버용 소프트웨어 버전인 Stratus everRun은 가상 머신을 고가용성 모드(VM이 다른 노드에서 재시작) 또는 내결함성 모드(VM이 중단 없이 다른 노드에서 계속 실행)로 보호합니다. VMware vSphere Fault Tolerance는 같은 원리를 가상 머신에 적용하여, 다른 호스트에서 실행되는 보조 VM을 기본 VM과 지속적으로 동기화합니다. SafeKit은 두 대의 표준 서버에서 실행되는 소프트웨어 고가용성 클러스터입니다.
 
 ### 고가용성이란 무엇인가요? {#what-is-high-availability}
 
@@ -83,9 +83,9 @@ RTO/RPO | SafeKit을 사용하면 복구 시간은 약 1분입니다. 이는 장
 
 ### 소프트웨어 HA 클러스터가 Stratus ftServer 또는 VMware vSphere Fault Tolerance를 대체할 수 있나요? {#can-a-software-ha-cluster-replace-a-fault-tolerant-server}
 
-**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다.
+**주요 위험에 따라 다릅니다.** Stratus ftServer와 같은 내결함성 서버나 가상 머신용 VMware vSphere Fault Tolerance는 애플리케이션을 다시 시작하지 않고 하드웨어 또는 호스트 장애를 감추도록 설계되었습니다(RTO = 0). Stratus ztC Edge와 everRun에서는 가상 머신마다 다른 노드에서 재시작하는 고가용성 모드와 중단 없는 내결함성 모드 중에서 선택할 수 있습니다. SafeKit과 같은 소프트웨어 HA 클러스터는 약 1분 안에 두 번째 표준 서버에서 애플리케이션을 다시 시작하며, 동기식 복제 덕분에 데이터 손실이 없습니다. 또한 소프트웨어 장애에도 대응하고 서버를 한 대씩 업데이트할 수 있습니다.
 
-Stratus 및 ftServer는 각 소유자의 상표입니다. VMware 및 vSphere는 Broadcom Inc.의 상표입니다.
+Stratus, ftServer, ztC Edge 및 everRun는 각 소유자의 상표입니다. VMware 및 vSphere는 Broadcom Inc.의 상표입니다.
 
 
 {{%  insert-safekit-hub-ko  %}}

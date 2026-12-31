@@ -40,7 +40,7 @@ Esplora la soluzione e i dettagli di configurazione qui sotto.
 
 ## Guida rapida all’installazione SafeKit con Siemens Siveillance VMS e SQL (modulo mirror SiveillanceVMS.safe) {#safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module}
 
-**Scarica il modulo SiveillanceVMS.safe e vai all’installazione [Milestone](</it/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>) sostituendo milestone.safe con SiveillanceVMS.safe nelle istruzioni.**
+**Scarica il modulo SiveillanceVMS.safe, poi segui l’[installazione di Milestone](</it/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/>), sostituendo milestone.safe con SiveillanceVMS.safe nelle istruzioni.**
 
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Modulo Siemens Siveillance VMS ></a> 
 

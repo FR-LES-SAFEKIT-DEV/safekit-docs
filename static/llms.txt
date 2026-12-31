@@ -275,7 +275,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 
 - [HA Cluster vs. Fault Tolerant System: Choosing the Right Redundancy Strategy](https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/)
   Topics: What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance
-  Compared with: Stratus ftServer, VMware vSphere Fault Tolerance
+  Compared with: Stratus ftServer, VMware vSphere Fault Tolerance, Stratus ztC Edge, Stratus everRun
 
 - [Combining SafeKit High Availability with Disaster Recovery Backups](https://safekit.eviden.com/best-practises/high-availability-disaster-recovery-hadr/)
   Topics: Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR, Synchronous HADR: Zero Data Loss over Fast Networks (LAN/VLAN), Asynchronous HADR: Disaster Recovery over Slow Networks (WAN), How to Combine HADR and Backup for Total System Resilience, Comparison of HADR Architectures: Fast vs. Slow Networks, Video Guide: How to Implement HADR with SafeKit
