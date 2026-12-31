@@ -17,6 +17,15 @@
     {{- $w = $img.Width -}}
     {{- $h = $img.Height -}}
   {{- end -}}
+  {{- /* "w:<n>" title: display width for SVG/GIF too, never wider than the
+         image itself (same rule as raster images); height kept proportional. */ -}}
+  {{- if and $title (strings.HasPrefix $title "w:") (gt $w 0) -}}
+    {{- $n := strings.TrimPrefix "w:" $title | int -}}
+    {{- if and (gt $n 0) (lt $n $w) -}}
+      {{- $h = int (math.Round (div (mul (float $h) $n) $w)) -}}
+      {{- $w = $n -}}
+    {{- end -}}
+  {{- end -}}
   {{- $r = dict "plain" true "src" $img.RelPermalink "w" $w "h" $h -}}
 {{- else -}}
   {{- $quality := 82 -}}
