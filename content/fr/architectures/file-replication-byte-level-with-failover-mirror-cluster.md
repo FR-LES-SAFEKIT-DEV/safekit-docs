@@ -1,6 +1,9 @@
 ---
 title: "Cluster mirror SafeKit : réplication temps réel, basculement"
 canonical: "https://safekit.eviden.com/fr/architectures/file-replication-byte-level-with-failover-mirror-cluster/"
+aliases:
+  - "/architectures/replication-de-donnees-temps-reel-continue-cluster-actif-passif/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/replication-de-donnees-temps-reel-continue-cluster-actif-passif/"
 description: "Cluster mirror SafeKit : réplication de fichiers synchrone au niveau de l’octet et basculement automatique entre deux serveurs Windows ou Linux, sans SAN."
 category: "architectures"
 lang: "fr"

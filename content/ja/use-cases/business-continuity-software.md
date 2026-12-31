@@ -1,6 +1,8 @@
 ---
 title: "多数の拠点を持つ企業の高可用性"
 canonical: "https://safekit.eviden.com/ja/use-cases/business-continuity-software/"
+aliases:
+  - "/business-continuity-software/"
 description: "分散型企業向けの高可用性：SAN やオンサイトの IT スタッフを必要とせず、各支店に同じ SafeKit クラスターを導入できます。"
 category: "use-cases"
 lang: "ja"

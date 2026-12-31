@@ -1,6 +1,10 @@
 ---
 title: "Software clustering vs. hardware clustering"
 canonical: "https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/"
+aliases:
+  - "/clustering-software-vs-hardware-clustering/"
+  - "/high-availability-software-for-application-clustering/clustering-software-vs-hardware-clustering/"
+  - "/products/high-availability-software-for-application-clustering/clustering-software-vs-hardware-clustering/"
 description: "Software vs hardware clustering: SafeKit compared with Dell, NetApp and Pure Storage replicated arrays and F5 BIG-IP load balancers."
 category: "best-practises"
 lang: "en"

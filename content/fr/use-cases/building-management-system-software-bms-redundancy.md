@@ -1,6 +1,10 @@
 ---
 title: "Haute disponibilité pour la GTB (BMS)"
 canonical: "https://safekit.eviden.com/fr/use-cases/building-management-system-software-bms-redundancy/"
+aliases:
+  - "/produits/haute-disponibilite-logiciel-clustering-application/redondance-logiciel-gestion-batiments-bms/"
+  - "/redondance-logiciel-gestion-batiments-bms/"
+  - "/use-cases/redondance-logiciel-gestion-batiments-bms/"
 description: "Redondance BMS avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour Siemens, Honeywell, Schneider et autres systèmes de gestion de bâtiment."
 category: "use-cases"
 lang: "fr"

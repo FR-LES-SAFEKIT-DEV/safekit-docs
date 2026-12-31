@@ -1,6 +1,9 @@
 ---
 title: "SafeKit farm cluster: network load balancing and failover"
 canonical: "https://safekit.eviden.com/architectures/network-load-balancing-cluster/"
+aliases:
+  - "/network-load-balancing-cluster/"
+  - "/products/high-availability-software-for-application-clustering/network-load-balancing-cluster/"
 description: "SafeKit farm cluster: network load balancing on a virtual IP with automatic failover for Windows or Linux, no hardware load balancer."
 category: "architectures"
 lang: "en"

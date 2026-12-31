@@ -1,6 +1,8 @@
 ---
 title: "具有实时复制的双活集群"
 canonical: "https://safekit.eviden.com/zh-hans/architectures/active-active-cluster-real-time-replication/"
+aliases:
+  - "/active-active-cluster-real-time-replication/"
 description: "主动-主动 SafeKit 集群：两台服务器通过多个 mirror 模块、同步复制和相互故障转移进行备份。"
 category: "architectures"
 lang: "zh-hans"

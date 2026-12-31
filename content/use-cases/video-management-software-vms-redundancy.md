@@ -1,6 +1,9 @@
 ---
 title: "High availability for video management (VMS)"
 canonical: "https://safekit.eviden.com/use-cases/video-management-software-vms-redundancy/"
+aliases:
+  - "/video-management-software-vms-redundancy/"
+  - "/videos/video-management-software-vms-redundancy/"
 description: "VMS redundancy with SafeKit: two-node cluster with synchronous replication and failover for Milestone, Genetec, Bosch and other video management systems."
 category: "use-cases"
 lang: "en"

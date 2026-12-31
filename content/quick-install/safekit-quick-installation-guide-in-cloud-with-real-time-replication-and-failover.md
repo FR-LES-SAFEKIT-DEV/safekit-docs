@@ -1,6 +1,8 @@
 ---
 title: "Install SafeKit for cloud high availability (mirror.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/cloud-high-availability-cluster-synchronous-replication-failover/safekit-quick-installation-guide-in-cloud-with-real-time-replication-and-failover/"
 description: "Step-by-step guide: install the SafeKit mirror.safe module in any cloud for real-time replication and failover between two VMs."
 category: "quick-install"
 lang: "en"

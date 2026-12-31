@@ -1,6 +1,9 @@
 ---
 title: "Always On alternative for SQL Server Standard"
 canonical: "https://safekit.eviden.com/best-practises/alternative-always-on-sql-server-express-standard-editions/"
+aliases:
+  - "/alternative-always-on-sql-server-express-standard-editions/"
+  - "/products/high-availability-software-for-application-clustering/alternative-always-on-sql-server-express-standard-editions/"
 description: "SQL Server Always On alternative for Express and Standard: SafeKit vs basic availability groups and FCI, without a failover cluster."
 category: "best-practises"
 lang: "en"

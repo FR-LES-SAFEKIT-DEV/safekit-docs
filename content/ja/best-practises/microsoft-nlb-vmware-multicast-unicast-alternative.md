@@ -1,6 +1,9 @@
 ---
 title: "Microsoft NLB の負荷分散と SafeKit による代替"
 canonical: "https://safekit.eviden.com/ja/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
+aliases:
+  - "/microsoft-nlb-vmware-multicast-unicast-alternative/"
+  - "/products/high-availability-software-for-application-clustering/microsoft-nlb-vmware-multicast-unicast-alternative/"
 description: "Microsoft NLB は非推奨：SafeKit を SLB、HAProxy、NGINX、Keepalived、ハードウェアロードバランサーと比較。スイッチ設定は不要。"
 category: "best-practises"
 lang: "ja"

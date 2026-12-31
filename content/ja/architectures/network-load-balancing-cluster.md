@@ -1,6 +1,10 @@
 ---
 title: "SafeKit farm クラスター：ネットワーク負荷分散とフェイルオーバー"
 canonical: "https://safekit.eviden.com/ja/architectures/network-load-balancing-cluster/"
+aliases:
+  - "/architectures/farm-cluster-network-load-balancing-cluster/"
+  - "/farm-cluster-network-load-balancing-cluster/"
+  - "/products/high-availability-software-for-application-clustering/farm-cluster-network-load-balancing-cluster/"
 description: "SafeKit farm クラスター：Windows または Linux 向けの自動フェイルオーバー機能付き仮想 IP 上でのネットワーク負荷分散、ハードウェアロードバランサー不要。"
 category: "architectures"
 lang: "ja"

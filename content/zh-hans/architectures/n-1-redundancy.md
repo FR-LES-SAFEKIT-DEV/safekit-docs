@@ -1,6 +1,8 @@
 ---
 title: "N-1 冗余：一台备机保护 N 台服务器"
 canonical: "https://safekit.eviden.com/zh-hans/architectures/n-1-redundancy/"
+aliases:
+  - "/n-1-redundancy/"
 description: "SafeKit 的 N-1 冗余：N+1 台服务器上的 N 个应用共享一台备用服务器，实时复制并自动故障转移，无需 SAN。"
 category: "architectures"
 lang: "zh-hans"

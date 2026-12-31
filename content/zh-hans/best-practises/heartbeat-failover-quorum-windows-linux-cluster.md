@@ -1,6 +1,9 @@
 ---
 title: "集群中的心跳、故障转移与仲裁"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/"
+aliases:
+  - "/heartbeat-failover-quorum-windows-linux-cluster/"
+  - "/high-availability-software-for-application-clustering/heartbeat-failover-quorum-windows-linux-cluster/"
 description: "心跳、故障转移和仲裁在 Windows 和 Linux 集群中如何工作，以及 SafeKit 如何在没有仲裁磁盘的情况下避免脑裂。"
 category: "best-practises"
 lang: "zh-hans"

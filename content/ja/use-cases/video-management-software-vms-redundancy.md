@@ -1,6 +1,8 @@
 ---
 title: "ビデオ管理（VMS）の高可用性"
 canonical: "https://safekit.eviden.com/ja/use-cases/video-management-software-vms-redundancy/"
+aliases:
+  - "/video-management-software-vms-redundancy/"
 description: "SafeKit による VMS 冗長化：Milestone、Genetec、Bosch 等のビデオ管理システム向け、同期レプリケーションとフェイルオーバーの 2 ノードクラスター。"
 category: "use-cases"
 lang: "ja"

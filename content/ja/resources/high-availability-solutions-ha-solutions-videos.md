@@ -1,6 +1,8 @@
 ---
 title: "SafeKit デモ動画：高可用性とフェイルオーバー"
 canonical: "https://safekit.eviden.com/ja/resources/high-availability-solutions-ha-solutions-videos/"
+aliases:
+  - "/high-availability-solutions-ha-solutions-videos/"
 description: "SafeKit ビデオデモ：SQL Server、Hyper-V、VMS などに対応した、リアルタイムレプリケーション、フェイルオーバー、ロードバランシング機能を備えた 2 ノードクラスター。"
 category: "resources"
 lang: "ja"

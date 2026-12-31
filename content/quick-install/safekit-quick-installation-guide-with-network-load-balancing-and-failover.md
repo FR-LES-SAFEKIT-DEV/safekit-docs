@@ -1,6 +1,10 @@
 ---
 title: "SafeKit load balancing for Apache (apachefarm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
+aliases:
+  - "/apache-load-balancing-failover-2/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
+  - "/products/high-availability-software-for-application-clustering/apache-load-balancing-failover-2/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
+  - "/safekit-quick-installation-guide-with-network-load-balancing-and-failover/"
 description: "Step-by-step guide: install the SafeKit apache_farm.safe module on Windows or Linux for network load balancing and failover of Apache web servers."
 category: "quick-install"
 lang: "en"

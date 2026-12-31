@@ -1,6 +1,8 @@
 ---
 title: "SafeKit 视频演示：高可用与故障转移"
 canonical: "https://safekit.eviden.com/zh-hans/resources/high-availability-solutions-ha-solutions-videos/"
+aliases:
+  - "/high-availability-software-for-application-clustering/high-availability-solutions-ha-solutions-videos/"
 description: "SafeKit 视频演示：双节点集群，支持 SQL Server、Hyper-V、VMS 等的实时复制、故障转移和负载均衡。"
 category: "resources"
 lang: "zh-hans"

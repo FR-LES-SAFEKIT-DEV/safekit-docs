@@ -1,6 +1,8 @@
 ---
 title: "SafeKit: software de alta disponibilidade integrado sem SAN"
 canonical: "https://safekit.eviden.com/pt-pt/product/"
+aliases:
+  - "/high-availability-software-for-application-clustering/"
 description: "SafeKit combina replicação em tempo real, failover e balanceamento de carga de rede num único produto para Windows e Linux, sem necessidade de armazenamento partilhado."
 category: "product"
 lang: "pt-pt"

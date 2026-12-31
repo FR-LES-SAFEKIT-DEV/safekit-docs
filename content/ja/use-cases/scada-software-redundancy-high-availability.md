@@ -1,6 +1,9 @@
 ---
 title: "SCADA と ICS の高可用性"
 canonical: "https://safekit.eviden.com/ja/use-cases/scada-software-redundancy-high-availability/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/scada-software-redundancy-high-availability/"
+  - "/scada-software-redundancy-high-availability/"
 description: "SafeKit による SCADA 冗長化：WinCC、Wonderware、iFix 等の産業システム向け、同期レプリケーションとフェイルオーバーの 2 ノードクラスター。"
 category: "use-cases"
 lang: "ja"

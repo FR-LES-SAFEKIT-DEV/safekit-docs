@@ -1,6 +1,9 @@
 ---
 title: "SAN vs. NAS for a failover cluster"
 canonical: "https://safekit.eviden.com/best-practises/san-vs-nas-shared-storage-for-a-failover-cluster/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/san-vs-nas-shared-storage-for-a-failover-cluster/"
+  - "/san-vs-nas-shared-storage-for-a-failover-cluster/"
 description: "SAN vs NAS shared storage for failover clusters: limits, costs and risks, and why SafeKit replication removes the need for shared storage."
 category: "best-practises"
 lang: "en"

@@ -1,6 +1,9 @@
 ---
 title: "Linux high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/linux-high-availability-software-synchronous-replication-failover/"
+aliases:
+  - "/linux-high-availability-software-synchronous-replication-failover/"
+  - "/products/high-availability-software-for-application-clustering/linux-high-availability-software-synchronous-replication-failover/"
 description: "Linux high availability with SafeKit: two-node cluster with synchronous replication and automatic failover of your application, with no SAN."
 category: "solutions"
 lang: "en"

@@ -1,6 +1,9 @@
 ---
 title: "File replication vs. disk replication for HA"
 canonical: "https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
+aliases:
+  - "/byte-level-file-replication-vs-block-level-disk-replication/"
+  - "/products/high-availability-software-for-application-clustering/byte-level-file-replication-vs-block-level-disk-replication/"
 description: "File vs block replication: SafeKit vs DRBD, Storage Replica, SIOS DataKeeper, OpenText (Double-Take), Arcserve RHA and Neverfail."
 category: "best-practises"
 lang: "en"

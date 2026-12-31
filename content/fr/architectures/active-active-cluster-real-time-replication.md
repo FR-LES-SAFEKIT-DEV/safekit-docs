@@ -1,6 +1,9 @@
 ---
 title: "Cluster actif-actif avec réplication en temps réel"
 canonical: "https://safekit.eviden.com/fr/architectures/active-active-cluster-real-time-replication/"
+aliases:
+  - "/cluster-actif-actif-replication-de-donnees/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/cluster-actif-actif-replication-de-donnees/"
 description: "Cluster SafeKit actif-actif : deux serveurs se sauvegardent mutuellement avec plusieurs modules mirror, une réplication synchrone et un basculement mutuel."
 category: "architectures"
 lang: "fr"

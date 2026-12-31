@@ -1,6 +1,8 @@
 ---
 title: "SQL Server high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/sql-server-high-availability-synchronous-replication-failover/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/sql-server-high-availability-synchronous-replication-failover/"
 description: "SQL Server high availability with SafeKit: two-node cluster with synchronous replication and automatic failover, for all editions, with no SAN."
 category: "solutions"
 lang: "en"

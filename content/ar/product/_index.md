@@ -1,6 +1,9 @@
 ---
 title: "SafeKit: برنامج متكامل للتوافر العالي بدون SAN"
 canonical: "https://safekit.eviden.com/ar/product/"
+aliases:
+  - "/high-availability-software-for-application-clustering/"
+  - "/products/"
 description: "تجمع SafeKit بين النسخ المتماثل في الوقت الفعلي، وتجاوز الأعطال، وموازنة تحميل الشبكة في منتج واحد لأنظمة Windows و Linux، دون الحاجة إلى مساحة تخزين مشتركة."
 category: "product"
 lang: "ar"

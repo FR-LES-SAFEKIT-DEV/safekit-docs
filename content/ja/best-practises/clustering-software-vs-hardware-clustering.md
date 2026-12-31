@@ -1,6 +1,10 @@
 ---
 title: "ソフトウェアクラスタリングとハードウェアクラスタリングの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/clustering-software-vs-hardware-clustering/"
+aliases:
+  - "/best-practises/server-cluster-software-clustering-vs-hardware-clustering/"
+  - "/products/high-availability-software-for-application-clustering/server-cluster-software-clustering-vs-hardware-clustering/"
+  - "/server-cluster-software-clustering-vs-hardware-clustering/"
 description: "ソフトウェアとハードウェアのクラスタリング：SafeKit を Dell、NetApp、Pure Storage のレプリケートアレイや F5 BIG-IP と比較。"
 category: "best-practises"
 lang: "ja"

@@ -1,6 +1,9 @@
 ---
 title: "Cloud load balancing with automatic failover"
 canonical: "https://safekit.eviden.com/solutions/cloud-load-balancing-cluster-failover/"
+aliases:
+  - "/cloud-load-balancing-cluster-failover/"
+  - "/products/high-availability-software-for-application-clustering/cloud-load-balancing-cluster-failover/"
 description: "SafeKit farm clusters in any cloud: application health checks for the cloud load balancer, automatic restart and failover."
 category: "solutions"
 lang: "en"

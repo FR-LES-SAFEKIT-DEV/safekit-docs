@@ -1,6 +1,9 @@
 ---
 title: "SafeKit 30-Second Pitch: High Availability for Windows and Linux"
 canonical: "https://safekit.eviden.com/use-cases/high-availability-software-ha-cluster-windows-linux/"
+aliases:
+  - "/high-availability-software-ha-cluster-windows-linux/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-software-ha-cluster-windows-linux/"
 description: "High availability software for Windows and Linux: SafeKit provides real-time replication, failover and load balancing, no SAN."
 category: "use-cases"
 lang: "en"

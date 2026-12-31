@@ -1,6 +1,9 @@
 ---
 title: "HA cluster vs. fault-tolerant system"
 canonical: "https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
+aliases:
+  - "/high-availability-cluster-vs-fault-tolerant-system/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-cluster-vs-fault-tolerant-system/"
 description: "HA cluster vs fault-tolerant system: SafeKit vs Stratus ftServer and VMware vSphere FT on cost, recovery and software failures."
 category: "best-practises"
 lang: "en"

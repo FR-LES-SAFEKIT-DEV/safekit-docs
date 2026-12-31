@@ -1,6 +1,9 @@
 ---
 title: "同期レプリケーションと非同期レプリケーションの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/synchronous-replication-vs-asynchronous-replication/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/synchronous-replication-vs-asynchronous-replication/"
+  - "/synchronous-replication-vs-asynchronous-replication/"
 description: "同期と非同期のレプリケーション：データ損失ゼロの HA には SafeKit、保持には Veeam、Commvault、Zerto などのバックアップツール。"
 category: "best-practises"
 lang: "ja"

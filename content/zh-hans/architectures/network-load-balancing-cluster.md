@@ -1,6 +1,8 @@
 ---
 title: "SafeKit farm 集群：网络负载均衡与故障转移"
 canonical: "https://safekit.eviden.com/zh-hans/architectures/network-load-balancing-cluster/"
+aliases:
+  - "/high-availability-software-for-application-clustering/network-load-balancing-cluster/"
 description: "SafeKit farm 集群：适用于 Windows 或 Linux 的虚拟 IP 网络负载均衡，具有自动故障转移功能，无需硬件负载均衡器。"
 category: "architectures"
 lang: "zh-hans"

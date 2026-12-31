@@ -1,6 +1,9 @@
 ---
 title: "Équilibrage de charge Microsoft NLB et alternative SafeKit"
 canonical: "https://safekit.eviden.com/fr/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
+aliases:
+  - "/microsoft-nlb-vmware-multicast-unicast-alternative/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/microsoft-nlb-vmware-multicast-unicast-alternative/"
 description: "Microsoft NLB est déprécié : SafeKit comparé à SLB, HAProxy, NGINX, Keepalived et aux équilibreurs matériels, sans réglage des switchs."
 category: "best-practises"
 lang: "fr"

@@ -1,6 +1,10 @@
 ---
 title: "Clustering logiciel ou clustering matériel"
 canonical: "https://safekit.eviden.com/fr/best-practises/clustering-software-vs-hardware-clustering/"
+aliases:
+  - "/best-practises/comparaison-cluster-logiciel-vs-cluster-materiel/"
+  - "/comparaison-cluster-logiciel-vs-cluster-materiel/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/comparaison-cluster-logiciel-vs-cluster-materiel/"
 description: "Clustering logiciel ou matériel : SafeKit comparé aux baies répliquées Dell, NetApp et Pure Storage et aux équilibreurs de charge F5 BIG-IP."
 category: "best-practises"
 lang: "fr"

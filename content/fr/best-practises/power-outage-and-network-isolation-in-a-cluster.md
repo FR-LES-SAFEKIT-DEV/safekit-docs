@@ -1,6 +1,9 @@
 ---
 title: "Pannes de courant et isolement réseau en cluster"
 canonical: "https://safekit.eviden.com/fr/best-practises/power-outage-and-network-isolation-in-a-cluster/"
+aliases:
+  - "/best-practises/coupure-de-courant-et-isolement-du-reseau-dans-un-cluster/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/coupure-de-courant-et-isolement-du-reseau-dans-un-cluster/"
 description: "Comment un cluster de haute disponibilité gère les pannes de courant et l’isolement du réseau : le checker split-brain SafeKit protège vos données."
 category: "best-practises"
 lang: "fr"

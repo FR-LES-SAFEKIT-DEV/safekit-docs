@@ -1,6 +1,8 @@
 ---
 title: "OEM 高可用性：SafeKit ソフトウェアに組み込む"
 canonical: "https://safekit.eviden.com/ja/use-cases/application-clustering-software/"
+aliases:
+  - "/application-clustering-software/"
 description: "OEM 高可用性：SafeKit レプリケーションとフェイルオーバーをソフトウェアに組み込み、お客様に Windows または Linux クラスターを提供します。"
 category: "use-cases"
 lang: "ja"

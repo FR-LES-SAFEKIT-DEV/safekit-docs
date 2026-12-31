@@ -1,6 +1,10 @@
 ---
 title: "Redondance N-1 : un secours pour N serveurs"
 canonical: "https://safekit.eviden.com/fr/architectures/n-1-redundancy/"
+aliases:
+  - "/architectures/redondance-n-1/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/redondance-n-1/"
+  - "/redondance-n-1/"
 description: "Redondance N-1 avec SafeKit : N applications sur N+1 serveurs partagent un seul serveur de secours, avec réplication en temps réel et basculement automatique, sans SAN."
 category: "architectures"
 lang: "fr"

@@ -1,6 +1,9 @@
 ---
 title: "シェアードナッシングと共有ディスクアーキテクチャの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/shared-nothing-architecture-vs-shared-disk-architecture/"
+  - "/shared-nothing-architecture-vs-shared-disk-architecture/"
 description: "シェアードナッシングと共有ディスククラスター：SafeKit を Windows フェイルオーバークラスタリング、Pacemaker、Veritas InfoScale、NEC EXPRESSCLUSTER と比較。"
 category: "best-practises"
 lang: "ja"

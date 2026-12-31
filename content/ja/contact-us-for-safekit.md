@@ -1,6 +1,9 @@
 ---
 title: "SafeKit に関するお問い合わせ"
 canonical: "https://safekit.eviden.com/ja/contact-us-for-safekit/"
+aliases:
+  - "/contact-us-for-safekit-ja/"
+  - "/products/high-availability-software-for-application-clustering/contact-us-for-safekit-ja/"
 description: "Windows と Linux 向け SafeKit 高可用性ソフトウェアについて Eviden にお問い合わせください：価格、技術的なご質問、パートナーシップ、デモ。"
 lang: "ja"
 category: "home"

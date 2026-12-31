@@ -1,6 +1,10 @@
 ---
 title: "Essai gratuit de SafeKit"
 canonical: "https://safekit.eviden.com/fr/resources/safekit-free-trial/"
+aliases:
+  - "/essai-gratuit-safekit/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/essai-gratuit-safekit/"
+  - "/resources/essai-gratuit-safekit/"
 description: "Téléchargez l’essai gratuit de SafeKit et testez la haute disponibilité applicative ou de VM sous Windows et Linux, avec réplication et basculement automatique."
 category: "resources"
 lang: "fr"

@@ -1,6 +1,9 @@
 ---
 title: "How to set up redundant servers with software only"
 canonical: "https://safekit.eviden.com/best-practises/how-to-implement-redundant-servers-with-a-simple-software-windows-linux/"
+aliases:
+  - "/how-to-implement-redundant-servers-with-a-simple-software-windows-linux/"
+  - "/products/high-availability-software-for-application-clustering/how-to-implement-redundant-servers-with-a-simple-software-windows-linux/"
 description: "How to implement redundant servers with software only: SafeKit provides real-time replication and automatic failover on Windows and Linux, with no shared disk."
 category: "best-practises"
 lang: "en"

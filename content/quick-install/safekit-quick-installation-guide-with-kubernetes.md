@@ -1,6 +1,8 @@
 ---
 title: "Install SafeKit for Kubernetes K3s HA (k3s.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-kubernetes/"
+aliases:
+  - "/safekit-quick-installation-guide-with-kubernetes/"
 description: "Step-by-step guide: install the SafeKit k3s.safe module for a two-node Kubernetes K3s cluster on Linux, with replication and failover."
 category: "quick-install"
 lang: "en"

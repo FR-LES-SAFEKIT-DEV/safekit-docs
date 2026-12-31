@@ -1,6 +1,9 @@
 ---
 title: "SafeKit 集群架构"
 canonical: "https://safekit.eviden.com/zh-hans/architectures/"
+aliases:
+  - "/high-availability-architectures/"
+  - "/high-availability-software-for-application-clustering/high-availability-architectures/"
 description: "SafeKit 集群架构：实时复制的 mirror 集群、负载均衡的 farm 集群、双活及 N-1 冗余，无需 SAN。"
 category: "architectures"
 lang: "zh-hans"

@@ -1,6 +1,8 @@
 ---
 title: "High availability for physical security software"
 canonical: "https://safekit.eviden.com/use-cases/physical-security-software-redundancy/"
+aliases:
+  - "/physical-security-software-redundancy/"
 description: "Physical security redundancy with SafeKit: two-node cluster with synchronous replication and failover for video management, access control and SCADA."
 category: "use-cases"
 lang: "en"

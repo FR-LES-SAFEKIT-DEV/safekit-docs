@@ -1,6 +1,9 @@
 ---
 title: "Hyper-V failover cluster without shared storage"
 canonical: "https://safekit.eviden.com/solutions/hyper-v-replication-automatic-failover-load-balancing/"
+aliases:
+  - "/hyper-v-replication-automatic-failover-load-balancing/"
+  - "/products/high-availability-software-for-application-clustering/hyper-v-replication-automatic-failover-load-balancing/"
 description: "Hyper-V high availability without a SAN: SafeKit replicates virtual machines in real time between two servers and restarts them automatically on failure."
 category: "solutions"
 lang: "en"

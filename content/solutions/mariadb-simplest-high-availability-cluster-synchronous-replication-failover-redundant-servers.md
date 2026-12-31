@@ -1,6 +1,9 @@
 ---
 title: "MariaDB high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/"
+aliases:
+  - "/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/"
+  - "/products/high-availability-software-for-application-clustering/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/"
 description: "MariaDB high availability with SafeKit: two-node cluster with synchronous replication and automatic failover on Windows or Linux, with no SAN."
 category: "solutions"
 lang: "en"

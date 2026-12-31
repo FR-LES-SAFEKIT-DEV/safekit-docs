@@ -1,6 +1,9 @@
 ---
 title: "N-1 redundancy: one backup for N servers"
 canonical: "https://safekit.eviden.com/architectures/n-1-redundancy/"
+aliases:
+  - "/n-1-redundancy/"
+  - "/products/high-availability-software-for-application-clustering/n-1-redundancy/"
 description: "N-1 redundancy with SafeKit: N applications on N+1 servers share a single backup server, with real-time replication and automatic failover, without a SAN."
 category: "architectures"
 lang: "en"

@@ -1,6 +1,9 @@
 ---
 title: "Built-in load balancing and failover for NGINX"
 canonical: "https://safekit.eviden.com/solutions/nginx-the-simplest-load-balancing-cluster-with-failover/"
+aliases:
+  - "/nginx-the-simplest-load-balancing-cluster-with-failover/"
+  - "/products/high-availability-software-for-application-clustering/nginx-the-simplest-load-balancing-cluster-with-failover/"
 description: "NGINX load balancing and high availability with SafeKit: virtual IP, application monitoring and automatic failover on standard servers."
 category: "solutions"
 lang: "en"

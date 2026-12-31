@@ -1,6 +1,8 @@
 ---
 title: "Cloud high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/cloud-high-availability-cluster-synchronous-replication-failover/"
+aliases:
+  - "/cloud-high-availability-cluster-synchronous-replication-failover/"
 description: "High availability in any cloud with SafeKit: synchronous replication and automatic failover between two Windows or Linux VMs, with no cloud shared disk."
 category: "solutions"
 lang: "en"

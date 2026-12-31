@@ -1,6 +1,9 @@
 ---
 title: "SafeKit：SAN 不要のオールインワン高可用性ソフトウェア"
 canonical: "https://safekit.eviden.com/ja/product/"
+aliases:
+  - "/products/"
+  - "/products/high-availability-software-for-application-clustering/"
 description: "SafeKit は、リアルタイムレプリケーション、フェイルオーバー、ネットワーク負荷分散 1 つの製品に統合し、Windows および Linux に対応しています。共有ストレージは不要です。"
 category: "product"
 lang: "ja"

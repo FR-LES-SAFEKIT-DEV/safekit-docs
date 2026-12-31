@@ -1,6 +1,9 @@
 ---
 title: "High availability and disaster recovery with SafeKit"
 canonical: "https://safekit.eviden.com/best-practises/high-availability-disaster-recovery-hadr/"
+aliases:
+  - "/high-availability-disaster-recovery-hadr/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-disaster-recovery-hadr/"
 description: "Combine SafeKit high availability (synchronous replication, RPO 0) with asynchronous backups for off-site disaster recovery on Windows and Linux."
 category: "best-practises"
 lang: "en"

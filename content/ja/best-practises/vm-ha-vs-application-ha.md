@@ -1,6 +1,9 @@
 ---
 title: "VM HA とアプリケーション HA の比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/vm-ha-vs-application-ha/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/vm-ha-vs-application-ha/"
+  - "/vm-ha-vs-application-ha/"
 description: "VM HA とアプリケーション HA：SafeKit を vSphere HA、Hyper-V クラスター、StarWind VSAN、Proxmox VE HA と比較。共有ディスク不要。"
 category: "best-practises"
 lang: "ja"

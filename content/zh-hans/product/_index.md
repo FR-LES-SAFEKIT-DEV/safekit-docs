@@ -1,6 +1,8 @@
 ---
 title: "SafeKit：无需 SAN 的一体化高可用性软件"
 canonical: "https://safekit.eviden.com/zh-hans/product/"
+aliases:
+  - "/high-availability-software-for-application-clustering/"
 description: "SafeKit 将实时复制、故障转移和网络负载均衡结合到一款产品中，适用于 Windows 和 Linux，无需共享存储。"
 category: "product"
 lang: "zh-hans"

@@ -1,6 +1,9 @@
 ---
 title: "SafeKit free trial"
 canonical: "https://safekit.eviden.com/resources/safekit-free-trial/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/safekit-free-trial/"
+  - "/safekit-free-trial/"
 description: "Download the SafeKit free trial and test application-level or VM-level high availability on Windows and Linux, with failover."
 category: "resources"
 lang: "en"

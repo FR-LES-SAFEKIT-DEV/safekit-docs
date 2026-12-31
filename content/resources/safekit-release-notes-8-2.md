@@ -1,6 +1,9 @@
 ---
 title: "SafeKit 8.2 release notes"
 canonical: "https://safekit.eviden.com/resources/safekit-release-notes-8-2/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/safekit-release-notes-8-2/"
+  - "/safekit-release-notes-8-2/"
 description: "SafeKit 8.2 release notes: main changes, restrictions, known problems and migration instructions for Windows and Linux."
 category: "resources"
 lang: "en"

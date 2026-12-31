@@ -1,6 +1,8 @@
 ---
 title: "Install SafeKit for KVM high availability (kvm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-kvm/"
+aliases:
+  - "/safekit-quick-installation-guide-with-kvm/"
 description: "Step-by-step guide: install the SafeKit kvm.safe module for VM-level high availability, with replication and failover of KVM virtual machines on Linux."
 category: "quick-install"
 lang: "en"

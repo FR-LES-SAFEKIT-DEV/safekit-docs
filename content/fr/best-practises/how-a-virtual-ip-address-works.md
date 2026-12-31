@@ -1,6 +1,10 @@
 ---
 title: "Comment fonctionne une IP virtuelle en cluster ?"
 canonical: "https://safekit.eviden.com/fr/best-practises/how-a-virtual-ip-address-works/"
+aliases:
+  - "/best-practises/comment-fonctionne-une-adresse-ip-virtuelle/"
+  - "/comment-fonctionne-une-adresse-ip-virtuelle/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/comment-fonctionne-une-adresse-ip-virtuelle/"
 description: "Comment une IP virtuelle bascule : ARP gratuit dans un même sous-réseau, ou équilibreur de charge, routes cloud ou BGP entre sous-réseaux, expliqué avec SafeKit."
 category: "best-practises"
 lang: "fr"

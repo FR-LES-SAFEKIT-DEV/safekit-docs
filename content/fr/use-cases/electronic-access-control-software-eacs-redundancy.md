@@ -1,6 +1,10 @@
 ---
 title: "Haute disponibilité pour le contrôle d’accès (EACS)"
 canonical: "https://safekit.eviden.com/fr/use-cases/electronic-access-control-software-eacs-redundancy/"
+aliases:
+  - "/produits/haute-disponibilite-logiciel-clustering-application/redondance-logiciel-controle-acces-electroniques-eacs/"
+  - "/redondance-logiciel-controle-acces-electroniques-eacs/"
+  - "/use-cases/redondance-logiciel-controle-acces-electroniques-eacs/"
 description: "Redondance du contrôle d’accès (EACS) avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour Nedap, Siemens, HID et autres systèmes."
 category: "use-cases"
 lang: "fr"

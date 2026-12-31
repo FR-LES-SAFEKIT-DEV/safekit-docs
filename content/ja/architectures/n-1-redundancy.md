@@ -1,6 +1,9 @@
 ---
 title: "N-1 冗長構成：N 台のサーバーに 1 台のバックアップ"
 canonical: "https://safekit.eviden.com/ja/architectures/n-1-redundancy/"
+aliases:
+  - "/n-1-redundancy/"
+  - "/products/high-availability-software-for-application-clustering/n-1-redundancy/"
 description: "SafeKit の N-1 冗長化：N+1 台のサーバー上の N 個のアプリケーションが 1 台のバックアップサーバーを共有。リアルタイムレプリケーションと自動フェイルオーバー、SAN 不要。"
 category: "architectures"
 lang: "ja"

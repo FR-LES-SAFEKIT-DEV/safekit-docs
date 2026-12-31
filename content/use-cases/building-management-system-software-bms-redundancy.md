@@ -1,6 +1,9 @@
 ---
 title: "High availability for building management (BMS)"
 canonical: "https://safekit.eviden.com/use-cases/building-management-system-software-bms-redundancy/"
+aliases:
+  - "/building-management-system-software-bms-redundancy/"
+  - "/products/high-availability-software-for-application-clustering/building-management-system-software-bms-redundancy/"
 description: "BMS redundancy with SafeKit: two-node cluster with synchronous replication and failover for Siemens, Honeywell, Schneider and other building systems."
 category: "use-cases"
 lang: "en"

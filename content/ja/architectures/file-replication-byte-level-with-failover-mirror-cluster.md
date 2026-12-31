@@ -1,6 +1,9 @@
 ---
 title: "SafeKit mirror クラスター：リアルタイムレプリケーションとフェイルオーバー"
 canonical: "https://safekit.eviden.com/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/"
+aliases:
+  - "/file-replication-byte-level-with-failover-mirror-cluster/"
+  - "/products/high-availability-software-for-application-clustering/file-replication-byte-level-with-failover-mirror-cluster/"
 description: "SafeKit mirror クラスター：2 台の Windows または Linux サーバー間で、SAN 不要のバイトレベル同期ファイルレプリケーションと自動フェイルオーバーを実現します。"
 category: "architectures"
 lang: "ja"

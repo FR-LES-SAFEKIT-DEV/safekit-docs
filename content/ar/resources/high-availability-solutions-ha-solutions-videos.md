@@ -1,6 +1,9 @@
 ---
 title: "عروض فيديو SafeKit: التوافر العالي وتجاوز الفشل"
 canonical: "https://safekit.eviden.com/ar/resources/high-availability-solutions-ha-solutions-videos/"
+aliases:
+  - "/high-availability-software-for-application-clustering/high-availability-solutions-ha-solutions-videos/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-solutions-ha-solutions-videos/"
 description: "عروض توضيحية بالفيديو SafeKit: مجموعات من عقدتين مع النسخ المتماثل في الوقت الفعلي، وتجاوز الأعطال، وموازنة التحميل لـ SQL Server و Hyper-V و VMS والمزيد."
 category: "resources"
 lang: "ar"

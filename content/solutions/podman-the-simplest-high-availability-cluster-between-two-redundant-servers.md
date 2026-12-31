@@ -1,6 +1,9 @@
 ---
 title: "Podman high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
+aliases:
+  - "/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
+  - "/products/high-availability-software-for-application-clustering/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/"
 description: "Podman high availability with SafeKit: a simple Kubernetes alternative, with synchronous replication and active-active on 2 servers."
 category: "solutions"
 lang: "en"

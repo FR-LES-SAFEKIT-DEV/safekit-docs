@@ -1,6 +1,12 @@
 ---
 title: "SafeKit free one-month trial key"
 canonical: "https://safekit.eviden.com/resources/high-availability-and-load-balancing-cluster-key/"
+aliases:
+  - "/high-availability-and-load-balancing-cluster-key/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-and-load-balancing-cluster-key/"
+  - "/products/high-availability-software-for-application-clustering/safekit-free-trial-licence-key-high-availability/"
+  - "/resources/safekit-free-trial-licence-key-high-availability/"
+  - "/safekit-free-trial-licence-key-high-availability/"
 description: "Request a free one-month SafeKit key to test high availability, replication and load balancing clusters on Windows and Linux."
 category: "resources"
 lang: "en"

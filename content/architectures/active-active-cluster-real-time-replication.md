@@ -1,6 +1,8 @@
 ---
 title: "Active-active cluster with real-time replication"
 canonical: "https://safekit.eviden.com/architectures/active-active-cluster-real-time-replication/"
+aliases:
+  - "/active-active-cluster-real-time-replication/"
 description: "Active-active SafeKit cluster: two servers back each other up with several mirror modules, synchronous replication and mutual failover."
 category: "architectures"
 lang: "en"

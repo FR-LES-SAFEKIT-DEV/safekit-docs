@@ -1,6 +1,9 @@
 ---
 title: "High availability for SCADA and ICS"
 canonical: "https://safekit.eviden.com/use-cases/scada-software-redundancy-high-availability/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/scada-software-redundancy-high-availability/"
+  - "/scada-software-redundancy-high-availability/"
 description: "SCADA redundancy with SafeKit: two-node cluster with synchronous replication and failover for WinCC, Wonderware, iFix and other industrial systems."
 category: "use-cases"
 lang: "en"

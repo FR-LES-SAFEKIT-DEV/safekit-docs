@@ -1,6 +1,9 @@
 ---
 title: "同步复制与异步复制对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/"
+aliases:
+  - "/high-availability-software-for-application-clustering/synchronous-replication-vs-asynchronous-replication/"
+  - "/synchronous-replication-vs-asynchronous-replication/"
 description: "同步复制与异步复制：SafeKit 实现零数据丢失的 HA，Veeam、Commvault、Zerto 等备份工具负责数据保留。"
 category: "best-practises"
 lang: "zh-hans"

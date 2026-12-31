@@ -1,6 +1,9 @@
 ---
 title: "AWS load balancing with automatic failover"
 canonical: "https://safekit.eviden.com/solutions/aws-load-balancing-cluster-failover/"
+aliases:
+  - "/aws-load-balancing-cluster-failover/"
+  - "/products/high-availability-software-for-application-clustering/aws-load-balancing-cluster-failover/"
 description: "SafeKit farm clusters in AWS: application health checks for the AWS load balancer, automatic restart and failover of your application on Windows or Linux."
 category: "solutions"
 lang: "en"

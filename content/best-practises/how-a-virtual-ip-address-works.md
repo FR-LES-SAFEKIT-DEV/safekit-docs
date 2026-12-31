@@ -1,6 +1,9 @@
 ---
 title: "How does a virtual IP address work in a cluster?"
 canonical: "https://safekit.eviden.com/best-practises/how-a-virtual-ip-address-works/"
+aliases:
+  - "/how-a-virtual-ip-address-works/"
+  - "/products/high-availability-software-for-application-clustering/how-a-virtual-ip-address-works/"
 description: "How a virtual IP address moves during failover: gratuitous ARP in one subnet, or a load balancer, cloud routes or BGP across subnets, explained with SafeKit."
 category: "best-practises"
 lang: "en"

@@ -1,6 +1,10 @@
 ---
 title: "Haute disponibilité pour la sécurité physique"
 canonical: "https://safekit.eviden.com/fr/use-cases/physical-security-software-redundancy/"
+aliases:
+  - "/produits/haute-disponibilite-logiciel-clustering-application/redondance-logiciels-securite-physique/"
+  - "/redondance-logiciels-securite-physique/"
+  - "/use-cases/redondance-logiciels-securite-physique/"
 description: "Redondance de la sécurité physique avec SafeKit : cluster à deux nœuds avec réplication synchrone et basculement pour la gestion vidéo, le contrôle d’accès et le SCADA."
 category: "use-cases"
 lang: "fr"

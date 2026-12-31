@@ -1,6 +1,10 @@
 ---
 title: "Heartbeat, basculement et quorum dans un cluster"
 canonical: "https://safekit.eviden.com/fr/best-practises/heartbeat-failover-quorum-windows-linux-cluster/"
+aliases:
+  - "/best-practises/heartbeat-failover-quorum-cluster/"
+  - "/heartbeat-failover-quorum-cluster/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/heartbeat-failover-quorum-cluster/"
 description: "Comment heartbeat, basculement et quorum fonctionnent dans les clusters Windows et Linux, et comment SafeKit évite split brain sans disque de quorum."
 category: "best-practises"
 lang: "fr"

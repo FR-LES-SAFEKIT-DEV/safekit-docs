@@ -1,6 +1,9 @@
 ---
 title: "Built-in load balancing and failover for Linux"
 canonical: "https://safekit.eviden.com/solutions/linux-load-balancing-failover/"
+aliases:
+  - "/linux-load-balancing-failover/"
+  - "/products/high-availability-software-for-application-clustering/linux-load-balancing-failover/"
 description: "Linux load balancing and high availability with SafeKit: virtual IP, application monitoring and automatic failover on standard Linux servers."
 category: "solutions"
 lang: "en"

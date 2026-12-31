@@ -1,6 +1,9 @@
 ---
 title: "软件集群与硬件集群对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/clustering-software-vs-hardware-clustering/"
+aliases:
+  - "/clustering-software-vs-hardware-clustering/"
+  - "/high-availability-software-for-application-clustering/clustering-software-vs-hardware-clustering/"
 description: "软件集群与硬件集群：SafeKit 与 Dell、NetApp、Pure Storage 复制阵列及 F5 BIG-IP 负载均衡器的比较。"
 category: "best-practises"
 lang: "zh-hans"

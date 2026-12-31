@@ -1,6 +1,9 @@
 ---
 title: "Google Cloud high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/gcp-high-availability-cluster-synchronous-replication-failover/"
+aliases:
+  - "/gcp-high-availability-cluster-synchronous-replication-failover/"
+  - "/products/high-availability-software-for-application-clustering/gcp-high-availability-cluster-synchronous-replication-failover/"
 description: "High availability in Google Cloud with SafeKit: synchronous replication and automatic failover between two Windows or Linux VMs, with no shared disk."
 category: "solutions"
 lang: "en"

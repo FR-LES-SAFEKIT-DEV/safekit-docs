@@ -1,6 +1,10 @@
 ---
 title: "Réplication synchrone ou asynchrone"
 canonical: "https://safekit.eviden.com/fr/best-practises/synchronous-replication-vs-asynchronous-replication/"
+aliases:
+  - "/best-practises/replication-synchrone-versus-replication-asynchrone/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/replication-synchrone-versus-replication-asynchrone/"
+  - "/replication-synchrone-versus-replication-asynchrone/"
 description: "Réplication synchrone ou asynchrone : SafeKit pour une HA sans perte de données, des outils de sauvegarde comme Veeam, Commvault et Zerto pour la rétention."
 category: "best-practises"
 lang: "fr"

@@ -1,6 +1,9 @@
 ---
 title: "SAN ou NAS pour un cluster de basculement"
 canonical: "https://safekit.eviden.com/fr/best-practises/san-vs-nas-shared-storage-for-a-failover-cluster/"
+aliases:
+  - "/produits/haute-disponibilite-logiciel-clustering-application/san-vs-nas-shared-storage-for-a-failover-cluster/"
+  - "/san-vs-nas-shared-storage-for-a-failover-cluster/"
 description: "Stockage partagé SAN vs NAS pour les clusters de basculement : limites, coûts et risques, et pourquoi la réplication SafeKit supprime le besoin de stockage partagé."
 category: "best-practises"
 lang: "fr"

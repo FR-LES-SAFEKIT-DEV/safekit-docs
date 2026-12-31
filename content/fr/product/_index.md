@@ -1,6 +1,10 @@
 ---
 title: "SafeKit, logiciel tout-en-un de haute disponibilité sans SAN"
 canonical: "https://safekit.eviden.com/fr/product/"
+aliases:
+  - "/haute-disponibilite-logiciel-clustering-application/"
+  - "/produits/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/"
 description: "SafeKit combine la réplication en temps réel, le basculement et l’équilibrage de charge réseau dans un seul produit pour Windows et Linux, sans stockage partagé."
 category: "product"
 lang: "fr"

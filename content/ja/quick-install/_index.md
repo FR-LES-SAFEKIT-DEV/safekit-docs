@@ -1,6 +1,9 @@
 ---
 title: "SafeKit クイックインストールガイド"
 canonical: "https://safekit.eviden.com/ja/quick-install/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/safekit-quick-installation-guides/"
+  - "/safekit-quick-installation-guides/"
 description: "SafeKit クイックインストールガイド：SQL Server、Oracle、Hyper-V、Docker、およびクラウド向けの mirror および farm モジュールのステップバイステップ設定。"
 category: "quick-install"
 lang: "ja"

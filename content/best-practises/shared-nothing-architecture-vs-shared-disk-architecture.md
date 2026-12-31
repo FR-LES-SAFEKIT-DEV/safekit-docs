@@ -1,6 +1,9 @@
 ---
 title: "Shared-nothing vs. shared-disk architecture"
 canonical: "https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/shared-nothing-architecture-vs-shared-disk-architecture/"
+  - "/shared-nothing-architecture-vs-shared-disk-architecture/"
 description: "Shared-nothing vs shared-disk clusters: SafeKit vs Windows failover clustering, Pacemaker, Veritas InfoScale and NEC EXPRESSCLUSTER."
 category: "best-practises"
 lang: "en"

@@ -1,6 +1,9 @@
 ---
 title: "Data replication techniques for high availability"
 canonical: "https://safekit.eviden.com/best-practises/data-replication-techniques/"
+aliases:
+  - "/data-replication-techniques/"
+  - "/products/high-availability-software-for-application-clustering/data-replication-techniques/"
 description: "Database, disk and file replication compared: SQL Server Always On, Oracle Data Guard, PostgreSQL and MySQL vs SafeKit replication."
 category: "best-practises"
 lang: "en"

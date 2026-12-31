@@ -1,6 +1,9 @@
 ---
 title: "无共享与共享磁盘架构对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
+aliases:
+  - "/high-availability-software-for-application-clustering/shared-nothing-architecture-vs-shared-disk-architecture/"
+  - "/shared-nothing-architecture-vs-shared-disk-architecture/"
 description: "无共享与共享磁盘集群：SafeKit 与 Windows 故障转移集群、Pacemaker、Veritas InfoScale 和 NEC EXPRESSCLUSTER 的比较。"
 category: "best-practises"
 lang: "zh-hans"

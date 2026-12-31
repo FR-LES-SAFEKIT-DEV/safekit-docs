@@ -1,6 +1,9 @@
 ---
 title: "SafeKit クラスターのアーキテクチャ"
 canonical: "https://safekit.eviden.com/ja/architectures/"
+aliases:
+  - "/high-availability-architectures/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-architectures/"
 description: "SafeKit のクラスターアーキテクチャ：リアルタイムレプリケーションの mirror クラスター、負荷分散の farm クラスター、アクティブ/アクティブ、N-1 冗長化。SAN 不要。"
 category: "architectures"
 lang: "ja"

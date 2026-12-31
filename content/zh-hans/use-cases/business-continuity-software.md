@@ -1,6 +1,8 @@
 ---
 title: "多分支机构企业的高可用"
 canonical: "https://safekit.eviden.com/zh-hans/use-cases/business-continuity-software/"
+aliases:
+  - "/high-availability-software-for-application-clustering/business-continuity-software/"
 description: "分布式企业的高可用性：在每个分支机构部署相同的 SafeKit 集群，无需 SAN，也无需现场 IT 人员。"
 category: "use-cases"
 lang: "zh-hans"

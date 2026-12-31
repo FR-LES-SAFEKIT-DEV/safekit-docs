@@ -1,6 +1,9 @@
 ---
 title: "Business continuity and disaster recovery software"
 canonical: "https://safekit.eviden.com/use-cases/business-continuity-and-disaster-recovery-software/"
+aliases:
+  - "/business-continuity-and-disaster-recovery-software/"
+  - "/products/high-availability-software-for-application-clustering/business-continuity-and-disaster-recovery-software/"
 description: "Business continuity and disaster recovery with SafeKit: a two-node cluster across two server rooms, with synchronous replication and automatic failover."
 category: "use-cases"
 lang: "en"

@@ -1,6 +1,8 @@
 ---
 title: "SafeKit: All-in-One-Hochverfügbarkeitssoftware ohne SAN"
 canonical: "https://safekit.eviden.com/de/product/"
+aliases:
+  - "/products/"
 description: "SafeKit kombiniert Echtzeit-Replikation, Failover und Netzwerk-Lastverteilung in einem Produkt für Windows und Linux, ohne gemeinsam genutzten Speicher."
 category: "product"
 lang: "de"

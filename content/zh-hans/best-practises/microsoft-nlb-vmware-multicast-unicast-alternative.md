@@ -1,6 +1,9 @@
 ---
 title: "Microsoft NLB 负载均衡与 SafeKit 替代方案"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
+aliases:
+  - "/high-availability-software-for-application-clustering/microsoft-nlb-vmware-multicast-unicast-alternative/"
+  - "/microsoft-nlb-vmware-multicast-unicast-alternative/"
 description: "Microsoft NLB 已弃用：SafeKit 与 SLB、HAProxy、NGINX、Keepalived 和硬件负载均衡器的比较，无需交换机设置。"
 category: "best-practises"
 lang: "zh-hans"

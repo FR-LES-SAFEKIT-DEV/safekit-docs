@@ -1,6 +1,8 @@
 ---
 title: "SafeKit Smart Console: manage your cluster from your phone"
 canonical: "https://safekit.eviden.com/architectures/safekit-smart-console-your-high-availability-cluster-in-your-pocket/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/safekit-smart-console-your-high-availability-cluster-in-your-pocket/"
 description: "SafeKit Smart Console: configure and monitor your high availability clusters from a browser or a smartphone, with no code and with real-time notifications."
 category: "architectures"
 lang: "en"

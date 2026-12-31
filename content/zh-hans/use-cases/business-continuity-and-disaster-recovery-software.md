@@ -1,6 +1,8 @@
 ---
 title: "业务连续性与灾难恢复软件"
 canonical: "https://safekit.eviden.com/zh-hans/use-cases/business-continuity-and-disaster-recovery-software/"
+aliases:
+  - "/business-continuity-and-disaster-recovery-software/"
 description: "使用 SafeKit 实现业务连续性和灾难恢复：跨两个机房的双节点集群，同步复制和自动故障转移。"
 category: "use-cases"
 lang: "zh-hans"

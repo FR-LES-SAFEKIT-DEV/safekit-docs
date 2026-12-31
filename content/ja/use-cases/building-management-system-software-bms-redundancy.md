@@ -1,6 +1,9 @@
 ---
 title: "ビル管理（BMS）の高可用性"
 canonical: "https://safekit.eviden.com/ja/use-cases/building-management-system-software-bms-redundancy/"
+aliases:
+  - "/building-management-system-software-bms-redundancy/"
+  - "/products/high-availability-software-for-application-clustering/building-management-system-software-bms-redundancy/"
 description: "SafeKit による BMS 冗長化：Siemens、Honeywell、Schneider 等のビル設備向け、同期レプリケーションとフェイルオーバーの 2 ノードクラスター。"
 category: "use-cases"
 lang: "ja"

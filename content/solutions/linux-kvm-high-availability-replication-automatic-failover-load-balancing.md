@@ -1,6 +1,9 @@
 ---
 title: "Linux KVM failover cluster without shared storage"
 canonical: "https://safekit.eviden.com/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/"
+aliases:
+  - "/linux-kvm-high-availability-replication-automatic-failover-load-balancing/"
+  - "/products/high-availability-software-for-application-clustering/linux-kvm-high-availability-replication-automatic-failover-load-balancing/"
 description: "KVM high availability without a SAN: SafeKit replicates Linux virtual machines in real time between two servers and restarts them automatically on failure."
 category: "solutions"
 lang: "en"

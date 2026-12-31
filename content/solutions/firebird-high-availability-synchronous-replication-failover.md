@@ -1,6 +1,9 @@
 ---
 title: "Firebird high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/firebird-high-availability-synchronous-replication-failover/"
+aliases:
+  - "/firebird-high-availability-synchronous-replication-failover/"
+  - "/products/high-availability-software-for-application-clustering/firebird-high-availability-synchronous-replication-failover/"
 description: "Firebird high availability with SafeKit: two-node cluster with synchronous replication and automatic failover on Windows or Linux, with no SAN."
 category: "solutions"
 lang: "en"

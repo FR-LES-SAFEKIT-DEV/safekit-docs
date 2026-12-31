@@ -1,6 +1,8 @@
 ---
 title: "HA 文件复制与磁盘复制对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
+aliases:
+  - "/byte-level-file-replication-vs-block-level-disk-replication/"
 description: "文件复制与块复制：SafeKit 与 DRBD、Storage Replica、SIOS DataKeeper、OpenText（Double-Take）、Arcserve RHA 和 Neverfail 的比较。"
 category: "best-practises"
 lang: "zh-hans"

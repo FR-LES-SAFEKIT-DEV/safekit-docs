@@ -1,6 +1,9 @@
 ---
 title: "HA のファイルレプリケーションとディスクレプリケーションの比較"
 canonical: "https://safekit.eviden.com/ja/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
+aliases:
+  - "/byte-level-file-replication-vs-block-level-disk-replication/"
+  - "/products/high-availability-software-for-application-clustering/byte-level-file-replication-vs-block-level-disk-replication/"
 description: "ファイルとブロックのレプリケーション：SafeKit を DRBD、Storage Replica、SIOS DataKeeper、OpenText（Double-Take）、Arcserve RHA、Neverfail と比較。"
 category: "best-practises"
 lang: "ja"

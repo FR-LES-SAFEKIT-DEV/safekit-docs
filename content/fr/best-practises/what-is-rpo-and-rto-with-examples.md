@@ -1,6 +1,10 @@
 ---
 title: "Que sont RPO et RTO ? Définitions et exemples"
 canonical: "https://safekit.eviden.com/fr/best-practises/what-is-rpo-and-rto-with-examples/"
+aliases:
+  - "/best-practises/qu-est-ce-que-le-rto-rpo-avec-des-exemples/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/qu-est-ce-que-le-rto-rpo-avec-des-exemples/"
+  - "/qu-est-ce-que-le-rto-rpo-avec-des-exemples/"
 description: "RPO et RTO expliqués avec des exemples, et comment SafeKit atteint zéro perte de données (RPO 0) et un basculement automatique rapide pour la continuité d’activité."
 category: "best-practises"
 lang: "fr"

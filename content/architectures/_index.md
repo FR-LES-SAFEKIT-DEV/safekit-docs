@@ -1,6 +1,9 @@
 ---
 title: "SafeKit cluster architectures"
 canonical: "https://safekit.eviden.com/architectures/"
+aliases:
+  - "/high-availability-architectures/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-architectures/"
 description: "SafeKit cluster architectures: mirror clusters with real-time replication, farm clusters with load balancing, active-active and N-1 redundancy, with no SAN."
 category: "architectures"
 lang: "en"

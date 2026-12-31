@@ -1,6 +1,9 @@
 ---
 title: "What are RPO and RTO? Definitions and examples"
 canonical: "https://safekit.eviden.com/best-practises/what-is-rpo-and-rto-with-examples/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/what-is-rpo-and-rto-with-examples/"
+  - "/what-is-rpo-and-rto-with-examples/"
 description: "What RPO and RTO mean, with examples, and how SafeKit reaches zero data loss (RPO 0) and fast automatic failover for business continuity."
 category: "best-practises"
 lang: "en"

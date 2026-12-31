@@ -1,6 +1,9 @@
 ---
 title: "虚拟机级 HA 与应用级 HA 对比"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/vm-ha-vs-application-ha/"
+aliases:
+  - "/high-availability-software-for-application-clustering/vm-ha-vs-application-ha/"
+  - "/vm-ha-vs-application-ha/"
 description: "虚拟机 HA 与应用程序 HA：SafeKit 与 vSphere HA、Hyper-V 集群、StarWind VSAN 和 Proxmox VE HA 的比较，无需共享磁盘。"
 category: "best-practises"
 lang: "zh-hans"

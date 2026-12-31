@@ -1,6 +1,10 @@
 ---
 title: "Techniques de réplication des données pour la HA"
 canonical: "https://safekit.eviden.com/fr/best-practises/data-replication-techniques/"
+aliases:
+  - "/best-practises/techniques-de-replication-de-donnees/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/techniques-de-replication-de-donnees/"
+  - "/techniques-de-replication-de-donnees/"
 description: "Réplication base de données, disque ou fichier : SQL Server Always On, Oracle Data Guard, PostgreSQL et MySQL comparés à la réplication de fichiers SafeKit."
 category: "best-practises"
 lang: "fr"

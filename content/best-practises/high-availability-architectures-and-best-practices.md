@@ -1,6 +1,9 @@
 ---
 title: "High availability architectures and best practices"
 canonical: "https://safekit.eviden.com/best-practises/high-availability-architectures-and-best-practices/"
+aliases:
+  - "/high-availability-architectures-and-best-practices/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-architectures-and-best-practices/"
 description: "High availability architectures and best practices for application clustering: mirror and farm clusters, replication, failover."
 category: "best-practises"
 lang: "en"

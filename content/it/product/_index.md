@@ -1,6 +1,8 @@
 ---
 title: "SafeKit: software HA tutto in uno senza SAN"
 canonical: "https://safekit.eviden.com/it/product/"
+aliases:
+  - "/high-availability-software-for-application-clustering/"
 description: "SafeKit unisce replica in tempo reale, failover automatico e bilanciamento del carico di rete in un unico software per Windows e Linux, senza storage condiviso."
 category: "product"
 lang: "it"

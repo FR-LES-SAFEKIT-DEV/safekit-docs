@@ -1,6 +1,9 @@
 ---
 title: "SafeKit 一个月免费试用密钥"
 canonical: "https://safekit.eviden.com/zh-hans/resources/high-availability-and-load-balancing-cluster-key/"
+aliases:
+  - "/high-availability-and-load-balancing-cluster-key/"
+  - "/high-availability-software-for-application-clustering/high-availability-and-load-balancing-cluster-key/"
 description: "申请为期一个月的免费 SafeKit 密钥，在 Windows 和 Linux 上测试高可用性、复制和负载均衡集群。"
 category: "resources"
 lang: "zh-hans"

@@ -1,6 +1,12 @@
 ---
 title: "SafeKit の 1 か月無料試用キー"
 canonical: "https://safekit.eviden.com/ja/resources/high-availability-and-load-balancing-cluster-key/"
+aliases:
+  - "/high-availability-and-load-balancing-cluster-key/"
+  - "/products/high-availability-software-for-application-clustering/high-availability-and-load-balancing-cluster-key/"
+  - "/products/high-availability-software-for-application-clustering/safekit-free-trial-licence-key-high-availability/"
+  - "/resources/safekit-free-trial-licence-key-high-availability/"
+  - "/safekit-free-trial-licence-key-high-availability/"
 description: "SafeKit の 1 か月無料キーをお申し込みいただき、Windows と Linux で高可用性、レプリケーション、負荷分散クラスターをお試しください。"
 category: "resources"
 lang: "ja"

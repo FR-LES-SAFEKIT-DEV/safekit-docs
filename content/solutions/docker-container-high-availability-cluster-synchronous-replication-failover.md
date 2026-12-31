@@ -1,6 +1,9 @@
 ---
 title: "Docker high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
+aliases:
+  - "/docker-container-high-availability-cluster-synchronous-replication-failover/"
+  - "/products/high-availability-software-for-application-clustering/docker-container-high-availability-cluster-synchronous-replication-failover/"
 description: "Docker high availability with SafeKit: a simple Kubernetes alternative, with synchronous replication and active-active on 2 servers."
 category: "solutions"
 lang: "en"

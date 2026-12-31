@@ -1,6 +1,9 @@
 ---
 title: "Microsoft NLB load balancing and the SafeKit alternative"
 canonical: "https://safekit.eviden.com/best-practises/microsoft-nlb-vmware-multicast-unicast-alternative/"
+aliases:
+  - "/microsoft-nlb-vmware-multicast-unicast-alternative/"
+  - "/products/high-availability-software-for-application-clustering/microsoft-nlb-vmware-multicast-unicast-alternative/"
 description: "Microsoft NLB is deprecated: SafeKit compared with SLB, HAProxy, NGINX, Keepalived and hardware load balancers, no switch settings."
 category: "best-practises"
 lang: "en"

@@ -1,6 +1,8 @@
 ---
 title: "SafeKit: SAN 없는 올인원 고가용성 소프트웨어"
 canonical: "https://safekit.eviden.com/ko/product/"
+aliases:
+  - "/high-availability-software-for-application-clustering/"
 description: "SafeKit은 Windows 및 Linux용 단일 제품으로 실시간 복제, 장애 조치 및 네트워크 부하 분산을 결합하며 공유 스토리지가 필요 없습니다."
 category: "product"
 lang: "ko"

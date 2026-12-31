@@ -1,6 +1,9 @@
 ---
 title: "Built-in load balancing and failover for IIS"
 canonical: "https://safekit.eviden.com/solutions/iis-load-balancing-failover/"
+aliases:
+  - "/iis-load-balancing-failover/"
+  - "/products/high-availability-software-for-application-clustering/iis-load-balancing-failover/"
 description: "IIS load balancing and high availability with SafeKit: virtual IP, application monitoring and automatic failover on standard Windows servers."
 category: "solutions"
 lang: "en"

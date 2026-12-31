@@ -1,6 +1,10 @@
 ---
 title: "SafeKit-Videodemos: Hochverfügbarkeit und Failover"
 canonical: "https://safekit.eviden.com/de/resources/high-availability-solutions-ha-solutions-videos/"
+aliases:
+  - "/high-availability-solutions-ha-solutions-videos/"
+  - "/hochverfuegbarkeit/high-availability-solutions-ha-solutions-videos/"
+  - "/products/hochverfuegbarkeit/high-availability-solutions-ha-solutions-videos/"
 description: "SafeKit-Videodemos: Zwei-Knoten-Cluster mit Echtzeit-Replikation, Failover und Lastausgleich für SQL Server, Hyper-V, VMS und mehr."
 category: "resources"
 lang: "de"

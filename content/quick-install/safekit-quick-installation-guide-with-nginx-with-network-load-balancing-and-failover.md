@@ -1,6 +1,8 @@
 ---
 title: "Install SafeKit for NGINX load balancing (farm.safe)"
 canonical: "https://safekit.eviden.com/quick-install/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/"
+aliases:
+  - "/safekit-quick-installation-guide-with-nginx-with-network-load-balancing-and-failover/"
 description: "Step-by-step guide: install the SafeKit farm.safe module on Windows or Linux for network load balancing and failover of NGINX servers."
 category: "quick-install"
 lang: "en"

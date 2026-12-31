@@ -1,6 +1,8 @@
 ---
 title: "Built-in load balancing and failover for Windows"
 canonical: "https://safekit.eviden.com/solutions/windows-load-balancing-failover/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/windows-load-balancing-failover/"
 description: "Windows load balancing and high availability with SafeKit: virtual IP, application monitoring and failover on standard servers."
 category: "solutions"
 lang: "en"

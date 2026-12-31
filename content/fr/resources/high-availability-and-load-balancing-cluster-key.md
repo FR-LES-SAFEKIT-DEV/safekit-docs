@@ -1,6 +1,13 @@
 ---
 title: "Clé d’essai SafeKit gratuite d’un mois"
 canonical: "https://safekit.eviden.com/fr/resources/high-availability-and-load-balancing-cluster-key/"
+aliases:
+  - "/licence-essai-gratuit-haute-disponibilite-safekit/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/licence-essai-gratuit-haute-disponibilite-safekit/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/test-cluster-haute-disponibilite-partage-de-charge-cle/"
+  - "/resources/safekit-free-trial-licence-key-high-availability/"
+  - "/resources/test-cluster-haute-disponibilite-partage-de-charge-cle/"
+  - "/test-cluster-haute-disponibilite-partage-de-charge-cle/"
 description: "Demandez une clé SafeKit gratuite d’un mois pour tester des clusters de haute disponibilité, de réplication et d’équilibrage de charge sous Windows et Linux."
 category: "resources"
 lang: "fr"

@@ -3,6 +3,8 @@ title: "SafeKit トレーニング：無料オンライン認定"
 canonical: "https://safekit.eviden.com/ja/training/"
 aliases:
   - "/resources/safekit-on-line-training/"
+  - "/products/high-availability-software-for-application-clustering/safekit-on-line-training/"
+  - "/safekit-on-line-training/"
 description: "SafeKit 無料オンライン研修と認定資格：インストール、ウェブコンソール、コマンドライン、設定、トラブルシューティング。"
 category: "resources"
 lang: "ja"

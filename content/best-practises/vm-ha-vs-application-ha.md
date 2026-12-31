@@ -1,6 +1,10 @@
 ---
 title: "VM HA vs. application HA"
 canonical: "https://safekit.eviden.com/best-practises/vm-ha-vs-application-ha/"
+aliases:
+  - "/high-availability-software-for-application-clustering/vm-ha-vs-application-ha/"
+  - "/products/high-availability-software-for-application-clustering/vm-ha-vs-application-ha/"
+  - "/vm-ha-vs-application-ha/"
 description: "VM HA vs application HA: SafeKit compared with vSphere HA, Hyper-V clusters, StarWind VSAN and Proxmox VE HA, without a shared disk."
 category: "best-practises"
 lang: "en"

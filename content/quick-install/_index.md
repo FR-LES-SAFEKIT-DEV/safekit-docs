@@ -1,6 +1,9 @@
 ---
 title: "SafeKit quick installation guides"
 canonical: "https://safekit.eviden.com/quick-install/"
+aliases:
+  - "/products/high-availability-software-for-application-clustering/safekit-quick-installation-guides/"
+  - "/safekit-quick-installation-guides/"
 description: "SafeKit quick installation guides: step-by-step setup of mirror and farm modules for SQL Server, Oracle, Hyper-V, Docker and cloud."
 category: "quick-install"
 lang: "en"
