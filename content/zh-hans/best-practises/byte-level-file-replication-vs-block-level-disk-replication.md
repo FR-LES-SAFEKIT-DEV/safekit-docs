@@ -18,7 +18,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaFaq: [{"question": "SafeKit 能否替代 DRBD、Storage Replica 或 SIOS DataKeeper？", "answer": "**可以，适用于两台服务器之间的同步复制**。DRBD、Storage Replica 和 SIOS DataKeeper 在块级复制整个卷。自动故障转移由集群管理器提供：SIOS DataKeeper Cluster Edition 和集群模式下的 Storage Replica 使用 Windows Server Failover Clustering，DRBD 通常使用 Pacemaker，而 SIOS LifeKeeper 在 Windows 和 Linux 上与 DataKeeper 一起销售。SafeKit 在文件级复制应用程序目录，即使目录位于系统盘上也可以，无需在每台服务器上准备相同大小的专用卷，并将故障转移、虚拟 IP 地址和应用程序监控集成在同一产品中，并且只会故障转移到数据已同步的服务器。如果必须复制整个卷而不论其内容，或者数据包含数百万个文件，块级复制仍然是合适的选择。"}, {"question": "块复制和 SafeKit 分别如何处理脑裂？", "answer": "**在块级复制中，脑裂由集群管理器处理**。双节点 Windows Server Failover Clustering 集群通常会配置见证（磁盘、文件共享或云）以维持仲裁，Pacemaker 集群则依赖隔离（fencing）或仲裁设备。SafeKit 自行处理脑裂，无需第三台机器、仲裁磁盘或专用心跳线路：网络隔离后，应用程序只在一台服务器上运行，数据保持一致。"}, {"question": "SafeKit 与 OpenText Availability（Carbonite）、Arcserve RHA 或 Neverfail 相比如何？", "answer": "**这些产品同样在字节级复制文件更改并自动故障转移，但取舍不同**。OpenText Availability（原 Carbonite Availability）和 Arcserve RHA 在 Windows 和 Linux 上异步复制：尚未发送到副本服务器的最新写入可能在故障转移时丢失。Neverfail Continuous 复制文件和注册表的更改，并克隆服务器标识，使两台服务器使用相同的名称和 IP 地址。SafeKit 在 Windows 和 Linux 上同步复制应用程序目录，因此故障转移不会丢失已提交的数据，同一产品还提供带网络负载均衡的场集群，以及使用两个应用程序模块的双活镜像集群。对于因延迟而无法使用同步复制的远距离灾难恢复，异步复制产品仍然是合适的选择。"}]
+schemaFaq: [{"question": "SafeKit 能否替代 DRBD、Storage Replica、SIOS DataKeeper、NEC EXPRESSCLUSTER、Veritas InfoScale、OpenText、Arcserve 或 Neverfail？", "answer": "**能，适用于两台服务器之间的同步复制和自动故障转移**。DRBD、Storage Replica 和 SIOS DataKeeper 依赖独立的集群管理器（Pacemaker、Windows Server Failover Clustering 或 SIOS LifeKeeper），NEC EXPRESSCLUSTER X 和 Veritas InfoScale 自带集群管理器，而 OpenText Availability、Arcserve RHA 和 Neverfail Continuous 复制文件并在故障转移时接管服务器标识。SafeKit 在文件级复制应用程序目录，即使目录位于系统盘上也可以，无需在每台服务器上准备相同大小的专用卷，并将故障转移、虚拟 IP 地址和应用程序监控集成在同一产品中，并且只会故障转移到数据已同步的服务器。如果必须复制整个卷而不论其内容，或者数据包含数百万个文件，块级复制仍然是合适的选择。"}, {"question": "块复制和 SafeKit 分别如何处理脑裂？", "answer": "**在块级复制中，脑裂由集群管理器处理**。双节点 Windows Server Failover Clustering 集群通常会配置见证（磁盘、文件共享或云）以维持仲裁，Pacemaker 集群则依赖隔离（fencing）或仲裁设备。NEC EXPRESSCLUSTER X 通过 ping 或 HTTP 目标，或通过见证服务器解决网络分区问题。SafeKit 自行处理脑裂，无需第三台机器、仲裁磁盘或专用心跳线路：网络隔离后，应用程序只在一台服务器上运行，数据保持一致。"}, {"question": "SafeKit 与 OpenText Availability（Carbonite）、Arcserve RHA 或 Neverfail 相比如何？", "answer": "**这些产品同样在字节级复制文件更改并自动故障转移，但取舍不同**。OpenText Availability（原 Carbonite Availability）和 Arcserve RHA 在 Windows 和 Linux 上异步复制：尚未发送到副本服务器的最新写入可能在故障转移时丢失。Neverfail Continuous 复制文件和注册表的更改，并克隆服务器标识，使两台服务器使用相同的名称和 IP 地址。SafeKit 也可以通过其 Hyper-V 和 KVM 模块（hyperv.safe 和 kvm.safe）保留计算机的完整标识：整个虚拟机连同其操作系统、主机名、IP 地址和 Windows 注册表一起同步复制，并在另一台服务器上重新启动。每个虚拟机在各自的模块中运行，因此两台服务器都可以处于活动状态：您可以选择要复制的虚拟机以及每个虚拟机运行的服务器，这比主动/被动的备用服务器更灵活。SafeKit 在 Windows 和 Linux 上同步复制应用程序目录，因此故障转移不会丢失已提交的数据，同一产品还提供带网络负载均衡的场集群，以及使用两个应用程序模块的双活镜像集群。对于因延迟而无法使用同步复制的远距离灾难恢复，异步复制产品仍然是合适的选择。"}]
 schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "SIOS LifeKeeper", "maker": "SIOS Technology"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "Veritas InfoScale Volume Replicator", "maker": "Arctera"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
@@ -93,17 +93,31 @@ schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server S
 
 ## 常见问题：文件复制与块复制 {#faq-file-replication-vs-block-replication}
 
-### SafeKit 能否替代 DRBD、Storage Replica 或 SIOS DataKeeper？ {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
+### SafeKit 能否替代 DRBD、Storage Replica、SIOS DataKeeper、NEC EXPRESSCLUSTER、Veritas InfoScale、OpenText、Arcserve 或 Neverfail？ {#is-safekit-an-alternative-to-drbd-storage-replica-or-sios-datakeeper}
 
-**可以，适用于两台服务器之间的同步复制**。DRBD、Storage Replica 和 SIOS DataKeeper 在块级复制整个卷。自动故障转移由集群管理器提供：SIOS DataKeeper Cluster Edition 和集群模式下的 Storage Replica 使用 Windows Server Failover Clustering，DRBD 通常使用 Pacemaker，而 SIOS LifeKeeper 在 Windows 和 Linux 上与 DataKeeper 一起销售。SafeKit 在文件级复制应用程序目录，即使目录位于系统盘上也可以，无需在每台服务器上准备相同大小的专用卷，并将故障转移、虚拟 IP 地址和应用程序监控集成在同一产品中，并且只会故障转移到数据已同步的服务器。如果必须复制整个卷而不论其内容，或者数据包含数百万个文件，块级复制仍然是合适的选择。
+**能，适用于两台服务器之间的同步复制和自动故障转移**。这些产品的区别在于复制的对象以及触发故障转移的方式：
+
+产品 | 复制 | 故障转移  
+---|---|---  
+DRBD | 块级，同步（协议 C）或异步 | 独立的集群管理器，通常为带隔离（fencing）的 Pacemaker  
+Microsoft Storage Replica | 块级（卷），同步或异步 | 延伸集群中的 Windows Server Failover Clustering；两台独立服务器之间需手动切换  
+SIOS DataKeeper | 块级（卷），同步或异步 | Windows Server Failover Clustering（Cluster Edition）或 SIOS LifeKeeper  
+NEC EXPRESSCLUSTER X | 块级（镜像磁盘），同步或异步 | 内置集群管理器：镜像磁盘、应用程序和浮动 IP 地址一起故障转移  
+Veritas InfoScale Volume Replicator | 块级（卷），同步或异步 | InfoScale Availability（Cluster Server）  
+OpenText Availability (Carbonite) | 文件（字节级），异步 | 内置，自动或手动：目标服务器接管源服务器的标识（IP 地址或 DNS 更新）  
+Arcserve RHA | 文件（字节级），异步 | 内置，自动或手动：迁移 IP 地址、DNS 重定向或切换计算机名  
+Neverfail Continuous | 文件和注册表的更改 | 内置：克隆的备用服务器接管整个服务器标识（主动/被动）  
+**SafeKit** | **文件（文件中更改的字节），同步** | **内置：通过虚拟 IP 重启应用程序、应用程序检查器、无需第三台机器的脑裂处理；通过 hyperv.safe 和 kvm.safe 以主动/主动方式保护整个虚拟机**  
+
+SafeKit 在文件级复制应用程序目录，即使目录位于系统盘上也可以，无需在每台服务器上准备相同大小的专用卷，并将故障转移、虚拟 IP 地址和应用程序监控集成在同一产品中，并且只会故障转移到数据已同步的服务器。如果必须复制整个卷而不论其内容，或者数据包含数百万个文件，块级复制仍然是合适的选择。
 
 ### 块复制和 SafeKit 分别如何处理脑裂？ {#how-is-split-brain-handled-with-block-replication-and-safekit}
 
-**在块级复制中，脑裂由集群管理器处理**。双节点 Windows Server Failover Clustering 集群通常会配置见证（磁盘、文件共享或云）以维持仲裁，Pacemaker 集群则依赖隔离（fencing）或仲裁设备。SafeKit 自行处理脑裂，无需第三台机器、仲裁磁盘或专用心跳线路：网络隔离后，应用程序只在一台服务器上运行，数据保持一致。
+**在块级复制中，脑裂由集群管理器处理**。双节点 Windows Server Failover Clustering 集群通常会配置见证（磁盘、文件共享或云）以维持仲裁，Pacemaker 集群则依赖隔离（fencing）或仲裁设备。NEC EXPRESSCLUSTER X 通过 ping 或 HTTP 目标，或通过见证服务器解决网络分区问题。SafeKit 自行处理脑裂，无需第三台机器、仲裁磁盘或专用心跳线路：网络隔离后，应用程序只在一台服务器上运行，数据保持一致。
 
 ### SafeKit 与 OpenText Availability（Carbonite）、Arcserve RHA 或 Neverfail 相比如何？ {#how-does-safekit-compare-with-opentext-availability-arcserve-rha-or-neverfail}
 
-**这些产品同样在字节级复制文件更改并自动故障转移，但取舍不同**。OpenText Availability（原 Carbonite Availability）和 Arcserve RHA 在 Windows 和 Linux 上异步复制：尚未发送到副本服务器的最新写入可能在故障转移时丢失。Neverfail Continuous 复制文件和注册表的更改，并克隆服务器标识，使两台服务器使用相同的名称和 IP 地址。SafeKit 在 Windows 和 Linux 上同步复制应用程序目录，因此故障转移不会丢失已提交的数据，同一产品还提供带网络负载均衡的场集群，以及使用两个应用程序模块的双活镜像集群。对于因延迟而无法使用同步复制的远距离灾难恢复，异步复制产品仍然是合适的选择。
+**这些产品同样在字节级复制文件更改并自动故障转移，但取舍不同**。OpenText Availability（原 Carbonite Availability）和 Arcserve RHA 在 Windows 和 Linux 上异步复制：尚未发送到副本服务器的最新写入可能在故障转移时丢失。Neverfail Continuous 复制文件和注册表的更改，并克隆服务器标识，使两台服务器使用相同的名称和 IP 地址。SafeKit 也可以通过其 Hyper-V 和 KVM 模块（hyperv.safe 和 kvm.safe）保留计算机的完整标识：整个虚拟机连同其操作系统、主机名、IP 地址和 Windows 注册表一起同步复制，并在另一台服务器上重新启动。每个虚拟机在各自的模块中运行，因此两台服务器都可以处于活动状态：您可以选择要复制的虚拟机以及每个虚拟机运行的服务器，这比主动/被动的备用服务器更灵活。SafeKit 在 Windows 和 Linux 上同步复制应用程序目录，因此故障转移不会丢失已提交的数据，同一产品还提供带网络负载均衡的场集群，以及使用两个应用程序模块的双活镜像集群。对于因延迟而无法使用同步复制的远距离灾难恢复，异步复制产品仍然是合适的选择。
 
 DRBD 和 LINBIT 是 LINBIT 的商标。Microsoft 和 Windows Server 是 Microsoft Corporation 的商标。SIOS DataKeeper 和 SIOS LifeKeeper 是 SIOS Technology Corp. 的商标。OpenText 和 Carbonite 是 Open Text Corporation 或其附属公司的商标。Arcserve 是 Arcserve, LLC 的商标。Neverfail 是 Neverfail LLC 的商标。
 
