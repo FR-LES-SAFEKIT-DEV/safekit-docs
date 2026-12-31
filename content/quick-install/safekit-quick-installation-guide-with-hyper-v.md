@@ -34,6 +34,10 @@ Step-by-step guide: install the SafeKit hyperv.safe module for VM-level high ava
 
 ![Install SafeKit for Hyper-V high availability (hyperv.safe)](/images/en/safekit-vm-repli-720-720-install.svg "w:512")
 
+To run several virtual machines in an active-active cluster, deploy the **hyperv.safe** module several times under different names, one module for each virtual machine. Apply this installation guide once for each module, with the name of the virtual machine. You can then choose the primary server of each module to share the load between the two servers.
+
+![SafeKit Hyper-V active-active cluster: VM 1 is primary on server 1 and VM 2 on server 2, each replicated in real time to the other server](/images/en/safekit-hyperv-active-active-720-720.svg "w:512")
+
 
 {{%  insert-safekit-mirror-guide-en app="Hyper-V" mod="hyperv"  %}}
  

@@ -36,6 +36,10 @@ schemaType: "TechArticle"
 
 ![安装 SafeKit：Hyper-V 高可用（hyperv.safe）](/images/zh-hans/safekit-vm-repli-720-720-install.svg "w:512")
 
+要在主动-主动集群中运行多个虚拟机，请以不同的名称多次部署 **hyperv.safe** 模块，每个虚拟机使用一个模块。对每个模块按虚拟机名称各应用一次本安装指南。然后，您可以为每个模块选择主服务器，以在两台服务器之间分配负载。
+
+![SafeKit Hyper-V 主动-主动集群：虚拟机 1 在服务器 1 上为主，虚拟机 2 在服务器 2 上为主，各自实时复制到另一台服务器](/images/zh-hans/safekit-hyperv-active-active-720-720.svg "w:512")
+
 
 {{%  insert-safekit-mirror-guide-zh-hans app="Hyper-V" mod="hyperv"  %}}
  

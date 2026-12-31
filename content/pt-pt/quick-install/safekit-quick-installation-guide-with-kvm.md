@@ -35,6 +35,10 @@ Guia passo a passo: instale o módulo SafeKit kvm.safe para alta disponibilidade
 
 ![Instalar SafeKit: alta disponibilidade de KVM (kvm.safe)](/images/pt-pt/safekit-kvm-repli-720-720-install.svg "w:512")
 
+Para executar várias máquinas virtuais num cluster ativo-ativo, implemente o módulo **kvm.safe** várias vezes com nomes diferentes, um módulo para cada máquina virtual. Aplique este guia de instalação uma vez para cada módulo, com o nome da máquina virtual. Em seguida, pode escolher o servidor primário de cada módulo para repartir a carga entre os dois servidores.
+
+![Cluster KVM ativo-ativo SafeKit: a VM 1 é primária no servidor 1 e a VM 2 no servidor 2, cada uma replicada em tempo real no outro servidor](/images/pt-pt/safekit-kvm-active-active-720-720.svg "w:512")
+
 
 {{%  insert-safekit-mirror-guide-pt-pt app="KVM" mod="kvm"  %}}
  

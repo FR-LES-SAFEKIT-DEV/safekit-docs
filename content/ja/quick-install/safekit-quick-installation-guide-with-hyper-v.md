@@ -36,6 +36,10 @@ schemaType: "TechArticle"
 
 ![SafeKit のインストール：Hyper-V の高可用性（hyperv.safe）](/images/ja/safekit-vm-repli-720-720-install.svg "w:512")
 
+複数の仮想マシンをアクティブ/アクティブクラスターで実行するには、**hyperv.safe** モジュールを異なる名前で複数回デプロイし、仮想マシンごとに 1 つのモジュールを使用します。モジュールごとに、仮想マシン名を指定してこのインストールガイドを 1 回ずつ適用します。その後、各モジュールのプライマリサーバーを選択して、2 台のサーバー間で負荷を分散できます。
+
+![SafeKit Hyper-V アクティブ/アクティブクラスター：VM 1 はサーバー 1、VM 2 はサーバー 2 でプライマリとなり、それぞれもう一方のサーバーにリアルタイムでレプリケートされます](/images/ja/safekit-hyperv-active-active-720-720.svg "w:512")
+
 
 {{%  insert-safekit-mirror-guide-ja app="Hyper-V" mod="hyperv"  %}}
  
