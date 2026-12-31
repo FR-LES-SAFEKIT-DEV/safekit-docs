@@ -161,9 +161,11 @@ Also: a recognized solution on the physical security market
 ### Virtual Machine clusters
 
 - [Simple Hyper-V High Availability Without Shared Storage (SAN)](https://safekit.eviden.com/solutions/hyper-v-replication-automatic-failover-load-balancing/)
-  Topics: How does SafeKit implement a high availability cluster for without a SAN?
+  Topics: How does SafeKit implement a high availability cluster for your critical applications without a SAN?, Comparison of VM HA solutions on the market
+  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
 - [Simple Linux KVM High Availability without Shared Storage](https://safekit.eviden.com/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
-  Topics: SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM cluster work?, Comparison: SafeKit vs. traditional clustering, Video guide: configuring a SafeKit KVM cluster, How does SafeKit implement a high availability cluster for without a SAN?
+  Topics: SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM cluster work?, Comparison: SafeKit vs. traditional clustering, Video guide: configuring a SafeKit KVM cluster, How does SafeKit implement a high availability cluster for your critical applications without a SAN?, Comparison of VM HA solutions on the market
+  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
 
 ### Container clusters
 Also: comparison vs. open-source Linux HA (Pacemaker/Corosync/DRBD)
@@ -310,7 +312,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Compared with: Veeam Backup & Replication, Commvault Cloud, Zerto
 
 - [VM HA vs. Application HA: Choose Your Redundancy Level with SafeKit](https://safekit.eviden.com/best-practises/vm-ha-vs-application-ha/)
-  Topics: Choosing Your High Availability Strategy: VM HA vs. Application HA, Comparison of VM HA solutions
+  Topics: Choosing Your High Availability Strategy: VM HA vs. Application HA, Comparison of VM HA solutions on the market
   Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
 
 - [What are RPO and RTO? Definitions, Examples, and HA Strategies](https://safekit.eviden.com/best-practises/what-is-rpo-and-rto-with-examples/)

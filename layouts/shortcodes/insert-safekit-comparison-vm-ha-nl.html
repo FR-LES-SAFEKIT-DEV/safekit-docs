@@ -1,0 +1,19 @@
+{{/* Shortcode: insert-safekit-comparison-vm-ha-nl — 3 instances: VM HA vs. application HA, Hyper-V and KVM solution pages */}}
+{{/* Parameters: none */}}
+
+## VM-HA-oplossingen op de markt vergeleken {#vm-ha-solutions-without-a-san}
+
+Ook andere oplossingen starten virtuele machines na een storing opnieuw op een andere host. De meeste steunen op gedeelde opslag, of op een softwarelaag die de lokale schijven van de hosts omzet in gedeelde opslag.
+
+Oplossing | Opslag van de virtuele machines | Replicatie tussen hosts | Failover
+---|---|---|---
+VMware vSphere HA | Gedeelde datastore (SAN of NFS) of vSAN | Synchroon met vSAN | Herstart van de VM door vSphere HA
+Hyper-V + Windows Server Failover Clustering | Cluster Shared Volumes op een SAN, of Storage Spaces Direct | Storage Replica in een stretched cluster (synchroon of asynchroon) | Herstart van de VM door Windows Server Failover Clustering
+StarWind Virtual SAN | Lokale schijven die als gedeelde iSCSI- of NVMe-oF-opslag aan Hyper-V, vSphere of Proxmox VE worden aangeboden | Synchrone spiegeling | Herstart van de VM door het hypervisorcluster
+Proxmox VE HA | Gedeelde opslag, Ceph of lokale ZFS | Ceph, of ZFS-opslagreplicatie elke minuut of minder vaak | Herstart van de VM door Proxmox VE HA
+Nutanix AHV | Gedistribueerde opslag op de lokale schijven van de nodes | Synchroon, 2 of 3 kopieën van de gegevens (RF2 of RF3) | Herstart van de VM door AHV HA
+SafeKit VM HA (Hyper-V, KVM) | Lokale schijven van twee servers | Synchroon, op bestandsniveau | Herstart van de VM door SafeKit
+
+Op Windows Server Standard repliceert Storage Replica slechts één volume van maximaal 2 TB. Proxmox VE documenteert dat bij de combinatie van HA met ZFS-opslagreplicatie de gegevens die sinds de laatste replicatie zijn geschreven, verloren kunnen gaan. StarWind Virtual SAN maakt sinds 2025 deel uit van DataCore. Een standaard Nutanix-cluster heeft minstens drie nodes nodig. Een Nutanix-cluster met twee nodes, bedoeld voor externe locaties, heeft een witness-VM buiten het cluster nodig, wordt alleen op bepaalde hardware ondersteund en kan niet worden uitgebreid.
+
+VMware, vSphere en vSAN zijn handelsmerken van Broadcom Inc. Microsoft, Windows Server en Hyper-V zijn handelsmerken van Microsoft Corporation. StarWind en DataCore zijn handelsmerken van DataCore Software Corporation. Proxmox is een handelsmerk van Proxmox Server Solutions GmbH. Nutanix en AHV zijn handelsmerken van Nutanix, Inc. Andere namen zijn handelsmerken van hun respectieve eigenaars.

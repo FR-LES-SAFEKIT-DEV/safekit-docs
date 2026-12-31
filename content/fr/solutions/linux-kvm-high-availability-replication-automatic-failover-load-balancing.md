@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/fr/solutions/linux-kvm-high-availability-
 description: "Haute disponibilité KVM sans SAN : SafeKit réplique les machines virtuelles Linux en temps réel entre deux serveurs et les redémarre automatiquement en cas de panne."
 category: "solutions"
 lang: "fr"
-topics: "SafeKit : cluster KVM à 2 nœuds sans SAN, Comment fonctionne le cluster KVM SafeKit ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et le clustering traditionnel, Guide vidéo : configurer un cluster KVM SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour sans SAN ?"
-hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster"
+topics: "SafeKit : cluster KVM à 2 nœuds sans SAN, Comment fonctionne le cluster KVM SafeKit ?, Limitations de la haute disponibilité SafeKit, Comparaison : SafeKit et le clustering traditionnel, Guide vidéo : configurer un cluster KVM SafeKit, Comment SafeKit met-il en œuvre un cluster de haute disponibilité pour vos applications critiques sans SAN ?, Comparatif des solutions de HA de VM du marché"
+hashpart: "safekit-kvm-tco, safekit-kvm-ha-how-it-works, safekit-ha-limitations, safekit-kvm-ha-comparison, videoguide-safekit-kvm-cluster, safekit-kvm-ha-cluster, vm-ha-solutions-without-a-san"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 32 expressions"
 image: "/images/en/safekit-high-availability-solutions-vm.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vm.webp"
@@ -18,6 +18,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["KVM"]
+schemaMentions: [{"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "VMware vSAN", "maker": "Broadcom"}, {"name": "Microsoft Hyper-V", "maker": "Microsoft"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "StarWind Virtual SAN", "maker": "DataCore"}, {"name": "Proxmox VE", "maker": "Proxmox Server Solutions"}, {"name": "Nutanix AHV", "maker": "Nutanix"}]
 ---
 
 # Cluster de basculement Linux KVM sans disque partagé {#linux-kvm-failover-cluster-without-shared-storage}
@@ -35,7 +36,9 @@ Haute disponibilité KVM sans SAN : SafeKit réplique les machines virtuelles Li
 </div>
 
 
-{{%  insert-safekit-kvm-solution-mirror-fr app=""  %}}
+{{%  insert-safekit-kvm-solution-mirror-fr app="vos applications critiques"  %}}
+
+{{%  insert-safekit-comparison-vm-ha-fr  %}}
 
 {{%  insert-safekit-hub-fr  %}}
 

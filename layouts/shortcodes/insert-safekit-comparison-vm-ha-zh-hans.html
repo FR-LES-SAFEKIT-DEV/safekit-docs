@@ -1,0 +1,19 @@
+{{/* Shortcode: insert-safekit-comparison-vm-ha-zh-hans — 3 instances: VM HA vs. application HA, Hyper-V and KVM solution pages */}}
+{{/* Parameters: none */}}
+
+## 市场上的虚拟机 HA 解决方案比较 {#vm-ha-solutions-without-a-san}
+
+还有其他解决方案也会在故障后于另一台主机上重新启动虚拟机。它们大多依赖共享存储，或依赖将主机本地磁盘转换为共享存储的软件层。
+
+解决方案 | 虚拟机存储位置 | 主机间复制 | 故障转移
+---|---|---|---
+VMware vSphere HA | 共享数据存储（SAN 或 NFS）或 vSAN | 使用 vSAN 时为同步 | 由 vSphere HA 重新启动虚拟机
+Hyper-V + Windows Server Failover Clustering | SAN 上的 Cluster Shared Volumes，或 Storage Spaces Direct | 延伸集群中的 Storage Replica（同步或异步） | 由 Windows Server Failover Clustering 重新启动虚拟机
+StarWind Virtual SAN | 以 iSCSI 或 NVMe-oF 共享存储形式提供给 Hyper-V、vSphere 或 Proxmox VE 的本地磁盘 | 同步镜像 | 由虚拟化管理程序集群重新启动虚拟机
+Proxmox VE HA | 共享存储、Ceph 或本地 ZFS | Ceph，或间隔 1 分钟及以上的 ZFS 存储复制 | 由 Proxmox VE HA 重新启动虚拟机
+Nutanix AHV | 节点本地磁盘上的分布式存储 | 同步，2 或 3 个数据副本（RF2 或 RF3） | 由 AHV HA 重新启动虚拟机
+SafeKit VM HA (Hyper-V, KVM) | 两台服务器的本地磁盘 | 同步，文件级 | 由 SafeKit 重新启动虚拟机
+
+在 Windows Server Standard 上，Storage Replica 只能复制一个最大 2 TB 的卷。Proxmox VE 文档指出，将 HA 与 ZFS 存储复制结合使用时，可能会丢失自上次复制以来写入的数据。StarWind Virtual SAN 自 2025 年起成为 DataCore 的一部分。标准 Nutanix 集群至少需要三个节点。面向远程站点的双节点 Nutanix 集群需要在集群外部部署见证虚拟机（Witness VM），仅支持特定硬件，且无法扩展。
+
+VMware、vSphere 和 vSAN 是 Broadcom Inc. 的商标。Microsoft、Windows Server 和 Hyper-V 是 Microsoft Corporation 的商标。StarWind 和 DataCore 是 DataCore Software Corporation 的商标。Proxmox 是 Proxmox Server Solutions GmbH 的商标。Nutanix 和 AHV 是 Nutanix, Inc. 的商标。其他名称是其各自所有者的商标。

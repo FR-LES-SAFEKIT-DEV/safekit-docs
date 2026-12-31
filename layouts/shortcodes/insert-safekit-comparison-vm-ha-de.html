@@ -1,0 +1,19 @@
+{{/* Shortcode: insert-safekit-comparison-vm-ha-de — 3 instances: VM HA vs. application HA, Hyper-V and KVM solution pages */}}
+{{/* Parameters: none */}}
+
+## VM-HA-Lösungen am Markt im Vergleich {#vm-ha-solutions-without-a-san}
+
+Auch andere Lösungen starten virtuelle Maschinen nach einem Ausfall auf einem anderen Host neu. Die meisten stützen sich auf gemeinsam genutzten Speicher oder auf eine Softwareschicht, die die lokalen Festplatten der Hosts in gemeinsam genutzten Speicher verwandelt.
+
+Lösung | Speicherort der virtuellen Maschinen | Replikation zwischen Hosts | Failover
+---|---|---|---
+VMware vSphere HA | Gemeinsam genutzter Datastore (SAN oder NFS) oder vSAN | Synchron mit vSAN | Neustart der VM durch vSphere HA
+Hyper-V + Windows Server Failover Clustering | Cluster Shared Volumes auf einem SAN oder Storage Spaces Direct | Storage Replica in einem Stretched Cluster (synchron oder asynchron) | Neustart der VM durch Windows Server Failover Clustering
+StarWind Virtual SAN | Lokale Festplatten, die Hyper-V, vSphere oder Proxmox VE als gemeinsam genutzter iSCSI- oder NVMe-oF-Speicher bereitgestellt werden | Synchrone Spiegelung | Neustart der VM durch den Hypervisor-Cluster
+Proxmox VE HA | Gemeinsam genutzter Speicher, Ceph oder lokales ZFS | Ceph oder ZFS-Speicherreplikation mindestens jede Minute | Neustart der VM durch Proxmox VE HA
+Nutanix AHV | Verteilter Speicher auf den lokalen Festplatten der Knoten | Synchron, 2 oder 3 Kopien der Daten (RF2 oder RF3) | Neustart der VM durch AHV HA
+SafeKit VM HA (Hyper-V, KVM) | Lokale Festplatten von zwei Servern | Synchron, auf Dateiebene | Neustart der VM durch SafeKit
+
+Unter Windows Server Standard repliziert Storage Replica nur ein einzelnes Volume mit bis zu 2 TB. Proxmox VE dokumentiert, dass bei der Kombination von HA mit ZFS-Speicherreplikation die seit der letzten Replikation geschriebenen Daten verloren gehen können. StarWind Virtual SAN gehört seit 2025 zu DataCore. Ein Standard-Nutanix-Cluster benötigt mindestens drei Knoten. Ein Nutanix-Cluster mit zwei Knoten für Außenstandorte benötigt eine Witness-VM außerhalb des Clusters, wird nur auf ausgewählter Hardware unterstützt und kann nicht erweitert werden.
+
+VMware, vSphere und vSAN sind Marken von Broadcom Inc. Microsoft, Windows Server und Hyper-V sind Marken der Microsoft Corporation. StarWind und DataCore sind Marken der DataCore Software Corporation. Proxmox ist eine Marke der Proxmox Server Solutions GmbH. Nutanix und AHV sind Marken von Nutanix, Inc. Andere Namen sind Marken ihrer jeweiligen Inhaber.

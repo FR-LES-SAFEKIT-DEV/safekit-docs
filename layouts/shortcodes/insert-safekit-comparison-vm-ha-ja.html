@@ -1,0 +1,19 @@
+{{/* Shortcode: insert-safekit-comparison-vm-ha-ja — 3 instances: VM HA vs. application HA, Hyper-V and KVM solution pages */}}
+{{/* Parameters: none */}}
+
+## 市場の VM HA ソリューションの比較 {#vm-ha-solutions-without-a-san}
+
+障害発生後に仮想マシンを別のホストで再起動するソリューションは、ほかにもあります。その多くは、共有ストレージ、またはホストのローカルディスクを共有ストレージに変えるソフトウェア層を使用します。
+
+ソリューション | 仮想マシンの格納先 | ホスト間のレプリケーション | フェイルオーバー
+---|---|---|---
+VMware vSphere HA | 共有データストア (SAN または NFS) または vSAN | vSAN による同期 | vSphere HA による VM の再起動
+Hyper-V + Windows Server Failover Clustering | SAN 上の Cluster Shared Volumes、または Storage Spaces Direct | ストレッチクラスターでの Storage Replica (同期または非同期) | Windows Server Failover Clustering による VM の再起動
+StarWind Virtual SAN | Hyper-V、vSphere、または Proxmox VE に iSCSI または NVMe-oF の共有ストレージとして提供されるローカルディスク | 同期ミラーリング | ハイパーバイザークラスターによる VM の再起動
+Proxmox VE HA | 共有ストレージ、Ceph、またはローカル ZFS | Ceph、または 1 分以上の間隔での ZFS ストレージレプリケーション | Proxmox VE HA による VM の再起動
+Nutanix AHV | ノードのローカルディスク上の分散ストレージ | 同期、データのコピー 2 つまたは 3 つ (RF2 または RF3) | AHV HA による VM の再起動
+SafeKit VM HA (Hyper-V, KVM) | 2 台のサーバーのローカルディスク | 同期、ファイルレベル | SafeKit による VM の再起動
+
+Windows Server Standard では、Storage Replica がレプリケートできるのは 2 TB までの単一ボリュームのみです。Proxmox VE のドキュメントには、HA と ZFS ストレージレプリケーションを組み合わせると、最後のレプリケーション以降に書き込まれたデータが失われる可能性があると記載されています。StarWind Virtual SAN は 2025 年から DataCore の一部となっています。標準の Nutanix クラスターには少なくとも 3 つのノードが必要です。リモートサイト向けの 2 ノード Nutanix クラスターには、クラスター外の監視 VM (Witness VM) が必要で、サポートされるハードウェアが限られ、拡張もできません。
+
+VMware、vSphere、vSAN は Broadcom Inc. の商標です。Microsoft、Windows Server、Hyper-V は Microsoft Corporation の商標です。StarWind および DataCore は DataCore Software Corporation の商標です。Proxmox は Proxmox Server Solutions GmbH の商標です。Nutanix および AHV は Nutanix, Inc. の商標です。その他の名称は、それぞれの所有者の商標です。
