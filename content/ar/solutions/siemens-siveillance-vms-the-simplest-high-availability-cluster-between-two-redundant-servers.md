@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/ar/solutions/siemens-siveillance-vms-the-
 description: "التوفر العالي لـ Siemens Siveillance VMS مع SafeKit: توفر وحدة SiveillanceVMS.safe النسخ في الوقت الفعلي وتجاوز الفشل على خادمين."
 category: "solutions"
 lang: "ar"
-topics: "دليل التثبيت السريع SafeKit مع Siemens Siveillance VMS SQL (وحدة SiveillanceVMS.safe mirror), التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Milestone XProtect؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Milestone XProtect بدون SAN؟"
+topics: "دليل التثبيت السريع SafeKit مع Siemens Siveillance VMS SQL (وحدة SiveillanceVMS.safe mirror), التوافر العالي من SafeKit: المزايا الرئيسية, كيف تعمل مجموعة mirror من SafeKit لـ Siemens Siveillance VMS؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حلول التجميع الأخرى, دليل فيديو: تكوين مجموعة SafeKit mirror, كيف ينفذ SafeKit مجموعة عالية التوافر لـ Siemens Siveillance VMS بدون SAN؟"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 27 expressions"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
@@ -45,7 +45,7 @@ schemaApplications: ["Siemens Siveillance VMS"]
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">وحدة Siemens Siveillance VMS ></a> 
 
 
-{{%  insert-safekit-solution-mirror-2-ar app="Milestone XProtect" guide="/ar/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/ar/safekit-milestone-xprotect-1024.svg"  %}}
+{{%  insert-safekit-solution-mirror-2-ar app="Siemens Siveillance VMS" guide="/ar/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/ar/safekit-milestone-xprotect-1024.svg"  %}}
 
 {{%  insert-safekit-hub-ar  %}}
 

@@ -4,7 +4,7 @@ canonical: "https://safekit.eviden.com/solutions/siemens-siveillance-vms-the-sim
 description: "Siemens Siveillance VMS high availability with SafeKit: the SiveillanceVMS.safe module provides real-time replication and failover on two servers."
 category: "solutions"
 lang: "en"
-topics: "SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Milestone XProtect?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?"
+topics: "SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), SafeKit high availability: key benefits, How does the SafeKit mirror cluster work for Siemens Siveillance VMS?, SafeKit High Availability Limitations, Comparison: SafeKit vs. other clustering solutions, Video guide: configuring a SafeKit mirror cluster, How does SafeKit implement a high availability cluster for Siemens Siveillance VMS without a SAN?"
 hashpart: "safekit-quick-installation-guide-with-siemens-siveillance-vms-and-sql-siveillancevmssafe-mirror-module, safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster"
 image: "/images/en/safekit-high-availability-solutions-vms.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-vms.webp"
@@ -44,7 +44,7 @@ Explore the solution and configuration details below.
 <a class="btn-download" href="/downloads/version-82/modules_windows/SiveillanceVMS.safe" download="SiveillanceVMS.safe">Siemens Siveillance VMS module ></a> 
 
 
-{{%  insert-safekit-solution-mirror-2-en app="Milestone XProtect" guide="/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/en/safekit-milestone-xprotect-1024.svg"  %}}
+{{%  insert-safekit-solution-mirror-2-en app="Siemens Siveillance VMS" guide="/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/" img="/images/en/safekit-milestone-xprotect-1024.svg"  %}}
 
 {{%  insert-safekit-hub-en  %}}
 
