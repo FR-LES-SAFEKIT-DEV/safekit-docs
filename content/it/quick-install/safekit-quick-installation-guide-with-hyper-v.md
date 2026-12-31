@@ -34,7 +34,7 @@ Guida passo passo: installa il modulo SafeKit hyperv.safe per l’alta disponibi
 
 </div>
 
-![Installa SafeKit per l’alta disponibilità di Hyper-V (hyperv.safe)](/images/it/safekit-vm-repli-720-720-install.svg "w:512")
+![Installa SafeKit per l’alta disponibilità di Hyper-V (hyperv.safe)](/images/it/safekit-hyperv-5-1024-install.svg "w:512")
 
 Per eseguire più macchine virtuali in un cluster active-active, distribuisci il modulo **hyperv.safe** più volte con nomi diversi, un modulo per ogni macchina virtuale. Applica questa guida di installazione una volta per ogni modulo, con il nome della macchina virtuale. Puoi quindi scegliere il server primario di ogni modulo per ripartire il carico tra i due server.
 

@@ -34,7 +34,7 @@ Stapsgewijze handleiding: installeer de SafeKit-module hyperv.safe voor hoge bes
 
 </div>
 
-![Hyper-V: SafeKit installeren voor hoge beschikbaarheid (hyperv.safe)](/images/nl/safekit-vm-repli-720-720-install.svg "w:512")
+![Hyper-V: SafeKit installeren voor hoge beschikbaarheid (hyperv.safe)](/images/nl/safekit-hyperv-5-1024-install.svg "w:512")
 
 Om meerdere virtuele machines in een actief-actief-cluster te draaien, implementeert u de module **hyperv.safe** meerdere keren onder verschillende namen, één module per virtuele machine. Pas deze installatiehandleiding één keer toe voor elke module, met de naam van de virtuele machine. Daarna kunt u per module de primaire server kiezen om de belasting over de twee servers te verdelen.
 

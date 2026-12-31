@@ -33,7 +33,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-repli-720-720-install.svg "w:512")
+![SafeKit 설치: KVM 고가용성 (kvm.safe)](/images/ko/safekit-kvm-5-1024-install.svg "w:512")
 
 여러 가상 머신을 액티브-액티브 클러스터에서 실행하려면 **kvm.safe** 모듈을 서로 다른 이름으로 여러 번 배포하여 가상 머신마다 모듈 하나를 사용합니다. 각 모듈에 대해 가상 머신 이름을 지정하여 이 설치 가이드를 한 번씩 적용합니다. 그런 다음 각 모듈의 기본 서버를 선택하여 두 서버 간에 부하를 분산할 수 있습니다.
 

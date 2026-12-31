@@ -33,7 +33,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![安装 SafeKit：KVM 高可用（kvm.safe）](/images/zh-hans/safekit-kvm-repli-720-720-install.svg "w:512")
+![安装 SafeKit：KVM 高可用（kvm.safe）](/images/zh-hans/safekit-kvm-5-1024-install.svg "w:512")
 
 要在主动-主动集群中运行多个虚拟机，请以不同的名称多次部署 **kvm.safe** 模块，每个虚拟机使用一个模块。对每个模块按虚拟机名称各应用一次本安装指南。然后，您可以为每个模块选择主服务器，以在两台服务器之间分配负载。
 

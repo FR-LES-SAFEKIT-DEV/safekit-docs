@@ -32,7 +32,7 @@ Step-by-step guide: install the SafeKit kvm.safe module for VM-level high availa
 
 </div>
 
-![Install SafeKit for KVM high availability (kvm.safe)](/images/en/safekit-kvm-repli-720-720-install.svg "w:512")
+![Install SafeKit for KVM high availability (kvm.safe)](/images/en/safekit-kvm-5-1024-install.svg "w:512")
 
 To run several virtual machines in an active-active cluster, deploy the **kvm.safe** module several times under different names, one module for each virtual machine. Apply this installation guide once for each module, with the name of the virtual machine. You can then choose the primary server of each module to share the load between the two servers.
 

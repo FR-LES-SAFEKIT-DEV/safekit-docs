@@ -34,7 +34,7 @@ schemaType: "TechArticle"
 
 </div>
 
-![تثبيت SafeKit للتوافر العالي لـ Hyper-V (hyperv.safe)](/images/ar/safekit-vm-repli-720-720-install.svg "w:512")
+![تثبيت SafeKit للتوافر العالي لـ Hyper-V (hyperv.safe)](/images/ar/safekit-hyperv-5-1024-install.svg "w:512")
 
 لتشغيل عدة أجهزة افتراضية في مجموعة نشط-نشط، انشر الوحدة **hyperv.safe** عدة مرات بأسماء مختلفة، وحدة لكل جهاز افتراضي. طبّق دليل التثبيت هذا مرة واحدة لكل وحدة، مع اسم الجهاز الافتراضي. يمكنك بعد ذلك اختيار الخادم الأساسي لكل وحدة لتوزيع الحمل بين الخادمين.
 
