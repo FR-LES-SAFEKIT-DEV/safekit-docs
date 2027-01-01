@@ -139,6 +139,10 @@ Yes. The VM restarts on the other server with the same IP address. Both servers 
 
 It uses the Hyper-V Heartbeat Service, an integration service that runs in the VM. If the VM does not answer the heartbeat, SafeKit restarts it. For maintenance, suspend the checker before you stop the VM or restore a checkpoint.
 
+### Which guest operating systems are supported? {#hyperv-guest-os}
+
+SafeKit does not depend on the guest operating system. It replicates the VM files and starts the VM with Hyper-V, so Windows and Linux VMs are protected in the same way. The VM checker uses the Hyper-V Heartbeat Service: keep the Hyper-V integration services enabled in the VM. They are built into Windows and into recent Linux kernels.
+
 ### Can I protect the application inside the VM? {#hyperv-application-protection}
 
 Yes. See [Protecting the applications that run in the VM](#hyperv-applications-in-the-vm).
