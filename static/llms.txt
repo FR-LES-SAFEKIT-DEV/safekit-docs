@@ -161,11 +161,11 @@ Also: a recognized solution on the physical security market
 ### Virtual Machine clusters
 
 - [Hyper-V failover cluster without shared storage](https://safekit.eviden.com/solutions/hyper-v-replication-automatic-failover-load-balancing/)
-  Topics: How does SafeKit implement a high availability cluster for your critical applications without a SAN?, Comparison of VM HA solutions on the market
-  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
+  Topics: What SafeKit protects in a Hyper-V deployment, How the hyperv.safe module works, What happens during a Hyper-V failover, Native high availability for Hyper-V vs. SafeKit, Comparison of VM HA solutions on the market, When SafeKit is not the right choice for Hyper-V, Hyper-V high availability FAQ
+  Compared with: VMware vSphere HA, VMware vSAN, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV, Hyper-V Replica
 - [Linux KVM failover cluster without shared storage](https://safekit.eviden.com/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
-  Topics: SafeKit: 2-node KVM cluster without a SAN, How does the SafeKit KVM cluster work?, Comparison: SafeKit vs. traditional clustering, Video guide: configuring a SafeKit KVM cluster, How does SafeKit implement a high availability cluster for your critical applications without a SAN?, Comparison of VM HA solutions on the market
-  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
+  Topics: What SafeKit protects in a KVM deployment, How the kvm.safe module works, What happens during a KVM failover, Native high availability for KVM vs. SafeKit, Comparison of VM HA solutions on the market, When SafeKit is not the right choice for KVM, KVM high availability FAQ
+  Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV, Pacemaker, DRBD, Proxmox VE HA, Ceph
 
 ### Container clusters
 Also: comparison vs. open-source Linux HA (Pacemaker/Corosync/DRBD)
