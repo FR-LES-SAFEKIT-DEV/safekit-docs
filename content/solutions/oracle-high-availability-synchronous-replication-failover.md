@@ -1,7 +1,7 @@
 ---
 title: "Oracle high availability with zero data loss"
 canonical: "https://safekit.eviden.com/solutions/oracle-high-availability-synchronous-replication-failover/"
-description: "Oracle high availability with SafeKit: two-node cluster with synchronous replication and automatic failover on Windows or Linux, with no SAN."
+description: "Oracle high availability with SafeKit: 2-node synchronous replication and automatic failover for any edition, including SE2, with no RAC, Data Guard or SAN."
 category: "solutions"
 lang: "en"
 topics: "What SafeKit protects in an Oracle deployment, How the oracle.safe module works, What happens during an Oracle failover, Native high availability for Oracle vs. SafeKit, When SafeKit is not the right choice for Oracle, Oracle high availability FAQ, Related pages"
@@ -16,7 +16,7 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaMentions: [{"name": "Oracle Data Guard", "maker": "Oracle"}, {"name": "Oracle Real Application Clusters", "maker": "Oracle"}, {"name": "Oracle Standard Edition High Availability", "maker": "Oracle"}]
+schemaMentions: [{"name": "Oracle Data Guard", "maker": "Oracle"}, {"name": "Oracle Real Application Clusters", "maker": "Oracle"}, {"name": "Oracle Standard Edition High Availability", "maker": "Oracle"}, {"name": "Oracle Active Data Guard", "maker": "Oracle"}, {"name": "Oracle Automatic Storage Management", "maker": "Oracle"}]
 schemaApplications: ["Oracle"]
 ---
 
