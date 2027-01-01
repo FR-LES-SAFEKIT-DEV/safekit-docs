@@ -171,10 +171,10 @@ Also: a recognized solution on the physical security market
 Also: comparison vs. open-source Linux HA (Pacemaker/Corosync/DRBD)
 
 - [Docker high availability with zero data loss](https://safekit.eviden.com/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
-  Topics: How the SANless SafeKit Mirror Cluster Works with Docker, How does the SafeKit mirror cluster work for Docker?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Docker High Availability Summary
+  Topics: How the SANless SafeKit Mirror Cluster Works with Docker, What SafeKit protects in a Docker deployment, How to configure the mirror.safe module for Docker, How does the SafeKit mirror cluster work for Docker?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Docker HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), When SafeKit is not the right choice for Docker, FAQ: How does SafeKit implement high availability for Docker?
   Compared with: Kubernetes, Docker Swarm, HashiCorp Nomad, Pacemaker, Corosync, DRBD
 - [Podman high availability with zero data loss](https://safekit.eviden.com/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
-  Topics: How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary
+  Topics: How the SANless SafeKit Mirror Cluster Works with Podman, What SafeKit protects in a Podman deployment, How to configure the mirror.safe module for Podman, How does the SafeKit mirror cluster work for Podman?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), When SafeKit is not the right choice for Podman, FAQ: How does SafeKit implement high availability for Podman?
   Compared with: Kubernetes, Docker Swarm, HashiCorp Nomad, Pacemaker, Corosync, DRBD
 
 ### Kubernetes cluster
