@@ -1,11 +1,11 @@
 ---
 title: "데이터 손실 없는 Docker 고가용성"
 canonical: "https://safekit.eviden.com/ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "SafeKit을 이용한 Docker 고가용성: 동기 복제, 페일오버, 서버 2대에서의 액티브/액티브를 제공하는 Kubernetes의 간단한 대안입니다."
+description: "SafeKit을 이용한 Docker 고가용성: Kubernetes, Swarm, SAN 없이 서버 2대에서 볼륨을 동기 복제하고 컨테이너를 자동으로 페일오버합니다."
 category: "solutions"
 lang: "ko"
-topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), Docker 고가용성 요약, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "SAN이 필요 없는 SafeKit mirror 클러스터와 Docker의 작동 방식, Docker 배포에서 SafeKit이 보호하는 대상, Docker용 mirror.safe 모듈을 구성하는 방법, Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까?, 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad), 비교: SAN이 필요 없는 SafeKit 클러스터와 기존 Docker HA, 비교: SafeKit과 오픈 소스 Linux HA(Pacemaker/Corosync/DRBD), SafeKit이 Docker에 적합하지 않은 경우, FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까?, 관련 페이지"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, what-safekit-protects-docker, docker-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-docker-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
@@ -66,10 +66,51 @@ SafeKit은 실시간 동기식 복제와 **자동으로 전환되는 가상 IP �
 
 <a class="btn-quick-install" href="/ko/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Docker용 HA 빠른 설치 가이드 ></a>
 
-{{%  insert-safekit-mirror-ko app="Docker"  %}}
+## Docker 배포에서 SafeKit이 보호하는 대상 {#what-safekit-protects-docker}
 
-{{%  insert-safekit-usage-ko  %}}
- 
+Docker Engine은 두 서버에 모두 설치되어 실행됩니다. SafeKit은 Docker 자체를 복제하지 않습니다. 컨테이너의 **영구 데이터**만 복제합니다.
+
+  * 컨테이너가 사용하는 **Docker 볼륨**(기본적으로 `/var/lib/docker/volumes/<volume>/_data`),
+  * 컨테이너에 마운트된 **호스트 폴더**(바인드 마운트),
+  * 선택적으로, 복제 폴더에 보관하는 경우 **Compose 파일**과 구성 파일.
+
+`/var/lib/docker` 폴더 전체를 복제하지 마십시오. 이 폴더에는 두 서버에서 모두 실행되는 Docker Engine의 상태가 들어 있습니다.
+
+컨테이너 **이미지**는 복제되지 않습니다. 두 서버에서 각각 또는 같은 레지스트리에서 같은 태그로 이미지를 가져옵니다. 두 서버에서 컨테이너를 시작하지 않고 생성합니다. 예를 들어 `docker compose up --no-start` 또는 `docker create`를 사용합니다.
+
+클라이언트는 **가상 IP 주소**를 통해 애플리케이션에 연결합니다. 페일오버 후 클라이언트는 다른 서버의 같은 주소로 다시 연결합니다.
+
+## Docker용 mirror.safe 모듈을 구성하는 방법 {#docker-mirror-safe-configuration}
+
+Docker는 SafeKit과 함께 제공되는 범용 **mirror.safe** 모듈을 사용합니다. SafeKit 웹 콘솔에서 몇 가지 값을 설정합니다.
+
+| 설정 | Docker용 값 |
+|---|---|
+| 가상 IP 주소 | 클라이언트가 사용하는 주소입니다. 컨테이너가 가상 IP 주소에서 응답하도록 컨테이너의 포트를 호스트의 모든 주소에 게시합니다(기본값 `-p 8080:80`). |
+| 복제 폴더 | Docker 볼륨의 `_data` 폴더(`docker volume inspect <volume>`로 경로 확인)와 바인드 마운트된 호스트 폴더입니다. |
+| `start_prim` 스크립트 | 컨테이너를 시작합니다. 예: `docker compose -f /opt/app/compose.yaml start` 또는 `docker start <container>`. |
+| `stop_prim` 스크립트 | 컨테이너를 중지합니다. 예: `docker compose -f /opt/app/compose.yaml stop` 또는 `docker stop <container>`. |
+| 재시작 정책 | 이 컨테이너에는 `no` 재시작 정책(기본값)을 사용합니다. Docker가 부팅 시 컨테이너를 시작하면 안 됩니다. 컨테이너는 SafeKit이 기본 서버에서만 시작합니다. |
+| Docker Engine | `docker` 서비스는 두 서버에서 활성화된 상태로 계속 실행됩니다. 이 서비스는 페일오버 대상이 아닙니다. |
+
+SafeKit은 기본 서버에서 `start_prim`을 실행하고, 페일오버 또는 스위치오버 전에 `stop_prim`을 실행합니다. 이 스크립트에는 어떤 명령이든 넣을 수 있습니다. 예를 들어 여러 컨테이너를 정해진 순서로 시작할 수 있습니다.
+
+### 컨테이너에서 실행되는 애플리케이션 보호 {#docker-application-checkers}
+
+  * **애플리케이션당 모듈 하나:** 한 애플리케이션의 컨테이너(예: 웹 서버와 해당 데이터베이스)를 볼륨과 함께 같은 모듈에 넣습니다. SafeKit은 이 컨테이너들을 함께 시작하고 중지하며 함께 페일오버합니다.
+  * **애플리케이션 체커:** 가상 IP 주소와 애플리케이션 포트에 TCP 체커를 추가하거나 사용자 지정 체커를 추가합니다. 사용자 지정 체커는 HTTP 요청이나 SQL 쿼리 등으로 애플리케이션을 테스트하거나, `docker ps`로 컨테이너가 실행 중인지 확인하는 스크립트입니다. 체커가 장애를 감지하면 SafeKit은 같은 서버에서 컨테이너를 다시 시작하거나 다른 서버로 페일오버합니다.
+
+## Docker용 SafeKit mirror 클러스터는 어떻게 작동합니까? {#safekit-mirror-cluster}
+
+  1. **정상 작동:** 컨테이너는 기본 서버에서 실행됩니다. SafeKit은 컨테이너의 볼륨과 폴더에 대한 모든 쓰기를 보조 서버에 실시간으로 동기식 복제합니다(RPO = 0).
+  2. **장애:** 기본 서버가 중지되면 보조 서버가 이를 감지합니다(기본값 30초). 체커가 애플리케이션 장애를 감지하면 SafeKit은 먼저 같은 서버에서 컨테이너를 다시 시작합니다.
+  3. **페일오버:** 보조 서버가 가상 IP 주소를 인계받고 `start_prim`을 실행합니다. 컨테이너는 최신 상태의 볼륨에서 시작됩니다.
+  4. **복구:** 컨테이너의 애플리케이션은 정전 후와 같이 시작됩니다. 모든 쓰기가 동기식으로 복제되었으므로 커밋된 데이터는 손실되지 않습니다.
+  5. **페일백:** 첫 번째 서버가 복귀하면 SafeKit은 백그라운드에서 변경된 데이터만 재동기화합니다. 이 동안 컨테이너는 계속 실행됩니다.
+
+페일오버 시간은 감지 시간에 컨테이너 시작 시간을 더한 값입니다.
+
+복제, 하트비트 및 스플릿 브레인 방지에 대한 자세한 내용은 [mirror 클러스터 아키텍처](/ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/)를 참조하십시오.
 
 ## 비교: SafeKit과 컨테이너 오케스트레이터(Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
@@ -103,12 +144,16 @@ Kubernetes는 The Linux Foundation의 등록 상표입니다. Docker 및 Docker 
 펜싱(STONITH) | 데이터 손상을 방지하기 위해 필수: STONITH(Shoot The Other Node In The Head)는 펜스 장치를 통해 장애가 발생한 서버의 전원을 끄거나 재부팅합니다. 예를 들어 서버 관리 보드(IPMI/iDRAC/iLO), SBD를 사용하는 워치독 또는 클라우드 API가 있습니다. | 소프트웨어 기반: [추가 하드웨어 없이 스플릿 브레인을 해결합니다.](</ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 페일백 | 수동이며 기술적임: 재동기화 중 데이터 불일치 또는 스플릿 브레인의 위험이 있습니다. | 자동이며 투명함: 백그라운드 재동기화와 안전한 페일백.  
 유지 관리 | 각 구성 요소를 업데이트하고 문제를 해결하려면 전문 기술이 필요합니다. | 시스템 관리자가 웹 콘솔로 쉽게 유지 관리할 수 있습니다.  
-  
-## Docker 고가용성 요약 {#docker-ha-summary-quick-installation-guide}
 
-**SafeKit**은 간단한 **Docker용 2노드 HA 클러스터**를 제공합니다. 중요한 워크로드를 위한 가벼운 **Kubernetes 대안**입니다. 복잡한 **Corosync, Pacemaker, DRBD** 스택을 대체하며 값비싼 **SAN/NAS** 공유 스토리지가 필요하지 않습니다.
+## SafeKit이 Docker에 적합하지 않은 경우 {#safekit-ha-limitations}
 
-**실시간 동기식 복제**와 **가상 IP(VIP) 자동 페일오버**를 통해 SafeKit은 <strong>데이터 손실 없음(RPO=0)</strong>과 투명한 애플리케이션 복구를 보장합니다. 적은 구성과 관리로 **SAN이 필요 없는 고가용성**이 필요한 조직에 적합한 솔루션입니다.
+  * **자동 스케줄링, 자동 확장 또는 3개 이상의 노드가 필요한 경우:** Kubernetes나 Docker Swarm 같은 오케스트레이터를 사용하십시오. SafeKit에서는 각 컨테이너 그룹을 실행할 서버를 사용자가 선택합니다.
+  * **컨테이너가 스테이트리스인 경우:** 컨테이너가 데이터를 보관하지 않는다면 로드 밸런서 뒤에 여러 인스턴스를 두는 것으로 충분할 수 있습니다. SafeKit은 스테이트리스 애플리케이션을 위해 부하 분산 기능을 갖춘 [farm 클러스터](/ko/architectures/network-load-balancing-cluster/)도 제공합니다.
+  * **두 사이트가 멀리 떨어져 있는 경우:** 동기 복제에는 낮은 지연 시간이 필요하며, 일반적으로 왕복 시간이 5 ms 미만이어야 합니다. 지연 시간이 길면 비동기 복제를 사용하십시오.
+  * **데이터 볼륨이 매우 크거나 수백만 개의 파일이 있는 경우:** 장애 후 재동기화에는 1 Gb/s 네트워크에서 TB당 약 3시간, 10 Gb/s 네트워크에서 TB당 약 1시간이 걸립니다. 파일이 약 1,000,000개를 넘는 경우에도 더 오래 걸립니다.
+  * **독립 모듈이 32개 넘게 필요한 경우:** SafeKit 클러스터는 최대 32개의 mirror 모듈을 실행합니다.
+
+모든 제한 사항은 [Docker 빠른 설치 가이드](/ko/quick-install/safekit-quick-installation-guide-with-docker/#safekit-ha-limitations)를 참조하십시오.
 
 ## FAQ: SafeKit은 Docker의 고가용성을 어떻게 구현합니까? {#how-safekit-implements-docker-ha}
 
@@ -140,7 +185,21 @@ DRBD와 같은 대부분의 SAN 불필요 솔루션은 **블록 수준 복제**�
 
 예. 컨테이너마다 서로 다른 이름으로 **mirror.safe** 모듈을 하나씩 배포합니다. 각 모듈은 자체 가상 IP 주소를 사용하여 해당 컨테이너를 독립적으로 복제하고 재시작합니다. 일부 컨테이너는 서버 1에서, 나머지는 서버 2에서 실행되므로 두 서버가 모두 활성 상태입니다. SafeKit 콘솔에서 부하를 분산하기 위해 각 컨테이너를 한 서버에서 다른 서버로 이동할 수 있습니다.
 
+### 어떤 Docker 데이터를 복제해야 합니까? {#docker-which-data-to-replicate}
 
-{{%  insert-safekit-hub-ko  %}}
+컨테이너의 영구 데이터만 복제합니다. 즉, 컨테이너가 사용하는 Docker 볼륨의 `_data` 폴더와 컨테이너에 마운트된 호스트 폴더입니다. 이미지, 컨테이너 정의 및 Docker Engine 상태는 각 서버에 그대로 남습니다.
+
+### Docker Compose를 사용할 수 있습니까? {#docker-compose}
+
+예. `docker compose up --no-start`로 두 서버에 애플리케이션을 생성합니다. 그런 다음 `start_prim`에 `docker compose start`를, `stop_prim`에 `docker compose stop`을 넣습니다. Compose 파일의 볼륨을 복제합니다.
+
+## 관련 페이지 {#related-pages}
+
+  * [빠른 설치 가이드: Docker (mirror.safe)](/ko/quick-install/safekit-quick-installation-guide-with-docker/)
+  * [Podman 고가용성](/ko/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [2개 노드로 구현하는 Kubernetes K3s 고가용성](/ko/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [mirror 클러스터 아키텍처: 실시간 복제 및 페일오버](/ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM 고가용성](/ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [모든 SafeKit 고가용성 솔루션](/ko/solutions/)
 
 {{%  insert-safekit-4-buttons-ko  %}}

@@ -76,7 +76,7 @@ Docker Engine is installed and running on both servers. SafeKit does not replica
 
 Do not replicate the whole `/var/lib/docker` folder: it holds the state of the Docker Engine, which runs on both servers.
 
-The container **images** are not replicated. Pull them on both servers, or from the same registry, with the same tags. Create the containers on both servers without starting them, for example with `docker compose up --no-start` or `docker create`.
+The container **images** are not replicated. Pull the same images, with the same tags, on both servers, for example from the same registry. Create the containers on both servers without starting them, for example with `docker compose up --no-start` or `docker create`.
 
 Clients connect to the application through a **virtual IP address**. After a failover, they reconnect to the same address on the other server.
 

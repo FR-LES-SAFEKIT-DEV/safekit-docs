@@ -1,11 +1,11 @@
 ---
 title: "データ損失ゼロの Docker 高可用性"
 canonical: "https://safekit.eviden.com/ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "SafeKit による Docker の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。"
+description: "SafeKit による Docker の高可用性：2 台のサーバーでボリュームを同期レプリケーションし、コンテナを自動フェイルオーバー。Kubernetes、Swarm、SAN は不要です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携, Docker 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Docker HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Docker 高可用性のまとめ, FAQ：SafeKit は Docker の高可用性をどのように実装しますか？"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "SAN 不要の SafeKit mirror クラスターと Docker の連携, Docker 環境で SafeKit が保護するもの, Docker 向け mirror.safe モジュールの構成方法, Docker 向け SafeKit mirror クラスターはどのように動作しますか？, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Docker HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, SafeKit が Docker に適さないケース, FAQ：SafeKit は Docker の高可用性をどのように実装しますか？, 関連ページ"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, what-safekit-protects-docker, docker-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-docker-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
@@ -66,10 +66,51 @@ SafeKit は、リアルタイムの同期レプリケーションと**自動的�
 
 <a class="btn-quick-install" href="/ja/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Docker 向け HA クイックインストールガイド ></a>
 
-{{%  insert-safekit-mirror-ja app="Docker"  %}}
+## Docker 環境で SafeKit が保護するもの {#what-safekit-protects-docker}
 
-{{%  insert-safekit-usage-ja  %}}
- 
+Docker Engine は両方のサーバーにインストールし、実行しておきます。SafeKit は Docker 自体をレプリケートしません。レプリケートするのは、コンテナの**永続データ**だけです。
+
+  * コンテナが使用する **Docker ボリューム**（デフォルトでは `/var/lib/docker/volumes/<volume>/_data`）
+  * コンテナにマウントされた**ホストのフォルダー**（バインドマウント）
+  * オプションで、レプリケーション対象フォルダーに置いた場合は、**Compose ファイル**と構成ファイル
+
+`/var/lib/docker` フォルダー全体はレプリケートしないでください。このフォルダーには Docker Engine の状態が格納されており、Docker Engine は両方のサーバーで動作します。
+
+コンテナの**イメージ**はレプリケートされません。両方のサーバーで、同じタグのイメージを pull してください（同じレジストリからの pull も可能です）。コンテナは、起動せずに両方のサーバーで作成します。たとえば、`docker compose up --no-start` または `docker create` を使用します。
+
+クライアントは**仮想 IP アドレス**を介してアプリケーションに接続します。フェイルオーバー後は、もう一方のサーバー上の同じアドレスに再接続します。
+
+## Docker 向け mirror.safe モジュールの構成方法 {#docker-mirror-safe-configuration}
+
+Docker では、SafeKit に付属する汎用の **mirror.safe** モジュールを使用します。SafeKit Web コンソールで、いくつかの値を設定します。
+
+| 設定 | Docker での値 |
+|---|---|
+| 仮想 IP アドレス | クライアントが使用するアドレスです。コンテナが仮想 IP アドレスで応答するように、コンテナのポートをホストのすべてのアドレスで公開します（デフォルトの `-p 8080:80`）。 |
+| レプリケーション対象フォルダー | Docker ボリュームの `_data` フォルダー（パスは `docker volume inspect <volume>` で確認できます）と、バインドマウントされたホストのフォルダーです。 |
+| `start_prim` スクリプト | コンテナを起動します。たとえば、`docker compose -f /opt/app/compose.yaml start` または `docker start <container>` です。 |
+| `stop_prim` スクリプト | コンテナを停止します。たとえば、`docker compose -f /opt/app/compose.yaml stop` または `docker stop <container>` です。 |
+| 再起動ポリシー | これらのコンテナには、再起動ポリシー `no`（デフォルト）を使用します。Docker がブート時にコンテナを起動してはいけません。コンテナは SafeKit がプライマリサーバーでのみ起動します。 |
+| Docker Engine | `docker` サービスは、両方のサーバーで有効にし、実行したままにします。フェイルオーバーの対象ではありません。 |
+
+SafeKit は、プライマリサーバーで `start_prim` を実行し、フェイルオーバーまたはスイッチオーバーの前に `stop_prim` を実行します。これらのスクリプトには任意のコマンドを記述できます。たとえば、複数のコンテナを決まった順序で起動できます。
+
+### コンテナ内で動作するアプリケーションの保護 {#docker-application-checkers}
+
+  * **アプリケーションごとに 1 つのモジュール：** 1 つのアプリケーションのコンテナ（たとえば Web サーバーとそのデータベース）を、そのボリュームとともに同じモジュールに配置します。SafeKit はそれらを一緒に起動、停止、フェイルオーバーします。
+  * **アプリケーションチェッカー：** 仮想 IP アドレスとアプリケーションのポートに TCP チェッカーを追加するか、カスタムチェッカーを追加します。カスタムチェッカーは、HTTP リクエストや SQL クエリなどでアプリケーションをテストするスクリプト、または `docker ps` でコンテナが動作していることを確認するスクリプトです。チェッカーが障害を検出すると、SafeKit は同じサーバーでコンテナを再起動するか、もう一方のサーバーにフェイルオーバーします。
+
+## Docker 向け SafeKit mirror クラスターはどのように動作しますか？ {#safekit-mirror-cluster}
+
+  1. **通常運用：** コンテナはプライマリサーバーで動作します。SafeKit は、ボリュームとフォルダーへのすべての書き込みを、リアルタイムかつ同期でセカンダリサーバーにレプリケートします（RPO = 0）。
+  2. **障害：** プライマリサーバーが停止すると、セカンダリサーバーがそれを検出します（デフォルトで 30 秒）。チェッカーがアプリケーションの障害を検出した場合、SafeKit はまず同じサーバーでコンテナを再起動します。
+  3. **フェイルオーバー：** セカンダリサーバーが仮想 IP アドレスを引き継ぎ、`start_prim` を実行します。コンテナは最新のボリュームから起動します。
+  4. **リカバリ：** コンテナ内のアプリケーションは、電源障害の後と同じように起動します。すべての書き込みは同期レプリケーションされているため、コミット済みのデータが失われることはありません。
+  5. **フェイルバック：** 最初のサーバーが復旧すると、SafeKit は変更されたデータだけをバックグラウンドで再同期します。その間もコンテナは動作し続けます。
+
+フェイルオーバー時間は、検出時間にコンテナの起動時間を加えたものです。
+
+レプリケーション、ハートビート、スプリットブレイン対策の詳細については、[mirror クラスターのアーキテクチャ](/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/)を参照してください。
 
 ## 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad） {#safekit-vs-container-orchestrators}
 
@@ -103,12 +144,16 @@ Kubernetes は The Linux Foundation の登録商標です。Docker および Doc
 フェンシング（STONITH） | データ破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）は、フェンスデバイスを使用して障害が発生したサーバーの電源を切るか再起動します。たとえば、サーバーの管理ボード（IPMI/iDRAC/iLO）、SBD 付きのウォッチドッグ、クラウド API などです。 | ソフトウェアベース：[追加ハードウェアなしでスプリットブレインを解決します。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 フェイルバック | 手動で技術的：再同期中にデータの不一致やスプリットブレインが発生するリスクがあります。 | 自動かつ透過的：バックグラウンドでの再同期と安全なフェイルバック。  
 保守 | 各コンポーネントの更新とトラブルシューティングには専門スキルが必要です。 | システム管理者が Web コンソールで簡単に保守できます。  
-  
-## Docker 高可用性のまとめ {#docker-ha-summary-quick-installation-guide}
 
-**SafeKit** は、シンプルな **Docker 向け 2 ノード HA クラスター**を提供します。重要なワークロードのための軽量な **Kubernetes の代替**です。複雑な **Corosync、Pacemaker、DRBD** のスタックを置き換え、高価な **SAN/NAS** 共有ストレージを必要としません。
+## SafeKit が Docker に適さないケース {#safekit-ha-limitations}
 
-**リアルタイムの同期レプリケーション**と**仮想 IP（VIP）の自動フェイルオーバー**により、SafeKit は<strong>データ損失ゼロ（RPO=0）</strong>と透過的なアプリケーション復旧を実現します。少ない設定と管理で **SAN 不要の高可用性**を必要とする組織に最適なソリューションです。
+  * **自動スケジューリング、自動スケーリング、または 3 台以上のノードが必要な場合：** Kubernetes や Docker Swarm などのオーケストレーターを使用してください。SafeKit では、コンテナグループごとに実行するサーバーをユーザーが選択します。
+  * **コンテナがステートレスな場合：** データを保持しないコンテナであれば、ロードバランサーの背後に複数のインスタンスを置くだけで十分な場合があります。SafeKit は、ステートレスなアプリケーション向けに、負荷分散を備えた [farm クラスター](/ja/architectures/network-load-balancing-cluster/)も提供しています。
+  * **2 つのサイトが遠く離れている場合：** 同期レプリケーションには低いレイテンシーが必要です。一般的にはラウンドトリップ時間が 5 ms 未満です。レイテンシーが高い場合は、非同期レプリケーションを使用してください。
+  * **データボリュームが非常に大きい場合、または数百万のファイルを含む場合：** 障害後の再同期には、1 Gb/s ネットワークで 1 TB あたり約 3 時間、10 Gb/s で 1 TB あたり約 1 時間かかります。ファイル数が約 1,000,000 を超える場合も、再同期に時間がかかります。
+  * **32 個を超える独立したモジュールが必要な場合：** 1 つの SafeKit クラスターで実行できる mirror モジュールは最大 32 個です。
+
+すべての制限事項については、[Docker クイックインストールガイド](/ja/quick-install/safekit-quick-installation-guide-with-docker/#safekit-ha-limitations)を参照してください。
 
 ## FAQ：SafeKit は Docker の高可用性をどのように実装しますか？ {#how-safekit-implements-docker-ha}
 
@@ -140,7 +185,21 @@ DRBD など、SAN 不要のソリューションの多くは**ブロックレベ
 
 はい。コンテナごとに異なる名前で **mirror.safe** モジュールを 1 つずつデプロイします。各モジュールは、独自の仮想 IP アドレスを使用して、そのコンテナを独立してレプリケートおよび再起動します。一部のコンテナはサーバー 1 で、その他はサーバー 2 で実行されるため、両方のサーバーがアクティブになります。SafeKit コンソールでは、負荷を分散するために各コンテナを一方のサーバーからもう一方のサーバーへ移動できます。
 
+### どの Docker データをレプリケートする必要がありますか？ {#docker-which-data-to-replicate}
 
-{{%  insert-safekit-hub-ja  %}}
+コンテナの永続データだけです。つまり、Docker ボリュームの `_data` フォルダーと、コンテナにマウントされたホストのフォルダーです。イメージ、コンテナの定義、Docker Engine の状態は、各サーバーに残ります。
+
+### Docker Compose を使用できますか？ {#docker-compose}
+
+はい。`docker compose up --no-start` で、両方のサーバーにアプリケーションを作成します。次に、`start_prim` に `docker compose start` を、`stop_prim` に `docker compose stop` を記述します。Compose ファイルのボリュームをレプリケートします。
+
+## 関連ページ {#related-pages}
+
+  * [クイックインストールガイド：Docker (mirror.safe)](/ja/quick-install/safekit-quick-installation-guide-with-docker/)
+  * [Podman の高可用性](/ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [2 ノードでの Kubernetes K3s の高可用性](/ja/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [mirror クラスターのアーキテクチャ：リアルタイムレプリケーションとフェイルオーバー](/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM の高可用性](/ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [SafeKit のすべての高可用性ソリューション](/ja/solutions/)
 
 {{%  insert-safekit-4-buttons-ja  %}}

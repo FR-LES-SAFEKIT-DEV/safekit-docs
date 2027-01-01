@@ -1,11 +1,11 @@
 ---
 title: "Docker-Hochverfügbarkeit ohne Datenverlust"
 canonical: "https://safekit.eviden.com/de/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/"
-description: "Docker-Hochverfügbarkeit mit SafeKit: eine einfache Kubernetes-Alternative mit synchroner Replikation, Failover und Aktiv-aktiv auf 2 Servern."
+description: "Docker-Hochverfügbarkeit mit SafeKit: synchrone Replikation der Volumes und automatisches Failover der Container auf 2 Servern, ohne Kubernetes, Swarm oder SAN."
 category: "solutions"
 lang: "de"
-topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Einschränkungen der SafeKit-Hochverfügbarkeit, Vergleich: SafeKit und Container-Orchestratoren (Kubernetes/Docker Swarm/Nomad), Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Zusammenfassung: Docker-Hochverfügbarkeit, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, docker-ha-summary-quick-installation-guide, how-safekit-implements-docker-ha"
+topics: "So funktioniert der SafeKit-Mirror-Cluster ohne SAN mit Docker, Was SafeKit in einer Docker-Umgebung schützt, So konfigurieren Sie das Modul mirror.safe für Docker, Wie funktioniert der SafeKit-Mirror-Cluster für Docker?, Vergleich: SafeKit und Container-Orchestratoren (Kubernetes/Docker Swarm/Nomad), Vergleich: SafeKit-Cluster ohne SAN vs. herkömmliche Docker-HA, Vergleich: SafeKit vs. Open-Source-Linux-HA (Pacemaker/Corosync/DRBD), Wann SafeKit für Docker nicht die richtige Wahl ist, FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker?, Verwandte Seiten"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-docker, what-safekit-protects-docker, docker-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-docker-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-docker-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container-Hochverfügbarkeit mit SafeKit: Container werden zwischen zwei Servern in Echtzeit repliziert und automatisch übernommen"
@@ -66,10 +66,51 @@ SafeKit nutzt synchrone Echtzeitreplikation und eine **automatisch umgeschaltete
 
 <a class="btn-quick-install" href="/de/quick-install/safekit-quick-installation-guide-with-docker/">⚡ Schnellinstallationsanleitung für HA mit Docker ></a>
 
-{{%  insert-safekit-mirror-de app="Docker"  %}}
+## Was SafeKit in einer Docker-Umgebung schützt {#what-safekit-protects-docker}
 
-{{%  insert-safekit-usage-de  %}}
- 
+Docker Engine ist auf beiden Servern installiert und läuft dort. SafeKit repliziert nicht Docker selbst. Es repliziert nur die **persistenten Daten** Ihrer Container:
+
+  * die von den Containern verwendeten **Docker-Volumes**, standardmäßig in `/var/lib/docker/volumes/<volume>/_data`,
+  * die in die Container eingehängten **Host-Verzeichnisse** (Bind-Mounts),
+  * optional Ihre **Compose-Datei** und Ihre Konfigurationsdateien, wenn Sie sie in einem replizierten Verzeichnis ablegen.
+
+Replizieren Sie nicht das gesamte Verzeichnis `/var/lib/docker`: Es enthält den Zustand der Docker Engine, die auf beiden Servern läuft.
+
+Die **Images** der Container werden nicht repliziert. Laden Sie sie auf beiden Servern aus derselben Registry und mit denselben Tags herunter (Pull). Erstellen Sie die Container auf beiden Servern, ohne sie zu starten, zum Beispiel mit `docker compose up --no-start` oder `docker create`.
+
+Clients verbinden sich über eine **virtuelle IP-Adresse** mit der Anwendung. Nach einem Failover verbinden sie sich wieder mit derselben Adresse auf dem anderen Server.
+
+## So konfigurieren Sie das Modul mirror.safe für Docker {#docker-mirror-safe-configuration}
+
+Docker verwendet das generische Modul **mirror.safe**, das mit SafeKit ausgeliefert wird. Sie legen einige Werte in der SafeKit-Webkonsole fest:
+
+| Einstellung | Wert für Docker |
+|---|---|
+| Virtuelle IP-Adresse | Die Adresse, die die Clients verwenden. Veröffentlichen Sie die Ports der Container auf allen Adressen des Hosts (Standardverhalten von `-p 8080:80`), damit der Container auf der virtuellen IP-Adresse antwortet. |
+| Replizierte Verzeichnisse | Die `_data`-Verzeichnisse der Docker-Volumes (`docker volume inspect <volume>` liefert den Pfad) und die per Bind-Mount eingehängten Host-Verzeichnisse. |
+| Skript `start_prim` | Startet die Container, zum Beispiel `docker compose -f /opt/app/compose.yaml start` oder `docker start <container>`. |
+| Skript `stop_prim` | Stoppt sie, zum Beispiel `docker compose -f /opt/app/compose.yaml stop` oder `docker stop <container>`. |
+| Neustartrichtlinie | Verwenden Sie für diese Container die Neustartrichtlinie `no` (Standard). Docker darf sie nicht beim Booten starten: SafeKit startet sie nur auf dem primären Server. |
+| Docker Engine | Der Dienst `docker` bleibt auf beiden Servern aktiviert und aktiv. Er ist nicht Teil des Failovers. |
+
+SafeKit führt `start_prim` auf dem primären Server aus und `stop_prim` vor einem automatischen oder manuellen Failover. Sie können beliebige Befehle in diese Skripte schreiben, zum Beispiel um mehrere Container in einer bestimmten Reihenfolge zu starten.
+
+### Schutz der Anwendung, die in den Containern läuft {#docker-application-checkers}
+
+  * **Ein Modul pro Anwendung:** Legen Sie die Container einer Anwendung (zum Beispiel einen Webserver und seine Datenbank) mit ihren Volumes in dasselbe Modul. SafeKit startet und stoppt sie gemeinsam und schaltet sie gemeinsam um.
+  * **Anwendungs-Checker:** Fügen Sie einen TCP-Checker für die virtuelle IP-Adresse und den Port der Anwendung hinzu, oder einen benutzerdefinierten Checker: ein Skript, das die Anwendung testet, zum Beispiel mit einer HTTP-Anfrage oder einer SQL-Abfrage, oder das mit `docker ps` prüft, ob der Container läuft. Erkennt ein Checker einen Fehler, startet SafeKit die Container auf demselben Server neu oder führt ein Failover auf den anderen Server durch.
+
+## Wie funktioniert der SafeKit-Mirror-Cluster für Docker? {#safekit-mirror-cluster}
+
+  1. **Normalbetrieb:** Die Container laufen auf dem primären Server. SafeKit repliziert jeden Schreibvorgang in ihre Volumes und Verzeichnisse synchron und in Echtzeit auf den sekundären Server (RPO = 0).
+  2. **Ausfall:** Fällt der primäre Server aus, erkennt der sekundäre Server dies (standardmäßig nach 30 Sekunden). Erkennt ein Checker einen Anwendungsfehler, startet SafeKit die Container zunächst auf demselben Server neu.
+  3. **Failover:** Der sekundäre Server übernimmt die virtuelle IP-Adresse und führt `start_prim` aus. Die Container starten mit ihren aktuellen Volumes.
+  4. **Wiederherstellung:** Die Anwendungen in den Containern starten wie nach einem Stromausfall. Da jeder Schreibvorgang synchron repliziert wurde, gehen keine festgeschriebenen Daten verloren.
+  5. **Failback:** Wenn der erste Server wieder verfügbar ist, resynchronisiert SafeKit im Hintergrund nur die geänderten Daten. Die Container laufen währenddessen weiter.
+
+Die Failover-Zeit ist die Erkennungszeit plus die Startzeit der Container.
+
+Details zu Replikation, Heartbeats und Split-Brain-Schutz finden Sie unter [Architektur des Mirror-Clusters](/de/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
 ## Vergleich: SafeKit und Container-Orchestratoren (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
@@ -103,12 +144,16 @@ Konfiguration | Komplex: Kommandozeilen-Know-how ist nötig, um Reihenfolgeregel
 Fencing (STONITH) | Erforderlich, um Datenbeschädigung zu verhindern: STONITH (Shoot The Other Node In The Head) schaltet den ausgefallenen Server über ein Fencing-Gerät ab oder startet ihn neu, zum Beispiel über den Management-Controller des Servers (IPMI/iDRAC/iLO), einen Watchdog mit SBD oder eine Cloud-API. | Softwarebasiert: [Split-Brain-Auflösung ohne zusätzliche Hardware.](</de/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manuell und technisch: Risiko von Datenabweichungen oder Split-Brain bei der Resynchronisation. | Automatisch und transparent: Resynchronisation im Hintergrund und sicherer Failback.  
 Wartung | Spezialkenntnisse sind nötig, um jede Komponente zu aktualisieren und Fehler zu beheben. | Einfach zu warten durch Systemadministratoren mit der Webkonsole.  
-  
-## Zusammenfassung: Docker-Hochverfügbarkeit {#docker-ha-summary-quick-installation-guide}
 
-**SafeKit** bietet einen einfachen **HA-Cluster mit 2 Knoten für Docker**. Er ist eine schlanke **Alternative zu Kubernetes** für kritische Workloads. Er ersetzt den komplexen Stack aus **Corosync, Pacemaker und DRBD** und benötigt keinen teuren gemeinsamen **SAN/NAS**-Speicher.
+## Wann SafeKit für Docker nicht die richtige Wahl ist {#safekit-ha-limitations}
 
-Mit **synchroner Echtzeitreplikation** und **automatischem Failover der virtuellen IP (VIP)** gewährleistet SafeKit **keinen Datenverlust (RPO=0)** und eine transparente Wiederherstellung der Anwendung. Es ist die richtige Lösung für Organisationen, die **Hochverfügbarkeit ohne SAN** mit wenig Konfiguration und Verwaltung benötigen.
+  * **Sie benötigen automatische Planung, Skalierung oder mehr als zwei Knoten:** Verwenden Sie einen Orchestrator wie Kubernetes oder Docker Swarm. Mit SafeKit wählen Sie, welcher Server jede Gruppe von Containern ausführt.
+  * **Die Container sind zustandslos:** Wenn sie keine Daten speichern, können mehrere Instanzen hinter einem Load Balancer genügen. SafeKit bietet auch [Farm-Cluster](/de/architectures/network-load-balancing-cluster/) mit Lastausgleich für zustandslose Anwendungen.
+  * **Die beiden Standorte liegen weit auseinander:** Synchrone Replikation erfordert eine geringe Latenz, typischerweise eine Round-Trip-Zeit unter 5 ms. Bei hoher Latenz verwenden Sie eine asynchrone Replikation.
+  * **Die Datenvolumes sind sehr groß oder enthalten Millionen von Dateien:** Nach einem Ausfall dauert die Resynchronisation etwa 3 Stunden pro TB in einem 1-Gb/s-Netzwerk und etwa 1 Stunde pro TB bei 10 Gb/s. Bei mehr als etwa 1.000.000 Dateien dauert sie ebenfalls länger.
+  * **Sie benötigen mehr als 32 unabhängige Module:** Ein SafeKit-Cluster führt höchstens 32 Mirror-Module aus.
+
+Alle Einschränkungen finden Sie in der [Schnellinstallationsanleitung für Docker](/de/quick-install/safekit-quick-installation-guide-with-docker/#safekit-ha-limitations).
 
 ## FAQ: Wie implementiert SafeKit Hochverfügbarkeit für Docker? {#how-safekit-implements-docker-ha}
 
@@ -140,7 +185,21 @@ Ja. **SafeKit** ist eine generische Hochverfügbarkeitssoftware für **Windows u
 
 Ja. Stellen Sie für jeden Container ein **mirror.safe**-Modul unter einem anderen Namen bereit. Jedes Modul repliziert und startet seinen Container unabhängig neu, mit einer eigenen virtuellen IP-Adresse. Einige Container laufen auf Server 1, andere auf Server 2, sodass beide Server aktiv sind. Mit der SafeKit-Konsole können Sie jeden Container von einem Server auf den anderen verschieben, um die Last zu verteilen.
 
+### Welche Docker-Daten müssen repliziert werden? {#docker-which-data-to-replicate}
 
-{{%  insert-safekit-hub-de  %}}
+Nur die persistenten Daten der Container: die `_data`-Verzeichnisse ihrer Docker-Volumes und die in die Container eingehängten Host-Verzeichnisse. Die Images, die Container-Definitionen und der Zustand der Docker Engine bleiben auf jedem Server.
+
+### Kann ich Docker Compose verwenden? {#docker-compose}
+
+Ja. Erstellen Sie die Anwendung auf beiden Servern mit `docker compose up --no-start`. Tragen Sie dann `docker compose start` in `start_prim` und `docker compose stop` in `stop_prim` ein. Replizieren Sie die Volumes der Compose-Datei.
+
+## Verwandte Seiten {#related-pages}
+
+  * [Schnellinstallationsanleitung: Docker (mirror.safe)](/de/quick-install/safekit-quick-installation-guide-with-docker/)
+  * [Hochverfügbarkeit für Podman](/de/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [Hochverfügbarkeit für Kubernetes K3s mit zwei Knoten](/de/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [Architektur des Mirror-Clusters: Echtzeitreplikation und Failover](/de/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [Hochverfügbarkeit für KVM](/de/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [Alle SafeKit-Hochverfügbarkeitslösungen](/de/solutions/)
 
 {{%  insert-safekit-4-buttons-de  %}}
