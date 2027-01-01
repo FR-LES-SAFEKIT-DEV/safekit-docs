@@ -76,6 +76,7 @@ Si votre application utilise Oracle, SafeKit peut protéger toute l’applicatio
 
   * **Services applicatifs :** ajoutez les services de votre application à la liste SERVICES, après les services Oracle. SafeKit les démarre après Oracle, les arrête avant Oracle et les bascule avec la base de données.
   * **Répertoires applicatifs :** ajoutez les répertoires de votre application (fichiers, configuration, documents) aux répertoires répliqués, en plus des répertoires de la base Oracle. SafeKit les réplique de façon synchrone, comme la base de données.
+  * **Checkers applicatifs :** ajoutez un checker de processus pour chaque processus de votre application, comme le checker `oracle.exe` (Windows) ou `ora_*` (Linux) du module. Pour un test plus poussé, ajoutez un checker TCP sur le port de votre application, ou un checker personnalisé : un script que vous écrivez pour tester l’application, par exemple avec une requête SQL ou une requête HTTP. Quand un checker détecte une panne, SafeKit redémarre l’application sur le même serveur ou la bascule sur l’autre serveur.
 
 C’est une vraie différence avec les solutions natives d’Oracle. Data Guard et RAC protègent uniquement la base de données : les serveurs d’application, leurs services et leurs fichiers nécessitent une autre solution de haute disponibilité.
 
@@ -110,7 +111,7 @@ SafeKit | Oui | 2 serveurs | Bascule toute l’application : la base de données
   * **La base de données est très volumineuse :** après une panne, la resynchronisation prend environ 3 heures par To sur un réseau à 1 Gb/s et environ 1 heure par To à 10 Gb/s.
   * **La base de données est stockée dans Oracle ASM :** SafeKit ne prend pas en charge Oracle ASM. Il réplique des répertoires de fichiers : la base de données doit donc être stockée dans un système de fichiers.
 
-Vérifiez les conditions de licence d’Oracle pour le serveur secondaire. Une alternative est la haute disponibilité au niveau des machines virtuelles avec le module [hyperv.safe](/fr/solutions/hyper-v-replication-automatic-failover-load-balancing/) ou [kvm.safe](/fr/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) : Oracle n’est installé qu’une seule fois, dans une machine virtuelle, et SafeKit réplique et bascule toute la machine virtuelle.
+Vérifiez les conditions de licence d’Oracle pour le serveur secondaire. Une alternative est la haute disponibilité au niveau des machines virtuelles avec le module [hyperv.safe](/fr/solutions/hyper-v-replication-automatic-failover-load-balancing/) ou [kvm.safe](/fr/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) : Oracle n’est installé qu’une seule fois, dans une machine virtuelle, et SafeKit réplique et bascule toute la machine virtuelle. La bascule est plus longue, car toute la machine virtuelle redémarre.
 
 Consultez toutes les limitations dans le [guide d’installation rapide d’Oracle](/fr/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations).
 

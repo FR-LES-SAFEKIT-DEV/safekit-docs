@@ -77,6 +77,7 @@ If your application uses MariaDB, SafeKit can protect the whole application, not
 
   * **Application services:** add the services of your application to the SERVICES list, after the MariaDB services. SafeKit starts them after MariaDB, stops them before MariaDB and fails them over together with the database.
   * **Application folders:** add the folders of your application (files, configuration, documents) to the replicated folders, in addition to the MariaDB database folders. SafeKit replicates them synchronously, like the database.
+  * **Application checkers:** add a process checker for each process of your application, like the `mariadbd` checker of the module. For a deeper test, add a TCP checker on the port of your application, or a custom checker: a script that you write to test the application, for example with a SQL query or an HTTP request. When a checker detects a failure, SafeKit restarts the application on the same server or fails it over to the other server.
 
 This is a real difference with the native MariaDB solutions. MariaDB replication, MaxScale and Galera Cluster protect MariaDB only: the application servers, their services and their files need another high availability solution.
 
@@ -108,6 +109,8 @@ SafeKit | Yes | 2 servers | Fails over the whole application: the database, othe
   * **You need more than two nodes or multi-primary writes:** use MariaDB Galera Cluster.
   * **The two sites are far apart:** synchronous replication needs a low latency, typically a round-trip time below 5 ms. For high latency, use an asynchronous replication.
   * **The database is very large:** after a failure, resynchronization takes about 3 hours per TB on a 1 Gb/s network and about 1 hour per TB on 10 Gb/s.
+
+An alternative is VM-level high availability with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) (Windows) or [kvm.safe](/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) (Linux) module: MariaDB is installed only once, in a virtual machine, and SafeKit replicates and fails over the whole virtual machine. You do not configure the MariaDB services, checkers and folders: the whole server is protected as it is. The failover takes longer, because the whole virtual machine restarts.
 
 See all the limits in the [MariaDB quick installation guide](/quick-install/safekit-quick-installation-guide-with-mariadb/#safekit-ha-limitations).
 

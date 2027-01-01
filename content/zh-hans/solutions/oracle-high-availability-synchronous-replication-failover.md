@@ -76,6 +76,7 @@ Oracle 以相同的方式安装在两台服务器上。SafeKit 不复制 Oracle 
 
   * **应用程序服务**：将应用程序的服务添加到 SERVICES 列表中，放在 Oracle 服务之后。SafeKit 在 Oracle 之后启动这些服务，在 Oracle 之前停止它们，并将它们与数据库一起进行故障转移。
   * **应用程序文件夹**：除 Oracle 数据库文件夹外，将应用程序的文件夹（文件、配置、文档）添加到复制文件夹中。SafeKit 会像数据库一样同步复制这些文件夹。
+  * **应用程序检测器**：为应用程序的每个进程添加一个进程检测器，就像模块中的 `oracle.exe`（Windows）或 `ora_*`（Linux）检测器一样。如需更深入的测试，可在应用程序端口上添加 TCP 检测器，或添加自定义检测器，即您编写的用于测试应用程序的脚本，例如通过 SQL 查询或 HTTP 请求进行测试。当检测器发现故障时，SafeKit 会在同一服务器上重启应用程序，或将其故障转移到另一台服务器。
 
 这是与 Oracle 原生解决方案的一个真正区别。Data Guard 和 RAC 只保护数据库：应用服务器及其服务和文件需要另一套高可用性解决方案。
 
@@ -110,7 +111,7 @@ SafeKit | 是 | 2 台服务器 | 对整个应用程序进行故障转移：数�
   * **数据库非常大**：故障后，在 1 Gb/s 网络上重新同步每 TB 约需 3 小时，在 10 Gb/s 网络上每 TB 约需 1 小时。
   * **数据库存储在 Oracle ASM 中**：SafeKit 不支持 Oracle ASM。它复制的是文件所在的文件夹，因此数据库必须存储在文件系统中。
 
-请查看 Oracle 针对备服务器的许可条款。另一种方案是使用 [hyperv.safe](/zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/) 或 [kvm.safe](/zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) 模块实现虚拟机级高可用性：Oracle 只需在一台虚拟机中安装一次，SafeKit 复制整个虚拟机并对其进行故障转移。
+请查看 Oracle 针对备服务器的许可条款。另一种方案是使用 [hyperv.safe](/zh-hans/solutions/hyper-v-replication-automatic-failover-load-balancing/) 或 [kvm.safe](/zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) 模块实现虚拟机级高可用性：Oracle 只需在一台虚拟机中安装一次，SafeKit 复制整个虚拟机并对其进行故障转移。由于需要重启整个虚拟机，故障转移时间会更长。
 
 所有限制请参阅 [Oracle 快速安装指南](/zh-hans/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations)。
 

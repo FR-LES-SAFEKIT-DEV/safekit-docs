@@ -75,6 +75,7 @@ If your application uses Oracle, SafeKit can protect the whole application, not 
 
   * **Application services:** add the services of your application to the SERVICES list, after the Oracle services. SafeKit starts them after Oracle, stops them before Oracle and fails them over together with the database.
   * **Application folders:** add the folders of your application (files, configuration, documents) to the replicated folders, in addition to the Oracle database folders. SafeKit replicates them synchronously, like the database.
+  * **Application checkers:** add a process checker for each process of your application, like the `oracle.exe` (Windows) or `ora_*` (Linux) checker of the module. For a deeper test, add a TCP checker on the port of your application, or a custom checker: a script that you write to test the application, for example with a SQL query or an HTTP request. When a checker detects a failure, SafeKit restarts the application on the same server or fails it over to the other server.
 
 This is a real difference with the native Oracle solutions. Data Guard and RAC protect the database only: the application servers, their services and their files need another high availability solution.
 
@@ -109,7 +110,7 @@ SafeKit | Yes | 2 servers | Fails over the whole application: the database, othe
   * **The database is very large:** after a failure, resynchronization takes about 3 hours per TB on a 1 Gb/s network and about 1 hour per TB on 10 Gb/s.
   * **The database is stored in Oracle ASM:** SafeKit does not support Oracle ASM. It replicates folders of files, so the database must be stored in a file system.
 
-Check the licensing terms of Oracle for the secondary server. An alternative is VM-level high availability with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) or [kvm.safe](/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) module: Oracle is installed only once, in a virtual machine, and SafeKit replicates and fails over the whole virtual machine.
+Check the licensing terms of Oracle for the secondary server. An alternative is VM-level high availability with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) or [kvm.safe](/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) module: Oracle is installed only once, in a virtual machine, and SafeKit replicates and fails over the whole virtual machine. The failover takes longer, because the whole virtual machine restarts.
 
 See all the limits in the [Oracle quick installation guide](/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations).
 

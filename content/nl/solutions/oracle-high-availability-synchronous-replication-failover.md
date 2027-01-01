@@ -76,6 +76,7 @@ Als uw applicatie Oracle gebruikt, kan SafeKit de hele applicatie beschermen, ni
 
   * **Applicatieservices:** voeg de services van uw applicatie toe aan de lijst SERVICES, na de Oracle-services. SafeKit start ze na Oracle, stopt ze vóór Oracle en voert samen met de database een failover van deze services uit.
   * **Applicatiemappen:** voeg de mappen van uw applicatie (bestanden, configuratie, documenten) toe aan de gerepliceerde mappen, naast de mappen van de Oracle-database. SafeKit repliceert ze synchroon, net als de database.
+  * **Applicatiecheckers:** voeg een proceschecker toe voor elk proces van uw applicatie, zoals de checker `oracle.exe` (Windows) of `ora_*` (Linux) van de module. Voor een grondigere test voegt u een TCP-checker toe op de poort van uw applicatie, of een aangepaste checker: een script dat u zelf schrijft om de applicatie te testen, bijvoorbeeld met een SQL-query of een HTTP-verzoek. Wanneer een checker een storing detecteert, herstart SafeKit de applicatie op dezelfde server of voert het een failover uit naar de andere server.
 
 Dit is een echt verschil met de native oplossingen van Oracle. Data Guard en RAC beschermen alleen de database: de applicatieservers, hun services en hun bestanden hebben een andere oplossing voor hoge beschikbaarheid nodig.
 
@@ -110,7 +111,7 @@ SafeKit | Ja | 2 servers | Schakelt de hele applicatie om: de database, andere a
   * **De database is zeer groot:** na een storing duurt de hersynchronisatie ongeveer 3 uur per TB op een netwerk van 1 Gb/s en ongeveer 1 uur per TB op 10 Gb/s.
   * **De database staat in Oracle ASM:** SafeKit ondersteunt Oracle ASM niet. Het repliceert mappen met bestanden, dus de database moet in een bestandssysteem staan.
 
-Controleer de licentievoorwaarden van Oracle voor de secundaire server. Een alternatief is hoge beschikbaarheid op VM-niveau met de module [hyperv.safe](/nl/solutions/hyper-v-replication-automatic-failover-load-balancing/) of [kvm.safe](/nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/): Oracle wordt maar één keer geïnstalleerd, in een virtuele machine, en SafeKit repliceert de hele virtuele machine en voert er een failover van uit.
+Controleer de licentievoorwaarden van Oracle voor de secundaire server. Een alternatief is hoge beschikbaarheid op VM-niveau met de module [hyperv.safe](/nl/solutions/hyper-v-replication-automatic-failover-load-balancing/) of [kvm.safe](/nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/): Oracle wordt maar één keer geïnstalleerd, in een virtuele machine, en SafeKit repliceert de hele virtuele machine en voert er een failover van uit. De failover duurt langer, omdat de hele virtuele machine opnieuw opstart.
 
 Bekijk alle beperkingen in de [snelle installatiehandleiding voor Oracle](/nl/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations).
 

@@ -76,6 +76,7 @@ Se l’applicazione usa Oracle, SafeKit può proteggere l’intera applicazione,
 
   * **Servizi applicativi:** aggiungere i servizi dell’applicazione all’elenco SERVICES, dopo i servizi Oracle. SafeKit li avvia dopo Oracle, li arresta prima di Oracle ed esegue il loro failover insieme al database.
   * **Cartelle applicative:** aggiungere le cartelle dell’applicazione (file, configurazione, documenti) alle cartelle replicate, oltre alle cartelle del database Oracle. SafeKit le replica in modo sincrono, come il database.
+  * **Checker dell’applicazione:** aggiungere un checker dei processi per ogni processo dell’applicazione, come il checker `oracle.exe` (Windows) o `ora_*` (Linux) del modulo. Per un test più approfondito, aggiungere un checker TCP sulla porta dell’applicazione oppure un checker personalizzato: uno script scritto dall’utente per testare l’applicazione, ad esempio con una query SQL o una richiesta HTTP. Quando un checker rileva un guasto, SafeKit riavvia l’applicazione sullo stesso server o esegue il failover sull’altro server.
 
 Questa è una differenza concreta rispetto alle soluzioni native di Oracle. Data Guard e RAC proteggono solo il database: i server applicativi, i loro servizi e i loro file richiedono un’altra soluzione di alta disponibilità.
 
@@ -110,7 +111,7 @@ SafeKit | Sì | 2 server | Esegue il failover dell’intera applicazione: il dat
   * **Il database è molto grande:** dopo un guasto, la risincronizzazione richiede circa 3 ore per TB su una rete a 1 Gb/s e circa 1 ora per TB a 10 Gb/s.
   * **Il database è memorizzato in Oracle ASM:** SafeKit non supporta Oracle ASM. Replica cartelle di file, quindi il database deve essere memorizzato in un file system.
 
-Verificare le condizioni di licenza di Oracle per il server secondario. Un’alternativa è l’alta disponibilità a livello di VM con il modulo [hyperv.safe](/it/solutions/hyper-v-replication-automatic-failover-load-balancing/) o [kvm.safe](/it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/): Oracle viene installato una sola volta, in una macchina virtuale, e SafeKit replica l’intera macchina virtuale ed esegue il suo failover.
+Verificare le condizioni di licenza di Oracle per il server secondario. Un’alternativa è l’alta disponibilità a livello di VM con il modulo [hyperv.safe](/it/solutions/hyper-v-replication-automatic-failover-load-balancing/) o [kvm.safe](/it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/): Oracle viene installato una sola volta, in una macchina virtuale, e SafeKit replica l’intera macchina virtuale ed esegue il suo failover. Il failover richiede più tempo, perché viene riavviata l’intera macchina virtuale.
 
 Tutti i limiti sono descritti nella [guida all’installazione rapida di Oracle](/it/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations).
 

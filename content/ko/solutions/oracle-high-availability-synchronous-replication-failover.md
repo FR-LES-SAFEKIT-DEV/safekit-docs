@@ -76,6 +76,7 @@ Oracle과 함께 다른 서비스(예: 리스너)를 다시 시작하려면 해�
 
   * **애플리케이션 서비스:** 애플리케이션의 서비스를 SERVICES 목록에서 Oracle 서비스 뒤에 추가합니다. SafeKit은 이 서비스들을 Oracle 다음에 시작하고 Oracle보다 먼저 중지하며, 데이터베이스와 함께 페일오버합니다.
   * **애플리케이션 폴더:** Oracle 데이터베이스 폴더와 함께 애플리케이션의 폴더(파일, 구성, 문서)를 복제 폴더에 추가합니다. SafeKit은 데이터베이스와 마찬가지로 이 폴더들을 동기식으로 복제합니다.
+  * **애플리케이션 체커:** 모듈의 `oracle.exe`(Windows) 또는 `ora_*`(Linux) 체커처럼 애플리케이션의 각 프로세스에 프로세스 체커를 추가합니다. 더 깊이 테스트하려면 애플리케이션 포트에 TCP 체커를 추가하거나 사용자 지정 체커를 추가합니다. 사용자 지정 체커는 SQL 쿼리나 HTTP 요청 등으로 애플리케이션을 테스트하기 위해 직접 작성하는 스크립트입니다. 체커가 장애를 감지하면 SafeKit은 같은 서버에서 애플리케이션을 다시 시작하거나 다른 서버로 페일오버합니다.
 
 이것이 Oracle 기본 솔루션과의 실질적인 차이점입니다. Data Guard와 RAC는 데이터베이스만 보호합니다. 애플리케이션 서버와 그 서비스 및 파일에는 별도의 고가용성 솔루션이 필요합니다.
 
@@ -110,7 +111,7 @@ SafeKit | 예 | 서버 2대 | 전체 애플리케이션 페일오버: 데이터�
   * **데이터베이스가 매우 큰 경우:** 장애 후 재동기화에는 1 Gb/s 네트워크에서 TB당 약 3시간, 10 Gb/s 네트워크에서 TB당 약 1시간이 걸립니다.
   * **데이터베이스가 Oracle ASM에 저장된 경우:** SafeKit은 Oracle ASM을 지원하지 않습니다. SafeKit은 파일 폴더를 복제하므로 데이터베이스는 파일 시스템에 저장되어 있어야 합니다.
 
-보조 서버에 대한 Oracle 라이선스 조건을 확인하십시오. 대안으로 [hyperv.safe](/ko/solutions/hyper-v-replication-automatic-failover-load-balancing/) 또는 [kvm.safe](/ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) 모듈을 사용하는 VM 수준 고가용성이 있습니다. 이 경우 Oracle은 가상 머신 하나에 한 번만 설치되며, SafeKit은 가상 머신 전체를 복제하고 페일오버합니다.
+보조 서버에 대한 Oracle 라이선스 조건을 확인하십시오. 대안으로 [hyperv.safe](/ko/solutions/hyper-v-replication-automatic-failover-load-balancing/) 또는 [kvm.safe](/ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) 모듈을 사용하는 VM 수준 고가용성이 있습니다. 이 경우 Oracle은 가상 머신 하나에 한 번만 설치되며, SafeKit은 가상 머신 전체를 복제하고 페일오버합니다. 가상 머신 전체가 다시 시작되므로 페일오버 시간이 더 깁니다.
 
 모든 제한 사항은 [Oracle 빠른 설치 가이드](/ko/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations)를 참조하십시오.
 

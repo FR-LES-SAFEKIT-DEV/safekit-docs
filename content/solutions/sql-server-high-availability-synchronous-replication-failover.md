@@ -76,6 +76,7 @@ If your application uses SQL Server, SafeKit can protect the whole application, 
 
   * **Application services:** add the services of your application to the SERVICES list, after the SQL Server services. SafeKit starts them after SQL Server, stops them before SQL Server and fails them over together with the database.
   * **Application folders:** add the folders of your application (files, configuration, documents) to the replicated folders, in addition to the SQL Server database folders. SafeKit replicates them synchronously, like the database.
+  * **Application checkers:** add a process checker for each process of your application, like the `sqlservr.exe` checker of the module. For a deeper test, add a TCP checker on the port of your application, or a custom checker: a script that you write to test the application, for example with a SQL query or an HTTP request. When a checker detects a failure, SafeKit restarts the application on the same server or fails it over to the other server.
 
 This is a real difference with the native SQL Server solutions. Always On availability groups and failover cluster instances protect SQL Server only: the application servers, their services and their files need another high availability solution.
 
@@ -107,11 +108,10 @@ Learn more: [SafeKit, an alternative to Always On for SQL Server Express and Sta
 
   * **You need a readable secondary** for reports or backups: use Always On availability groups (Enterprise Edition).
   * **You need more than two nodes:** use Always On availability groups or a failover cluster instance.
-  * **SQL Server runs on Linux:** the sqlserver.safe module is for Windows.
   * **The two sites are far apart:** synchronous replication needs a low latency, typically a round-trip time below 5 ms. For high latency, use an asynchronous replication.
   * **The database is very large:** after a failure, resynchronization takes about 3 hours per TB on a 1 Gb/s network and about 1 hour per TB on 10 Gb/s.
 
-Check the licensing terms of Microsoft for the secondary server. An alternative is VM-level high availability with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module: SQL Server is installed only once, in a virtual machine, and SafeKit replicates and fails over the whole virtual machine.
+Check the licensing terms of Microsoft for the secondary server. An alternative is VM-level high availability with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module: SQL Server is installed only once, in a virtual machine, and SafeKit replicates and fails over the whole virtual machine. The failover takes longer, because the whole virtual machine restarts.
 
 See all the limits in the [SQL Server quick installation guide](/quick-install/safekit-quick-installation-guide-with-microsoft-sql-server/#safekit-ha-limitations).
 
@@ -132,6 +132,10 @@ Yes, if the system databases are in the replicated folders. Add the SQL Server A
 ### Do I need Active Directory or a Windows failover cluster? {#sqlserver-no-ad}
 
 No. SafeKit does not use Windows Server Failover Clustering and does not need a domain, a quorum witness or shared storage.
+
+### Can SafeKit protect SQL Server on Linux? {#sqlserver-linux}
+
+Yes. The sqlserver.safe module is for Windows. On Linux, start from the generic **mirror.safe** module: enter the `mssql-server` service in the SERVICES list, add a checker on the `sqlservr` process and replicate the `/var/opt/mssql` folder, which holds the databases and their logs.
 
 ### Can SafeKit also protect the application that uses SQL Server? {#sqlserver-application-protection}
 

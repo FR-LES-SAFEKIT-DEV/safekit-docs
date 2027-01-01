@@ -76,6 +76,7 @@ Oracle は両方のサーバーに同じ方法でインストールします。S
 
   * **アプリケーションサービス：** アプリケーションのサービスを、SERVICES リストの Oracle サービスの後に追加します。SafeKit はそれらを Oracle の後に起動し、Oracle の前に停止し、データベースと一緒にフェイルオーバーします。
   * **アプリケーションフォルダー：** Oracle データベースのフォルダーに加えて、アプリケーションのフォルダー（ファイル、構成、ドキュメント）をレプリケーション対象フォルダーに追加します。SafeKit はデータベースと同様に、それらを同期レプリケーションします。
+  * **アプリケーションチェッカー：** モジュールの `oracle.exe`（Windows）または `ora_*`（Linux）のチェッカーと同様に、アプリケーションの各プロセスにプロセスチェッカーを追加します。より詳細にテストするには、アプリケーションのポートに TCP チェッカーを追加するか、カスタムチェッカーを追加します。カスタムチェッカーは、SQL クエリや HTTP リクエストなどでアプリケーションをテストするために作成するスクリプトです。チェッカーが障害を検出すると、SafeKit はアプリケーションを同じサーバーで再起動するか、もう一方のサーバーにフェイルオーバーします。
 
 これは Oracle のネイティブソリューションとの大きな違いです。Data Guard と RAC が保護するのはデータベースだけです。アプリケーションサーバー、そのサービスとファイルには、別の高可用性ソリューションが必要です。
 
@@ -110,7 +111,7 @@ SafeKit | あり | サーバー 2 台 | アプリケーション全体をフェ�
   * **データベースが非常に大きい場合：** 障害後の再同期には、1 Gb/s ネットワークで 1 TB あたり約 3 時間、10 Gb/s で 1 TB あたり約 1 時間かかります。
   * **データベースが Oracle ASM に格納されている場合：** SafeKit は Oracle ASM をサポートしていません。SafeKit はファイルのフォルダーをレプリケートするため、データベースはファイルシステムに格納する必要があります。
 
-セカンダリサーバーに関する Oracle のライセンス条件を確認してください。代替策として、[hyperv.safe](/ja/solutions/hyper-v-replication-automatic-failover-load-balancing/) または [kvm.safe](/ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) モジュールによる VM レベルの高可用性があります。この場合、Oracle は仮想マシン内に 1 回だけインストールされ、SafeKit が仮想マシン全体をレプリケートしてフェイルオーバーします。
+セカンダリサーバーに関する Oracle のライセンス条件を確認してください。代替策として、[hyperv.safe](/ja/solutions/hyper-v-replication-automatic-failover-load-balancing/) または [kvm.safe](/ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) モジュールによる VM レベルの高可用性があります。この場合、Oracle は仮想マシン内に 1 回だけインストールされ、SafeKit が仮想マシン全体をレプリケートしてフェイルオーバーします。仮想マシン全体が再起動するため、フェイルオーバーには時間がかかります。
 
 すべての制限事項については、[Oracle クイックインストールガイド](/ja/quick-install/safekit-quick-installation-guide-with-oracle/#safekit-ha-limitations)を参照してください。
 
