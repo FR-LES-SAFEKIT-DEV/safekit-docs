@@ -23,8 +23,10 @@ python scripts/expand_all_shortcodes.py
 GitHub Actions runs this script automatically during deployment.
 
 To update `title`, `topics`, and `hashpart` in content front matter using the
-expanded Markdown headings, run `python scripts/sync_headings_frontmatter.py`.
-Add `--dry-run` to preview changes. Expansion uses a temporary directory, does
+expanded Markdown headings, run `python scripts/sync_headings_frontmatter_llms.py`.
+Add `--dry-run` to preview changes. The script also synchronizes the link titles
+and topics of `static/llms.txt`; use `--llms-only` to update only that file, or
+`--no-llms` to leave it untouched. Expansion uses a temporary directory, does
 not modify `public/`, and follows the exporter's shortcode exclusions, including
 the SafeKit hub and four-buttons shortcodes. Shortcode parameters and their
 supported local defaults are resolved before headings are synchronized; an
