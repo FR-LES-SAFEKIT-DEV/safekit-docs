@@ -1,11 +1,11 @@
 ---
 title: "단 2개 노드로 구현하는 Kubernetes K3s 고가용성"
 canonical: "https://safekit.eviden.com/ko/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "SafeKit을 사용한 2노드 Kubernetes K3s 고가용성: 외부 스토리지나 etcd 쿼럼 없이 동기식 복제와 자동 페일오버를 제공합니다."
+description: "SafeKit을 사용한 2노드 K3s 고가용성: MariaDB 데이터 저장소와 NFS 볼륨 복제, 가상 IP, 자동 페일오버를 etcd 쿼럼이나 Longhorn 없이 제공합니다."
 category: "solutions"
 lang: "ko"
-topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, SafeKit 고가용성 제한 사항, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), 비디오 가이드: SafeKit mirror HA 클러스터 구성, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "간단한 K3s 고가용성: MetalLB와 Longhorn 대신 SafeKit을 선택하는 이유, Kubernetes K3s에서 SafeKit mirror 클러스터는 어떻게 작동합니까?, k3s.safe 모듈의 작동 방식, 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn), SafeKit이 K3s에 적합하지 않은 경우, FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까?, 관련 페이지"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 컨테이너 고가용성: 두 서버 간 컨테이너를 실시간 복제하고 자동 장애 조치 수행"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ SafeKit은 서버가 중지된 방식에 따라 복구 시간을 조정합니다
 
 MariaDB와 NFS를 다시 서버 1(원래 PRIM 역할)에서 실행하려면, 관리자가 적절한 시점에 웹 콘솔에서 **전환**을 수동으로 시작할 수 있습니다. 구성에서 자동화할 수도 있습니다.
 
-### SafeKit mirror 클러스터를 구성하는 방법은 무엇입니까? {#safekit-mirror-cluster-configure}
+## k3s.safe 모듈의 작동 방식 {#k3s-safe-module}
 
+**k3s.safe** 모듈은 Linux 기반 2노드 K3s 클러스터를 위해 바로 사용할 수 있는 SafeKit 구성입니다. 모듈과 함께 제공되는 `k3sconfig.sh` 스크립트는 Ubuntu 24.04 노드 2개에 MariaDB, NFS 서버, SafeKit, K3s를 설치하고 모듈을 구성합니다.
 
-![SafeKit 웹 콘솔: 하트비트 네트워크, 가상 IP, 실시간 폴더 복제를 갖춘 mirror 클러스터 구성](/images/en/safekit-mirror-cluster-config.png "w:763")
+| 설정 | k3s.safe의 값 |
+|---|---|
+| `VIRTUALIP` | 클러스터의 가상 IP 주소입니다. MariaDB와 NFS 서버가 이 주소에서 수신 대기하며, 클라이언트는 이 주소를 통해 K3s 서비스에 액세스합니다. |
+| K3s 데이터 저장소 | K3s는 클러스터 상태를 etcd 대신 **MariaDB**(외부 데이터 저장소)에 저장합니다. SafeKit은 `/var/lib/mysql`을 복제하고 `mariadbd` 프로세스를 모니터링합니다(`MYSQLPROC` 매크로). |
+| `STORAGEDIR` | 기본값은 `/var/SKreplicated-storage`입니다. XFS 파일 시스템으로 포맷된 `replicatedVolume` 파일 하나가 들어 있습니다. SafeKit은 이 폴더를 복제합니다. |
+| `NFSPROVDIR` | 기본값은 `/var/SKexported-storage`입니다. 기본 노드는 복제된 볼륨 파일을 이 폴더에 마운트하고 NFS로 내보냅니다. |
+| 영구 볼륨 | `nfs-subdir-external-provisioner` Helm 차트가 `nfs-client` 스토리지 클래스를 사용하여 이 NFS 공유에 Pod의 영구 볼륨(PV)을 생성합니다. |
 
+모듈의 스크립트가 수행하는 작업은 다음과 같습니다.
 
-**SafeKit 웹 콘솔**을 사용하면 중요한 애플리케이션의 고가용성을 설정할 수 있습니다. 몇 단계만으로 **SafeKit mirror 클러스터**를 구성할 수 있습니다.
+  * **기본 노드(`start_prim`):** 가상 IP에서 MariaDB를 시작하고, 복제된 볼륨을 마운트하고, NFS 서버를 시작하여 공유를 내보낸 다음, K3s를 시작하고 노드를 스케줄링 가능 상태로 만듭니다(`kubectl uncordon`).
+  * **보조 노드(`start_second`):** K3s를 시작하고 노드를 스케줄링 가능 상태로 만듭니다. 두 노드 모두 Pod를 실행합니다.
+  * **중지 시(`stop_prim`):** 노드를 드레인하고(`kubectl drain`), K3s를 중지하고, NFS 서버를 중지하고 볼륨을 마운트 해제한 다음, MariaDB를 중지합니다.
 
-  * **애플리케이션 페일오버(Macros 탭):** 장애 후 자동으로 다시 시작할 애플리케이션 서비스.
-  * **하트비트 네트워크:** 노드가 서로를 모니터링하고 페일오버를 결정하는 데 사용하는 네트워크 경로.
-  * **가상 IP:** 페일오버 후 클라이언트가 투명하게 다시 연결할 수 있게 해 주는 가상 IP(VIP).
-  * **실시간 복제:** 바이트 수준 동기식 복제로 복제할 중요 폴더.
-  * **체커:** 애플리케이션을 모니터링하고, 프로세스에 장애가 발생하면 자동 복구를 시작합니다.
+배포에 다른 작업이 필요하면 웹 콘솔에서 스크립트를 편집할 수 있습니다.
 
+### K3s에서 실행되는 애플리케이션 보호 {#k3s-application-checkers}
 
-SafeKit 클러스터에는 스플릿 브레인 체커가 포함되어 있어, 세 번째 감시 서버나 추가 하트비트 네트워크 없이 네트워크 격리를 처리합니다. 자세한 내용은 [클러스터의 하트비트, 페일오버 및 쿼럼](</ko/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)을 참조하십시오.
+애플리케이션은 일반적인 Kubernetes 도구(Helm, YAML)로 배포합니다. 애플리케이션의 영구 볼륨에는 `nfs-client` 스토리지 클래스를 사용하십시오. 그러면 해당 데이터가 SafeKit으로 복제됩니다. K3s 서비스 로드 밸런서(Klipper)가 가상 IP 주소에서 수신 대기하므로, 페일오버 후에도 사용자는 `http://<virtual-ip>:<port>`에서 애플리케이션에 액세스할 수 있습니다.
 
-### SafeKit mirror 클러스터를 모니터링하는 방법은 무엇입니까? {#safekit-mirror-cluster-monitoring}
-
-
-![SafeKit 웹 콘솔: PRIM 및 SECOND 상태와 활성 복제를 보여 주는 2노드 mirror 클러스터의 실시간 모니터링](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-**SafeKit 콘솔**은 고가용성 인프라를 하나의 화면으로 보여 줍니다. 관리자는 클러스터의 **상태**를 확인하고 데이터 동기화를 실시간으로 추적할 수 있습니다.
-
-2노드 mirror 클러스터의 경우 콘솔에 각 서버의 역할이 표시됩니다.
-
-  * **PRIM(기본):** 애플리케이션을 실행하고 가상 IP를 보유하는 활성 노드입니다. 로컬 디스크에 쓰고 보조 노드로 실시간 복제합니다.
-  * **SECOND(보조):** 바이트 수준의 동기식 업데이트를 수신하는 대기 노드입니다. 기본 노드에 장애가 발생하면 즉시 작업을 넘겨받을 준비가 되어 있습니다.
-  * **ALONE 상태:** 클러스터가 노드 하나에서만 실행되고 있음을 나타냅니다(예: 유지 관리 중 또는 장애 후). 이중화가 일시적으로 손실된 상태입니다.
-  * **재동기화 진행 상황:** 장애가 발생했던 노드가 돌아오면 백그라운드에서 데이터가 재동기화되는 동안 상태가 주황색으로 표시되며, 다운타임은 없습니다.
-
-
-콘솔에서는 계획된 유지 관리를 위해 **한 번의 클릭으로 기본 역할을 이동**할 수도 있으며, 그동안 사용자는 계속 작업할 수 있습니다.
-
-
-{{%  insert-safekit-usage-ko  %}}
- 
+  * **Kubernetes 프로브:** K3s는 liveness 프로브를 사용하여 장애가 발생한 Pod를 어느 노드에서든 다시 시작합니다.
+  * **SafeKit 체커:** 가상 IP 주소와 중요 서비스의 포트에 TCP 체커를 추가하거나 사용자 지정 체커를 추가합니다. 사용자 지정 체커는 HTTP 요청 등으로 애플리케이션을 테스트하는 스크립트입니다. 체커가 장애를 감지하면 SafeKit은 같은 노드에서 모듈을 다시 시작하거나 다른 노드로 페일오버합니다.
 
 ## 비교: SafeKit과 표준 K3s 스택(MetalLB 및 Longhorn) {#safekit-k3s-ha-comparison}
 
@@ -180,17 +168,15 @@ SafeKit에도 제한이 있습니다. 클러스터는 2노드뿐이며, 영구 �
 
 Kubernetes는 The Linux Foundation의 등록 상표입니다.
 
-## 비디오 가이드: SafeKit mirror HA 클러스터 구성 {#videoguide-safekit-mirror-cluster}
+## SafeKit이 K3s에 적합하지 않은 경우 {#safekit-ha-limitations}
 
-### SafeKit 비디오: 애플리케이션 수준 클러스터링(8:48) {#demo-mirror-ha-cluster}
+  * **3개 이상의 노드나 대규모 클러스터가 필요한 경우:** 서버 노드 3개에서 내장 etcd를 사용하거나 고가용성 외부 데이터 저장소를 사용하는 K3s와 함께, Longhorn 같은 분산 스토리지를 사용하십시오.
+  * **Pod에 매우 빠른 스토리지가 필요한 경우:** 영구 볼륨은 기본 노드가 NFS로 제공합니다. 보조 노드의 Pod는 네트워크를 통해 영구 볼륨에 액세스합니다. I/O 집약적인 데이터베이스에는 Kubernetes 외부에서 애플리케이션 수준 모듈(예: [PostgreSQL](/ko/solutions/postgresql-high-availability-synchronous-replication-failover/) 또는 [MySQL](/ko/solutions/mysql-high-availability-synchronous-replication-failover/) 모듈)을 사용하는 것을 고려하십시오.
+  * **두 사이트가 멀리 떨어져 있는 경우:** 동기 복제에는 낮은 지연 시간이 필요하며, 일반적으로 왕복 시간이 5 ms 미만이어야 합니다. 지연 시간이 길면 비동기 복제를 사용하십시오.
+  * **볼륨이 매우 큰 경우:** 장애 후 재동기화에는 1 Gb/s 네트워크에서 TB당 약 3시간, 10 Gb/s 네트워크에서 TB당 약 1시간이 걸립니다. 영구 볼륨은 하나의 볼륨 파일에 들어 있으므로 Pod 안의 파일 수는 영향을 주지 않습니다.
+  * **Linux 배포판이 Ubuntu 24.04가 아닌 경우:** `k3sconfig.sh`는 Ubuntu 24.04용으로 작성되었습니다. 다른 배포판에서는 스크립트의 패키지 이름과 경로를 조정하십시오.
 
-이 비디오는 Microsoft SQL Server의 SafeKit 고가용성을 보여 주지만, SafeKit이 K3s를 보호하는 방식에 대한 개요로도 유용합니다. SafeKit은 모든 데이터베이스나 중요한 애플리케이션에서 동일한 방식으로 작동합니다.
-
-### 비디오 주요 내용 {#video-highlights}
-
-  1. 🎬 [SQL Server를 실행하는 2개 노드](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [클러스터 및 mirror.safe 모듈 구성](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [SQL 복제, 마이그레이션, 충돌 시 페일오버 시작 및 테스트](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+모든 제한 사항은 [Kubernetes K3s 빠른 설치 가이드](/ko/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations)를 참조하십시오.
 
 ## FAQ: SafeKit은 Kubernetes K3s 고가용성 클러스터를 어떻게 구현합니까? {#safekit-mirror-k3s-cluster}
 
@@ -212,22 +198,29 @@ k3s.safe 모듈은 K3s를 위한 완전한 HA 스택을 제공합니다.
   * **네트워크 연속성:** 가상 IP 주소를 통해 클라이언트가 투명하게 액세스할 수 있습니다.
   * **자동 복구:** 자동 페일오버 및 페일백.
 
+### 쿼럼을 위해 세 번째 노드가 필요합니까? {#k3s-no-third-node}
 
-### SafeKit은 그 밖에 어떤 애플리케이션과 환경을 보호할 수 있습니까? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+아니요. K3s는 내장 etcd 대신 MariaDB를 데이터 저장소로 사용하므로 3노드 etcd 쿼럼이 필요하지 않습니다. SafeKit은 두 노드 간에 MariaDB를 복제하고, 스플릿 브레인 체커로 네트워크 격리를 처리합니다. 라우터처럼 네트워크에서 안정적인 요소에 ping을 보내는 스플릿 브레인 체커를 추가할 수 있습니다.
 
-SafeKit은 **Windows 및 Linux**용 범용 고가용성 솔루션입니다. 다양한 중요 워크로드에 **동기식 실시간 복제**와 자동 페일오버를 제공합니다.
+### 장애가 발생한 노드의 Pod는 어떻게 됩니까? {#k3s-pods-after-failover}
 
-  * **가상 및 물리 환경:** Hyper-V 또는 KVM 가상 머신 전체.
-  * **컨테이너:** Docker 및 Podman 환경.
-  * **데이터 및 서비스:** 파일 디렉터리, 서비스, 데이터베이스.
-  * **클라우드 인프라:** 클라우드 애플리케이션의 고가용성.
+페일오버 후에는 데이터 저장소와 영구 볼륨이 이미 남은 노드에 있으므로, 이 노드의 K3s 서버는 계속 실행됩니다. K3s 서버는 장애가 발생한 노드의 Pod를 다시 스케줄링합니다. 이 노드가 기본 노드가 되면 모듈이 다른 노드를 클러스터에서 제거하므로, Kubernetes는 노드 타임아웃을 기다리지 않습니다.
 
+### 애플리케이션은 어떤 스토리지 클래스를 사용해야 합니까? {#k3s-storage-class}
 
-SafeKit은 **<span class="notranslate farm-term" translate="no">Farm</span> 클러스터**도 제공합니다. **웹 서버**와 같은 상태 비저장 애플리케이션을 위해 기본 제공 **네트워크 부하 분산 및 페일오버**를 지원합니다.
+nfs-subdir-external-provisioner 차트가 생성하는 `nfs-client` 스토리지 클래스입니다. 다른 스토리지 클래스(예: K3s local-path 프로비저너)로 생성된 볼륨은 한 노드의 로컬 디스크에 있으며 복제되지 않습니다.
 
-💡 [지원되는 HA 솔루션의 전체 목록을 확인하십시오.](</ko/solutions/>)
+### Kubernetes 없이 더 간단한 솔루션이 있습니까? {#k3s-simpler-without-kubernetes}
 
+예. Kubernetes API, Helm 차트, 자동 스케줄링이 필요하지 않다면 [Docker](/ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) 또는 [Podman](/ko/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)과 범용 mirror.safe 모듈로 컨테이너를 직접 실행하십시오. 컨테이너 또는 컨테이너 그룹마다 모듈을 하나씩 배포하며, 각 모듈에는 자체 가상 IP 주소와 복제 볼륨이 있습니다. 일부 컨테이너는 서버 1에서, 나머지는 서버 2에서 실행되므로 두 서버가 모두 활성 상태입니다(액티브/액티브). 각 모듈은 독립적으로 다른 서버로 페일오버합니다. 관리할 Kubernetes 컨트롤 플레인, 데이터 저장소, NFS 계층이 없습니다. 그 대신 각 컨테이너를 실행할 서버를 사용자가 선택하며, 자동 스케줄링이나 자동 확장은 없습니다.
 
-{{%  insert-safekit-hub-ko  %}}
+## 관련 페이지 {#related-pages}
+
+  * [빠른 설치 가이드: Kubernetes K3s (k3s.safe)](/ko/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [Docker 고가용성](/ko/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Podman 고가용성](/ko/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [mirror 클러스터 아키텍처: 실시간 복제 및 페일오버](/ko/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM 고가용성](/ko/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [모든 SafeKit 고가용성 솔루션](/ko/solutions/)
 
 {{%  insert-safekit-4-buttons-ko  %}}

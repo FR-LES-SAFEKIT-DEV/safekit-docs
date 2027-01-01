@@ -1,11 +1,11 @@
 ---
 title: "わずか 2 ノードで実現する Kubernetes K3s の高可用性"
 canonical: "https://safekit.eviden.com/ja/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "SafeKit による 2 ノードの Kubernetes K3s 高可用性：同期レプリケーションと自動フェイルオーバー。外部ストレージも etcd クォーラムも不要です。"
+description: "SafeKit による 2 ノードの K3s 高可用性：MariaDB データストアと NFS ボリュームのレプリケーション、仮想 IP、自動フェイルオーバー。etcd クォーラムも Longhorn も不要です。"
 category: "solutions"
 lang: "ja"
-topics: "シンプルな K3s 高可用性：MetalLB と Longhorn ではなく SafeKit を選ぶ理由, Kubernetes K3s で SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit と標準の K3s スタック（MetalLB と Longhorn）, ビデオガイド：SafeKit mirror HA クラスターの構成, FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "シンプルな K3s 高可用性：MetalLB と Longhorn ではなく SafeKit を選ぶ理由, Kubernetes K3s で SafeKit mirror クラスターはどのように動作しますか？, k3s.safe モジュールのしくみ, 比較：SafeKit と標準の K3s スタック（MetalLB と Longhorn）, SafeKit が K3s に適さないケース, FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？, 関連ページ"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ SafeKit は、サーバーの停止のしかたに応じて復旧時間を調整
 
 MariaDB と NFS を再びサーバー 1（本来の PRIM の役割）で実行したい場合、管理者は適切なタイミングで Web コンソールから手動で**切り替え**を開始できます。構成で自動化することもできます。
 
-### SafeKit mirror クラスターを構成するには？ {#safekit-mirror-cluster-configure}
+## k3s.safe モジュールのしくみ {#k3s-safe-module}
 
+**k3s.safe** モジュールは、Linux 上の 2 ノード K3s クラスター向けの、すぐに使える SafeKit の構成です。モジュールに付属する `k3sconfig.sh` スクリプトは、2 台の Ubuntu 24.04 ノードに MariaDB、NFS サーバー、SafeKit、K3s をインストールし、モジュールを構成します。
 
-![SafeKit Web コンソール：ハートビートネットワーク、仮想 IP、フォルダーのリアルタイムレプリケーションを備えた mirror クラスターの構成](/images/en/safekit-mirror-cluster-config.png "w:763")
+| 設定 | k3s.safe での値 |
+|---|---|
+| `VIRTUALIP` | クラスターの仮想 IP アドレスです。MariaDB と NFS サーバーはこのアドレスで待ち受け、クライアントはこのアドレスを通じて K3s のサービスにアクセスします。 |
+| K3s データストア | K3s は、etcd ではなく **MariaDB**（外部データストア）にクラスターの状態を格納します。SafeKit は `/var/lib/mysql` をレプリケートし、`mariadbd` プロセスを監視します（`MYSQLPROC` マクロ）。 |
+| `STORAGEDIR` | デフォルトは `/var/SKreplicated-storage` です。XFS ファイルシステムとしてフォーマットされた 1 つのファイル `replicatedVolume` を格納します。SafeKit はこのフォルダーをレプリケートします。 |
+| `NFSPROVDIR` | デフォルトは `/var/SKexported-storage` です。プライマリノードは、レプリケートされたボリュームファイルをこのフォルダーにマウントし、NFS でエクスポートします。 |
+| 永続ボリューム | `nfs-subdir-external-provisioner` Helm チャートが、`nfs-client` ストレージクラスを使用して、この NFS 共有上に Pod の永続ボリューム（PV）を作成します。 |
 
+モジュールのスクリプトが行う処理：
 
-**SafeKit Web コンソール**を使えば、重要なアプリケーションの高可用性を設定できます。わずかな手順で **SafeKit mirror クラスター**を構成できます。
+  * **プライマリノード（`start_prim`）：** 仮想 IP で MariaDB を起動し、レプリケートされたボリュームをマウントし、NFS サーバーを起動して共有をエクスポートします。続いて K3s を起動し、ノードをスケジュール可能にします（`kubectl uncordon`）。
+  * **セカンダリノード（`start_second`）：** K3s を起動し、ノードをスケジュール可能にします。両方のノードで Pod が動作します。
+  * **停止時（`stop_prim`）：** ノードをドレインし（`kubectl drain`）、K3s を停止し、NFS サーバーを停止してボリュームをアンマウントしてから、MariaDB を停止します。
 
-  * **アプリケーションのフェイルオーバー（Macros タブ）：** 障害の後に自動的に再起動するアプリケーションのサービス。
-  * **ハートビートネットワーク：** ノードが相互に監視し、フェイルオーバーを判断するために使用するネットワーク経路。
-  * **仮想 IP：** フェイルオーバー後もクライアントが透過的に再接続できるようにする仮想 IP（VIP）。
-  * **リアルタイムレプリケーション：** バイトレベルの同期レプリケーションでレプリケートする重要なフォルダー。
-  * **チェッカー：** アプリケーションを監視し、プロセスに障害が発生した場合は自動復旧を開始します。
+デプロイで別の処理が必要な場合は、Web コンソールからスクリプトを編集できます。
 
+### K3s で動作するアプリケーションの保護 {#k3s-application-checkers}
 
-SafeKit クラスターには、スプリットブレインチェッカーが含まれています。3 台目の監視サーバーや追加のハートビートネットワークなしで、ネットワーク分離に対処します。詳しくは、[クラスターにおけるハートビート、フェイルオーバー、クォーラム](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)をご覧ください。
+アプリケーションは、通常の Kubernetes ツール（Helm、YAML）でデプロイします。永続ボリュームには `nfs-client` ストレージクラスを使用してください。これにより、アプリケーションのデータは SafeKit によってレプリケートされます。K3s のサービスロードバランサー（Klipper）は仮想 IP アドレスで待ち受けるため、フェイルオーバー後もユーザーは `http://<virtual-ip>:<port>` でアプリケーションにアクセスできます。
 
-### SafeKit mirror クラスターを監視するには？ {#safekit-mirror-cluster-monitoring}
-
-
-![SafeKit Web コンソール：PRIM と SECOND の状態と、有効なレプリケーションを表示した 2 ノード mirror クラスターのリアルタイム監視](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-**SafeKit コンソール**では、高可用性インフラストラクチャを 1 つの画面で確認できます。管理者は、クラスターの**状態**を確認し、データの同期をリアルタイムで追跡できます。
-
-2 ノードの mirror クラスターでは、コンソールに各サーバーの役割が表示されます。
-
-  * **PRIM（プライマリ）：** アクティブなノードです。アプリケーションを実行し、仮想 IP を保持します。ローカルディスクに書き込み、セカンダリノードへリアルタイムでレプリケートします。
-  * **SECOND（セカンダリ）：** スタンバイのノードです。バイトレベルの同期更新を受信します。プライマリノードに障害が発生した場合は、すぐに引き継ぐことができます。
-  * **ALONE 状態：** クラスターが 1 つのノードだけで動作していることを示します（メンテナンス中や障害後など）。冗長性は一時的に失われています。
-  * **再同期の進行状況：** 障害が発生したノードが復帰すると、バックグラウンドでデータが再同期される間、その状態はオレンジ色になります。ダウンタイムはありません。
-
-
-コンソールでは、計画メンテナンスのために**ワンクリックでプライマリの役割を切り替える**こともできます。その間もユーザーは作業を続けられます。
-
-
-{{%  insert-safekit-usage-ja  %}}
- 
+  * **Kubernetes のプローブ：** K3s は、liveness プローブを使用して、障害が発生した Pod をどちらのノードでも再起動します。
+  * **SafeKit のチェッカー：** 重要なサービスの仮想 IP アドレスとポートに TCP チェッカーを追加するか、カスタムチェッカーを追加します。カスタムチェッカーは、HTTP リクエストなどでアプリケーションをテストするスクリプトです。チェッカーが障害を検出すると、SafeKit は同じノードでモジュールを再起動するか、もう一方のノードにフェイルオーバーします。
 
 ## 比較：SafeKit と標準の K3s スタック（MetalLB と Longhorn） {#safekit-k3s-ha-comparison}
 
@@ -180,17 +168,15 @@ SafeKit にも制限があります。クラスターは 2 ノードのみで、
 
 Kubernetes は The Linux Foundation の登録商標です。
 
-## ビデオガイド：SafeKit mirror HA クラスターの構成 {#videoguide-safekit-mirror-cluster}
+## SafeKit が K3s に適さないケース {#safekit-ha-limitations}
 
-### SafeKit ビデオ：アプリケーションレベルのクラスタリング（8:48） {#demo-mirror-ha-cluster}
+  * **3 台以上のノードや大規模なクラスターが必要な場合：** 3 台のサーバーノード上の組み込み etcd、または高可用性の外部データストアを使用する K3s と、Longhorn などの分散ストレージを使用してください。
+  * **Pod に非常に高速なストレージが必要な場合：** 永続ボリュームは、プライマリノードから NFS で提供されます。セカンダリノード上の Pod は、ネットワーク経由でそれらにアクセスします。I/O 負荷の高いデータベースには、Kubernetes の外部で動作するアプリケーションレベルのモジュール（たとえば [PostgreSQL](/ja/solutions/postgresql-high-availability-synchronous-replication-failover/) モジュールや [MySQL](/ja/solutions/mysql-high-availability-synchronous-replication-failover/) モジュール）を検討してください。
+  * **2 つのサイトが遠く離れている場合：** 同期レプリケーションには低いレイテンシーが必要です。一般的にはラウンドトリップ時間が 5 ms 未満です。レイテンシーが高い場合は、非同期レプリケーションを使用してください。
+  * **ボリュームが非常に大きい場合：** 障害後の再同期には、1 Gb/s ネットワークで 1 TB あたり約 3 時間、10 Gb/s で 1 TB あたり約 1 時間かかります。永続ボリュームは 1 つのボリュームファイルにまとめられているため、Pod 内のファイル数は影響しません。
+  * **Linux ディストリビューションが Ubuntu 24.04 ではない場合：** `k3sconfig.sh` は Ubuntu 24.04 向けに書かれています。別のディストリビューションでは、スクリプト内のパッケージ名とパスを調整してください。
 
-このビデオでは Microsoft SQL Server を例に SafeKit の高可用性を紹介していますが、SafeKit が K3s を保護するしくみの概要としても役立ちます。SafeKit は、どのデータベースや重要なアプリケーションでも同じように動作します。
-
-### ビデオのハイライト {#video-highlights}
-
-  1. 🎬 [SQL Server を実行する 2 つのノード](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [クラスターと mirror.safe モジュールの構成](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [SQL のレプリケーション、移行、クラッシュ時のフェイルオーバーの開始とテスト](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+すべての制限事項については、[Kubernetes K3s クイックインストールガイド](/ja/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations)を参照してください。
 
 ## FAQ：SafeKit は Kubernetes K3s の高可用性クラスターをどのように実装しますか？ {#safekit-mirror-k3s-cluster}
 
@@ -213,21 +199,29 @@ k3s.safe モジュールは、K3s 向けの完全な HA スタックを提供し
   * **自動復旧：** 自動フェイルオーバーと自動フェイルバック。
 
 
-### SafeKit はほかにどのようなアプリケーションや環境を保護できますか？ {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+### クォーラムのために 3 台目のノードは必要ですか？ {#k3s-no-third-node}
 
-SafeKit は、**Windows と Linux** に対応した汎用の高可用性ソリューションです。多くの重要なワークロードに、**リアルタイムの同期レプリケーション**と自動フェイルオーバーを提供します。
+いいえ。K3s は組み込み etcd ではなく MariaDB をデータストアとして使用するため、3 ノードの etcd クォーラムは必要ありません。SafeKit は 2 つのノード間で MariaDB をレプリケートし、スプリットブレインチェッカーでネットワーク分離に対処します。ルーターなど、ネットワーク上の堅牢な要素に ping を送るスプリットブレインチェッカーを追加できます。
 
-  * **仮想環境と物理環境：** Hyper-V または KVM の仮想マシン全体。
-  * **コンテナ：** Docker と Podman の環境。
-  * **データとサービス：** ファイルディレクトリ、サービス、データベース。
-  * **クラウドインフラストラクチャ：** クラウドアプリケーションの高可用性。
+### 障害が発生したノードの Pod はどうなりますか？ {#k3s-pods-after-failover}
 
+残りのノードの K3s サーバーは動作を続けます。フェイルオーバー後、そのデータストアと永続ボリュームはすでにこのノード上にあるためです。K3s サーバーは、障害が発生したノードの Pod を再スケジュールします。プライマリになると、モジュールはもう一方のノードをクラスターから削除します。これにより、Kubernetes はノードのタイムアウトを待つ必要がありません。
 
-SafeKit は **<span class="notranslate farm-term" translate="no">Farm</span> クラスター**も提供します。**Web サーバー**などのステートレスなアプリケーション向けに、ネイティブの**ネットワーク負荷分散とフェイルオーバー**を実現します。
+### アプリケーションではどのストレージクラスを使用する必要がありますか？ {#k3s-storage-class}
 
-💡 [サポートされている HA ソリューションの一覧をご覧ください。](</ja/solutions/>)
+nfs-subdir-external-provisioner チャートが作成する `nfs-client` ストレージクラスです。別のストレージクラス（たとえば K3s の local-path プロビジョナー）で作成したボリュームは、1 つのノードのローカルディスク上にあり、レプリケートされません。
 
+### Kubernetes を使わない、よりシンプルなソリューションはありますか？ {#k3s-simpler-without-kubernetes}
 
-{{%  insert-safekit-hub-ja  %}}
+はい。Kubernetes API、Helm チャート、自動スケジューリングが不要な場合は、[Docker](/ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) または [Podman](/ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) と汎用の mirror.safe モジュールを使用して、コンテナを直接実行します。コンテナまたはコンテナグループごとに 1 つのモジュールをデプロイします。各モジュールは、独自の仮想 IP アドレスとレプリケートされるボリュームを持ちます。一部のコンテナをサーバー 1 で、ほかのコンテナをサーバー 2 で実行するため、両方のサーバーがアクティブになります（アクティブ/アクティブ）。各モジュールは、独立してもう一方のサーバーにフェイルオーバーします。管理すべき Kubernetes コントロールプレーン、データストア、NFS レイヤーはありません。その代わり、各コンテナを実行するサーバーはユーザーが選択します。自動スケジューリングや自動スケーリングはありません。
+
+## 関連ページ {#related-pages}
+
+  * [クイックインストールガイド：Kubernetes K3s (k3s.safe)](/ja/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [Docker の高可用性](/ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Podman の高可用性](/ja/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [mirror クラスターのアーキテクチャ：リアルタイムレプリケーションとフェイルオーバー](/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM の高可用性](/ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [SafeKit のすべての高可用性ソリューション](/ja/solutions/)
 
 {{%  insert-safekit-4-buttons-ja  %}}

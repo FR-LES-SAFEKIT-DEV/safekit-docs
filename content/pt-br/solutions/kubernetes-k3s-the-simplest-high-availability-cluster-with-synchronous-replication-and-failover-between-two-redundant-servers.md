@@ -1,11 +1,11 @@
 ---
 title: "Alta disponibilidade do Kubernetes K3s com apenas dois nós"
 canonical: "https://safekit.eviden.com/pt-br/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "Alta disponibilidade do Kubernetes K3s em dois nós com o SafeKit: replicação síncrona e failover automático, sem armazenamento externo nem quórum etcd."
+description: "Alta disponibilidade do K3s em 2 nós com o SafeKit: MariaDB e volumes NFS replicados, IP virtual e failover automático, sem quórum etcd nem Longhorn."
 category: "solutions"
 lang: "pt-br"
-topics: "Alta disponibilidade simples para o K3s: por que escolher o SafeKit em vez do MetalLB e do Longhorn?, Como funciona o cluster mirror SafeKit com o Kubernetes K3s?, Limitações da alta disponibilidade do SafeKit, Comparação: SafeKit e a pilha padrão do K3s (MetalLB e Longhorn), Guia em vídeo: configuração de um cluster HA mirror SafeKit, Perguntas frequentes: como o SafeKit implementa um cluster de alta disponibilidade Kubernetes K3s?"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "Alta disponibilidade simples para o K3s: por que escolher o SafeKit em vez do MetalLB e do Longhorn?, Como funciona o cluster mirror SafeKit com o Kubernetes K3s?, Como funciona o módulo k3s.safe, Comparação: SafeKit e a pilha padrão do K3s (MetalLB e Longhorn), Quando o SafeKit não é a escolha certa para o K3s, Perguntas frequentes: como o SafeKit implementa um cluster de alta disponibilidade Kubernetes K3s?, Páginas relacionadas"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilidade de contêineres com SafeKit: contêineres replicados em tempo real entre dois servidores com failover automático"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ O **master K3s** e o **agent K3s** reiniciam automaticamente no servidor 1. O ag
 
 Se o administrador quiser que o MariaDB e o NFS voltem a ser executados no servidor 1 (sua função PRIM original), um **switchover** pode ser iniciado manualmente no console web no momento adequado ou automatizado na configuração.
 
-### Como configurar um cluster mirror SafeKit? {#safekit-mirror-cluster-configure}
+## Como funciona o módulo k3s.safe {#k3s-safe-module}
 
+O módulo **k3s.safe** é uma configuração do SafeKit pronta para uso para um cluster K3s de 2 nós no Linux. O script `k3sconfig.sh`, fornecido com o módulo, instala o MariaDB, o servidor NFS, o SafeKit e o K3s em dois nós Ubuntu 24.04 e configura o módulo.
 
-![Console web do SafeKit: configuração de um cluster mirror com redes de heartbeat, IP virtual e replicação de pastas em tempo real](/images/en/safekit-mirror-cluster-config.png "w:763")
+| Configuração | Valor no k3s.safe |
+|---|---|
+| `VIRTUALIP` | O endereço IP virtual do cluster. O MariaDB e o servidor NFS escutam nesse endereço, e os clientes acessam os serviços do K3s por meio dele. |
+| Armazenamento de dados do K3s | O K3s armazena o estado do cluster no **MariaDB** (armazenamento de dados externo) em vez do etcd. O SafeKit replica `/var/lib/mysql` e monitora o processo `mariadbd` (macro `MYSQLPROC`). |
+| `STORAGEDIR` | `/var/SKreplicated-storage` por padrão. Contém um único arquivo, `replicatedVolume`, formatado como sistema de arquivos XFS. O SafeKit replica essa pasta. |
+| `NFSPROVDIR` | `/var/SKexported-storage` por padrão. O nó primário monta o arquivo do volume replicado nessa pasta e o exporta via NFS. |
+| Volumes persistentes | O chart Helm `nfs-subdir-external-provisioner` cria os volumes persistentes (PVs) dos pods nesse compartilhamento NFS, com a classe de armazenamento `nfs-client`. |
 
+O que os scripts do módulo fazem:
 
-O **console web do SafeKit** permite configurar a alta disponibilidade dos seus aplicativos críticos. Em poucas etapas, você configura um **cluster mirror SafeKit**:
+  * **No nó primário (`start_prim`):** inicia o MariaDB no IP virtual, monta o volume replicado, inicia o servidor NFS e exporta o compartilhamento, depois inicia o K3s e libera o nó para receber pods (`kubectl uncordon`).
+  * **No nó secundário (`start_second`):** inicia o K3s e libera o nó para receber pods. Os dois nós executam pods.
+  * **Na parada (`stop_prim`):** esvazia o nó (`kubectl drain`), para o K3s, para o servidor NFS e desmonta o volume, depois para o MariaDB.
 
-  * **Failover do aplicativo (guia Macros):** os serviços do aplicativo que devem reiniciar automaticamente após uma falha.
-  * **Rede(s) de heartbeat:** os caminhos de rede que os nós usam para monitorar uns aos outros e decidir o failover.
-  * **IP virtual:** o IP virtual (VIP) que permite que os clientes se reconectem de forma transparente após um failover.
-  * **Replicação em tempo real:** as pastas críticas a replicar, com replicação síncrona em nível de byte.
-  * **Checkers:** monitoram o aplicativo e iniciam uma recuperação automática se um processo falhar.
+Os scripts podem ser editados no console web se a sua implantação precisar de outras ações.
 
+### Proteger os aplicativos executados no K3s {#k3s-application-checkers}
 
-O cluster SafeKit inclui um checker split-brain que trata o isolamento de rede sem uma terceira máquina testemunha nem uma rede de heartbeat adicional. Saiba mais sobre [heartbeat, failover e quórum em um cluster](</pt-br/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+Você implanta seus aplicativos com as ferramentas habituais do Kubernetes (Helm, YAML). Use a classe de armazenamento `nfs-client` para os volumes persistentes deles: assim, os dados são replicados pelo SafeKit. O balanceador de carga de serviços do K3s (Klipper) escuta no endereço IP virtual, então os usuários acessam os aplicativos em `http://<virtual-ip>:<port>` após um failover.
 
-### Como monitorar um cluster mirror SafeKit? {#safekit-mirror-cluster-monitoring}
-
-
-![Console web do SafeKit: monitoramento em tempo real de um cluster mirror de 2 nós nos estados PRIM e SECOND, com replicação ativa](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-O **console do SafeKit** oferece uma visão única da sua infraestrutura de alta disponibilidade. Os administradores veem o **estado** do cluster e acompanham a sincronização dos dados em tempo real.
-
-Em um cluster mirror de 2 nós, o console mostra a função de cada servidor:
-
-  * **PRIM (primário):** o nó ativo que executa o aplicativo e mantém o IP virtual. Ele grava no disco local e replica em tempo real para o nó secundário.
-  * **SECOND (secundário):** o nó de reserva que recebe as atualizações síncronas em nível de byte. Ele está pronto para assumir imediatamente se o primário falhar.
-  * **Estado ALONE:** indica que o cluster funciona em um único nó (por exemplo, durante uma manutenção ou após uma falha): a redundância é perdida temporariamente.
-  * **Progresso da ressincronização:** quando um nó que falhou volta, seu estado fica laranja enquanto os dados são ressincronizados em segundo plano, sem tempo de inatividade.
-
-
-O console também permite **transferir a função primária com um clique** para uma manutenção planejada, enquanto os usuários continuam trabalhando.
-
-
-{{%  insert-safekit-usage-pt-br  %}}
- 
+  * **Probes do Kubernetes:** o K3s reinicia um pod com falha por meio das suas liveness probes, em qualquer um dos dois nós.
+  * **Checkers do SafeKit:** adicione um checker TCP no endereço IP virtual e na porta de um serviço crítico, ou um checker personalizado: um script que testa o aplicativo, por exemplo com uma requisição HTTP. Quando um checker detecta uma falha, o SafeKit reinicia o módulo no mesmo nó ou faz o failover dele para o outro nó.
 
 ## Comparação: SafeKit e a pilha padrão do K3s (MetalLB e Longhorn) {#safekit-k3s-ha-comparison}
 
@@ -180,17 +168,15 @@ O SafeKit também tem limites: o cluster tem apenas 2 nós, e os volumes persist
 
 Kubernetes é uma marca registrada da The Linux Foundation.
 
-## Guia em vídeo: configuração de um cluster HA mirror SafeKit {#videoguide-safekit-mirror-cluster}
+## Quando o SafeKit não é a escolha certa para o K3s {#safekit-ha-limitations}
 
-### Vídeo do SafeKit: clustering em nível de aplicativo (8:48) {#demo-mirror-ha-cluster}
+  * **Você precisa de mais de dois nós ou de um cluster grande:** use o K3s com etcd integrado em três nós de servidor, ou com um armazenamento de dados externo de alta disponibilidade, e um armazenamento distribuído como o Longhorn.
+  * **Os pods precisam de um armazenamento muito rápido:** os volumes persistentes são servidos via NFS pelo nó primário. Os pods do nó secundário os acessam pela rede. Para bancos de dados com uso intensivo de I/O, considere um módulo em nível de aplicativo, por exemplo o módulo [PostgreSQL](/pt-br/solutions/postgresql-high-availability-synchronous-replication-failover/) ou [MySQL](/pt-br/solutions/mysql-high-availability-synchronous-replication-failover/) fora do Kubernetes.
+  * **Os dois sites estão distantes:** a replicação síncrona exige baixa latência, normalmente um tempo de ida e volta inferior a 5 ms. Com latência alta, use replicação assíncrona.
+  * **Os volumes são muito grandes:** após uma falha, a ressincronização leva cerca de 3 horas por TB em uma rede de 1 Gb/s e cerca de 1 hora por TB em 10 Gb/s. Como os volumes persistentes ficam em um único arquivo de volume, o número de arquivos nos pods não tem impacto.
+  * **Sua distribuição Linux não é o Ubuntu 24.04:** o `k3sconfig.sh` foi escrito para o Ubuntu 24.04. Em outra distribuição, adapte os nomes dos pacotes e os caminhos no script.
 
-Este vídeo mostra a alta disponibilidade do SafeKit para o Microsoft SQL Server, mas também é uma boa visão geral de como o SafeKit protege o K3s. O SafeKit funciona da mesma forma para qualquer banco de dados ou aplicativo crítico.
-
-### Destaques do vídeo {#video-highlights}
-
-  1. 🎬 [2 nós com SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [Configurar o cluster e o módulo mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [Iniciar e testar a replicação SQL, a migração e o failover em caso de falha](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+Veja todos os limites no [guia de instalação rápida do Kubernetes K3s](/pt-br/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations).
 
 ## Perguntas frequentes: como o SafeKit implementa um cluster de alta disponibilidade Kubernetes K3s? {#safekit-mirror-k3s-cluster}
 
@@ -212,22 +198,29 @@ O módulo k3s.safe oferece uma pilha de HA completa para o K3s:
   * **Continuidade da rede:** um endereço IP virtual oferece aos clientes um acesso transparente.
   * **Recuperação automática:** failover e failback automáticos.
 
+### Preciso de um terceiro nó para o quórum? {#k3s-no-third-node}
 
-### Que outros aplicativos e ambientes o SafeKit pode proteger? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+Não. O K3s usa o MariaDB como armazenamento de dados em vez do etcd integrado, portanto não precisa de um quórum etcd de 3 nós. O SafeKit replica o MariaDB entre os dois nós e resolve o isolamento de rede com seu checker split-brain. Você pode adicionar um checker split-brain que faz ping em um elemento confiável da rede, como um roteador.
 
-O SafeKit é uma solução de alta disponibilidade versátil **para Windows e Linux**. Ele oferece **replicação síncrona em tempo real** e failover automático para muitas cargas de trabalho críticas:
+### O que acontece com os pods do nó com falha? {#k3s-pods-after-failover}
 
-  * **Ambientes virtuais e físicos:** máquinas virtuais Hyper-V ou KVM completas.
-  * **Contêineres:** ambientes Docker e Podman.
-  * **Dados e serviços:** diretórios de arquivos, serviços e bancos de dados.
-  * **Infraestrutura em nuvem:** alta disponibilidade para aplicativos em nuvem.
+O servidor K3s no nó restante continua funcionando, porque o seu armazenamento de dados e os volumes persistentes já estão nesse nó após o failover. Ele reagenda os pods do nó com falha. Quando se torna primário, o módulo remove o outro nó do cluster, para que o Kubernetes não espere o tempo limite do nó.
 
+### Qual classe de armazenamento meus aplicativos devem usar? {#k3s-storage-class}
 
-O SafeKit também oferece **clusters <span class="notranslate farm-term" translate="no">Farm</span>**, com **balanceamento de carga de rede e failover** nativos para aplicativos sem estado, como **servidores web**.
+A classe de armazenamento `nfs-client`, criada pelo chart nfs-subdir-external-provisioner. Os volumes criados com outra classe de armazenamento, por exemplo com o provisionador local-path do K3s, ficam no disco local de um único nó e não são replicados.
 
-💡 [Veja a lista completa das soluções de HA compatíveis.](</pt-br/solutions/>)
+### Existe uma solução mais simples sem Kubernetes? {#k3s-simpler-without-kubernetes}
 
+Sim. Se você não precisa da API do Kubernetes, de charts Helm nem de agendamento automático, execute seus contêineres diretamente com o [Docker](/pt-br/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) ou o [Podman](/pt-br/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) e o módulo genérico mirror.safe. Você implanta um módulo para cada contêiner ou grupo de contêineres, com seu próprio endereço IP virtual e seus próprios volumes replicados. Alguns contêineres são executados no servidor 1 e outros no servidor 2, portanto os dois servidores estão ativos (ativo-ativo). Cada módulo faz o failover para o outro servidor de forma independente. Não há plano de controle do Kubernetes, nem armazenamento de dados, nem camada NFS para gerenciar. Em troca, você escolhe qual servidor executa cada contêiner: não há agendamento nem escalonamento automático.
 
-{{%  insert-safekit-hub-pt-br  %}}
+## Páginas relacionadas {#related-pages}
+
+  * [Guia de instalação rápida: Kubernetes K3s (k3s.safe)](/pt-br/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [Alta disponibilidade do Docker](/pt-br/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Alta disponibilidade do Podman](/pt-br/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [Arquitetura de cluster mirror: replicação em tempo real e failover](/pt-br/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [Alta disponibilidade do KVM](/pt-br/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [Todas as soluções de alta disponibilidade do SafeKit](/pt-br/solutions/)
 
 {{%  insert-safekit-4-buttons-pt-br  %}}

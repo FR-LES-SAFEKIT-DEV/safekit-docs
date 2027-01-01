@@ -1,11 +1,11 @@
 ---
 title: "仅需两个节点即可实现 Kubernetes K3s 高可用性"
 canonical: "https://safekit.eviden.com/zh-hans/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "使用 SafeKit 在两个节点上实现 Kubernetes K3s 高可用性：同步复制和自动故障转移，无需外部存储，也无需 etcd 仲裁。"
+description: "使用 SafeKit 在两个节点上实现 K3s 高可用性：复制 MariaDB 数据存储和 NFS 卷，提供虚拟 IP 和自动故障转移，无需 etcd 仲裁，也无需 Longhorn。"
 category: "solutions"
 lang: "zh-hans"
-topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, SafeKit 高可用性限制, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, 视频指南：配置 SafeKit mirror HA 集群, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "简单的 K3s 高可用性：为什么选择 SafeKit 而不是 MetalLB 和 Longhorn？, SafeKit mirror 集群如何与 Kubernetes K3s 配合工作？, k3s.safe 模块的工作原理, 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn）, SafeKit 何时不适合 K3s, 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？, 相关页面"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit 容器高可用性：容器在两台服务器之间实时复制，并自动进行故障转移"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ SafeKit 根据服务器的停止方式调整恢复时间：
 
 如果管理员希望 MariaDB 和 NFS 再次在服务器 1 上运行（恢复其原来的 PRIM 角色），可以在合适的时间通过 Web 控制台手动启动 **切换**，也可以在配置中设置自动切换。
 
-### 如何配置 SafeKit mirror 集群？ {#safekit-mirror-cluster-configure}
+## k3s.safe 模块的工作原理 {#k3s-safe-module}
 
+**k3s.safe** 模块是一个开箱即用的 SafeKit 配置，适用于 Linux 上的双节点 K3s 集群。模块随附的 `k3sconfig.sh` 脚本会在两个 Ubuntu 24.04 节点上安装 MariaDB、NFS 服务器、SafeKit 和 K3s，并配置该模块。
 
-![SafeKit Web 控制台：配置 mirror 集群，包括心跳网络、虚拟 IP 和文件夹实时复制](/images/en/safekit-mirror-cluster-config.png "w:763")
+| 设置 | k3s.safe 中的值 |
+|---|---|
+| `VIRTUALIP` | 集群的虚拟 IP 地址。MariaDB 和 NFS 服务器在此地址上监听，客户端通过此地址访问 K3s 服务。 |
+| K3s 数据存储 | K3s 将集群状态存储在 **MariaDB**（外部数据存储）中，而不是 etcd 中。SafeKit 复制 `/var/lib/mysql`，并监控 `mariadbd` 进程（`MYSQLPROC` 宏）。 |
+| `STORAGEDIR` | 默认为 `/var/SKreplicated-storage`。它包含一个文件 `replicatedVolume`，该文件格式化为 XFS 文件系统。SafeKit 复制此文件夹。 |
+| `NFSPROVDIR` | 默认为 `/var/SKexported-storage`。主节点将复制的卷文件挂载到此文件夹，并通过 NFS 导出。 |
+| 持久卷 | `nfs-subdir-external-provisioner` Helm chart 使用 `nfs-client` 存储类，在此 NFS 共享上创建 Pod 的持久卷（PV）。 |
 
+模块脚本执行的操作：
 
-**SafeKit Web 控制台**可让您为关键应用程序设置高可用性。只需几个步骤，即可配置 **SafeKit mirror 集群**：
+  * **在主节点上（`start_prim`）：** 在虚拟 IP 上启动 MariaDB，挂载复制的卷，启动 NFS 服务器并导出共享，然后启动 K3s 并使节点可调度（`kubectl uncordon`）。
+  * **在备节点上（`start_second`）：** 启动 K3s 并使节点可调度。两个节点都运行 Pod。
+  * **停止时（`stop_prim`）：** 排空节点（`kubectl drain`），停止 K3s，停止 NFS 服务器并卸载卷，然后停止 MariaDB。
 
-  * **应用程序故障转移（Macros 选项卡）：** 发生故障后自动重启的应用程序服务。
-  * **心跳网络：** 节点用于相互监控并决定故障转移的网络路径。
-  * **虚拟 IP：** 虚拟 IP（VIP）使客户端在故障转移后能够透明地重新连接。
-  * **实时复制：** 要复制的关键文件夹，采用同步字节级复制。
-  * **检查器：** 监控应用程序，并在进程发生故障时启动自动恢复。
+如果您的部署需要其他操作，可以在 Web 控制台中编辑这些脚本。
 
+### 保护 K3s 中运行的应用程序 {#k3s-application-checkers}
 
-SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额外的心跳网络即可处理网络隔离。详细了解[集群中的心跳、故障转移和仲裁](</zh-hans/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)。
+您可以使用常规的 Kubernetes 工具（Helm、YAML）部署应用程序。请为其持久卷使用 `nfs-client` 存储类：这样，应用程序的数据就由 SafeKit 复制。K3s 服务负载均衡器（Klipper）在虚拟 IP 地址上监听，因此故障转移后，用户仍可通过 `http://<virtual-ip>:<port>` 访问应用程序。
 
-### 如何监控 SafeKit mirror 集群？ {#safekit-mirror-cluster-monitoring}
-
-
-![SafeKit Web 控制台：实时监控处于 PRIM 和 SECOND 状态、复制正在进行的双节点 mirror 集群](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-**SafeKit 控制台**提供高可用性基础架构的统一视图。管理员可以查看集群的**状态**，并实时跟踪数据同步。
-
-对于双节点 mirror 集群，控制台显示每台服务器的角色：
-
-  * **PRIM（主）：** 活动节点，运行应用程序并持有虚拟 IP。它写入本地磁盘，并实时复制到备节点。
-  * **SECOND（备）：** 备用节点，接收同步的字节级更新。如果主节点发生故障，它可以立即接管。
-  * **ALONE 状态：** 表示集群在单个节点上运行（例如在维护期间或发生故障后）：冗余暂时丢失。
-  * **重新同步进度：** 故障节点恢复后，在后台重新同步数据期间其状态显示为橙色，服务不会中断。
-
-
-控制台还可以**一键切换主角色**，以进行计划维护，用户可以继续工作。
-
-
-{{%  insert-safekit-usage-zh-hans  %}}
- 
+  * **Kubernetes 探针：** K3s 通过存活探针（liveness probe）在任一节点上重启故障 Pod。
+  * **SafeKit 检测器：** 在关键服务的虚拟 IP 地址和端口上添加 TCP 检测器，或添加自定义检测器，即用于测试应用程序的脚本，例如通过 HTTP 请求进行测试。当检测器发现故障时，SafeKit 会在同一节点上重启模块，或将其故障转移到另一个节点。
 
 ## 比较：SafeKit 与标准 K3s 堆栈（MetalLB 和 Longhorn） {#safekit-k3s-ha-comparison}
 
@@ -176,21 +164,19 @@ SafeKit 集群包含一个脑裂检测器，无需第三台见证服务器或额
   
 **总之**，标准堆栈（MetalLB + Longhorn）采用模块化设计，适合 Kubernetes 专家，但网络和存储的故障转移依赖 Kubernetes 的节点检测。**SafeKit** 作为 Kubernetes 之外的独立层运行：它通过自己的心跳检测故障节点，并将虚拟 IP、MariaDB 和 NFS 存储切换到另一个节点。恢复是自动的，数据保持一致，无需 3 节点仲裁，也无需复杂配置。
 
-SafeKit 也有限制：集群只有 2 个节点，并且持久卷由主节点通过 NFS 提供，因此辅助节点上的 Pod 需要通过网络访问它们。
+SafeKit 也有限制：集群只有 2 个节点，并且持久卷由主节点通过 NFS 提供，因此备节点上的 Pod 需要通过网络访问它们。
 
 Kubernetes 是 The Linux Foundation 的注册商标。
 
-## 视频指南：配置 SafeKit mirror HA 集群 {#videoguide-safekit-mirror-cluster}
+## SafeKit 何时不适合 K3s {#safekit-ha-limitations}
 
-### SafeKit 视频：应用级集群（8:48） {#demo-mirror-ha-cluster}
+  * **您需要两个以上节点或大型集群：** 请使用在三个服务器节点上采用嵌入式 etcd 或采用高可用外部数据存储的 K3s，并搭配 Longhorn 等分布式存储。
+  * **Pod 需要非常快的存储：** 持久卷由主节点通过 NFS 提供。备节点上的 Pod 通过网络访问它们。对于 I/O 密集型数据库，请考虑在 Kubernetes 之外使用应用级模块，例如 [PostgreSQL](/zh-hans/solutions/postgresql-high-availability-synchronous-replication-failover/) 或 [MySQL](/zh-hans/solutions/mysql-high-availability-synchronous-replication-failover/) 模块。
+  * **两个站点相距很远：** 同步复制需要低延迟，通常往返时间低于 5 ms。对于高延迟，请使用异步复制。
+  * **卷非常大：** 故障后，在 1 Gb/s 网络上重新同步每 TB 约需 3 小时，在 10 Gb/s 网络上每 TB 约需 1 小时。由于持久卷位于一个卷文件中，Pod 中的文件数量不会产生影响。
+  * **您的 Linux 发行版不是 Ubuntu 24.04：** `k3sconfig.sh` 是为 Ubuntu 24.04 编写的。在其他发行版上，请调整脚本中的软件包名称和路径。
 
-该视频展示的是 SafeKit 为 Microsoft SQL Server 提供的高可用性，但也很好地概述了 SafeKit 如何保护 K3s。SafeKit 对任何数据库或关键应用程序的工作方式都相同。
-
-### 视频要点 {#video-highlights}
-
-  1. 🎬 [2 个运行 SQL Server 的节点](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [配置集群和 mirror.safe 模块](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [启动并测试 SQL 复制、迁移和崩溃时的故障转移](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+所有限制请参阅 [Kubernetes K3s 快速安装指南](/zh-hans/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations)。
 
 ## 常见问题：SafeKit 如何实现 Kubernetes K3s 高可用性集群？ {#safekit-mirror-k3s-cluster}
 
@@ -213,21 +199,29 @@ k3s.safe 模块为 K3s 提供完整的 HA 堆栈：
   * **自动恢复：** 自动故障转移和回切。
 
 
-### SafeKit 还能保护哪些应用程序和环境？ {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+### 是否需要第三个节点来实现仲裁？ {#k3s-no-third-node}
 
-SafeKit 是一款**适用于 Windows 和 Linux** 的通用高可用性解决方案。它为众多关键工作负载提供**实时同步复制**和自动故障转移：
+不需要。K3s 使用 MariaDB 而不是嵌入式 etcd 作为数据存储，因此不需要 3 节点 etcd 仲裁。SafeKit 在两个节点之间复制 MariaDB，并通过其脑裂检测器处理网络隔离。您可以添加一个脑裂检测器，用于 ping 网络中的可靠设备，例如路由器。
 
-  * **虚拟和物理环境：** 完整的 Hyper-V 或 KVM 虚拟机。
-  * **容器：** Docker 和 Podman 环境。
-  * **数据和服务：** 文件目录、服务和数据库。
-  * **云基础架构：** 云应用程序的高可用性。
+### 故障节点上的 Pod 会怎样？ {#k3s-pods-after-failover}
 
+剩余节点上的 K3s 服务器继续运行，因为故障转移后，其数据存储和持久卷已经位于该节点上。它会重新调度故障节点上的 Pod。该节点成为主节点时，模块会将另一个节点从集群中移除，这样 Kubernetes 就无需等待节点超时。
 
-SafeKit 还提供 **<span class="notranslate farm-term" translate="no">Farm</span> 集群**，为 **Web 服务器**等无状态应用程序提供原生的**网络负载均衡和故障转移**。
+### 我的应用程序必须使用哪个存储类？ {#k3s-storage-class}
 
-💡 [查看支持的 HA 解决方案完整列表。](</zh-hans/solutions/>)
+使用由 nfs-subdir-external-provisioner chart 创建的 `nfs-client` 存储类。使用其他存储类（例如 K3s local-path 供应程序）创建的卷位于某一个节点的本地磁盘上，不会被复制。
 
+### 是否有不使用 Kubernetes 的更简单方案？ {#k3s-simpler-without-kubernetes}
 
-{{%  insert-safekit-hub-zh-hans  %}}
+有。如果您不需要 Kubernetes API、Helm chart 或自动调度，可以使用 [Docker](/zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) 或 [Podman](/zh-hans/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) 和通用的 mirror.safe 模块直接运行容器。每个容器或容器组部署一个模块，每个模块都有自己的虚拟 IP 地址和复制卷。部分容器在服务器 1 上运行，其他容器在服务器 2 上运行，因此两台服务器都处于活动状态（双活）。每个模块独立地故障转移到另一台服务器。无需管理 Kubernetes 控制平面、数据存储或 NFS 层。作为代价，由您选择每个容器在哪台服务器上运行：没有自动调度或自动扩缩容。
+
+## 相关页面 {#related-pages}
+
+  * [快速安装指南：Kubernetes K3s (k3s.safe)](/zh-hans/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [Docker 高可用性](/zh-hans/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Podman 高可用性](/zh-hans/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [mirror 集群架构：实时复制和故障转移](/zh-hans/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM 高可用性](/zh-hans/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [所有 SafeKit 高可用性解决方案](/zh-hans/solutions/)
 
 {{%  insert-safekit-4-buttons-zh-hans  %}}

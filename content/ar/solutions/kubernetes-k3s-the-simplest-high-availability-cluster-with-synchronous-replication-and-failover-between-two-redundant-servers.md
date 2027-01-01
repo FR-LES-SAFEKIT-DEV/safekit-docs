@@ -1,11 +1,11 @@
 ---
 title: "التوافر العالي لـ Kubernetes K3s بعقدتين فقط"
 canonical: "https://safekit.eviden.com/ar/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "التوافر العالي لـ Kubernetes K3s على عقدتين مع SafeKit: نسخ متزامن وتجاوز فشل تلقائي، دون تخزين خارجي ودون نصاب etcd."
+description: "التوافر العالي لـ K3s على عقدتين مع SafeKit: نسخ مخزن بيانات MariaDB ووحدات تخزين NFS، وIP افتراضي وتجاوز فشل تلقائي، دون نصاب etcd ودون Longhorn."
 category: "solutions"
 lang: "ar"
-topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), دليل الفيديو: إعداد مجموعة mirror HA من SafeKit, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "توافر عالٍ بسيط لـ K3s: لماذا تختار SafeKit بدلًا من MetalLB وLonghorn؟, كيف تعمل مجموعة mirror من SafeKit مع Kubernetes K3s؟, كيف تعمل الوحدة k3s.safe, مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn), متى لا يكون SafeKit الخيار المناسب لـ K3s, الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟, صفحات ذات صلة"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "التوافر العالي للحاويات مع SafeKit: نسخ الحاويات في الوقت الحقيقي بين خادمين مع التبديل التلقائي"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 إذا أراد المسؤول تشغيل MariaDB وNFS على الخادم 1 مرة أخرى (دوره الأصلي PRIM)، يمكن بدء **تبديل (switchover)** يدويًا من وحدة تحكم الويب في الوقت المناسب، أو جعله تلقائيًا في الإعداد.
 
-### كيف تُعدّ مجموعة mirror من SafeKit؟ {#safekit-mirror-cluster-configure}
+## كيف تعمل الوحدة k3s.safe {#k3s-safe-module}
 
+الوحدة **k3s.safe** هي إعداد SafeKit جاهز للاستخدام لمجموعة K3s من عقدتين على Linux. يثبّت البرنامج النصي `k3sconfig.sh`، المرفق مع الوحدة، كلًّا من MariaDB وخادم NFS وSafeKit وK3s على عقدتين تعملان بنظام Ubuntu 24.04، ثم يُعدّ الوحدة.
 
-![وحدة تحكم الويب في SafeKit: إعداد مجموعة mirror مع شبكات نبضات heartbeat وIP الافتراضي ونسخ المجلدات في الوقت الفعلي](/images/en/safekit-mirror-cluster-config.png "w:763")
+| الإعداد | القيمة في k3s.safe |
+|---|---|
+| `VIRTUALIP` | عنوان IP الافتراضي للمجموعة. يستمع عليه MariaDB وخادم NFS، ويصل العملاء عبره إلى خدمات K3s. |
+| مخزن بيانات K3s | يخزّن K3s حالة المجموعة في **MariaDB** (مخزن بيانات خارجي) بدلًا من etcd. ينسخ SafeKit المجلد `/var/lib/mysql` ويراقب العملية `mariadbd` (الماكرو `MYSQLPROC`). |
+| `STORAGEDIR` | `/var/SKreplicated-storage` افتراضيًا. يحتوي على ملف واحد، `replicatedVolume`، مهيأ بنظام ملفات XFS. ينسخ SafeKit هذا المجلد. |
+| `NFSPROVDIR` | `/var/SKexported-storage` افتراضيًا. تُركّب العقدة الأساسية ملف وحدة التخزين المنسوخة على هذا المجلد وتصدّره عبر NFS. |
+| وحدات التخزين الدائمة | ينشئ مخطط Helm المسمى `nfs-subdir-external-provisioner` وحدات التخزين الدائمة (PVs) الخاصة بالـ pods على مشاركة NFS هذه، باستخدام فئة التخزين `nfs-client`. |
 
+ما تفعله البرامج النصية للوحدة:
 
-تتيح لك **وحدة تحكم الويب في SafeKit** إعداد التوافر العالي لتطبيقاتك الحرجة. في بضع خطوات، تُعدّ **مجموعة mirror من SafeKit**:
+  * **على العقدة الأساسية (`start_prim`):** يبدأ MariaDB على IP الافتراضي، ويركّب وحدة التخزين المنسوخة، ويبدأ خادم NFS ويصدّر المشاركة، ثم يبدأ K3s ويجعل العقدة قابلة للجدولة (`kubectl uncordon`).
+  * **على العقدة الثانوية (`start_second`):** يبدأ K3s ويجعل العقدة قابلة للجدولة. تشغّل العقدتان كلتاهما pods.
+  * **عند الإيقاف (`stop_prim`):** يفرّغ العقدة (`kubectl drain`)، ويوقف K3s، ويوقف خادم NFS ويفك تركيب وحدة التخزين، ثم يوقف MariaDB.
 
-  * **تجاوز فشل التطبيق (علامة التبويب Macros):** خدمات التطبيق التي يُعاد تشغيلها تلقائيًا بعد حدوث عطل.
-  * **شبكة (شبكات) نبضات heartbeat:** مسار (مسارات) الشبكة التي تستخدمها العقد لمراقبة بعضها بعضًا واتخاذ قرار تجاوز الفشل.
-  * **IP الافتراضي:** يتيح IP الافتراضي (VIP) للعملاء إعادة الاتصال بشفافية بعد تجاوز الفشل.
-  * **النسخ في الوقت الفعلي:** المجلدات الحرجة المراد نسخها، بنسخ متزامن على مستوى البايت.
-  * **أدوات الفحص (checkers):** تراقب التطبيق وتبدأ استعادة تلقائية إذا تعطلت إحدى العمليات.
+يمكن تعديل البرامج النصية من وحدة تحكم الويب إذا احتاج نشرك إلى إجراءات أخرى.
 
+### حماية التطبيقات التي تعمل في K3s {#k3s-application-checkers}
 
-تتضمن مجموعة SafeKit مدقق split-brain يعالج عزل الشبكة دون جهاز شاهد ثالث أو شبكة نبضات heartbeat إضافية. تعرّف على المزيد حول [نبضات heartbeat وتجاوز الفشل والنصاب في المجموعة](</ar/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+تنشر تطبيقاتك باستخدام أدوات Kubernetes المعتادة (Helm وYAML). استخدم فئة التخزين `nfs-client` لوحدات التخزين الدائمة الخاصة بها: فينسخ SafeKit بياناتها عندئذٍ. يستمع موازن حمل الخدمات في K3s (Klipper) على عنوان IP الافتراضي، لذا يصل المستخدمون إلى التطبيقات على `http://<virtual-ip>:<port>` بعد تجاوز الفشل.
 
-### كيف تراقب مجموعة mirror من SafeKit؟ {#safekit-mirror-cluster-monitoring}
-
-
-![وحدة تحكم الويب في SafeKit: مراقبة مجموعة mirror من عقدتين في الوقت الفعلي، بحالتي PRIM وSECOND مع نسخ نشط](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-توفر **وحدة تحكم SafeKit** عرضًا موحدًا للبنية التحتية للتوافر العالي. يرى المسؤولون **حالة** المجموعة ويتابعون مزامنة البيانات في الوقت الفعلي.
-
-في مجموعة mirror من عقدتين، تعرض وحدة التحكم دور كل خادم:
-
-  * **PRIM (أساسي):** العقدة النشطة التي تشغّل التطبيق وتحمل IP الافتراضي. تكتب على قرصها المحلي وتنسخ في الوقت الفعلي إلى العقدة الثانوية.
-  * **SECOND (ثانوي):** العقدة الاحتياطية التي تستقبل التحديثات المتزامنة على مستوى البايت. وهي جاهزة لتولي العمل فورًا إذا تعطلت العقدة الأساسية.
-  * **حالة ALONE:** تشير إلى أن المجموعة تعمل على عقدة واحدة (مثلًا أثناء الصيانة أو بعد عطل): يُفقد التكرار مؤقتًا.
-  * **تقدم إعادة المزامنة:** عندما تعود عقدة متعطلة، تكون حالتها برتقالية أثناء إعادة مزامنة البيانات في الخلفية، دون أي توقف للخدمة.
-
-
-تتيح وحدة التحكم أيضًا **نقل الدور الأساسي بنقرة واحدة** للصيانة المخطط لها، بينما يواصل المستخدمون عملهم.
-
-
-{{%  insert-safekit-usage-ar  %}}
- 
+  * **مسابير Kubernetes:** يعيد K3s تشغيل الـ pod المعطل بواسطة مسابير liveness الخاصة به، على أي من العقدتين.
+  * **مدققات SafeKit:** أضف مدقق TCP على عنوان IP الافتراضي ومنفذ خدمة حرجة، أو مدققًا مخصصًا: وهو برنامج نصي يختبر التطبيق، مثلًا بطلب HTTP. عندما يكتشف مدققٌ عطلًا، يعيد SafeKit تشغيل الوحدة على العقدة نفسها أو ينقلها عند تجاوز الفشل إلى العقدة الأخرى.
 
 ## مقارنة: SafeKit مقابل حزمة K3s القياسية (MetalLB وLonghorn) {#safekit-k3s-ha-comparison}
 
@@ -180,17 +168,15 @@ translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 
 Kubernetes علامة تجارية مسجلة لـ The Linux Foundation.
 
-## دليل الفيديو: إعداد مجموعة mirror HA من SafeKit {#videoguide-safekit-mirror-cluster}
+## متى لا يكون SafeKit الخيار المناسب لـ K3s {#safekit-ha-limitations}
 
-### فيديو SafeKit: التجميع على مستوى التطبيق (8:48) {#demo-mirror-ha-cluster}
+  * **تحتاج إلى أكثر من عقدتين أو إلى مجموعة كبيرة:** استخدم K3s مع etcd مدمج على ثلاث عقد خادم، أو مع مخزن بيانات خارجي عالي التوافر، إلى جانب تخزين موزع مثل Longhorn.
+  * **تحتاج الـ pods إلى تخزين سريع جدًا:** تُقدَّم وحدات التخزين الدائمة عبر NFS من العقدة الأساسية. وتصل الـ pods على العقدة الثانوية إليها عبر الشبكة. لقواعد البيانات كثيفة الإدخال/الإخراج (I/O)، فكّر في وحدة على مستوى التطبيق، مثل وحدة [PostgreSQL](/ar/solutions/postgresql-high-availability-synchronous-replication-failover/) أو [MySQL](/ar/solutions/mysql-high-availability-synchronous-replication-failover/) خارج Kubernetes.
+  * **الموقعان متباعدان:** يحتاج النسخ المتماثل المتزامن إلى زمن انتقال منخفض، وعادةً زمن ذهاب وإياب أقل من 5 ms. في حالة زمن الانتقال المرتفع، استخدم النسخ المتماثل غير المتزامن.
+  * **وحدات التخزين كبيرة جدًا:** بعد حدوث عطل، تستغرق إعادة المزامنة نحو 3 ساعات لكل TB على شبكة 1 Gb/s، ونحو ساعة واحدة لكل TB على شبكة 10 Gb/s. ولأن وحدات التخزين الدائمة موجودة في ملف وحدة تخزين واحد، فلا تأثير لعدد الملفات في الـ pods.
+  * **توزيعة Linux لديك ليست Ubuntu 24.04:** كُتب `k3sconfig.sh` لـ Ubuntu 24.04. على توزيعة أخرى، عدّل أسماء الحزم والمسارات في البرنامج النصي.
 
-يعرض هذا الفيديو التوافر العالي من SafeKit لـ Microsoft SQL Server، لكنه يقدم أيضًا نظرة عامة جيدة على كيفية حماية SafeKit لـ K3s. يعمل SafeKit بالطريقة نفسها مع أي قاعدة بيانات أو تطبيق حرج.
-
-### أبرز ما في الفيديو {#video-highlights}
-
-  1. 🎬 [عقدتان مع SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [إعداد المجموعة والوحدة mirror.safe](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [بدء نسخ SQL واختباره، والترحيل، وتجاوز الفشل عند التعطل](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+اطلع على جميع القيود في [دليل التثبيت السريع لـ Kubernetes K3s](/ar/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations).
 
 ## الأسئلة الشائعة: كيف يطبّق SafeKit مجموعة توافر عالٍ لـ Kubernetes K3s؟ {#safekit-mirror-k3s-cluster}
 
@@ -212,22 +198,29 @@ Kubernetes علامة تجارية مسجلة لـ The Linux Foundation.
   * **استمرارية الشبكة:** يتيح عنوان IP افتراضي للعملاء وصولًا شفافًا.
   * **الاستعادة التلقائية:** تجاوز الفشل والاسترجاع (failback) تلقائيًا.
 
+### هل أحتاج إلى عقدة ثالثة للنصاب؟ {#k3s-no-third-node}
 
-### ما التطبيقات والبيئات الأخرى التي يمكن لـ SafeKit حمايتها؟ {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+لا. يستخدم K3s قاعدة بيانات MariaDB مخزنًا للبيانات بدلًا من etcd المدمج، لذا لا يحتاج إلى نصاب etcd من 3 عقد. ينسخ SafeKit قاعدة بيانات MariaDB بين العقدتين ويعالج عزل الشبكة بواسطة مدقق split-brain الخاص به. يمكنك إضافة مدقق split-brain يرسل ping إلى عنصر موثوق في الشبكة، مثل جهاز توجيه (router).
 
-SafeKit حل متعدد الاستخدامات للتوافر العالي **لـ Windows وLinux**. يوفر **النسخ المتزامن في الوقت الفعلي** وتجاوز الفشل التلقائي للعديد من أحمال العمل الحرجة:
+### ماذا يحدث للـ pods الخاصة بالعقدة المعطلة؟ {#k3s-pods-after-failover}
 
-  * **البيئات الافتراضية والفعلية:** أجهزة افتراضية كاملة على Hyper-V أو KVM.
-  * **الحاويات:** بيئات Docker وPodman.
-  * **البيانات والخدمات:** مجلدات الملفات والخدمات وقواعد البيانات.
-  * **البنية التحتية السحابية:** التوافر العالي للتطبيقات السحابية.
+يستمر خادم K3s على العقدة المتبقية في العمل، لأن مخزن بياناته ووحدات التخزين الدائمة موجودة بالفعل على هذه العقدة بعد تجاوز الفشل. ويعيد جدولة الـ pods الخاصة بالعقدة المعطلة. وعندما تصبح هذه العقدة أساسية، تزيل الوحدة العقدة الأخرى من المجموعة، حتى لا ينتظر Kubernetes انتهاء مهلة العقدة.
 
+### ما فئة التخزين التي يجب أن تستخدمها تطبيقاتي؟ {#k3s-storage-class}
 
-يوفر SafeKit أيضًا **مجموعات <span class="notranslate farm-term" translate="no">Farm</span>**، مع **موازنة حمل الشبكة وتجاوز الفشل** بشكل أصلي للتطبيقات عديمة الحالة مثل **خوادم الويب**.
+فئة التخزين `nfs-client`، التي ينشئها المخطط nfs-subdir-external-provisioner. أما وحدات التخزين المنشأة بفئة تخزين أخرى، مثل موفّر local-path في K3s، فتوجد على القرص المحلي لعقدة واحدة ولا تُنسخ.
 
-💡 [اطّلع على القائمة الكاملة لحلول HA المدعومة.](</ar/solutions/>)
+### هل يوجد حل أبسط دون Kubernetes؟ {#k3s-simpler-without-kubernetes}
 
+نعم. إذا لم تكن بحاجة إلى واجهة Kubernetes API أو مخططات Helm أو الجدولة التلقائية، فشغّل حاوياتك مباشرة باستخدام [Docker](/ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) أو [Podman](/ar/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) والوحدة العامة mirror.safe. تنشر وحدة واحدة لكل حاوية أو مجموعة حاويات، مع عنوان IP افتراضي ووحدات تخزين منسوخة خاصة بها. تعمل بعض الحاويات على الخادم 1 وبعضها الآخر على الخادم 2، لذا يكون الخادمان نشطين (نشط-نشط). تنتقل كل وحدة عند تجاوز الفشل إلى الخادم الآخر بشكل مستقل. لا توجد طبقة تحكم Kubernetes ولا مخزن بيانات ولا طبقة NFS لإدارتها. في المقابل، أنت من يختار الخادم الذي يشغّل كل حاوية: لا توجد جدولة أو توسعة تلقائية.
 
-{{%  insert-safekit-hub-ar  %}}
+## صفحات ذات صلة {#related-pages}
+
+  * [دليل التثبيت السريع: Kubernetes K3s (k3s.safe)](/ar/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [التوافر العالي لـ Docker](/ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [التوافر العالي لـ Podman](/ar/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [بنية مجموعة mirror: النسخ المتماثل في الوقت الفعلي وتجاوز الفشل](/ar/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [التوافر العالي لـ KVM](/ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [جميع حلول التوافر العالي من SafeKit](/ar/solutions/)
 
 {{%  insert-safekit-4-buttons-ar  %}}

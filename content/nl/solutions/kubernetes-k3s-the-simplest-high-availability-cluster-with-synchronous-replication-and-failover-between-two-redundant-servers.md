@@ -1,11 +1,11 @@
 ---
 title: "Hoge beschikbaarheid voor Kubernetes K3s met slechts twee nodes"
 canonical: "https://safekit.eviden.com/nl/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/"
-description: "Hoge beschikbaarheid voor Kubernetes K3s op twee nodes met SafeKit: synchrone replicatie en automatische failover, zonder externe opslag of etcd-quorum."
+description: "K3s hoog beschikbaar op 2 nodes met SafeKit: gerepliceerde MariaDB-datastore en NFS-volumes, virtueel IP en automatische failover, zonder etcd-quorum of Longhorn."
 category: "solutions"
 lang: "nl"
-topics: "Eenvoudige hoge beschikbaarheid voor K3s: waarom SafeKit kiezen in plaats van MetalLB en Longhorn?, Hoe werkt het SafeKit mirror-cluster met Kubernetes K3s?, Beperkingen van de hoge beschikbaarheid van SafeKit, Vergelijking: SafeKit vs. de standaard K3s-stack (MetalLB en Longhorn), Videogids: een SafeKit mirror HA-cluster configureren, FAQ: hoe implementeert SafeKit een Kubernetes K3s-cluster voor hoge beschikbaarheid?"
-hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, safekit-ha-limitations, safekit-k3s-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-k3s-cluster"
+topics: "Eenvoudige hoge beschikbaarheid voor K3s: waarom SafeKit kiezen in plaats van MetalLB en Longhorn?, Hoe werkt het SafeKit mirror-cluster met Kubernetes K3s?, Hoe de module k3s.safe werkt, Vergelijking: SafeKit vs. de standaard K3s-stack (MetalLB en Longhorn), Wanneer SafeKit niet de juiste keuze is voor K3s, FAQ: hoe implementeert SafeKit een Kubernetes K3s-cluster voor hoge beschikbaarheid?, Gerelateerde pagina's"
+hashpart: "safekit-k3s-ha-introduction, safekit-mirror-cluster, k3s-safe-module, safekit-k3s-ha-comparison, safekit-ha-limitations, safekit-mirror-k3s-cluster, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Hoge beschikbaarheid van containers met SafeKit: containers worden realtime tussen twee servers gerepliceerd met automatische failover"
@@ -17,7 +17,7 @@ socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
 schemaApplications: ["K3s"]
-schemaMentions: [{"name": "K3s", "maker": "Cloud Native Computing Foundation"}, {"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}]
+schemaMentions: [{"name": "MetalLB", "maker": "Cloud Native Computing Foundation"}, {"name": "Longhorn", "maker": "Cloud Native Computing Foundation"}, {"name": "etcd", "maker": "Cloud Native Computing Foundation"}, {"name": "kube-vip", "maker": "kube-vip project"}]
 translation: "manual 2026-11-30 | glossary 2026-11-25.4"
 ---
 
@@ -122,44 +122,32 @@ De **K3s-master** en de **K3s-agent** starten automatisch opnieuw op server 1. D
 
 Als de beheerder wil dat MariaDB en NFS weer op server 1 draaien (de oorspronkelijke PRIM-rol), kan op een geschikt moment handmatig een **switchover** worden gestart in de webconsole, of kan deze worden geautomatiseerd in de configuratie.
 
-### Hoe configureert u een SafeKit mirror-cluster? {#safekit-mirror-cluster-configure}
+## Hoe de module k3s.safe werkt {#k3s-safe-module}
 
+De module **k3s.safe** is een kant-en-klare SafeKit-configuratie voor een K3s-cluster met 2 nodes op Linux. Het script `k3sconfig.sh`, dat met de module wordt geleverd, installeert MariaDB, de NFS-server, SafeKit en K3s op twee nodes met Ubuntu 24.04 en configureert de module.
 
-![SafeKit-webconsole: configuratie van een mirror-cluster met heartbeatnetwerken, virtueel IP en realtime replicatie van mappen](/images/en/safekit-mirror-cluster-config.png "w:763")
+| Instelling | Waarde in k3s.safe |
+|---|---|
+| `VIRTUALIP` | Het virtuele IP-adres van het cluster. MariaDB en de NFS-server luisteren op dit adres, en clients bereiken de K3s-services via dit adres. |
+| K3s-datastore | K3s slaat de clusterstatus op in **MariaDB** (externe datastore) in plaats van in etcd. SafeKit repliceert `/var/lib/mysql` en bewaakt het proces `mariadbd` (macro `MYSQLPROC`). |
+| `STORAGEDIR` | Standaard `/var/SKreplicated-storage`. Deze map bevat één bestand, `replicatedVolume`, dat als XFS-bestandssysteem is geformatteerd. SafeKit repliceert deze map. |
+| `NFSPROVDIR` | Standaard `/var/SKexported-storage`. De primaire node koppelt het gerepliceerde volumebestand aan deze map en exporteert het via NFS. |
+| Persistente volumes | De Helm-chart `nfs-subdir-external-provisioner` maakt de persistente volumes (PV's) van de pods aan op deze NFS-share, met de storage class `nfs-client`. |
 
+Wat de scripts van de module doen:
 
-Met de **SafeKit-webconsole** stelt u hoge beschikbaarheid in voor uw kritieke applicaties. In een paar stappen configureert u een **SafeKit mirror-cluster**:
+  * **Op de primaire node (`start_prim`):** start MariaDB op het virtuele IP, koppelt het gerepliceerde volume, start de NFS-server en exporteert de share, start daarna K3s en stelt de node weer open voor pods (`kubectl uncordon`).
+  * **Op de secundaire node (`start_second`):** start K3s en stelt de node open voor pods. Beide nodes voeren pods uit.
+  * **Bij het stoppen (`stop_prim`):** leegt de node (`kubectl drain`), stopt K3s, stopt de NFS-server en ontkoppelt het volume, en stopt daarna MariaDB.
 
-  * **Failover van de applicatie (tabblad Macros):** de services van de applicatie die na een storing automatisch opnieuw starten.
-  * **Heartbeatnetwerk(en):** de netwerkpaden die de nodes gebruiken om elkaar te bewaken en over failover te beslissen.
-  * **Virtueel IP:** het virtuele IP (VIP) waarmee clients na een failover transparant opnieuw verbinding maken.
-  * **Realtime replicatie:** de kritieke mappen die worden gerepliceerd, met synchrone replicatie op byteniveau.
-  * **Checkers:** ze bewaken de applicatie en starten een automatisch herstel als een proces uitvalt.
+U kunt de scripts aanpassen in de webconsole als uw implementatie andere acties nodig heeft.
 
+### De applicaties in K3s beschermen {#k3s-application-checkers}
 
-Het SafeKit-cluster bevat een split-brain-checker die netwerkisolatie afhandelt zonder derde witness-machine en zonder extra heartbeatnetwerk. Meer informatie over [heartbeat, failover en quorum in een cluster](</nl/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>).
+U implementeert uw applicaties met de gebruikelijke Kubernetes-tools (Helm, YAML). Gebruik de storage class `nfs-client` voor hun persistente volumes: hun gegevens worden dan door SafeKit gerepliceerd. De service-load balancer van K3s (Klipper) luistert op het virtuele IP-adres, zodat gebruikers de applicaties na een failover bereiken op `http://<virtual-ip>:<port>`.
 
-### Hoe bewaakt u een SafeKit mirror-cluster? {#safekit-mirror-cluster-monitoring}
-
-
-![SafeKit-webconsole: realtime bewaking van een mirror-cluster met 2 nodes in de statussen PRIM en SECOND, met actieve replicatie](/images/en/safekit-mirror-cluster-monitor.png "w:478")
-
-
-De **SafeKit-console** geeft één overzicht van uw infrastructuur voor hoge beschikbaarheid. Beheerders zien de **status** van het cluster en volgen de gegevenssynchronisatie in realtime.
-
-Voor een mirror-cluster met 2 nodes toont de console de rol van elke server:
-
-  * **PRIM (primair):** de actieve node die de applicatie uitvoert en het virtuele IP beheert. Hij schrijft naar zijn lokale schijf en repliceert in realtime naar de secundaire node.
-  * **SECOND (secundair):** de standby-node die de synchrone updates op byteniveau ontvangt. Hij is klaar om direct over te nemen als de primaire node uitvalt.
-  * **Status ALONE:** geeft aan dat het cluster op één node draait (bijvoorbeeld tijdens onderhoud of na een storing): de redundantie is tijdelijk verloren.
-  * **Voortgang van de hersynchronisatie:** wanneer een uitgevallen node terugkomt, is zijn status oranje terwijl de gegevens op de achtergrond worden gehersynchroniseerd, zonder downtime.
-
-
-Met de console kunt u ook **de primaire rol met één klik verplaatsen** voor gepland onderhoud, terwijl de gebruikers blijven werken.
-
-
-{{%  insert-safekit-usage-nl  %}}
- 
+  * **Kubernetes-probes:** K3s herstart een defecte pod met zijn liveness probes, op een van beide nodes.
+  * **SafeKit-checkers:** voeg een TCP-checker toe op het virtuele IP-adres en de poort van een kritieke service, of een aangepaste checker: een script dat de applicatie test, bijvoorbeeld met een HTTP-verzoek. Wanneer een checker een storing detecteert, herstart SafeKit de module op dezelfde node of voert het een failover uit naar de andere node.
 
 ## Vergelijking: SafeKit vs. de standaard K3s-stack (MetalLB en Longhorn) {#safekit-k3s-ha-comparison}
 
@@ -180,17 +168,15 @@ SafeKit heeft ook beperkingen: het cluster heeft maar 2 nodes, en de persistente
 
 Kubernetes is een geregistreerd handelsmerk van The Linux Foundation.
 
-## Videogids: een SafeKit mirror HA-cluster configureren {#videoguide-safekit-mirror-cluster}
+## Wanneer SafeKit niet de juiste keuze is voor K3s {#safekit-ha-limitations}
 
-### SafeKit-video: clustering op applicatieniveau (8:48) {#demo-mirror-ha-cluster}
+  * **U hebt meer dan twee nodes of een groot cluster nodig:** gebruik K3s met ingebouwde etcd op drie servernodes, of met een externe datastore die hoog beschikbaar is, en gedistribueerde opslag zoals Longhorn.
+  * **De pods hebben zeer snelle opslag nodig:** de persistente volumes worden via NFS door de primaire node aangeboden. De pods op de secundaire node benaderen ze via het netwerk. Overweeg voor I/O-intensieve databases een module op applicatieniveau, bijvoorbeeld de module voor [PostgreSQL](/nl/solutions/postgresql-high-availability-synchronous-replication-failover/) of [MySQL](/nl/solutions/mysql-high-availability-synchronous-replication-failover/) buiten Kubernetes.
+  * **De twee locaties liggen ver uit elkaar:** synchrone replicatie vereist een lage latentie, doorgaans een round-trip time van minder dan 5 ms. Gebruik bij een hoge latentie asynchrone replicatie.
+  * **De volumes zijn zeer groot:** na een storing duurt de hersynchronisatie ongeveer 3 uur per TB op een netwerk van 1 Gb/s en ongeveer 1 uur per TB op 10 Gb/s. Omdat de persistente volumes in één volumebestand staan, heeft het aantal bestanden in de pods geen invloed.
+  * **Uw Linux-distributie is niet Ubuntu 24.04:** `k3sconfig.sh` is geschreven voor Ubuntu 24.04. Pas op een andere distributie de pakketnamen en paden in het script aan.
 
-Deze video toont SafeKit-hoge beschikbaarheid voor Microsoft SQL Server, maar geeft ook een goed overzicht van hoe SafeKit K3s beschermt. SafeKit werkt op dezelfde manier voor elke database of kritieke applicatie.
-
-### Hoogtepunten van de video {#video-highlights}
-
-  1. 🎬 [2 nodes met SQL Server](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=0s>) (0:32)
-  2. 🎬 [Het cluster en de mirror.safe-module configureren](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=32s>) (3:58)
-  3. 🎬 [SQL-replicatie, migratie en failover bij een crash starten en testen](<https://www.youtube.com/watch?v=T_6PsS4f9OQ&t=270s>) (4:17)
+Bekijk alle beperkingen in de [snelle installatiehandleiding voor Kubernetes K3s](/nl/quick-install/safekit-quick-installation-guide-with-kubernetes/#safekit-ha-limitations).
 
 ## FAQ: hoe implementeert SafeKit een Kubernetes K3s-cluster voor hoge beschikbaarheid? {#safekit-mirror-k3s-cluster}
 
@@ -212,22 +198,29 @@ De k3s.safe-module biedt een complete HA-stack voor K3s:
   * **Netwerkcontinuïteit:** een virtueel IP-adres geeft clients transparante toegang.
   * **Automatisch herstel:** automatische failover en failback.
 
+### Heb ik een derde node nodig voor het quorum? {#k3s-no-third-node}
 
-### Welke andere applicaties en omgevingen kan SafeKit beschermen? {#beyond-k3s-which-applications-and-environments-can-safekit-protect}
+Nee. K3s gebruikt MariaDB als datastore in plaats van ingebouwde etcd, en heeft dus geen etcd-quorum met 3 nodes nodig. SafeKit repliceert MariaDB tussen de twee nodes en lost netwerkisolatie op met zijn split-brain-checker. U kunt een split-brain-checker toevoegen die een betrouwbaar element van het netwerk pingt, zoals een router.
 
-SafeKit is een veelzijdige oplossing voor hoge beschikbaarheid **voor Windows en Linux**. Het biedt **synchrone realtime replicatie** en automatische failover voor veel kritieke workloads:
+### Wat gebeurt er met de pods van de uitgevallen node? {#k3s-pods-after-failover}
 
-  * **Virtuele en fysieke omgevingen:** complete virtuele machines met Hyper-V of KVM.
-  * **Containers:** Docker- en Podman-omgevingen.
-  * **Gegevens en services:** bestandsmappen, services en databases.
-  * **Cloudinfrastructuur:** hoge beschikbaarheid voor cloudapplicaties.
+De K3s-server op de overgebleven node blijft draaien, omdat zijn datastore en de persistente volumes na de failover al op deze node staan. Hij plant de pods van de uitgevallen node opnieuw in. Wanneer de module primair wordt, verwijdert ze de andere node uit het cluster, zodat Kubernetes niet op de time-out van de node wacht.
 
+### Welke storage class moeten mijn applicaties gebruiken? {#k3s-storage-class}
 
-SafeKit biedt ook **<span class="notranslate farm-term" translate="no">Farm</span>-clusters**, met native **netwerkloadbalancing en failover** voor stateless applicaties zoals **webservers**.
+De storage class `nfs-client`, die door de chart nfs-subdir-external-provisioner wordt aangemaakt. Volumes die met een andere storage class zijn aangemaakt, bijvoorbeeld met de provisioner local-path van K3s, staan op de lokale schijf van één node en worden niet gerepliceerd.
 
-💡 [Bekijk de volledige lijst met ondersteunde HA-oplossingen.](</nl/solutions/>)
+### Is er een eenvoudigere oplossing zonder Kubernetes? {#k3s-simpler-without-kubernetes}
 
+Ja. Als u de Kubernetes-API, Helm-charts of automatische planning niet nodig hebt, voer uw containers dan rechtstreeks uit met [Docker](/nl/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) of [Podman](/nl/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) en de generieke module mirror.safe. U implementeert één module per container of groep containers, met een eigen virtueel IP-adres en eigen gerepliceerde volumes. Sommige containers draaien op server 1 en andere op server 2, zodat beide servers actief zijn (actief-actief). Elke module voert onafhankelijk een failover uit naar de andere server. Er is geen Kubernetes-control plane, geen datastore en geen NFS-laag om te beheren. Daar staat tegenover dat u kiest welke server elke container uitvoert: er is geen automatische planning of schaling.
 
-{{%  insert-safekit-hub-nl  %}}
+## Gerelateerde pagina's {#related-pages}
+
+  * [Snelle installatiehandleiding: Kubernetes K3s (k3s.safe)](/nl/quick-install/safekit-quick-installation-guide-with-kubernetes/)
+  * [Hoge beschikbaarheid voor Docker](/nl/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Hoge beschikbaarheid voor Podman](/nl/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/)
+  * [Architectuur van het mirror-cluster: realtime replicatie en failover](/nl/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [Hoge beschikbaarheid voor KVM](/nl/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [Alle SafeKit-oplossingen voor hoge beschikbaarheid](/nl/solutions/)
 
 {{%  insert-safekit-4-buttons-nl  %}}
