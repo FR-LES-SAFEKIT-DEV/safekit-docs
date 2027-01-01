@@ -202,6 +202,10 @@ The K3s server on the remaining node keeps running, because its datastore and th
 
 The `nfs-client` storage class, created by the nfs-subdir-external-provisioner chart. Volumes created with another storage class, for example the K3s local-path provisioner, are on the local disk of one node and are not replicated.
 
+### Is there a simpler solution without Kubernetes? {#k3s-simpler-without-kubernetes}
+
+Yes. If you do not need the Kubernetes API, Helm charts or automatic scheduling, run your containers directly with [Docker](/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/) or [Podman](/solutions/podman-the-simplest-high-availability-cluster-between-two-redundant-servers/) and the generic mirror.safe module. You deploy one module for each container or group of containers, with its own virtual IP address and replicated volumes. Some containers run on server 1 and others on server 2, so both servers are active (active-active). Each module fails over independently to the other server. There is no Kubernetes control plane, no datastore and no NFS layer to manage. In return, you choose which server runs each container: there is no automatic scheduling or scaling.
+
 ## Related pages {#related-pages}
 
   * [Quick installation guide: Kubernetes K3s (k3s.safe)](/quick-install/safekit-quick-installation-guide-with-kubernetes/)
