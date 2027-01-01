@@ -1,11 +1,11 @@
 ---
 title: "Alta disponibilità per MySQL senza perdita di dati"
 canonical: "https://safekit.eviden.com/it/solutions/mysql-high-availability-synchronous-replication-failover/"
-description: "Alta disponibilità MySQL con SafeKit: cluster a due nodi con replica sincrona e failover automatico su Windows o Linux, senza SAN."
+description: "Alta disponibilità MySQL con SafeKit: replica sincrona e failover automatico su 2 nodi per Community o Enterprise, senza InnoDB Cluster né SAN."
 category: "solutions"
 lang: "it"
-topics: "Alta disponibilità SafeKit: i principali vantaggi, Come funziona il cluster mirror SafeKit per MySQL?, Limiti dell’alta disponibilità di SafeKit, Confronto: SafeKit vs. altre soluzioni di clustering, Guida video: configurare un cluster mirror SafeKit, Come implementa SafeKit un cluster di alta disponibilità per MySQL senza SAN?, Alta disponibilità nativa di MySQL e SafeKit"
-hashpart: "safekit-mirror-ha-overview, safekit-mirror-cluster, safekit-ha-limitations, safekit-mirror-ha-comparison, videoguide-safekit-mirror-cluster, safekit-mirror-ha-cluster, native-mysql-high-availability-vs-safekit"
+topics: "Cosa protegge SafeKit in un’installazione MySQL, Come funziona il modulo mysql.safe, Cosa succede durante un failover di MySQL, Alta disponibilità nativa di MySQL e SafeKit, Quando SafeKit non è la scelta giusta per MySQL, FAQ sull’alta disponibilità di MySQL, Pagine correlate"
+hashpart: "what-safekit-protects-mysql, mysql-safe-module, mysql-failover-sequence, native-mysql-high-availability-vs-safekit, mysql-safekit-limits, mysql-ha-faq, related-pages"
 translation: "translate_md 2026-11-08.3 | glossaire 2026-11-08.11 | Translation LLM | 25 expressions"
 image: "/images/en/safekit-high-availability-solutions-db.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-db.webp"
@@ -17,18 +17,17 @@ socialImageHeight: 675
 socialImageType: "image/jpeg"
 twitterCard: "summary_large_image"
 schemaType: "TechArticle"
-schemaMentions: [{"name": "MySQL InnoDB Cluster", "maker": "Oracle"}]
+schemaMentions: [{"name": "MySQL InnoDB Cluster", "maker": "Oracle"}, {"name": "MySQL replication", "maker": "Oracle"}]
 schemaApplications: ["MySQL"]
 ---
 
 # Alta disponibilità per MySQL senza perdita di dati {#mysql-high-availability-with-zero-data-loss}
 
-
 <div class="hero">
 
 <div class="hero-copy">
 
-SafeKit protegge MySQL con un cluster Mirror a due server che utilizza replica sincrona e failover automatico, senza storage condiviso.
+SafeKit protegge MySQL con un cluster mirror a due server che utilizza replica sincrona e failover automatico, senza storage condiviso.
 
 Se un server si guasta, SafeKit trasferisce l’indirizzo IP virtuale e riavvia MySQL sull’altro server. La soluzione funziona su Windows e Linux.
 
@@ -38,7 +37,59 @@ Se un server si guasta, SafeKit trasferisce l’indirizzo IP virtuale e riavvia 
 
 </div>
 
-{{%  insert-safekit-solution-mirror-2-it app="MySQL" guide="/it/quick-install/safekit-quick-installation-guide-with-mysql/" img="/images/it/safekit-mysql-1024.svg"  %}}
+![Cluster mirror SafeKit per MySQL: IP virtuale, failover automatico, failback automatico e replica in tempo reale](/images/it/safekit-mysql-1024.svg "w:512")
+
+## Cosa protegge SafeKit in un’installazione MySQL {#what-safekit-protects-mysql}
+
+MySQL è installato su entrambi i server, allo stesso modo. SafeKit non replica il software MySQL. Replica la **directory dei dati di MySQL**, che contiene:
+
+  * i **database** e i tablespace InnoDB,
+  * i **redo log di InnoDB** e i **log binari** (binary log),
+  * su Windows, il file di configurazione `my.ini`, che per impostazione predefinita si trova nella stessa cartella.
+
+La replica è sincrona e a livello di byte. Una scrittura viene confermata solo quando è presente su entrambi i server, quindi una transazione di cui è stato eseguito il commit non va mai persa (RPO = 0).
+
+I client si connettono a MySQL tramite un **indirizzo IP virtuale**. Dopo un failover, si riconnettono allo stesso indirizzo, senza alcuna modifica lato client.
+
+<a class="btn-quick-install" href="/it/quick-install/safekit-quick-installation-guide-with-mysql/">⚡ Guida all’installazione rapida: MySQL (mysql.safe) ></a>
+
+## Come funziona il modulo mysql.safe {#mysql-safe-module}
+
+Il modulo **mysql.safe** è una configurazione SafeKit pronta all’uso per MySQL. Esiste per Windows e per Linux. Basta impostare alcuni valori nella console web di SafeKit:
+
+| Impostazione | Windows | Linux |
+|---|---|---|
+| Servizi MySQL avviati da SafeKit (macro SERVICES) | `mysql` per impostazione predefinita. Inserire il nome del servizio, ad esempio `MySQL80`. | `mysqld` per impostazione predefinita (famiglia Red Hat). Su Debian e Ubuntu, il servizio è `mysql`. |
+| Avvio al boot | SafeKit imposta questi servizi su **Manuale**. | SafeKit **disattiva** l’avvio al boot di questi servizi. |
+| Checker dei processi | Monitora `mysqld.exe`. | Monitora `mysqld`. |
+| Indirizzo IP virtuale | I client e le applicazioni si connettono a questo indirizzo, sulla porta 3306 per impostazione predefinita. | Come per Windows. |
+| Cartelle replicate | `C:\ProgramData\MySQL\MySQL Server 5.7` per impostazione predefinita. Modificarla in base alla versione, ad esempio `MySQL Server 8.0`. | `/var/lib/mysql` per impostazione predefinita. |
+
+Per riavviare altri servizi insieme a MySQL, aggiungerli all’elenco SERVICES.
+
+Gli script `start_prim` e `stop_prim` del modulo sono generici: avviano i servizi nell’ordine dell’elenco SERVICES e li arrestano nell’ordine inverso. Se un servizio non si avvia, SafeKit arresta il modulo e registra l’errore nel log. Non è necessario scrivere script. Se serve una sequenza specifica di avvio o di arresto, è possibile personalizzare `start_prim` e `stop_prim` dalla console web.
+
+### Proteggere un’applicazione basata su MySQL {#mysql-based-application}
+
+Se l’applicazione usa MySQL, SafeKit può proteggere l’intera applicazione, non solo il database:
+
+  * **Servizi applicativi:** aggiungere i servizi dell’applicazione all’elenco SERVICES, dopo i servizi MySQL. SafeKit li avvia dopo MySQL, li arresta prima di MySQL ed esegue il loro failover insieme al database.
+  * **Cartelle applicative:** aggiungere le cartelle dell’applicazione (file, configurazione, documenti) alle cartelle replicate, oltre alle cartelle del database MySQL. SafeKit le replica in modo sincrono, come il database.
+  * **Checker dell’applicazione:** aggiungere un checker dei processi per ogni processo dell’applicazione, come il checker `mysqld` del modulo. Per un test più approfondito, aggiungere un checker TCP sulla porta dell’applicazione oppure un checker personalizzato: uno script scritto dall’utente per testare l’applicazione, ad esempio con una query SQL o una richiesta HTTP. Quando un checker rileva un guasto, SafeKit riavvia l’applicazione sullo stesso server o esegue il failover sull’altro server.
+
+Questa è una differenza concreta rispetto alle soluzioni native di MySQL. La replica di MySQL e InnoDB Cluster proteggono solo MySQL: i server applicativi, i loro servizi e i loro file richiedono un’altra soluzione di alta disponibilità.
+
+## Cosa succede durante un failover di MySQL {#mysql-failover-sequence}
+
+  1. **Funzionamento normale:** MySQL è in esecuzione sul server primario. SafeKit replica in tempo reale sul server secondario ogni scrittura nelle cartelle replicate.
+  2. **Guasto:** se il server primario si arresta, il server secondario lo rileva (30 secondi per impostazione predefinita). Se un processo MySQL si guasta, SafeKit riavvia prima MySQL sullo stesso server.
+  3. **Failover:** il server secondario prende l’indirizzo IP virtuale e avvia i servizi MySQL.
+  4. **Ripristino:** MySQL si avvia e InnoDB esegue il normale crash recovery a partire dai redo log. Poiché i redo log sono stati replicati in modo sincrono, ogni transazione di cui è stato eseguito il commit è presente.
+  5. **Failback:** quando il primo server torna disponibile, SafeKit risincronizza in background solo i dati modificati. MySQL continua a funzionare durante questa fase.
+
+Il tempo di failover è pari al tempo di rilevamento più il tempo di avvio e di ripristino di MySQL.
+
+Per i dettagli su replica, heartbeat e protezione contro lo split-brain, vedere l’[architettura del cluster mirror](/it/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
 ## Alta disponibilità nativa di MySQL e SafeKit {#native-mysql-high-availability-vs-safekit}
 
@@ -50,8 +101,46 @@ MySQL replication | No: manuale o con uno strumento esterno | 2 server | Solo il
 MySQL InnoDB Cluster | Sì | 3 server | Solo il database  
 SafeKit | Sì | 2 server | Esegue il failover dell’intera applicazione: il database, altri servizi applicativi e le relative cartelle di dati; tutte le edizioni  
 
-Oracle e MySQL sono marchi registrati di Oracle e/o delle sue affiliate.
+## Quando SafeKit non è la scelta giusta per MySQL {#mysql-safekit-limits}
 
-{{%  insert-safekit-hub-it  %}}
+  * **Servono repliche di lettura** per distribuire il carico di lettura: usare la replica di MySQL. Con SafeKit, il server secondario è una copia standby che MySQL non apre.
+  * **Servono più di due nodi o scritture multi-primario:** usare MySQL InnoDB Cluster.
+  * **I due siti sono molto distanti:** la replica sincrona richiede una bassa latenza, in genere un tempo di andata e ritorno inferiore a 5 ms. Con una latenza elevata, usare una replica asincrona.
+  * **Il database è molto grande:** dopo un guasto, la risincronizzazione richiede circa 3 ore per TB su una rete a 1 Gb/s e circa 1 ora per TB a 10 Gb/s.
+
+Se si usa MySQL Enterprise Edition, verificare le condizioni di licenza di Oracle per il server secondario. Un’alternativa è l’alta disponibilità a livello di VM con il modulo [hyperv.safe](/it/solutions/hyper-v-replication-automatic-failover-load-balancing/) (Windows) o [kvm.safe](/it/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/) (Linux): MySQL viene installato una sola volta, in una macchina virtuale, e SafeKit replica l’intera macchina virtuale ed esegue il suo failover. Non occorre configurare i servizi, i checker e le cartelle di MySQL: l’intero server viene protetto così com’è. Il failover richiede più tempo, perché viene riavviata l’intera macchina virtuale.
+
+Tutti i limiti sono descritti nella [guida all’installazione rapida di MySQL](/it/quick-install/safekit-quick-installation-guide-with-mysql/#safekit-ha-limitations).
+
+## FAQ sull’alta disponibilità di MySQL {#mysql-ha-faq}
+
+### SafeKit funziona con MySQL Community Edition? {#mysql-community}
+
+Sì. SafeKit replica i file dei database, quindi funziona con MySQL Community Edition e MySQL Enterprise Edition.
+
+### Serve un terzo server? {#mysql-no-third-server}
+
+No. InnoDB Cluster richiede almeno tre server. SafeKit richiede due server, senza witness.
+
+### SafeKit funziona anche con MariaDB? {#mysql-mariadb}
+
+Sì. Lo stesso modulo mysql.safe protegge MariaDB. Vedere [Alta disponibilità per MariaDB](/it/solutions/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/).
+
+### SafeKit può proteggere anche l’applicazione che usa MySQL? {#mysql-application-protection}
+
+Sì. Vedere [Proteggere un’applicazione basata su MySQL](#mysql-based-application).
+
+## Pagine correlate {#related-pages}
+
+  * [Guida all’installazione rapida: MySQL (mysql.safe)](/it/quick-install/safekit-quick-installation-guide-with-mysql/)
+  * [Architettura del cluster mirror: replica in tempo reale e failover](/it/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [Alta disponibilità per SQL Server](/it/solutions/sql-server-high-availability-synchronous-replication-failover/)
+  * [Alta disponibilità per PostgreSQL](/it/solutions/postgresql-high-availability-synchronous-replication-failover/)
+  * [Alta disponibilità per MariaDB](/it/solutions/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/)
+  * [Alta disponibilità per Firebird](/it/solutions/firebird-high-availability-synchronous-replication-failover/)
+  * [Alta disponibilità per Oracle](/it/solutions/oracle-high-availability-synchronous-replication-failover/)
+  * [Tutte le soluzioni di alta disponibilità SafeKit](/it/solutions/)
+
+Oracle e MySQL sono marchi registrati di Oracle e/o delle sue affiliate.
 
 {{%  insert-safekit-4-buttons-it  %}}
