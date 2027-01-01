@@ -76,7 +76,7 @@ Podman is installed on both servers. Podman has no daemon: each container runs a
 
 Do not replicate the whole container storage (`/var/lib/containers/storage`): it holds the images and the state of each server.
 
-The container **images** are not replicated. Pull them on both servers, or from the same registry, with the same tags. Create the containers on both servers without starting them, for example with `podman create`.
+The container **images** are not replicated. Pull the same images, with the same tags, on both servers, for example from the same registry. Create the containers on both servers without starting them, for example with `podman create`.
 
 Clients connect to the application through a **virtual IP address**. After a failover, they reconnect to the same address on the other server.
 

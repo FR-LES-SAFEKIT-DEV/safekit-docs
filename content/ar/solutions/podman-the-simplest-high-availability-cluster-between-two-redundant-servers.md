@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ar/solutions/podman-the-simplest-high-ava
 description: "التوافر العالي لـ Podman مع SafeKit: بديل بسيط لـ Kubernetes مع نسخ متزامن وتجاوز الفشل وتشغيل نشط-نشط على خادمين."
 category: "solutions"
 lang: "ar"
-topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman, كيف تعمل مجموعة mirror من SafeKit لـ Podman؟, قيود التوافر العالي في SafeKit, مقارنة: SafeKit مقابل منسقي الحاويات (Kubernetes/Docker Swarm/Nomad), مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), ملخص التوافر العالي لـ Podman, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "كيف تعمل مجموعة mirror من SafeKit دون SAN مع Podman, ما يحميه SafeKit في نشر Podman, كيفية تكوين الوحدة mirror.safe لـ Podman, كيف تعمل مجموعة mirror من SafeKit لـ Podman؟, مقارنة: SafeKit مقابل منسقي الحاويات (Kubernetes/Docker Swarm/Nomad), مقارنة: مجموعة SafeKit دون SAN مقابل HA التقليدي لـ Podman, مقارنة: SafeKit مقابل HA مفتوح المصدر في Linux (Pacemaker/Corosync/DRBD), متى لا يكون SafeKit الخيار المناسب لـ Podman, الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟, صفحات ذات صلة"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, what-safekit-protects-podman, podman-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-podman-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "التوافر العالي للحاويات مع SafeKit: نسخ الحاويات في الوقت الحقيقي بين خادمين مع التبديل التلقائي"
@@ -66,10 +66,53 @@ SafeKit حل بسيط للتوافر العالي للحاويات. وهو مص�
 
 <a class="btn-quick-install" href="/ar/quick-install/safekit-quick-installation-guide-with-podman/">⚡ دليل التثبيت السريع لـ HA مع Podman ></a>
 
-{{%  insert-safekit-mirror-ar app="Podman"  %}}
+## ما يحميه SafeKit في نشر Podman {#what-safekit-protects-podman}
 
-{{%  insert-safekit-usage-ar  %}}
- 
+يُثبَّت Podman على الخادمين كليهما. لا يستخدم Podman خدمة خلفية (daemon): تعمل كل حاوية كعملية عادية، لذلك لا توجد خدمة محرك يجب نقلها عند تجاوز الفشل. ينسخ SafeKit فقط **البيانات الدائمة** لحاوياتك:
+
+  * **أحجام Podman** (volumes)، في `/var/lib/containers/storage/volumes/<volume>/_data` للحاويات التي يشغّلها المستخدم root،
+  * **مجلدات المضيف** المُركَّبة في الحاويات (bind mounts)،
+  * اختياريًا، **ملفات Quadlet** أو ملف Compose أو ملفات التكوين، إذا كنت تحفظها في مجلد منسوخ.
+
+لا تنسخ مخزن الحاويات بالكامل (`/var/lib/containers/storage`): فهو يحتوي على الصور وحالة كل خادم.
+
+لا تُنسخ **صور** الحاويات. اسحبها على الخادمين، أو من السجل (registry) نفسه، بالوسوم (tags) نفسها. أنشئ الحاويات على الخادمين دون تشغيلها، مثلًا باستخدام `podman create`.
+
+يتصل العملاء بالتطبيق عبر **عنوان IP الافتراضي**. بعد تجاوز الفشل، يعيدون الاتصال بالعنوان نفسه على الخادم الآخر.
+
+## كيفية تكوين الوحدة mirror.safe لـ Podman {#podman-mirror-safe-configuration}
+
+يستخدم Podman الوحدة العامة **mirror.safe** المرفقة مع SafeKit. تضبط بعض القيم في وحدة تحكم الويب الخاصة بـ SafeKit:
+
+| الإعداد | القيمة لـ Podman |
+|---|---|
+| عنوان IP الافتراضي | العنوان الذي يستخدمه العملاء. انشر (publish) منافذ الحاويات على جميع عناوين المضيف (الإعداد الافتراضي `-p 8080:80`)، لكي تستجيب الحاوية على عنوان IP الافتراضي. |
+| المجلدات المنسوخة | مجلدات `_data` الخاصة بأحجام Podman (يعطي الأمر `podman volume inspect <volume>` المسار) ومجلدات المضيف المُركَّبة (bind mounts). |
+| البرنامج النصي `start_prim` | يبدأ الحاويات، مثلًا `podman start <container>` أو `podman pod start <pod>`، أو `systemctl start <container>.service` لحاوية معرَّفة باستخدام Quadlet. |
+| البرنامج النصي `stop_prim` | يوقفها، مثلًا `podman stop <container>` أو `podman pod stop <pod>` أو `systemctl stop <container>.service`. |
+| البدء عند الإقلاع | يجب ألا تبدأ الحاويات عند الإقلاع: فـ SafeKit هو الذي يبدأها على الخادم الأساسي فقط. مع Quadlet، لا تُضِف الحاوية إلى هدف إقلاع (boot target). |
+| SELinux | إذا منع SELinux الوصول إلى مجلد مُركَّب (bind mount)، فابدأ الحاوية باستخدام `--security-opt label=disable`، أو أعد وسم المجلد (relabel) باستخدام الخيار `:Z` على الخادمين. |
+
+يشغّل SafeKit البرنامج `start_prim` على الخادم الأساسي، و`stop_prim` قبل تجاوز الفشل أو التبديل اليدوي (switchover). يمكنك وضع أي أمر في هذين البرنامجين النصيين، مثلًا لبدء عدة حاويات أو pods بترتيب معيّن.
+
+**الحاويات دون صلاحيات root (rootless):** توجد أحجام المستخدم في `~/.local/share/containers/storage/volumes/`. انسخ هذه المجلدات، وابدأ الحاويات بصفة هذا المستخدم في `start_prim`، مثلًا باستخدام `runuser -l <user> -c "podman start <container>"`.
+
+### حماية التطبيق الذي يعمل في الحاويات {#podman-application-checkers}
+
+  * **وحدة واحدة لكل تطبيق:** ضع حاويات التطبيق الواحد أو الـ pod الخاص به (مثل خادم ويب وقاعدة بياناته) في الوحدة نفسها، مع أحجامها. يبدأها SafeKit ويوقفها وينقلها عند تجاوز الفشل معًا.
+  * **مدققات التطبيق:** أضف مدقق TCP على عنوان IP الافتراضي ومنفذ التطبيق، أو مدققًا مخصصًا: وهو برنامج نصي يختبر التطبيق، مثلًا بطلب HTTP أو استعلام SQL، أو يتحقق باستخدام `podman ps` من أن الحاوية قيد التشغيل. عندما يكتشف مدققٌ عطلًا، يعيد SafeKit تشغيل الحاويات على الخادم نفسه أو ينقلها عند تجاوز الفشل إلى الخادم الآخر.
+
+## كيف تعمل مجموعة mirror من SafeKit لـ Podman؟ {#safekit-mirror-cluster}
+
+  1. **التشغيل العادي:** تعمل الحاويات على الخادم الأساسي. ينسخ SafeKit كل عملية كتابة على أحجامها ومجلداتها إلى الخادم الثانوي في الوقت الفعلي وبشكل متزامن (RPO = 0).
+  2. **العطل:** إذا توقف الخادم الأساسي، يكتشف الخادم الثانوي ذلك (خلال 30 ثانية افتراضيًا). إذا اكتشف مدققٌ عطلًا في التطبيق، يعيد SafeKit أولًا تشغيل الحاويات على الخادم نفسه.
+  3. **تجاوز الفشل:** يتولى الخادم الثانوي عنوان IP الافتراضي ويشغّل `start_prim`. تبدأ الحاويات انطلاقًا من أحجامها المحدَّثة.
+  4. **الاستعادة:** تبدأ التطبيقات داخل الحاويات كما بعد انقطاع التيار الكهربائي. ولأن كل عملية كتابة نُسخت بشكل متزامن، لا تُفقد أي بيانات مُثبَّتة.
+  5. **الاسترجاع (failback):** عند عودة الخادم الأول، يعيد SafeKit في الخلفية مزامنة البيانات المعدّلة فقط. وتستمر الحاويات في العمل خلال هذا الوقت.
+
+زمن تجاوز الفشل يساوي زمن الاكتشاف مضافًا إليه زمن بدء الحاويات.
+
+لمزيد من التفاصيل حول النسخ المتماثل ونبضات heartbeat والحماية من انقسام الدماغ (split-brain)، راجع [بنية مجموعة mirror](/ar/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
 ## مقارنة: SafeKit مقابل منسقي الحاويات (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
@@ -103,12 +146,16 @@ Kubernetes علامة تجارية مسجلة لـ The Linux Foundation. Docker 
 العزل (STONITH) | إلزامي لمنع تلف البيانات: يوقف STONITH (Shoot The Other Node In The Head) تشغيل الخادم المعطل أو يعيد تشغيله عبر جهاز عزل، مثل لوحة إدارة الخادم (IPMI/iDRAC/iLO) أو مؤقت مراقبة (watchdog) مع SBD أو واجهة API سحابية. | قائم على البرمجيات: [حل مشكلة split-brain دون عتاد إضافي.](</ar/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 الاسترجاع (failback) | يدوي وتقني: خطر تباعد البيانات أو حدوث split-brain أثناء إعادة المزامنة. | تلقائي وشفاف: إعادة مزامنة في الخلفية واسترجاع آمن.  
 الصيانة | تلزم مهارات متخصصة لتحديث كل مكوّن واستكشاف أخطائه وإصلاحها. | سهل الصيانة من قِبل مسؤولي الأنظمة عبر وحدة تحكم الويب.  
-  
-## ملخص التوافر العالي لـ Podman {#podman-ha-summary-quick-installation-guide}
 
-يوفر **SafeKit** **مجموعة HA بسيطة من عقدتين لـ Podman**. وهو **بديل خفيف لـ Kubernetes** لأحمال العمل الحرجة. يحل محل حزمة **Corosync وPacemaker وDRBD** المعقدة ولا يتطلب تخزينًا مشتركًا مكلفًا من نوع **SAN/NAS**.
+## متى لا يكون SafeKit الخيار المناسب لـ Podman {#safekit-ha-limitations}
 
-بفضل **النسخ المتزامن في الوقت الفعلي** و**تجاوز الفشل التلقائي لعنوان IP الافتراضي (VIP)**، يضمن SafeKit **عدم فقدان أي بيانات (RPO=0)** واستعادة شفافة للتطبيق. إنه الحل المناسب للمؤسسات التي تحتاج إلى **توافر عالٍ دون SAN** مع قليل من الإعداد والإدارة.
+  * **تحتاج إلى الجدولة أو التوسعة التلقائية أو إلى أكثر من عقدتين:** استخدم منسقًا مثل Kubernetes. مع SafeKit، أنت من يختار الخادم الذي يشغّل كل مجموعة من الحاويات.
+  * **الحاويات عديمة الحالة (stateless):** إذا كانت لا تحتفظ بأي بيانات، فقد تكفي عدة مثيلات خلف موازن حمل. يوفر SafeKit أيضًا [مجموعات farm](/ar/architectures/network-load-balancing-cluster/) مع موازنة الحمل للتطبيقات عديمة الحالة.
+  * **الموقعان متباعدان:** يحتاج النسخ المتماثل المتزامن إلى زمن انتقال منخفض، وعادةً زمن ذهاب وإياب أقل من 5 ms. في حالة زمن الانتقال المرتفع، استخدم النسخ المتماثل غير المتزامن.
+  * **أحجام البيانات كبيرة جدًا أو تضم ملايين الملفات:** بعد حدوث عطل، تستغرق إعادة المزامنة نحو 3 ساعات لكل TB على شبكة 1 Gb/s، ونحو ساعة واحدة لكل TB على شبكة 10 Gb/s. وتستغرق أيضًا وقتًا أطول إذا تجاوز عدد الملفات نحو 1,000,000 ملف.
+  * **تحتاج إلى أكثر من 32 وحدة مستقلة:** تشغّل مجموعة SafeKit الواحدة 32 وحدة mirror على الأكثر.
+
+اطلع على جميع القيود في [دليل التثبيت السريع لـ Podman](/ar/quick-install/safekit-quick-installation-guide-with-podman/#safekit-ha-limitations).
 
 ## الأسئلة الشائعة: كيف يطبّق SafeKit التوافر العالي لـ Podman؟ {#how-safekit-implements-podman-ha}
 
@@ -140,7 +187,21 @@ Kubernetes علامة تجارية مسجلة لـ The Linux Foundation. Docker 
 
 نعم. انشر وحدة **mirror.safe** لكل حاوية باسم مختلف. تنسخ كل وحدة حاويتها وتعيد تشغيلها بشكل مستقل، مع عنوان IP افتراضي خاص بها. تعمل بعض الحاويات على الخادم 1 وبعضها الآخر على الخادم 2، لذا يكون الخادمان نشطين. باستخدام وحدة تحكم SafeKit، يمكنك نقل كل حاوية من خادم إلى آخر لموازنة الحمل.
 
+### هل يعمل SafeKit مع Podman دون صلاحيات root (rootless)؟ {#podman-rootless}
 
-{{%  insert-safekit-hub-ar  %}}
+نعم. انسخ الأحجام المخزنة في المجلد الرئيسي (home) للمستخدم، وابدأ الحاويات بصفة هذا المستخدم في البرنامج النصي `start_prim`. يجب أن يكون المستخدم وتكوينه موجودين على الخادمين كليهما.
+
+### هل يمكنني استخدام Quadlet وsystemd لإدارة الحاويات؟ {#podman-quadlet-systemd}
+
+نعم. عرّف الحاويات باستخدام ملفات Quadlet على الخادمين، دون تفعيلها عند الإقلاع. ثم ضع الأمرين `systemctl start` و`systemctl stop` للخدمات المُولَّدة في `start_prim` و`stop_prim`.
+
+## صفحات ذات صلة {#related-pages}
+
+  * [دليل التثبيت السريع: Podman (mirror.safe)](/ar/quick-install/safekit-quick-installation-guide-with-podman/)
+  * [التوافر العالي لـ Docker](/ar/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [التوافر العالي لـ Kubernetes K3s بعقدتين](/ar/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [بنية مجموعة mirror: النسخ المتماثل في الوقت الفعلي وتجاوز الفشل](/ar/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [التوافر العالي لـ KVM](/ar/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [جميع حلول التوافر العالي من SafeKit](/ar/solutions/)
 
 {{%  insert-safekit-4-buttons-ar  %}}

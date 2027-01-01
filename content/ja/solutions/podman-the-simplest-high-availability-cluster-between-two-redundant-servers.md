@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/ja/solutions/podman-the-simplest-high-ava
 description: "SafeKit による Podman の高可用性：同期レプリケーション、フェイルオーバー、2 台のサーバーでのアクティブ/アクティブを備えた、Kubernetes のシンプルな代替手段です。"
 category: "solutions"
 lang: "ja"
-topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携, Podman 向け SafeKit mirror クラスターはどのように動作しますか？, SafeKit 高可用性の制限事項, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Podman HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, Podman 高可用性のまとめ, FAQ：SafeKit は Podman の高可用性をどのように実装しますか？"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "SAN 不要の SafeKit mirror クラスターと Podman の連携, Podman 環境で SafeKit が保護するもの, Podman 向け mirror.safe モジュールの構成方法, Podman 向け SafeKit mirror クラスターはどのように動作しますか？, 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad）, 比較：SAN 不要の SafeKit クラスターと従来の Podman HA, 比較：SafeKit とオープンソースの Linux HA（Pacemaker/Corosync/DRBD）, SafeKit が Podman に適さないケース, FAQ：SafeKit は Podman の高可用性をどのように実装しますか？, 関連ページ"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, what-safekit-protects-podman, podman-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-podman-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "SafeKit によるコンテナの高可用性：2 台のサーバー間でコンテナをリアルタイムに複製し、自動フェイルオーバー"
@@ -66,10 +66,53 @@ SafeKit は、リアルタイムの同期レプリケーションと**自動的�
 
 <a class="btn-quick-install" href="/ja/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Podman 向け HA クイックインストールガイド ></a>
 
-{{%  insert-safekit-mirror-ja app="Podman"  %}}
+## Podman 環境で SafeKit が保護するもの {#what-safekit-protects-podman}
 
-{{%  insert-safekit-usage-ja  %}}
- 
+Podman は両方のサーバーにインストールします。Podman にはデーモンがありません。各コンテナは通常のプロセスとして動作するため、フェイルオーバーするエンジンサービスはありません。SafeKit がレプリケートするのは、コンテナの**永続データ**だけです。
+
+  * **Podman ボリューム**（root が実行するコンテナの場合は `/var/lib/containers/storage/volumes/<volume>/_data`）
+  * コンテナにマウントされた**ホストのフォルダー**（バインドマウント）
+  * オプションで、レプリケーション対象フォルダーに置いた場合は、**Quadlet ファイル**、Compose ファイル、構成ファイル
+
+コンテナストレージ全体（`/var/lib/containers/storage`）はレプリケートしないでください。ここには、各サーバーのイメージと状態が格納されています。
+
+コンテナの**イメージ**はレプリケートされません。両方のサーバーで、同じタグのイメージを pull してください（同じレジストリからの pull も可能です）。コンテナは、起動せずに両方のサーバーで作成します。たとえば、`podman create` を使用します。
+
+クライアントは**仮想 IP アドレス**を介してアプリケーションに接続します。フェイルオーバー後は、もう一方のサーバー上の同じアドレスに再接続します。
+
+## Podman 向け mirror.safe モジュールの構成方法 {#podman-mirror-safe-configuration}
+
+Podman では、SafeKit に付属する汎用の **mirror.safe** モジュールを使用します。SafeKit Web コンソールで、いくつかの値を設定します。
+
+| 設定 | Podman での値 |
+|---|---|
+| 仮想 IP アドレス | クライアントが使用するアドレスです。コンテナが仮想 IP アドレスで応答するように、コンテナのポートをホストのすべてのアドレスで公開します（デフォルトの `-p 8080:80`）。 |
+| レプリケーション対象フォルダー | Podman ボリュームの `_data` フォルダー（パスは `podman volume inspect <volume>` で確認できます）と、バインドマウントされたホストのフォルダーです。 |
+| `start_prim` スクリプト | コンテナを起動します。たとえば、`podman start <container>`、`podman pod start <pod>`、または Quadlet で定義したコンテナの場合は `systemctl start <container>.service` です。 |
+| `stop_prim` スクリプト | コンテナを停止します。たとえば、`podman stop <container>`、`podman pod stop <pod>`、または `systemctl stop <container>.service` です。 |
+| ブート時の起動 | コンテナをブート時に起動してはいけません。コンテナは SafeKit がプライマリサーバーでのみ起動します。Quadlet を使用する場合は、コンテナをブートターゲットに追加しないでください。 |
+| SELinux | SELinux がバインドマウントされたフォルダーへのアクセスをブロックする場合は、`--security-opt label=disable` を指定してコンテナを起動するか、両方のサーバーで `:Z` オプションを使用してフォルダーのラベルを付け直します。 |
+
+SafeKit は、プライマリサーバーで `start_prim` を実行し、フェイルオーバーまたはスイッチオーバーの前に `stop_prim` を実行します。これらのスクリプトには任意のコマンドを記述できます。たとえば、複数のコンテナやポッドを決まった順序で起動できます。
+
+**ルートレスコンテナ：** ユーザーのボリュームは `~/.local/share/containers/storage/volumes/` にあります。これらのフォルダーをレプリケートし、`start_prim` でそのユーザーとしてコンテナを起動します。たとえば、`runuser -l <user> -c "podman start <container>"` を使用します。
+
+### コンテナ内で動作するアプリケーションの保護 {#podman-application-checkers}
+
+  * **アプリケーションごとに 1 つのモジュール：** 1 つのアプリケーションのコンテナまたはポッド（たとえば Web サーバーとそのデータベース）を、そのボリュームとともに同じモジュールに配置します。SafeKit はそれらを一緒に起動、停止、フェイルオーバーします。
+  * **アプリケーションチェッカー：** 仮想 IP アドレスとアプリケーションのポートに TCP チェッカーを追加するか、カスタムチェッカーを追加します。カスタムチェッカーは、HTTP リクエストや SQL クエリなどでアプリケーションをテストするスクリプト、または `podman ps` でコンテナが動作していることを確認するスクリプトです。チェッカーが障害を検出すると、SafeKit は同じサーバーでコンテナを再起動するか、もう一方のサーバーにフェイルオーバーします。
+
+## Podman 向け SafeKit mirror クラスターはどのように動作しますか？ {#safekit-mirror-cluster}
+
+  1. **通常運用：** コンテナはプライマリサーバーで動作します。SafeKit は、ボリュームとフォルダーへのすべての書き込みを、リアルタイムかつ同期でセカンダリサーバーにレプリケートします（RPO = 0）。
+  2. **障害：** プライマリサーバーが停止すると、セカンダリサーバーがそれを検出します（デフォルトで 30 秒）。チェッカーがアプリケーションの障害を検出した場合、SafeKit はまず同じサーバーでコンテナを再起動します。
+  3. **フェイルオーバー：** セカンダリサーバーが仮想 IP アドレスを引き継ぎ、`start_prim` を実行します。コンテナは最新のボリュームから起動します。
+  4. **リカバリ：** コンテナ内のアプリケーションは、電源障害の後と同じように起動します。すべての書き込みは同期レプリケーションされているため、コミット済みのデータが失われることはありません。
+  5. **フェイルバック：** 最初のサーバーが復旧すると、SafeKit は変更されたデータだけをバックグラウンドで再同期します。その間もコンテナは動作し続けます。
+
+フェイルオーバー時間は、検出時間にコンテナの起動時間を加えたものです。
+
+レプリケーション、ハートビート、スプリットブレイン対策の詳細については、[mirror クラスターのアーキテクチャ](/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/)を参照してください。
 
 ## 比較：SafeKit とコンテナオーケストレーター（Kubernetes/Docker Swarm/Nomad） {#safekit-vs-container-orchestrators}
 
@@ -103,12 +146,16 @@ Kubernetes は The Linux Foundation の登録商標です。Docker および Doc
 フェンシング（STONITH） | データ破損を防ぐために必須：STONITH（Shoot The Other Node In The Head）は、フェンスデバイスを使用して障害が発生したサーバーの電源を切るか再起動します。たとえば、サーバーの管理ボード（IPMI/iDRAC/iLO）、SBD 付きのウォッチドッグ、クラウド API などです。 | ソフトウェアベース：[追加ハードウェアなしでスプリットブレインを解決します。](</ja/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 フェイルバック | 手動で技術的：再同期中にデータの不一致やスプリットブレインが発生するリスクがあります。 | 自動かつ透過的：バックグラウンドでの再同期と安全なフェイルバック。  
 保守 | 各コンポーネントの更新とトラブルシューティングには専門スキルが必要です。 | システム管理者が Web コンソールで簡単に保守できます。  
-  
-## Podman 高可用性のまとめ {#podman-ha-summary-quick-installation-guide}
 
-**SafeKit** は、シンプルな **Podman 向け 2 ノード HA クラスター**を提供します。重要なワークロードのための軽量な **Kubernetes の代替**です。複雑な **Corosync、Pacemaker、DRBD** のスタックを置き換え、高価な **SAN/NAS** 共有ストレージを必要としません。
+## SafeKit が Podman に適さないケース {#safekit-ha-limitations}
 
-**リアルタイムの同期レプリケーション**と**仮想 IP（VIP）の自動フェイルオーバー**により、SafeKit は<strong>データ損失ゼロ（RPO=0）</strong>と透過的なアプリケーション復旧を実現します。少ない設定と管理で **SAN 不要の高可用性**を必要とする組織に最適なソリューションです。
+  * **自動スケジューリング、自動スケーリング、または 3 台以上のノードが必要な場合：** Kubernetes などのオーケストレーターを使用してください。SafeKit では、コンテナグループごとに実行するサーバーをユーザーが選択します。
+  * **コンテナがステートレスな場合：** データを保持しないコンテナであれば、ロードバランサーの背後に複数のインスタンスを置くだけで十分な場合があります。SafeKit は、ステートレスなアプリケーション向けに、負荷分散を備えた [farm クラスター](/ja/architectures/network-load-balancing-cluster/)も提供しています。
+  * **2 つのサイトが遠く離れている場合：** 同期レプリケーションには低いレイテンシーが必要です。一般的にはラウンドトリップ時間が 5 ms 未満です。レイテンシーが高い場合は、非同期レプリケーションを使用してください。
+  * **データボリュームが非常に大きい場合、または数百万のファイルを含む場合：** 障害後の再同期には、1 Gb/s ネットワークで 1 TB あたり約 3 時間、10 Gb/s で 1 TB あたり約 1 時間かかります。ファイル数が約 1,000,000 を超える場合も、再同期に時間がかかります。
+  * **32 個を超える独立したモジュールが必要な場合：** 1 つの SafeKit クラスターで実行できる mirror モジュールは最大 32 個です。
+
+すべての制限事項については、[Podman クイックインストールガイド](/ja/quick-install/safekit-quick-installation-guide-with-podman/#safekit-ha-limitations)を参照してください。
 
 ## FAQ：SafeKit は Podman の高可用性をどのように実装しますか？ {#how-safekit-implements-podman-ha}
 
@@ -140,7 +187,21 @@ DRBD など、SAN 不要のソリューションの多くは**ブロックレベ
 
 はい。コンテナごとに異なる名前で **mirror.safe** モジュールを 1 つずつデプロイします。各モジュールは、独自の仮想 IP アドレスを使用して、そのコンテナを独立してレプリケートおよび再起動します。一部のコンテナはサーバー 1 で、その他はサーバー 2 で実行されるため、両方のサーバーがアクティブになります。SafeKit コンソールでは、負荷を分散するために各コンテナを一方のサーバーからもう一方のサーバーへ移動できます。
 
+### SafeKit はルートレス Podman で動作しますか？ {#podman-rootless}
 
-{{%  insert-safekit-hub-ja  %}}
+はい。ユーザーのホームフォルダーに格納されたボリュームをレプリケートし、`start_prim` スクリプトでそのユーザーとしてコンテナを起動します。ユーザーとその構成は、両方のサーバーに存在する必要があります。
+
+### Quadlet と systemd を使用してコンテナを管理できますか？ {#podman-quadlet-systemd}
+
+はい。両方のサーバーで Quadlet ファイルを使用してコンテナを定義し、ブート時には有効にしないでください。次に、生成されたサービスの `systemctl start` と `systemctl stop` を、`start_prim` と `stop_prim` に記述します。
+
+## 関連ページ {#related-pages}
+
+  * [クイックインストールガイド：Podman (mirror.safe)](/ja/quick-install/safekit-quick-installation-guide-with-podman/)
+  * [Docker の高可用性](/ja/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [2 ノードでの Kubernetes K3s の高可用性](/ja/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [mirror クラスターのアーキテクチャ：リアルタイムレプリケーションとフェイルオーバー](/ja/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM の高可用性](/ja/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [SafeKit のすべての高可用性ソリューション](/ja/solutions/)
 
 {{%  insert-safekit-4-buttons-ja  %}}

@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/es/solutions/podman-the-simplest-high-ava
 description: "Alta disponibilidad de Podman con SafeKit: una alternativa sencilla a Kubernetes, con replicación síncrona, failover y activo-activo en 2 servidores."
 category: "solutions"
 lang: "es"
-topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, ¿Cómo funciona el clúster mirror de SafeKit para Podman?, Limitaciones de la alta disponibilidad de SafeKit, Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad), Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Resumen de la alta disponibilidad de Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "Cómo funciona el clúster mirror de SafeKit sin SAN con Podman, Qué protege SafeKit en una implementación de Podman, Cómo configurar el módulo mirror.safe para Podman, ¿Cómo funciona el clúster mirror de SafeKit para Podman?, Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad), Comparación: clúster SafeKit sin SAN frente a la HA tradicional de Podman, Comparación: SafeKit frente a la HA de Linux de código abierto (Pacemaker/Corosync/DRBD), Cuándo SafeKit no es la opción adecuada para Podman, Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman?, Páginas relacionadas"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, what-safekit-protects-podman, podman-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-podman-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Alta disponibilidad de contenedores con SafeKit: contenedores replicados en tiempo real entre dos servidores con conmutación automática"
@@ -66,10 +66,53 @@ SafeKit utiliza replicación síncrona en tiempo real y una **dirección IP virt
 
 <a class="btn-quick-install" href="/es/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Guía de instalación rápida de HA para Podman ></a>
 
-{{%  insert-safekit-mirror-es app="Podman"  %}}
+## Qué protege SafeKit en una implementación de Podman {#what-safekit-protects-podman}
 
-{{%  insert-safekit-usage-es  %}}
- 
+Podman está instalado en ambos servidores. Podman no tiene demonio: cada contenedor se ejecuta como un proceso normal, por lo que no hay ningún servicio de motor que conmutar. SafeKit solo replica los **datos persistentes** de sus contenedores:
+
+  * los **volúmenes Podman**, en `/var/lib/containers/storage/volumes/<volume>/_data` para los contenedores ejecutados por root,
+  * las **carpetas del host** montadas en los contenedores (bind mounts),
+  * opcionalmente, sus **archivos Quadlet**, su archivo Compose o sus archivos de configuración, si los guarda en una carpeta replicada.
+
+No replique todo el almacenamiento de contenedores (`/var/lib/containers/storage`): contiene las imágenes y el estado de cada servidor.
+
+Las **imágenes** de los contenedores no se replican. Descárguelas (pull) en ambos servidores, desde el mismo registro y con las mismas etiquetas (tags). Cree los contenedores en ambos servidores sin iniciarlos, por ejemplo con `podman create`.
+
+Los clientes se conectan a la aplicación a través de una **dirección IP virtual**. Tras una conmutación por error, se vuelven a conectar a la misma dirección en el otro servidor.
+
+## Cómo configurar el módulo mirror.safe para Podman {#podman-mirror-safe-configuration}
+
+Podman utiliza el módulo genérico **mirror.safe**, incluido con SafeKit. Usted define algunos valores en la consola web de SafeKit:
+
+| Parámetro | Valor para Podman |
+|---|---|
+| Dirección IP virtual | La dirección que utilizan los clientes. Publique los puertos de los contenedores en todas las direcciones del host (el comportamiento por defecto de `-p 8080:80`), para que el contenedor responda en la dirección IP virtual. |
+| Carpetas replicadas | Las carpetas `_data` de los volúmenes Podman (`podman volume inspect <volume>` da la ruta) y las carpetas del host montadas con bind mount. |
+| Script `start_prim` | Inicia los contenedores, por ejemplo `podman start <container>`, `podman pod start <pod>` o `systemctl start <container>.service` para un contenedor definido con Quadlet. |
+| Script `stop_prim` | Los detiene, por ejemplo `podman stop <container>`, `podman pod stop <pod>` o `systemctl stop <container>.service`. |
+| Inicio en el arranque | Los contenedores no deben iniciarse en el arranque: es SafeKit quien los inicia, solo en el servidor primario. Con Quadlet, no añada el contenedor a un target de arranque. |
+| SELinux | Si SELinux bloquea el acceso a una carpeta montada con bind mount, inicie el contenedor con `--security-opt label=disable` o vuelva a etiquetar la carpeta con la opción `:Z` en ambos servidores. |
+
+SafeKit ejecuta `start_prim` en el servidor primario y `stop_prim` antes de una conmutación automática o manual. Puede poner cualquier comando en estos scripts, por ejemplo para iniciar varios contenedores o pods en un orden determinado.
+
+**Contenedores rootless:** los volúmenes de un usuario están en `~/.local/share/containers/storage/volumes/`. Replique estas carpetas e inicie los contenedores como ese usuario en `start_prim`, por ejemplo con `runuser -l <user> -c "podman start <container>"`.
+
+### Proteger la aplicación que se ejecuta en los contenedores {#podman-application-checkers}
+
+  * **Un módulo por aplicación:** coloque los contenedores o el pod de una misma aplicación (por ejemplo, un servidor web y su base de datos) en el mismo módulo, con sus volúmenes. SafeKit los inicia, los detiene y los conmuta juntos.
+  * **Checkers de la aplicación:** añada un checker TCP en la dirección IP virtual y el puerto de la aplicación, o un checker personalizado: un script que pruebe la aplicación, por ejemplo con una petición HTTP o una consulta SQL, o que compruebe con `podman ps` que el contenedor está en ejecución. Cuando un checker detecta un fallo, SafeKit reinicia los contenedores en el mismo servidor o los conmuta al otro servidor.
+
+## ¿Cómo funciona el clúster mirror de SafeKit para Podman? {#safekit-mirror-cluster}
+
+  1. **Funcionamiento normal:** los contenedores se ejecutan en el servidor primario. SafeKit replica en tiempo real y de forma síncrona cada escritura en sus volúmenes y carpetas hacia el servidor secundario (RPO = 0).
+  2. **Fallo:** si el servidor primario se detiene, el servidor secundario lo detecta (30 segundos por defecto). Si un checker detecta un fallo de la aplicación, SafeKit primero reinicia los contenedores en el mismo servidor.
+  3. **Conmutación por error:** el servidor secundario toma la dirección IP virtual y ejecuta `start_prim`. Los contenedores se inician a partir de sus volúmenes actualizados.
+  4. **Recuperación:** las aplicaciones de los contenedores se inician como tras un corte de corriente. Como cada escritura se replicó de forma síncrona, no se pierde ningún dato confirmado.
+  5. **Failback:** cuando el primer servidor vuelve, SafeKit resincroniza en segundo plano solo los datos modificados. Los contenedores siguen funcionando durante este tiempo.
+
+El tiempo de conmutación por error es el tiempo de detección más el tiempo de inicio de los contenedores.
+
+Para más información sobre la replicación, los heartbeats y la protección contra el split brain, consulte la [arquitectura del clúster mirror](/es/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
 ## Comparación: SafeKit y los orquestadores de contenedores (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
@@ -103,12 +146,16 @@ Configuración | Compleja: se necesita experiencia en línea de comandos para pr
 Fencing (STONITH) | Obligatorio para evitar la corrupción de datos: STONITH (Shoot The Other Node In The Head) apaga o reinicia el servidor averiado mediante un dispositivo de fencing, como la tarjeta de gestión del servidor (IPMI/iDRAC/iLO), un watchdog con SBD o una API de la nube. | Por software: [resolución del split brain sin hardware adicional.](</es/best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manual y técnico: riesgo de divergencia de datos o de split brain durante la resincronización. | Automático y transparente: resincronización en segundo plano y failback seguro.  
 Mantenimiento | Se necesitan conocimientos especializados para actualizar y diagnosticar cada componente. | Fácil de mantener por los administradores de sistemas con la consola web.  
-  
-## Resumen de la alta disponibilidad de Podman {#podman-ha-summary-quick-installation-guide}
 
-**SafeKit** ofrece un **clúster HA sencillo de 2 nodos para Podman**. Es una **alternativa ligera a Kubernetes** para cargas de trabajo críticas. Sustituye la compleja pila **Corosync, Pacemaker y DRBD** y no requiere un costoso almacenamiento compartido **SAN/NAS**.
+## Cuándo SafeKit no es la opción adecuada para Podman {#safekit-ha-limitations}
 
-Con la **replicación síncrona en tiempo real** y la **conmutación automática de la IP virtual (VIP)**, SafeKit garantiza **ninguna pérdida de datos (RPO=0)** y una recuperación transparente de la aplicación. Es la solución adecuada para las organizaciones que necesitan **alta disponibilidad sin SAN** con poca configuración y administración.
+  * **Necesita planificación automática, escalado o más de dos nodos:** utilice un orquestador como Kubernetes. Con SafeKit, usted elige qué servidor ejecuta cada grupo de contenedores.
+  * **Los contenedores no tienen estado:** si no guardan ningún dato, pueden bastar varias instancias detrás de un balanceador de carga. SafeKit también ofrece [clústeres farm](/es/architectures/network-load-balancing-cluster/) con balanceo de carga para aplicaciones sin estado.
+  * **Los dos sitios están muy alejados:** la replicación síncrona requiere una latencia baja, normalmente un tiempo de ida y vuelta inferior a 5 ms. Con una latencia alta, utilice una replicación asíncrona.
+  * **Los volúmenes de datos son muy grandes o contienen millones de archivos:** tras un fallo, la resincronización tarda unas 3 horas por TB en una red de 1 Gb/s y alrededor de 1 hora por TB a 10 Gb/s. También tarda más a partir de aproximadamente 1.000.000 de archivos.
+  * **Necesita más de 32 módulos independientes:** un clúster SafeKit ejecuta como máximo 32 módulos mirror.
+
+Consulte todas las limitaciones en la [guía de instalación rápida de Podman](/es/quick-install/safekit-quick-installation-guide-with-podman/#safekit-ha-limitations).
 
 ## Preguntas frecuentes: ¿cómo implementa SafeKit la alta disponibilidad para Podman? {#how-safekit-implements-podman-ha}
 
@@ -140,7 +187,21 @@ Sí. **SafeKit** es un software de alta disponibilidad genérico para **Windows 
 
 Sí. Despliegue un módulo **mirror.safe** por cada contenedor, con un nombre diferente. Cada módulo replica y reinicia su contenedor de forma independiente, con su propia dirección IP virtual. Algunos contenedores se ejecutan en el servidor 1 y otros en el servidor 2, por lo que ambos servidores están activos. Con la consola de SafeKit, puede mover cada contenedor de un servidor a otro para equilibrar la carga.
 
+### ¿Funciona SafeKit con Podman rootless? {#podman-rootless}
 
-{{%  insert-safekit-hub-es  %}}
+Sí. Replique los volúmenes almacenados en la carpeta personal del usuario e inicie los contenedores como ese usuario en el script `start_prim`. El usuario y su configuración deben existir en ambos servidores.
+
+### ¿Puedo usar Quadlet y systemd para gestionar los contenedores? {#podman-quadlet-systemd}
+
+Sí. Defina los contenedores con archivos Quadlet en ambos servidores, sin habilitarlos en el arranque. Después, ponga `systemctl start` y `systemctl stop` de los servicios generados en `start_prim` y `stop_prim`.
+
+## Páginas relacionadas {#related-pages}
+
+  * [Guía de instalación rápida: Podman (mirror.safe)](/es/quick-install/safekit-quick-installation-guide-with-podman/)
+  * [Alta disponibilidad de Docker](/es/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Alta disponibilidad de Kubernetes K3s con dos nodos](/es/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [Arquitectura del clúster mirror: replicación en tiempo real y conmutación por error](/es/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [Alta disponibilidad de KVM](/es/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [Todas las soluciones de alta disponibilidad de SafeKit](/es/solutions/)
 
 {{%  insert-safekit-4-buttons-es  %}}
