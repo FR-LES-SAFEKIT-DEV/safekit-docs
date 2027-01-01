@@ -7,8 +7,8 @@ aliases:
 description: "Podman high availability with SafeKit: a simple Kubernetes alternative, with synchronous replication and active-active on 2 servers."
 category: "solutions"
 lang: "en"
-topics: "How the SANless SafeKit Mirror Cluster Works with Podman, How does the SafeKit mirror cluster work for Podman?, SafeKit High Availability Limitations, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), Podman High Availability Summary, FAQ: How does SafeKit implement high availability for Podman?"
-hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, safekit-mirror-cluster, safekit-ha-limitations, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, podman-ha-summary-quick-installation-guide, how-safekit-implements-podman-ha"
+topics: "How the SANless SafeKit Mirror Cluster Works with Podman, What SafeKit protects in a Podman deployment, How to configure the mirror.safe module for Podman, How does the SafeKit mirror cluster work for Podman?, Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad), Comparison: SafeKit SANless Cluster vs. Traditional Podman HA, Comparison: SafeKit vs. Open-Source Linux HA (Pacemaker/Corosync/DRBD), When SafeKit is not the right choice for Podman, FAQ: How does SafeKit implement high availability for Podman?, Related pages"
+hashpart: "how-the-sanless-safekit-mirror-cluster-works-with-podman, what-safekit-protects-podman, podman-mirror-safe-configuration, safekit-mirror-cluster, safekit-vs-container-orchestrators, safekit-podman-comparison, safekit-vs-linux-ha-stack, safekit-ha-limitations, how-safekit-implements-podman-ha, related-pages"
 image: "/images/en/safekit-high-availability-solutions-containers.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-containers.webp"
 image_alt: "Container high availability with SafeKit: containers replicated in real time between two servers with automatic failover"
@@ -64,14 +64,55 @@ SafeKit uses real-time synchronous replication and an **automatically switched v
   * ✅ **Synchronous replication:** no data loss (RPO=0) between the two nodes.
   * ✅ **Automatic failover and failback:** the application restarts quickly on the other node, with no manual scripts.
 
-
-
 <a class="btn-quick-install" href="/quick-install/safekit-quick-installation-guide-with-podman/">⚡ Quick HA installation guide for Podman ></a>
 
-{{%  insert-safekit-mirror-en app="Podman"  %}}
+## What SafeKit protects in a Podman deployment {#what-safekit-protects-podman}
 
-{{%  insert-safekit-usage-en  %}}
- 
+Podman is installed on both servers. Podman has no daemon: each container runs as a normal process, so there is no engine service to fail over. SafeKit replicates only the **persistent data** of your containers:
+
+  * the **Podman volumes**, in `/var/lib/containers/storage/volumes/<volume>/_data` for containers run by root,
+  * the **host folders** mounted in the containers (bind mounts),
+  * optionally, your **Quadlet files**, Compose file or configuration files, if you keep them in a replicated folder.
+
+Do not replicate the whole container storage (`/var/lib/containers/storage`): it holds the images and the state of each server.
+
+The container **images** are not replicated. Pull them on both servers, or from the same registry, with the same tags. Create the containers on both servers without starting them, for example with `podman create`.
+
+Clients connect to the application through a **virtual IP address**. After a failover, they reconnect to the same address on the other server.
+
+## How to configure the mirror.safe module for Podman {#podman-mirror-safe-configuration}
+
+Podman uses the generic **mirror.safe** module, delivered with SafeKit. You set a few values in the SafeKit web console:
+
+| Setting | Value for Podman |
+|---|---|
+| Virtual IP address | The address that clients use. Publish the ports of the containers on all the addresses of the host (the default `-p 8080:80`), so that the container answers on the virtual IP address. |
+| Replicated folders | The `_data` folders of the Podman volumes (`podman volume inspect <volume>` gives the path) and the bind-mounted host folders. |
+| `start_prim` script | Starts the containers, for example `podman start <container>`, `podman pod start <pod>`, or `systemctl start <container>.service` for a container defined with Quadlet. |
+| `stop_prim` script | Stops them, for example `podman stop <container>`, `podman pod stop <pod>` or `systemctl stop <container>.service`. |
+| Start at boot | The containers must not start at boot: SafeKit starts them on the primary server only. With Quadlet, do not add the container to a boot target. |
+| SELinux | If SELinux blocks the access to a bind-mounted folder, start the container with `--security-opt label=disable`, or relabel the folder with the `:Z` option on both servers. |
+
+SafeKit runs `start_prim` on the primary server and `stop_prim` before a failover or a switchover. You can put any command in these scripts, for example to start several containers or pods in a given order.
+
+**Rootless containers:** the volumes of a user are in `~/.local/share/containers/storage/volumes/`. Replicate these folders, and start the containers as this user in `start_prim`, for example with `runuser -l <user> -c "podman start <container>"`.
+
+### Protecting the application that runs in the containers {#podman-application-checkers}
+
+  * **One module per application:** put the containers or the pod of one application (for example a web server and its database) in the same module, with their volumes. SafeKit starts them, stops them and fails them over together.
+  * **Application checkers:** add a TCP checker on the virtual IP address and the port of the application, or a custom checker: a script that tests the application, for example with an HTTP request or a SQL query, or that checks with `podman ps` that the container is running. When a checker detects a failure, SafeKit restarts the containers on the same server or fails them over to the other server.
+
+## How does the SafeKit mirror cluster work for Podman? {#safekit-mirror-cluster}
+
+  1. **Normal operation:** the containers run on the primary server. SafeKit replicates every write to their volumes and folders to the secondary server in real time, synchronously (RPO = 0).
+  2. **Failure:** if the primary server stops, the secondary server detects it (30 seconds by default). If a checker detects an application failure, SafeKit first restarts the containers on the same server.
+  3. **Failover:** the secondary server takes the virtual IP address and runs `start_prim`. The containers start from their up-to-date volumes.
+  4. **Recovery:** the applications in the containers start as after a power failure. As every write was replicated synchronously, no committed data is lost.
+  5. **Failback:** when the first server is back, SafeKit resynchronizes only the modified data in the background. The containers keep running during this time.
+
+The failover time is the detection time plus the start time of the containers.
+
+For details on replication, heartbeats and split-brain protection, see the [mirror cluster architecture](/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
 ## Comparison: SafeKit vs. Container Orchestrators (Kubernetes/Docker Swarm/Nomad) {#safekit-vs-container-orchestrators}
 
@@ -104,13 +145,17 @@ Replication level | Block-level (DRBD): replicates the whole partition or disk v
 Configuration | Complex: command-line expertise is required to program ordering constraints (virtual IP, mounts), recovery scripts and quorum/fencing rules. | Simple: web console and ready-to-use application modules.  
 Fencing (STONITH) | Required to prevent data corruption: STONITH (Shoot The Other Node In The Head) powers off or reboots the failed server through a fence device, such as the server management board (IPMI/iDRAC/iLO), a watchdog with SBD or a cloud API. | Software-based: [split-brain resolution without extra hardware.](</best-practises/heartbeat-failover-quorum-windows-linux-cluster/>)  
 Failback | Manual and technical: risk of data divergence or split-brain during resynchronization. | Automatic and transparent: background resynchronization and safe failback.  
-Maintenance | Specialized skills are required to update and troubleshoot each component. | Easy to maintain by system administrators with the web console.  
-  
-## Podman High Availability Summary {#podman-ha-summary-quick-installation-guide}
+Maintenance | Specialized skills are required to update and troubleshoot each component. | Easy to maintain by system administrators with the web console.
 
-**SafeKit** provides a simple **2-node HA cluster for Podman**. It is a lightweight **Kubernetes alternative** for critical workloads. It replaces the complex **Corosync, Pacemaker and DRBD** stack and requires no expensive **SAN/NAS** shared storage.
+## When SafeKit is not the right choice for Podman {#safekit-ha-limitations}
 
-With **real-time synchronous replication** and **automatic virtual IP (VIP) failover**, SafeKit ensures **no data loss (RPO=0)** and transparent application recovery. It is the right solution for organizations that need **SANless high availability** with little configuration and administration.
+  * **You need automatic scheduling, scaling or more than two nodes:** use an orchestrator such as Kubernetes. With SafeKit, you choose which server runs each group of containers.
+  * **The containers are stateless:** if they keep no data, several instances behind a load balancer can be enough. SafeKit also provides [farm clusters](/architectures/network-load-balancing-cluster/) with load balancing for stateless applications.
+  * **The two sites are far apart:** synchronous replication needs a low latency, typically a round-trip time below 5 ms. For high latency, use an asynchronous replication.
+  * **The data volumes are very large or hold millions of files:** after a failure, resynchronization takes about 3 hours per TB on a 1 Gb/s network and about 1 hour per TB on 10 Gb/s. It also takes longer with more than about 1,000,000 files.
+  * **You need more than 32 independent modules:** a SafeKit cluster runs at most 32 mirror modules.
+
+See all the limits in the [Podman quick installation guide](/quick-install/safekit-quick-installation-guide-with-podman/#safekit-ha-limitations).
 
 ## FAQ: How does SafeKit implement high availability for Podman? {#how-safekit-implements-podman-ha}
 
@@ -142,7 +187,21 @@ Yes. **SafeKit** is generic high availability software for **Windows and Linux**
 
 Yes. Deploy one **mirror.safe** module for each container, under a different name. Each module replicates and restarts its container independently, with its own virtual IP address. Some containers run on server 1 and others on server 2, so both servers are active. With the SafeKit console, you can move each container from one server to the other to balance the load.
 
+### Does SafeKit work with rootless Podman? {#podman-rootless}
 
-{{%  insert-safekit-hub-en  %}}
+Yes. Replicate the volumes stored in the home folder of the user, and start the containers as this user in the `start_prim` script. The user and its configuration must exist on both servers.
+
+### Can I use Quadlet and systemd to manage the containers? {#podman-quadlet-systemd}
+
+Yes. Define the containers with Quadlet files on both servers, without enabling them at boot. Then put `systemctl start` and `systemctl stop` of the generated services in `start_prim` and `stop_prim`.
+
+## Related pages {#related-pages}
+
+  * [Quick installation guide: Podman (mirror.safe)](/quick-install/safekit-quick-installation-guide-with-podman/)
+  * [Docker high availability](/solutions/docker-container-high-availability-cluster-synchronous-replication-failover/)
+  * [Kubernetes K3s high availability with two nodes](/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
+  * [Mirror cluster architecture: real-time replication and failover](/architectures/file-replication-byte-level-with-failover-mirror-cluster/)
+  * [KVM high availability](/solutions/linux-kvm-high-availability-replication-automatic-failover-load-balancing/)
+  * [All SafeKit high availability solutions](/solutions/)
 
 {{%  insert-safekit-4-buttons-en  %}}
