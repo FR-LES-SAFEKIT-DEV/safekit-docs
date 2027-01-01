@@ -115,23 +115,23 @@ Also: a recognized solution on the physical security market
 ### Database clusters
 
 - [Firebird high availability with zero data loss](https://safekit.eviden.com/solutions/firebird-high-availability-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for Firebird?, How does SafeKit implement a high availability cluster for Firebird without a SAN?, Native high availability for Firebird vs. SafeKit
-  Compared with: Firebird
+  Topics: What SafeKit protects in a Firebird deployment, How the firebird.safe module works, What happens during a Firebird failover, Native high availability for Firebird vs. SafeKit, When SafeKit is not the right choice for Firebird, Firebird high availability FAQ
+  Compared with: Firebird replication
 - [MariaDB high availability with zero data loss](https://safekit.eviden.com/solutions/mariadb-simplest-high-availability-cluster-synchronous-replication-failover-redundant-servers/)
-  Topics: How does the SafeKit mirror cluster work for MariaDB?, How does SafeKit implement a high availability cluster for MariaDB without a SAN?, Native high availability for MariaDB vs. SafeKit
-  Compared with: MariaDB Galera Cluster, MariaDB MaxScale
+  Topics: What SafeKit protects in a MariaDB deployment, How the mysql.safe module works for MariaDB, What happens during a MariaDB failover, Native high availability for MariaDB vs. SafeKit, When SafeKit is not the right choice for MariaDB, MariaDB high availability FAQ
+  Compared with: MariaDB Galera Cluster, MariaDB MaxScale, MariaDB replication
 - [MySQL high availability with zero data loss](https://safekit.eviden.com/solutions/mysql-high-availability-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for MySQL?, How does SafeKit implement a high availability cluster for MySQL without a SAN?, Native high availability for MySQL vs. SafeKit
-  Compared with: MySQL InnoDB Cluster
+  Topics: What SafeKit protects in a MySQL deployment, How the mysql.safe module works, What happens during a MySQL failover, Native high availability for MySQL vs. SafeKit, When SafeKit is not the right choice for MySQL, MySQL high availability FAQ
+  Compared with: MySQL InnoDB Cluster, MySQL replication
 - [Oracle high availability with zero data loss](https://safekit.eviden.com/solutions/oracle-high-availability-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for Oracle?, How does SafeKit implement a high availability cluster for Oracle without a SAN?, Native high availability for Oracle vs. SafeKit
-  Compared with: Oracle Data Guard, Oracle Real Application Clusters, Oracle Standard Edition High Availability
+  Topics: What SafeKit protects in an Oracle deployment, How the oracle.safe module works, What happens during an Oracle failover, Native high availability for Oracle vs. SafeKit, When SafeKit is not the right choice for Oracle, Oracle high availability FAQ
+  Compared with: Oracle Data Guard, Oracle Real Application Clusters, Oracle Standard Edition High Availability, Oracle Active Data Guard, Oracle Automatic Storage Management
 - [PostgreSQL high availability with zero data loss](https://safekit.eviden.com/solutions/postgresql-high-availability-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for PostgreSQL?, How does SafeKit implement a high availability cluster for PostgreSQL without a SAN?, Native high availability for PostgreSQL vs. SafeKit
-  Compared with: PostgreSQL, Patroni
+  Topics: What SafeKit protects in a PostgreSQL deployment, How the postgresql.safe module works, What happens during a PostgreSQL failover, Native high availability for PostgreSQL vs. SafeKit, When SafeKit is not the right choice for PostgreSQL, PostgreSQL high availability FAQ
+  Compared with: Patroni, PostgreSQL streaming replication, etcd
 - [SQL Server high availability with zero data loss](https://safekit.eviden.com/solutions/sql-server-high-availability-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for Microsoft SQL Server?, How does SafeKit implement a high availability cluster for Microsoft SQL Server without a SAN?, Native high availability for SQL Server vs. SafeKit
-  Compared with: SQL Server Always On availability groups, SQL Server Always On failover cluster instances
+  Topics: What SafeKit protects in a SQL Server deployment, How the sqlserver.safe module works, What happens during a SQL Server failover, Native high availability for SQL Server vs. SafeKit, When SafeKit is not the right choice for SQL Server, SQL Server high availability FAQ
+  Compared with: SQL Server Always On availability groups, SQL Server Always On failover cluster instances, SQL Server Basic availability groups, Windows Server Failover Clustering
 
 ### Web Server clusters
 
@@ -180,8 +180,8 @@ Also: comparison vs. open-source Linux HA (Pacemaker/Corosync/DRBD)
 ### Kubernetes cluster
 
 - [Kubernetes K3s high availability with just two nodes](https://safekit.eviden.com/solutions/kubernetes-k3s-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
-  Topics: Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn)
-  Compared with: K3s, MetalLB, Longhorn
+  Topics: Simple K3s high availability: why choose SafeKit instead of MetalLB and Longhorn?, How does the SafeKit mirror cluster work with Kubernetes K3s?, Comparison: SafeKit vs. the standard K3s stack (MetalLB and Longhorn), Video guide: configuring a SafeKit mirror HA cluster, FAQ: how does SafeKit implement a Kubernetes K3s high availability cluster?
+  Compared with: MetalLB, Longhorn
 
 ### Mirror clusters in Cloud (synchronous replication)
 

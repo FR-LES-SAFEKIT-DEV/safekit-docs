@@ -1,26 +1,36 @@
 """Synchronize Markdown H2 headings with the topics and hashpart front matter,
-and the H1 of English pages with the link titles of static/llms.txt.
+and the H1, H2 and schemaMentions of English pages with static/llms.txt.
 
 Usage (from the repository root):
-    python scripts/sync_headings_frontmatter.py                  # dry run (default)
-    python scripts/sync_headings_frontmatter.py --diff           # dry run, show old/new lines
-    python scripts/sync_headings_frontmatter.py --write          # apply
-    python scripts/sync_headings_frontmatter.py --write content/fr/solutions   # files or folders
-    python scripts/sync_headings_frontmatter.py --diff --llms-only    # llms.txt only, dry run
-    python scripts/sync_headings_frontmatter.py --write --no-llms     # front matter only
+    python scripts/sync_headings_frontmatter_llms.py                  # apply (default)
+    python scripts/sync_headings_frontmatter_llms.py --dry-run        # simulate, write nothing
+    python scripts/sync_headings_frontmatter_llms.py --dry-run --diff # simulate, show old/new lines
+    python scripts/sync_headings_frontmatter_llms.py content/fr/solutions   # files or folders only
+    python scripts/sync_headings_frontmatter_llms.py --llms-only      # llms.txt only
+    python scripts/sync_headings_frontmatter_llms.py --no-llms        # front matter only
 
 H2 headings from Markdown expanded by expand_all_shortcodes.py become
 topics (always separated by ", ", in every language) and matching hashpart
 anchor IDs immediately below topics. The expander's shortcode exclusions apply.
 Commas in H2 titles are replaced by spaces. No other field is read or written:
-title is never touched. Nothing is written unless --write is given.
+title is never touched. Files are written unless --dry-run is given.
 
-static/llms.txt: the text of each link "- [text](https://safekit.eviden.com/<page>/)"
-becomes the first H1 of the matching English page (matched by its canonical URL,
-else by its path under content/). Only the text between [ and ] changes: URLs,
-text after the link, "Topics:" and "Compared with:" lines are never modified.
-Links to PDFs, GitHub or pages without an English H1 are left unchanged. When
-files or folders are given, only the links of those English pages are updated.
+static/llms.txt, for each link "- [text](https://safekit.eviden.com/<page>/)" to an
+English page (matched by its canonical URL, else by its path under content/):
+  * the text between [ and ] becomes the first H1 of the page;
+  * only for solution pages (category "solutions") whose H2 are all written in the
+    page itself, with no H2 coming from shortcodes (e.g. the rebuilt database
+    pages): the "  Topics:" line below the link becomes those H2, without generic
+    headings (Related pages…, see LLMS_SKIPPED_TOPICS). A missing Topics line is
+    added. The Topics and Compared with lines of all other pages are curated by
+    hand and kept;
+  * an existing "  Compared with:" line becomes the names of schemaMentions, without
+    the names also listed in schemaApplications. If the page has no such name, the
+    line is kept. A missing Compared with line is never added (schemaMentions can
+    also list customers).
+URLs, text after the link and other lines are never modified. Links to PDFs,
+GitHub or pages without an English H1 are left unchanged. When files or folders
+are given, only the entries of those English pages are updated.
 """
 import argparse
 import html
@@ -43,6 +53,15 @@ LLMS = ROOT / "static" / "llms.txt"
 SITE = "https://safekit.eviden.com"
 LLMS_LINK = re.compile(r"^(- \[)(.*?)(\]\(" + re.escape(SITE) + r")(/[^)\s]*)(\).*)$")
 CANONICAL = re.compile(r"^canonical\s*:\s*[\"']?(.*?)[\"']?\s*$")
+# Generic H2 (shortcodes, page templates) never listed in llms.txt Topics
+LLMS_SKIPPED_ANCHORS = {"related-pages", "hub"}
+LLMS_SKIPPED_TOPICS = {
+    "explore safekit", "related pages", "table of contents", "table of content",
+    "watch the video", "overview", "what you will learn", "video chapters", "download the material",
+    "safekit high availability: key benefits", "safekit high availability limitations",
+    "comparison: safekit vs. other clustering solutions", "video guide: configuring a safekit mirror cluster",
+}
+SCHEMA_FIELD = re.compile(r"^(schemaMentions|schemaApplications|topics|hashpart|category)\s*:\s*(.*?)\s*$")
 TRANSLATIONS = ("ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pt-br", "pt-pt", "zh-hans")
 
 
@@ -252,7 +271,7 @@ def normalize_url_path(value):
 
 
 def english_page_h1(path):
-    """Return (url path, first H1) of an English content page, or None."""
+    """Return (url path, first H1, own H2 topics, compared names) of an English page, or None."""
     try:
         rel = path.relative_to(CONTENT)
     except ValueError:
@@ -266,48 +285,81 @@ def english_page_h1(path):
     if end is None:
         return None
     url = None
+    schema = {}
     for line in lines[1:end]:
         match = CANONICAL.match(line)
-        if match and match.group(1):
+        if match and match.group(1) and url is None:
             url = normalize_url_path(match.group(1))
-            break
+        match = SCHEMA_FIELD.match(line)
+        if match:
+            try:
+                schema[match.group(1)] = json.loads(match.group(2))
+            except ValueError:
+                schema[match.group(1)] = []
     if url is None:
         parts = list(rel.with_suffix("").parts)
         if parts and parts[-1] in {"_index", "index"}:
             parts = parts[:-1]
         url = "/" + "/".join(parts) + ("/" if parts else "")
     h1 = first_h1(lines[end + 1 :])
-    return (url, h1) if h1 else None
+    if not h1:
+        return None
+    names = [x.strip() for x in str(schema.get("topics") or "").split(", ")]
+    anchors = [x.strip() for x in str(schema.get("hashpart") or "").split(", ")]
+    if len(anchors) != len(names):
+        anchors = [""] * len(names)
+    topics = [name for name, anchor in zip(names, anchors)
+              if name and anchor not in LLMS_SKIPPED_ANCHORS and name.lower() not in LLMS_SKIPPED_TOPICS]
+    own = [clean_topic(text) for text, anchor in extract_headings(lines[end + 1 :])[2]
+           if anchor not in LLMS_SKIPPED_ANCHORS and clean_topic(text).lower() not in LLMS_SKIPPED_TOPICS]
+    # Only solution pages whose H2 are all written in the page itself (no H2 from
+    # shortcodes) are synchronized; curated llms.txt entries of other pages are kept.
+    if schema.get("category") != "solutions" or not own or own != topics:
+        return url, h1, None, None
+    apps = {str(name).strip().lower() for name in schema.get("schemaApplications", []) or []}
+    compared = []
+    for item in schema.get("schemaMentions", []) or []:
+        name = str(item.get("name", "") if isinstance(item, dict) else item).strip()
+        if name and name.lower() not in apps and name not in compared:
+            compared.append(name.replace(",", " "))
+    return url, h1, topics, compared
 
 
 def sync_llms(files, write, show_diff):
     if not LLMS.exists():
         print("llms.txt: static/llms.txt not found (skipped)")
         return
-    titles = {}
+    pages = {}
     for path in files:
         found = english_page_h1(path)
         if found:
-            titles.setdefault(found[0], found[1])
+            pages.setdefault(found[0], found[1:])
 
     raw = LLMS.read_bytes().decode("utf-8")
     has_bom = raw.startswith("\ufeff")
     text = raw[1:] if has_bom else raw
     lines = text.splitlines(keepends=True)
+    newline = "\r\n" if "\r\n" in text else "\n"
     stats = {"updated": 0, "unchanged": 0, "no matching page": 0}
+    block_stats = {"Topics updated": 0, "Topics added": 0, "Compared with updated": 0,
+                   "Compared with added": 0, "kept (no specific topic)": 0,
+                   "kept (curated entry)": 0}
     skipped = []
+    blocks = []
     for i, line in enumerate(lines):
         body = line.rstrip("\r\n")
         match = LLMS_LINK.match(body)
         if not match:
             continue
         url = normalize_url_path(match.group(4))
-        h1 = titles.get(url)
+        page = pages.get(url)
+        h1 = page[0] if page else None
         if h1 is None:
             stats["no matching page"] += 1
             if show_diff:
                 print(f"## static/llms.txt:{i + 1} {url} (no English page with an H1, kept)")
             continue
+        blocks.append((i, url, page))
         if "[" in h1 or "]" in h1:
             skipped.append(f"H1 contains [ or ], link kept: {url}")
             continue
@@ -321,7 +373,57 @@ def sync_llms(files, write, show_diff):
             print(f"- {match.group(2)[:160]}")
             print(f"+ {h1[:160]}")
 
-    if stats["updated"] and write:
+    # Topics / Compared with lines, from the last link upwards so that insertions keep indexes valid
+    for i, url, (h1, topics, compared) in reversed(blocks):
+        if topics is None:
+            block_stats["kept (curated entry)"] += 1
+            continue
+        j = i + 1
+        found = {}
+        while j < len(lines) and lines[j].startswith("  ") and not lines[j].startswith("  - "):
+            body = lines[j].rstrip("\r\n")
+            for key in ("Topics", "Compared with"):
+                if body.startswith(f"  {key}:"):
+                    found.setdefault(key, j)
+            j += 1
+        wanted = {}
+        if topics:
+            wanted["Topics"] = "  Topics: " + ", ".join(topics)
+        else:
+            block_stats["kept (no specific topic)"] += 1
+        if compared and "Compared with" in found:
+            wanted["Compared with"] = "  Compared with: " + ", ".join(compared)
+        inserts = []
+        for key in ("Topics", "Compared with"):
+            if key not in wanted:
+                continue
+            if key in found:
+                k = found[key]
+                old = lines[k].rstrip("\r\n")
+                if old != wanted[key]:
+                    lines[k] = wanted[key] + lines[k][len(old):]
+                    block_stats[f"{key} updated"] += 1
+                    if show_diff:
+                        print(f"## static/llms.txt:{k + 1} {url}")
+                        print(f"- {old[:200]}")
+                        print(f"+ {wanted[key][:200]}")
+            else:
+                inserts.append(key)
+        for key in inserts:
+            if key == "Topics":
+                at = i + 1
+            else:
+                at = (found["Topics"] + 1) if "Topics" in found else i + 1 + (1 if "Topics" in inserts else 0)
+            lines.insert(at, wanted[key] + newline)
+            if key == "Topics":
+                found = {k2: v + 1 for k2, v in found.items()}
+                found["Topics"] = at
+            block_stats[f"{key} added"] += 1
+            if show_diff:
+                print(f"## static/llms.txt:{at + 1} {url}")
+                print(f"+ {wanted[key][:200]}")
+
+    if (stats["updated"] or any(block_stats[k] for k in block_stats if "kept" not in k)) and write:
         output = "".join(lines)
         if has_bom:
             output = "\ufeff" + output
@@ -329,6 +431,8 @@ def sync_llms(files, write, show_diff):
 
     print(("llms.txt APPLIED" if write else "llms.txt DRY RUN") + ":")
     for status, count in stats.items():
+        print(f"  {status}: {count}")
+    for status, count in block_stats.items():
         print(f"  {status}: {count}")
     for message in skipped:
         print(f"  {message}")
@@ -363,15 +467,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("paths", nargs="*", help="Markdown files or folders (default: content/)")
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--dry-run", action="store_true", help="show changes without writing (default)")
-    mode.add_argument("--write", action="store_true", help="apply changes")
+    mode.add_argument("--dry-run", action="store_true", help="show changes without writing")
+    mode.add_argument("--write", action="store_true", help="apply changes (default, kept for compatibility)")
     parser.add_argument("--diff", action="store_true", help="show old and new lines of each modified file")
     llms = parser.add_mutually_exclusive_group()
     llms.add_argument("--no-llms", action="store_true", help="do not update static/llms.txt")
     llms.add_argument("--llms-only", action="store_true",
                       help="only update static/llms.txt, leave the front matter untouched")
     args = parser.parse_args()
-    write = args.write
+    write = not args.dry_run
 
     stats = {}
     missing_h2 = []
