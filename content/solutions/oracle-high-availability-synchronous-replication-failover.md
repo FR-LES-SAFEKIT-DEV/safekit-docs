@@ -58,16 +58,25 @@ The **oracle.safe** module is a ready-to-use SafeKit configuration for Oracle. I
 
 | Setting | Windows | Linux |
 |---|---|---|
-| Oracle services started by SafeKit (SERVICES macro) | `OracleService` by default. Enter the name of your instance service, for example `OracleServiceORCL`. You can add the listener service to the list. | `dbora`: the Oracle systemd service that starts the listener and the databases with `dbstart` and `dbshut`. |
+| Oracle services started by SafeKit (SERVICES macro) | `OracleService` by default. Enter the name of your instance service, for example `OracleServiceORCL`. You can add the listener service to the list. | `oracle` by default. Enter the name of your Oracle systemd service, usually `dbora`, which starts the listener and the databases with `dbstart` and `dbshut`. If it does not exist, create it before you configure the module. |
 | Start at boot | SafeKit sets these services to **Manual**. | SafeKit **disables** the start at boot of these services. |
 | Process checker | Monitors `oracle.exe`. To monitor one instance only, add its SID to the checker. | Monitors the Oracle background processes (`ora_*`). To monitor one instance only, add its SID to the checker. |
 | Listener checker | Optional (`tnslsnr.exe`), disabled by default. | Optional (`tnslsnr`), disabled by default. |
 | Virtual IP address | Used by the Oracle Net (SQL\*Net) listener. Point `tnsnames.ora` or your connection strings to it. | Same as Windows. |
 | Replicated folders | Empty by default: you enter the folders of the datafiles, control files and redo logs. | Same as Windows. |
 
-To restart other services with Oracle, for example the listener or the services of your application, add them to the SERVICES list.
+To restart other services with Oracle, for example the listener, add them to the SERVICES list.
 
 The `start_prim` and `stop_prim` scripts of the module are generic: they start the services in the order of the SERVICES list and stop them in the reverse order. If a service does not start, SafeKit stops the module and logs the error. You do not need to write scripts. If you need a specific startup or shutdown sequence, you can customize `start_prim` and `stop_prim` from the web console.
+
+### Protecting an application based on Oracle {#oracle-based-application}
+
+If your application uses Oracle, SafeKit can protect the whole application, not only the database:
+
+  * **Application services:** add the services of your application to the SERVICES list, after the Oracle services. SafeKit starts them after Oracle, stops them before Oracle and fails them over together with the database.
+  * **Application folders:** add the folders of your application (files, configuration, documents) to the replicated folders, in addition to the Oracle database folders. SafeKit replicates them synchronously, like the database.
+
+This is a real difference with the native Oracle solutions. Data Guard and RAC protect the database only: the application servers, their services and their files need another high availability solution.
 
 ## What happens during an Oracle failover {#oracle-failover-sequence}
 
@@ -120,7 +129,7 @@ No. The application connects to the virtual IP address instead of the address of
 
 ### Can SafeKit also protect the application that uses Oracle? {#oracle-application-protection}
 
-Yes. Add the services of the application to the SERVICES macro and its data folders to the replicated folders. SafeKit then fails over the database and the application together.
+Yes. See [Protecting an application based on Oracle](#oracle-based-application).
 
 ## Related pages {#related-pages}
 
