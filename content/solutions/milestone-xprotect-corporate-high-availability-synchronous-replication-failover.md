@@ -1,7 +1,7 @@
 ---
-title: "Milestone XProtect Management Server Failover and redundancy"
+title: "Milestone XProtect Management Server failover with SafeKit"
 canonical: "https://safekit.eviden.com/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/"
-description: "Milestone XProtect Management Server Failover is built on SafeKit: 2-node synchronous replication and automatic failover of the Management Server and SQL."
+description: "High availability for the Milestone XProtect Management Server with SafeKit, the engine of Management Server Failover: synchronous replication and failover."
 category: "solutions"
 lang: "en"
 topics: "What SafeKit protects in Milestone XProtect, How the milestone.safe module works, How does the SafeKit mirror cluster work for Milestone XProtect?, Milestone Management Server Failover or SafeKit by Eviden, When SafeKit is not the right choice for Milestone, Milestone XProtect high availability FAQ, SafeKit a recognized solution on the security market, Related pages"
@@ -19,13 +19,13 @@ schemaType: "TechArticle"
 schemaApplications: ["Milestone XProtect"]
 ---
 
-# Milestone XProtect Management Server Failover and redundancy {#milestone-xprotect-redundancy-with-automatic-failover}
+# Milestone XProtect Management Server failover with SafeKit {#milestone-xprotect-redundancy-with-automatic-failover}
 
 <div class="hero">
 
 <div class="hero-copy">
 
-**Milestone XProtect Management Server Failover** is the high availability option of the Milestone catalog for the Management Server. It is built on SafeKit: two servers, synchronous replication of the SQL Server databases, a virtual IP address and automatic failover, without shared storage.
+**Milestone XProtect Management Server Failover** is the high availability option of the Milestone catalog for the Management Server. It is built on SafeKit, with the videoos.safe module: two servers, synchronous replication of the SQL Server databases, a virtual IP address and automatic failover, without shared storage.
 
 If a server or a Milestone service fails, SafeKit moves the virtual IP address and restarts the Management Server, the Event Server and SQL Server on the other server, with up-to-date data.
 
@@ -54,7 +54,7 @@ The recording servers and their video are not part of this cluster. See [Recordi
 
 ## How the milestone.safe module works {#milestone-safe-module}
 
-The **milestone.safe** module is a ready-to-use SafeKit configuration for XProtect on Windows. It requires XProtect 2023 R3 or later. For earlier versions, see the [configuration for older Milestone versions](/quick-install/safekit-quick-installation-guide-old-milestone-configuration/).
+The **milestone.safe** module is a ready-to-use SafeKit configuration for XProtect on Windows. It is the equivalent of the **videoos.safe** module that Milestone delivers with Management Server Failover. Milestone also delivers **videoosnosql.safe**, for a Management Server whose SQL Server runs on another server. The configuration procedures differ: Management Server Failover follows the procedure integrated by Milestone, and milestone.safe follows the SafeKit [quick installation guide](/quick-install/safekit-quick-installation-guide-with-milestone-xprotect-management-server/). milestone.safe requires XProtect 2023 R3 or later. For earlier versions, see the [configuration for older Milestone versions](/quick-install/safekit-quick-installation-guide-old-milestone-configuration/).
 
 | Setting | Value in milestone.safe |
 |---|---|
@@ -83,14 +83,14 @@ For details on replication, heartbeats and split-brain protection, see the [mirr
 
 ## Milestone Management Server Failover or SafeKit by Eviden {#milestone-msf-or-safekit}
 
-**Milestone XProtect Management Server Failover** is SafeKit, sold by Milestone in its catalog. It covers the standard architecture: the Management Server, the Event Server and SQL Server on the same two servers.
+**Milestone XProtect Management Server Failover** is SafeKit, sold by Milestone in its catalog, with the videoos.safe module and a configuration procedure integrated by Milestone. It covers the standard architecture: the Management Server, the Event Server and SQL Server on the same two servers.
 
-For other architectures, use SafeKit from Eviden. It is the same product, with the same web console:
+For other architectures, use SafeKit from Eviden, with the milestone.safe module or other SafeKit modules. It is the same product, with the same web console:
 
 | Architecture | Management Server Failover (Milestone catalog) | SafeKit by Eviden |
 |---|---|---|
 | Management Server, Event Server and SQL Server on the same two servers | Yes | Yes |
-| SQL Server on its own cluster | Management Server Failover for the Management and Event servers | SafeKit with the [sqlserver.safe](/solutions/sql-server-high-availability-synchronous-replication-failover/) module for SQL Server, managed from the same console |
+| SQL Server on its own cluster | Management Server Failover with videoosnosql.safe for the Management and Event servers | SafeKit with the [sqlserver.safe](/solutions/sql-server-high-availability-synchronous-replication-failover/) module for SQL Server, managed from the same console |
 | Event Server on its own cluster (SQL, Management and Event Server in 3 clusters) | Not supported | Yes, 3 clusters |
 | Several applications on the same two servers (for example XProtect, access control and video analytics, each in a virtual machine) | Not supported | Yes, with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module |
 
@@ -116,11 +116,15 @@ See all the limits in the [Milestone XProtect quick installation guide](/quick-i
 
 ### What is Milestone XProtect Management Server Failover? {#milestone-msf}
 
-It is the high availability option of the Milestone catalog for the Management Server. It is built on SafeKit: a two-server cluster with synchronous replication of the SQL databases and automatic failover.
+It is the high availability option of the Milestone catalog for the Management Server. It is built on SafeKit and its videoos.safe module: a two-server cluster with synchronous replication of the SQL databases and automatic failover. Milestone provides its own configuration procedure.
+
+### What is the difference between videoos.safe and milestone.safe? {#milestone-videoos-safe}
+
+The two modules are equivalent. videoos.safe, and videoosnosql.safe when SQL Server is external, are delivered by Milestone with Management Server Failover and is configured with the Milestone procedure. milestone.safe is delivered by Eviden and is configured with the SafeKit quick installation guide. With SafeKit from Eviden, you can also build the architectures that Management Server Failover does not support.
 
 ### Can SQL Server run on another server? {#milestone-external-sql}
 
-Yes. Remove the SQL folders, the `sqlservr.exe` checker and `MSSQLServer` from the module, and protect SQL Server with its own SafeKit cluster and the sqlserver.safe module. The Management Server then connects to SQL Server through the virtual IP address of the SQL cluster.
+Yes. With Management Server Failover, Milestone delivers the videoosnosql.safe module for this case. With milestone.safe, remove the SQL folders, the `sqlservr.exe` checker and `MSSQLServer` from the module. Protect SQL Server with its own SafeKit cluster and the sqlserver.safe module. The Management Server then connects to SQL Server through the virtual IP address of the SQL cluster.
 
 ### Can the Event Server run on its own cluster? {#milestone-external-event-server}
 
