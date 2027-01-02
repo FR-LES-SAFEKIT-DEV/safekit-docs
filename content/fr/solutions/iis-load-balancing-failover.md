@@ -1,7 +1,7 @@
 ---
-title: "Équilibrage de charge et basculement intégrés pour IIS"
+title: "Cluster IIS : équilibrage de charge et basculement"
 canonical: "https://safekit.eviden.com/fr/solutions/iis-load-balancing-failover/"
-description: "Équilibrage de charge et haute disponibilité IIS avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique sur serveurs Windows standard."
+description: "Cluster IIS sur serveurs Windows standard avec SafeKit : équilibrage de charge intégré par IP virtuelle, surveillance IIS et basculement automatique."
 category: "solutions"
 lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour IIS ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour IIS ?"
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
 
-# Équilibrage de charge et basculement intégrés pour IIS {#built-in-load-balancing-and-failover-for-iis}
+# Cluster IIS : équilibrage de charge et basculement {#built-in-load-balancing-and-failover-for-iis}
 
 <div class="hero">
 

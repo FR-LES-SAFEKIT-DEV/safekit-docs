@@ -1,7 +1,7 @@
 ---
-title: "Alta disponibilidad para SCADA e ICS"
+title: "Redundancia y alta disponibilidad SCADA"
 canonical: "https://safekit.eviden.com/es/use-cases/scada-software-redundancy-high-availability/"
-description: "Redundancia SCADA con SafeKit: clúster de dos nodos con replicación síncrona y conmutación por error para WinCC, Wonderware, iFix y otros sistemas industriales."
+description: "Redundancia SCADA con SafeKit: clúster de dos nodos con replicación síncrona y conmutación por error automática para WinCC, Wonderware, iFix y otros SCADA."
 category: "use-cases"
 lang: "es"
 topics: "¿Qué es un sistema SCADA?, ¿Por qué es fundamental el software SCADA?, Principales proveedores de software SCADA, SafeKit ofrece dos soluciones para la redundancia y la alta disponibilidad de un software SCADA, SafeKit una solución reconocida en el mercado SCADA"
@@ -20,7 +20,7 @@ schemaType: "Article"
 schemaSector: "SCADA"
 ---
 
-# Alta disponibilidad para SCADA e ICS {#high-availability-for-scada-and-ics}
+# Redundancia y alta disponibilidad SCADA {#high-availability-for-scada-and-ics}
 
 <div class="hero">
 

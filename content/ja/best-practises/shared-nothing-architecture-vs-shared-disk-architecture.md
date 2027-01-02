@@ -1,10 +1,10 @@
 ---
-title: "シェアードナッシングと共有ディスクアーキテクチャの比較"
+title: "シェアードナッシングと共有ディスク：メリットとデメリット"
 canonical: "https://safekit.eviden.com/ja/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
 aliases:
   - "/products/high-availability-software-for-application-clustering/shared-nothing-architecture-vs-shared-disk-architecture/"
   - "/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "シェアードナッシングと共有ディスククラスター：SafeKit を Windows フェイルオーバークラスタリング、Pacemaker、Veritas InfoScale、NEC EXPRESSCLUSTER と比較。"
+description: "共有ディスクとシェアードナッシングのクラスターアーキテクチャ：仕組み、メリットとデメリット、Windows フェイルオーバークラスタリング、Pacemaker、Veritas と SafeKit の比較。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性クラスターにおけるシェアードナッシングアーキテクチャと共有ディスクアーキテクチャ, シェアードナッシングアーキテクチャと共有ディスクアーキテクチャ：長所と短所, FAQ：シェアードナッシングクラスターと共有ディスククラスター"
@@ -25,7 +25,7 @@ schemaFaq: [{"question": "SafeKit は Windows Server Failover Clustering や Pac
 schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
-# シェアードナッシングと共有ディスクアーキテクチャの比較 {#shared-nothing-vs-shared-disk-architecture}
+# シェアードナッシングと共有ディスク：メリットとデメリット {#shared-nothing-vs-shared-disk-architecture}
 
 <div class="hero">
 

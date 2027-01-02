@@ -1,7 +1,7 @@
 ---
-title: "IIS: integrierte Lastverteilung und Failover"
+title: "IIS-Cluster: Lastverteilung und Failover"
 canonical: "https://safekit.eviden.com/de/solutions/iis-load-balancing-failover/"
-description: "Lastverteilung und Hochverfügbarkeit für IIS mit SafeKit: virtuelle IP, Anwendungsüberwachung und automatisches Failover auf Windows-Standardservern."
+description: "IIS-Cluster auf Windows-Standardservern mit SafeKit: integrierte Lastverteilung per virtueller IP, IIS-Überwachung und automatisches Failover."
 category: "solutions"
 lang: "de"
 topics: "SafeKit-Farm-Cluster: Software-Lastverteilung und automatisches Failover, Wie funktioniert der SafeKit-Farm-Cluster für IIS?, Vergleich: SafeKit-Farm-Cluster und Hardware-Load-Balancer, Videoanleitung: einen SafeKit-Farm-Cluster konfigurieren, Wie implementiert SafeKit die Netzwerklastverteilung für IIS?"
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
 
-# IIS: integrierte Lastverteilung und Failover {#built-in-load-balancing-and-failover-for-iis}
+# IIS-Cluster: Lastverteilung und Failover {#built-in-load-balancing-and-failover-for-iis}
 
 <div class="hero">
 

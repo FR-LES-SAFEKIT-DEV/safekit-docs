@@ -1,11 +1,11 @@
 ---
-title: "Clustering logiciel ou clustering matériel"
+title: "Clustering logiciel ou matériel : avantages et inconvénients"
 canonical: "https://safekit.eviden.com/fr/best-practises/clustering-software-vs-hardware-clustering/"
 aliases:
   - "/best-practises/comparaison-cluster-logiciel-vs-cluster-materiel/"
   - "/comparaison-cluster-logiciel-vs-cluster-materiel/"
   - "/produits/haute-disponibilite-logiciel-clustering-application/comparaison-cluster-logiciel-vs-cluster-materiel/"
-description: "Clustering logiciel ou matériel : SafeKit comparé aux baies répliquées Dell, NetApp et Pure Storage et aux équilibreurs de charge F5 BIG-IP."
+description: "Quelle différence entre clustering logiciel et matériel ? Avantages, inconvénients et coûts, SafeKit comparé aux baies répliquées et à F5 BIG-IP."
 category: "best-practises"
 lang: "fr"
 topics: "Quelle est la différence entre le clustering logiciel et le clustering matériel ?, Clustering logiciel ou clustering matériel : avantages et inconvénients, FAQ : clustering logiciel ou clustering matériel"
@@ -26,7 +26,7 @@ schemaFaq: [{"question": "SafeKit peut-il remplacer des baies de disques répliq
 schemaMentions: [{"name": "Dell PowerStore", "maker": "Dell", "type": "Product"}, {"name": "Dell PowerMax", "maker": "Dell", "type": "Product"}, {"name": "NetApp ONTAP", "maker": "NetApp"}, {"name": "Pure Storage FlashArray", "maker": "Pure Storage", "type": "Product"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}]
 ---
 
-# Clustering logiciel ou clustering matériel {#software-clustering-vs-hardware-clustering}
+# Clustering logiciel ou matériel : avantages et inconvénients {#software-clustering-vs-hardware-clustering}
 
 <div class="hero">
 

@@ -1,7 +1,7 @@
 ---
-title: "IIS 向け組み込み型の負荷分散とフェイルオーバー"
+title: "IIS の負荷分散とフェイルオーバークラスター"
 canonical: "https://safekit.eviden.com/ja/solutions/iis-load-balancing-failover/"
-description: "SafeKit による IIS の負荷分散と高可用性：標準 Windows サーバー上で仮想 IP、アプリケーション監視、自動フェイルオーバーを実現。"
+description: "SafeKit で標準 Windows サーバー上に IIS クラスターを構築：仮想 IP による組み込み負荷分散、IIS 監視、自動フェイルオーバー。"
 category: "solutions"
 lang: "ja"
 topics: "SafeKit farm クラスター：ソフトウェア負荷分散と自動フェイルオーバー, IIS 向け SafeKit farm クラスターはどのように動作しますか？, 比較：SafeKit farm クラスターとハードウェアロードバランサー, ビデオガイド：SafeKit farm クラスターの構成, SafeKit は IIS 向けのネットワーク負荷分散をどのように実装しますか？"
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
 
-# IIS 向け組み込み型の負荷分散とフェイルオーバー {#built-in-load-balancing-and-failover-for-iis}
+# IIS の負荷分散とフェイルオーバークラスター {#built-in-load-balancing-and-failover-for-iis}
 
 <div class="hero">
 

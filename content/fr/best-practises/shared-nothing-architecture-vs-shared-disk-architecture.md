@@ -1,9 +1,9 @@
 ---
-title: "Architecture sans partage ou à disque partagé"
+title: "Shared-nothing ou disque partagé : avantages et inconvénients"
 canonical: "https://safekit.eviden.com/fr/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
 aliases:
   - "/architecture-sans-partage-vs-architecture-avec-disques-partages/"
-description: "Cluster sans partage ou à disque partagé : SafeKit comparé au clustering de basculement Windows, à Pacemaker, Veritas InfoScale et NEC EXPRESSCLUSTER."
+description: "Cluster à disque partagé ou sans partage (shared-nothing) : fonctionnement, avantages, inconvénients, et SafeKit face à WSFC, Pacemaker et Veritas."
 category: "best-practises"
 lang: "fr"
 topics: "Architecture sans partage ou architecture à disque partagé pour clusters de haute disponibilité, Architecture sans partage ou architecture à disque partagé : avantages et inconvénients, FAQ : cluster sans partage ou cluster à disque partagé"
@@ -24,7 +24,7 @@ schemaFaq: [{"question": "SafeKit peut-il remplacer un cluster de basculement à
 schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
-# Architecture sans partage ou à disque partagé {#shared-nothing-vs-shared-disk-architecture}
+# Shared-nothing ou disque partagé : avantages et inconvénients {#shared-nothing-vs-shared-disk-architecture}
 
 <div class="hero">
 

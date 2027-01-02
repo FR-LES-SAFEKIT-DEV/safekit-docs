@@ -1,7 +1,7 @@
 ---
-title: "Clúster HA vs. sistema tolerante a fallos"
+title: "Alta disponibilidad vs. tolerancia a fallos: diferencias"
 canonical: "https://safekit.eviden.com/es/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "Clúster HA frente a sistema tolerante a fallos: SafeKit frente a Stratus ftServer y VMware vSphere FT en coste, recuperación y fallos de software."
+description: "En qué se diferencian los clústeres HA y los servidores tolerantes a fallos en coste, recuperación y fallos de software, con Stratus y vSphere FT."
 category: "best-practises"
 lang: "es"
 topics: "¿Cuál es la diferencia entre alta disponibilidad y tolerancia a fallos?, Ventajas y desventajas de la alta disponibilidad y la tolerancia a fallos, Preguntas frecuentes: clúster HA o sistema tolerante a fallos"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "¿Puede un clúster HA por software sustituir a Stratu
 schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
-# Clúster HA vs. sistema tolerante a fallos {#ha-cluster-vs-fault-tolerant-system}
+# Alta disponibilidad vs. tolerancia a fallos: diferencias {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 

@@ -1,7 +1,7 @@
 ---
-title: "Réplication de fichiers ou de disques pour la HA"
+title: "Logiciel de réplication fichier ou bloc pour la HA"
 canonical: "https://safekit.eviden.com/fr/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "Réplication de fichiers ou de blocs : SafeKit comparé à DRBD, Storage Replica, SIOS DataKeeper, OpenText (Double-Take), Arcserve RHA et Neverfail."
+description: "Réplication de fichiers au niveau octet ou de disque au niveau bloc : avantages, inconvénients, et SafeKit face à DRBD, Storage Replica, SIOS DataKeeper."
 category: "best-practises"
 lang: "fr"
 topics: "Réplication de fichiers au niveau de l’octet ou réplication de disque au niveau du bloc dans un cluster de haute disponibilité, Avantages et inconvénients de la réplication de fichiers au niveau de l’octet par rapport à la réplication de disque au niveau du bloc, FAQ : réplication de fichiers ou réplication de blocs"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "SafeKit est-il une alternative à DRBD, Storage Replic
 schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "SIOS LifeKeeper", "maker": "SIOS Technology"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "Veritas InfoScale Volume Replicator", "maker": "Arctera"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Double-Take Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
-# Réplication de fichiers ou de disques pour la HA {#file-replication-vs-disk-replication-for-ha}
+# Logiciel de réplication fichier ou bloc pour la HA {#file-replication-vs-disk-replication-for-ha}
 
 <div class="hero">
 

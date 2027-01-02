@@ -1,7 +1,7 @@
 ---
-title: "HA 클러스터 vs. 내결함성 시스템"
+title: "고가용성 vs. 내결함성: 핵심 차이점"
 canonical: "https://safekit.eviden.com/ko/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "HA 클러스터 vs. 내결함성 시스템: 비용, 복구, 소프트웨어 장애 측면에서 SafeKit을 Stratus ftServer, VMware vSphere FT와 비교합니다."
+description: "HA 클러스터와 내결함성 서버의 비용, 복구, 소프트웨어 장애 대응 차이를 Stratus, vSphere FT와 함께 비교합니다."
 category: "best-practises"
 lang: "ko"
 topics: "고가용성과 내결함성의 차이점은 무엇인가요?, 고가용성 및 내결함성의 장단점, FAQ: HA 클러스터와 내결함성 시스템"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "소프트웨어 HA 클러스터가 Stratus ftServer �
 schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
-# HA 클러스터 vs. 내결함성 시스템 {#ha-cluster-vs-fault-tolerant-system}
+# 고가용성 vs. 내결함성: 핵심 차이점 {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 

@@ -1,7 +1,7 @@
 ---
-title: "Cluster HA ou système tolérant aux pannes"
+title: "Haute disponibilité ou tolérance aux pannes : différences"
 canonical: "https://safekit.eviden.com/fr/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
-description: "Cluster HA ou système tolérant aux pannes : SafeKit face à Stratus ftServer et VMware vSphere FT sur le coût, la reprise et les pannes logicielles."
+description: "Cluster HA ou serveur tolérant aux pannes : différences de coût, de temps de reprise et de tenue face aux pannes logicielles, avec Stratus et vSphere FT."
 category: "best-practises"
 lang: "fr"
 topics: "Quelle est la différence entre la haute disponibilité et la tolérance aux pannes ?, Avantages et inconvénients de la haute disponibilité et de la tolérance aux pannes, FAQ : cluster HA ou système tolérant aux pannes"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "Un cluster HA logiciel peut-il remplacer Stratus ftSer
 schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
-# Cluster HA ou système tolérant aux pannes {#ha-cluster-vs-fault-tolerant-system}
+# Haute disponibilité ou tolérance aux pannes : différences {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 

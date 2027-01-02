@@ -1,7 +1,7 @@
 ---
-title: "Équilibrage de charge et basculement intégrés pour NGINX"
+title: "Cluster NGINX : équilibrage de charge et basculement"
 canonical: "https://safekit.eviden.com/fr/solutions/nginx-the-simplest-load-balancing-cluster-with-failover/"
-description: "Équilibrage de charge et haute disponibilité NGINX avec SafeKit : IP virtuelle, surveillance applicative et basculement automatique sur serveurs standard."
+description: "Cluster NGINX haute disponibilité avec SafeKit : équilibrage de charge intégré par IP virtuelle, surveillance NGINX et basculement automatique."
 category: "solutions"
 lang: "fr"
 topics: "Cluster farm SafeKit : équilibrage de charge logiciel et failover automatique, Comment fonctionne le cluster farm SafeKit pour NGINX ?, Comparaison : cluster farm SafeKit et boîtiers d’équilibrage de charge, Guide vidéo : configurer un cluster farm SafeKit, Comment SafeKit met-il en œuvre l’équilibrage de charge réseau pour NGINX ?"
@@ -20,7 +20,7 @@ schemaType: "TechArticle"
 schemaApplications: ["NGINX"]
 ---
 
-# Équilibrage de charge et basculement intégrés pour NGINX {#built-in-load-balancing-and-failover-for-nginx}
+# Cluster NGINX : équilibrage de charge et basculement {#built-in-load-balancing-and-failover-for-nginx}
 
 <div class="hero">
 
