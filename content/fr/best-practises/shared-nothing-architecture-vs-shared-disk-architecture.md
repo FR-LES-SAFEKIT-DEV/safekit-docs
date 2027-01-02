@@ -3,7 +3,7 @@ title: "Shared-nothing ou disque partagé : avantages et inconvénients"
 canonical: "https://safekit.eviden.com/fr/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
 aliases:
   - "/architecture-sans-partage-vs-architecture-avec-disques-partages/"
-description: "Cluster à disque partagé ou sans partage (shared-nothing) : fonctionnement, avantages, inconvénients, et SafeKit face à WSFC, Pacemaker et Veritas."
+description: "Cluster sans partage (shared-nothing) ou à disque partagé : fonctionnement, avantages, inconvénients, SafeKit face au cluster Windows, Pacemaker et Veritas."
 category: "best-practises"
 lang: "fr"
 topics: "Architecture sans partage ou architecture à disque partagé pour clusters de haute disponibilité, Architecture sans partage ou architecture à disque partagé : avantages et inconvénients, FAQ : cluster sans partage ou cluster à disque partagé"
