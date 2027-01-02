@@ -103,9 +103,9 @@ Also: a recognized solution on the physical security market
 ### Physical Security / VMS clusters at the application level
 Also: a recognized solution on the physical security market
 
-- [Milestone XProtect redundancy with automatic failover](https://safekit.eviden.com/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/)
+- [Milestone XProtect Management Server Failover and redundancy](https://safekit.eviden.com/solutions/milestone-xprotect-corporate-high-availability-synchronous-replication-failover/)
   Topics: How does the SafeKit mirror cluster work for Milestone XProtect?, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?
-- [Nedap AEOS redundancy with automatic failover](https://safekit.eviden.com/solutions/nedap-high-availability-synchronous-replication-failover/)
+- [Nedap AEOS redundancy: 2-node failover cluster, no SAN](https://safekit.eviden.com/solutions/nedap-high-availability-synchronous-replication-failover/)
   Topics: How does the SafeKit mirror cluster work for Nedap?, How does SafeKit implement a high availability cluster for Nedap without a SAN?
 - [Genetec SQL Server high availability with zero data loss](https://safekit.eviden.com/solutions/genetec-sql-server-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
   Topics: How does the SafeKit mirror cluster work for Genetec SQL?, How does SafeKit implement a high availability cluster for Genetec SQL without a SAN?
