@@ -72,11 +72,11 @@ Topics common to most solutions below: Overview of the solution, How the SafeKit
 
 ### New Applications - Mirror clusters (synchronous replication)
 
-- [Linux high availability with zero data loss](https://safekit.eviden.com/solutions/linux-high-availability-software-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for Linux?, How does SafeKit implement a high availability cluster for Linux without a SAN?, Native high availability for Linux vs. SafeKit
+- [Linux high availability software: failover cluster, no SAN](https://safekit.eviden.com/solutions/linux-high-availability-software-synchronous-replication-failover/)
+  Topics: What SafeKit protects on Linux, How the mirror.safe module works on Linux, How does the SafeKit mirror cluster work for Linux?, Native high availability for Linux vs. SafeKit, When SafeKit is not the right choice for Linux, Linux high availability FAQ
   Compared with: Pacemaker, Corosync, DRBD
-- [Windows high availability with zero data loss](https://safekit.eviden.com/solutions/windows-high-availability-software-synchronous-replication-failover/)
-  Topics: How does the SafeKit mirror cluster work for Windows?, How does SafeKit implement a high availability cluster for Windows without a SAN?, Native high availability for Windows vs. SafeKit
+- [Windows high availability software: failover cluster, no SAN](https://safekit.eviden.com/solutions/windows-high-availability-software-synchronous-replication-failover/)
+  Topics: What SafeKit protects on Windows, How the mirror.safe module works on Windows, How does the SafeKit mirror cluster work for Windows?, Native high availability for Windows vs. SafeKit, When SafeKit is not the right choice for Windows, Windows high availability FAQ
   Compared with: Windows Server Failover Clustering
 
 ### New Applications - Farm clusters (network load balancing)
