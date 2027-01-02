@@ -110,7 +110,7 @@ Also: a recognized solution on the physical security market
 - [Genetec SQL Server high availability with zero data loss](https://safekit.eviden.com/solutions/genetec-sql-server-the-simplest-high-availability-cluster-with-synchronous-replication-and-failover-between-two-redundant-servers/)
   Topics: How does the SafeKit mirror cluster work for Genetec SQL?, How does SafeKit implement a high availability cluster for Genetec SQL without a SAN?
 - [Siemens Siveillance VMS redundancy with automatic failover](https://safekit.eviden.com/solutions/siemens-siveillance-vms-the-simplest-high-availability-cluster-between-two-redundant-servers/)
-  Topics: SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), How does the SafeKit mirror cluster work for Milestone XProtect?, How does SafeKit implement a high availability cluster for Milestone XProtect without a SAN?
+  Topics: SafeKit quick installation guide with Siemens Siveillance VMS and SQL (SiveillanceVMS.safe mirror module), How does the SafeKit mirror cluster work for Siemens Siveillance VMS?, How does SafeKit implement a high availability cluster for Siemens Siveillance VMS without a SAN?
 
 ### Database clusters
 
