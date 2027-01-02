@@ -4,6 +4,8 @@ canonical: "https://safekit.eviden.com/product/"
 aliases:
   - "/products/"
   - "/products/high-availability-software-for-application-clustering/"
+  - "/architectures/file-replication-byte-level-with-failover-mirror-cluster/product/"
+  - "/products/hochverfuegbarkeit/"
 description: "SafeKit combines real-time replication, failover and network load balancing in one product for Windows and Linux, no shared storage."
 category: "product"
 lang: "en"

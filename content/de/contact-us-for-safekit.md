@@ -1,6 +1,9 @@
 ---
 title: "Kontaktieren Sie uns zu SafeKit"
 canonical: "https://safekit.eviden.com/de/contact-us-for-safekit/"
+aliases:
+  - "/hochverfuegbarkeit/kontaktieren-sie-uns-zu-safekit/"
+  - "/kontaktieren-sie-uns-zu-safekit/"
 description: "Kontaktieren Sie Eviden zur Hochverfügbarkeitssoftware SafeKit für Windows und Linux: Preise, technische Fragen, Partnerschaften oder eine Demo."
 lang: "de"
 category: "home"

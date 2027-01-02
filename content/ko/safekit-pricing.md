@@ -1,6 +1,8 @@
 ---
 title: "SafeKit 가격"
 canonical: "https://safekit.eviden.com/ko/safekit-pricing/"
+aliases:
+  - "/company/get-a-quote/"
 description: "SafeKit 가격: 서버당 영구 라이선스, 무료 애플리케이션 모듈, 엔터프라이즈 에디션 불필요. 견적을 요청하세요."
 category: "home"
 lang: "ko"

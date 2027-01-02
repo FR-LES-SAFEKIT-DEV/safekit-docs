@@ -5,6 +5,7 @@ aliases:
   - "/best-practises/comment-mettre-en-oeuvre-des-serveurs-redondants-avec-un-simple-logiciel-windows-linux/"
   - "/comment-mettre-en-oeuvre-des-serveurs-redondants-avec-un-simple-logiciel-windows-linux/"
   - "/produits/haute-disponibilite-logiciel-clustering-application/comment-mettre-en-oeuvre-des-serveurs-redondants-avec-un-simple-logiciel-windows-linux/"
+  - "/qu-est-ce-qu-un-cluster-informatique-simple-et-economique/"
 description: "Serveurs redondants par le seul logiciel : SafeKit assure réplication en temps réel et basculement automatique sous Windows et Linux, sans disque partagé."
 category: "best-practises"
 lang: "fr"

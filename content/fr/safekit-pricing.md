@@ -1,6 +1,8 @@
 ---
 title: "Tarifs SafeKit"
 canonical: "https://safekit.eviden.com/fr/safekit-pricing/"
+aliases:
+  - "/obtenez-un-prix/"
 description: "Tarification SafeKit : licences perpétuelles par serveur, modules d’application gratuits, aucune édition Entreprise nécessaire. Demandez un devis."
 category: "home"
 lang: "fr"

@@ -1,6 +1,9 @@
 ---
 title: "Guide de l’utilisateur de SafeKit 8.2"
 canonical: "https://safekit.eviden.com/fr/resources/safekit-user-guide-82/"
+aliases:
+  - "/guide-utilisateur-safekit-82/"
+  - "/produits/haute-disponibilite-logiciel-clustering-application/guide-utilisateur-safekit-82/"
 description: "Guide utilisateur SafeKit 8.2 : architectures, installation, tests, administration, dépannage, support et ligne de commande pour clusters Windows et Linux."
 category: "resources"
 lang: "fr"

@@ -1,6 +1,11 @@
 ---
 title: "SafeKit の価格"
 canonical: "https://safekit.eviden.com/ja/safekit-pricing/"
+aliases:
+  - "/company/get-a-quote/"
+  - "/get-a-quote-safekit-ja/"
+  - "/get-a-quote-safekit/"
+  - "/products/high-availability-software-for-application-clustering/get-a-quote-safekit-ja/"
 description: "SafeKit 価格：サーバーごとの永久ライセンス、無料のアプリケーションモジュール、エンタープライズ版は不要です。お見積もりをご依頼ください。"
 category: "home"
 lang: "ja"

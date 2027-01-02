@@ -1,6 +1,8 @@
 ---
 title: "Référence technique SafeKit pour les documents RFI et RFP"
 canonical: "https://safekit.eviden.com/fr/resources/high-availability-technical-reference-for-rfi-and-rfp-preparation/"
+aliases:
+  - "/resources/reference-technique-haute-disponibilite-preparation-rfi-rfp/"
 description: "Référence technique SafeKit pour vos réponses aux RFI et RFP : systèmes pris en charge, architectures, temps de reprise, sécurité, licences et support."
 category: "resources"
 lang: "fr"

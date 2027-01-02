@@ -1,6 +1,11 @@
 ---
 title: "SafeKit-Preise"
 canonical: "https://safekit.eviden.com/de/safekit-pricing/"
+aliases:
+  - "/angebot-anfordern-fur-safekit/"
+  - "/company/get-a-quote/"
+  - "/get-a-quote-safekit/"
+  - "/hochverfuegbarkeit/angebot-anfordern-fur-safekit/"
 description: "SafeKit-Preise: unbefristete Lizenzen pro Server, kostenlose Anwendungsmodule, keine Enterprise-Editionen erforderlich. Fordern Sie ein Angebot an."
 category: "home"
 lang: "de"

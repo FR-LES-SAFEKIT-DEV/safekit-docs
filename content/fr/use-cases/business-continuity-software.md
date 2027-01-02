@@ -1,6 +1,8 @@
 ---
 title: "Haute disponibilité pour les réseaux d’agences"
 canonical: "https://safekit.eviden.com/fr/use-cases/business-continuity-software/"
+aliases:
+  - "/produits/haute-disponibilite-logiciel-clustering-application/logiciel-continuite-activite-entreprise/"
 description: "Haute disponibilité pour les entreprises distribuées : déployez le même cluster SafeKit dans chaque succursale, sans SAN ni personnel informatique sur place."
 category: "use-cases"
 lang: "fr"

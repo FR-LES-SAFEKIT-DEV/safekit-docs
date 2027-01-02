@@ -4,6 +4,7 @@ canonical: "https://safekit.eviden.com/ja/use-cases/business-continuity-and-disa
 aliases:
   - "/products/high-availability-software-for-application-clustering/disaster-recovery-solution-software-san/"
   - "/use-cases/disaster-recovery-solution-software-san/"
+  - "/video-how-a-business-continuity-and-disaster-recovery-software-works/"
 description: "SafeKit による事業継続と災害復旧：2 つのサーバールームにまたがる 2 ノードクラスターで、同期レプリケーションと自動フェイルオーバーを実現。"
 category: "use-cases"
 lang: "ja"

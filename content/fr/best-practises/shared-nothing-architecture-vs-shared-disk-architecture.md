@@ -1,6 +1,8 @@
 ---
 title: "Architecture sans partage ou à disque partagé"
 canonical: "https://safekit.eviden.com/fr/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
+aliases:
+  - "/architecture-sans-partage-vs-architecture-avec-disques-partages/"
 description: "Cluster sans partage ou à disque partagé : SafeKit comparé au clustering de basculement Windows, à Pacemaker, Veritas InfoScale et NEC EXPRESSCLUSTER."
 category: "best-practises"
 lang: "fr"

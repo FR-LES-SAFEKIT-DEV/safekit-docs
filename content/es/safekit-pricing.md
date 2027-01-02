@@ -1,6 +1,8 @@
 ---
 title: "Precios de SafeKit"
 canonical: "https://safekit.eviden.com/es/safekit-pricing/"
+aliases:
+  - "/company/get-a-quote/"
 description: "Precios SafeKit: licencias perpetuas por servidor, módulos de aplicación gratuitos, no se necesitan ediciones Enterprise. Solicite un presupuesto."
 category: "home"
 lang: "es"

@@ -1,6 +1,8 @@
 ---
 title: "أسعار SafeKit"
 canonical: "https://safekit.eviden.com/ar/safekit-pricing/"
+aliases:
+  - "/company/get-a-quote/"
 description: "أسعار SafeKit: تراخيص دائمة لكل خادم، ووحدات تطبيقات مجانية، ولا حاجة لإصدارات المؤسسات. اطلب عرض سعر."
 category: "home"
 lang: "ar"

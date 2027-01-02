@@ -1,6 +1,10 @@
 ---
 title: "リアルタイムレプリケーションによるアクティブ/アクティブクラスター"
 canonical: "https://safekit.eviden.com/ja/architectures/active-active-cluster-real-time-replication/"
+aliases:
+  - "/active-active-cluster-replication/"
+  - "/architectures/active-active-cluster-replication/"
+  - "/products/high-availability-software-for-application-clustering/active-active-cluster-replication/"
 description: "アクティブ/アクティブの SafeKit クラスター：2 台のサーバーが複数の mirror モジュール、同期レプリケーション、相互フェイルオーバーによって互いにバックアップします。"
 category: "architectures"
 lang: "ja"

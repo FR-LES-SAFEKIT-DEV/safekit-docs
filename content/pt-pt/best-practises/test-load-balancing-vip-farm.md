@@ -1,6 +1,8 @@
 ---
 title: "Testar o endereço IP virtual de um cluster farm SafeKit"
 canonical: "https://safekit.eviden.com/pt-pt/best-practises/test-load-balancing-vip-farm/"
+aliases:
+  - "/best-practises/test-primary-backup-vip-mirror/test-load-balancing-vip-farm/"
 description: "Como testar o IP virtual de balanceamento de carga de um cluster farm SafeKit: distribuição de tráfego, failover, redirecionamento GARP e verificações de rede."
 category: "best-practises"
 lang: "pt-pt"

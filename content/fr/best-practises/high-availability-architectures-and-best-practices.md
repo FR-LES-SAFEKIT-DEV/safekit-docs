@@ -5,6 +5,7 @@ aliases:
   - "/architectures-haute-disponibilite-meilleures-pratiques/"
   - "/best-practises/architectures-haute-disponibilite-meilleures-pratiques/"
   - "/produits/haute-disponibilite-logiciel-clustering-application/architectures-haute-disponibilite-meilleures-pratiques/"
+  - "/resources/guide-de-choix-dune-solution-cluster/"
 description: "Architectures de haute disponibilité et meilleures pratiques pour le clustering d’applications : clusters mirror et farm, réplication, basculement."
 category: "best-practises"
 lang: "fr"

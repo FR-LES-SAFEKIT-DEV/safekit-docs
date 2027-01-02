@@ -1,6 +1,10 @@
 ---
 title: "SafeKit pricing"
 canonical: "https://safekit.eviden.com/safekit-pricing/"
+aliases:
+  - "/company/get-a-quote/"
+  - "/get-a-quote-safekit-en/"
+  - "/products/high-availability-software-for-application-clustering/get-a-quote-safekit-en/"
 description: "SafeKit pricing: perpetual licences per server, free application modules, no Enterprise editions needed. Request a quote."
 category: "home"
 lang: "en"

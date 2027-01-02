@@ -4,6 +4,9 @@ canonical: "https://safekit.eviden.com/ja/best-practises/heartbeat-failover-quor
 aliases:
   - "/heartbeat-failover-quorum-windows-linux-cluster/"
   - "/products/high-availability-software-for-application-clustering/heartbeat-failover-quorum-windows-linux-cluster/"
+  - "/heartbeat-failover-quorum-windows-linux-aix-cluster/"
+  - "/products/high-availability-software-for-application-clustering/heartbeat-failover-quorum-windows-linux-aix-cluster/"
+  - "/products/high-availability-software-for-application-clustering/video-heartbeat-failover-quorum-split-brain-problem-cluster/"
 description: "Windows および Linux クラスターにおけるハートビート、フェイルオーバー、およびクォーラムの仕組み、および SafeKit スプリットブレインディスクなしでスプリットブレインを回避する方法。"
 category: "best-practises"
 lang: "ja"

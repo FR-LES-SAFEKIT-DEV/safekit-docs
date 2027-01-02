@@ -1,6 +1,9 @@
 ---
 title: "Démos vidéo SafeKit : haute disponibilité et basculement"
 canonical: "https://safekit.eviden.com/fr/resources/high-availability-solutions-ha-solutions-videos/"
+aliases:
+  - "/video-haute-disponibilite-pour-les-nuls-avec-microsoft-paint/"
+  - "/videos/video-leader-followers-dependency-modules-high-availability-cluster/"
 description: "Démos vidéo SafeKit : clusters à deux nœuds avec réplication en temps réel, basculement et équilibrage de charge pour SQL Server, Hyper-V, VMS et plus encore."
 category: "resources"
 lang: "fr"
