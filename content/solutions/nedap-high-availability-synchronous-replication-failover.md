@@ -4,8 +4,8 @@ canonical: "https://safekit.eviden.com/solutions/nedap-high-availability-synchro
 description: "Nedap AEOS redundancy with SafeKit, validated by Nedap: 2-node cluster with synchronous replication of AEOS and SQL Server, virtual IP and automatic failover."
 category: "solutions"
 lang: "en"
-topics: "What SafeKit protects in a Nedap AEOS deployment, How the nedap.safe module works, How does the SafeKit mirror cluster work for Nedap?, When SafeKit is not the right choice for Nedap, Nedap AEOS high availability FAQ, SafeKit a recognized solution on the security market, Related pages"
-hashpart: "what-safekit-protects-nedap, nedap-safe-module, safekit-mirror-cluster, safekit-ha-limitations, nedap-ha-faq, safekit-a-recognized-solution-on-the-security-market, related-pages"
+topics: "What SafeKit protects in a Nedap AEOS deployment, How the nedap.safe module works, How does the SafeKit mirror cluster work for Nedap?, Protecting AEOS with other security applications, When SafeKit is not the right choice for Nedap, Nedap AEOS high availability FAQ, SafeKit a recognized solution on the security market, Related pages"
+hashpart: "what-safekit-protects-nedap, nedap-safe-module, safekit-mirror-cluster, nedap-several-applications, safekit-ha-limitations, nedap-ha-faq, safekit-a-recognized-solution-on-the-security-market, related-pages"
 image: "/images/en/safekit-high-availability-solutions-eacs.jpg"
 display_image: "/images/en/safekit-high-availability-solutions-eacs.webp"
 image_alt: "Electronic access control protected by SafeKit: badge reader and turnstile connected to two redundant servers with real-time replication"
@@ -68,7 +68,7 @@ The **nedap.safe** module is a ready-to-use SafeKit configuration for AEOS on Wi
 
 The Nedap guide describes these settings:
 
-  * **AEOS licence:** it must include the cluster option with a virtual IP address.
+  * **AEOS licence:** it must be issued for the virtual IP address of the cluster.
   * **Certificates:** with the Nedap self-signed certificates, add the cluster name and the names of both servers to the AEOS certificate, on both servers. With your own certificate authority, use a certificate request.
   * **SQL connection:** when SQL Server is on the same servers, AEOS connects to SQL Server through the virtual IP address, not the address of a server.
   * **Clients and controllers:** AEOS Classic, the Dashboard, AEOS Capture, AEOS Cardprinter, the Socket Interface and the physical or virtual AEPUs use the cluster name. Declare both servers as lookup servers in AEmon.
@@ -85,9 +85,20 @@ The failover time is the detection time plus the start time of SQL Server and AE
 
 For details on replication, heartbeats and split-brain protection, see the [mirror cluster architecture](/architectures/file-replication-byte-level-with-failover-mirror-cluster/).
 
+## Protecting AEOS with other security applications {#nedap-several-applications}
+
+AEOS often runs next to other critical applications: video management software, video analytics, a PSIM or a building management system. With SafeKit, you can protect all of them on the same two physical servers, with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module:
+
+  * **One virtual machine per application:** for example, VM1 runs AEOS and SQL Server, VM2 the video management server and VM3 the video analytics. Each virtual machine keeps its own operating system, its own settings and its own vendor support.
+  * **One SafeKit module per virtual machine:** SafeKit replicates the files of each virtual machine to the other Hyper-V server in real time, synchronously. If a server fails, SafeKit restarts the virtual machines on the other server.
+  * **Active-active servers:** each virtual machine can run on either server, and each server is the backup of the other.
+  * **No knowledge of the applications needed:** SafeKit restarts the whole virtual machine, so you do not need to know the services or the data folders of each application.
+  * **One console for all the applications:** the SafeKit web console shows the state of every module and manages failover and failback.
+
+The failover takes longer than with nedap.safe, because the whole virtual machine restarts. Use nedap.safe when AEOS runs on its own servers, and hyperv.safe when several applications share the same two servers.
+
 ## When SafeKit is not the right choice for Nedap {#safekit-ha-limitations}
 
-  * **The AEOS licence has no cluster option:** the virtual IP address must be allowed by the AEOS licence.
   * **The two sites are far apart:** synchronous replication needs a low latency, typically a round-trip time below 5 ms. For high latency, use an asynchronous replication.
   * **The data volumes are very large:** after a failure, resynchronization takes about 3 hours per TB on a 1 Gb/s network and about 1 hour per TB on 10 Gb/s.
 

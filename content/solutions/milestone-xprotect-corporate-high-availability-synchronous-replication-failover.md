@@ -92,9 +92,23 @@ For other architectures, use SafeKit from Eviden, with the milestone.safe module
 | Management Server, Event Server and SQL Server on the same two servers | Yes | Yes |
 | SQL Server on its own cluster | Management Server Failover with videoosnosql.safe for the Management and Event servers | SafeKit with the [sqlserver.safe](/solutions/sql-server-high-availability-synchronous-replication-failover/) module for SQL Server, managed from the same console |
 | Event Server on its own cluster (SQL, Management and Event Server in 3 clusters) | Not supported | Yes, 3 clusters |
-| Several applications on the same two servers (for example XProtect, access control and video analytics, each in a virtual machine) | Not supported | Yes, with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module |
+| Several applications on the same two servers (for example XProtect, access control and video analytics, each in a virtual machine) | Not supported | Yes, with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module ([see below](#milestone-several-applications)) |
 
 In every architecture, the recording servers keep their own redundancy solution.
+
+### Several applications on the same two servers {#milestone-several-applications}
+
+A security control room often runs several critical applications next to XProtect: access control, video analytics, a PSIM or a building management system. With SafeKit from Eviden, you can protect all of them on the same two physical servers, with the [hyperv.safe](/solutions/hyper-v-replication-automatic-failover-load-balancing/) module:
+
+  * **One virtual machine per application:** for example, VM1 runs the XProtect Management Server, VM2 the access control software and VM3 the video analytics. Each virtual machine keeps its own operating system, its own settings and its own vendor support.
+  * **One SafeKit module per virtual machine:** SafeKit replicates the files of each virtual machine to the other Hyper-V server in real time, synchronously. If a server fails, SafeKit restarts the virtual machines on the other server.
+  * **Active-active servers:** each virtual machine can run on either server. For example, VM1 runs on the first server and VM2 on the second one, and each server is the backup of the other.
+  * **No knowledge of the applications needed:** SafeKit restarts the whole virtual machine, so you do not need to know the services or the data folders of each application.
+  * **One console for all the applications:** the SafeKit web console shows the state of every module and manages failover and failback.
+
+The failover takes longer than with milestone.safe, because the whole virtual machine restarts. The recording servers stay outside this cluster and keep their own redundancy, for example Milestone Failover Recording Server.
+
+Management Server Failover from the Milestone catalog does not support this architecture.
 
 ### Recording server redundancy {#milestone-recording-server-redundancy}
 
