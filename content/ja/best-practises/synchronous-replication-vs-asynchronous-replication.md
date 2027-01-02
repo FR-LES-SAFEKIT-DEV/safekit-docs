@@ -1,10 +1,10 @@
 ---
-title: "同期レプリケーションと非同期レプリケーションの比較"
+title: "同期レプリケーションと非同期レプリケーション：どちらを選ぶ？"
 canonical: "https://safekit.eviden.com/ja/best-practises/synchronous-replication-vs-asynchronous-replication/"
 aliases:
   - "/products/high-availability-software-for-application-clustering/synchronous-replication-vs-asynchronous-replication/"
   - "/synchronous-replication-vs-asynchronous-replication/"
-description: "同期と非同期のレプリケーション：データ損失ゼロの HA には SafeKit、保持には Veeam、Commvault、Zerto などのバックアップツール。"
+description: "同期レプリケーションはフェイルオーバー時にデータを失いませんが、非同期では直前の書き込みが失われることがあります。仕組み、準同期、比較表を解説します。"
 category: "best-practises"
 lang: "ja"
 topics: "同期または非同期レプリケーションでアプリケーションのフェイルオーバー時にデータが失われることはありますか？, 目次, 非同期レプリケーションの仕組み, 同期レプリケーションの仕組み, 準同期レプリケーションの仕組み, 最終結論：高可用性のための適切なレプリケーションの選択, 比較表：同期、非同期、準同期, ビデオガイド：同期リアルタイムレプリケーションと高可用性の設定, よくある質問：高可用性クラスターにおけるレプリケーション戦略"
@@ -24,7 +24,7 @@ schemaFaq: [{"question": "SafeKit は、ファイルが変更されるたびに�
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# 同期レプリケーションと非同期レプリケーションの比較 {#synchronous-vs-asynchronous-replication}
+# 同期レプリケーションと非同期レプリケーション：どちらを選ぶ？ {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

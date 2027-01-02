@@ -1,10 +1,10 @@
 ---
-title: "同步复制与异步复制对比"
+title: "同步复制与异步复制：如何选择？"
 canonical: "https://safekit.eviden.com/zh-hans/best-practises/synchronous-replication-vs-asynchronous-replication/"
 aliases:
   - "/high-availability-software-for-application-clustering/synchronous-replication-vs-asynchronous-replication/"
   - "/synchronous-replication-vs-asynchronous-replication/"
-description: "同步复制与异步复制：SafeKit 实现零数据丢失的 HA，Veeam、Commvault、Zerto 等备份工具负责数据保留。"
+description: "同步复制在故障转移时不会丢失数据，异步复制可能丢失最后的写入。了解两者的工作原理、半同步复制及对比表。"
 category: "best-practises"
 lang: "zh-hans"
 topics: "在同步或异步复制的情况下，应用程序故障转移时会丢失数据吗？, 目录, 异步复制的工作原理是什么？, 同步复制的工作原理是什么？, 半同步复制的工作原理是什么？, 最终结论：为高可用性选择合适的复制方案, 比较表：同步、异步和半同步, 视频指南：配置同步实时复制和高可用性, 常见问题：高可用性集群中的复制策略"
@@ -24,7 +24,7 @@ schemaFaq: [{"question": "SafeKit 每次修改文件时都会通过网络发送�
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# 同步复制与异步复制对比 {#synchronous-vs-asynchronous-replication}
+# 同步复制与异步复制：如何选择？ {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

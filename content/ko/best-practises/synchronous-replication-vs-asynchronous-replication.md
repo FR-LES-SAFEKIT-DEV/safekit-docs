@@ -1,7 +1,7 @@
 ---
-title: "동기식 vs. 비동기식 복제"
+title: "동기식 vs. 비동기식 복제: 무엇을 선택할까?"
 canonical: "https://safekit.eviden.com/ko/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "동기식 vs. 비동기식 복제: 데이터 손실 없는 HA에는 SafeKit, 보존에는 Veeam, Commvault, Zerto 같은 백업 도구."
+description: "동기식 복제는 장애 조치 시 데이터 손실이 없지만, 비동기식 복제는 마지막 쓰기를 잃을 수 있습니다. 작동 방식, 반동기식 복제, 비교표."
 category: "best-practises"
 lang: "ko"
 topics: "동기 또는 비동기 복제 시 애플리케이션 장애 조치로 인해 데이터가 손실될 수 있나요?, 목차, 비동기 복제는 어떻게 작동하나요?, 동기 복제는 어떻게 작동하나요?, 반동기 복제는 어떻게 작동하나요?, 최종 결론: 고가용성을 위한 올바른 복제 방식 선택, 비교표: 동기식 비동기식 반동기식, 비디오 가이드: 동기식 실시간 복제 및 고가용성 구성, 자주 묻는 질문: 고가용성 클러스터의 복제 전략"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "SafeKit은 파일이 수정될 때마다 전체 파일
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# 동기식 vs. 비동기식 복제 {#synchronous-vs-asynchronous-replication}
+# 동기식 vs. 비동기식 복제: 무엇을 선택할까? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

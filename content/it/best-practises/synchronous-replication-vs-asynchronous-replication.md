@@ -1,7 +1,7 @@
 ---
-title: "Replica sincrona vs. replica asincrona"
+title: "Replica sincrona o asincrona: quale scegliere?"
 canonical: "https://safekit.eviden.com/it/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "Replica sincrona o asincrona: SafeKit per un’HA senza perdita di dati, strumenti di backup come Veeam, Commvault e Zerto per la conservazione."
+description: "La replica sincrona non perde dati nel failover, quella asincrona può perdere le ultime scritture. Come funzionano, replica semisincrona e tabella comparativa."
 category: "best-practises"
 lang: "it"
 topics: "I dati vengono persi in caso di failover dell’applicazione con replica sincrona o asincrona?, Indice, Come funziona la replica asincrona?, Come funziona la replica sincrona?, Come funziona la replica semi-sincrona?, Verdetto finale: scegliere la replica giusta per un’elevata disponibilità, Tabella comparativa: sincrono asincrono e semi-sincrono, Guida video: configurazione della replica sincrona in tempo reale e dell’alta disponibilità, Domande frequenti: strategie di replica nei cluster ad alta disponibilità"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "SafeKit invia l’intero file sulla rete ogni volta ch
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Replica sincrona vs. replica asincrona {#synchronous-vs-asynchronous-replication}
+# Replica sincrona o asincrona: quale scegliere? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

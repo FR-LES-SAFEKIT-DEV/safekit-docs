@@ -1,7 +1,7 @@
 ---
-title: "Replicación síncrona vs. asíncrona"
+title: "Replicación síncrona vs. asíncrona: ¿cuál elegir?"
 canonical: "https://safekit.eviden.com/es/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "Replicación síncrona o asíncrona: SafeKit para una HA sin pérdida de datos y herramientas de copia como Veeam, Commvault y Zerto para la retención."
+description: "La replicación síncrona no pierde datos en la conmutación por error; la asíncrona puede perder las últimas escrituras. Funcionamiento y tabla comparativa."
 category: "best-practises"
 lang: "es"
 topics: "¿Se pierden datos en la conmutación por error de la aplicación con la replicación síncrona o asíncrona?, Índice, ¿Cómo funciona la replicación asíncrona?, ¿Cómo funciona la replicación síncrona?, ¿Cómo funciona la replicación semisíncrona?, Veredicto final: Cómo elegir la replicación adecuada para una alta disponibilidad, Tabla comparativa: Síncrono vs. Asíncrono vs. Semisíncrono, Guía en vídeo: Configuración de la replicación síncrona en tiempo real y la alta disponibilidad, Preguntas frecuentes: Estrategias de replicación en clústeres de alta disponibilidad"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "¿ SafeKit envía el archivo completo a través de la 
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Replicación síncrona vs. asíncrona {#synchronous-vs-asynchronous-replication}
+# Replicación síncrona vs. asíncrona: ¿cuál elegir? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

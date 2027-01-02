@@ -1,7 +1,7 @@
 ---
-title: "Synchrone versus asynchrone replicatie"
+title: "Synchrone of asynchrone replicatie: welke kiezen?"
 canonical: "https://safekit.eviden.com/nl/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "Synchrone of asynchrone replicatie: SafeKit voor HA zonder gegevensverlies, back-uptools zoals Veeam, Commvault en Zerto voor bewaring."
+description: "Synchrone replicatie verliest geen data bij failover, asynchrone kan de laatste schrijfacties verliezen. Werking, semi-synchroon en vergelijkingstabel."
 category: "best-practises"
 lang: "nl"
 topics: "Gaat data verloren bij een applicatie-failover met synchrone of asynchrone replicatie?, Inhoudsopgave, Hoe werkt asynchrone replicatie?, Hoe werkt synchrone replicatie?, Hoe werkt semi-synchrone replicatie?, Eindoordeel: de juiste replicatie kiezen voor hoge beschikbaarheid, Vergelijkingstabel: synchroon asynchroon en semi-synchroon, Videogids: Synchrone realtime-replicatie en hoge beschikbaarheid configureren, Veelgestelde vragen: replicatiestrategieën in clusters met hoge beschikbaarheid"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "Verzendt SafeKit het volledige bestand elke keer dat h
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Synchrone versus asynchrone replicatie {#synchronous-vs-asynchronous-replication}
+# Synchrone of asynchrone replicatie: welke kiezen? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

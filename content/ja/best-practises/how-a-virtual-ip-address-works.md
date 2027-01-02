@@ -1,7 +1,7 @@
 ---
-title: "クラスター内で仮想 IP アドレスはどのように機能しますか？"
+title: "仮想 IP アドレス（VIP）とは？定義と仕組み"
 canonical: "https://safekit.eviden.com/ja/best-practises/how-a-virtual-ip-address-works/"
-description: "フェイルオーバー中に仮想 IP アドレスが移動する方法：1 つのサブネットでの Gratuitous ARP、またはサブネットを横断するロードバランサー、クラウドルート、BGP について、SafeKit を用いて解説します。"
+description: "仮想 IP（VIP）は、クラスターのノード間で共有されるフローティング IP アドレスです。フェイルオーバー時の移動方法：Gratuitous ARP、ロードバランサー、クラウドルート、BGP、DNS。"
 category: "best-practises"
 lang: "ja"
 topics: "高可用性クラスターにおける仮想 IP アドレスとは何ですか？, SafeKit における仮想 IP の実装, 同じサブネット内で仮想 IP がどのように機能するか（mirror クラスター）, ロードバランサー（mirror クラスター）を使用した仮想 IP の異なるサブネット間での動作方法, クラウドプロバイダーの CLI を使用した異なるサブネット間での仮想 IP の動作方法（mirror クラスター）, BGP を使用した異なるサブネット間での仮想 IP の動作 (mirror クラスター), 異なるサブネット間での DNS リダイレクトの仕組み（mirror クラスター）, 同じサブネット上の farm クラスターで仮想 IP ロードバランシングがどのように機能するか, ロードバランシングされた仮想 IP が異なるサブネット間でどのように機能するか（farm クラスター）, 比較：仮想 IP の実装、レイテンシー、およびアプリケーションの透過性, 仮想 IP に関するよくある質問"
@@ -21,7 +21,7 @@ translation: "translate_md 2026-12-28.2 | glossary 2026-12-28.1 | Translation LL
 translation_fm: "translate_md 2026-12-28.9 | glossary 2026-12-28.2 | 2026-12-28"
 ---
 
-# クラスター内で仮想 IP アドレスはどのように機能しますか？ {#how-does-a-virtual-ip-address-work-in-a-cluster}
+# 仮想 IP アドレス（VIP）とは？定義と仕組み {#how-does-a-virtual-ip-address-work-in-a-cluster}
 
 <div class="hero">
 

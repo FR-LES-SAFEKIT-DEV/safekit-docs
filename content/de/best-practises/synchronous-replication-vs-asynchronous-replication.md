@@ -1,7 +1,7 @@
 ---
-title: "Synchrone vs. asynchrone Replikation"
+title: "Synchrone vs. asynchrone Replikation: Welche wählen?"
 canonical: "https://safekit.eviden.com/de/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "Synchrone vs. asynchrone Replikation: SafeKit für HA ohne Datenverlust, Backup-Tools wie Veeam, Commvault und Zerto für die Aufbewahrung."
+description: "Synchrone Replikation verliert beim Failover keine Daten, asynchrone kann die letzten Schreibvorgänge verlieren. Funktionsweise, semisynchron und Vergleich."
 category: "best-practises"
 lang: "de"
 topics: "Gehen bei einem Anwendungsfailover mit synchroner oder asynchroner Replikation Daten verloren?, Inhaltsverzeichnis, Wie funktioniert die asynchrone Replikation?, Wie funktioniert die synchrone Replikation?, Wie funktioniert die semisynchrone Replikation?, Fazit: Die richtige Replikation für Hochverfügbarkeit auswählen, Vergleichstabelle: Synchron vs. Asynchron vs. Semisynchron, Videoanleitung: Konfigurieren der synchronen Echtzeitreplikation und Hochverfügbarkeit, FAQ: Replikationsstrategien in Hochverfügbarkeitsclustern"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "Sendet SafeKit die gesamte Datei jedes Mal über das N
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Synchrone vs. asynchrone Replikation {#synchronous-vs-asynchronous-replication}
+# Synchrone vs. asynchrone Replikation: Welche wählen? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

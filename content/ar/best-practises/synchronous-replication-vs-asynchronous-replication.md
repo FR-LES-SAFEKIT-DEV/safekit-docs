@@ -1,7 +1,7 @@
 ---
-title: "النسخ المتماثل المتزامن مقابل غير المتزامن"
+title: "النسخ المتماثل المتزامن أم غير المتزامن: أيهما تختار؟"
 canonical: "https://safekit.eviden.com/ar/best-practises/synchronous-replication-vs-asynchronous-replication/"
-description: "النسخ المتزامن مقابل غير المتزامن: SafeKit لتوافر عالٍ دون فقدان بيانات، وأدوات نسخ احتياطي مثل Veeam و Commvault و Zerto للاحتفاظ."
+description: "النسخ المتزامن لا يفقد أي بيانات عند تجاوز الفشل، وغير المتزامن قد يفقد آخر عمليات الكتابة. طريقة عمل كل منهما، وشبه المتزامن، وجدول مقارنة."
 category: "best-practises"
 lang: "ar"
 topics: "هل تُفقد البيانات عند فشل التطبيق مع النسخ المتماثل المتزامن أو غير المتزامن؟, جدول المحتويات, كيف يعمل النسخ المتماثل غير المتزامن؟, كيف يعمل النسخ المتزامن؟, كيف يعمل النسخ المتماثل شبه المتزامن؟, الخلاصة النهائية: اختيار طريقة النسخ المتماثل المناسبة لضمان التوافر العالي, جدول المقارنة: متزامن مقابل غير متزامن مقابل شبه متزامن, دليل الفيديو: تكوين النسخ المتماثل المتزامن في الوقت الفعلي وزيادة التوافر, الأسئلة الشائعة: استراتيجيات النسخ المتماثل في المجموعات عالية التوافر"
@@ -21,7 +21,7 @@ schemaFaq: [{"question": "هل يرسل SafeKit الملف كاملاً عبر �
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# النسخ المتماثل المتزامن مقابل غير المتزامن {#synchronous-vs-asynchronous-replication}
+# النسخ المتماثل المتزامن أم غير المتزامن: أيهما تختار؟ {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 
