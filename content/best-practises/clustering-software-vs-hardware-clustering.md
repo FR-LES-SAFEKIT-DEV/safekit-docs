@@ -1,11 +1,11 @@
 ---
-title: "Software clustering vs. hardware clustering"
+title: "Software clustering vs hardware clustering: pros and cons"
 canonical: "https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/"
 aliases:
   - "/clustering-software-vs-hardware-clustering/"
   - "/high-availability-software-for-application-clustering/clustering-software-vs-hardware-clustering/"
   - "/products/high-availability-software-for-application-clustering/clustering-software-vs-hardware-clustering/"
-description: "Software vs hardware clustering: SafeKit compared with Dell, NetApp and Pure Storage replicated arrays and F5 BIG-IP load balancers."
+description: "What is the difference between software and hardware clustering? Pros, cons and costs, with SafeKit compared to replicated storage arrays and F5 BIG-IP."
 category: "best-practises"
 lang: "en"
 topics: "What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons, FAQ: software vs. hardware clustering"
@@ -24,7 +24,7 @@ schemaFaq: [{"question": "Can SafeKit replace replicated disk arrays or a hardwa
 schemaMentions: [{"name": "Dell PowerStore", "maker": "Dell", "type": "Product"}, {"name": "Dell PowerMax", "maker": "Dell", "type": "Product"}, {"name": "NetApp ONTAP", "maker": "NetApp"}, {"name": "Pure Storage FlashArray", "maker": "Pure Storage", "type": "Product"}, {"name": "F5 BIG-IP", "maker": "F5", "type": "Product"}, {"name": "NetScaler ADC", "maker": "Cloud Software Group", "type": "Product"}, {"name": "Progress Kemp LoadMaster", "maker": "Progress Software", "type": "Product"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}]
 ---
 
-# Software clustering vs. hardware clustering {#software-clustering-vs-hardware-clustering}
+# Software clustering vs hardware clustering: pros and cons {#software-clustering-vs-hardware-clustering}
 
 <div class="hero">
 

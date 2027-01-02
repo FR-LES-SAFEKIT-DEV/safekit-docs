@@ -1,10 +1,10 @@
 ---
-title: "Synchronous vs. asynchronous replication"
+title: "Synchronous vs asynchronous replication: which to choose?"
 canonical: "https://safekit.eviden.com/best-practises/synchronous-replication-vs-asynchronous-replication/"
 aliases:
   - "/products/high-availability-software-for-application-clustering/synchronous-replication-vs-asynchronous-replication/"
   - "/synchronous-replication-vs-asynchronous-replication/"
-description: "Synchronous vs asynchronous replication: SafeKit for zero data loss HA, backup tools such as Veeam, Commvault and Zerto for retention."
+description: "Synchronous replication loses no data on failover, asynchronous can lose the last writes. How each works, semi-synchronous and a comparison table."
 category: "best-practises"
 lang: "en"
 topics: "Is Data Lost on Application Failover with Synchronous or Asynchronous Replication?, Table of Contents, How Does Asynchronous Replication Work?, How Does Synchronous Replication Work?, How Does Semi-Synchronous Replication Work?, Final Verdict: Choosing the Right Replication for High Availability, Comparison Table: Synchronous vs. Asynchronous vs. Semi-Synchronous, Video Guide: Configuring Synchronous Real-Time Replication and High Availability, FAQ: Replication Strategies in High Availability Clusters"
@@ -23,7 +23,7 @@ schemaFaq: [{"question": "Does SafeKit send the full file over the network every
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Synchronous vs. asynchronous replication {#synchronous-vs-asynchronous-replication}
+# Synchronous vs asynchronous replication: which to choose? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

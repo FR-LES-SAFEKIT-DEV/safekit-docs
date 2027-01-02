@@ -1,10 +1,10 @@
 ---
-title: "HA cluster vs. fault-tolerant system"
+title: "High availability vs fault tolerance: key differences"
 canonical: "https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/"
 aliases:
   - "/high-availability-cluster-vs-fault-tolerant-system/"
   - "/products/high-availability-software-for-application-clustering/high-availability-cluster-vs-fault-tolerant-system/"
-description: "HA cluster vs fault-tolerant system: SafeKit vs Stratus ftServer and VMware vSphere FT on cost, recovery and software failures."
+description: "How HA clusters and fault-tolerant servers differ on cost, recovery and software failures, with Stratus and vSphere FT."
 category: "best-practises"
 lang: "en"
 topics: "What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance, FAQ: HA cluster vs. fault-tolerant system"
@@ -23,7 +23,7 @@ schemaFaq: [{"question": "Can a software HA cluster replace Stratus ftServer or 
 schemaMentions: [{"name": "Stratus ftServer", "maker": "Stratus Technologies", "type": "Product"}, {"name": "VMware vSphere Fault Tolerance", "maker": "Broadcom"}, {"name": "Stratus ztC Edge", "maker": "Penguin Solutions", "type": "Product"}, {"name": "Stratus everRun", "maker": "Penguin Solutions", "type": "Product"}]
 ---
 
-# HA cluster vs. fault-tolerant system {#ha-cluster-vs-fault-tolerant-system}
+# High availability vs fault tolerance: key differences {#ha-cluster-vs-fault-tolerant-system}
 
 <div class="hero">
 

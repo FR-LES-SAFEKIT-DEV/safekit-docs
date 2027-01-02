@@ -58,7 +58,7 @@
 - [High availability for physical security software](https://safekit.eviden.com/use-cases/physical-security-software-redundancy/)
   Topics: SafeKit brings two solutions for redundancy and high availability of a physical security software
 
-- [High availability for SCADA and ICS](https://safekit.eviden.com/use-cases/scada-software-redundancy-high-availability/)
+- [SCADA redundancy and high availability with failover](https://safekit.eviden.com/use-cases/scada-software-redundancy-high-availability/)
   Topics: What is a SCADA system?, Why is SCADA software critical?, Main SCADA software vendors, SafeKit brings two solutions for redundancy and high availability of a SCADA software, SafeKit a recognized solution on the SCADA market
 
 - [High availability for video management (VMS)](https://safekit.eviden.com/use-cases/video-management-software-vms-redundancy/)
@@ -137,9 +137,9 @@ Also: a recognized solution on the physical security market
 
 - [Built-in load balancing and failover for Apache](https://safekit.eviden.com/solutions/apache-load-balancing-failover-2/)
   Topics: How does the SafeKit farm cluster work for Apache?, How does SafeKit implement network load balancing for Apache?
-- [Built-in load balancing and failover for IIS](https://safekit.eviden.com/solutions/iis-load-balancing-failover/)
+- [IIS load balancing and failover cluster](https://safekit.eviden.com/solutions/iis-load-balancing-failover/)
   Topics: How does the SafeKit farm cluster work for IIS?, How does SafeKit implement network load balancing for IIS?
-- [Built-in load balancing and failover for NGINX](https://safekit.eviden.com/solutions/nginx-the-simplest-load-balancing-cluster-with-failover/)
+- [NGINX cluster: load balancing and failover](https://safekit.eviden.com/solutions/nginx-the-simplest-load-balancing-cluster-with-failover/)
   Topics: How does the SafeKit farm cluster work for NGINX?, How does SafeKit implement network load balancing for NGINX?
 
 ### Siemens Product clusters
@@ -255,11 +255,11 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Topics: Alternative to Always On SQL Server for Express and Standard editions, SafeKit compared with SQL Server Always On, How does the SafeKit mirror cluster work for Microsoft SQL Server?, Video Guide: Configuring a SafeKit HA mirror cluster for SQL Server
   Compared with: SQL Server Always On availability groups, SQL Server Always On failover cluster instances, Windows Server Failover Clustering
 
-- [File replication vs. disk replication for HA](https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/)
+- [File vs block-level replication software for HA](https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/)
   Topics: Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication
   Compared with: DRBD, Windows Server Storage Replica, SIOS DataKeeper, SIOS LifeKeeper, NEC EXPRESSCLUSTER X, Veritas InfoScale Volume Replicator, Windows Server Failover Clustering, Pacemaker, OpenText Availability, Double-Take Availability, Arcserve Replication and High Availability, Neverfail Continuous
 
-- [Software clustering vs. hardware clustering](https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/)
+- [Software clustering vs hardware clustering: pros and cons](https://safekit.eviden.com/best-practises/clustering-software-vs-hardware-clustering/)
   Topics: What is the difference between software clustering and hardware clustering?, Software Clustering vs Hardware Clustering: Pros and Cons
   Compared with: Dell PowerStore, Dell PowerMax, NetApp ONTAP, Pure Storage FlashArray, F5 BIG-IP, NetScaler ADC, Progress Kemp LoadMaster, Windows Server Failover Clustering, VMware vSphere HA
 
@@ -273,7 +273,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 - [High availability architectures and best practices](https://safekit.eviden.com/best-practises/high-availability-architectures-and-best-practices/)
   Topics: What are the high availability architectures and the best practices?, Comparative tables on high availability architectures and best practices
 
-- [HA cluster vs. fault-tolerant system](https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/)
+- [High availability vs fault tolerance: key differences](https://safekit.eviden.com/best-practises/high-availability-cluster-vs-fault-tolerant-system/)
   Topics: What is the difference between high availability and fault tolerance?, Pros and cons of high availability and fault tolerance
   Compared with: Stratus ftServer, VMware vSphere Fault Tolerance, Stratus ztC Edge, Stratus everRun
 
@@ -281,7 +281,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Topics: Synchronous SafeKit Replication for HA vs. Asynchronous Backup Replication for DR, Synchronous HADR: Zero Data Loss over Fast Networks (LAN/VLAN), Asynchronous HADR: Disaster Recovery over Slow Networks (WAN), How to Combine HADR and Backup for Total System Resilience, Comparison of HADR Architectures: Fast vs. Slow Networks, Video Guide: How to Implement HADR with SafeKit
   Compared with: Veeam Backup & Replication, Commvault Cloud, Zerto
 
-- [How does a virtual IP address work in a cluster?](https://safekit.eviden.com/best-practises/how-a-virtual-ip-address-works/)
+- [Virtual IP address (VIP): what it is and how it works](https://safekit.eviden.com/best-practises/how-a-virtual-ip-address-works/)
   Topics: What is a virtual IP address in a high availability cluster?, Virtual IP implementation in SafeKit, How a virtual IP works in the same subnet (mirror cluster), How a virtual IP works across different subnets with a load balancer (mirror cluster), How a virtual IP works across different subnets with cloud provider CLIs (mirror cluster), How a virtual IP works across different subnets with BGP (mirror cluster)
 
 - [Testing the virtual IP address of a SafeKit mirror cluster](https://safekit.eviden.com/best-practises/test-primary-backup-vip-mirror/)
@@ -303,11 +303,11 @@ Also: enhances the native cloud load balancer with application-level monitoring 
 - [SAN vs. NAS for a failover cluster](https://safekit.eviden.com/best-practises/san-vs-nas-shared-storage-for-a-failover-cluster/)
   Topics: SAN or NAS shared storage: which is simpler for a failover cluster?
 
-- [Shared-nothing vs. shared-disk architecture](https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/)
+- [Shared-nothing vs shared-disk architecture: pros and cons](https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/)
   Topics: Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons
   Compared with: Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, SIOS DataKeeper Cluster Edition, Pacemaker, Red Hat Enterprise Linux High Availability, SUSE Linux Enterprise High Availability, DRBD, Veritas InfoScale, NEC EXPRESSCLUSTER X, VMware vSphere HA, Dell PowerEdge
 
-- [Synchronous vs. asynchronous replication](https://safekit.eviden.com/best-practises/synchronous-replication-vs-asynchronous-replication/)
+- [Synchronous vs asynchronous replication: which to choose?](https://safekit.eviden.com/best-practises/synchronous-replication-vs-asynchronous-replication/)
   Topics: Is Data Lost on Application Failover with Synchronous or Asynchronous Replication?, How Does Asynchronous Replication Work?, How Does Synchronous Replication Work?, How Does Semi-Synchronous Replication Work?, Final Verdict: Choosing the Right Replication for High Availability, Comparison Table: Synchronous vs. Asynchronous vs. Semi-Synchronous
   Compared with: Veeam Backup & Replication, Commvault Cloud, Zerto
 
@@ -315,7 +315,7 @@ Also: enhances the native cloud load balancer with application-level monitoring 
   Topics: Choosing Your High Availability Strategy: VM HA vs. Application HA, Comparison of VM HA solutions on the market
   Compared with: VMware vSphere HA, VMware vSAN, Microsoft Hyper-V, Windows Server Failover Clustering, Windows Server Storage Replica, Storage Spaces Direct, StarWind Virtual SAN, Proxmox VE, Nutanix AHV
 
-- [What are RPO and RTO? Definitions and examples](https://safekit.eviden.com/best-practises/what-is-rpo-and-rto-with-examples/)
+- [RPO vs RTO: definitions, differences and examples](https://safekit.eviden.com/best-practises/what-is-rpo-and-rto-with-examples/)
   Topics: Quick Summary: RPO vs. RTO, How do I calculate RPO and RTO for a High Availability and Business Continuity solution?, How do I determine RPO and RTO for a Backup and Disaster Recovery solution?, How does a SafeKit Mirror Cluster achieve zero RPO and low RTO?, What are the RTO benchmarks for a SafeKit Farm Cluster with Load Balancing?, Comparison tables: RTO vs RPO
 
 - [How to upgrade an application protected by SafeKit](https://safekit.eviden.com/best-practises/how-to-upgrade-an-application-protected-by-safekit/)

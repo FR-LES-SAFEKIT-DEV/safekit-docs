@@ -1,10 +1,10 @@
 ---
-title: "Shared-nothing vs. shared-disk architecture"
+title: "Shared-nothing vs shared-disk architecture: pros and cons"
 canonical: "https://safekit.eviden.com/best-practises/shared-nothing-architecture-vs-shared-disk-architecture/"
 aliases:
   - "/products/high-availability-software-for-application-clustering/shared-nothing-architecture-vs-shared-disk-architecture/"
   - "/shared-nothing-architecture-vs-shared-disk-architecture/"
-description: "Shared-nothing vs shared-disk clusters: SafeKit vs Windows failover clustering, Pacemaker, Veritas InfoScale and NEC EXPRESSCLUSTER."
+description: "Shared-disk vs shared-nothing cluster architecture: how each works, pros and cons, and SafeKit vs Windows failover clustering, Pacemaker, Veritas."
 category: "best-practises"
 lang: "en"
 topics: "Shared nothing architecture vs shared disk architecture for high availability clusters, Shared Nothing Architecture vs Shared Disk Architecture: Pros and Cons, FAQ: shared-nothing vs. shared-disk cluster"
@@ -23,7 +23,7 @@ schemaFaq: [{"question": "Can SafeKit replace a shared-disk failover cluster suc
 schemaMentions: [{"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "Storage Spaces Direct", "maker": "Microsoft"}, {"name": "SIOS DataKeeper Cluster Edition", "maker": "SIOS Technology"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "Red Hat Enterprise Linux High Availability", "maker": "Red Hat"}, {"name": "SUSE Linux Enterprise High Availability", "maker": "SUSE"}, {"name": "DRBD", "maker": "LINBIT"}, {"name": "Veritas InfoScale", "maker": "Arctera"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "VMware vSphere HA", "maker": "Broadcom"}, {"name": "Dell PowerEdge", "maker": "Dell", "type": "Product"}]
 ---
 
-# Shared-nothing vs. shared-disk architecture {#shared-nothing-vs-shared-disk-architecture}
+# Shared-nothing vs shared-disk architecture: pros and cons {#shared-nothing-vs-shared-disk-architecture}
 
 <div class="hero">
 

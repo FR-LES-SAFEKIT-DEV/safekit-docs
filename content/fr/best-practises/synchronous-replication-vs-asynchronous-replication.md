@@ -1,11 +1,11 @@
 ---
-title: "Réplication synchrone ou asynchrone"
+title: "Réplication synchrone ou asynchrone : laquelle choisir ?"
 canonical: "https://safekit.eviden.com/fr/best-practises/synchronous-replication-vs-asynchronous-replication/"
 aliases:
   - "/best-practises/replication-synchrone-versus-replication-asynchrone/"
   - "/produits/haute-disponibilite-logiciel-clustering-application/replication-synchrone-versus-replication-asynchrone/"
   - "/replication-synchrone-versus-replication-asynchrone/"
-description: "Réplication synchrone ou asynchrone : SafeKit pour une HA sans perte de données, des outils de sauvegarde comme Veeam, Commvault et Zerto pour la rétention."
+description: "La réplication synchrone ne perd aucune donnée au basculement, l’asynchrone peut perdre les dernières écritures. Fonctionnement et comparatif."
 category: "best-practises"
 lang: "fr"
 topics: "Les données sont-elles perdues lors du basculement d’application avec la réplication synchrone ou asynchrone ?, Table des matières, Comment fonctionne la réplication asynchrone ?, Comment fonctionne la réplication synchrone ?, Comment fonctionne la réplication semi-synchrone ?, Verdict final : Choisir la bonne réplication pour une haute disponibilité, Tableau comparatif : synchrone asynchrone et semi-synchrone, Guide vidéo : Configuration de la réplication synchrone en temps réel et de la haute disponibilité, FAQ : Stratégies de réplication dans les clusters de haute disponibilité"
@@ -25,7 +25,7 @@ schemaFaq: [{"question": "SafeKit envoie-t-il le fichier entier sur le réseau c
 schemaMentions: [{"name": "Veeam Backup & Replication", "maker": "Veeam Software"}, {"name": "Commvault Cloud", "maker": "Commvault"}, {"name": "Zerto", "maker": "Hewlett Packard Enterprise"}]
 ---
 
-# Réplication synchrone ou asynchrone {#synchronous-vs-asynchronous-replication}
+# Réplication synchrone ou asynchrone : laquelle choisir ? {#synchronous-vs-asynchronous-replication}
 
 <div class="hero">
 

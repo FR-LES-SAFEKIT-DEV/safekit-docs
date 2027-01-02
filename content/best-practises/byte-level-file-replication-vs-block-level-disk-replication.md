@@ -1,10 +1,10 @@
 ---
-title: "File replication vs. disk replication for HA"
+title: "File vs block-level replication software for HA"
 canonical: "https://safekit.eviden.com/best-practises/byte-level-file-replication-vs-block-level-disk-replication/"
 aliases:
   - "/byte-level-file-replication-vs-block-level-disk-replication/"
   - "/products/high-availability-software-for-application-clustering/byte-level-file-replication-vs-block-level-disk-replication/"
-description: "File vs block replication: SafeKit vs DRBD, Storage Replica, SIOS DataKeeper, OpenText (Double-Take), Arcserve RHA and Neverfail."
+description: "Byte-level file replication vs block-level disk replication: pros and cons, and SafeKit vs DRBD, Storage Replica, SIOS DataKeeper and Double-Take."
 category: "best-practises"
 lang: "en"
 topics: "Byte-level file replication vs block-level disk replication in a high availability cluster, Pros and cons of byte-level file replication vs block-level disk replication, FAQ: file replication vs. block replication"
@@ -23,7 +23,7 @@ schemaFaq: [{"question": "Is SafeKit an alternative to DRBD, Storage Replica, SI
 schemaMentions: [{"name": "DRBD", "maker": "LINBIT"}, {"name": "Windows Server Storage Replica", "maker": "Microsoft"}, {"name": "SIOS DataKeeper", "maker": "SIOS Technology"}, {"name": "SIOS LifeKeeper", "maker": "SIOS Technology"}, {"name": "NEC EXPRESSCLUSTER X", "maker": "NEC"}, {"name": "Veritas InfoScale Volume Replicator", "maker": "Arctera"}, {"name": "Windows Server Failover Clustering", "maker": "Microsoft"}, {"name": "Pacemaker", "maker": "ClusterLabs"}, {"name": "OpenText Availability", "maker": "OpenText"}, {"name": "Double-Take Availability", "maker": "OpenText"}, {"name": "Arcserve Replication and High Availability", "maker": "Arcserve"}, {"name": "Neverfail Continuous", "maker": "Neverfail"}]
 ---
 
-# File replication vs. disk replication for HA {#file-replication-vs-disk-replication-for-ha}
+# File vs block-level replication software for HA {#file-replication-vs-disk-replication-for-ha}
 
 <div class="hero">
 

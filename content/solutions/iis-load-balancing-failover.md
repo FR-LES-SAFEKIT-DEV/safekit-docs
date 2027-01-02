@@ -1,10 +1,10 @@
 ---
-title: "Built-in load balancing and failover for IIS"
+title: "IIS load balancing and failover cluster"
 canonical: "https://safekit.eviden.com/solutions/iis-load-balancing-failover/"
 aliases:
   - "/iis-load-balancing-failover/"
   - "/products/high-availability-software-for-application-clustering/iis-load-balancing-failover/"
-description: "IIS load balancing and high availability with SafeKit: virtual IP, application monitoring and automatic failover on standard Windows servers."
+description: "Load balance and cluster IIS on standard Windows servers with SafeKit: built-in virtual IP load balancing, IIS monitoring and automatic failover."
 category: "solutions"
 lang: "en"
 topics: "SafeKit farm cluster: software load balancing and automatic failover, How does the SafeKit farm cluster work for IIS?, Comparison: SafeKit farm cluster vs. hardware load balancers, Video guide: configuring a SafeKit farm cluster, How does SafeKit implement network load balancing for IIS?"
@@ -22,7 +22,7 @@ schemaType: "TechArticle"
 schemaApplications: ["IIS"]
 ---
 
-# Built-in load balancing and failover for IIS {#built-in-load-balancing-and-failover-for-iis}
+# IIS load balancing and failover cluster {#built-in-load-balancing-and-failover-for-iis}
 
 <div class="hero">
 
